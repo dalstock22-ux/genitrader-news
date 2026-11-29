@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:40+09:00",
+ "updated": "2026-11-29T13:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -51,8 +51,8 @@
   },
   {
    "s": "TASS",
-   "t": "USAID used taxpayers’ money to bribe thousands of journalists — Musk",
-   "u": "https://tass.com/world/2226497"
+   "t": "Ukraine’s national debt reaches $235 billion by late November",
+   "u": "https://tass.com/economy/2226509"
   },
   {
    "s": "Al Jazeera",
@@ -85,11 +85,6 @@
    "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
   },
   {
-   "s": "MercoPress",
-   "t": "Lula picks banker Luiz Carlos Trabuco to run the Finance Ministry in his fourth term",
-   "u": "https://en.mercopress.com/2026/11/27/lula-picks-banker-luiz-carlos-trabuco-to-run-the-finance-ministry-in-his-fourth-term?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
    "u": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml"
@@ -101,8 +96,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Centre moves to tame the raw jute price spiral",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/centre-caps-raw-jute-stocks-orders-clearance-of-excess-inventory-by-december-10/articleshow/136252314.cms"
+   "t": "India overhauls deepwater oil block auctions",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-makes-deepwater-oil-exploration-more-attractive-to-foreign-players-scraps-revenue-share-bidding/articleshow/136259322.cms"
   },
   {
    "s": "CNN",
@@ -142,8 +137,8 @@
   },
   {
    "s": "TASS",
-   "t": "OPEC+ ministers to discuss 2027 oil production plans",
-   "u": "https://tass.com/economy/2226495"
+   "t": "USAID used taxpayers’ money to bribe thousands of journalists — Musk",
+   "u": "https://tass.com/world/2226497"
   },
   {
    "s": "Al Jazeera",
@@ -154,6 +149,11 @@
    "s": "Arab News",
    "t": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
    "u": "https://www.arabnews.com/world/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress-3014446"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Woman seeks $30,000 a month from ex-husband but gets judge’s rebuke instead",
+   "u": "https://www.straitstimes.com/business/invest/why-a-womans-bid-to-get-ex-husband-to-pay-30k-a-month-for-her-and-two-kids-failed"
   }
  ]
 }
