@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T03:55+09:00",
+ "updated": "2026-11-29T09:36+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Rising prices hit Iranians as US pressure tightens",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzAxWVBaWHJpS3pIVjZCMXh3d2ZCaEY2Sm4xLW9uckhzaExnS01NUmpCUTJoMnhJdmVUd3ByQkhBbk5McUtQTTMtbVh6WTR4TGVPYjRKNnFEMy1DajdpSFdzRnNlbG5GcFlpajhGSjAxUmNxRTdtdTllTk4xZTJlWTBHcnF6SlE?oc=5",
-   "k": "미국의 압박이 강화되면서 이란인들이 가격 상승의 타격을 받다"
+   "t": "CNN’s Sara Sidner describes scenes in LA airport during earthquake",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUlnaVd6X0VIV0dXRDNvVWY5RUJhU2pEN2FoUmtpUW5PdV9COHQyTW5leExSOGxZcDNMN0U1VDUxbUVBTHBuVGJfREdIUVpPbXdON3RXR2lQV3BQOWhnU0NKd1hadkpuUmljS3lyU3VlUnk1cHlSeXBxY1F5c0xDNjltZU9mMUxtZWZ4MmFyLTJud1Bfci1OZ3FEUXhETE0?oc=5",
+   "k": "CNN의 사라 시드너 기자가 지진 발생 당시 LA 공항의 상황을 설명합니다."
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-   "u": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-   "k": "그는 교육부와 싸워 학자금 대출 면제 크레딧을 되찾았습니다. 다른 차용인들이 배울 수 있는 점"
+   "t": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+   "u": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+   "k": "트럼프가 후원하는 월드 리버티 파이낸셜, 암호화폐 토큰 가격이 50% 이상 하락하자 바이낸스를 비난"
   },
   {
    "s": "CNBC",
@@ -52,39 +52,39 @@
   },
   {
    "s": "TASS",
-   "t": "Hamas blasts technocrat committee for inability to start governing Gaza",
-   "u": "https://tass.com/world/2226443",
-   "k": "하마스, 가자지구 통치 시작하지 못한 기술관료 위원회 비난"
+   "t": "German gas storages much less full than in previous years — regulator",
+   "u": "https://tass.com/economy/2226459",
+   "k": "독일의 가스 저장량, 전년 대비 크게 감소 — 규제 당국"
   },
   {
    "s": "Al Jazeera",
-   "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-   "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-   "k": "러시아와 우크라이나가 에너지 인프라를 공격하면서 10명이 사망했습니다."
+   "t": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+   "k": "‘GTA: 웨스트 뱅크 에디션’은 팔레스타인인들의 삶의 현실을 보여줍니다."
   },
   {
    "s": "Arab News",
-   "t": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
-   "u": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
-   "k": "제재와 봉쇄로 인해 이란 리알화 가치가 미화 1달러당 300만 리알에 육박하는 수준으로 하락"
+   "t": "Israeli troops kill Palestinian in West Bank raid",
+   "u": "https://www.arabnews.com/middle-east/israeli-troops-kill-palestinian-in-west-bank-raid-3014441",
+   "k": "이스라엘군, 요르단강 서안지구 급습에서 팔레스타인인 사살"
   },
   {
    "s": "CNA",
-   "t": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
-   "u": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
-   "k": "태국, 미얀마 희토류 채굴에 사용되는 화학물질 수출 금지 조치 11월 11일 시행 예정"
+   "t": "Commentary: Elon Musk has approval to launch 1 million satellites. How will this impact the sky?",
+   "u": "https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211",
+   "k": "해설: 일론 머스크는 위성 100만 개를 발사할 수 있는 승인을 받았습니다. 이것이 하늘에 어떤 영향을 미칠까요?"
   },
   {
    "s": "Straits Times",
-   "t": "Binance gets preliminary approval to establish Asia hub in Bhutan",
-   "u": "https://www.straitstimes.com/business/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan",
-   "k": "바이낸스, 부탄에 아시아 허브 설립을 위한 예비 승인 획득"
+   "t": "Losing $50,000 at 25 was financial ‘tuition’ for this business development director",
+   "u": "https://www.straitstimes.com/business/invest/losing-50000-at-25-was-tuition-for-this-business-development-director",
+   "k": "25세에 5만 달러를 잃은 것은 이 비즈니스 개발 이사에게 '학비'와도 같았습니다."
   },
   {
    "s": "Bangkok Post",
-   "t": "Binance preparing to establish Asia hub in Bhutan",
-   "u": "https://www.bangkokpost.com/business/general/3362811/binance-preparing-to-establish-asia-hub-in-bhutan",
-   "k": "바이낸스, 부탄에 아시아 허브 설립 준비 중"
+   "t": "Thailand has 24 steps left to join OECD",
+   "u": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd",
+   "k": "태국, OECD 가입까지 24단계 남음"
   },
   {
    "s": "Euronews",
@@ -112,21 +112,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Centre moves to tame the raw jute price spiral",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/centre-caps-raw-jute-stocks-orders-clearance-of-excess-inventory-by-december-10/articleshow/136252314.cms",
-   "k": "원료 황마 가격 급등을 억제하기 위한 중앙 정부의 조치"
+   "t": "AI slop on LinkedIn: Is credibility the cost?",
+   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/ai-slop-on-linkedin-could-sharing-machine-made-content-cost-professionals-their-credibility/articleshow/136254302.cms",
+   "k": "LinkedIn의 AI 스팸: 신뢰도가 대가인가요?"
   },
   {
    "s": "CNN",
-   "t": "Childcare is ‘like a second mortgage’: 28-year-old still worries about affordability despite good financial news",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdE4tLWpNaFA0QTZtVXphb3F4aDc5cHFJOGxFZUV1M2dmZ01NbVdTWjMzYlJ6UjFXWURCa0ItZGI3QUx2emJjQlg1QkE0emJzcUZVbDNnakxCZzA3MzJDNXdUU0pHSHFWaUF6MlA0WEJqOE8ycnEzMU9qa1dZWHRQSHRSRzNuNlBrUEpScHFUVEhsaDZGMDloYg?oc=5",
-   "k": "육아는 '두 번째 주택담보대출과 같다'는 28세 여성. 재정 상황이 좋아졌음에도 불구하고 여전히 비용 부담을 걱정"
+   "t": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5",
+   "k": "로스앤젤레스 인근 해안에서 발생한 잠정 규모 5.0의 지진 이후 수많은 여진이 감지되었습니다."
   },
   {
    "s": "CNN",
-   "t": "Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeUxHRWdGMnJBM0JfVUpzOUpLbXRySGR6TUN0LVpMLWRBOUpLZlhQZ09yNEVtNDJ5bWpoeG9fUTh6dVk5cjJNTjYtUm14eGpPNkRxeGtBZTZNTGo0WE5FZ0xzQ3JuSXVsb19fWkMwck5KQ3ZWeXVTSHhER2FDRzJ6S0gwSDctTzQ3X0UyWGQ1TXpib3c?oc=5",
-   "k": "아르헨티나, 영국이 지원하는 분쟁 지역인 포클랜드 제도 인근 석유 탐사 중단 시도 실패"
+   "t": "Rising prices hit Iranians as US pressure tightens",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzAxWVBaWHJpS3pIVjZCMXh3d2ZCaEY2Sm4xLW9uckhzaExnS01NUmpCUTJoMnhJdmVUd3ByQkhBbk5McUtQTTMtbVh6WTR4TGVPYjRKNnFEMy1DajdpSFdzRnNlbG5GcFlpajhGSjAxUmNxRTdtdTllTk4xZTJlWTBHcnF6SlE?oc=5",
+   "k": "미국의 압박이 강화되면서 이란인들이 가격 상승의 타격을 받다"
   },
   {
    "s": "BBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-   "u": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-   "k": "이란 전쟁은 향후 몇 달 동안 석유 공급 과잉에 대한 기대감을 산산조각 낼 수 있습니다."
+   "t": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
+   "u": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
+   "k": "그는 교육부와 싸워 학자금 대출 면제 크레딧을 되찾았습니다. 다른 차용인들이 배울 수 있는 점"
   },
   {
    "s": "CNBC",
@@ -172,15 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Berlin intends to widen military-technical cooperation with Kiev — paper",
-   "u": "https://tass.com/world/2226425",
-   "k": "베를린, 키이우와의 군사 기술 협력 확대 계획 — 신문 보도"
+   "t": "Opponent of EU anti-Russian sanctions wins primaries of Cyprus’ DISY party",
+   "u": "https://tass.com/world/2226457",
+   "k": "러시아에 대한 EU 제재 반대자가 키프로스의 DISY당 예비 선거에서 승리하다"
   },
   {
    "s": "Al Jazeera",
-   "t": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-   "u": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-   "k": "법원, 아르헨티나의 포클랜드 인근 영국 석유 활동 중단 요청 기각"
+   "t": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+   "u": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+   "k": "파라과이의 최근 우에노 은행 파산 사태로 전 장관 체포"
   }
  ]
 }
