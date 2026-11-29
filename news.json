@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:02:16+09:00",
+  "updated": "2026-11-29T18:11:30+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "이자 내느라 지갑 닫는다…\"금리 인상, 소비 회복 지연 우려\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026112971207",
+      "published": "2026-11-29T16:52:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[속보] 李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261129041400001",
+      "published": "2026-11-29T16:35:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"입국간소화부터 청년채용까지\"…한·일경제계, 경제협력 과제 건의",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202611296813i",
+      "published": "2026-11-29T12:37:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "中 곳곳서 김정은 방중 징후…내달 초 북·중 정상회담 열리나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026112967597",
+      "published": "2026-11-29T12:08:00+09:00"
+    },
     {
       "category": "해외시장",
       "title": "\"이란, 미군 기지 공격에 스타링크 무단 사용…머스크 격분\"",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026112740496",
       "published": "2026-11-27T09:35:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 장 초반 보합권 등락…코스닥 상승폭 커져 3%대↑(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261127031651008",
-      "published": "2026-11-27T09:31:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "AI에 전기 팔아 후쿠시마 폐로비 댄다…도쿄전력 85조원 투자",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611273932i",
-      "published": "2026-11-27T09:09:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'디에이치 반포124' 출격…12월 전국 2.4만 가구 일반분양",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112738156",
-      "published": "2026-11-27T08:53:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "EU, 양자컴·AI 육성 73조원 투자 나선다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112631701",
-      "published": "2026-11-26T18:33:00+09:00"
     }
   ]
 }
