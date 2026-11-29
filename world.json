@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:40+09:00",
+ "updated": "2026-11-29T12:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -8,14 +8,19 @@
    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUlnaVd6X0VIV0dXRDNvVWY5RUJhU2pEN2FoUmtpUW5PdV9COHQyTW5leExSOGxZcDNMN0U1VDUxbUVBTHBuVGJfREdIUVpPbXdON3RXR2lQV3BQOWhnU0NKd1hadkpuUmljS3lyU3VlUnk1cHlSeXBxY1F5c0xDNjltZU9mMUxtZWZ4MmFyLTJud1Bfci1OZ3FEUXhETE0?oc=5"
   },
   {
+   "s": "CNN",
+   "t": "‘Results from the EPA are encouraging’ after Iowa detonation, professor says",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZQTkZ6cDZmWmpTOWxyZkpRT3BJMFlQSm5LTEZDVnlkMUdDUlBHcFM5cC1HWWJENVlMakNEUjE2MmZFNm84Vzk2R3NfUGVCV2FhQnVYbThScmpBMnlHN01MbnI0TWg1NDBIdWpEanlPZDVmdW1RenV5SkRhYVNOcTB4c202cVk1WTMyamlnbmlrYUFXSEtEamZVMTl5d0k?oc=5"
+  },
+  {
    "s": "BBC",
    "t": "My self-care ritual is a meal at a fancy restaurant - on my own",
    "u": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo"
   },
   {
    "s": "BBC",
-   "t": "Argentina's bid to stop Falklands oil drilling rejected",
-   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+   "t": "Google halts 'illegal construction' of Belgian AI data centre",
+   "u": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
   },
   {
    "s": "CNBC",
@@ -46,8 +51,8 @@
   },
   {
    "s": "TASS",
-   "t": "German gas storages much less full than in previous years — regulator",
-   "u": "https://tass.com/economy/2226459"
+   "t": "USAID used taxpayers’ money to bribe thousands of journalists — Musk",
+   "u": "https://tass.com/world/2226497"
   },
   {
    "s": "Al Jazeera",
@@ -56,8 +61,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia intercepts missiles as Houthis target Riyadh, energy sites",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443"
+   "t": "Neutral Swiss vote on easing arms export rules",
+   "u": "https://www.arabnews.com/world/neutral-swiss-vote-on-easing-arms-export-rules-3014448"
   },
   {
    "s": "CNA",
@@ -105,14 +110,9 @@
    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5"
   },
   {
-   "s": "CNN",
-   "t": "Rising prices hit Iranians as US pressure tightens",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzAxWVBaWHJpS3pIVjZCMXh3d2ZCaEY2Sm4xLW9uckhzaExnS01NUmpCUTJoMnhJdmVUd3ByQkhBbk5McUtQTTMtbVh6WTR4TGVPYjRKNnFEMy1DajdpSFdzRnNlbG5GcFlpajhGSjAxUmNxRTdtdTllTk4xZTJlWTBHcnF6SlE?oc=5"
-  },
-  {
    "s": "BBC",
-   "t": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "u": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
+   "t": "Argentina's bid to stop Falklands oil drilling rejected",
+   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
   },
   {
    "s": "CNBC",
@@ -142,8 +142,8 @@
   },
   {
    "s": "TASS",
-   "t": "Opponent of EU anti-Russian sanctions wins primaries of Cyprus’ DISY party",
-   "u": "https://tass.com/world/2226457"
+   "t": "OPEC+ ministers to discuss 2027 oil production plans",
+   "u": "https://tass.com/economy/2226495"
   },
   {
    "s": "Al Jazeera",
@@ -152,8 +152,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Israeli troops kill Palestinian in West Bank raid",
-   "u": "https://www.arabnews.com/middle-east/israeli-troops-kill-palestinian-in-west-bank-raid-3014441"
+   "t": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+   "u": "https://www.arabnews.com/world/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress-3014446"
   }
  ]
 }
