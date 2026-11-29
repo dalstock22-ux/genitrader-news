@@ -1,16 +1,12 @@
 {
- "updated": "2026-11-29T15:40+09:00",
+ "updated": "2026-11-29T16:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "CNN’s Sara Sidner describes scenes in LA airport during earthquake",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUlnaVd6X0VIV0dXRDNvVWY5RUJhU2pEN2FoUmtpUW5PdV9COHQyTW5leExSOGxZcDNMN0U1VDUxbUVBTHBuVGJfREdIUVpPbXdON3RXR2lQV3BQOWhnU0NKd1hadkpuUmljS3lyU3VlUnk1cHlSeXBxY1F5c0xDNjltZU9mMUxtZWZ4MmFyLTJud1Bfci1OZ3FEUXhETE0?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "‘Results from the EPA are encouraging’ after Iowa detonation, professor says",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZQTkZ6cDZmWmpTOWxyZkpRT3BJMFlQSm5LTEZDVnlkMUdDUlBHcFM5cC1HWWJENVlMakNEUjE2MmZFNm84Vzk2R3NfUGVCV2FhQnVYbThScmpBMnlHN01MbnI0TWg1NDBIdWpEanlPZDVmdW1RenV5SkRhYVNOcTB4c202cVk1WTMyamlnbmlrYUFXSEtEamZVMTl5d0k?oc=5"
+   "t": "From automation to autonomy: Putting trust at the heart of industrial AI",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5",
+   "k": "자동화에서 자율성으로: 산업용 AI의 핵심에 신뢰를 두기"
   },
   {
    "s": "BBC",
@@ -35,8 +31,8 @@
   },
   {
    "s": "Guardian",
-   "t": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
-   "u": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks"
+   "t": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
+   "u": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata"
   },
   {
    "s": "MarketWatch",
@@ -51,8 +47,8 @@
   },
   {
    "s": "TASS",
-   "t": "Italian premier tells Zelensky she is 'fed up' with Kiev’s actions — newspaper",
-   "u": "https://tass.com/world/2226513"
+   "t": "Russia awaits mutual recognition of economic operators from Iran — Customs",
+   "u": "https://tass.com/politics/2226557"
   },
   {
    "s": "Al Jazeera",
@@ -66,13 +62,13 @@
   },
   {
    "s": "CNA",
-   "t": "Commentary: Elon Musk has approval to launch 1 million satellites. How will this impact the sky?",
-   "u": "https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211"
+   "t": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+   "u": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
   },
   {
    "s": "Straits Times",
-   "t": "Losing $50,000 at 25 was financial ‘tuition’ for this business development director",
-   "u": "https://www.straitstimes.com/business/invest/losing-50000-at-25-was-tuition-for-this-business-development-director"
+   "t": "India markets regulator considering platform for trading pre-IPO shares",
+   "u": "https://www.straitstimes.com/business/india-markets-regulator-considering-platform-for-trading-pre-ipo-shares"
   },
   {
    "s": "Bangkok Post",
@@ -101,8 +97,8 @@
   },
   {
    "s": "CNN",
-   "t": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5"
+   "t": "‘Results from the EPA are encouraging’ after Iowa detonation, professor says",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZQTkZ6cDZmWmpTOWxyZkpRT3BJMFlQSm5LTEZDVnlkMUdDUlBHcFM5cC1HWWJENVlMakNEUjE2MmZFNm84Vzk2R3NfUGVCV2FhQnVYbThScmpBMnlHN01MbnI0TWg1NDBIdWpEanlPZDVmdW1RenV5SkRhYVNOcTB4c202cVk1WTMyamlnbmlrYUFXSEtEamZVMTl5d0k?oc=5"
   },
   {
    "s": "BBC",
@@ -121,8 +117,8 @@
   },
   {
    "s": "Guardian",
-   "t": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
-   "u": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted"
+   "t": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
+   "u": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks"
   },
   {
    "s": "MarketWatch",
@@ -137,8 +133,8 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s national debt reaches $235 billion by late November",
-   "u": "https://tass.com/economy/2226509"
+   "t": "Italian premier tells Zelensky she is 'fed up' with Kiev’s actions — newspaper",
+   "u": "https://tass.com/world/2226513"
   },
   {
    "s": "Al Jazeera",
@@ -146,14 +142,19 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss"
   },
   {
-   "s": "Arab News",
-   "t": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
-   "u": "https://www.arabnews.com/world/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress-3014446"
+   "s": "CNA",
+   "t": "Commentary: Elon Musk has approval to launch 1 million satellites. How will this impact the sky?",
+   "u": "https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211"
   },
   {
    "s": "Straits Times",
-   "t": "Woman seeks $30,000 a month from ex-husband but gets judge’s rebuke instead",
-   "u": "https://www.straitstimes.com/business/invest/why-a-womans-bid-to-get-ex-husband-to-pay-30k-a-month-for-her-and-two-kids-failed"
+   "t": "Losing $50,000 at 25 was financial ‘tuition’ for this business development director",
+   "u": "https://www.straitstimes.com/business/invest/losing-50000-at-25-was-tuition-for-this-business-development-director"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "PM's note may have helped sway Trump over tariff exemptions",
+   "u": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions"
   }
  ]
 }
