@@ -1,186 +1,160 @@
 {
- "updated": "2026-11-29T17:43+09:00",
+ "updated": "2026-11-29T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "From automation to autonomy: Putting trust at the heart of industrial AI",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5",
-   "k": "자동화에서 자율성까지: 산업용 AI의 핵심에 신뢰를 두기"
+   "k": "자동화에서 자율성으로: 산업용 AI의 핵심에 신뢰를 두기"
   },
   {
    "s": "BBC",
    "t": "My self-care ritual is a meal at a fancy restaurant - on my own",
-   "u": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo",
-   "k": "저의 셀프 케어 의식은 고급 레스토랑에서 혼자 식사하는 거예요."
+   "u": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo"
   },
   {
    "s": "BBC",
    "t": "Google halts 'illegal construction' of Belgian AI data centre",
-   "u": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
-   "k": "Google, 벨기에 AI 데이터 센터의 '불법 건설' 중단"
+   "u": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
   },
   {
    "s": "CNBC",
    "t": "Voting begins in Spain’s election that could pull Madrid closer to Trump’s Washington",
-   "u": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-   "k": "스페인 총선 투표 시작, 마드리드가 트럼프의 워싱턴에 더 가까워질 수 있는 선거"
+   "u": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
   },
   {
    "s": "CNBC",
    "t": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
    "u": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-   "k": "라이스먼: 엔비디아의 급격한 변동성이 케빈 워시의 시장 신호 읽기 주장을 시험에 들게 하다"
+   "k": "라이스먼: 엔비디아의 급격한 변동성이 케빈 워시의 시장 신호 읽기 주장을 시험대에 올리다"
   },
   {
    "s": "Guardian",
-   "t": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-   "u": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-   "k": "상속: 프랑스에서 가장 부유한 가문이 LVMH의 경영권을 누가 이어받을지를 놓고 다투고 있다고 합니다."
+   "t": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
+   "u": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata"
   },
   {
    "s": "MarketWatch",
    "t": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
    "u": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-   "k": "Nvidia의 젠슨 황이 401(k) 잔액을 좌우하는 위험한 시대를 살고 있습니다."
+   "k": "엔비디아의 젠슨 황이 여러분의 401(k) 잔액을 좌우한다면, 우리는 위험한 시대를 살고 있는 것입니다."
   },
   {
    "s": "Moscow Times",
    "t": "Russia Extends Jet Fuel Export Ban Until March 2027",
-   "u": "https://www.themoscowtimes.com/2026/11/27/russia-extends-jet-fuel-export-ban-until-march-2027-a812395",
-   "k": "러시아, 항공기 연료 수출 금지 조치 2027년 3월까지 연장"
+   "u": "https://www.themoscowtimes.com/2026/11/27/russia-extends-jet-fuel-export-ban-until-march-2027-a812395"
   },
   {
    "s": "TASS",
    "t": "Europe spent 10 bln cubic meters of gas over heating season’s month",
-   "u": "https://tass.com/economy/2226561",
-   "k": "유럽, 난방 시즌 한 달 동안 천연가스 100억 세제곱미터 소비"
+   "u": "https://tass.com/economy/2226561"
   },
   {
    "s": "Al Jazeera",
    "t": "Swiss vote on easing arms export rules amid debate over neutrality",
-   "u": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
-   "k": "중립성 논쟁 속에서 무기 수출 규제 완화에 대한 스위스 국민투표"
+   "u": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Neutral Swiss vote on easing arms export rules",
-   "u": "https://www.arabnews.com/world/neutral-swiss-vote-on-easing-arms-export-rules-3014448",
-   "k": "무기 수출 규제 완화에 대한 스위스의 중립적 투표"
+   "u": "https://www.arabnews.com/world/neutral-swiss-vote-on-easing-arms-export-rules-3014448"
   },
   {
    "s": "CNA",
    "t": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
-   "u": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
-   "k": "칩, 중국, 스파이 행위: 엔비디아 CEO, 미국 의회의 조사에 직면하다"
+   "u": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
   },
   {
    "s": "Straits Times",
    "t": "India markets regulator considering platform for trading pre-IPO shares",
-   "u": "https://www.straitstimes.com/business/india-markets-regulator-considering-platform-for-trading-pre-ipo-shares",
-   "k": "인도 시장 규제 기관, 상장 전 주식 거래 플랫폼 검토 중"
+   "u": "https://www.straitstimes.com/business/india-markets-regulator-considering-platform-for-trading-pre-ipo-shares"
   },
   {
    "s": "Bangkok Post",
    "t": "Thailand has 24 steps left to join OECD",
-   "u": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd",
-   "k": "태국, OECD 가입까지 24단계 남음"
+   "u": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd"
   },
   {
    "s": "Euronews",
    "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-   "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
-   "k": "S&P가 프랑스의 신용 전망을 '부정적'으로 하향 조정하자, 프랑스 경제부 장관이 이를 '경고'라고 표현"
+   "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
   },
   {
    "s": "Buenos Aires Times",
    "t": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
-   "u": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml",
-   "k": "국제해양법재판소, 아르헨티나의 말비나스 석유 프로젝트 중단 요청 기각"
+   "u": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml"
   },
   {
    "s": "SCMP",
    "t": "Finance executives are driving Hong Kong’s luxury homes market. Can it last?",
-   "u": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last",
-   "k": "금융 임원들이 홍콩의 고급 주택 시장을 주도하고 있습니다. 과연 이 추세가 지속될 수 있을까요?"
+   "u": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last"
   },
   {
    "s": "Economic Times",
-   "t": "Archer Hospitality targets Rs 300 cr revenue",
-   "u": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136260591.cms",
-   "k": "Archer Hospitality, 300억 루피 매출 목표"
+   "t": "OPEC+ set to keep oil output unchanged",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms"
   },
   {
    "s": "CNN",
    "t": "Auburn beats No. 6 Alabama and potentially knocks the Crimson Tide out of the CFP",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5YUtrUFhMYXpCWXR0LWUzSDQtQkdnUVJQU1pmX1lfaHF3M0x2bWVIQzA2Z1NReThhOXJPNDBBSUtUMW1MTndPZ2RfTDVPTHBMLTNobGlfQXp0Z2RyU3Z6RVpSSGhQQjh0Zzd5QXAwblJFN3ly?oc=5",
-   "k": "오번이 6위 앨라배마를 꺾고 크림슨 타이드가 CFP에서 탈락할 가능성 열어"
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5YUtrUFhMYXpCWXR0LWUzSDQtQkdnUVJQU1pmX1lfaHF3M0x2bWVIQzA2Z1NReThhOXJPNDBBSUtUMW1MTndPZ2RfTDVPTHBMLTNobGlfQXp0Z2RyU3Z6RVpSSGhQQjh0Zzd5QXAwblJFN3ly?oc=5"
   },
   {
    "s": "CNN",
    "t": "‘Results from the EPA are encouraging’ after Iowa detonation, professor says",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZQTkZ6cDZmWmpTOWxyZkpRT3BJMFlQSm5LTEZDVnlkMUdDUlBHcFM5cC1HWWJENVlMakNEUjE2MmZFNm84Vzk2R3NfUGVCV2FhQnVYbThScmpBMnlHN01MbnI0TWg1NDBIdWpEanlPZDVmdW1RenV5SkRhYVNOcTB4c202cVk1WTMyamlnbmlrYUFXSEtEamZVMTl5d0k?oc=5",
-   "k": "교수, \"아이오와 폭발 사고 이후 EPA의 결과는 고무적\"이라고 밝혀"
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZQTkZ6cDZmWmpTOWxyZkpRT3BJMFlQSm5LTEZDVnlkMUdDUlBHcFM5cC1HWWJENVlMakNEUjE2MmZFNm84Vzk2R3NfUGVCV2FhQnVYbThScmpBMnlHN01MbnI0TWg1NDBIdWpEanlPZDVmdW1RenV5SkRhYVNOcTB4c202cVk1WTMyamlnbmlrYUFXSEtEamZVMTl5d0k?oc=5"
   },
   {
    "s": "BBC",
    "t": "Argentina's bid to stop Falklands oil drilling rejected",
-   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
-   "k": "아르헨티나의 포클랜드 석유 시추 중단 시도 거부됨"
+   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
   },
   {
    "s": "CNBC",
    "t": "K-beauty’s global boom draws investors — but can the growth last?",
-   "u": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-   "k": "K-뷰티의 글로벌 붐이 투자자를 끌어들이고 있습니다. 하지만 이 성장이 지속될 수 있을까요?"
+   "u": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html"
   },
   {
    "s": "CNBC",
    "t": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-   "u": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-   "k": "S&P 500 지수가 조정 국면에 있습니다. 베어 마켓과 경기 침체가 항상 뒤따르는 것은 아닙니다."
+   "u": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
   },
   {
    "s": "Guardian",
-   "t": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
-   "u": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-   "k": "극심한 부의 폭발은 우리 시대의 주요 문제입니다 | 버니 샌더스"
+   "t": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
+   "u": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks"
   },
   {
    "s": "MarketWatch",
    "t": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
    "u": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-   "k": "저는 결혼한 지 58년이 되었습니다. '그의' 돈이나 '그녀의' 돈이 아니라 '우리의' 돈입니다. 왜 그렇게 많은 부부가 재정을 따로 관리할까요?"
+   "k": "저는 결혼한 지 58년이 되었습니다. '그의' 돈이나 '그녀의' 돈이 아니라 '우리의' 돈입니다. 왜 그렇게 많은 부부가 재산을 따로 관리할까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Bans Buckwheat Exports Until Mid-2027",
-   "u": "https://www.themoscowtimes.com/2026/11/27/russia-bans-buckwheat-exports-until-mid-2027-a812390",
-   "k": "러시아, 2027년 중반까지 메밀 수출 금지"
+   "u": "https://www.themoscowtimes.com/2026/11/27/russia-bans-buckwheat-exports-until-mid-2027-a812390"
   },
   {
    "s": "TASS",
    "t": "Motorists interested in 5G on toll roads — Avtodor company",
-   "u": "https://tass.com/economy/2226559",
-   "k": "유료 도로에서 5G에 관심이 있는 운전자 — Avtodor 회사"
+   "u": "https://tass.com/economy/2226559"
   },
   {
    "s": "Straits Times",
    "t": "Losing $50,000 at 25 was financial ‘tuition’ for this business development director",
-   "u": "https://www.straitstimes.com/business/invest/losing-50000-at-25-was-tuition-for-this-business-development-director",
-   "k": "25세에 5만 달러를 잃은 것은 이 비즈니스 개발 이사에게 '학비'와도 같았습니다."
+   "u": "https://www.straitstimes.com/business/invest/losing-50000-at-25-was-tuition-for-this-business-development-director"
   },
   {
    "s": "Bangkok Post",
    "t": "PM's note may have helped sway Trump over tariff exemptions",
-   "u": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions",
-   "k": "트럼프 대통령의 관세 면제 결정에 총리의 메모가 영향을 미쳤을 가능성"
+   "u": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions"
   },
   {
    "s": "Euronews",
    "t": "Azerbaijani and Armenian civil societies seek 'new history' in new round of peace talks",
-   "u": "https://www.euronews.com/2026/11/27/azerbaijani-and-armenian-civil-societies-seek-new-history-in-new-round-of-peace-talks",
-   "k": "아제르바이잔과 아르메니아 시민사회가 새로운 평화 협상에서 '새로운 역사'를 모색하다"
+   "u": "https://www.euronews.com/2026/11/27/azerbaijani-and-armenian-civil-societies-seek-new-history-in-new-round-of-peace-talks"
   }
  ]
 }
