@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:11:16+09:00",
+  "updated": "2026-11-29T11:07:10+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "\"금리 오르면 이자부담 가구 소비 위축…내수 회복 지연 우려\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261128052000002",
+      "published": "2026-11-29T11:00:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"증안펀드 40조까지 확대 가능…이르면 12월 1∼2조 투입\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026112965247",
+      "published": "2026-11-29T09:06:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"단둥 철로 주변 가림막 등장\"…내달 초 북중정상회담 가능성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026112965047",
+      "published": "2026-11-29T08:42:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "대만 지방선거서 야당 국민당 '11대10' 신승",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026112964277",
+      "published": "2026-11-29T07:21:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "韓총리, 삼전·하이닉스에 \"채용 많이 해달라\"…청년간담회도",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202611263038i",
       "published": "2026-11-26T17:26:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'대통령 직보' 자본시장 개혁기구 출범…위원장에 김용범 메리츠 부회장",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611262896i",
-      "published": "2026-11-26T17:15:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리, 기준금리 인상·매파적 점도표에 상승(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261126162551008",
-      "published": "2026-11-26T16:50:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"美 경제 불균형 해소에 관세 도움 안돼…법원서 제동 걸릴 수도\" [이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611262202i",
-      "published": "2026-11-26T14:46:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 집값 94주째 올라 또 최장 기록…성북·노원·서대문 상승 견인",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112618876",
-      "published": "2026-11-26T14:00:00+09:00"
     }
   ]
 }
