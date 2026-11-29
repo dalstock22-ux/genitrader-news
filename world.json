@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T21:40+09:00",
+ "updated": "2026-11-29T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Will AI kill the stop-motion star? This director says it’s up to you",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTA4RlBuYUlPNEJkQUNsREZtb1BjUjdVZ05NWW1VNndodUNkU2Qwb09fZWY5dy16bENjSmNRZmRNS1VISjNCek1DdDBETW9SVTZRU2NycUp0bEhNM0JvOXl4bXJpMm95V1Vqa1gxNlJZcHpERkN3T2dpNjdMQjZsZjV5QUxSb1poM3locE1fSWVjUllV?oc=5"
+   "t": "Aftershocks rattle Los Angeles area after magnitude 5.0 earthquake",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVYycm5VLTlhSjlkSk5Ib1hjUlZhWlZ0S2dHeDk3QjBUdjkxS3V6SUpibW5tWm9ZWHVaU3ZmZ0NnNlJtbndLV2NGYWpUMlJfbUxZZ25kQjFxV1hmTHJfR1kxWmdGZ2pLNExNZUQxcXF3RnhVMXFUbnJOSVNPR2Jidk9TTFpMbE1Qa0MzV3lR?oc=5"
   },
   {
    "s": "BBC",
@@ -19,19 +19,13 @@
   },
   {
    "s": "CNBC",
-   "t": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-   "u": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
-  },
-  {
-   "s": "CNBC",
-   "t": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-   "u": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-   "k": "라이스먼: 엔비디아의 급격한 변동성이 케빈 워시의 시장 신호 읽기 주장을 시험대에 올리다"
+   "t": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+   "u": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
   },
   {
    "s": "Guardian",
-   "t": "Are Britain’s railways becoming less safe?",
-   "u": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments"
+   "t": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+   "u": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank"
   },
   {
    "s": "MarketWatch",
@@ -50,13 +44,13 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli West Bank settler industries are strangling the Palestinian economy",
+   "t": "Israeli settler industries in West Bank strangling the Palestinian economy",
    "u": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Jordan’s exports rise 10.8% as trade deficit narrows",
-   "u": "https://www.arabnews.com/business/jordans-exports-rise-108-as-trade-deficit-narrows-3014476"
+   "t": "Saudi Arabia’s 2027 budget charts course for sustainable growth",
+   "u": "https://www.arabnews.com/opinion/saudi-arabias-2027-budget-charts-course-for-sustainable-growth-3014502"
   },
   {
    "s": "CNA",
@@ -85,19 +79,18 @@
   },
   {
    "s": "SCMP",
-   "t": "Finance executives are driving Hong Kong’s luxury homes market. Can it last?",
-   "u": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last"
+   "t": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
+   "u": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap"
   },
   {
    "s": "Economic Times",
-   "t": "AI data centre boom pushes up prices of phones, laptops",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/electronics/ai-data-centre-boom-pushes-up-prices-of-phones-laptops-in-india/articleshow/136266222.cms"
+   "t": "Airbus maps India's $80 billion green fuel flight",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indias-sustainable-fuel-push-takes-off-as-airbus-flags-80-billion-investment-potential/articleshow/136268027.cms"
   },
   {
    "s": "CNN",
-   "t": "From automation to autonomy: Putting trust at the heart of industrial AI",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5",
-   "k": "자동화에서 자율성으로: 산업용 AI의 핵심에 신뢰를 두기"
+   "t": "Will AI kill the stop-motion star? This director says it’s up to you",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTA4RlBuYUlPNEJkQUNsREZtb1BjUjdVZ05NWW1VNndodUNkU2Qwb09fZWY5dy16bENjSmNRZmRNS1VISjNCek1DdDBETW9SVTZRU2NycUp0bEhNM0JvOXl4bXJpMm95V1Vqa1gxNlJZcHpERkN3T2dpNjdMQjZsZjV5QUxSb1poM3locE1fSWVjUllV?oc=5"
   },
   {
    "s": "BBC",
@@ -111,18 +104,13 @@
   },
   {
    "s": "CNBC",
-   "t": "K-beauty’s global boom draws investors — but can the growth last?",
-   "u": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html"
-  },
-  {
-   "s": "CNBC",
-   "t": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-   "u": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
+   "t": "Netflix's gaming strategy is maturing. Will it pay off?",
+   "u": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
   },
   {
    "s": "Guardian",
-   "t": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
-   "u": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze"
+   "t": "Are Britain’s railways becoming less safe?",
+   "u": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments"
   },
   {
    "s": "MarketWatch",
@@ -141,8 +129,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi banks accelerate AI adoption as cyber risks mount",
-   "u": "https://www.arabnews.com/business/saudi-banks-accelerate-ai-adoption-as-cyber-risks-mount-3014465"
+   "t": "Saudi Arabia revises economic participation policy to ease foreign investment",
+   "u": "https://www.arabnews.com/business/saudi-arabia-revises-economic-participation-policy-to-ease-foreign-investment-3014470"
   },
   {
    "s": "Straits Times",
@@ -153,6 +141,16 @@
    "s": "Bangkok Post",
    "t": "PM's note may have helped sway Trump over tariff exemptions",
    "u": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions"
+  },
+  {
+   "s": "Euronews",
+   "t": "Azerbaijani and Armenian civil societies seek 'new history' in new round of peace talks",
+   "u": "https://www.euronews.com/2026/11/27/azerbaijani-and-armenian-civil-societies-seek-new-history-in-new-round-of-peace-talks"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "UN-backed court to rule on Argentina's bid to halt Malvinas oil project",
+   "u": "https://www.batimes.com.ar/news/world/un-backed-court-to-rule-on-argentinas-bid-to-halt-malvinas-oil-project.phtml"
   }
  ]
 }
