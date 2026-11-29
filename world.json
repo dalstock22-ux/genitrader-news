@@ -1,186 +1,159 @@
 {
- "updated": "2026-11-29T09:36+09:00",
+ "updated": "2026-11-29T11:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "CNN’s Sara Sidner describes scenes in LA airport during earthquake",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUlnaVd6X0VIV0dXRDNvVWY5RUJhU2pEN2FoUmtpUW5PdV9COHQyTW5leExSOGxZcDNMN0U1VDUxbUVBTHBuVGJfREdIUVpPbXdON3RXR2lQV3BQOWhnU0NKd1hadkpuUmljS3lyU3VlUnk1cHlSeXBxY1F5c0xDNjltZU9mMUxtZWZ4MmFyLTJud1Bfci1OZ3FEUXhETE0?oc=5",
-   "k": "CNN의 사라 시드너 기자가 지진 발생 당시 LA 공항의 상황을 설명합니다."
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUlnaVd6X0VIV0dXRDNvVWY5RUJhU2pEN2FoUmtpUW5PdV9COHQyTW5leExSOGxZcDNMN0U1VDUxbUVBTHBuVGJfREdIUVpPbXdON3RXR2lQV3BQOWhnU0NKd1hadkpuUmljS3lyU3VlUnk1cHlSeXBxY1F5c0xDNjltZU9mMUxtZWZ4MmFyLTJud1Bfci1OZ3FEUXhETE0?oc=5"
   },
   {
    "s": "BBC",
    "t": "My self-care ritual is a meal at a fancy restaurant - on my own",
-   "u": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo",
-   "k": "저의 셀프 케어 의식은 고급 레스토랑에서 혼자 식사하는 거예요."
+   "u": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo"
   },
   {
    "s": "BBC",
    "t": "Argentina's bid to stop Falklands oil drilling rejected",
-   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
-   "k": "아르헨티나의 포클랜드 석유 시추 중단 시도 거부됨"
+   "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
   },
   {
    "s": "CNBC",
    "t": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-   "u": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-   "k": "트럼프가 후원하는 월드 리버티 파이낸셜, 암호화폐 토큰 가격이 50% 이상 하락하자 바이낸스를 비난"
+   "u": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
   },
   {
    "s": "CNBC",
    "t": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
    "u": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-   "k": "라이스먼: 엔비디아의 급격한 변동성이 케빈 워시의 시장 신호 읽기 주장을 시험에 들게 하다"
+   "k": "라이스먼: 엔비디아의 급격한 변동성이 케빈 워시의 시장 신호 읽기 주장을 시험대에 올리다"
   },
   {
    "s": "Guardian",
-   "t": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-   "u": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-   "k": "상속: 프랑스에서 가장 부유한 가문이 LVMH의 경영권을 누가 이어받을지를 놓고 다투고 있다고 합니다."
+   "t": "Department for Work and Pensions confirms cyber-attack on its systems",
+   "u": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
   },
   {
    "s": "MarketWatch",
    "t": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
    "u": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-   "k": "Nvidia의 젠슨 황이 401(k) 잔액을 좌우하는 위험한 시대를 살고 있습니다."
+   "k": "엔비디아의 젠슨 황이 여러분의 401(k) 잔액을 좌우한다면, 우리는 위험한 시대를 살고 있는 것입니다."
   },
   {
    "s": "Moscow Times",
    "t": "Russia Extends Jet Fuel Export Ban Until March 2027",
-   "u": "https://www.themoscowtimes.com/2026/11/27/russia-extends-jet-fuel-export-ban-until-march-2027-a812395",
-   "k": "러시아, 항공기 연료 수출 금지 조치 2027년 3월까지 연장"
+   "u": "https://www.themoscowtimes.com/2026/11/27/russia-extends-jet-fuel-export-ban-until-march-2027-a812395"
   },
   {
    "s": "TASS",
    "t": "German gas storages much less full than in previous years — regulator",
-   "u": "https://tass.com/economy/2226459",
-   "k": "독일의 가스 저장량, 전년 대비 크게 감소 — 규제 당국"
+   "u": "https://tass.com/economy/2226459"
   },
   {
    "s": "Al Jazeera",
    "t": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-   "k": "‘GTA: 웨스트 뱅크 에디션’은 팔레스타인인들의 삶의 현실을 보여줍니다."
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Israeli troops kill Palestinian in West Bank raid",
-   "u": "https://www.arabnews.com/middle-east/israeli-troops-kill-palestinian-in-west-bank-raid-3014441",
-   "k": "이스라엘군, 요르단강 서안지구 급습에서 팔레스타인인 사살"
+   "t": "Saudi Arabia intercepts missiles as Houthis target Riyadh, energy sites",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443"
   },
   {
    "s": "CNA",
    "t": "Commentary: Elon Musk has approval to launch 1 million satellites. How will this impact the sky?",
-   "u": "https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211",
-   "k": "해설: 일론 머스크는 위성 100만 개를 발사할 수 있는 승인을 받았습니다. 이것이 하늘에 어떤 영향을 미칠까요?"
+   "u": "https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211"
   },
   {
    "s": "Straits Times",
    "t": "Losing $50,000 at 25 was financial ‘tuition’ for this business development director",
-   "u": "https://www.straitstimes.com/business/invest/losing-50000-at-25-was-tuition-for-this-business-development-director",
-   "k": "25세에 5만 달러를 잃은 것은 이 비즈니스 개발 이사에게 '학비'와도 같았습니다."
+   "u": "https://www.straitstimes.com/business/invest/losing-50000-at-25-was-tuition-for-this-business-development-director"
   },
   {
    "s": "Bangkok Post",
    "t": "Thailand has 24 steps left to join OECD",
-   "u": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd",
-   "k": "태국, OECD 가입까지 24단계 남음"
+   "u": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd"
   },
   {
    "s": "Euronews",
    "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-   "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
-   "k": "S&P가 프랑스의 신용 전망을 '부정적'으로 하향 조정하자, 프랑스 경제부 장관이 이를 '경고'라고 표현"
+   "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
   },
   {
    "s": "MercoPress",
    "t": "Lula picks banker Luiz Carlos Trabuco to run the Finance Ministry in his fourth term",
-   "u": "https://en.mercopress.com/2026/11/27/lula-picks-banker-luiz-carlos-trabuco-to-run-the-finance-ministry-in-his-fourth-term?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "룰라 대통령, 4기 정부에서 재무부 장관으로 루이스 카를로스 트라부코 은행가를 지명"
+   "u": "https://en.mercopress.com/2026/11/27/lula-picks-banker-luiz-carlos-trabuco-to-run-the-finance-ministry-in-his-fourth-term?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
-   "u": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml",
-   "k": "국제해양법재판소, 아르헨티나의 말비나스 석유 프로젝트 중단 요청 기각"
+   "u": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml"
   },
   {
    "s": "SCMP",
-   "t": "Failed California billionaire tax proposal gets close look in China tax circles",
-   "u": "https://www.scmp.com/business/china-business/article/3376043/failed-california-billionaire-tax-proposal-gets-close-look-china-tax-circles",
-   "k": "실패한 캘리포니아 억만장자 세금 제안, 중국 세무계에서 면밀히 검토"
+   "t": "Why did the latest URA project tender come in at least 22% below market valuation?",
+   "u": "https://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation"
   },
   {
    "s": "Economic Times",
-   "t": "AI slop on LinkedIn: Is credibility the cost?",
-   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/ai-slop-on-linkedin-could-sharing-machine-made-content-cost-professionals-their-credibility/articleshow/136254302.cms",
-   "k": "LinkedIn의 AI 스팸: 신뢰도가 대가인가요?"
+   "t": "Centre moves to tame the raw jute price spiral",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/centre-caps-raw-jute-stocks-orders-clearance-of-excess-inventory-by-december-10/articleshow/136252314.cms"
   },
   {
    "s": "CNN",
    "t": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5",
-   "k": "로스앤젤레스 인근 해안에서 발생한 잠정 규모 5.0의 지진 이후 수많은 여진이 감지되었습니다."
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5"
   },
   {
    "s": "CNN",
    "t": "Rising prices hit Iranians as US pressure tightens",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzAxWVBaWHJpS3pIVjZCMXh3d2ZCaEY2Sm4xLW9uckhzaExnS01NUmpCUTJoMnhJdmVUd3ByQkhBbk5McUtQTTMtbVh6WTR4TGVPYjRKNnFEMy1DajdpSFdzRnNlbG5GcFlpajhGSjAxUmNxRTdtdTllTk4xZTJlWTBHcnF6SlE?oc=5",
-   "k": "미국의 압박이 강화되면서 이란인들이 가격 상승의 타격을 받다"
-  },
-  {
-   "s": "BBC",
-   "t": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-   "u": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o",
-   "k": "250파운드의 작업이 9,000파운드의 청구서로: 대규모로 고객을 속이는 사기성 업자 네트워크의 내부"
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzAxWVBaWHJpS3pIVjZCMXh3d2ZCaEY2Sm4xLW9uckhzaExnS01NUmpCUTJoMnhJdmVUd3ByQkhBbk5McUtQTTMtbVh6WTR4TGVPYjRKNnFEMy1DajdpSFdzRnNlbG5GcFlpajhGSjAxUmNxRTdtdTllTk4xZTJlWTBHcnF6SlE?oc=5"
   },
   {
    "s": "BBC",
    "t": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "u": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-   "k": "OpenAI, 영업 비밀 도용 혐의로 애플에 맞고소 제기"
+   "u": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
   },
   {
    "s": "CNBC",
    "t": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-   "u": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-   "k": "그는 교육부와 싸워 학자금 대출 면제 크레딧을 되찾았습니다. 다른 차용인들이 배울 수 있는 점"
+   "u": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html"
   },
   {
    "s": "CNBC",
    "t": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-   "u": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-   "k": "S&P 500 지수가 조정 국면에 있습니다. 베어 마켓과 경기 침체가 항상 뒤따르는 것은 아닙니다."
+   "u": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
   },
   {
    "s": "Guardian",
-   "t": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
-   "u": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-   "k": "극심한 부의 폭발은 우리 시대의 주요 문제입니다 | 버니 샌더스"
+   "t": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+   "u": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
   },
   {
    "s": "MarketWatch",
    "t": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
    "u": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-   "k": "저는 결혼한 지 58년이 되었습니다. '그의' 돈이나 '그녀의' 돈이 아니라 '우리의' 돈입니다. 왜 그렇게 많은 부부가 재정을 따로 관리할까요?"
+   "k": "저는 결혼한 지 58년이 되었습니다. '그의' 돈이나 '그녀의' 돈이 아니라 '우리의' 돈입니다. 왜 그렇게 많은 부부가 재산을 따로 관리할까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Bans Buckwheat Exports Until Mid-2027",
-   "u": "https://www.themoscowtimes.com/2026/11/27/russia-bans-buckwheat-exports-until-mid-2027-a812390",
-   "k": "러시아, 2027년 중반까지 메밀 수출 금지"
+   "u": "https://www.themoscowtimes.com/2026/11/27/russia-bans-buckwheat-exports-until-mid-2027-a812390"
   },
   {
    "s": "TASS",
    "t": "Opponent of EU anti-Russian sanctions wins primaries of Cyprus’ DISY party",
-   "u": "https://tass.com/world/2226457",
-   "k": "러시아에 대한 EU 제재 반대자가 키프로스의 DISY당 예비 선거에서 승리하다"
+   "u": "https://tass.com/world/2226457"
   },
   {
    "s": "Al Jazeera",
    "t": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-   "u": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-   "k": "파라과이의 최근 우에노 은행 파산 사태로 전 장관 체포"
+   "u": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss"
+  },
+  {
+   "s": "Arab News",
+   "t": "Israeli troops kill Palestinian in West Bank raid",
+   "u": "https://www.arabnews.com/middle-east/israeli-troops-kill-palestinian-in-west-bank-raid-3014441"
   }
  ]
 }
