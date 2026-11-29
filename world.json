@@ -1,156 +1,186 @@
 {
- "updated": "2026-11-30T00:40+09:00",
+ "updated": "2026-11-30T02:48+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "A pastor had to leave religion to find God",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VREhkOXBKS1BLeHZlVDZNdVdQeFBBZW56TVNybGo3aG5SQlNiNzJoYzJpczRIc2IzNWFFSzlMMnlhSTBvWGEyQmx5V1Nha3R6SGRwSFRVdDhuM1piNzFtUTJVWjRxcHA4d2NQR0xCZzJJamJu?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Aftershocks rattle Los Angeles area after magnitude 5.0 earthquake",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVYycm5VLTlhSjlkSk5Ib1hjUlZhWlZ0S2dHeDk3QjBUdjkxS3V6SUpibW5tWm9ZWHVaU3ZmZ0NnNlJtbndLV2NGYWpUMlJfbUxZZ25kQjFxV1hmTHJfR1kxWmdGZ2pLNExNZUQxcXF3RnhVMXFUbnJOSVNPR2Jidk9TTFpMbE1Qa0MzV3lR?oc=5"
+   "t": "From automation to autonomy: Putting trust at the heart of industrial AI",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5",
+   "k": "자동화에서 자율성까지: 산업용 AI의 핵심에 신뢰를 두기"
   },
   {
    "s": "BBC",
    "t": "Why solo dining is a rising self-care trend",
-   "u": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo"
+   "u": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo",
+   "k": "저의 셀프 케어 의식은 고급 레스토랑에서 혼자 식사하는 거예요."
   },
   {
    "s": "BBC",
-   "t": "Switzerland votes to ease strict arms export rules, exit polls suggest",
-   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
+   "t": "Switzerland votes to ease strict arms export rules",
+   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+   "k": "스위스, 엄격한 무기 수출 규제 완화에 찬성 투표"
   },
   {
    "s": "CNBC",
-   "t": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-   "u": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+   "t": "4 big things we're watching in the stock market in the week ahead",
+   "u": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "k": "다음 주 주식 시장에서 주목해야 할 4가지 주요 사항"
   },
   {
    "s": "Guardian",
-   "t": "Labour must go further in tackling child poverty, UK voters say",
-   "u": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say"
+   "t": "Who will reap the riches of the AI Gilded Age?",
+   "u": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+   "k": "AI 황금시대의 부를 누가 거둬들일까요?"
   },
   {
    "s": "MarketWatch",
    "t": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-   "u": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+   "k": "젠슨 황이 엔비디아로 돌아온 것이 마음에 들지 않지만, 그가 제 401(k)에 기여한 바는 마음에 듭니다. 제가 위선자인가요?"
   },
   {
    "s": "TASS",
-   "t": "OPEC+ nations express concern over attacks on energy infrastructure",
-   "u": "https://tass.com/economy/2226645"
+   "t": "OPEC+ format ceases to operate — deputy PM",
+   "u": "https://tass.com/economy/2226673",
+   "k": "OPEC+ 체제 운영 중단 — 부총리"
   },
   {
    "s": "Al Jazeera",
-   "t": "France slips into recession: What next for ailing economy as elections loom",
-   "u": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss"
+   "t": "Argentina loses bid to stop Falkland oil drilling",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
+   "k": "아르헨티나, 포클랜드 석유 시추 중단 요구 실패"
   },
   {
    "s": "Arab News",
    "t": "Karen Wazen collaborates with tech giant in new campaign",
-   "u": "https://www.arabnews.com/fashion/karen-wazen-collaborates-with-tech-giant-in-new-campaign-3014464"
-  },
-  {
-   "s": "CNA",
-   "t": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
-   "u": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
+   "u": "https://www.arabnews.com/fashion/karen-wazen-collaborates-with-tech-giant-in-new-campaign-3014464",
+   "k": "카렌 와젠, 새로운 캠페인에서 IT 대기업과 협업"
   },
   {
    "s": "Straits Times",
    "t": "Emerging markets will overtake developed economies by 2034, report says",
-   "u": "https://www.straitstimes.com/business/emerging-markets-will-overtake-developed-economies-by-2034-report-says"
+   "u": "https://www.straitstimes.com/business/emerging-markets-will-overtake-developed-economies-by-2034-report-says",
+   "k": "보고서에 따르면, 신흥 시장이 2034년까지 선진국을 추월할 것이라고 합니다."
   },
   {
    "s": "Bangkok Post",
    "t": "Thailand has 24 steps left to join OECD",
-   "u": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd"
+   "u": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd",
+   "k": "태국, OECD 가입까지 24단계 남음"
   },
   {
    "s": "Euronews",
    "t": "New cars to comply with European law regulating brakes, tyres and battery wear",
-   "u": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear"
-  },
-  {
-   "s": "MercoPress",
-   "t": "The history of roulette and its place in the global gambling industry",
-   "u": "https://en.mercopress.com/2026/11/27/the-history-of-roulette-and-its-place-in-the-global-gambling-industry?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear",
+   "k": "브레이크, 타이어 및 배터리 마모를 규제하는 유럽 법규를 준수하는 신차"
   },
   {
    "s": "Buenos Aires Times",
    "t": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
-   "u": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml"
+   "u": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml",
+   "k": "국제해양법재판소, 아르헨티나의 말비나스 석유 프로젝트 중단 요청 기각"
   },
   {
    "s": "SCMP",
    "t": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
-   "u": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap"
+   "u": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+   "k": "중국 본토 반도체 패키징 업체 신더, 미국 규제와 AI 붐을 바탕으로 대만과의 기술 격차를 좁히다"
   },
   {
    "s": "Economic Times",
    "t": "RBI may hike repo rate by 50 bps in December",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research/articleshow/136268531.cms"
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research/articleshow/136268531.cms",
+   "k": "RBI, 12월에 레포(repo) 금리 50bp 인상 가능성"
   },
   {
    "s": "CNN",
-   "t": "Will AI kill the stop-motion star? This director says it’s up to you",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTA4RlBuYUlPNEJkQUNsREZtb1BjUjdVZ05NWW1VNndodUNkU2Qwb09fZWY5dy16bENjSmNRZmRNS1VISjNCek1DdDBETW9SVTZRU2NycUp0bEhNM0JvOXl4bXJpMm95V1Vqa1gxNlJZcHpERkN3T2dpNjdMQjZsZjV5QUxSb1poM3locE1fSWVjUllV?oc=5"
+   "t": "Aftershocks rattle Los Angeles area after magnitude 5.0 earthquake",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVYycm5VLTlhSjlkSk5Ib1hjUlZhWlZ0S2dHeDk3QjBUdjkxS3V6SUpibW5tWm9ZWHVaU3ZmZ0NnNlJtbndLV2NGYWpUMlJfbUxZZ25kQjFxV1hmTHJfR1kxWmdGZ2pLNExNZUQxcXF3RnhVMXFUbnJOSVNPR2Jidk9TTFpMbE1Qa0MzV3lR?oc=5",
+   "k": "규모 5.0의 지진 발생 후 로스앤젤레스 지역에 여진 발생"
   },
   {
    "s": "BBC",
    "t": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "u": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo"
+   "u": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+   "k": "유럽의 혹독한 겨울, 에너지 가격 '더욱 상승' 가능성 - 국제에너지기구(IEA) 수장 경고"
   },
   {
    "s": "BBC",
    "t": "Why Spain's election is so important",
-   "u": "https://www.bbc.co.uk/news/videos/cke8905v712no"
+   "u": "https://www.bbc.co.uk/news/videos/cke8905v712no",
+   "k": "스페인 총선이 중요한 이유"
   },
   {
    "s": "CNBC",
-   "t": "Netflix's gaming strategy is maturing. Will it pay off?",
-   "u": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
+   "t": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+   "u": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+   "k": "사우디아라비아 주도 연합군, 이란의 지원을 받는 후티 반군이 주요 항구를 공격하겠다고 위협하자 후티 반군 목표물을 공격"
   },
   {
    "s": "Guardian",
-   "t": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
-   "u": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai"
+   "t": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+   "u": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+   "k": "상속: 프랑스에서 가장 부유한 가문이 LVMH의 경영권을 누가 이어받을지를 놓고 다투고 있다고 합니다."
   },
   {
    "s": "MarketWatch",
    "t": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "u": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+   "k": "부모님 댁을 정리하는 일은 법적인 측면에서 악몽과도 같았습니다. 자녀들이 같은 고통을 겪지 않도록 하면서 어떻게 소유물을 줄일 수 있을까요?"
   },
   {
    "s": "TASS",
-   "t": "Conservatives should not repair damage from USAID with taxpayer money — RDIF CEO",
-   "u": "https://tass.com/politics/2226631"
+   "t": "Russian Deputy PM told when next meeting of OPEC+ monitoring committee to be held",
+   "u": "https://tass.com/economy/2226671",
+   "k": "러시아 부총리가 다음 OPEC+ 감시위원회 회의 개최 시기를 밝혔다"
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
-   "u": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss"
+   "t": "France slips into recession: What next for ailing economy as elections loom",
+   "u": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
+   "k": "프랑스, 경기 침체에 빠지다: 선거가 다가오는 가운데 침체된 경제의 향후 전망은?"
   },
   {
    "s": "Arab News",
    "t": "Saudi private investment fund assets rise 20% to $207bn in Q3",
-   "u": "https://www.arabnews.com/finance/saudi-private-investment-fund-assets-rise-20-to-207bn-in-q3-3014499"
+   "u": "https://www.arabnews.com/finance/saudi-private-investment-fund-assets-rise-20-to-207bn-in-q3-3014499",
+   "k": "사우디아라비아 사모펀드 자산, 3분기에 20% 증가하여 2,070억 달러 기록"
   },
   {
    "s": "Straits Times",
    "t": "India markets regulator considering platform for trading pre-IPO shares",
-   "u": "https://www.straitstimes.com/business/india-markets-regulator-considering-platform-for-trading-pre-ipo-shares"
+   "u": "https://www.straitstimes.com/business/india-markets-regulator-considering-platform-for-trading-pre-ipo-shares",
+   "k": "인도 시장 규제 기관, 상장 전 주식 거래 플랫폼 검토 중"
   },
   {
    "s": "Bangkok Post",
    "t": "PM's note may have helped sway Trump over tariff exemptions",
-   "u": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions"
+   "u": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions",
+   "k": "트럼프 대통령의 관세 면제 결정에 총리의 메모가 영향을 미쳤을 가능성"
   },
   {
    "s": "Euronews",
    "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-   "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
+   "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
+   "k": "S&P가 프랑스의 신용 전망을 '부정적'으로 하향 조정하자, 프랑스 경제부 장관이 이를 '경고'라고 표현"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "UN-backed court to rule on Argentina's bid to halt Malvinas oil project",
+   "u": "https://www.batimes.com.ar/news/world/un-backed-court-to-rule-on-argentinas-bid-to-halt-malvinas-oil-project.phtml",
+   "k": "UN이 지지하는 법원이 아르헨티나의 말비나스 석유 프로젝트 중단 요청에 대해 판결할 예정"
+  },
+  {
+   "s": "SCMP",
+   "t": "Finance executives are driving Hong Kong’s luxury homes market. Can it last?",
+   "u": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last",
+   "k": "금융 임원들이 홍콩의 고급 주택 시장을 주도하고 있습니다. 과연 이 추세가 지속될 수 있을까요?"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Airbus maps India's $80 billion green fuel flight",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indias-sustainable-fuel-push-takes-off-as-airbus-flags-80-billion-investment-potential/articleshow/136268027.cms",
+   "k": "에어버스가 그린라이트를 켠 인도 800억 달러 규모의 친환경 연료 항공 시장"
   }
  ]
 }
