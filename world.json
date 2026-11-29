@@ -1,12 +1,11 @@
 {
- "updated": "2026-11-29T19:40+09:00",
+ "updated": "2026-11-29T20:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "From automation to autonomy: Putting trust at the heart of industrial AI",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5",
-   "k": "자동화에서 자율성으로: 산업용 AI의 핵심에 신뢰를 두기"
+   "t": "Will AI kill the stop-motion star? This director says it’s up to you",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTA4RlBuYUlPNEJkQUNsREZtb1BjUjdVZ05NWW1VNndodUNkU2Qwb09fZWY5dy16bENjSmNRZmRNS1VISjNCek1DdDBETW9SVTZRU2NycUp0bEhNM0JvOXl4bXJpMm95V1Vqa1gxNlJZcHpERkN3T2dpNjdMQjZsZjV5QUxSb1poM3locE1fSWVjUllV?oc=5"
   },
   {
    "s": "BBC",
@@ -31,8 +30,8 @@
   },
   {
    "s": "Guardian",
-   "t": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
-   "u": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata"
+   "t": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+   "u": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze"
   },
   {
    "s": "MarketWatch",
@@ -47,13 +46,13 @@
   },
   {
    "s": "TASS",
-   "t": "Europe spent 10 bln cubic meters of gas over heating season’s month",
-   "u": "https://tass.com/economy/2226561"
+   "t": "Dollar rate in Iran first time hit 3 mln rials — website",
+   "u": "https://tass.com/economy/2226611"
   },
   {
    "s": "Al Jazeera",
-   "t": "Pakistan’s donkey trade to China puts rural livelihoods at risk",
-   "u": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss"
+   "t": "Israeli West Bank settler industries are strangling the Palestinian economy",
+   "u": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -97,13 +96,9 @@
   },
   {
    "s": "CNN",
-   "t": "Auburn beats No. 6 Alabama and potentially knocks the Crimson Tide out of the CFP",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5YUtrUFhMYXpCWXR0LWUzSDQtQkdnUVJQU1pmX1lfaHF3M0x2bWVIQzA2Z1NReThhOXJPNDBBSUtUMW1MTndPZ2RfTDVPTHBMLTNobGlfQXp0Z2RyU3Z6RVpSSGhQQjh0Zzd5QXAwblJFN3ly?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "‘Results from the EPA are encouraging’ after Iowa detonation, professor says",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZQTkZ6cDZmWmpTOWxyZkpRT3BJMFlQSm5LTEZDVnlkMUdDUlBHcFM5cC1HWWJENVlMakNEUjE2MmZFNm84Vzk2R3NfUGVCV2FhQnVYbThScmpBMnlHN01MbnI0TWg1NDBIdWpEanlPZDVmdW1RenV5SkRhYVNOcTB4c202cVk1WTMyamlnbmlrYUFXSEtEamZVMTl5d0k?oc=5"
+   "t": "From automation to autonomy: Putting trust at the heart of industrial AI",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5",
+   "k": "자동화에서 자율성으로: 산업용 AI의 핵심에 신뢰를 두기"
   },
   {
    "s": "BBC",
@@ -127,8 +122,8 @@
   },
   {
    "s": "Guardian",
-   "t": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
-   "u": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks"
+   "t": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+   "u": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
   },
   {
    "s": "MarketWatch",
@@ -137,24 +132,29 @@
    "k": "저는 결혼한 지 58년이 되었습니다. '그의' 돈이나 '그녀의' 돈이 아니라 '우리의' 돈입니다. 왜 그렇게 많은 부부가 재산을 따로 관리할까요?"
   },
   {
-   "s": "Moscow Times",
-   "t": "Russia Bans Buckwheat Exports Until Mid-2027",
-   "u": "https://www.themoscowtimes.com/2026/11/27/russia-bans-buckwheat-exports-until-mid-2027-a812390"
-  },
-  {
    "s": "TASS",
-   "t": "Motorists interested in 5G on toll roads — Avtodor company",
-   "u": "https://tass.com/economy/2226559"
+   "t": "Putin found AI Journey really interesting — Kremlin",
+   "u": "https://tass.com/politics/2226609"
   },
   {
    "s": "Al Jazeera",
-   "t": "Swiss vote on easing arms export rules amid debate over neutrality",
-   "u": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss"
+   "t": "Pakistan’s donkey trade to China puts rural livelihoods at risk",
+   "u": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Saudi Arabia’s AI business registrations surge 31% as digital economy expands",
    "u": "https://www.arabnews.com/eye-on-ai/saudi-arabias-ai-business-registrations-surge-31-as-digital-economy-expands-3013842"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Losing $50,000 at 25 was financial ‘tuition’ for this business development director",
+   "u": "https://www.straitstimes.com/business/invest/losing-50000-at-25-was-tuition-for-this-business-development-director"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "PM's note may have helped sway Trump over tariff exemptions",
+   "u": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions"
   }
  ]
 }
