@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:40+09:00",
+ "updated": "2026-11-30T20:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -14,8 +14,8 @@
   },
   {
    "s": "BBC",
-   "t": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
-   "u": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+   "t": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o"
   },
   {
    "s": "BBC",
@@ -29,8 +29,8 @@
   },
   {
    "s": "Guardian",
-   "t": "Vistry shares plunge as housebuilder seeks £500m cash injection",
-   "u": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss"
+   "t": "Stock markets head for worst month since March after tech stock wobble – business live",
+   "u": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates"
   },
   {
    "s": "MarketWatch",
@@ -48,19 +48,24 @@
    "u": "https://tass.com/economy/2226937"
   },
   {
+   "s": "Al Jazeera",
+   "t": "Will AI make us stupid? Some studies already point to declining cognition",
+   "u": "https://www.aljazeera.com/economy/2026/11/30/will-ai-make-us-stupid-some-studies-already-point-to-declining-cognition?traffic_source=rss"
+  },
+  {
    "s": "Arab News",
-   "t": "Saudi construction sector grows 4.9% in Q2, contributes 7.48% to GDP, ministry says",
-   "u": "https://www.arabnews.com/business/saudi-construction-sector-grows-49-in-q2-contributes-748-to-gdp-ministry-says-3014584"
+   "t": "Saudi Arabia to sign localization and export agreements worth £136bn: Energy minister",
+   "u": "https://www.arabnews.com/business/saudi-arabia-to-sign-localization-and-export-agreements-worth-136bn-energy-minister-3014588"
   },
   {
    "s": "CNA",
-   "t": "Japan, UAE agree to triple joint oil stockpiling capacity in Japan",
-   "u": "https://www.channelnewsasia.com/business/japan-uae-agree-triple-joint-oil-stockpiling-capacity-in-japan-6592541"
+   "t": "Spain's Sanchez quits as Socialist Party leader after election loss",
+   "u": "https://www.channelnewsasia.com/world/spain-pedro-sanchez-quits-socialist-party-leader-election-loss-6592581"
   },
   {
    "s": "Straits Times",
-   "t": "US claims of Singapore’s excess capacity are ‘misguided and wrong’: PM Wong",
-   "u": "https://www.straitstimes.com/business/us-claims-of-singapores-excess-capacity-are-misguided-and-wrong-pm-wong"
+   "t": "Investment-linked insurance policies to include clearer risks and fee disclosures from June 2027",
+   "u": "https://www.straitstimes.com/business/clearer-risks-and-fee-disclosures-for-investment-linked-insurance-policies-from-june-2027-mas"
   },
   {
    "s": "Bangkok Post",
@@ -84,8 +89,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Employee earns Rs 61L from PMS & wins tax case",
-   "u": "https://economictimes.indiatimes.com/wealth/legal/will/rs-60-79-lakh-pms-gains-why-gujarat-hc-says-salaried-investor-should-pay-capital-gains-tax-not-business-tax/articleshow/136288778.cms"
+   "t": "Man, who predicted 2008 crisis, warns of a bigger crash",
+   "u": "https://economictimes.indiatimes.com/news/international/business/peter-schiff-the-man-who-predicted-2008-subprime-crisis-warns-of-a-bigger-us-housing-crash-but-jeff-bezos-has-a-solution/articleshow/136291521.cms"
   },
   {
    "s": "CNN",
@@ -94,8 +99,8 @@
   },
   {
    "s": "BBC",
-   "t": "Are you paying too much tax? Here's how to check",
-   "u": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko"
+   "t": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "u": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
   },
   {
    "s": "BBC",
@@ -104,13 +109,13 @@
   },
   {
    "s": "CNBC",
-   "t": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-   "u": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+   "t": "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "u": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
   },
   {
    "s": "Guardian",
-   "t": "Stock markets head for worst month since March after tech stock wobble – business live",
-   "u": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates"
+   "t": "Vistry shares plunge as housebuilder seeks £500m cash injection",
+   "u": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss"
   },
   {
    "s": "MarketWatch",
@@ -118,24 +123,19 @@
    "u": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories"
   },
   {
-   "s": "TASS",
-   "t": "Bank of Russia purchases yuan worth almost $183 mln with settlements on November 27",
-   "u": "https://tass.com/economy/2226857"
-  },
-  {
    "s": "Arab News",
-   "t": "GCC corporate profits hit record $78.3bn in Q3 on energy gains",
-   "u": "https://www.arabnews.com/business/gcc-corporate-profits-hit-record-783bn-in-q3-on-energy-gains-3014564"
+   "t": "Saudi construction sector grows 4.9% in Q2, contributes 7.48% to GDP, ministry says",
+   "u": "https://www.arabnews.com/business/saudi-construction-sector-grows-49-in-q2-contributes-748-to-gdp-ministry-says-3014584"
   },
   {
    "s": "CNA",
-   "t": "Singapore to vigorously contest US tariff hike, PM Wong rejects Washington's claims as 'misguided and wrong'",
-   "u": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371"
+   "t": "Exclusive-Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+   "u": "https://www.channelnewsasia.com/business/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-6592661"
   },
   {
    "s": "Straits Times",
-   "t": "Amazon challenges Microsoft with document, spreadsheet apps",
-   "u": "https://www.straitstimes.com/business/amazon-challenges-microsoft-with-document-spreadsheet-apps"
+   "t": "US claims of Singapore’s excess capacity are ‘misguided and wrong’: PM Wong",
+   "u": "https://www.straitstimes.com/business/us-claims-of-singapores-excess-capacity-are-misguided-and-wrong-pm-wong"
   },
   {
    "s": "Bangkok Post",
