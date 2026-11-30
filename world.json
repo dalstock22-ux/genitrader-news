@@ -1,11 +1,17 @@
 {
- "updated": "2026-11-30T22:40+09:00",
+ "updated": "2026-11-30T23:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "‘I have no choice but to stop’: How the internet got hooked on this thrifting app",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMGl3aFpuaU1lSFJWdFhpeGhnREhTcFg4NXV0MmlETGh5VEt3dE1PZGlqZGEtdVljam5LeGF4ejc3VFp1Z0tVQ2Z4Nno3b01NZTVsWWNaQkV2Tmlac2I4UXFvTThqRW1TQVdvc3N3?oc=5"
+   "t": "Nicolas Sarkozy’s conviction for criminal conspiracy over alleged Libya funding scheme upheld by Paris court",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXp1U3BWVmhWRDA2V19EMHV6eUZzd0IxR21EdURBX1NZM2RvVk9XNk5MRjZUaWRnanF4akFyMEplN1hlaVNPTHlHUHFjLXg5OG5ZXzlXUzRweXBydzN3UFNtVDFyTk1WRmh5aWpwQWtHOElnd01hT3ZPM0xaUjJYR0RnZ2NvdmFFSE9Vcmkxc3FrbkhibDcwdA?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "From automation to autonomy: Putting trust at the heart of industrial AI",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5",
+   "k": "자동화에서 자율성으로: 산업용 AI의 핵심에 신뢰를 두기"
   },
   {
    "s": "BBC",
@@ -19,8 +25,13 @@
   },
   {
    "s": "CNBC",
-   "t": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "u": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+   "t": "We're making a second buy in our other chip stock",
+   "u": "https://www.cnbc.com/investingclub/2026/11/30/were-making-a-second-buy-in-our-other-chip-stock.html"
+  },
+  {
+   "s": "CNBC",
+   "t": "Bill Ackman sees a ‘bull run’ to end 2026",
+   "u": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
   },
   {
    "s": "Guardian",
@@ -29,8 +40,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
-   "u": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories"
+   "t": "This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda",
+   "u": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -39,8 +50,8 @@
   },
   {
    "s": "TASS",
-   "t": "Oil supplies from Russia to India reach 1.75 mln barrels per day in November",
-   "u": "https://tass.com/economy/2227003"
+   "t": "Bitcoin loses $366 bln in market cap in November",
+   "u": "https://tass.com/economy/2227077"
   },
   {
    "s": "Al Jazeera",
@@ -49,13 +60,13 @@
   },
   {
    "s": "Arab News",
-   "t": "Tehran plans daily power cuts as Iran faces energy shortages",
-   "u": "https://www.arabnews.com/middle-east/tehran-plans-daily-power-cuts-as-iran-faces-energy-shortages-3014620"
+   "t": "Saudi industrial fund expands supplier financing to boost localization",
+   "u": "https://www.arabnews.com/business/saudi-industrial-fund-expands-supplier-financing-to-boost-localization-3014629"
   },
   {
    "s": "CNA",
-   "t": "Cyber Monday online spend set to hit over $15 billion, Adobe Analytics forecasts",
-   "u": "https://www.channelnewsasia.com/business/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-6593066"
+   "t": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+   "u": "https://www.channelnewsasia.com/business/anthropic-ceo-amodei-outlines-plan-put-speed-limit-ai-improving-itself-6593136"
   },
   {
    "s": "Straits Times",
@@ -89,8 +100,8 @@
   },
   {
    "s": "CNN",
-   "t": "The AI trade isn’t quite back, even though Jensen Huang is",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuOEVrMFRwU2FYTnl0WEhJNVVYdzhKUEVENTZ1alp3bXlZVkZJU2pBN2dZMm16TEtVcWpCUWtfSHR5V0FIV3dPbUc0czhzcExJcVhKa1RvRnhlT3pzWDN6UUxScXRmS2FscXc?oc=5"
+   "t": "‘I have no choice but to stop’: How the internet got hooked on this thrifting app",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMGl3aFpuaU1lSFJWdFhpeGhnREhTcFg4NXV0MmlETGh5VEt3dE1PZGlqZGEtdVljam5LeGF4ejc3VFp1Z0tVQ2Z4Nno3b01NZTVsWWNaQkV2Tmlac2I4UXFvTThqRW1TQVdvc3N3?oc=5"
   },
   {
    "s": "BBC",
@@ -103,34 +114,29 @@
    "u": "https://www.bbc.co.uk/news/videos/cke8905v712no"
   },
   {
-   "s": "CNBC",
-   "t": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-   "u": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
-  },
-  {
    "s": "Guardian",
    "t": "Vistry shares plunge as housebuilder seeks £500m cash injection",
    "u": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss"
   },
   {
    "s": "MarketWatch",
-   "t": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
-   "u": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories"
+   "t": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+   "u": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories"
   },
   {
    "s": "TASS",
-   "t": "Russian government extends ban on export of precious metal scrap until end of May 2027",
-   "u": "https://tass.com/politics/2226985"
+   "t": "Ukrainian forces’ attacks disrupt power supply to Zaporozhye Region",
+   "u": "https://tass.com/politics/2227067"
   },
   {
    "s": "Arab News",
-   "t": "Mini op-ed: AI is changing the film industry but not in the way you think",
-   "u": "https://www.arabnews.com/lifestyle/mini-op-ed-ai-is-changing-the-film-industry-but-not-in-the-way-you-think-3014611"
+   "t": "IDF expands supply chain finance program to include purchase orders",
+   "u": "https://www.arabnews.com/business/idf-expands-supply-chain-finance-program-to-include-purchase-orders-3014631"
   },
   {
    "s": "CNA",
-   "t": "Spain's Sanchez quits as Socialist Party leader after election loss",
-   "u": "https://www.channelnewsasia.com/world/spain-pedro-sanchez-quits-socialist-party-leader-election-loss-6592581"
+   "t": "GTA VI, new gadgets to push Cyber Monday sales over $15 billion, data shows",
+   "u": "https://www.channelnewsasia.com/business/gta-vi-new-gadgets-push-cyber-monday-sales-over-15-billion-data-shows-6593066"
   },
   {
    "s": "Straits Times",
@@ -146,11 +152,6 @@
    "s": "Euronews",
    "t": "Health and school staff 24-hour national strike sees 80% and 70% turnout",
    "u": "https://www.euronews.com/2026/11/30/health-and-school-staff-24-hour-national-strike-sees-80-and-70-turnout"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Argentina loses bid to halt UK oil activity off Malvinas",
-   "u": "https://www.batimes.com.ar/news/world/argentina-loses-bid-to-halt-uk-oil-activity-off-malvinas.phtml"
   }
  ]
 }
