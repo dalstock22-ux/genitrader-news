@@ -1,156 +1,186 @@
 {
- "updated": "2026-11-30T16:40+09:00",
+ "updated": "2026-11-30T17:15+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami advisory",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFBIdFYyNnI1ZGZRZmR2SlMwSWFEQ095RHZiUEgxN0dmODA2a1VvZVZrSlpfR0h3TTZHWFk2c04tWkc4NXlJaG83SWtiUXFGR2NDMExLTG8tUG5yNVdGLTlyQ01mZHRWbWFQM1RESzI2S3l4YzdXaFFUeDBGVUxmWEpZeGhvSjBMRXc?oc=5"
+   "t": "Conservatives win Spain’s election but need far right to govern, ending eight years of PM Sánchez",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ESkJ6RUI2T1dPalJ6VW5hZ2RzeUpSOVIwd05LWEJkaVBHMEg2dUdwd1B3SUJ6d2NxYXNMT0lqSTRKTHZwWWdtd21IU2loeGpteUlQaWlZV1lIMGJYTG1yeERn?oc=5",
+   "k": "보수당이 스페인 총선에서 승리했지만, 집권을 위해서는 극우 정당의 지지가 필요해 8년간의 산체스 총리 집권이 막을 내리게 되었습니다."
   },
   {
    "s": "CNN",
    "t": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXN5d1YydXFMTXpWR3J6TDVJUmdBbVZ6ZE1KZ0pTY0FGX2huUUxwdVl6d0QzZ2VGUWx3b1BWZTJqZ2pjLTh3ZXQtUy0zdWd5ZkE0REJWbnBra3ZMV0t3UE5qNEZTVUQ3RXhFcU5Xa0prZWlPX1VYWXZRZXFvZ2ZoY3M3azY?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXN5d1YydXFMTXpWR3J6TDVJUmdBbVZ6ZE1KZ0pTY0FGX2huUUxwdVl6d0QzZ2VGUWx3b1BWZTJqZ2pjLTh3ZXQtUy0zdWd5ZkE0REJWbnBra3ZMV0t3UE5qNEZTVUQ3RXhFcU5Xa0prZWlPX1VYWXZRZXFvZ2ZoY3M3azY?oc=5",
+   "k": "단독: 이란 최고 안보 책임자, 미국이 분쟁을 재개할 경우 '경제 위기'를 초래하겠다고 경고"
   },
   {
    "s": "BBC",
    "t": "Chancellor to advise households to fix energy prices ahead of January increase",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o"
+   "u": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
+   "k": "재무장관, 1월 에너지 가격 인상에 앞서 가구에 고정 가격 계약 체결 권고"
   },
   {
    "s": "BBC",
    "t": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "u": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+   "u": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+   "k": "후티 반군은 사우디아라비아의 가스 시설과 제다 항구를 공격했다고 밝혔다."
   },
   {
    "s": "CNBC",
    "t": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-   "u": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
+   "u": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+   "k": "트럼프 가문의 지원을 받은 월드 리버티(World Liberty)는 1억 500만 달러 규모의 암호화폐 풀을 보유하고 있었지만, 이제 대출자들에게 거의 아무것도 남지 않았습니다."
   },
   {
    "s": "Guardian",
-   "t": "Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her",
-   "u": "https://www.theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh"
+   "t": "Who will reap the riches of the AI Gilded Age?",
+   "u": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+   "k": "AI 황금시대의 부를 누가 거둬들일까요?"
   },
   {
    "s": "MarketWatch",
    "t": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
-   "u": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+   "k": "대부분의 미국인은 내년에 자신의 재정 상황이 나아질 것이라고 믿습니다. 그렇게 만드는 방법을 알려드립니다."
   },
   {
    "s": "TASS",
-   "t": "Europe withdraws 20% of gas volumes injected into UGS facilities in summer",
-   "u": "https://tass.com/economy/2226827"
+   "t": "EU facing triple crisis, situation has never been this bad — newspaper",
+   "u": "https://tass.com/world/2226839",
+   "k": "EU, 3중 위기에 직면... 상황이 그 어느 때보다 심각 — 신문 보도"
   },
   {
    "s": "Arab News",
    "t": "Salasa Bonded Zone enables global retailers to access Saudi market without local entity",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/salasa-bonded-zone-enables-global-retailers-to-access-saudi-market-without-local-entity-3014558"
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/salasa-bonded-zone-enables-global-retailers-to-access-saudi-market-without-local-entity-3014558",
+   "k": "Salasa 보세 구역을 통해 글로벌 소매업체는 현지 법인 없이 사우디아라비아 시장에 진출할 수 있습니다."
   },
   {
    "s": "CNA",
    "t": "Malaysia's stock exchange targeting around $700 billion in total equity market cap by 2030",
-   "u": "https://www.channelnewsasia.com/business/malaysias-stock-exchange-targeting-around-700-billion-in-total-equity-market-cap-2030-6592241"
+   "u": "https://www.channelnewsasia.com/business/malaysias-stock-exchange-targeting-around-700-billion-in-total-equity-market-cap-2030-6592241",
+   "k": "말레이시아 증권거래소, 2030년까지 총 주식 시장 시가총액 약 7,000억 달러 목표"
   },
   {
    "s": "Straits Times",
-   "t": "Smart tools, safe guardrails and the human touch: uSMART’s CEO on his blueprint for success",
-   "u": "https://www.straitstimes.com/business/smart-tools-safe-guardrails-and-the-human-touch-usmarts-ceo-on-his-blueprint-for-success"
+   "t": "A*STAR inks R&D pact with US semiconductor equipment maker Lam Research",
+   "u": "https://www.straitstimes.com/business/astar-inks-rd-pact-with-us-semiconductor-equipment-maker-lam-research",
+   "k": "A*STAR, 미국 반도체 장비 제조업체 램리서치와 R&D 협약 체결"
   },
   {
    "s": "Bangkok Post",
    "t": "Thai stock exchange tightens short-selling rule to curb volatility",
-   "u": "https://www.bangkokpost.com/business/general/3363691/thai-stock-exchange-tightens-shortselling-rule-to-curb-volatility"
+   "u": "https://www.bangkokpost.com/business/general/3363691/thai-stock-exchange-tightens-shortselling-rule-to-curb-volatility",
+   "k": "태국 증권거래소, 변동성 억제를 위해 공매도 규제 강화"
   },
   {
    "s": "Euronews",
    "t": "New cars to comply with European law regulating brakes, tyres and battery wear",
-   "u": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear"
+   "u": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear",
+   "k": "브레이크, 타이어 및 배터리 마모를 규제하는 유럽 법규를 준수하는 신차"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Recession is part of the plan",
-   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/recession-is-part-of-the-plan.phtml"
+   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/recession-is-part-of-the-plan.phtml",
+   "k": "경기 침체는 계획의 일부입니다."
   },
   {
    "s": "SCMP",
    "t": "As Hong Kong’s Central rents rise, firms eye Kowloon business districts for space",
-   "u": "https://www.scmp.com/business/article/3376226/hong-kongs-central-rents-rise-firms-eye-kowloon-business-districts-space"
+   "u": "https://www.scmp.com/business/article/3376226/hong-kongs-central-rents-rise-firms-eye-kowloon-business-districts-space",
+   "k": "홍콩 센트럴 지역의 임대료가 오르면서 기업들이 구룡의 비즈니스 지구에 관심을 보이고 있습니다."
   },
   {
    "s": "Economic Times",
    "t": "Skoda Volkswagen's tax battle gets a new date",
-   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/skoda-volkswagens-rs-12000-crore-customs-duty-battle-hits-another-delay-as-bombay-hc-defers-verdict-to-dec-14/articleshow/136284788.cms"
+   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/skoda-volkswagens-rs-12000-crore-customs-duty-battle-hits-another-delay-as-bombay-hc-defers-verdict-to-dec-14/articleshow/136284788.cms",
+   "k": "스코다 폭스바겐의 세금 소송, 새로운 변론 기일 확정"
   },
   {
    "s": "CNN",
-   "t": "Conservatives win Spain’s election but need far right to govern, ending eight years of PM Sánchez",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ESkJ6RUI2T1dPalJ6VW5hZ2RzeUpSOVIwd05LWEJkaVBHMEg2dUdwd1B3SUJ6d2NxYXNMT0lqSTRKTHZwWWdtd21IU2loeGpteUlQaWlZV1lIMGJYTG1yeERn?oc=5"
+   "t": "Changed government in Israel ‘could happen any day now,’ former State Dept. official says",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzFfMnRQR2RWdGQxcDRxSFRUVFhGQ0d0UExyLUVaZEN3elN1aC1scUtXakk1am9OUHF0UU8yOWtiZGprclNkZzdmZ1lTd0I4WGlkUFNFQzlkZWVRajduZFpKbUt3MmxKVG5zOFVOWFkwODFXTjFnMXh1aHBuWWlieFRObEtRdDFkZUZ6bFN4X0tKdnJZYmF4dFpiSkZqVGs5TkpGdTNoRnBRU0JmdUdKeA?oc=5",
+   "k": "전직 국무부 관계자, \"이스라엘 정부 교체는 이제 언제든 일어날 수 있다\"고 밝혀"
   },
   {
    "s": "CNN",
    "t": "Why AI king Jensen Huang’s trip to Congress is so important",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wRGZOSHVwZk1TV3cxVFJsR3hyc1I2Wlh1djBESWlsSVVkZUZTTDB6NjAxSHlVN3RGSV9rR3JLLUh4Qk9tbW9XZmxlc2xKVmV2RFp1bGFPWmxSU085TEhqT0FQMElSLUtuR3NUa1pVYjR0dUZlQW5xdWRoZEtocEk?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2QxdXVXN2RqbzVyNjE5R0V5MVl0NTRPSWdQV0dMRElwaG51S2tpYWRCTGlfdlY0enpzMFhMWGU0R2UtUEVNYUFmT2hKTmdFUWFjVUxKRGd3blQ3V1NBX0ZQYXpjSGlXT2oxYmFSdlp5QlF2MmhMandtQzc0ZDlWVk5DS2w?oc=5",
+   "k": "AI의 제왕 젠슨 황의 의회 방문이 중요한 이유"
   },
   {
    "s": "BBC",
-   "t": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "u": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+   "t": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+   "u": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o",
+   "k": "'정말 화가 났습니다' - 중소기업을 상대로 한 환불 청구에 사용된 파손된 물품의 AI 사진"
   },
   {
    "s": "BBC",
    "t": "Switzerland votes to ease strict arms export rules",
-   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
+   "u": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+   "k": "스위스, 엄격한 무기 수출 규제 완화에 찬성 투표"
   },
   {
    "s": "CNBC",
    "t": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-   "u": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html"
-  },
-  {
-   "s": "Guardian",
-   "t": "UK house prices forecast to hit 25-year low relative to incomes",
-   "u": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes"
+   "u": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+   "k": "Nvidia의 지원을 받는 Sakana AI CEO, 파운데이션 모델은 역사상 가장 빠르게 가치가 하락하는 자산 중 하나라고 말해"
   },
   {
    "s": "MarketWatch",
    "t": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "u": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+   "k": "부모님 댁을 정리하는 일은 법적인 측면에서 악몽과도 같았습니다. 자녀들이 같은 고통을 겪지 않도록 하면서 어떻게 소유물을 줄일 수 있을까요?"
   },
   {
    "s": "TASS",
-   "t": "Russian forces strike electrical substations supplying Ukrainian defense industry sites",
-   "u": "https://tass.com/politics/2226825"
+   "t": "Iran to strike regional AI data centers if US resumes war — Security Council secretary",
+   "u": "https://tass.com/world/2226837",
+   "k": "이란, 미국이 전쟁을 재개할 경우 지역 AI 데이터 센터 공격할 것 — 안보리 사무총장"
   },
   {
    "s": "Arab News",
    "t": "Oil heads for first monthly loss in five on Middle East exports",
-   "u": "https://www.arabnews.com/energy/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-3014557"
+   "u": "https://www.arabnews.com/energy/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-3014557",
+   "k": "중동 수출로 인해 5개월 만에 첫 월간 손실을 기록한 유가"
   },
   {
    "s": "CNA",
    "t": "Giant AI stock listings undercut key source of support for US stocks",
-   "u": "https://www.channelnewsasia.com/business/giant-ai-stock-listings-undercut-key-source-support-us-stocks-6592156"
+   "u": "https://www.channelnewsasia.com/business/giant-ai-stock-listings-undercut-key-source-support-us-stocks-6592156",
+   "k": "거대 AI 기업의 주식 상장이 미국 주식 시장의 주요 지지 기반을 약화시키고 있습니다."
   },
   {
    "s": "Straits Times",
-   "t": "Boards need to come clean on directors’ sustainability vision: Study",
-   "u": "https://www.straitstimes.com/business/boards-need-to-come-clean-on-directors-sustainability-vision-study"
+   "t": "Smart tools, safe guardrails and the human touch: uSMART’s CEO on his blueprint for success",
+   "u": "https://www.straitstimes.com/business/smart-tools-safe-guardrails-and-the-human-touch-usmarts-ceo-on-his-blueprint-for-success",
+   "k": "스마트한 도구, 안전한 가드레일, 그리고 인간적인 배려: uSMART의 CEO가 전하는 성공을 위한 청사진"
   },
   {
    "s": "Bangkok Post",
    "t": "Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi",
-   "u": "https://www.bangkokpost.com/business/general/3363620/vietnamchina-jv-launches-automobile-factory-starts-building-chip-robotics-plants-near-hanoi"
+   "u": "https://www.bangkokpost.com/business/general/3363620/vietnamchina-jv-launches-automobile-factory-starts-building-chip-robotics-plants-near-hanoi",
+   "k": "베트남-중국 합작사, 자동차 공장 가동 및 하노이 인근 반도체, 로봇 공장 건설 시작"
   },
   {
    "s": "Euronews",
    "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-   "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
+   "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
+   "k": "S&P가 프랑스의 신용 전망을 '부정적'으로 하향 조정하자, 프랑스 경제부 장관이 이를 '경고'라고 표현"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Argentina loses bid to halt UK oil activity off Malvinas",
-   "u": "https://www.batimes.com.ar/news/world/argentina-loses-bid-to-halt-uk-oil-activity-off-malvinas.phtml"
+   "u": "https://www.batimes.com.ar/news/world/argentina-loses-bid-to-halt-uk-oil-activity-off-malvinas.phtml",
+   "k": "아르헨티나, 말비나스 해역 석유 개발 중단 요구 실패"
+  },
+  {
+   "s": "SCMP",
+   "t": "China seeks to boost stable bank funding, vows to guard against financial ‘blow-ups’",
+   "u": "https://www.scmp.com/economy/china-economy/article/3376253/chinas-pboc-bolsters-long-term-bank-funding-vows-guard-against-financial-blow-ups",
+   "k": "중국, 안정적인 은행 자금 조달 확대 모색, 금융 '폭발' 방지 약속"
   }
  ]
 }
