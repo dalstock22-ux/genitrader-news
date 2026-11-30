@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T21:40+09:00",
+ "updated": "2026-11-30T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "The AI trade isn’t quite back, even though Jensen Huang is",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuOEVrMFRwU2FYTnl0WEhJNVVYdzhKUEVENTZ1alp3bXlZVkZJU2pBN2dZMm16TEtVcWpCUWtfSHR5V0FIV3dPbUc0czhzcExJcVhKa1RvRnhlT3pzWDN6UUxScXRmS2FscXc?oc=5"
+   "t": "‘I have no choice but to stop’: How the internet got hooked on this thrifting app",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMGl3aFpuaU1lSFJWdFhpeGhnREhTcFg4NXV0MmlETGh5VEt3dE1PZGlqZGEtdVljam5LeGF4ejc3VFp1Z0tVQ2Z4Nno3b01NZTVsWWNaQkV2Tmlac2I4UXFvTThqRW1TQVdvc3N3?oc=5"
   },
   {
    "s": "BBC",
@@ -14,13 +14,13 @@
   },
   {
    "s": "BBC",
-   "t": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "u": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+   "t": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+   "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
   },
   {
    "s": "CNBC",
-   "t": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-   "u": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+   "t": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "u": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
   },
   {
    "s": "Guardian",
@@ -39,8 +39,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russian government extends ban on export of precious metal scrap until end of May 2027",
-   "u": "https://tass.com/politics/2226985"
+   "t": "Oil supplies from Russia to India reach 1.75 mln barrels per day in November",
+   "u": "https://tass.com/economy/2227003"
   },
   {
    "s": "Al Jazeera",
@@ -49,18 +49,18 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia to sign localization and export agreements worth £136bn: Energy minister",
-   "u": "https://www.arabnews.com/business/saudi-arabia-to-sign-localization-and-export-agreements-worth-136bn-energy-minister-3014588"
+   "t": "Tehran plans daily power cuts as Iran faces energy shortages",
+   "u": "https://www.arabnews.com/middle-east/tehran-plans-daily-power-cuts-as-iran-faces-energy-shortages-3014620"
   },
   {
    "s": "CNA",
-   "t": "Spain's Sanchez quits as Socialist Party leader after election loss",
-   "u": "https://www.channelnewsasia.com/world/spain-pedro-sanchez-quits-socialist-party-leader-election-loss-6592581"
+   "t": "Cyber Monday online spend set to hit over $15 billion, Adobe Analytics forecasts",
+   "u": "https://www.channelnewsasia.com/business/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-6593066"
   },
   {
    "s": "Straits Times",
-   "t": "Investment-linked insurance policies to include clearer risks and fee disclosures from June 2027",
-   "u": "https://www.straitstimes.com/business/clearer-risks-and-fee-disclosures-for-investment-linked-insurance-policies-from-june-2027-mas"
+   "t": "India’s GDP growth beats forecasts as consumers keep spending",
+   "u": "https://www.straitstimes.com/business/economy/indias-gdp-growth-beats-forecasts-as-consumers-keep-spending"
   },
   {
    "s": "Bangkok Post",
@@ -69,8 +69,8 @@
   },
   {
    "s": "Euronews",
-   "t": "New cars to comply with European law regulating brakes, tyres and battery wear",
-   "u": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear"
+   "t": "Uzbekistan offers stakes in state-participated companies to attract investors",
+   "u": "https://www.euronews.com/2026/11/30/uzbekistan-offers-stakes-in-state-participated-companies-to-attract-investors"
   },
   {
    "s": "Buenos Aires Times",
@@ -79,23 +79,18 @@
   },
   {
    "s": "SCMP",
-   "t": "Why monetisation remains the missing piece in AI growth story",
-   "u": "https://www.scmp.com/business/markets/article/3376310/why-monetisation-remains-missing-piece-ai-growth-story"
+   "t": "HKEX adds 7-day repo rate to Swap Connect to hedge against yuan risks",
+   "u": "https://www.scmp.com/business/banking-finance/article/3376326/hkex-adds-7-day-repo-rate-swap-connect-hedge-against-yuan-risks"
   },
   {
    "s": "Economic Times",
-   "t": "PM Modi hails India's 7.9% Q2 GDP growth",
-   "u": "https://economictimes.indiatimes.com/news/india/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27/articleshow/136293866.cms"
+   "t": "Can DA rate in January 2027 reach 68%? See estimates",
+   "u": "https://economictimes.indiatimes.com/wealth/save/da-hike-for-central-government-employees-can-dearness-allowance-for-january-2027-rise-to-as-labour-bureau-releases-inflation-numbers/articleshow/136294000.cms"
   },
   {
    "s": "CNN",
-   "t": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami advisory",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFBIdFYyNnI1ZGZRZmR2SlMwSWFEQ095RHZiUEgxN0dmODA2a1VvZVZrSlpfR0h3TTZHWFk2c04tWkc4NXlJaG83SWtiUXFGR2NDMExLTG8tUG5yNVdGLTlyQ01mZHRWbWFQM1RESzI2S3l4YzdXaFFUeDBGVUxmWEpZeGhvSjBMRXc?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Once known as ‘the Dubai of Africa,’ this 450-year-old megacity is finally opening up to tourists",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE52U21PQkFxY19SODdsNWl4SFZMcHVXWk1tUGdUUTJGVXVTN09XNGx2NGdtaGhaNGsxTmRtOXU5Z0k1WUh4dWtSSTBsMzhxM3g4YkVmN0Y3ekpHdU5UN2tpSE9fbHc3R05BVElxcUJpekdEdw?oc=5"
+   "t": "The AI trade isn’t quite back, even though Jensen Huang is",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuOEVrMFRwU2FYTnl0WEhJNVVYdzhKUEVENTZ1alp3bXlZVkZJU2pBN2dZMm16TEtVcWpCUWtfSHR5V0FIV3dPbUc0czhzcExJcVhKa1RvRnhlT3pzWDN6UUxScXRmS2FscXc?oc=5"
   },
   {
    "s": "BBC",
@@ -109,13 +104,13 @@
   },
   {
    "s": "CNBC",
-   "t": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "u": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+   "t": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "u": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
   },
   {
    "s": "Guardian",
-   "t": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
-   "u": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits"
+   "t": "Vistry shares plunge as housebuilder seeks £500m cash injection",
+   "u": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss"
   },
   {
    "s": "MarketWatch",
@@ -123,19 +118,24 @@
    "u": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories"
   },
   {
+   "s": "TASS",
+   "t": "Russian government extends ban on export of precious metal scrap until end of May 2027",
+   "u": "https://tass.com/politics/2226985"
+  },
+  {
    "s": "Arab News",
-   "t": "Jordan, Japan sign $300m loan to support private sector-led growth",
-   "u": "https://www.arabnews.com/business/jordan-japan-sign-300m-loan-to-support-private-sector-led-growth-3014593"
+   "t": "Mini op-ed: AI is changing the film industry but not in the way you think",
+   "u": "https://www.arabnews.com/lifestyle/mini-op-ed-ai-is-changing-the-film-industry-but-not-in-the-way-you-think-3014611"
   },
   {
    "s": "CNA",
-   "t": "Exclusive-Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-   "u": "https://www.channelnewsasia.com/business/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-6592661"
+   "t": "Spain's Sanchez quits as Socialist Party leader after election loss",
+   "u": "https://www.channelnewsasia.com/world/spain-pedro-sanchez-quits-socialist-party-leader-election-loss-6592581"
   },
   {
    "s": "Straits Times",
-   "t": "US claims of Singapore’s excess capacity are ‘misguided and wrong’: PM Wong",
-   "u": "https://www.straitstimes.com/business/us-claims-of-singapores-excess-capacity-are-misguided-and-wrong-pm-wong"
+   "t": "Investment-linked insurance policies to include clearer risks and fee disclosures from June 2027",
+   "u": "https://www.straitstimes.com/business/clearer-risks-and-fee-disclosures-for-investment-linked-insurance-policies-from-june-2027-mas"
   },
   {
    "s": "Bangkok Post",
@@ -144,8 +144,8 @@
   },
   {
    "s": "Euronews",
-   "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-   "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
+   "t": "Health and school staff 24-hour national strike sees 80% and 70% turnout",
+   "u": "https://www.euronews.com/2026/11/30/health-and-school-staff-24-hour-national-strike-sees-80-and-70-turnout"
   },
   {
    "s": "Buenos Aires Times",
