@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:40+09:00",
+ "updated": "2026-11-30T15:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -8,9 +8,14 @@
    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ESkJ6RUI2T1dPalJ6VW5hZ2RzeUpSOVIwd05LWEJkaVBHMEg2dUdwd1B3SUJ6d2NxYXNMT0lqSTRKTHZwWWdtd21IU2loeGpteUlQaWlZV1lIMGJYTG1yeERn?oc=5"
   },
   {
+   "s": "CNN",
+   "t": "Why AI king Jensen Huang’s trip to Congress is so important",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wRGZOSHVwZk1TV3cxVFJsR3hyc1I2Wlh1djBESWlsSVVkZUZTTDB6NjAxSHlVN3RGSV9rR3JLLUh4Qk9tbW9XZmxlc2xKVmV2RFp1bGFPWmxSU085TEhqT0FQMElSLUtuR3NUa1pVYjR0dUZlQW5xdWRoZEtocEk?oc=5"
+  },
+  {
    "s": "BBC",
-   "t": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-   "u": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo"
+   "t": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "u": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
   },
   {
    "s": "BBC",
@@ -39,23 +44,23 @@
   },
   {
    "s": "Arab News",
-   "t": "War-weary Iranians face cuts in electricity, heating gas and even bread",
-   "u": "https://www.arabnews.com/middle-east/war-weary-iranians-face-cuts-in-electricity-heating-gas-and-even-bread-3014547"
+   "t": "Israel probes alleged attacks on foreign journalists in West Bank",
+   "u": "https://www.arabnews.com/middle-east/israel-probes-alleged-attacks-on-foreign-journalists-in-west-bank-3014548"
   },
   {
    "s": "CNA",
-   "t": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
-   "u": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+   "t": "Giant AI stock listings undercut key source of support for US stocks",
+   "u": "https://www.channelnewsasia.com/business/giant-ai-stock-listings-undercut-key-source-support-us-stocks-6592156"
   },
   {
    "s": "Straits Times",
-   "t": "Oil heads for first monthly loss in five on Middle East exports",
-   "u": "https://www.straitstimes.com/business/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports"
+   "t": "Singapore venture firm founded by former Prosus staff targets US$100 million debut fund",
+   "u": "https://www.straitstimes.com/business/singapore-venture-firm-founded-by-former-prosus-staff-targets-us100-million-debut-fund"
   },
   {
    "s": "Bangkok Post",
-   "t": "Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi",
-   "u": "https://www.bangkokpost.com/business/general/3363620/vietnamchina-jv-launches-automobile-factory-starts-building-chip-robotics-plants-near-hanoi"
+   "t": "Thai stock exchange tightens short-selling rule to curb volatility",
+   "u": "https://www.bangkokpost.com/business/general/3363691/thai-stock-exchange-tightens-shortselling-rule-to-curb-volatility"
   },
   {
    "s": "Euronews",
@@ -69,8 +74,8 @@
   },
   {
    "s": "SCMP",
-   "t": "China’s PBOC bolsters long-term bank funding, vows to guard against financial ‘blow-ups’",
-   "u": "https://www.scmp.com/economy/china-economy/article/3376253/chinas-pboc-bolsters-long-term-bank-funding-vows-guard-against-financial-blow-ups"
+   "t": "As Hong Kong’s Central rents rise, firms eye Kowloon business districts for space",
+   "u": "https://www.scmp.com/business/article/3376226/hong-kongs-central-rents-rise-firms-eye-kowloon-business-districts-space"
   },
   {
    "s": "Economic Times",
@@ -84,8 +89,8 @@
   },
   {
    "s": "BBC",
-   "t": "What's a tax code? And why you should check yours",
-   "u": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko"
+   "t": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "u": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo"
   },
   {
    "s": "BBC",
@@ -114,18 +119,23 @@
   },
   {
    "s": "Arab News",
-   "t": "International Criminal Court meets under cloud of US sanctions",
-   "u": "https://www.arabnews.com/world/international-criminal-court-meets-under-cloud-of-us-sanctions-3014542"
+   "t": "War-weary Iranians face cuts in electricity, heating gas and even bread",
+   "u": "https://www.arabnews.com/middle-east/war-weary-iranians-face-cuts-in-electricity-heating-gas-and-even-bread-3014547"
+  },
+  {
+   "s": "CNA",
+   "t": "Snack shop Biscuit King to close after over 40 years: 'I don’t have the heart to increase the price for customers'",
+   "u": "https://www.channelnewsasia.com/dining/biscuit-king-closure-6591846"
   },
   {
    "s": "Straits Times",
-   "t": "China’s factory activity extends decline as slowdown spreads",
-   "u": "https://www.straitstimes.com/business/chinas-factory-activity-extends-decline-as-slowdown-spreads"
+   "t": "Seatrium to continue hiring fresh grads despite recent layoffs",
+   "u": "https://www.straitstimes.com/business/companies-markets/seatrium-to-continue-hiring-fresh-grads-despite-recent-layoffs"
   },
   {
    "s": "Bangkok Post",
-   "t": "Opec+ puts off contentious production capacity decision",
-   "u": "https://www.bangkokpost.com/business/general/3363599/opec-puts-off-contentious-production-capacity-decision"
+   "t": "Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi",
+   "u": "https://www.bangkokpost.com/business/general/3363620/vietnamchina-jv-launches-automobile-factory-starts-building-chip-robotics-plants-near-hanoi"
   },
   {
    "s": "Euronews",
@@ -139,18 +149,8 @@
   },
   {
    "s": "SCMP",
-   "t": "Beijing’s unprecedented tone on stocks excites investors with hopes of state buyer support",
-   "u": "https://www.scmp.com/business/china-business/article/3376237/beijings-unprecedented-tone-stocks-excites-investors-hopes-state-buyer-support"
-  },
-  {
-   "s": "Economic Times",
-   "t": "SBI sees market impact on likely 50 bps RBI rate hike",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/rbi-policy-meeting-50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research-says/articleshow/136280998.cms"
-  },
-  {
-   "s": "CNN",
-   "t": "Jennings says Trump officials should resign if they’re running in 2028",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UNmZmYlNpNEctT3RJaURzalZ1Z0lYQTRoUFItb2lfbF9WUktpYUl6Y3Y4QURrUDQyaDlkVjRBWDFkX1VrU0tYdjh1QW1GZWU5OU90Tlp6aVViVy1teDY4bmVfVzF0TTJCNkRsSk1xbWtkcDFVRW9ObEc2d1dOdw?oc=5"
+   "t": "China seeks to boost stable bank funding, vows to guard against financial ‘blow-ups’",
+   "u": "https://www.scmp.com/economy/china-economy/article/3376253/chinas-pboc-bolsters-long-term-bank-funding-vows-guard-against-financial-blow-ups"
   }
  ]
 }
