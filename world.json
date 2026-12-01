@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-01T06:27+09:00",
+ "updated": "2026-12-01T10:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Anthropic is pausing the release of advanced AI models to improve safety",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObEhXU0xtYXBLWWdOLVlSbjVLdDFMNGljNDNISVhtNlhNcHhqRXVQa2Rpd1oyUmlpVG5HY1hyOWVleDdoZlMxdnlObFRfMjZvLTFSMERaOU96UVdiNVpycmhuOVlXRnBwbnQxajNvanlTUGZ4VkNaZFBBbUxPY1JYUnR3UQ?oc=5",
-   "k": "Anthropic, 안전성 향상을 위해 고급 AI 모델 출시 일시 중단"
-  },
-  {
-   "s": "CNN",
-   "t": "Nordstrom Rack’s Cyber Monday sale is live. Save up to 75% on fall fashions and more",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXd6SElvQmZzaHd0aU5qVXh2b2RGeEUxNzdtb0VNNVhUSS1zNmRTODRSXy1NT3FPdWZqdVM2ZFp5ZzBSQnd3YmpvSVVUTXpiOUpJUmJjVEtKT3ZvUjN5UVJXNmc1bHdzTTRQV1lJOWlRa1IybDJ4WFRjWU9qRDQ1eTJyOWt6OGh6WG9DUXJKTQ?oc=5",
-   "k": "Nordstrom Rack의 사이버 먼데이 세일이 시작되었습니다. 가을 패션 등 최대 75% 할인 혜택을 누리세요."
+   "t": "GOP Senator shares what he plans to ask Jensen Huang during Capitol Hill testimony",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanpmRE1sMnlmaFhBdTNGT0ZmMkhTUXNWakxkZlBCX1A2OTFLMG9TN0N1NE1lVEc5aUREUlptVU51NVN2ZjA1UlEtd2pHemVvbHNyTWxMa2UzSDZXbFNIR0Y5YmZKc2k4VnBxa2FFb1Bfa1lLb2tRYlRVNVR5ODhPR2FiZUdWVW1yQmtnaTBqdDk4NzJ6MDNudEVkbUIxeUU?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
-   "u": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o",
-   "k": "'섬뜩한' 이지젯 항공기 사고 이후 에든버러 공항의 항공편 운항 재개"
+   "t": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+   "u": "https://www.bbc.co.uk/news/articles/cmlywr43871do"
   },
   {
    "s": "BBC",
    "t": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-   "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
-   "k": "스페인 우파, 총선 패배로 당 대표직에서 사임한 총리를 대신해 연정을 모색하다"
+   "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
   },
   {
    "s": "CNBC",
-   "t": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-   "u": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-   "k": "아모데이 CEO가 AI 규제를 촉구하면서, 앤트로픽이 상장 이후 처음으로 100달러를 돌파했습니다."
+   "t": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "u": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
   },
   {
    "s": "CNBC",
    "t": "Bill Ackman sees a ‘bull run’ to end 2026",
-   "u": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-   "k": "빌 애크먼, 2026년 말까지 '강세장' 전망"
+   "u": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
   },
   {
    "s": "Guardian",
-   "t": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
-   "u": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
-   "k": "캘리포니아, 청소년 스포츠에 대한 사모펀드의 수십억 달러 규모 투자에 대한 조사 개시"
+   "t": "Ticket resale websites to face huge fines as Burnham fast-tracks touting legislation",
+   "u": "https://www.theguardian.com/money/2026/dec/01/touting-legislation-ticket-resale-websites-fines"
   },
   {
    "s": "MarketWatch",
-   "t": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
-   "u": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
-   "k": "SpaceX와 테슬라의 합병은 마침내 일론 머스크에게 그가 원하는 통제권을 줄 것입니다."
+   "t": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+   "u": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Central Bank Suspends Crypto Operations for ‘Unfriendly’ Foreigners",
-   "u": "https://www.themoscowtimes.com/2026/11/30/russian-central-bank-suspends-crypto-operations-for-unfriendly-foreigners-a812412",
-   "k": "러시아 중앙은행, '비우호적' 외국인에 대한 암호화폐 거래를 중단"
+   "u": "https://www.themoscowtimes.com/2026/11/30/russian-central-bank-suspends-crypto-operations-for-unfriendly-foreigners-a812412"
   },
   {
    "s": "TASS",
-   "t": "Fire breaks out at gas facility in Saudi Arabia after Houthi drone attack",
-   "u": "https://tass.com/world/2227195",
-   "k": "후티족 드론 공격 후 사우디아라비아 가스 시설에서 화재 발생"
+   "t": "IAEA should grant Iran opportunity of peaceful nuclear energy development — Rosatom chief",
+   "u": "https://tass.com/politics/2227205"
   },
   {
    "s": "Al Jazeera",
-   "t": "Nine nations sign charter for world’s first global defence bank",
-   "u": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
-   "k": "9개국, 세계 최초의 글로벌 방위 은행 설립을 위한 헌장에 서명"
+   "t": "US warns of ‘significant deterioration in China’s investment climate’",
+   "u": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Israel probes West Bank attacks on foreign journalists, moves to strip another reporter of citizenship",
-   "u": "https://www.arabnews.com/media/israel-probes-west-bank-attacks-on-foreign-journalists-moves-to-strip-another-reporter-of-citizenship-3014659",
-   "k": "이스라엘, 요르단강 서안지구에서 발생한 외국인 기자 공격 사건 조사 및 또 다른 기자에 대한 시민권 박탈 조치"
+   "t": "Trump administration issues new warning to US companies about risks in China",
+   "u": "https://www.arabnews.com/world/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china-3014680"
   },
   {
    "s": "CNA",
-   "t": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
-   "u": "https://www.channelnewsasia.com/business/nvidia-says-more-200000-gpus-be-deployed-ai-sites-in-israel-2030-6593616",
-   "k": "Nvidia, 2030년까지 이스라엘 AI 사이트에 20만 대 이상의 GPU를 배치할 것이라고 밝힘"
+   "t": "US issues advisory saying China is riskier for business",
+   "u": "https://www.channelnewsasia.com/world/trump-us-advisory-warning-china-business-risk-6594581"
   },
   {
    "s": "Straits Times",
-   "t": "LVMH replaces CEO at its biggest brand Louis Vuitton",
-   "u": "https://www.straitstimes.com/business/companies-markets/lvmh-replaces-ceo-at-its-biggest-brand-louis-vuitton",
-   "k": "LVMH, 최대 브랜드인 루이 비통의 CEO 교체"
+   "t": "Chinese EV maker Xpeng says robots could overtake cars in profits by decade’s end",
+   "u": "https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end"
   },
   {
    "s": "Bangkok Post",
-   "t": "10 Best Tailors in Bangkok: Top Bespoke Suit & Custom Tailoring Shops",
-   "u": "https://www.bangkokpost.com/business/general/3362286/10-best-tailors-in-bangkok-top-bespoke-suit-custom-tailoring-shops",
-   "k": "방콕 최고의 재단사 10곳: 최고의 맞춤 정장 및 맞춤 재단 전문점"
+   "t": "Rejig of petroleum rules nears completion",
+   "u": "https://www.bangkokpost.com/business/general/3363989/rejig-of-petroleum-rules-nears-completion"
   },
   {
    "s": "Euronews",
    "t": "Outages and digital pandemics: Preventing the next digital crisis",
-   "u": "https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis",
-   "k": "서비스 중단 및 디지털 팬데믹: 다음 디지털 위기 예방"
+   "u": "https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Argentina’s YPF moves ahead with US$24-billion LNG plant",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-ypf-moves-ahead-with-us24-billion-lng-plant.phtml",
-   "k": "아르헨티나 YPF, 240억 달러 규모의 LNG 플랜트 건설 추진"
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-ypf-moves-ahead-with-us24-billion-lng-plant.phtml"
   },
   {
    "s": "SCMP",
    "t": "HKEX adds 7-day repo rate to Swap Connect to hedge against yuan risks",
-   "u": "https://www.scmp.com/business/banking-finance/article/3376326/hkex-adds-7-day-repo-rate-swap-connect-hedge-against-yuan-risks",
-   "k": "홍콩거래소, 위안화 리스크 헤지 목적으로 Swap Connect에 7일물 레포 금리 추가"
+   "u": "https://www.scmp.com/business/banking-finance/article/3376326/hkex-adds-7-day-repo-rate-swap-connect-hedge-against-yuan-risks"
   },
   {
    "s": "Economic Times",
-   "t": "YouTubers get a breather in presumptive tax battle",
-   "u": "https://economictimes.indiatimes.com/industry/media/entertainment/media/youtubers-influencers-get-a-breather-in-tax-row-over-presumptive-taxation/articleshow/136307442.cms",
-   "k": "유튜버들이 추정 과세 논쟁에서 한숨 돌리다"
+   "t": "Anthropic plans speed limit on AI self-improvement",
+   "u": "https://economictimes.indiatimes.com/news/international/business/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/articleshow/136310580.cms"
   },
   {
    "s": "CNN",
-   "t": "White House unveils Melania Trump’s Christmas decorations",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk0ydTJCYngxdVFaeGhoV0hacG91b2dFVWx0NHpIVGJKUmx6eGM3ZGRlM3o2eExLN2FoQmNDMFR1ZlJzSDh2OTdoOGNONUlnYlR1Z0pvMVV0QWF6bk1saDZJYWEtVWVERklmNDM4U0tpTnFQSHM3SmpRdUZ3djZwS01EMG9RNTBwb0hfaGpfUEZ6Zw?oc=5",
-   "k": "백악관, 멜라니아 트럼프 여사의 크리스마스 장식 공개"
+   "t": "Trump admin warns US companies about doing business with China amid Huang scandal",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5"
   },
   {
    "s": "BBC",
-   "t": "East Midlands Railway to enter public ownership in May",
-   "u": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o",
-   "k": "이스트 미들랜즈 철도, 5월에 공기업으로 전환 예정"
+   "t": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+   "u": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o"
   },
   {
    "s": "BBC",
    "t": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-   "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
-   "k": "가나, 금융 시스템을 겨냥한 사이버 공격으로 인해 은행 인출 한도 제한"
+   "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
   },
   {
    "s": "CNBC",
-   "t": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-   "u": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-   "k": "민주당, 하원 정보위원회 지도부의 황 전 CIA 요원 인터뷰 배제에 비난의 목소리 높여"
+   "t": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+   "u": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
   },
   {
    "s": "Guardian",
-   "t": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
-   "u": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-   "k": "‘탈출하기 거의 불가능’: 아마존이 수백만 명의 고객을 확보한 후 그들을 꼼짝 못하게 만든 방법"
+   "t": "Anthropic says it has cracked form of advanced data protection encryption",
+   "u": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
   },
   {
    "s": "MarketWatch",
-   "t": "Bloom Energy’s stock could more than double from here, this analyst says",
-   "u": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
-   "k": "이 애널리스트는 Bloom Energy의 주가가 지금보다 두 배 이상 오를 수 있다고 말합니다."
+   "t": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+   "u": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Investigators Drop Criminal Probe of Khachaturyan Sisters",
-   "u": "https://www.themoscowtimes.com/2026/11/30/investigators-drop-criminal-probe-of-khachaturyan-sisters-a812406",
-   "k": "수사관들이 하차투랸 자매에 대한 형사 수사를 중단하다"
+   "u": "https://www.themoscowtimes.com/2026/11/30/investigators-drop-criminal-probe-of-khachaturyan-sisters-a812406"
   },
   {
    "s": "TASS",
-   "t": "Armenia, US complete talks on Trump Route project’s managing company",
-   "u": "https://tass.com/economy/2227179",
-   "k": "아르메니아, 트럼프 루트 프로젝트 관리 회사에 대한 협상 완료"
+   "t": "Pakistan agrees with Russia to increase oil, natural gas supplies — ambassador",
+   "u": "https://tass.com/economy/2227201"
   },
   {
    "s": "Al Jazeera",
-   "t": "Bolivia deploys army nationwide amid strike over diesel price hike",
-   "u": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
-   "k": "볼리비아, 경유 가격 인상에 따른 파업 사태 속 전국에 군대 배치"
+   "t": "Nine nations sign charter for world’s first global defence bank",
+   "u": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Germany, Luxembourg condemn attack on journalists in West Bank",
-   "u": "https://www.arabnews.com/middle-east/germany-luxembourg-condemn-attack-on-journalists-in-west-bank-3014667",
-   "k": "독일, 룩셈부르크, 요르단강 서안지구에서 발생한 기자 공격 사건을 규탄"
+   "t": "UK subsidiary of Iran’s Bank Sepah to enter administration",
+   "u": "https://www.arabnews.com/world/uk-subsidiary-of-irans-bank-sepah-to-enter-administration-3014679"
   },
   {
    "s": "CNA",
-   "t": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
-   "u": "https://www.channelnewsasia.com/business/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-6593586",
-   "k": "업계 소식통에 따르면, 아마존과 마이크로소프트의 클라우드 사업부가 새로운 엄격한 빅테크 게이트키퍼 규제의 적용을 받게 될 것이라고 합니다."
+   "t": "Japan manufacturing growth picks up in November, PMI shows",
+   "u": "https://www.channelnewsasia.com/business/japan-manufacturing-growth-picks-up-in-november-pmi-shows-6594421"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Asia’s wealthy families tap UAE to access opportunities in the Middle East and Africa",
+   "u": "https://www.straitstimes.com/business/asias-wealthy-families-tap-uae-to-access-opportunities-in-the-middle-east-and-africa"
   }
  ]
 }
