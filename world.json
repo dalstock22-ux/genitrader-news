@@ -1,7 +1,12 @@
 {
- "updated": "2026-12-01T14:40+09:00",
+ "updated": "2026-12-01T15:40+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "The Nvidia scandal is outpacing Trump’s efforts to control it",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zMTcxWVUwQmw4Y1JCRXdUWWhKSW52RUgtN1EtNlE5ejZPYkFieUg0ZWs4Rms1d1prUXd5bzBaSE1QbUVUYnlaaEltNmdtNGpzVXhRQVY5aW9ma3FFRUp3SU91OGpYcXZiYkR5eUI5VzVidHBmNTlaU0wxR0I4Zw?oc=5"
+  },
   {
    "s": "CNN",
    "t": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
@@ -14,13 +19,13 @@
   },
   {
    "s": "BBC",
-   "t": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-   "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+   "t": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+   "u": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o"
   },
   {
    "s": "CNBC",
-   "t": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-   "u": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
+   "t": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+   "u": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
   },
   {
    "s": "CNBC",
@@ -59,8 +64,8 @@
   },
   {
    "s": "CNA",
-   "t": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
-   "u": "https://www.channelnewsasia.com/business/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-6595251"
+   "t": "SocGen prepares for slowdown in AI-driven data centre financing",
+   "u": "https://www.channelnewsasia.com/business/socgen-prepares-slowdown-in-ai-driven-data-centre-financing-6595331"
   },
   {
    "s": "Straits Times",
@@ -89,18 +94,18 @@
   },
   {
    "s": "SCMP",
-   "t": "New Beijing gambling rules lead investors to rethink stock bets",
-   "u": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets"
+   "t": "Dual listings power Hong Kong’s US$52 billion IPO haul in bid for global No 2 spot",
+   "u": "https://www.scmp.com/business/markets/article/3376384/dual-listings-power-hong-kongs-us52-billion-ipo-haul-bid-global-no-2-spot"
   },
   {
    "s": "Economic Times",
-   "t": "Gold rate today: Check 24k vs 22k vs 20k prices",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-1-2026in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136313880.cms"
+   "t": "Emami to invest ₹2,000 cr in compressed biogas biz",
+   "u": "https://economictimes.indiatimes.com/industry/renewables/emami-groupto-invest-2000-crore-in-compressed-biogas-business-across-four-states/articleshow/136316370.cms"
   },
   {
    "s": "CNN",
-   "t": "NY Times: Trump family’s ties to Nvidia draw questions and criticism",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82OU50Nkt6SndzYzhwaVZjTjUzd0JxcTlZLWdERzBFMGUydndSWXI2aHVZNWFsSmN3Ml9LYUtlYnlCMkxzcHVmejZ6cDg0akcwQ0FEQXlkclBFc0Racm9mcG9FQS1fbXNVaXZRYmlZLW0?oc=5"
+   "t": "Nordstrom Rack’s Cyber Monday sale is ending soon. Save up to 75% on fall fashions and more",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXd6SElvQmZzaHd0aU5qVXh2b2RGeEUxNzdtb0VNNVhUSS1zNmRTODRSXy1NT3FPdWZqdVM2ZFp5ZzBSQnd3YmpvSVVUTXpiOUpJUmJjVEtKT3ZvUjN5UVJXNmc1bHdzTTRQV1lJOWlRa1IybDJ4WFRjWU9qRDQ1eTJyOWt6OGh6WG9DUXJKTQ?oc=5"
   },
   {
    "s": "BBC",
@@ -109,13 +114,13 @@
   },
   {
    "s": "BBC",
-   "t": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-   "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+   "t": "Why Spain's election is so important",
+   "u": "https://www.bbc.co.uk/news/videos/cke8905v712no"
   },
   {
    "s": "CNBC",
-   "t": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-   "u": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
+   "t": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+   "u": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
   },
   {
    "s": "CNBC",
@@ -146,11 +151,6 @@
    "s": "Al Jazeera",
    "t": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
    "u": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
-  },
-  {
-   "s": "Arab News",
-   "t": "Trump administration issues new warning to US companies about risks in China",
-   "u": "https://www.arabnews.com/world/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china-3014680"
   }
  ]
 }
