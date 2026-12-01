@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-01T10:40+09:00",
+ "updated": "2026-12-01T11:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "GOP Senator shares what he plans to ask Jensen Huang during Capitol Hill testimony",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanpmRE1sMnlmaFhBdTNGT0ZmMkhTUXNWakxkZlBCX1A2OTFLMG9TN0N1NE1lVEc5aUREUlptVU51NVN2ZjA1UlEtd2pHemVvbHNyTWxMa2UzSDZXbFNIR0Y5YmZKc2k4VnBxa2FFb1Bfa1lLb2tRYlRVNVR5ODhPR2FiZUdWVW1yQmtnaTBqdDk4NzJ6MDNudEVkbUIxeUU?oc=5"
+   "t": "Atty: judge orders release of US airman awaiting trial after protesting Trump",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWg5MnBuRks2X2FTMV8yYVBOMHZtNTZpR0Z2N1h2ZTMwNjVvcWhRM1JsMlliTFN6dmFGc1ZuNS1Jb3hKa1JLbFJLSVZyZUxPQ2pGYnhUS3JkZFpPRjdwNi1hN1dnTDVud2lNQktnSWtULWxmYXpJWEEyXzQxT0l2OTI1ZWZWcm1RaXBrMjZpbWJSX1BQZVd2Q2pjQ3BXUkFOOGR6bVNrbHBIRzlyb0FVUUJNbUlldw?oc=5"
   },
   {
    "s": "BBC",
-   "t": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-   "u": "https://www.bbc.co.uk/news/articles/cmlywr43871do"
+   "t": "US issues rare warning over risks of doing business in China",
+   "u": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
   },
   {
    "s": "BBC",
@@ -59,8 +59,8 @@
   },
   {
    "s": "CNA",
-   "t": "US issues advisory saying China is riskier for business",
-   "u": "https://www.channelnewsasia.com/world/trump-us-advisory-warning-china-business-risk-6594581"
+   "t": "Japan, Kuwait to expand joint crude oil stockpiling",
+   "u": "https://www.channelnewsasia.com/business/japan-kuwait-expand-joint-crude-oil-stockpiling-6594836"
   },
   {
    "s": "Straits Times",
@@ -69,13 +69,18 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Rejig of petroleum rules nears completion",
-   "u": "https://www.bangkokpost.com/business/general/3363989/rejig-of-petroleum-rules-nears-completion"
+   "t": "Nvidia's Huang faces US Congress grilling over spy scandal",
+   "u": "https://www.bangkokpost.com/business/general/3364205/nvidias-huang-faces-us-congress-grilling-over-spy-scandal"
   },
   {
    "s": "Euronews",
    "t": "Outages and digital pandemics: Preventing the next digital crisis",
    "u": "https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Brazil and Venezuela agree to restart negotiations on a new trade agreement",
+   "u": "https://en.mercopress.com/2026/12/01/brazil-and-venezuela-agree-to-restart-negotiations-on-a-new-trade-agreement?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
@@ -84,23 +89,23 @@
   },
   {
    "s": "SCMP",
-   "t": "HKEX adds 7-day repo rate to Swap Connect to hedge against yuan risks",
-   "u": "https://www.scmp.com/business/banking-finance/article/3376326/hkex-adds-7-day-repo-rate-swap-connect-hedge-against-yuan-risks"
+   "t": "‘Global efficacy’: Akeso’s cancer therapy drives share price, US partner’s skyrocketing",
+   "u": "https://www.scmp.com/business/china-business/article/3376363/global-efficacy-akesos-cancer-therapy-drives-share-price-us-partners-skyrocketing"
   },
   {
    "s": "Economic Times",
-   "t": "Anthropic plans speed limit on AI self-improvement",
-   "u": "https://economictimes.indiatimes.com/news/international/business/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/articleshow/136310580.cms"
+   "t": "Top tech and startup stories to start your day with",
+   "u": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/black-friday-sales-lift-d2c-newer-upi-apps-spend-big-to-win-users/articleshow/136311118.cms"
   },
   {
    "s": "CNN",
-   "t": "Trump admin warns US companies about doing business with China amid Huang scandal",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5"
+   "t": "GOP Senator shares what he plans to ask Jensen Huang during Capitol Hill testimony",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanpmRE1sMnlmaFhBdTNGT0ZmMkhTUXNWakxkZlBCX1A2OTFLMG9TN0N1NE1lVEc5aUREUlptVU51NVN2ZjA1UlEtd2pHemVvbHNyTWxMa2UzSDZXbFNIR0Y5YmZKc2k4VnBxa2FFb1Bfa1lLb2tRYlRVNVR5ODhPR2FiZUdWVW1yQmtnaTBqdDk4NzJ6MDNudEVkbUIxeUU?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
-   "u": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o"
+   "t": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+   "u": "https://www.bbc.co.uk/news/articles/cmlywr43871do"
   },
   {
    "s": "BBC",
@@ -144,13 +149,8 @@
   },
   {
    "s": "CNA",
-   "t": "Japan manufacturing growth picks up in November, PMI shows",
-   "u": "https://www.channelnewsasia.com/business/japan-manufacturing-growth-picks-up-in-november-pmi-shows-6594421"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Asia’s wealthy families tap UAE to access opportunities in the Middle East and Africa",
-   "u": "https://www.straitstimes.com/business/asias-wealthy-families-tap-uae-to-access-opportunities-in-the-middle-east-and-africa"
+   "t": "Oil edges higher as Mideast disruptions counter supply glut concern",
+   "u": "https://www.channelnewsasia.com/business/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-6594736"
   }
  ]
 }
