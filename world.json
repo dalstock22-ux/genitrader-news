@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-01T12:40+09:00",
+ "updated": "2026-12-01T13:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Congresswoman who sent 10-year-old a scathing letter loses re-election bid",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVVpsSWl3aHc3elpmVjllbzFEanoyQjM4RG1LOUVNamxkUzJWMjZFMk9HRW1zU081UHBzQXA1QktSUm1NQjlxQ1prMl9Ya3JSY2RrSG8xSGx6dWdmMHZfVnVCeTJoX012clNzVm01bm5DWlBxM3d4UHpCWlZXeUtYRGVDc25EY0xhMkdMeUxwanVnNHJCZUhrVkNmdTRfY1BGaTU2Wi14TnUxLWZmeW1tVV9hRGtrcGw0Y3Ayd01Iblg?oc=5"
+   "t": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96QVJ5bkNsQ0JvUnVoTEo3ODRRVy1kVUpLd1VYOUVWRC03aUVPMXp2MHJ2LXQwaXVFYVllSEk0X2JmMTBLTWVTTXk0QzAyczRsamZqbzJaNXNkTXZYYW9DVXpkM2NxYTFiNFI5enE0bmxsblRPWnlMMlN2OA?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "NY Times: Trump family’s ties to Nvidia draw questions and criticism",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82OU50Nkt6SndzYzhwaVZjTjUzd0JxcTlZLWdERzBFMGUydndSWXI2aHVZNWFsSmN3Ml9LYUtlYnlCMkxzcHVmejZ6cDg0akcwQ0FEQXlkclBFc0Racm9mcG9FQS1fbXNVaXZRYmlZLW0?oc=5"
   },
   {
    "s": "BBC",
@@ -16,6 +21,11 @@
    "s": "BBC",
    "t": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
    "u": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+  },
+  {
+   "s": "CNBC",
+   "t": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+   "u": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
   },
   {
    "s": "CNBC",
@@ -44,13 +54,13 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US warns of ‘significant deterioration in China’s investment climate’",
-   "u": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
+   "t": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+   "u": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Trump administration issues new warning to US companies about risks in China",
-   "u": "https://www.arabnews.com/world/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china-3014680"
+   "t": "Houthi drone attack sparks fire at Saudi gas plant",
+   "u": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662"
   },
   {
    "s": "CNA",
@@ -59,8 +69,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "S&P Dow Jones will cut closely held Indonesian shares from indexes",
-   "u": "https://www.straitstimes.com/business/sp-dow-jones-will-cut-closely-held-indonesian-shares-from-indexes"
+   "t": "AirAsia gets improved payment terms from Petronas, airport operator: Sources",
+   "u": "https://www.straitstimes.com/business/airasia-gets-improved-payment-terms-from-petronas-airport-operator-sources"
   },
   {
    "s": "Bangkok Post",
@@ -84,18 +94,18 @@
   },
   {
    "s": "SCMP",
-   "t": "‘Global efficacy’: Akeso’s cancer therapy sends its share price, US partner’s skyrocketing",
-   "u": "https://www.scmp.com/business/china-business/article/3376363/global-efficacy-akesos-cancer-therapy-drives-share-price-us-partners-skyrocketing"
+   "t": "New Beijing gambling rules lead investors to rethink stock bets",
+   "u": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets"
   },
   {
    "s": "Economic Times",
-   "t": "Top tech and startup stories to start your day with",
-   "u": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/black-friday-sales-lift-d2c-newer-upi-apps-spend-big-to-win-users/articleshow/136311118.cms"
+   "t": "Trade unions to hold protest march to Parliament",
+   "u": "https://economictimes.indiatimes.com/news/india/security-tightened-at-delhis-ramlila-maidan-ahead-of-parliament-march-worker-demand-cpim-mgnrega/articleshow/136313125.cms"
   },
   {
    "s": "CNN",
-   "t": "Attorney details fight against Trump’s golf course overhaul",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ1VMc0pXcjRFczRkZ0NMS2pjWFFQS0tiLVZ3QnpNMG16aHpqUDY0eUJENlJLZWxodEp1cFpGWjd2a1NsUjh6UV9wQWlTRFRvNlVYRGdCZ015ZzB6RHltR05tSlhYazk4OFI4OXVjak9Za1g2Qjh4Xzh4Z3lYd2hSbjA4STF0dnl1VzdyU2RTWExfMHN5T1k4Tw?oc=5"
+   "t": "Samantha Power on USAID document release: 'A wholesale diversion from the human consequences' of dismantling the agency",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJcGdkaDRxWmc4dmZ1ZUMycDN1NjhnNnNNeDJ2VFVKdkxVbFFIRVNHc3pMNktoZjdSOE52aU1iWXRqUTRkMl9PZWZsbGFaOFU3bXRpZDJDZkxoZ1ZmZnE2Q2N6cThWQjJsdjZvak53?oc=5"
   },
   {
    "s": "BBC",
@@ -106,11 +116,6 @@
    "s": "BBC",
    "t": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
    "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
-  },
-  {
-   "s": "CNBC",
-   "t": "Nvidia names new compliance chief role reporting to Jensen Huang",
-   "u": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
   },
   {
    "s": "CNBC",
@@ -139,18 +144,13 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Nine nations sign charter for world’s first global defence bank",
-   "u": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss"
+   "t": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+   "u": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "UK subsidiary of Iran’s Bank Sepah to enter administration",
-   "u": "https://www.arabnews.com/world/uk-subsidiary-of-irans-bank-sepah-to-enter-administration-3014679"
-  },
-  {
-   "s": "CNA",
-   "t": "Oil edges higher as Mideast disruptions counter supply glut concern",
-   "u": "https://www.channelnewsasia.com/business/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-6594736"
+   "t": "Trump administration issues new warning to US companies about risks in China",
+   "u": "https://www.arabnews.com/world/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china-3014680"
   }
  ]
 }
