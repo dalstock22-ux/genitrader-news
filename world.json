@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:40+09:00",
+ "updated": "2026-12-01T14:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -8,14 +8,9 @@
    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96QVJ5bkNsQ0JvUnVoTEo3ODRRVy1kVUpLd1VYOUVWRC03aUVPMXp2MHJ2LXQwaXVFYVllSEk0X2JmMTBLTWVTTXk0QzAyczRsamZqbzJaNXNkTXZYYW9DVXpkM2NxYTFiNFI5enE0bmxsblRPWnlMMlN2OA?oc=5"
   },
   {
-   "s": "CNN",
-   "t": "NY Times: Trump family’s ties to Nvidia draw questions and criticism",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82OU50Nkt6SndzYzhwaVZjTjUzd0JxcTlZLWdERzBFMGUydndSWXI2aHVZNWFsSmN3Ml9LYUtlYnlCMkxzcHVmejZ6cDg0akcwQ0FEQXlkclBFc0Racm9mcG9FQS1fbXNVaXZRYmlZLW0?oc=5"
-  },
-  {
    "s": "BBC",
-   "t": "US issues rare warning over risks of doing business in China",
-   "u": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
+   "t": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+   "u": "https://www.bbc.co.uk/news/articles/cw9876v28l8no"
   },
   {
    "s": "BBC",
@@ -24,8 +19,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-   "u": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
+   "t": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "u": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
   },
   {
    "s": "CNBC",
@@ -64,13 +59,13 @@
   },
   {
    "s": "CNA",
-   "t": "Japan, Kuwait to expand joint crude oil stockpiling",
-   "u": "https://www.channelnewsasia.com/business/japan-kuwait-expand-joint-crude-oil-stockpiling-6594836"
+   "t": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+   "u": "https://www.channelnewsasia.com/business/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-6595251"
   },
   {
    "s": "Straits Times",
-   "t": "AirAsia gets improved payment terms from Petronas, airport operator: Sources",
-   "u": "https://www.straitstimes.com/business/airasia-gets-improved-payment-terms-from-petronas-airport-operator-sources"
+   "t": "ST Headstart: Holiday or home: Can I have it all?",
+   "u": "https://www.straitstimes.com/business/st-headstart-holiday-or-home-can-i-have-it-all"
   },
   {
    "s": "Bangkok Post",
@@ -99,23 +94,28 @@
   },
   {
    "s": "Economic Times",
-   "t": "Trade unions to hold protest march to Parliament",
-   "u": "https://economictimes.indiatimes.com/news/india/security-tightened-at-delhis-ramlila-maidan-ahead-of-parliament-march-worker-demand-cpim-mgnrega/articleshow/136313125.cms"
+   "t": "Gold rate today: Check 24k vs 22k vs 20k prices",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-1-2026in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136313880.cms"
   },
   {
    "s": "CNN",
-   "t": "Samantha Power on USAID document release: 'A wholesale diversion from the human consequences' of dismantling the agency",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJcGdkaDRxWmc4dmZ1ZUMycDN1NjhnNnNNeDJ2VFVKdkxVbFFIRVNHc3pMNktoZjdSOE52aU1iWXRqUTRkMl9PZWZsbGFaOFU3bXRpZDJDZkxoZ1ZmZnE2Q2N6cThWQjJsdjZvak53?oc=5"
+   "t": "NY Times: Trump family’s ties to Nvidia draw questions and criticism",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82OU50Nkt6SndzYzhwaVZjTjUzd0JxcTlZLWdERzBFMGUydndSWXI2aHVZNWFsSmN3Ml9LYUtlYnlCMkxzcHVmejZ6cDg0akcwQ0FEQXlkclBFc0Racm9mcG9FQS1fbXNVaXZRYmlZLW0?oc=5"
   },
   {
    "s": "BBC",
-   "t": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-   "u": "https://www.bbc.co.uk/news/articles/cmlywr43871do"
+   "t": "US issues rare warning over risks of doing business in China",
+   "u": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
   },
   {
    "s": "BBC",
    "t": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
    "u": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+  },
+  {
+   "s": "CNBC",
+   "t": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+   "u": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
   },
   {
    "s": "CNBC",
