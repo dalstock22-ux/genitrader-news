@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:40+09:00",
+ "updated": "2026-12-01T19:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -14,18 +14,18 @@
   },
   {
    "s": "BBC",
-   "t": "Thames Water's lenders submit last ditch rescue plan",
-   "u": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o"
-  },
-  {
-   "s": "BBC",
-   "t": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
+   "t": "How Nvidia became a money-making machine worth trillions",
    "u": "https://www.bbc.co.uk/news/articles/cmlywr43871do"
   },
   {
+   "s": "BBC",
+   "t": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+   "u": "https://www.bbc.co.uk/news/articles/cjn50165p149o"
+  },
+  {
    "s": "CNBC",
-   "t": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-   "u": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+   "t": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "u": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
   },
   {
    "s": "CNBC",
@@ -34,13 +34,13 @@
   },
   {
    "s": "Guardian",
-   "t": "UK annual house price growth stalls in November as higher living costs and mortgage rates bite – business live",
+   "t": "British factories boosted by spending on AI and defence, survey shows - business live",
    "u": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates"
   },
   {
    "s": "MarketWatch",
-   "t": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-   "u": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories"
+   "t": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
+   "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -49,13 +49,13 @@
   },
   {
    "s": "TASS",
-   "t": "Key rate increase not needed if inflation continues going down — Bank of Russia",
-   "u": "https://tass.com/economy/2227353"
+   "t": "Risks in South China Sea increase importance of northern routes — minister",
+   "u": "https://tass.com/economy/2227413"
   },
   {
    "s": "Al Jazeera",
-   "t": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
-   "u": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss"
+   "t": "UN investigation says Israel committed war crimes in Lebanon",
+   "u": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -64,8 +64,8 @@
   },
   {
    "s": "CNA",
-   "t": "SK Hynix denies report it plans to start building Ohio chip plant this year",
-   "u": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661"
+   "t": "Indonesian sovereign fund executive resigns as profits lag",
+   "u": "https://www.channelnewsasia.com/asia/indonesia-pandu-sjahrir-danantara-sovereign-fund-resign-6595796"
   },
   {
    "s": "Straits Times",
@@ -94,13 +94,13 @@
   },
   {
    "s": "SCMP",
-   "t": "Dual listings power Hong Kong’s US$52 billion IPO haul in bid for global No 2 spot",
-   "u": "https://www.scmp.com/business/markets/article/3376384/dual-listings-power-hong-kongs-us52-billion-ipo-haul-bid-global-no-2-spot"
+   "t": "China’s WuXi AppTec opens largest US factory as geopolitical risks loom for biotech",
+   "u": "https://www.scmp.com/business/china-business/article/3376400/chinas-wuxi-apptec-opens-largest-us-factory-geopolitical-risks-loom-biotech"
   },
   {
    "s": "Economic Times",
-   "t": "B'luru bike taxis to get costlier & hard to book?",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/bengaluru-bike-taxis-to-get-costlier-or-harder-to-book-karnataka-govt-weighs-new-rules-on-fares-number-plates-passenger-safety-and-who-can-operate/articleshow/136320921.cms"
+   "t": "Gold down by ₹51K from January high: Should you buy?",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-mcx-spot-price-in-november-down-by-rs-50400/10g-from-january-all-time-high-is-it-the-right-time-to-accumulate/articleshow/136286537.cms"
   },
   {
    "s": "CNN",
@@ -114,13 +114,18 @@
   },
   {
    "s": "BBC",
-   "t": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-   "u": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o"
+   "t": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+   "u": "https://www.bbc.co.uk/news/articles/cw9876v28l8no"
+  },
+  {
+   "s": "BBC",
+   "t": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "u": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields inch higher as investors await jobs data",
-   "u": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+   "t": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+   "u": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html"
   },
   {
    "s": "CNBC",
@@ -129,13 +134,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
-   "u": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer"
+   "t": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
+   "u": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank"
   },
   {
    "s": "MarketWatch",
-   "t": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-   "u": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories"
+   "t": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+   "u": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -144,13 +149,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russia's GDP grows 4.5-fold since Putin became president — Dmitriev",
-   "u": "https://tass.com/economy/2227309"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
-   "u": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
+   "t": "Putin to speak at VTB Investment Forum \"Russia Calling!\" — Kremlin",
+   "u": "https://tass.com/politics/2227409"
   }
  ]
 }
