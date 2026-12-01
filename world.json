@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-01T19:53+09:00",
+ "updated": "2026-12-01T20:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Trump family’s flagship crypto firm rocked by token meltdown",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tSHFnSEgzRDBtQjNPZ1dWN1hTbjJhWHRGaHpMb3YzbU5zS0gwS0c4YXhUWm9mMzdod0FOcjJ0WERjLUFOclBzZHczU0FVWXBxaktIWmlWWE1lcTYwNnFENzRuWmxZZHVEdDRnZXRLY1BfZnV6UzdTMmp3a19MeGM?oc=5",
-   "k": "토큰 폭락으로 흔들리는 트럼프 가문의 대표 암호화폐 기업"
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tSHFnSEgzRDBtQjNPZ1dWN1hTbjJhWHRGaHpMb3YzbU5zS0gwS0c4YXhUWm9mMzdod0FOcjJ0WERjLUFOclBzZHczU0FVWXBxaktIWmlWWE1lcTYwNnFENzRuWmxZZHVEdDRnZXRLY1BfZnV6UzdTMmp3a19MeGM?oc=5"
   },
   {
    "s": "BBC",
    "t": "Thames Water's lenders submit last ditch rescue plan",
-   "u": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
-   "k": "템스 워터의 채권자들이 마지막 구제안을 제출하다"
+   "u": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o"
   },
   {
    "s": "BBC",
-   "t": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
-   "u": "https://www.bbc.co.uk/news/articles/cjn50165p149o",
-   "k": "U2, 전 매니저 폴 맥기네스의 죽음을 '헤아릴 수 없는 손실'이라고 표현"
+   "t": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+   "u": "https://www.bbc.co.uk/news/articles/cmn907005893o"
   },
   {
    "s": "CNBC",
    "t": "Euro zone inflation eases from three-year high — but rate hike still looms",
-   "u": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "k": "유로존 인플레이션, 3년 만에 최고치에서 하락 — 하지만 금리 인상은 여전히 임박"
+   "u": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
   },
   {
    "s": "CNBC",
    "t": "China restricts exports of humanoid robots — and underlying tech",
-   "u": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-   "k": "중국, 휴머노이드 로봇 및 관련 기술 수출 제한"
+   "u": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
   },
   {
    "s": "Guardian",
-   "t": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
-   "u": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
-   "k": "캘리포니아, 청소년 스포츠에 대한 사모펀드의 수십억 달러 규모 투자에 대한 조사 개시"
+   "t": "Christine Lagarde set to be named as chair of Davos organiser WEF",
+   "u": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb"
   },
   {
    "s": "MarketWatch",
-   "t": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
-   "u": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-   "k": "주식은 '연준 풋' 함정에 빠져 있습니다. S&P 500 지수의 상승세가 7,500에서 정체될 수 있는 이유."
+   "t": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+   "u": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Central Bank Suspends Crypto Operations for ‘Unfriendly’ Foreigners",
-   "u": "https://www.themoscowtimes.com/2026/11/30/russian-central-bank-suspends-crypto-operations-for-unfriendly-foreigners-a812412",
-   "k": "러시아 중앙은행, '비우호적' 외국인에 대한 암호화폐 거래를 중단"
+   "u": "https://www.themoscowtimes.com/2026/11/30/russian-central-bank-suspends-crypto-operations-for-unfriendly-foreigners-a812412"
   },
   {
    "s": "TASS",
-   "t": "Russian minister describes China as one of key AI development hubs for Far East",
-   "u": "https://tass.com/economy/2227431",
-   "k": "러시아 장관, 중국을 극동 지역의 주요 AI 개발 허브 중 하나로 묘사"
+   "t": "Russian GDP growth may be slightly above current forecast at year-end — minister",
+   "u": "https://tass.com/economy/2227457"
   },
   {
    "s": "Al Jazeera",
-   "t": "UN investigation says Israel likely committed war crimes in Lebanon",
-   "u": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
-   "k": "유엔 조사 결과, 이스라엘이 레바논에서 전쟁 범죄를 저지른 것으로 추정된다고 밝힘"
+   "t": "UN investigation says Israel committed war crimes in Lebanon",
+   "u": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Eisenkot calls West Bank church attacks ‘acts of terror’ that tarnish Israel’s image",
-   "u": "https://www.arabnews.com/middle-east/eisenkot-calls-west-bank-church-attacks-acts-of-terror-that-tarnish-israels-image-3014709",
-   "k": "아이젠코트, 요르단강 서안지구 교회 공격을 이스라엘의 이미지를 훼손하는 '테러 행위'라고 규정"
+   "t": "Saudi Arabia condemns Israeli settler attacks on churches in West Bank",
+   "u": "https://www.arabnews.com/middle-east/saudi-arabia-condemns-israeli-settler-attacks-on-churches-in-west-bank-3014735"
   },
   {
    "s": "CNA",
-   "t": "Indonesian sovereign fund executive resigns as profits lag",
-   "u": "https://www.channelnewsasia.com/asia/indonesia-pandu-sjahrir-danantara-sovereign-fund-resign-6595796",
-   "k": "이익이 부진하자 인도네시아 국부펀드 임원이 사임하다"
+   "t": "Eni-Petronas JV Searah gets investment-grade ratings from S&P, Fitch",
+   "u": "https://www.channelnewsasia.com/business/eni-petronas-jv-searah-gets-investment-grade-ratings-sp-fitch-6595976"
   },
   {
    "s": "Straits Times",
    "t": "Australia suffering worst housing market downturn since 1980s",
-   "u": "https://www.straitstimes.com/business/property/australia-suffering-worst-housing-market-downturn-since-1980s",
-   "k": "호주, 1980년대 이후 최악의 주택 시장 침체 겪고 있어"
+   "u": "https://www.straitstimes.com/business/property/australia-suffering-worst-housing-market-downturn-since-1980s"
   },
   {
    "s": "Bangkok Post",
-   "t": "Thailand plans incentives for 200,000 vehicle trade-ins",
-   "u": "https://www.bangkokpost.com/business/general/3364461/thailand-plans-incentives-for-200000-vehicle-tradeins",
-   "k": "태국, 20만 대의 차량 보상 판매에 대한 인센티브 계획"
+   "t": "PTT names Suchat Ramarch as next chief executive",
+   "u": "https://www.bangkokpost.com/business/general/3364500/ptt-names-suchat-ramarch-as-next-chief-executive"
   },
   {
    "s": "Euronews",
    "t": "Nvidia's Jensen Huang to face questions on Capitol Hill over national security risks",
-   "u": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-to-face-questions-on-capitol-hill-over-national-security-risks",
-   "k": "엔비디아의 젠슨 황 CEO, 국가 안보 위험에 대한 의회 질의에 직면"
+   "u": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-to-face-questions-on-capitol-hill-over-national-security-risks"
   },
   {
    "s": "MercoPress",
    "t": "Brazil and Venezuela agree to restart negotiations on a new trade agreement",
-   "u": "https://en.mercopress.com/2026/12/01/brazil-and-venezuela-agree-to-restart-negotiations-on-a-new-trade-agreement?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "브라질과 베네수엘라, 새로운 무역 협정에 대한 협상 재개에 합의"
+   "u": "https://en.mercopress.com/2026/12/01/brazil-and-venezuela-agree-to-restart-negotiations-on-a-new-trade-agreement?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Argentina’s YPF moves ahead with US$24-billion LNG plant",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-ypf-moves-ahead-with-us24-billion-lng-plant.phtml",
-   "k": "아르헨티나 YPF, 240억 달러 규모의 LNG 플랜트 건설 추진"
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-ypf-moves-ahead-with-us24-billion-lng-plant.phtml"
   },
   {
    "s": "SCMP",
-   "t": "China’s WuXi AppTec opens largest US factory as geopolitical risks loom for biotech",
-   "u": "https://www.scmp.com/business/china-business/article/3376400/chinas-wuxi-apptec-opens-largest-us-factory-geopolitical-risks-loom-biotech",
-   "k": "중국의 우시 앱텍, 미국 최대 공장 개설... 바이오테크 분야에 지정학적 위험이 다가오는 가운데"
+   "t": "Hong Kong stocks face bumpy start to 2027 before gains speed up, Goldman says",
+   "u": "https://www.scmp.com/business/markets/article/3376455/hong-kong-stocks-face-bumpy-start-2027-gains-speed-goldman-says"
   },
   {
    "s": "Economic Times",
-   "t": "Gold down by ₹51K from January high: Should you buy?",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-mcx-spot-price-in-november-down-by-rs-50400/10g-from-january-all-time-high-is-it-the-right-time-to-accumulate/articleshow/136286537.cms",
-   "k": "금값이 1월 고점 대비 ₹51,000 하락: 지금이 매수 시기일까요?"
+   "t": "PNB, Bank of India hike MCLR from December 1",
+   "u": "https://economictimes.indiatimes.com/wealth/borrow/pnb-and-bank-of-india-hike-mclr-from-december-1-2026-check-revised-lending-rates/articleshow/136324340.cms"
   },
   {
    "s": "CNN",
-   "t": "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmFSRWsyb253YWJTSWxYcDdyUE40R3F4czUxOFJGNnJnU0ZSWnkySXhRMWhjQ1BYMmp2YTNvUjZ6OHJtT2MzSkpwSTZ5YjhHanBScElZMmJzXzcwZ0k1d2JOYUVHSWMyXzdXNXkyWW85eXBsaDhkUVQ1ay12SlYtajRGeVVBT2lVQlMzUEM0eXBtUnc0VWZiMkxLMFNNU0lRcnBGM0tublM4cDdza3dBTkdGaU1sQ3N3ZFoxWkZXaw?oc=5",
-   "k": "트럼프 대통령을 무시한 지 몇 주 후, 북한의 김정은 위원장은 중국에서 레드카펫 대우를 받았다. 그것이 중요한 이유입니다."
+   "t": "Analysis: Trump is laying the ground for a GOP revolt over AI | CNN Politics",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGVYUUZTb3IzU055UVJTQjlwcmJuMEpBUDBEWklhbjVGTmpUMXVwSklfWGZYaGJBUWl5R2I2bjljQmFXRXIxdnE3UHpZTFVuM2wySTFoMkdudzZaWnVJNWNJalJkZ2Vib0x2SVMyajJ6SlhOSE9ralpkcl8wRUxRY1I4Zw?oc=5"
   },
   {
    "s": "CNN",
-   "t": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96QVJ5bkNsQ0JvUnVoTEo3ODRRVy1kVUpLd1VYOUVWRC03aUVPMXp2MHJ2LXQwaXVFYVllSEk0X2JmMTBLTWVTTXk0QzAyczRsamZqbzJaNXNkTXZYYW9DVXpkM2NxYTFiNFI5enE0bmxsblRPWnlMMlN2OA?oc=5",
-   "k": "앤트로픽의 AI, 데이터 보호 암호화를 공격하는 이론적 방법을 발견하다"
+   "t": "Ex-Anthropic researcher believes ‘self-policing is not enough’",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcE1IZ0lkT1FUMU5jMWlaeDRGb3hTWnMxR1VXaV9kS0NMNVRIMkI5NkhpTlRSaXFXYWRLclVXTVZ6NzlKbTJpallEdUxhbGFZTm16YXhva2RMY3RsNW9KTk8yZk1IQUQ0aS1hdmZxSHJnVDFRd0lsaDJEdTMwd2RZUEt6cjZFWVFpZWRlUnpzNHJTWFJDaDBkQmx5YUpmN3RBZllabC1vVnNEMWV4a1lF?oc=5"
   },
   {
    "s": "BBC",
    "t": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-   "u": "https://www.bbc.co.uk/news/articles/cw9876v28l8no",
-   "k": "우체국 호라이즌 스캔들 피해자가 15명의 용의자를 대상으로 한 조사에 대해 조치를 촉구하다"
+   "u": "https://www.bbc.co.uk/news/articles/cw9876v28l8no"
   },
   {
    "s": "BBC",
-   "t": "Anthropic says it has found potential flaws in encryption technology",
-   "u": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
-   "k": "앤트로픽, 암호화 기술에서 잠재적 결함을 발견했다고 밝혀"
+   "t": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+   "u": "https://www.bbc.co.uk/news/articles/cjn50165p149o"
   },
   {
    "s": "CNBC",
-   "t": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-   "u": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-   "k": "S&P 500 지수 하락장, AI가 인플레이션을 이길 수 있을까? 펀드 매니저의 가장 '놀라운' 2027년 예측"
+   "t": "NATO member Estonia closes road border with Russia, says other countries may follow",
+   "u": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
   },
   {
    "s": "CNBC",
    "t": "Bill Ackman sees a ‘bull run’ to end 2026",
-   "u": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-   "k": "빌 애크먼, 2026년 말까지 '강세장' 전망"
+   "u": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
   },
   {
    "s": "Guardian",
-   "t": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
-   "u": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-   "k": "‘탈출하기 거의 불가능’: 아마존이 수백만 명의 고객을 확보한 후 그들을 꼼짝 못하게 만든 방법"
+   "t": "Ticket resale websites to face huge fines as Burnham fast-tracks touting legislation",
+   "u": "https://www.theguardian.com/money/2026/dec/01/touting-legislation-ticket-resale-websites-fines"
   },
   {
    "s": "MarketWatch",
-   "t": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
-   "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "k": "'우리는 변호사를 선임했습니다': 제 여동생이 부모님의 180만 달러 상당의 유산을 탕진했습니다. 그녀가 어떻게 했는지 알아보겠습니다."
+   "t": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+   "u": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Investigators Drop Criminal Probe of Khachaturyan Sisters",
-   "u": "https://www.themoscowtimes.com/2026/11/30/investigators-drop-criminal-probe-of-khachaturyan-sisters-a812406",
-   "k": "수사관들이 하차투랸 자매에 대한 형사 수사를 중단하다"
+   "u": "https://www.themoscowtimes.com/2026/11/30/investigators-drop-criminal-probe-of-khachaturyan-sisters-a812406"
   },
   {
    "s": "TASS",
-   "t": "Risks in South China Sea increase importance of northern routes — minister",
-   "u": "https://tass.com/economy/2227413",
-   "k": "남중국해의 위험으로 북극 항로의 중요성 증가 — 장관"
+   "t": "IN BRIEF: Key statements by Bank of Russia’s Governor at 'Russia Calling!' Forum",
+   "u": "https://tass.com/economy/2227421"
   },
   {
-   "s": "Al Jazeera",
-   "t": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
-   "u": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
-   "k": "캐나다, 'AI 기반' 사이버 공격 후 일부 웹사이트가 오프라인 상태가 될 수 있다고 밝혀"
+   "s": "Arab News",
+   "t": "Saudi entertainment sector sees double-digit growth in registrations",
+   "u": "https://www.arabnews.com/business/saudi-entertainment-sector-sees-double-digit-growth-in-registrations-3014725"
   }
  ]
 }
