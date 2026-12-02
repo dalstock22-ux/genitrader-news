@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:21:12+09:00",
+  "updated": "2026-12-02T12:02:33+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,10 +48,38 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.762%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202096400008",
+      "published": "2026-12-02T11:40:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "코스피, 2%대 오르며 5,400선 등락…외인, 1조원 이상 순매수",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202089100008",
+      "published": "2026-12-02T11:18:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "LH, 내년 64.8조 '역대 최대' 투자…택지 확보에 29.8조",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612024247i",
+      "published": "2026-12-02T11:17:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "\"빚 갚기용\"…엘앤에프, 2000억 CB 발행에 장중 8%대 급락",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120241456",
       "published": "2026-12-02T11:02:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "허위 계약으로 시세 조작?…국토부, 미등기 아파트 전수조사",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612023860i",
+      "published": "2026-12-02T11:00:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -61,11 +89,25 @@
       "published": "2026-12-02T10:49:00+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "바클레이스 \"AI 투자 수요 여전…2027년 증시 붕괴 없다\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612023863i",
+      "published": "2026-12-02T10:03:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "5차 철도망 103조…수서~평택 등 '병목 3곳' 선로 늘린다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612023773i",
       "published": "2026-12-02T09:40:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "오픈AI, 몸값 낮춰도 투자 유치 난항…상장 내년으로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612023395i",
+      "published": "2026-12-02T08:23:00+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202611275027i",
       "published": "2026-11-28T07:20:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국민연금 적립금 석달만에 202조원↓…3분기 수익률 13%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261127153400530",
-      "published": "2026-11-27T18:02:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'증안펀드 증액' 기대에 코스닥 급등",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112754441",
-      "published": "2026-11-27T17:43:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "미국도 벌벌 떨게 하더니…잘나가던 중국 AI '뜻밖의 근황'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112754071",
-      "published": "2026-11-27T17:36:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"담보 잡은 AI칩, 우주 보낸다고?\"…스페이스X 채권단 제동",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112753501",
-      "published": "2026-11-27T17:29:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "도쿄전력 \"전력망에 10조엔 투자…美 데이터센터 유치\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112753541",
-      "published": "2026-11-27T17:28:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 집값 16억 넘자 '생존 매수'…짐 싸서 몰려간 곳은",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112752531",
-      "published": "2026-11-27T17:11:00+09:00"
     }
   ]
 }
