@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-02T21:40+09:00",
+ "updated": "2026-12-02T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Dramatic rescue over rushing water near Los Angeles",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3pnOUlYMkZBcS1OOTItTExrY3BiSk5VUWMtUnRtN3hCUUlIUThSRVJJMlBIZ2NtZUNRVjdXcmNwQm00SkJIdTFWQXpmU2JSSU9TZDVUVjZXV3RKLTdPTEsyZWZTR0JQblNzVkhqdFdpT2lrRG5GczNDUmNSQWxaeG1mcFVYWTMtZGFLR2xvSUNSVGly?oc=5"
+   "t": "Nvidia’s top lawyer helped shape US chip policy. Now lawmakers want answers",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlVRSThsdlAtSC13UF9nMndOOU5LVlpVZk9MeXhRUElJazJJbV9Gb1BfNVhZMDFVaGxwRzNHUDBpdHYwYU5ieEcySXAyY2V4cTl3X0NfMi1DZ0F3dk5ENVYyOHRIT1NWajlHTnN0MEZ4Zkc5U0JtMVVkSDNUWE9UQ3laUkp1d0VCTkZhOXF6elJjUQ?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "Iran says attacks on data centers would threaten a Great Depression. Experts disagree",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3VPT2c5VFh6YVpONkdScnZzYlgwX29LbnNxeXQzWkN2X3ZfYmFraDJROVh6b3VJbHVxZ1pIMWFzcU80bS1uSk4zbGt1NXQ0bWcwVWo1eklSQlVHdTNHcmZNS1lNVnZObDZFOVlyMFM1b0ZXM0RZekxpT18wM3FZUW1zcmpBRUp3VE5MNQ?oc=5"
   },
   {
    "s": "BBC",
@@ -19,23 +24,23 @@
   },
   {
    "s": "CNBC",
-   "t": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "u": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+   "t": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+   "u": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html"
   },
   {
    "s": "CNBC",
-   "t": "China restricts exports of humanoid robots — and underlying tech",
-   "u": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+   "t": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+   "u": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html"
   },
   {
    "s": "Guardian",
-   "t": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
-   "u": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes"
+   "t": "Universal credit online platform available again after DWP hack",
+   "u": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack"
   },
   {
    "s": "MarketWatch",
-   "t": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
-   "u": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1?mod=mw_rss_topstories"
+   "t": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+   "u": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -44,18 +49,13 @@
   },
   {
    "s": "TASS",
-   "t": "Scientists prove giant oil deposits probable in Western Siberia",
-   "u": "https://tass.com/science/2228235"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Israeli forces launch West Bank settlements operation after church attacks",
-   "u": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
+   "t": "Sovcomflot to invest $800 mln annually under approved strategy — Deputy CEO",
+   "u": "https://tass.com/economy/2228279"
   },
   {
    "s": "Arab News",
-   "t": "GCC stocks rebound 7.6% after 2 months of declines: Kamco Invest",
-   "u": "https://www.arabnews.com/finance/gcc-stocks-rebound-76-after-2-months-of-declines-kamco-invest-3014882"
+   "t": "AI hackathon honors winning teams in Riyadh",
+   "u": "https://www.arabnews.com/saudi-arabia/ai-hackathon-honors-winning-teams-in-riyadh-3014905"
   },
   {
    "s": "CNA",
@@ -64,8 +64,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "Hearing healthcare group WSA opens Tai Seng lab to tailor devices for Asia",
-   "u": "https://www.straitstimes.com/business/hearing-healthcare-group-wsa-opens-tai-seng-lab-to-tailor-devices-for-asia"
+   "t": "Singapore factory activity rises in November as manufacturers push to fulfil higher orders",
+   "u": "https://www.straitstimes.com/business/spore-factory-activity-rises-in-november-as-manufacturers-push-to-fulfil-higher-orders"
   },
   {
    "s": "Bangkok Post",
@@ -74,18 +74,13 @@
   },
   {
    "s": "Euronews",
-   "t": "Italian antitrust clears Intesa Sanpaolo's takeover of Monte dei Paschi with strict conditions",
-   "u": "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi"
+   "t": "Public sector strike in Portugal shuts schools, delays surgeries and consultations",
+   "u": "https://www.euronews.com/2026/12/02/public-sector-strike-in-portugal-shuts-schools-delays-surgeries-and-consultations"
   },
   {
    "s": "MercoPress",
    "t": "Warren Buffett, the world's most famous investor, dies at 96",
    "u": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Inter-American Development Bank pledges US$6 billion for Argentina through 2027",
-   "u": "https://www.batimes.com.ar/news/economy/idb-pledges-us6-billion-to-argentina-through-2027.phtml"
   },
   {
    "s": "SCMP",
@@ -94,8 +89,13 @@
   },
   {
    "s": "Economic Times",
-   "t": "SBI vs ex-employee: Why bank has to pay Rs 50 lakh",
-   "u": "https://economictimes.indiatimes.com/wealth/legal/will/retired-banker-vs-sbi-71-year-old-wins-over-rs-50-lakh-compensation-as-bank-failed-to-return-his-property-papers-3-takeaways-for-home-loan-borrowers/articleshow/136364029.cms"
+   "t": "Anand Mahindra shares the real Warren Buffett lesson",
+   "u": "https://economictimes.indiatimes.com/news/india/warren-buffett-built-a-fortune-anand-mahindra-says-his-biggest-lesson-came-from-elsewhere/articleshow/136374359.cms"
+  },
+  {
+   "s": "CNN",
+   "t": "Dramatic rescue over rushing water near Los Angeles",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3pnOUlYMkZBcS1OOTItTExrY3BiSk5VUWMtUnRtN3hCUUlIUThSRVJJMlBIZ2NtZUNRVjdXcmNwQm00SkJIdTFWQXpmU2JSSU9TZDVUVjZXV3RKLTdPTEsyZWZTR0JQblNzVkhqdFdpT2lrRG5GczNDUmNSQWxaeG1mcFVYWTMtZGFLR2xvSUNSVGly?oc=5"
   },
   {
    "s": "CNN",
@@ -114,23 +114,24 @@
   },
   {
    "s": "CNBC",
-   "t": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-   "u": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+   "t": "Private companies added 76,000 jobs in November, close to expectations",
+   "u": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
   },
   {
    "s": "CNBC",
-   "t": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "u": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+   "t": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+   "u": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+   "k": "젠슨 황의 엔비디아 복귀는 미-중 AI 경쟁이 칩 그 이상임을 보여줍니다."
   },
   {
    "s": "Guardian",
-   "t": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
-   "u": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw"
+   "t": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
+   "u": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes"
   },
   {
    "s": "MarketWatch",
-   "t": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-   "u": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories"
+   "t": "ADP says businesses created mild 76,000 new jobs in November. It’s still a low-hire low fire labor market.",
+   "u": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -139,13 +140,13 @@
   },
   {
    "s": "TASS",
-   "t": "Russian business moving from individual inclusion practices to systemic work",
-   "u": "https://tass.com/economy/2228233"
+   "t": "Thailand interested in importing Russian beef, raw materials for animal feed",
+   "u": "https://tass.com/economy/2228259"
   },
   {
    "s": "Arab News",
-   "t": "Saudi minister leads delegation to Asia forum to deepen investment ties",
-   "u": "https://www.arabnews.com/world/saudi-minister-leads-delegation-to-asia-forum-to-deepen-investment-ties-3014888"
+   "t": "GCC stocks rebound 7.6% after 2 months of declines: Kamco Invest",
+   "u": "https://www.arabnews.com/finance/gcc-stocks-rebound-76-after-2-months-of-declines-kamco-invest-3014882"
   },
   {
    "s": "CNA",
