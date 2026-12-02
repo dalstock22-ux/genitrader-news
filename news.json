@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:02:33+09:00",
+  "updated": "2026-12-02T18:11:22+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "부동산",
+      "title": "등록임대주택, LH에 팔면 양도세 2억 감면",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120254411",
+      "published": "2026-12-02T17:58:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "마벨, 호실적에도 주가 급락한 까닭",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120254311",
+      "published": "2026-12-02T17:45:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "국토부 '집값 띄우기' 잡는다…미등기 아파트 거래 전수조사",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120252631",
+      "published": "2026-12-02T17:18:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "3분기 낸드플래시 매출 25% 증가…일본 키옥시아 3위 탈환",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202163800003",
+      "published": "2026-12-02T17:14:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 정부, 엔비디아 주주 되나…'지분 인수설'에 주가 들썩 [이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612025283i",
+      "published": "2026-12-02T17:06:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "추경호 현장 행정으로 국내생산세액공제 대상에 '전기차' 포함",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202154500053",
+      "published": "2026-12-02T17:05:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "국고채 금리 일제히 상승…3년물 장중 연 3.762%",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202611262188i",
       "published": "2026-11-28T13:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피 5000선 뚫을까…증안펀드·젠슨 황에 쏠린 눈[다음주 주요변수 미리보기]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611275312i",
-      "published": "2026-11-28T12:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "중국이 쓰던 GPU, 미국에 쏟아진다…젠슨 황 스캔들의 나비효과 [김인엽의 AI프런티어]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611274543i",
-      "published": "2026-11-28T10:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"빅테크에 다 뺏겼다\"…비명 지르는 美 방산업계",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112859087",
-      "published": "2026-11-28T09:46:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[다음주 경제] 증안펀드 가동 윤곽…한은 잠재성장률 추정치도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261128017000002",
-      "published": "2026-11-28T08:24:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 \"내가 원할 때 언제든 전쟁 끝낼 것\"…이란 압박",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112857907",
-      "published": "2026-11-28T07:33:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "증안펀드 기대로 8% 뛴 코스닥…현 시점 투자전략 짜보니",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611275027i",
-      "published": "2026-11-28T07:20:00+09:00"
     }
   ]
 }
