@@ -1,21 +1,26 @@
 {
- "updated": "2026-12-02T09:40+09:00",
+ "updated": "2026-12-02T10:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Warren Buffett, legendary investor, dies at 96",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNaUxHTE9SSjJFWmpaTUhia1I5Y3BZNlgzUFM4bDh3cVIzLURtNWlaRWJxTTZZb3NlVlhSSzZzdmt4TFA4UWl0VXFNbnBXOWV1MFBrVHVsQ3lqallzeFBqMUJkcmJEb0dkOWc2QlBPMzNPRXd3?oc=5"
+   "t": "‘Going quiet’: Read one of Warren Buffett’s final letters to shareholders",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUW5wZmNyMk5hc1o5a1BrZjc0ZWlTazRjYVJCczNuUXRYXzh0cVpCZTdCRzMtTkYwSjE5eVZQaE9TakhvLUZRQ0JhRHR6U2xXOTFnclRNUHVwdG9hQlFidVBlS3M2RHU3cnRHNWZVUEp2d3V5OXFISnRNYlZDbmphenI3cTNoUUxIZm5Jeg?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-   "u": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko"
+   "t": "Could hackers take control of your car?",
+   "u": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o"
   },
   {
    "s": "BBC",
    "t": "New Ghana banknote to be changed after complaints it featured wrong sister",
    "u": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo"
+  },
+  {
+   "s": "CNBC",
+   "t": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+   "u": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
   },
   {
    "s": "CNBC",
@@ -29,8 +34,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-   "u": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories"
+   "t": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+   "u": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -44,8 +49,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
-   "u": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss"
+   "t": "Warren Buffett, legendary investor, dies at 96",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -54,8 +59,8 @@
   },
   {
    "s": "CNA",
-   "t": "Singapore Airlines backs Air India with up to US$936 million capital injection",
-   "u": "https://www.channelnewsasia.com/business/singapore-airlines-backs-air-india-capital-injection-6596331"
+   "t": "Police investigating after photos of youths with modified Singapore flag circulate online",
+   "u": "https://www.channelnewsasia.com/singapore/police-investigate-youths-modified-flag-6597706"
   },
   {
    "s": "Straits Times",
@@ -64,8 +69,8 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Investing legend Warren Buffett dead at 96",
-   "u": "https://www.bangkokpost.com/business/general/3364949/investing-legend-warren-buffett-dead-at-96"
+   "t": "Warren Buffett: billionaire investor with simple tastes",
+   "u": "https://www.bangkokpost.com/business/general/3364944/warren-buffett-billionaire-investor-with-simple-tastes"
   },
   {
    "s": "Euronews",
@@ -93,19 +98,9 @@
    "u": "https://economictimes.indiatimes.com/news/india/zakir-naik-declared-fugitive-economic-offender-by-mumbai-court/articleshow/136346276.cms"
   },
   {
-   "s": "CNN",
-   "t": "What’s holiday shopping really costing you?",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWkNJMzFvaGxfUjNKN2NSeFQ0LUM5QVhBTU5BelQzZ0ctRnZXd2IzOExaanpWQnQ1X2NXZVVwaU42R01wWnp5cVZrLVBQOERhYWtZcFRZZHY0ZWt5SXlKOGdCVWEzU0pTVjQycXV4bDA?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Speaker Johnson forced to pull stock trading bill after GOP revolt",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TTzhGRmQ2cnprSlFFbjBQb1Vzc1U1Q2xTUmw3U281UTFyZjREc3JJZVB4R2dod3ZSRk9hLUd4bWtwcWNYQmtVLWhFeTh6azdsaHhBRTYxRUdneG90S3BUbEJyVTdJQmxWNjNJcEtTVGxuYnhTVE4zQg?oc=5"
-  },
-  {
    "s": "BBC",
-   "t": "Discount retailer Poundstretcher up for sale, boss tells staff",
-   "u": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o"
+   "t": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+   "u": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko"
   },
   {
    "s": "BBC",
@@ -114,8 +109,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump Account 'Invest America Fund' will allow donors to pool funds",
-   "u": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html"
+   "t": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "u": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
   },
   {
    "s": "CNBC",
@@ -129,8 +124,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-   "u": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories"
+   "t": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+   "u": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -144,13 +139,18 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
-   "u": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss"
+   "t": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+   "u": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "UK warns Israel of further sanctions unless aid restrictions on Gaza are lifted",
    "u": "https://www.arabnews.com/world/uk-warns-israel-of-further-sanctions-unless-aid-restrictions-on-gaza-are-lifted-3014813"
+  },
+  {
+   "s": "CNA",
+   "t": "‘Tech for good’: China launches nationwide AI education campaign in schools",
+   "u": "https://www.channelnewsasia.com/east-asia/china-launches-ai-education-school-campaign-6597831"
   }
  ]
 }
