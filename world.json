@@ -1,7 +1,12 @@
 {
- "updated": "2026-12-02T11:40+09:00",
+ "updated": "2026-12-02T12:40+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "‘Willful blindness’: Lawmakers slam Jensen Huang for unsatisfying answers on Nvidia scandal, chip smuggling",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEFOY1R0QUd5QktkWXBZc2FWTFJ0SVhmV3VOeUU5MXVOdWNXcHg1enhHQkFESmVUTkh0MjJ3cUVxM1VOTU5ONXhaT0I5djg0WWJfcm9PUGxucEVUdE9qVmVyN3ZaXzdEdW5GY1VfWjNzLXNuNjE1NU92NTl2a05ablU4UmxwM2hWSUE?oc=5"
+  },
   {
    "s": "CNN",
    "t": "‘Going quiet’: Read one of Warren Buffett’s final letters to shareholders",
@@ -49,8 +54,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Warren Buffett, legendary investor, dies at 96",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss"
+   "t": "US business leaders pay tribute to legendary investor Warren Buffett",
+   "u": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -59,13 +64,13 @@
   },
   {
    "s": "CNA",
-   "t": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
-   "u": "https://www.channelnewsasia.com/business/buffett-big-bet-japan-trading-companies-nikkei-rally-6597881"
+   "t": "South Korea to introduce public AI service on Dec 15, minister says",
+   "u": "https://www.channelnewsasia.com/east-asia/south-korea-public-ai-service-dec-15-6597936"
   },
   {
    "s": "Straits Times",
-   "t": "Wall St ends higher as bruised AI trade steadies",
-   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-as-bruised-ai-trade-steadies"
+   "t": "A US$4 billion market with a few stocks is Asia’s second-best performer",
+   "u": "https://www.straitstimes.com/business/a-us4-billion-market-with-a-few-stocks-is-asias-second-best-performer"
   },
   {
    "s": "Bangkok Post",
@@ -79,8 +84,8 @@
   },
   {
    "s": "MercoPress",
-   "t": "Brazil and Venezuela agree to restart negotiations on a new trade agreement",
-   "u": "https://en.mercopress.com/2026/12/01/brazil-and-venezuela-agree-to-restart-negotiations-on-a-new-trade-agreement?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "t": "Warren Buffett, the world's most famous investor, dies at 96",
+   "u": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
@@ -96,6 +101,11 @@
    "s": "Economic Times",
    "t": "Top tech and startup stories to start your day with",
    "u": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deloittes-acquiring-rocket-it-firms-pivot-to-new-geographies/articleshow/136353956.cms"
+  },
+  {
+   "s": "CNN",
+   "t": "Warren Buffett, legendary investor, dies at 96",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyNVVPQzlsak1oT3lLaFZkTHdUOTJicXkxT08ya3VweXQ1X2hyNHBDMlhLOXd4cnNqWk5WeEFJZjVYUkRUYjJoRTNHeENPT2xzTEF6alpuN1N1ZmNkUlZLYWVGVm1uWlR3a2dsWjR6NA?oc=5"
   },
   {
    "s": "BBC",
@@ -133,24 +143,14 @@
    "u": "https://www.themoscowtimes.com/2026/11/30/russian-central-bank-suspends-crypto-operations-for-unfriendly-foreigners-a812412"
   },
   {
-   "s": "TASS",
-   "t": "EU military boards ship supposedly carrying Russian oil in Arabian Sea — Kallas",
-   "u": "https://tass.com/world/2227911"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
-   "u": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss"
-  },
-  {
    "s": "Arab News",
    "t": "UK warns Israel of further sanctions unless aid restrictions on Gaza are lifted",
    "u": "https://www.arabnews.com/world/uk-warns-israel-of-further-sanctions-unless-aid-restrictions-on-gaza-are-lifted-3014813"
   },
   {
    "s": "CNA",
-   "t": "Police investigating after photos of youths with modified Singapore flag circulate online",
-   "u": "https://www.channelnewsasia.com/singapore/police-investigate-youths-modified-flag-6597706"
+   "t": "Commentary: Warren Buffett, titan of the investment world, taught the power of patience in markets",
+   "u": "https://www.channelnewsasia.com/commentary/warren-buffett-investing-world-titan-stock-market-principles-6597921"
   }
  ]
 }
