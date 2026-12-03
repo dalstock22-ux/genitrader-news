@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T00:40+09:00",
+ "updated": "2026-12-04T01:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlcxWUVEZkxrVU55Q2VpNW5jblVpUVNtNFlzY0FoanItZHlCcDl0X0VUakQtdGc0VmlqNXdjU3VJU2NISlpPV3Vnd2t3WHdxdl9kMlBtZHRtcm5BYWc5dUZmMmt5N0JnTzVLQ3dHc3FTbG56VGJIOVBaMWtwVXhjRlJSNlAwVmhRWEdObWlR?oc=5"
+   "t": "Federal regulator proposes sportsbook-style consumer protections for prediction markets",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1hxSU5mWHhqQkZieW50VzNFbnhwUU5TVFpnVk5aTVJFc3NRZm5Eb0pOdmJzOXRITXgxYlZ0MUdMM2hGaW10RnpER0N6NmE0bFAyRUE0a1R0SHdZbHlRVUdFZGtDWXdRWEVpbS1IZlNpN1RVYW5adXQ4M29fTEF3V2x0RlN0WElkY3BqZWlHaHRqQQ?oc=5"
   },
   {
    "s": "BBC",
@@ -14,23 +14,23 @@
   },
   {
    "s": "CNBC",
-   "t": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-   "u": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+   "t": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+   "u": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
   },
   {
    "s": "CNBC",
-   "t": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+   "t": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
    "u": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
   },
   {
    "s": "Guardian",
-   "t": "Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy – live",
-   "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+   "t": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+   "u": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
   },
   {
    "s": "MarketWatch",
-   "t": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
-   "u": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories"
+   "t": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -39,23 +39,23 @@
   },
   {
    "s": "TASS",
-   "t": "Hungary is provided with oil owing to deliveries via Druzhba, Adria — minister",
-   "u": "https://tass.com/economy/2229177"
+   "t": "US Department of Commerce renews cancellation of S7 Airlines’ export privileges",
+   "u": "https://tass.com/economy/2229209"
   },
   {
    "s": "Al Jazeera",
-   "t": "US oil reserve hits lowest level in more than four decades",
-   "u": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss"
+   "t": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
+   "u": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia tops global rankings for AI use in healthcare",
-   "u": "https://www.arabnews.com/eye-on-ai/saudi-arabia-tops-global-rankings-for-ai-use-in-healthcare-3014466"
+   "t": "AI-powered investor communication deepens trust in Saudi markets",
+   "u": "https://www.arabnews.com/opinion/ai-powered-investor-communication-deepens-trust-in-saudi-markets-3014962"
   },
   {
    "s": "CNA",
-   "t": "Governments, central banks push for encryption upgrade plans as AI risks mount",
-   "u": "https://www.channelnewsasia.com/business/governments-central-banks-push-encryption-upgrade-plans-ai-risks-mount-6602886"
+   "t": "Explainer-Why the race is on to protect encryption from AI and quantum computers",
+   "u": "https://www.channelnewsasia.com/business/explainer-why-race-protect-encryption-ai-and-quantum-computers-6602986"
   },
   {
    "s": "Straits Times",
@@ -69,7 +69,7 @@
   },
   {
    "s": "Euronews",
-   "t": "AI helps African exporters navigate trade rules {Business Africa}",
+   "t": "AI helps African exporters navigate trade rules [Business Africa]",
    "u": "https://www.euronews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa"
   },
   {
@@ -89,13 +89,18 @@
   },
   {
    "s": "Economic Times",
-   "t": "AI may save India's CCTV network a costly overhaul",
-   "u": "https://economictimes.indiatimes.com/ai/ai-insights/ai-upgrade-may-spare-indias-cctv-network-a-costly-overhaul/articleshow/136421137.cms"
+   "t": "Govt should be cautious on Budget tax cuts: ICRA",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-28-government-should-be-cautious-on-further-tax-cuts-economist-says/articleshow/136424776.cms"
   },
   {
    "s": "CNN",
-   "t": "Gen Z are treating themselves this holiday season, with more interest in luxury",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3MDQ5eEZHbDdMOW9BSHpXcGFVLUpvazgxMVJVXy1XTnVrOXhKaG5sMzQ0NU43czg3cmw5QnJTbDBVZFp4Q3FMNWVpOHp4MGVTbThMUHV0d2RidTU3dTVqRjZvQzhhMzFFQ2JaYXJNMHV5QkE0UVBqSXQ2TDhXQQ?oc=5"
+   "t": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlcxWUVEZkxrVU55Q2VpNW5jblVpUVNtNFlzY0FoanItZHlCcDl0X0VUakQtdGc0VmlqNXdjU3VJU2NISlpPV3Vnd2t3WHdxdl9kMlBtZHRtcm5BYWc5dUZmMmt5N0JnTzVLQ3dHc3FTbG56VGJIOVBaMWtwVXhjRlJSNlAwVmhRWEdObWlR?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "The Odds: Will the new Epstein bill become law?",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcEg5Qlhjb0hBdWF0eERidWZLYzQ2bWhqc1FwN3pWeHlzZXZzc2xuVEo0SEpab05ScHBlc3lITExjcUgtbUsxaERYczRweXhGSXVOVjZodEVmR2s2QVN0RWsxRWdwc3E0amVUTFA2R0pkam10Rklsd0UtU1p6ay13MnI3YmwzU0NiRkUteHdHX1dGS010QUE?oc=5"
   },
   {
    "s": "BBC",
@@ -109,8 +114,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Warren Buffett mourned as far more than a great investor",
-   "u": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html"
+   "t": "Bitcoin drops 8% as quantum security worries grow",
+   "u": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
   },
   {
    "s": "CNBC",
@@ -119,13 +124,13 @@
   },
   {
    "s": "Guardian",
-   "t": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened",
-   "u": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates"
+   "t": "Jensen Huang says he believes Nvidia chips are smuggled as lawmakers grill CEO on national security issues – live",
+   "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
   },
   {
    "s": "MarketWatch",
-   "t": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
-   "u": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories"
+   "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -134,23 +139,18 @@
   },
   {
    "s": "TASS",
-   "t": "Putin’s Direct Line receives more than 1 million submissions",
-   "u": "https://tass.com/society/2229167"
+   "t": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
+   "u": "https://tass.com/politics/2229201"
   },
   {
    "s": "Al Jazeera",
-   "t": "LIVE: Nvidia CEO Jensen Huang testifies at Senate hearing on China chips",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss"
+   "t": "US oil reserve hits lowest level in more than four decades",
+   "u": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Palestinian Authority says Israel-held tax funds cannot go to Gaza Board of Peace",
-   "u": "https://www.arabnews.com/middle-east/palestinian-authority-says-israel-held-tax-funds-cannot-go-to-gaza-board-of-peace-3015080"
-  },
-  {
-   "s": "CNA",
-   "t": "Meta starts selling $299 Muse Charm AI device",
-   "u": "https://www.channelnewsasia.com/business/meta-starts-selling-299-muse-charm-ai-device-6602816"
+   "t": "Saudi Arabia tops global rankings for AI use in healthcare",
+   "u": "https://www.arabnews.com/eye-on-ai/saudi-arabia-tops-global-rankings-for-ai-use-in-healthcare-3014466"
   }
  ]
 }
