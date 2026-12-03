@@ -1,157 +1,186 @@
 {
- "updated": "2026-12-02T22:40+09:00",
+ "updated": "2026-12-03T11:52+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Nvidia’s top lawyer helped shape US chip policy. Now lawmakers want answers",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlVRSThsdlAtSC13UF9nMndOOU5LVlpVZk9MeXhRUElJazJJbV9Gb1BfNVhZMDFVaGxwRzNHUDBpdHYwYU5ieEcySXAyY2V4cTl3X0NfMi1DZ0F3dk5ENVYyOHRIT1NWajlHTnN0MEZ4Zkc5U0JtMVVkSDNUWE9UQ3laUkp1d0VCTkZhOXF6elJjUQ?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Iran says attacks on data centers would threaten a Great Depression. Experts disagree",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3VPT2c5VFh6YVpONkdScnZzYlgwX29LbnNxeXQzWkN2X3ZfYmFraDJROVh6b3VJbHVxZ1pIMWFzcU80bS1uSk4zbGt1NXQ0bWcwVWo1eklSQlVHdTNHcmZNS1lNVnZObDZFOVlyMFM1b0ZXM0RZekxpT18wM3FZUW1zcmpBRUp3VE5MNQ?oc=5"
+   "t": "\"Shark Tank\" investor reflects on Warren Buffett's life and legacy",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkhjOGZVQnJlY2ZWU0EtYmlnT21wUV8wMkpYNmVFTU1ndWhVVmg1cmNxS3h3V3libExhQWtoWHdLREdUMGdRWU1aOWZMTENyVVJCN3hNM25DRTBZLVA4WkRZSVdOSGllUWhBY0NkdUJTSWZwOGtqQ3dpa3E4TlN4a0FVVndLYm9FSE0xdjhkMF9TbWwwSThpWk5IUlpFME9FelJSbXJZcU9UMGp0YU9DekxzOExGdw?oc=5",
+   "k": "\"샤크 탱크\" 투자자가 워런 버핏의 삶과 유산에 대해 이야기합니다."
   },
   {
    "s": "BBC",
-   "t": "Where will Warren Buffett's billions go?",
-   "u": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o"
+   "t": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+   "k": "젠슨 황이 공개 청문회에 출석하면서 우리가 알게 된 것과 아직 모르는 것"
   },
   {
    "s": "BBC",
-   "t": "UK to sanction 'Russia's answer' to Starlink satellite system",
-   "u": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o"
+   "t": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+   "u": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o",
+   "k": "우에노 은행 파산 후 자금 세탁 혐의로 기소된 파라과이 전 영부인"
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-   "u": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html"
+   "t": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "u": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "k": "2032년까지 세계 경제에 순 8,900만 개의 신규 일자리가 창출될 전망이지만, 근로자들의 기술 격차가 심화될 것으로 예상됩니다."
   },
   {
    "s": "CNBC",
    "t": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-   "u": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html"
+   "u": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+   "k": "중국 전기차 업체, \"1~2년 내 로봇이 가사일을 할 수 있을 것\"이라고 밝힘"
   },
   {
    "s": "Guardian",
-   "t": "Universal credit online platform available again after DWP hack",
-   "u": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack"
+   "t": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
+   "u": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
+   "k": "AI 기반 감시 카메라에 대한 전국적인 반발로 Flock이 수백 명을 해고하다"
   },
   {
    "s": "MarketWatch",
-   "t": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-   "u": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories"
+   "t": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+   "u": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+   "k": "Snowflake의 주가가 급등한 이유는 예상치를 크게 웃도는 매출 전망치가 실적 부진을 상쇄했기 때문입니다."
   },
   {
    "s": "Moscow Times",
-   "t": "U.K. Sanctions Developer of Russian Starlink Rival",
-   "u": "https://www.themoscowtimes.com/2026/12/02/u-k-sanctions-developer-of-russian-starlink-rival-a812426"
+   "t": "Russia’s Economy Can Withstand Standoff With NATO, Kremlin Says",
+   "u": "https://www.themoscowtimes.com/2026/12/02/russia-s-economy-can-withstand-standoff-with-nato-kremlin-says-a812436",
+   "k": "크렘린, \"러시아 경제는 나토와의 대치 상황을 견딜 수 있다\"고 밝혀"
   },
   {
    "s": "TASS",
-   "t": "Sovcomflot to invest $800 mln annually under approved strategy — Deputy CEO",
-   "u": "https://tass.com/economy/2228279"
+   "t": "NATO commits to give Ukraine another $400 million for military needs — agency",
+   "u": "https://tass.com/world/2228523",
+   "k": "NATO, 우크라이나에 군사적 필요를 위한 추가 4억 달러 지원 약속 — 통신사"
   },
   {
-   "s": "Arab News",
-   "t": "AI hackathon honors winning teams in Riyadh",
-   "u": "https://www.arabnews.com/saudi-arabia/ai-hackathon-honors-winning-teams-in-riyadh-3014905"
+   "s": "Al Jazeera",
+   "t": "Priced out of paradise: Cape Town’s housing crisis",
+   "u": "https://www.aljazeera.com/news/2026/12/3/priced-out-of-paradise-cape-towns-housing-crisis?traffic_source=rss",
+   "k": "높은 집값으로 인해 낙원에서 쫓겨난 사람들: 케이프타운의 주택 위기"
   },
   {
    "s": "CNA",
-   "t": "'A philosophy to inherit': Singapore investment experts join global tributes to Warren Buffett",
-   "u": "https://www.channelnewsasia.com/singapore/investments-warren-buffett-tribute-6599076"
+   "t": "Hyundai Motor opens cutting-edge EV factory in South Korea",
+   "u": "https://www.channelnewsasia.com/business/hyundai-motor-opens-cutting-edge-ev-factory-in-south-korea-6600951",
+   "k": "현대자동차, 한국에 최첨단 전기차 공장 개소"
   },
   {
    "s": "Straits Times",
-   "t": "Singapore factory activity rises in November as manufacturers push to fulfil higher orders",
-   "u": "https://www.straitstimes.com/business/spore-factory-activity-rises-in-november-as-manufacturers-push-to-fulfil-higher-orders"
+   "t": "Fertility giant Monash IVF halts trading over ‘unauthorised data access’",
+   "u": "https://www.straitstimes.com/business/fertility-giant-monash-ivf-halts-trading-over-unauthorised-data-access",
+   "k": "불임 치료 전문 기업 모나시 IVF, '무단 데이터 접근'으로 거래 중단"
   },
   {
    "s": "Bangkok Post",
-   "t": "What Thailand needs to know before selecting SMR technology",
-   "u": "https://www.bangkokpost.com/business/general/3365050/what-thailand-needs-to-know-before-selecting-smr-technology"
+   "t": "Hyundai touts Thailand as heart of Southeast Asia",
+   "u": "https://www.bangkokpost.com/business/motoring/3365429/hyundai-touts-thailand-as-heart-of-southeast-asia",
+   "k": "현대차, 태국을 동남아시아의 중심지로 홍보"
   },
   {
    "s": "Euronews",
    "t": "Public sector strike in Portugal shuts schools, delays surgeries and consultations",
-   "u": "https://www.euronews.com/2026/12/02/public-sector-strike-in-portugal-shuts-schools-delays-surgeries-and-consultations"
+   "u": "https://www.euronews.com/2026/12/02/public-sector-strike-in-portugal-shuts-schools-delays-surgeries-and-consultations",
+   "k": "포르투갈 공공 부문 파업으로 학교 문 닫고 수술 및 진료 지연"
   },
   {
    "s": "MercoPress",
    "t": "Warren Buffett, the world's most famous investor, dies at 96",
-   "u": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "세계에서 가장 유명한 투자자인 워런 버핏이 96세의 나이로 사망했습니다."
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "‘Corralito’ – the bank freeze that brought down a government",
+   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/corralito-the-measures-that-sparked-a-middle-class-revolt-and-toppled-a-government.phtml",
+   "k": "'코랄리토' – 정부를 무너뜨린 은행 동결 조치"
   },
   {
    "s": "SCMP",
-   "t": "Despite slowing market, number of estate agents in Hong Kong grows for fourth month in a row",
-   "u": "https://www.scmp.com/business/article/3376528/despite-slowing-market-number-estate-agents-hong-kong-grows-4th-month-row"
+   "t": "How Buffett’s blockbuster BYD and PetroChina bets shaped a generation of Chinese investors",
+   "u": "https://www.scmp.com/business/china-business/article/3376639/how-buffetts-blockbuster-byd-and-petrochina-bets-shaped-generation-chinese-investors",
+   "k": "버핏의 대박 BYD 및 페트로차이나 투자가 한 세대의 중국 투자자들에게 미친 영향"
   },
   {
    "s": "Economic Times",
-   "t": "Anand Mahindra shares the real Warren Buffett lesson",
-   "u": "https://economictimes.indiatimes.com/news/india/warren-buffett-built-a-fortune-anand-mahindra-says-his-biggest-lesson-came-from-elsewhere/articleshow/136374359.cms"
+   "t": "Top tech and startup stories to start your day with",
+   "u": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/ai-cuts-startups-rd-costs-investors-trim-tech-stakes/articleshow/136396886.cms",
+   "k": "하루를 시작하기에 좋은 최고의 기술 및 스타트업 이야기"
   },
   {
    "s": "CNN",
-   "t": "Dramatic rescue over rushing water near Los Angeles",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3pnOUlYMkZBcS1OOTItTExrY3BiSk5VUWMtUnRtN3hCUUlIUThSRVJJMlBIZ2NtZUNRVjdXcmNwQm00SkJIdTFWQXpmU2JSSU9TZDVUVjZXV3RKLTdPTEsyZWZTR0JQblNzVkhqdFdpT2lrRG5GczNDUmNSQWxaeG1mcFVYWTMtZGFLR2xvSUNSVGly?oc=5"
+   "t": "Warren Buffett pledged to give away most of his fortune. Other billionaires aren’t eager to follow",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0JyeHhsUlppMzdlMjJJa3BvdGxPU2s4dEpJbTFGeTlobzc3TkwxaEkxLU5VR3dQSlVsbDhJRW9uVTk2ZncxWElWLXJ2bEJKMXd0cmU1LW9ieU5KTy1BdmZWeHhBZ1phV1k3ek41eUpVZGtXQ0MxY29aN0tMclBQT1VwTXJnRmEt?oc=5",
+   "k": "워런 버핏은 자신의 재산 대부분을 기부하겠다고 약속했습니다. 다른 억만장자들은 그의 뒤를 따르고 싶어 하지 않습니다."
   },
   {
    "s": "CNN",
-   "t": "Mark Cuban on the life and legacy of Warren Buffett",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcE1wdmhhY3ktSjhlWW5ybUFQaHhYZDlJUW1XcXlzdk9RU2c1SGd1R3RuRmZEY1NkRV9jMXhuSXhuOU50Zk54SVpleTZqNWQ4SjdyZ09HcWNLY1ZMT0tNWHhWU045WTNtdlUwcjVKWFhaVEJQOUVOc3Nqc3ZyeWNTdTVuRnYwYUJ6OFZBVEtkVEs?oc=5"
+   "t": "House Republicans close in on stock trading ban that would include the White House",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0tfejMwTXpPS0ZDcENueHNvWERpQnRxVy1ZOWtYNlJPLVZmZGtFenFmQTk0akU1OXkwUUd4RWJfaTliVHlpT29qSEpoemZvMEhtUHRuUGFNdGNIUWdvSjdiOTdkRTdKVzFyY0xPdWZVREZQMnpJanFacHAtWTI5Tg?oc=5",
+   "k": "하원 공화당, 백악관을 포함한 주식 거래 금지 조치에 가까워져"
   },
   {
    "s": "BBC",
-   "t": "Open second bank account in case of cyber shutdown, Britons told",
-   "u": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o"
+   "t": "'It used to be against my morals': The young defence entrepreneurs",
+   "u": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do",
+   "k": "'예전에는 제 도덕관에 어긋났죠': 젊은 방위산업 기업가들"
   },
   {
    "s": "BBC",
-   "t": "Watch: How Warren Buffett became a billionaire through investing",
-   "u": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o"
+   "t": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+   "u": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo",
+   "k": "남아프리카 공화국 경찰, 케이프타운에서 시신 122구가 발견된 후 장례식장 사기 사건 수사"
   },
   {
    "s": "CNBC",
-   "t": "Private companies added 76,000 jobs in November, close to expectations",
-   "u": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+   "t": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+   "u": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "k": "Nvidia 변호사 테터, 중국 스파이 용의자가 CEO 젠슨 황에게 취업을 요청했다고 증언: 믹스"
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
    "u": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-   "k": "젠슨 황의 엔비디아 복귀는 미-중 AI 경쟁이 칩 그 이상임을 보여줍니다."
+   "k": "젠슨 황의 엔비디아 복귀는 미-중 AI 경쟁이 칩 이상의 것을 의미함을 보여줍니다."
   },
   {
    "s": "Guardian",
-   "t": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
-   "u": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes"
+   "t": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+   "u": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+   "k": "AI가 웹사이트 트래픽을 감소시키면서 Business Insider가 직원 4분의 1을 감축할 예정"
   },
   {
    "s": "MarketWatch",
-   "t": "ADP says businesses created mild 76,000 new jobs in November. It’s still a low-hire low fire labor market.",
-   "u": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories"
+   "t": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+   "u": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+   "k": "Salesforce의 주가가 하락하면서 실적이 월스트리트의 AI 성장 우려를 자극합니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Gazprom Neft Reinstates Fuel Purchase Limits at Its Gas Stations",
-   "u": "https://www.themoscowtimes.com/2026/12/01/gazprom-neft-reinstates-fuel-purchase-limits-at-its-gas-stations-a812423"
+   "t": "U.K. Sanctions Developer of Russian Starlink Rival",
+   "u": "https://www.themoscowtimes.com/2026/12/02/u-k-sanctions-developer-of-russian-starlink-rival-a812426",
+   "k": "영국, 러시아 Starlink 경쟁사 개발자 제재"
   },
   {
-   "s": "TASS",
-   "t": "Thailand interested in importing Russian beef, raw materials for animal feed",
-   "u": "https://tass.com/economy/2228259"
-  },
-  {
-   "s": "Arab News",
-   "t": "GCC stocks rebound 7.6% after 2 months of declines: Kamco Invest",
-   "u": "https://www.arabnews.com/finance/gcc-stocks-rebound-76-after-2-months-of-declines-kamco-invest-3014882"
+   "s": "Al Jazeera",
+   "t": "Bernie Sanders calls AI a national emergency, urges bold action",
+   "u": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action?traffic_source=rss",
+   "k": "버니 샌더스, AI를 국가적 비상사태로 규정하고 대담한 조치를 촉구하다"
   },
   {
    "s": "CNA",
-   "t": "VinFast posts record quarterly revenue as EV deliveries double",
-   "u": "https://www.channelnewsasia.com/business/vinfast-posts-record-quarterly-revenue-ev-deliveries-double-6599216"
+   "t": "New scanning tech, more fittings: Home Improvement Programme 2 to target HDB flats around 60 to 70 years old",
+   "u": "https://www.channelnewsasia.com/singapore/home-improvement-programme-hip-2-older-hdb-flats-6596141",
+   "k": "새로운 스캔 기술, 더 많은 설비: 약 60~70년 된 HDB 아파트를 대상으로 하는 주택 개선 프로그램 2"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Fitch revises Malaysia’s outlook to positive, affirms BBB+ rating",
+   "u": "https://www.straitstimes.com/business/fitch-revises-malaysias-outlook-to-positive-affirms-bbb-rating",
+   "k": "피치, 말레이시아의 전망을 '긍정적'으로 상향 조정하고 BBB+ 등급을 유지"
   }
  ]
 }
