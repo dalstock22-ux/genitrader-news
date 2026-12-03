@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:11:22+09:00",
+  "updated": "2026-12-03T11:41:20+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "'저PBR 기업' 공개 효과?…지난달 11개사 자사주 취득·소각",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203087400008",
+      "published": "2026-12-03T11:25:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "코스피, 2%대로 상승폭 확대…5,500선 탈환 시도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203087100008",
+      "published": "2026-12-03T11:22:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 경제 'AI 엔진' 식나…월가 \"내년 성장 둔화, 금리 더 오른다\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120365877",
+      "published": "2026-12-03T10:08:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "10년 만에 씨마른 서울 전세…무주택자는 어디로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120363436",
+      "published": "2026-12-03T09:24:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "엔화 달러당 161엔대 '털썩'…원엔 환율은 19년만에 최저치로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612036208i",
+      "published": "2026-12-03T08:45:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "5차 철도망에 103조 투입…GTX 3개 노선 구축도 가속페달",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120254821",
+      "published": "2026-12-02T18:22:00+09:00"
+    },
     {
       "category": "부동산",
       "title": "등록임대주택, LH에 팔면 양도세 2억 감면",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026112965247",
       "published": "2026-11-29T09:06:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"단둥 철로 주변 가림막 등장\"…내달 초 북중정상회담 가능성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112965047",
-      "published": "2026-11-29T08:42:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "대만 지방선거서 야당 국민당 '11대10' 신승",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112964277",
-      "published": "2026-11-29T07:21:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "韓총리, 삼전·하이닉스에 \"채용 많이 해달라\"…청년간담회도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261128043500001",
-      "published": "2026-11-28T17:37:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"고령 기준 65세→70~75세로\"…일본에서 벌어지는 변화",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112860447",
-      "published": "2026-11-28T14:28:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "GS, '메가프로젝트' 동해 AI 데이터센터 착공…15조원 투자",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611285956i",
-      "published": "2026-11-28T13:34:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'안전자산' 금의 배신…금리 인상 공포에 고점 대비 33% 급락",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611262188i",
-      "published": "2026-11-28T13:00:00+09:00"
     }
   ]
 }
