@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:02:20+09:00",
+  "updated": "2026-12-03T18:11:37+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "HD한국조선해양, LNG운반선 3척 1조원 수주",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120382321",
+      "published": "2026-12-03T17:58:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美, 젠슨 황 사태에 화들짝…AI칩 새는 틈 막아 '中 고사작전'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120382231",
+      "published": "2026-12-03T17:56:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "현대차, 30년만에 국내 신공장…\"울산을 전기차 심장으로\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612038310i",
+      "published": "2026-12-03T17:49:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "자금조달 부담에…도심복합사업 줄줄이 유찰",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120380791",
+      "published": "2026-12-03T17:15:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "AI 투자 열풍에 美 회사채 시장 균열…10년 만에 최대 격차",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612036540i",
+      "published": "2026-12-03T14:13:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울 아파트값 95주 만에 꺾였다…강남 '급급급매'까지 속출",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120366196",
+      "published": "2026-12-03T14:00:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "국고채 금리 일제히 상승…3년물 장중 연 3.771%",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026112972381",
       "published": "2026-11-29T18:11:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "군포·용인 기흥…경기 남부 아파트값 강세 지속",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112973071",
-      "published": "2026-11-29T18:09:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "한강맨션 7억·은마 4억…'억'장 무너지는 재초환 청구서",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112971801",
-      "published": "2026-11-29T17:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "이자 내느라 지갑 닫는다…\"금리 인상, 소비 회복 지연 우려\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112971207",
-      "published": "2026-11-29T16:52:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[속보] 李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261129041400001",
-      "published": "2026-11-29T16:35:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"입국간소화부터 청년채용까지\"…한·일경제계, 경제협력 과제 건의",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611296813i",
-      "published": "2026-11-29T12:37:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "中 곳곳서 김정은 방중 징후…내달 초 북·중 정상회담 열리나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112967597",
-      "published": "2026-11-29T12:08:00+09:00"
     }
   ]
 }
