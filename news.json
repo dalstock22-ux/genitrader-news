@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:42:51+09:00",
+  "updated": "2026-12-03T12:02:20+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,13 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.771%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203094900008",
+      "published": "2026-12-03T11:40:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "'저PBR 기업' 공개 효과?…지난달 11개사 자사주 취득·소각",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261203087400008",
@@ -61,11 +68,32 @@
       "published": "2026-12-03T11:22:00+09:00"
     },
     {
+      "category": "부동산",
+      "title": "공사비 두 배 올려달라던 방배13구역…서울시 중재로 평당 192만원 낮췄다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612036489i",
+      "published": "2026-12-03T11:15:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[오전시황] 5400 뚫은 코스피…미 반도체주 조정에도 상승 탄력 여전",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612036823i",
+      "published": "2026-12-03T11:11:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "美 경제 'AI 엔진' 식나…월가 \"내년 성장 둔화, 금리 더 오른다\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120365877",
       "published": "2026-12-03T10:08:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "마이크론 CEO \"2028년까지 메모리 공급난 심화\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612036230i",
+      "published": "2026-12-03T09:43:00+09:00"
     },
     {
       "category": "부동산",
@@ -80,6 +108,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612036208i",
       "published": "2026-12-03T08:45:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "이란군 \"석유 터미널까지 공격할 것\"…중동 전역 보복 경고",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120257997",
+      "published": "2026-12-02T22:36:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "시세 95%로 최장 20년 거주…입주 문턱도 낮춰 세입자 숨통",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120254811",
+      "published": "2026-12-02T18:25:00+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026112967597",
       "published": "2026-11-29T12:08:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"이란, 미군 기지 공격에 스타링크 무단 사용…머스크 격분\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112966587",
-      "published": "2026-11-29T11:41:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "신길음1구역 재정비촉진계획 변경…339가구 공급 속도",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611296679i",
-      "published": "2026-11-29T11:15:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"금리 오르면 이자부담 가구 소비 위축…내수 회복 지연 우려\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261128052000002",
-      "published": "2026-11-29T11:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "K-뷰티 5천만달러 이상 수출기업 10년 새 4배로 늘어",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261129017700003",
-      "published": "2026-11-29T11:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "주거비 부담이 커지자…원룸·셋방 사는 가구 68만 늘었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611286141i",
-      "published": "2026-11-29T10:57:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"증안펀드 40조까지 확대 가능…이르면 12월 1∼2조 투입\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112965247",
-      "published": "2026-11-29T09:06:00+09:00"
     }
   ]
 }
