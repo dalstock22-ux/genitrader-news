@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-03T20:40+09:00",
+ "updated": "2026-12-03T21:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "The boutique hotels on wheels shaking up Europe’s creaky sleeper train network",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOW9FUkhoMEZmNmF0MVB2S2h5MHVBUG5tbmRINzBObDhUOGUtTnpoTU1MUzNaQ01BZ0xzYVIwQXBYY0dLRG1nd281YjVtY1k4dk1tVmhJM0xmd0JwMFNVUmRkYkZmLWdiUGc0em1nRHh2SzQxLWNEMjZkU21La3BGUg?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "What the interrogation of Jensen Huang is really all about",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWk5djAwN0o3a3JfeGNjM01wa1J6ZGhQVTdUTzI2NUp2NVhyMFNlY1ZDOGZuXzdrN0F5ZmhTZ0VTR2paUVpMcjkwWXBCOUhVVFBzSTU1bzFFeVBncEx1YVJvX2o1b0hMOS15TXY3SjBEWWhjWVFLNmotbHFvbDZ0STR3?oc=5"
+   "t": "‘Do not ignore this.’ World’s biggest tech, AI firms urge adoption of advanced encryption",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlcxWUVEZkxrVU55Q2VpNW5jblVpUVNtNFlzY0FoanItZHlCcDl0X0VUakQtdGc0VmlqNXdjU3VJU2NISlpPV3Vnd2t3WHdxdl9kMlBtZHRtcm5BYWc5dUZmMmt5N0JnTzVLQ3dHc3FTbG56VGJIOVBaMWtwVXhjRlJSNlAwVmhRWEdObWlR?oc=5"
   },
   {
    "s": "BBC",
@@ -18,24 +13,29 @@
    "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
   },
   {
-   "s": "CNBC",
-   "t": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-   "u": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+   "s": "BBC",
+   "t": "Botswana investigates deaths of over 40 elephants after water pump failure",
+   "u": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo"
   },
   {
    "s": "CNBC",
-   "t": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-   "u": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html"
+   "t": "Bitcoin plunges 13% as quantum security worries grow",
+   "u": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+  },
+  {
+   "s": "CNBC",
+   "t": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+   "u": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
   },
   {
    "s": "Guardian",
-   "t": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
-   "u": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang"
+   "t": "Vinted could double its valuation to €16bn in new fundraising talks",
+   "u": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace"
   },
   {
    "s": "MarketWatch",
-   "t": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-   "u": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories"
+   "t": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
+   "u": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -44,8 +44,8 @@
   },
   {
    "s": "TASS",
-   "t": "Gold price above $3,750 per Troy ounce — market data",
-   "u": "https://tass.com/economy/2228951"
+   "t": "New IT business registrations in Russia exceed closures by 30%",
+   "u": "https://tass.com/economy/2228981"
   },
   {
    "s": "Al Jazeera",
@@ -54,18 +54,18 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia’s upbeat government budget for 2027",
-   "u": "https://www.arabnews.com/opinion/saudi-arabias-upbeat-government-budget-for-2027-3014893"
+   "t": "Saudi construction and real estate sectors account for 13.6% of GDP in Q2",
+   "u": "https://www.arabnews.com/business/saudi-construction-and-real-estate-sectors-account-for-136-of-gdp-in-q2-3015050"
   },
   {
    "s": "CNA",
-   "t": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows",
-   "u": "https://www.channelnewsasia.com/business/stablecoin-demand-bolsters-dollar-lowers-treasury-yields-bis-study-shows-6602096"
+   "t": "Anthropic to launch applied frontier AI lab in India in early 2027",
+   "u": "https://www.channelnewsasia.com/business/anthropic-launch-applied-frontier-ai-lab-in-india-in-early-2027-6602441"
   },
   {
    "s": "Straits Times",
-   "t": "Oxley’s Ching family-Teambuild JV tops five bids for East Coast/Siglap site",
-   "u": "https://www.straitstimes.com/business/property/oxleys-ching-family-teambuild-jv-tops-five-bids-for-east-coastsiglap-site"
+   "t": "Stock on the move: OCBC shares rise on Dec 3 on high volume trading and SORA gains",
+   "u": "https://www.straitstimes.com/business/stock-on-the-move-ocbc-ends-dec-3-higher-on-high-volume-trading"
   },
   {
    "s": "Bangkok Post",
@@ -84,8 +84,8 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "‘Corralito’ – the bank freeze that brought down a government",
-   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/corralito-the-measures-that-sparked-a-middle-class-revolt-and-toppled-a-government.phtml"
+   "t": "BHP and Lundin approve US$8.7-billion copper mine in Argentina",
+   "u": "https://www.batimes.com.ar/news/economy/bhp-and-lundin-approve-us87-billion-copper-mine-in-argentina.phtml"
   },
   {
    "s": "SCMP",
@@ -94,13 +94,18 @@
   },
   {
    "s": "Economic Times",
-   "t": "22-year-old gets above ₹1L in bank acc, arrested",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/uttarakhand-man-arrested-for-receiving-rs-1-9-lakh-in-his-bank-account-22-year-old-allegedly-sold-his-account-for-rs-4000-part-of-rs-2-4-crore-digital-fraud-money-transferred-to-him/articleshow/136411141.cms"
+   "t": "PM adviser warns a ‘silent killer’ may hurt growth",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/silent-killer-inflation-creeps-back-into-indias-growth-debate-pm-modis-adviser-warns/articleshow/136415359.cms"
   },
   {
    "s": "CNN",
-   "t": "\"Shark Tank\" investor reflects on Warren Buffett's life and legacy",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkhjOGZVQnJlY2ZWU0EtYmlnT21wUV8wMkpYNmVFTU1ndWhVVmg1cmNxS3h3V3libExhQWtoWHdLREdUMGdRWU1aOWZMTENyVVJCN3hNM25DRTBZLVA4WkRZSVdOSGllUWhBY0NkdUJTSWZwOGtqQ3dpa3E4TlN4a0FVVndLYm9FSE0xdjhkMF9TbWwwSThpWk5IUlpFME9FelJSbXJZcU9UMGp0YU9DekxzOExGdw?oc=5"
+   "t": "NBIS Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WRmRYVzNPYmNLLWxfM2FwX19kUUhxMDBIOUlPc2JtUUJsblhaOGNMYkVCaFMtYTdFN3R2bWluZ0VIa1pOUUdvakR0UTRHemd6?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "What the interrogation of Jensen Huang is really all about",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWk5djAwN0o3a3JfeGNjM01wa1J6ZGhQVTdUTzI2NUp2NVhyMFNlY1ZDOGZuXzdrN0F5ZmhTZ0VTR2paUVpMcjkwWXBCOUhVVFBzSTU1bzFFeVBncEx1YVJvX2o1b0hMOS15TXY3SjBEWWhjWVFLNmotbHFvbDZ0STR3?oc=5"
   },
   {
    "s": "BBC",
@@ -108,20 +113,14 @@
    "u": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo"
   },
   {
-   "s": "BBC",
-   "t": "Botswana investigates deaths of over 40 elephants after water pump failure",
-   "u": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo"
+   "s": "CNBC",
+   "t": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+   "u": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
   },
   {
    "s": "CNBC",
-   "t": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
-   "u": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
-  },
-  {
-   "s": "CNBC",
-   "t": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-   "u": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-   "k": "젠슨 황의 엔비디아 복귀는 미-중 AI 경쟁이 칩 그 이상임을 보여줍니다."
+   "t": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+   "u": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html"
   },
   {
    "s": "Guardian",
@@ -130,8 +129,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
+   "t": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+   "u": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -140,8 +139,8 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine's agriculture faces bankruptcy without Belarus grain transit — lawmaker",
-   "u": "https://tass.com/economy/2228939"
+   "t": "Russian athlete wins second gold medal at World Short Course Swimming Championships",
+   "u": "https://tass.com/sports/2228977"
   },
   {
    "s": "Al Jazeera",
@@ -150,8 +149,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Kuwait private sector sustains growth as Egypt, Qatar see contraction",
-   "u": "https://www.arabnews.com/business/kuwait-private-sector-sustains-growth-as-egypt-qatar-see-contraction-3015037"
+   "t": "Saudi Arabia’s upbeat government budget for 2027",
+   "u": "https://www.arabnews.com/opinion/saudi-arabias-upbeat-government-budget-for-2027-3014893"
   }
  ]
 }
