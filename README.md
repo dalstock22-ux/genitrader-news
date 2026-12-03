@@ -41,3 +41,7 @@ GeniTrader 홈페이지가 불러오는 **공개 데이터 저장소**입니다.
 ## 해외 뉴스 줄띠 (world.json)
 `.github/workflows/world-news.yml` 이 6시간마다 `scripts/world_news.py auto` 를 실행해 `world.json` 을 갱신합니다
 (해외 경제 뉴스 제목·출처·링크와 한국어 번역 제목만 담습니다). `world_ko_cache.json` 은 번역 결과 캐시입니다.
+
+## 국내 뉴스 자동 갱신
+같은 워크플로가 `scripts/news_auto.py` 를 실행합니다. 최신 기사가 4시간 넘게 지났을 때만 분류별 2건을 추가합니다(제목·출처·링크만).
+PC 브리핑이 정상이면 아무것도 하지 않습니다.

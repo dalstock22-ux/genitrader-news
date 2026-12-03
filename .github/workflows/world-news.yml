@@ -1,7 +1,7 @@
 name: world-news
 on:
   schedule:
-    - cron: "17 * * * *"   # 1시간마다 (예약 실행은 지연·누락될 수 있어 촘촘히 둠)
+    - cron: "7,27,47 * * * *"   # GitHub 예약은 자주 누락돼 촘촘히 둠 (뉴스는 4시간 지났을 때만 추가)
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -25,3 +25,16 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python scripts/world_news.py auto
+      - name: Update news.json (PC 브리핑이 멈췄을 때만)
+        if: always()
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --ff-only origin main
+          python scripts/news_auto.py
+          if ! git diff --quiet news.json; then
+            git commit -m "뉴스 자동 갱신" news.json
+            git pull --rebase origin main && git push origin HEAD:main
+          fi
