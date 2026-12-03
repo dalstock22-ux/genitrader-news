@@ -1,7 +1,12 @@
 {
- "updated": "2026-12-03T17:40+09:00",
+ "updated": "2026-12-03T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "BAC Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Fc2dFVWNUbHN1aDhWTzBMaFp6RWV0bGFOUk5EdHhscTUtd2xQQ1lZa2JablZ6X1ZrVVlWb2g3b0hubHI1UlBuVDAwTHpwV2c?oc=5"
+  },
   {
    "s": "CNN",
    "t": "What the interrogation of Jensen Huang is really all about",
@@ -14,13 +19,13 @@
   },
   {
    "s": "BBC",
-   "t": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-   "u": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o"
+   "t": "Botswana investigates deaths of over 40 elephants after water pump failure",
+   "u": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo"
   },
   {
    "s": "CNBC",
-   "t": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
-   "u": "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html"
+   "t": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "u": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
   },
   {
    "s": "CNBC",
@@ -29,13 +34,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Asian shares rise after FTSE 100 hits record high; US tech giants urge switch to advanced encryption – business live",
+   "t": "US technology giants urge switch to advanced encryption – business live",
    "u": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates"
   },
   {
    "s": "MarketWatch",
-   "t": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
-   "u": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+   "t": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -44,33 +49,33 @@
   },
   {
    "s": "TASS",
-   "t": "Russians send almost 1 million questions for Putin’s Q&A session",
-   "u": "https://tass.com/politics/2228699"
+   "t": "Russian bailiffs launch compulsory collection of 6 million rubles in fines from Apple",
+   "u": "https://tass.com/society/2228735"
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump pardons boxing legend Joe Louis over tax issues",
-   "u": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
+   "t": "Is the US economy too dependent on AI?",
+   "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Japan island overwhelmed by South Korean rush for cheap ‘weight-loss’ drug",
-   "u": "https://www.arabnews.com/world/japan-island-overwhelmed-by-south-korean-rush-for-cheap-weight-loss-drug-3015030"
+   "t": "Saudi non-oil private sector extends growth streak to 8 months in November",
+   "u": "https://www.arabnews.com/business/saudi-non-oil-private-sector-extends-growth-streak-to-8-months-in-november-3015026"
   },
   {
    "s": "CNA",
-   "t": "How a Singapore-backed industrial park set the standard for Vietnam's manufacturing rise",
-   "u": "https://www.channelnewsasia.com/asia/vietnam-singapore-industrial-park-vsip-factory-manufacturing-6601731"
+   "t": "Japan panel warns of risks to growth, signals scope for spending",
+   "u": "https://www.channelnewsasia.com/business/japan-panel-warns-risks-growth-signals-scope-spending-6602016"
   },
   {
    "s": "Straits Times",
-   "t": "Sembcorp joint venture breaks ground on US$480 million hyperscale data centre in Vietnam",
-   "u": "https://www.straitstimes.com/business/sembcorp-joint-venture-breaks-ground-on-us480-million-hyperscale-data-centre-in-vietnam"
+   "t": "HK exchange takes first formal step to extend equity trading hours",
+   "u": "https://www.straitstimes.com/business/hk-exchange-takes-first-formal-step-to-extend-equity-trading-hours"
   },
   {
    "s": "Bangkok Post",
-   "t": "Chinese tourists’ safety worries continue to bite Thailand",
-   "u": "https://www.bangkokpost.com/business/general/3365659/chinese-tourists-safety-worries-continue-to-bite-thailand"
+   "t": "Why sail with green?",
+   "u": "https://www.bangkokpost.com/business/motoring/3365686/why-sail-with-green"
   },
   {
    "s": "Euronews",
@@ -89,18 +94,13 @@
   },
   {
    "s": "SCMP",
-   "t": "AI’s hunger for memory chips is making smartphones even pricier in 2027",
-   "u": "https://www.scmp.com/tech/tech-trends/article/3376695/ais-hunger-memory-chips-making-smartphones-even-pricier-2027"
+   "t": "HSBC taps Hang Seng’s Laura Cao for new AI chief role as it expands Hong Kong tech hub",
+   "u": "https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub"
   },
   {
    "s": "Economic Times",
-   "t": "Bengaluru cost Of living: Woman shares 2-month bill",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/2-62-lakhs-in-2-months-of-adulting-bengaluru-woman-shares-expensive-cost-of-living-alone-without-any-extravagant-purchases-or-luxury-vacations/articleshow/136404400.cms"
-  },
-  {
-   "s": "CNN",
-   "t": "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWlpxX3Y3blZKNWVXN25PZ3VycjNUQm5QWWJHek5iQklRTUx4UlBvV0dDT2hIWkdPb1I1SXN6SnhQVVFRMVJYYnB3MXI5UW9xQk9TRnZyUTdRbmFia0hsTzE3eGdvdzg3RzA3ZkRBWlR6OTBjdkc5RTRfRndzOVFmNm81S2JOcWFOcDRMcHJGckdiU2M0RDFYSFY0SHl3aVlYZ28wOVE1d0tzdXg2WXg3YnhJYmF1QQ?oc=5"
+   "t": "UP hikes sugarcane prices by up to Rs 50/quintal",
+   "u": "https://economictimes.indiatimes.com/news/economy/agriculture/up-government-hikes-sugarcane-price-by-up-to-rs-50-per-quintal/articleshow/136410420.cms"
   },
   {
    "s": "CNN",
@@ -114,13 +114,13 @@
   },
   {
    "s": "BBC",
-   "t": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-   "u": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o"
+   "t": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+   "u": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o"
   },
   {
    "s": "CNBC",
-   "t": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-   "u": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+   "t": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+   "u": "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html"
   },
   {
    "s": "CNBC",
@@ -130,13 +130,13 @@
   },
   {
    "s": "Guardian",
-   "t": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder"
+   "t": "Thames Water reports rise in serious pollution as heatwaves hit profits",
+   "u": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits"
   },
   {
    "s": "MarketWatch",
-   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
+   "t": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
+   "u": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -145,13 +145,13 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stocks down as main trading session opens",
-   "u": "https://tass.com/economy/2228685"
+   "t": "Latest UAV control station for mobile air defense teams successfully tested — company",
+   "u": "https://tass.com/defense/2228717"
   },
   {
    "s": "Al Jazeera",
-   "t": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
-   "u": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
+   "t": "Trump pardons boxing legend Joe Louis over tax issues",
+   "u": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
   }
  ]
 }
