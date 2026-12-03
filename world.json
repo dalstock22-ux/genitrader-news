@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:40+09:00",
+ "updated": "2026-12-04T02:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -14,23 +14,18 @@
   },
   {
    "s": "CNBC",
-   "t": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-   "u": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-  },
-  {
-   "s": "CNBC",
    "t": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
    "u": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
   },
   {
    "s": "Guardian",
-   "t": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-   "u": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+   "t": "Senators attack Jensen Huang over affair with alleged Chinese spy and national security risks of Nvidia chip smuggling – live",
+   "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
   },
   {
    "s": "MarketWatch",
-   "t": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
-   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
+   "t": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+   "u": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -39,8 +34,8 @@
   },
   {
    "s": "TASS",
-   "t": "US Department of Commerce renews cancellation of S7 Airlines’ export privileges",
-   "u": "https://tass.com/economy/2229209"
+   "t": "Russian Export Center to systematize promotion streams",
+   "u": "https://tass.com/economy/2229213"
   },
   {
    "s": "Al Jazeera",
@@ -49,8 +44,8 @@
   },
   {
    "s": "Arab News",
-   "t": "AI-powered investor communication deepens trust in Saudi markets",
-   "u": "https://www.arabnews.com/opinion/ai-powered-investor-communication-deepens-trust-in-saudi-markets-3014962"
+   "t": "Gambia’s would-be migrants hope next president can create jobs at home",
+   "u": "https://www.arabnews.com/world/gambias-would-be-migrants-hope-next-president-can-create-jobs-at-home-3015114"
   },
   {
    "s": "CNA",
@@ -89,8 +84,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Govt should be cautious on Budget tax cuts: ICRA",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-28-government-should-be-cautious-on-further-tax-cuts-economist-says/articleshow/136424776.cms"
+   "t": "Bitcoin wallets wake up after 17 years: Why now?",
+   "u": "https://economictimes.indiatimes.com/world/us/bitcoins-oldest-wallets-just-woke-up-after-17-years-which-looks-like-an-owner-upgrading-old-coins-for-safety/articleshow/136422506.cms"
   },
   {
    "s": "CNN",
@@ -114,7 +109,7 @@
   },
   {
    "s": "CNBC",
-   "t": "Bitcoin drops 8% as quantum security worries grow",
+   "t": "Bitcoin drops 10% as quantum security worries grow",
    "u": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
   },
   {
@@ -124,13 +119,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Jensen Huang says he believes Nvidia chips are smuggled as lawmakers grill CEO on national security issues – live",
-   "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+   "t": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+   "u": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings"
   },
   {
    "s": "MarketWatch",
-   "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+   "t": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+   "u": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -139,8 +134,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
-   "u": "https://tass.com/politics/2229201"
+   "t": "US Department of Commerce renews cancellation of S7 Airlines’ export privileges",
+   "u": "https://tass.com/economy/2229209"
   },
   {
    "s": "Al Jazeera",
@@ -149,8 +144,13 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia tops global rankings for AI use in healthcare",
-   "u": "https://www.arabnews.com/eye-on-ai/saudi-arabia-tops-global-rankings-for-ai-use-in-healthcare-3014466"
+   "t": "UN chief warns of famine risk in Horn of Africa, seeks $2.8 billion in aid",
+   "u": "https://www.arabnews.com/world/un-chief-warns-of-famine-risk-in-horn-of-africa-seeks-28-billion-in-aid-3015109"
+  },
+  {
+   "s": "CNA",
+   "t": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal'",
+   "u": "https://www.channelnewsasia.com/business/senator-warren-calls-trump-ownership-nvidia-stock-huge-corruption-scandal-6602961"
   }
  ]
 }
