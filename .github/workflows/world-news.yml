@@ -2,7 +2,11 @@ name: world-news
 on:
   schedule:
     - cron: "7,27,47 * * * *"   # GitHub 예약은 자주 누락돼 촘촘히 둠 (뉴스는 4시간 지났을 때만 추가)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "국내 뉴스 수집 시험(게시 안 함)"
+        type: boolean
 permissions:
   contents: write
 concurrency:
@@ -33,7 +37,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git pull --ff-only origin main
-          python scripts/news_auto.py
+          python scripts/news_auto.py ${{ inputs.test && '--force --dry-run' || '' }}
           if ! git diff --quiet news.json; then
             git commit -m "뉴스 자동 갱신" news.json
             git pull --rebase origin main && git push origin HEAD:main
