@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-03T12:40+09:00",
+ "updated": "2026-12-03T13:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "\"Shark Tank\" investor reflects on Warren Buffett's life and legacy",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkhjOGZVQnJlY2ZWU0EtYmlnT21wUV8wMkpYNmVFTU1ndWhVVmg1cmNxS3h3V3libExhQWtoWHdLREdUMGdRWU1aOWZMTENyVVJCN3hNM25DRTBZLVA4WkRZSVdOSGllUWhBY0NkdUJTSWZwOGtqQ3dpa3E4TlN4a0FVVndLYm9FSE0xdjhkMF9TbWwwSThpWk5IUlpFME9FelJSbXJZcU9UMGp0YU9DekxzOExGdw?oc=5"
+   "t": "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWlpxX3Y3blZKNWVXN25PZ3VycjNUQm5QWWJHek5iQklRTUx4UlBvV0dDT2hIWkdPb1I1SXN6SnhQVVFRMVJYYnB3MXI5UW9xQk9TRnZyUTdRbmFia0hsTzE3eGdvdzg3RzA3ZkRBWlR6OTBjdkc5RTRfRndzOVFmNm81S2JOcWFOcDRMcHJGckdiU2M0RDFYSFY0SHl3aVlYZ28wOVE1d0tzdXg2WXg3YnhJYmF1QQ?oc=5"
   },
   {
    "s": "BBC",
-   "t": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+   "t": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
    "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
   },
   {
@@ -19,8 +19,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "u": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
+   "t": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+   "u": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
   },
   {
    "s": "CNBC",
@@ -34,7 +34,7 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Thanks to Warren Buffett, three ‘magic beans’ set me up for financial independence",
+   "t": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
    "u": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
   },
   {
@@ -43,9 +43,14 @@
    "u": "https://www.themoscowtimes.com/2026/12/02/russia-s-economy-can-withstand-standoff-with-nato-kremlin-says-a812436"
   },
   {
+   "s": "TASS",
+   "t": "Ukraine’s economy in trouble, unclear whether Europe will be able to finance it — expert",
+   "u": "https://tass.com/economy/2228639"
+  },
+  {
    "s": "Al Jazeera",
-   "t": "Priced out of paradise: Cape Town’s housing crisis",
-   "u": "https://www.aljazeera.com/news/2026/12/3/priced-out-of-paradise-cape-towns-housing-crisis?traffic_source=rss"
+   "t": "AI users as satisfied with life as general public, Anthropic study says",
+   "u": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss"
   },
   {
    "s": "CNA",
@@ -54,8 +59,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "How better governance can help Singapore boards avoid a Jensen Huang-style succession crisis",
-   "u": "https://www.straitstimes.com/business/companies-markets/how-better-governance-can-help-singapore-boards-avoid-a-jensen-huang-style-succession-crisis"
+   "t": "Ringgit opens lower against greenback on resilient US labour market",
+   "u": "https://www.straitstimes.com/business/ringgit-opens-lower-against-greenback-on-resilient-us-labour-market"
   },
   {
    "s": "Bangkok Post",
@@ -79,28 +84,23 @@
   },
   {
    "s": "SCMP",
-   "t": "How Buffett’s blockbuster BYD and PetroChina bets shaped a generation of Chinese investors",
-   "u": "https://www.scmp.com/business/china-business/article/3376639/how-buffetts-blockbuster-byd-and-petrochina-bets-shaped-generation-chinese-investors"
+   "t": "Fund reaps 22.5% gain after holding shop in Hong Kong’s Sham Shui Po for just 2 months",
+   "u": "https://www.scmp.com/business/article/3376644/fund-reaps-225-gain-after-holding-shop-hong-kongs-sham-shui-po-just-2-months"
   },
   {
    "s": "Economic Times",
-   "t": "Bank strike today: Will banks remain closed?",
-   "u": "https://economictimes.indiatimes.com/wealth/save/bank-strike-on-december-3-2026-will-bank-branches-remain-closed-what-canara-bank-union-bank-and-bank-of-baroda-said/articleshow/136382722.cms"
+   "t": "Buffett invested little in India, but inspired many",
+   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/piracy-proves-warren-buffett-invested-little-in-india-but-inspired-many/articleshow/136399647.cms"
   },
   {
    "s": "CNN",
-   "t": "Warren Buffett pledged to give away most of his fortune. Other billionaires aren’t eager to follow",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0JyeHhsUlppMzdlMjJJa3BvdGxPU2s4dEpJbTFGeTlobzc3TkwxaEkxLU5VR3dQSlVsbDhJRW9uVTk2ZncxWElWLXJ2bEJKMXd0cmU1LW9ieU5KTy1BdmZWeHhBZ1phV1k3ek41eUpVZGtXQ0MxY29aN0tMclBQT1VwTXJnRmEt?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "House Republicans close in on stock trading ban that would include the White House",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0tfejMwTXpPS0ZDcENueHNvWERpQnRxVy1ZOWtYNlJPLVZmZGtFenFmQTk0akU1OXkwUUd4RWJfaTliVHlpT29qSEpoemZvMEhtUHRuUGFNdGNIUWdvSjdiOTdkRTdKVzFyY0xPdWZVREZQMnpJanFacHAtWTI5Tg?oc=5"
+   "t": "Supreme Court hears arguments in significant Second Amendment case",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQXp3RGNMQk1jbEY2UzBDakpWbzFDOEVMS0t2M3d2aHYwWV9TR0FzbVlnYWlHY3JLdXF5YjJLN0lHNEhESmg2Ni1ORENUQWU0MjJ4dFcxVmNvb2FfdzJWam9YamZDR1hOQXdDSUwzeVcyZTh2dlg2dno5NklQLTdLYXNubUVxdjVfcTNOSnVGXzZuNXlGRGh4WHBKcUxCS1MwQ01VT3NpWW93dDYxYnRjNExiY0J1cG9JMGZBZE1pRk9nUWh3X3hreA?oc=5"
   },
   {
    "s": "BBC",
-   "t": "'It used to be against my morals': The young defence entrepreneurs",
-   "u": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do"
+   "t": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+   "u": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo"
   },
   {
    "s": "BBC",
@@ -109,8 +109,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-   "u": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+   "t": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "u": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
   },
   {
    "s": "CNBC",
@@ -125,8 +125,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-   "u": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories"
+   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -135,8 +135,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Bernie Sanders calls AI a national emergency, urges bold action",
-   "u": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action?traffic_source=rss"
+   "t": "Priced out of paradise: Cape Town’s housing crisis",
+   "u": "https://www.aljazeera.com/news/2026/12/3/priced-out-of-paradise-cape-towns-housing-crisis?traffic_source=rss"
   },
   {
    "s": "CNA",
@@ -145,8 +145,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "Japan official vows to maintain coordination with US on yen",
-   "u": "https://www.straitstimes.com/business/japan-official-vows-to-maintain-coordination-with-us-on-yen"
+   "t": "How better governance can help Singapore boards avoid a Jensen Huang-style succession crisis",
+   "u": "https://www.straitstimes.com/business/companies-markets/how-better-governance-can-help-singapore-boards-avoid-a-jensen-huang-style-succession-crisis"
   },
   {
    "s": "Bangkok Post",
