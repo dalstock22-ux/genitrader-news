@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-03T13:40+09:00",
+ "updated": "2026-12-03T14:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs",
    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWlpxX3Y3blZKNWVXN25PZ3VycjNUQm5QWWJHek5iQklRTUx4UlBvV0dDT2hIWkdPb1I1SXN6SnhQVVFRMVJYYnB3MXI5UW9xQk9TRnZyUTdRbmFia0hsTzE3eGdvdzg3RzA3ZkRBWlR6OTBjdkc5RTRfRndzOVFmNm81S2JOcWFOcDRMcHJGckdiU2M0RDFYSFY0SHl3aVlYZ28wOVE1d0tzdXg2WXg3YnhJYmF1QQ?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "\"Shark Tank\" investor reflects on Warren Buffett's life and legacy",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkhjOGZVQnJlY2ZWU0EtYmlnT21wUV8wMkpYNmVFTU1ndWhVVmg1cmNxS3h3V3libExhQWtoWHdLREdUMGdRWU1aOWZMTENyVVJCN3hNM25DRTBZLVA4WkRZSVdOSGllUWhBY0NkdUJTSWZwOGtqQ3dpa3E4TlN4a0FVVndLYm9FSE0xdjhkMF9TbWwwSThpWk5IUlpFME9FelJSbXJZcU9UMGp0YU9DekxzOExGdw?oc=5"
   },
   {
    "s": "BBC",
@@ -53,9 +58,14 @@
    "u": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss"
   },
   {
+   "s": "Arab News",
+   "t": "US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports",
+   "u": "https://www.arabnews.com/world/us-is-not-inviting-imf-world-bank-heads-to-g20-summit-bloomberg-news-reports-3015011"
+  },
+  {
    "s": "CNA",
-   "t": "TEPCO plans outside majority stake in non-nuclear holding company, Nikkei says",
-   "u": "https://www.channelnewsasia.com/business/tepco-plans-outside-majority-stake-in-non-nuclear-holding-company-nikkei-says-6601096"
+   "t": "US tech companies tell organizations to migrate to advanced encryption 'as soon as possible'",
+   "u": "https://www.channelnewsasia.com/business/us-tech-companies-tell-organizations-migrate-advanced-encryption-soon-possible-6601501"
   },
   {
    "s": "Straits Times",
@@ -64,13 +74,13 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Short selling and share rules to revive confidence",
-   "u": "https://www.bangkokpost.com/business/investment/3365459/short-selling-and-share-rules-to-revive-confidence"
+   "t": "Chinese tourists’ safety worries continue to bite Thailand",
+   "u": "https://www.bangkokpost.com/business/general/3365659/chinese-tourists-safety-worries-continue-to-bite-thailand"
   },
   {
    "s": "Euronews",
-   "t": "Public sector strike in Portugal shuts schools, delays surgeries and consultations",
-   "u": "https://www.euronews.com/2026/12/02/public-sector-strike-in-portugal-shuts-schools-delays-surgeries-and-consultations"
+   "t": "World Economic Forum projects 89 million more jobs by 2032 despite AI disruption",
+   "u": "https://www.euronews.com/2026/12/03/world-economic-forum-projects-89-million-more-jobs-by-2032-despite-ai-disruption"
   },
   {
    "s": "MercoPress",
@@ -84,18 +94,23 @@
   },
   {
    "s": "SCMP",
-   "t": "Fund reaps 22.5% gain after holding shop in Hong Kong’s Sham Shui Po for just 2 months",
-   "u": "https://www.scmp.com/business/article/3376644/fund-reaps-225-gain-after-holding-shop-hong-kongs-sham-shui-po-just-2-months"
+   "t": "Mainland Chinese investors shield Hong Kong stocks from AI rout with US$1.5b of dip buying",
+   "u": "https://www.scmp.com/business/china-business/article/3376655/mainland-chinese-investors-shield-hong-kong-stocks-ai-rout-us15b-dip-buying"
   },
   {
    "s": "Economic Times",
-   "t": "Buffett invested little in India, but inspired many",
-   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/piracy-proves-warren-buffett-invested-little-in-india-but-inspired-many/articleshow/136399647.cms"
+   "t": "Gold and silver rates today across major cities",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-3-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136401889.cms"
   },
   {
    "s": "CNN",
    "t": "Supreme Court hears arguments in significant Second Amendment case",
    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQXp3RGNMQk1jbEY2UzBDakpWbzFDOEVMS0t2M3d2aHYwWV9TR0FzbVlnYWlHY3JLdXF5YjJLN0lHNEhESmg2Ni1ORENUQWU0MjJ4dFcxVmNvb2FfdzJWam9YamZDR1hOQXdDSUwzeVcyZTh2dlg2dno5NklQLTdLYXNubUVxdjVfcTNOSnVGXzZuNXlGRGh4WHBKcUxCS1MwQ01VT3NpWW93dDYxYnRjNExiY0J1cG9JMGZBZE1pRk9nUWh3X3hreA?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "House Republicans close in on stock trading ban that would include the White House",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0tfejMwTXpPS0ZDcENueHNvWERpQnRxVy1ZOWtYNlJPLVZmZGtFenFmQTk0akU1OXkwUUd4RWJfaTliVHlpT29qSEpoemZvMEhtUHRuUGFNdGNIUWdvSjdiOTdkRTdKVzFyY0xPdWZVREZQMnpJanFacHAtWTI5Tg?oc=5"
   },
   {
    "s": "BBC",
@@ -137,21 +152,6 @@
    "s": "Al Jazeera",
    "t": "Priced out of paradise: Cape Town’s housing crisis",
    "u": "https://www.aljazeera.com/news/2026/12/3/priced-out-of-paradise-cape-towns-housing-crisis?traffic_source=rss"
-  },
-  {
-   "s": "CNA",
-   "t": "Workers' Party 'strongly disagrees' with proposed US tariffs, says CPF scheme for Singaporeans to decide",
-   "u": "https://www.channelnewsasia.com/singapore/workers-party-us-tariffs-reject-disagrees-cpf-6601046"
-  },
-  {
-   "s": "Straits Times",
-   "t": "How better governance can help Singapore boards avoid a Jensen Huang-style succession crisis",
-   "u": "https://www.straitstimes.com/business/companies-markets/how-better-governance-can-help-singapore-boards-avoid-a-jensen-huang-style-succession-crisis"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Hyundai touts Thailand as heart of Southeast Asia",
-   "u": "https://www.bangkokpost.com/business/motoring/3365429/hyundai-touts-thailand-as-heart-of-southeast-asia"
   }
  ]
 }
