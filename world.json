@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:40+09:00",
+ "updated": "2026-12-04T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,33 +9,28 @@
   },
   {
    "s": "BBC",
-   "t": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o"
-  },
-  {
-   "s": "BBC",
    "t": "Tech companies issue urgent call for advanced security over AI threat",
    "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
   },
   {
    "s": "CNBC",
-   "t": "Bitcoin plunges 13% as quantum security worries grow",
-   "u": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+   "t": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+   "u": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
   },
   {
    "s": "CNBC",
-   "t": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-   "u": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
+   "t": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+   "u": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
   },
   {
    "s": "Guardian",
-   "t": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates"
+   "t": "Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy – live",
+   "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
   },
   {
    "s": "MarketWatch",
-   "t": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "u": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories"
+   "t": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+   "u": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -44,28 +39,28 @@
   },
   {
    "s": "TASS",
-   "t": "Expert estimates Russian market’s cybersecurity against AI-driven threats at up to 50%",
-   "u": "https://tass.com/economy/2229127"
+   "t": "Hungary is provided with oil owing to deliveries via Druzhba, Adria — minister",
+   "u": "https://tass.com/economy/2229177"
   },
   {
    "s": "Al Jazeera",
-   "t": "Can Iran break the US economic blockade using the regional ECO group?",
-   "u": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss"
+   "t": "US oil reserve hits lowest level in more than four decades",
+   "u": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Closing Bell: Saudi stocks edge higher, Tadawul closes at 10,224",
-   "u": "https://www.arabnews.com/finance/closing-bell-saudi-stocks-edge-higher-tadawul-closes-at-10224-3015079"
+   "t": "Saudi Arabia tops global rankings for AI use in healthcare",
+   "u": "https://www.arabnews.com/eye-on-ai/saudi-arabia-tops-global-rankings-for-ai-use-in-healthcare-3014466"
   },
   {
    "s": "CNA",
-   "t": "Exclusive-Struggling Trump-linked crypto venture files share consolidation plans under threat of delisting",
-   "u": "https://www.channelnewsasia.com/business/exclusive-struggling-trump-linked-crypto-venture-files-share-consolidation-plans-under-threat-delisting-6602751"
+   "t": "Governments, central banks push for encryption upgrade plans as AI risks mount",
+   "u": "https://www.channelnewsasia.com/business/governments-central-banks-push-encryption-upgrade-plans-ai-risks-mount-6602886"
   },
   {
    "s": "Straits Times",
-   "t": "From Batam to China and Vietnam: How Sembcorp took Singapore’s industrial park playbook abroad",
-   "u": "https://www.straitstimes.com/business/from-batam-to-china-and-vietnam-how-sembcorp-took-singapores-industrial-park-playbook-abroad"
+   "t": "Wilmar CEO Kuok Khoon Hong raises stake in company after China court setback",
+   "u": "https://www.straitstimes.com/business/wilmar-ceo-kuok-khoon-hong-raises-stake-in-company-after-china-court-setback"
   },
   {
    "s": "Bangkok Post",
@@ -74,8 +69,8 @@
   },
   {
    "s": "Euronews",
-   "t": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
-   "u": "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens"
+   "t": "AI helps African exporters navigate trade rules {Business Africa}",
+   "u": "https://www.euronews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa"
   },
   {
    "s": "MercoPress",
@@ -104,8 +99,18 @@
   },
   {
    "s": "BBC",
-   "t": "Botswana investigates deaths of over 40 elephants after water pump failure",
-   "u": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo"
+   "t": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o"
+  },
+  {
+   "s": "BBC",
+   "t": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+   "u": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo"
+  },
+  {
+   "s": "CNBC",
+   "t": "Warren Buffett mourned as far more than a great investor",
+   "u": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html"
   },
   {
    "s": "CNBC",
@@ -113,19 +118,14 @@
    "u": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
   },
   {
-   "s": "CNBC",
-   "t": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-   "u": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html"
-  },
-  {
    "s": "Guardian",
-   "t": "Nvidia CEO Jensen Huang expected to repeat that he did ‘not believe’ Alice Huang was a Chinese asset public hearing – live",
-   "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+   "t": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened",
+   "u": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates"
   },
   {
    "s": "MarketWatch",
-   "t": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
-   "u": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories"
+   "t": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
+   "u": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -134,23 +134,23 @@
   },
   {
    "s": "TASS",
-   "t": "KazTransOil boosts oil transshipment into CPC system by 20% to 4.267 mln tons in 11M 2026",
-   "u": "https://tass.com/economy/2229105"
+   "t": "Putin’s Direct Line receives more than 1 million submissions",
+   "u": "https://tass.com/society/2229167"
   },
   {
    "s": "Al Jazeera",
-   "t": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights",
-   "u": "https://www.aljazeera.com/news/2026/12/3/where-do-you-go-pakistans-farm-workers-hold-economy-up-without-rights?traffic_source=rss"
+   "t": "LIVE: Nvidia CEO Jensen Huang testifies at Senate hearing on China chips",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Tech companies call for encryption systems upgrade as cybersecurity fears mount",
-   "u": "https://www.arabnews.com/world/tech-companies-call-for-encryption-systems-upgrade-as-cybersecurity-fears-mount-3015082"
+   "t": "Palestinian Authority says Israel-held tax funds cannot go to Gaza Board of Peace",
+   "u": "https://www.arabnews.com/middle-east/palestinian-authority-says-israel-held-tax-funds-cannot-go-to-gaza-board-of-peace-3015080"
   },
   {
    "s": "CNA",
-   "t": "Mistral unveils new AI model for car crash simulation",
-   "u": "https://www.channelnewsasia.com/business/mistral-unveils-new-ai-model-car-crash-simulation-6602671"
+   "t": "Meta starts selling $299 Muse Charm AI device",
+   "u": "https://www.channelnewsasia.com/business/meta-starts-selling-299-muse-charm-ai-device-6602816"
   }
  ]
 }
