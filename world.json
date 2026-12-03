@@ -1,26 +1,21 @@
 {
- "updated": "2026-12-03T15:40+09:00",
+ "updated": "2026-12-03T16:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWlpxX3Y3blZKNWVXN25PZ3VycjNUQm5QWWJHek5iQklRTUx4UlBvV0dDT2hIWkdPb1I1SXN6SnhQVVFRMVJYYnB3MXI5UW9xQk9TRnZyUTdRbmFia0hsTzE3eGdvdzg3RzA3ZkRBWlR6OTBjdkc5RTRfRndzOVFmNm81S2JOcWFOcDRMcHJGckdiU2M0RDFYSFY0SHl3aVlYZ28wOVE1d0tzdXg2WXg3YnhJYmF1QQ?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "\"Shark Tank\" investor reflects on Warren Buffett's life and legacy",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkhjOGZVQnJlY2ZWU0EtYmlnT21wUV8wMkpYNmVFTU1ndWhVVmg1cmNxS3h3V3libExhQWtoWHdLREdUMGdRWU1aOWZMTENyVVJCN3hNM25DRTBZLVA4WkRZSVdOSGllUWhBY0NkdUJTSWZwOGtqQ3dpa3E4TlN4a0FVVndLYm9FSE0xdjhkMF9TbWwwSThpWk5IUlpFME9FelJSbXJZcU9UMGp0YU9DekxzOExGdw?oc=5"
+   "t": "What the interrogation of Jensen Huang is really all about",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWk5djAwN0o3a3JfeGNjM01wa1J6ZGhQVTdUTzI2NUp2NVhyMFNlY1ZDOGZuXzdrN0F5ZmhTZ0VTR2paUVpMcjkwWXBCOUhVVFBzSTU1bzFFeVBncEx1YVJvX2o1b0hMOS15TXY3SjBEWWhjWVFLNmotbHFvbDZ0STR3?oc=5"
   },
   {
    "s": "BBC",
-   "t": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+   "t": "Petrol prices fall 16p in November in biggest monthly drop on record",
+   "u": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo"
   },
   {
    "s": "BBC",
-   "t": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-   "u": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o"
+   "t": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+   "u": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o"
   },
   {
    "s": "CNBC",
@@ -34,8 +29,8 @@
   },
   {
    "s": "Guardian",
-   "t": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
-   "u": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai"
+   "t": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder"
   },
   {
    "s": "MarketWatch",
@@ -49,28 +44,28 @@
   },
   {
    "s": "TASS",
-   "t": "US did not invite IMF, World Bank leaders to G20 summit — news agency",
-   "u": "https://tass.com/world/2228659"
+   "t": "Russian stocks down as main trading session opens",
+   "u": "https://tass.com/economy/2228685"
   },
   {
    "s": "Al Jazeera",
-   "t": "AI users as satisfied with life as general public, Anthropic study says",
-   "u": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss"
+   "t": "Trump pardons boxing legend Joe Louis over tax issues",
+   "u": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports",
-   "u": "https://www.arabnews.com/world/us-is-not-inviting-imf-world-bank-heads-to-g20-summit-bloomberg-news-reports-3015011"
+   "t": "Oil rises for a third day as Gulf shipping attacks increase supply worries",
+   "u": "https://www.arabnews.com/energy/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-3015025"
   },
   {
    "s": "CNA",
-   "t": "'Do not ignore this' — US tech companies urge adoption of advanced encryption 'as soon as possible'",
-   "u": "https://www.channelnewsasia.com/business/do-not-ignore-us-tech-companies-urge-adoption-advanced-encryption-soon-possible-6601501"
+   "t": "How a Singapore-backed industrial park set the standard for Vietnam's manufacturing rise",
+   "u": "https://www.channelnewsasia.com/asia/vietnam-singapore-industrial-park-vsip-factory-manufacturing-6601731"
   },
   {
    "s": "Straits Times",
-   "t": "Indian payments firm Razorpay files updated draft papers for $375 million IPO",
-   "u": "https://www.straitstimes.com/business/companies-markets/india-payments-firm-razorpay-files-updated-draft-papers-for-375-million-ipo"
+   "t": "Sembcorp joint venture breaks ground on US$480 million hyperscale data centre in Vietnam",
+   "u": "https://www.straitstimes.com/business/sembcorp-joint-venture-breaks-ground-on-us480-million-hyperscale-data-centre-in-vietnam"
   },
   {
    "s": "Bangkok Post",
@@ -94,33 +89,33 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong rises to No 2 destination globally for mainland Chinese investment: report",
-   "u": "https://www.scmp.com/business/china-business/article/3376686/hong-kong-rises-no-2-destination-globally-mainland-chinese-investment-report"
+   "t": "AI’s hunger for memory chips is making smartphones even pricier in 2027",
+   "u": "https://www.scmp.com/tech/tech-trends/article/3376695/ais-hunger-memory-chips-making-smartphones-even-pricier-2027"
   },
   {
    "s": "Economic Times",
-   "t": "India's great tariff escape has one big weakness",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-export-diversification-us-tariff-shock-trump-trade-policy-africa-asean-europe-merchandise-exports-global-markets/articleshow/136403316.cms"
+   "t": "Bengaluru cost Of living: Woman shares 2-month bill",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/2-62-lakhs-in-2-months-of-adulting-bengaluru-woman-shares-expensive-cost-of-living-alone-without-any-extravagant-purchases-or-luxury-vacations/articleshow/136404400.cms"
   },
   {
    "s": "CNN",
-   "t": "Supreme Court hears arguments in significant Second Amendment case",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQXp3RGNMQk1jbEY2UzBDakpWbzFDOEVMS0t2M3d2aHYwWV9TR0FzbVlnYWlHY3JLdXF5YjJLN0lHNEhESmg2Ni1ORENUQWU0MjJ4dFcxVmNvb2FfdzJWam9YamZDR1hOQXdDSUwzeVcyZTh2dlg2dno5NklQLTdLYXNubUVxdjVfcTNOSnVGXzZuNXlGRGh4WHBKcUxCS1MwQ01VT3NpWW93dDYxYnRjNExiY0J1cG9JMGZBZE1pRk9nUWh3X3hreA?oc=5"
+   "t": "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWlpxX3Y3blZKNWVXN25PZ3VycjNUQm5QWWJHek5iQklRTUx4UlBvV0dDT2hIWkdPb1I1SXN6SnhQVVFRMVJYYnB3MXI5UW9xQk9TRnZyUTdRbmFia0hsTzE3eGdvdzg3RzA3ZkRBWlR6OTBjdkc5RTRfRndzOVFmNm81S2JOcWFOcDRMcHJGckdiU2M0RDFYSFY0SHl3aVlYZ28wOVE1d0tzdXg2WXg3YnhJYmF1QQ?oc=5"
   },
   {
    "s": "CNN",
-   "t": "House Republicans close in on stock trading ban that would include the White House",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0tfejMwTXpPS0ZDcENueHNvWERpQnRxVy1ZOWtYNlJPLVZmZGtFenFmQTk0akU1OXkwUUd4RWJfaTliVHlpT29qSEpoemZvMEhtUHRuUGFNdGNIUWdvSjdiOTdkRTdKVzFyY0xPdWZVREZQMnpJanFacHAtWTI5Tg?oc=5"
+   "t": "\"Shark Tank\" investor reflects on Warren Buffett's life and legacy",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkhjOGZVQnJlY2ZWU0EtYmlnT21wUV8wMkpYNmVFTU1ndWhVVmg1cmNxS3h3V3libExhQWtoWHdLREdUMGdRWU1aOWZMTENyVVJCN3hNM25DRTBZLVA4WkRZSVdOSGllUWhBY0NkdUJTSWZwOGtqQ3dpa3E4TlN4a0FVVndLYm9FSE0xdjhkMF9TbWwwSThpWk5IUlpFME9FelJSbXJZcU9UMGp0YU9DekxzOExGdw?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-   "u": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo"
+   "t": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
   },
   {
    "s": "BBC",
-   "t": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-   "u": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo"
+   "t": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+   "u": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o"
   },
   {
    "s": "CNBC",
@@ -135,8 +130,8 @@
   },
   {
    "s": "Guardian",
-   "t": "Five UK trade unions urge PM to ditch plans for third Heathrow runway",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/02/five-uk-trade-unions-urge-pm-to-ditch-plans-for-third-heathrow-runway"
+   "t": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+   "u": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
   },
   {
    "s": "MarketWatch",
@@ -150,8 +145,13 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s economy in trouble, unclear whether Europe will be able to finance it — expert",
-   "u": "https://tass.com/economy/2228639"
+   "t": "US did not invite IMF, World Bank leaders to G20 summit — news agency",
+   "u": "https://tass.com/world/2228659"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+   "u": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
   }
  ]
 }
