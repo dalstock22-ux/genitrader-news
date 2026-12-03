@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T21:40+09:00",
+ "updated": "2026-12-03T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "‘Do not ignore this.’ World’s biggest tech, AI firms urge adoption of advanced encryption",
+   "t": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlcxWUVEZkxrVU55Q2VpNW5jblVpUVNtNFlzY0FoanItZHlCcDl0X0VUakQtdGc0VmlqNXdjU3VJU2NISlpPV3Vnd2t3WHdxdl9kMlBtZHRtcm5BYWc5dUZmMmt5N0JnTzVLQ3dHc3FTbG56VGJIOVBaMWtwVXhjRlJSNlAwVmhRWEdObWlR?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Tech companies issue urgent call for advanced security over AI threat",
-   "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+   "t": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o"
   },
   {
    "s": "BBC",
@@ -19,8 +19,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Bitcoin plunges 13% as quantum security worries grow",
-   "u": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+   "t": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+   "u": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html"
   },
   {
    "s": "CNBC",
@@ -29,13 +29,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Vinted could double its valuation to €16bn in new fundraising talks",
-   "u": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace"
+   "t": "Boss of Great Britain’s grid operator resigns amid concern over power blackouts",
+   "u": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts"
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
-   "u": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories"
+   "t": "Warren Buffett found these three ‘magic beans’ to grow your wealth",
+   "u": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -44,8 +44,8 @@
   },
   {
    "s": "TASS",
-   "t": "New IT business registrations in Russia exceed closures by 30%",
-   "u": "https://tass.com/economy/2228981"
+   "t": "World central banks purchased 40 tons of gold in October — WGC",
+   "u": "https://tass.com/economy/2229057"
   },
   {
    "s": "Al Jazeera",
@@ -54,13 +54,13 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi construction and real estate sectors account for 13.6% of GDP in Q2",
-   "u": "https://www.arabnews.com/business/saudi-construction-and-real-estate-sectors-account-for-136-of-gdp-in-q2-3015050"
+   "t": "In Sudan’s capital, food price shock puts basic staples out of reach",
+   "u": "https://www.arabnews.com/middle-east/in-sudans-capital-food-price-shock-puts-basic-staples-out-of-reach-3015071"
   },
   {
    "s": "CNA",
-   "t": "Anthropic to launch applied frontier AI lab in India in early 2027",
-   "u": "https://www.channelnewsasia.com/business/anthropic-launch-applied-frontier-ai-lab-in-india-in-early-2027-6602441"
+   "t": "Salesforce tumbles, Snowflake surges as investors weigh AI payoffs",
+   "u": "https://www.channelnewsasia.com/business/salesforce-tumbles-snowflake-surges-investors-weigh-ai-payoffs-6602596"
   },
   {
    "s": "Straits Times",
@@ -69,8 +69,8 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Constitutional Court accepts NBTC chairman’s legal challenge",
-   "u": "https://www.bangkokpost.com/business/general/3365749/constitutional-court-accepts-nbtc-chairmans-legal-challenge"
+   "t": "Bitcoin ​dives 12%, ether down ⁠almost 9% after big ⁠tech warns on encryption",
+   "u": "https://www.bangkokpost.com/business/investment/3365816/crypto-market-value-falls-below-2-trillion-after-big-tech-encryption-warning"
   },
   {
    "s": "Euronews",
@@ -94,28 +94,23 @@
   },
   {
    "s": "Economic Times",
-   "t": "PM adviser warns a ‘silent killer’ may hurt growth",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/silent-killer-inflation-creeps-back-into-indias-growth-debate-pm-modis-adviser-warns/articleshow/136415359.cms"
+   "t": "Bitcoin crashes 12%, Ethereum 8.4%: What's next?",
+   "u": "https://economictimes.indiatimes.com/world/us/why-ethereum-price-fell-8-4-as-bitcoin-plunged-12-to-52865-amid-big-techs-quantum-warning-could-xrp-and-solana-face-similar-risks/articleshow/136415970.cms"
   },
   {
    "s": "CNN",
-   "t": "NBIS Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WRmRYVzNPYmNLLWxfM2FwX19kUUhxMDBIOUlPc2JtUUJsblhaOGNMYkVCaFMtYTdFN3R2bWluZ0VIa1pOUUdvakR0UTRHemd6?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "What the interrogation of Jensen Huang is really all about",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWk5djAwN0o3a3JfeGNjM01wa1J6ZGhQVTdUTzI2NUp2NVhyMFNlY1ZDOGZuXzdrN0F5ZmhTZ0VTR2paUVpMcjkwWXBCOUhVVFBzSTU1bzFFeVBncEx1YVJvX2o1b0hMOS15TXY3SjBEWWhjWVFLNmotbHFvbDZ0STR3?oc=5"
+   "t": "Gen Z are treating themselves this holiday season, with more interest in luxury",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3MDQ5eEZHbDdMOW9BSHpXcGFVLUpvazgxMVJVXy1XTnVrOXhKaG5sMzQ0NU43czg3cmw5QnJTbDBVZFp4Q3FMNWVpOHp4MGVTbThMUHV0d2RidTU3dTVqRjZvQzhhMzFFQ2JaYXJNMHV5QkE0UVBqSXQ2TDhXQQ?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-   "u": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo"
+   "t": "Tech companies issue urgent call for advanced security over AI threat",
+   "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
   },
   {
    "s": "CNBC",
-   "t": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-   "u": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+   "t": "ACA subsidy cliff could cost you thousands at tax time. Here's how to avoid it",
+   "u": "https://www.cnbc.com/2026/12/03/aca-obamacare-subsidy-cliff-2026-premium-tax-credits.html"
   },
   {
    "s": "CNBC",
@@ -129,8 +124,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
-   "u": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories"
+   "t": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "u": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -139,8 +134,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russian athlete wins second gold medal at World Short Course Swimming Championships",
-   "u": "https://tass.com/sports/2228977"
+   "t": "Gas stocks in France’s storage facilities down below 65%",
+   "u": "https://tass.com/economy/2229047"
   },
   {
    "s": "Al Jazeera",
@@ -149,8 +144,13 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia’s upbeat government budget for 2027",
-   "u": "https://www.arabnews.com/opinion/saudi-arabias-upbeat-government-budget-for-2027-3014893"
+   "t": "Aramco’s AI drives half of its $5.3bn in technology value, official says",
+   "u": "https://www.arabnews.com/eye-on-ai/aramcos-ai-drives-half-of-its-53bn-in-technology-value-official-says-3015060"
+  },
+  {
+   "s": "CNA",
+   "t": "Singapore-Vietnam industrial park cooperation a ‘win-win partnership’: PM Wong",
+   "u": "https://www.channelnewsasia.com/singapore/singapore-vietnam-industrial-park-vsip-2-pm-lawrence-wong-6602486"
   }
  ]
 }
