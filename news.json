@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:11:37+09:00",
+  "updated": "2026-12-04T09:35:42+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "코스피, 7거래일째 오르며 5,600선 탈환 시도…코스닥은 보합",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204034500008",
+      "published": "2026-12-04T09:06:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "하나증권 \"美 2년만에 최대 은행파산, 아파트대출 부실이 원인\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204031600008",
+      "published": "2026-12-04T09:02:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "젠슨 황, 美 상원 공개청문회 출석…의원들 집중 추궁",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612048566i",
+      "published": "2026-12-04T01:59:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "HD한국조선해양, LNG운반선 3척 1조원 수주",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120382321",
@@ -61,11 +82,32 @@
       "published": "2026-12-03T17:56:00+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "'MATCH 법' 속도내는 美, 반도체 장비도 통제 강화",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120382221",
+      "published": "2026-12-03T17:55:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "42억 찍었던 은마아파트마저 꺾였다…심상찮은 서울 집값",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120383271",
+      "published": "2026-12-03T17:53:00+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "현대차, 30년만에 국내 신공장…\"울산을 전기차 심장으로\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612038310i",
       "published": "2026-12-03T17:49:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "집값 95주만에 하락…전셋값 95주째 상승",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120382701",
+      "published": "2026-12-03T17:40:00+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120234057",
       "published": "2026-12-02T08:22:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "오세훈 \"공급절벽이 집값 불안 원인…2031년까지 31만 가구 착공\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612012089i",
-      "published": "2026-12-02T08:06:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "선거 참패에도 관세 직진…트럼프 \"한중일서 생산시 엄청난 관세\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120231907",
-      "published": "2026-12-02T06:55:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[특징주] 증안펀드 논의에 증시 반등 기대?…증권주 장초반 강세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130033800008",
-      "published": "2026-11-30T09:17:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 2%대 상승…장중 '5천피' 탈환",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130030900008",
-      "published": "2026-11-30T09:06:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "사우디 \"항구서 대피하라\" 위협…후티 \"홍해 공격\" 보복 예고",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112975207",
-      "published": "2026-11-29T22:25:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美, 반도체 기술 中수출 통제…佛·네덜란드 '반대 공동전선'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112972381",
-      "published": "2026-11-29T18:11:00+09:00"
     }
   ]
 }
