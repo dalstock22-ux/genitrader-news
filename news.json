@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:56:30+09:00",
+  "updated": "2026-12-05T06:58:15+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,34 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612050956i",
+      "published": "2026-12-05T06:23:31+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261205007500071",
+      "published": "2026-12-05T06:06:19+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 트럼프, 中·北 정상과 회담 질문에 \"만나게 될 것\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120408847",
+      "published": "2026-12-04T23:13:58+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"산타 어딨어요?\" 공군 대령에 전화 걸었더니…'감동 사연'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120408617",
+      "published": "2026-12-04T22:18:09+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "\"조선주 잔치 끝났나\"…개미들 술렁이는데 나온 '반전 전망' [종목+]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120403146",
@@ -89,6 +117,13 @@
       "published": "2026-12-04T17:56:16+09:00"
     },
     {
+      "category": "부동산",
+      "title": "수도권 지하철 2·6·8호선 연장",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120406341",
+      "published": "2026-12-04T17:54:17+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
       "source": "연합뉴스",
@@ -108,6 +143,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261204147700003",
       "published": "2026-12-04T17:29:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'한경주거문화대상' 주인공들…챔피언스시티·더샵 송도그란테르·힐스테이트 레이크 송도",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120404891",
+      "published": "2026-12-04T17:23:53+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612036489i",
       "published": "2026-12-03T11:15:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[오전시황] 5400 뚫은 코스피…미 반도체주 조정에도 상승 탄력 여전",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612036823i",
-      "published": "2026-12-03T11:11:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 경제 'AI 엔진' 식나…월가 \"내년 성장 둔화, 금리 더 오른다\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120365877",
-      "published": "2026-12-03T10:08:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "마이크론 CEO \"2028년까지 메모리 공급난 심화\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612036230i",
-      "published": "2026-12-03T09:43:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "10년 만에 씨마른 서울 전세…무주택자는 어디로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120363436",
-      "published": "2026-12-03T09:24:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "엔화 달러당 161엔대 '털썩'…원엔 환율은 19년만에 최저치로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612036208i",
-      "published": "2026-12-03T08:45:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "이란군 \"석유 터미널까지 공격할 것\"…중동 전역 보복 경고",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120257997",
-      "published": "2026-12-02T22:36:00+09:00"
     }
   ]
 }
