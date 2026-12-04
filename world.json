@@ -1,26 +1,31 @@
 {
- "updated": "2026-12-04T13:08+09:00",
+ "updated": "2026-12-04T13:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Kennedy presses Huang on status of employee he had an affair with",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbUJfanhNMGU3NXdjNUxXZ3BaRkN0UTk0UFhqLVphRXd1N2NtSG80ZmlZM0lMbGRaVnhSWHQxdDBOUXljQUFnd3dGak04VHhVbUxpQjZjWExmYkthcUtXZzZ3VEhRVkpSX2tvLXhVVXVlT2Y0N3FDbVZHR0pnM0JLYkJJWGxPbkY0UEY5dGNBZUsxbVpwOTFkUTJWMVdySGRJM01OMExOVEQ1RUhiOE1RR3A5dDNHeFdzNk9VMnRfSFBtdUlNbGc?oc=5"
+   "t": "Why AI technology is like going to the moon",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNXdhcFpiZVdJelJIdFpsYm12aGVoS1NrTkxJYjNjQkpMT0Z3bHFXand2RUlTYjgxZ3duZ1BiRkFEeVNzQ2xKRnNDd200NkpfZ2pHMDQ5RlpfZTVPREZDX3V3bklSR1lrRmt1Z3pWLXVZTkZCVS1DMWs2NXYtQS03c1ZHSWpvdw?oc=5"
   },
   {
    "s": "CNN",
-   "t": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QdTNTQnl4b0UyS09Za2d4UW5DSnVIS28ybnVoSmhqYk1qZmQ0ZlgtMTJfdTRzY0twcEZjMGRoWWo4MWN1OHFzSTR6M2FOS0hnSWdNeVlPcW9JRnF4YV92LVFReWZwa0NXYzBzOHZKVlQ?oc=5"
+   "t": "Inside the Iranian school turned into a memorial after deadly missile strike",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFRyVTBlaGtDYmhxZVJrY3RYc1h5bFU2RVppNm9WNGs2MVQ1Y2owYUxZTW1jQUlrUjdnVVBJMXNUQWZiY00yMUUzMS1qNmVPR3RSa0t6bVlKS29QLXJ1Ql8teURad242WU9nTU5SVTRJcWxoaG41UVNkQl9sWEtZVlRZX3U0Uy11MTQ5X0wxMENNcEFEOU5BdjkzRHYwbnMtR0VuY0hBVlVWNWhybS1V?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Number of billionaires hits record high, banking giant says",
-   "u": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
+   "t": "Bitcoin at two-year low over AI encryption fears",
+   "u": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
+  },
+  {
+   "s": "BBC",
+   "t": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+   "u": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o"
   },
   {
    "s": "CNBC",
-   "t": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
-   "u": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html"
+   "t": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+   "u": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
   },
   {
    "s": "CNBC",
@@ -29,8 +34,8 @@
   },
   {
    "s": "Guardian",
-   "t": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
-   "u": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+   "t": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+   "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
   },
   {
    "s": "MarketWatch",
@@ -49,8 +54,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Can Ghana turn its raw commodities into industrial wealth?",
-   "u": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss"
+   "t": "AI enables mass surveillance and profiling of the public, study warns",
+   "u": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -59,13 +64,18 @@
   },
   {
    "s": "CNA",
-   "t": "US$89,000 humanoid AI robot hits the streets of New York",
-   "u": "https://www.channelnewsasia.com/world/humanoid-ai-robot-new-york-6603986"
+   "t": "How the Nvidia scandal exposes Chinese access to US chips",
+   "u": "https://www.channelnewsasia.com/world/nvidia-scandal-exposes-china-access-us-chips-6604111"
   },
   {
    "s": "Straits Times",
-   "t": "Australia to see reduced government revenue as economy slows",
-   "u": "https://www.straitstimes.com/business/australia-to-see-reduced-government-revenue-as-economy-slows"
+   "t": "Business Insider to cut nearly half of staff in Singapore in global layoffs",
+   "u": "https://www.straitstimes.com/business/business-insider-to-cut-nearly-half-of-staff-in-singapore-in-global-layoffs"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Hong Kong rises to No 2 destination globally for mainland Chinese investment",
+   "u": "https://www.bangkokpost.com/business/general/3366335/hong-kong-rises-to-no-2-destination-globally-for-mainland-chinese-investment"
   },
   {
    "s": "Euronews",
@@ -84,8 +94,8 @@
   },
   {
    "s": "SCMP",
-   "t": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
-   "u": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips"
+   "t": "How soaring insurance costs threaten China’s new-energy truck revolution",
+   "u": "https://www.scmp.com/economy/china-economy/article/3376746/how-soaring-insurance-costs-threaten-chinas-new-energy-truck-revolution"
   },
   {
    "s": "Economic Times",
@@ -94,23 +104,18 @@
   },
   {
    "s": "CNN",
-   "t": "Why AI technology is like going to the moon",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNXdhcFpiZVdJelJIdFpsYm12aGVoS1NrTkxJYjNjQkpMT0Z3bHFXand2RUlTYjgxZ3duZ1BiRkFEeVNzQ2xKRnNDd200NkpfZ2pHMDQ5RlpfZTVPREZDX3V3bklSR1lrRmt1Z3pWLXVZTkZCVS1DMWs2NXYtQS03c1ZHSWpvdw?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Jared Kushner sues Simon & Schuster and journalist over book alleging foreign bribery",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdDBkM0Q2cFUxaS1sOFNBR3RILUlXSTRhbDZvT0pWeF9ZNXZKY3U2eXpSS3NfWTFzWWpQVi1HM3hOQmZnZ1dqaGlGYUhhZ0VZZk9hY01PcGhPbjgwTmRaMzRuenBtblctWXlkZUVOV0NMS2pGbFdNRl9uQkkxd1FFc3h5RmZPVV9zWkIwYjdQeUU3M3o4?oc=5"
+   "t": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rdEV4OHI0WklGM1NfMi1taDVCQl9PXzdxTVpVbzZSOHpqZ3VoeC1KajhOWk1Lc1k3RkM3M3NidmFUcnZ1dmt5QUx5eDlIRk11R2tWaTEwX18wYndLbjZETHVPT2I3cUFUQkdn?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Why people see totally different social media comments",
-   "u": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo"
+   "t": "Number of billionaires hits record high, banking giant says",
+   "u": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
   },
   {
-   "s": "BBC",
-   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+   "s": "CNBC",
+   "t": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+   "u": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html"
   },
   {
    "s": "CNBC",
@@ -119,8 +124,8 @@
   },
   {
    "s": "Guardian",
-   "t": "‘You could die on your first day’: the miners on Bolivia’s ‘mountain that eats men’",
-   "u": "https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men"
+   "t": "Burnham revives idea of levy on all households to replace BBC licence fee",
+   "u": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks"
   },
   {
    "s": "MarketWatch",
@@ -139,18 +144,13 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss"
+   "t": "Can Ghana turn its raw commodities into industrial wealth?",
+   "u": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Argentine President Milei’s AI video attacking journalists met with disbelief",
    "u": "https://www.arabnews.com/media/argentine-president-mileis-ai-video-attacking-journalists-met-with-disbelief-3015150"
-  },
-  {
-   "s": "CNA",
-   "t": "US administration officials met with signers of AI accord on Thursday",
-   "u": "https://www.channelnewsasia.com/business/us-administration-officials-met-signers-ai-accord-thursday-6603981"
   }
  ]
 }
