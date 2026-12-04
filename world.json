@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-04T21:40+09:00",
+ "updated": "2026-12-04T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Swipe right on androids? China proposes rulebook on robot romance",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzAzUXVmNlN2RGFnTjVJWVB0T1lVdUpIMDJ4b2xQa2ZFTkMwNHBXRlF4VERDTFlVUEZzNFI5UFN6U0MtcDdsTmszNWlURU1jaVhDcjdpYkhreXd1TnFOV0I1NndXU1NpRndSWHF2cXhCel8zZWZ6ZENjVkZMc2c2bQ?oc=5"
-  },
-  {
-   "s": "BBC",
-   "t": "OECD upgrades UK growth outlook but says inflation risks remain",
-   "u": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo"
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc0ppTlBVd0VOOHA1YXBnWmxMZGdOUkZiTUxSWHBZeEdqdXNjM2VFX3lXUDFRbEszLXlwcEktRnNlWDIwa2dRUTdvbTNQMkNVSnFSZmtBbUk5UmFlZkwwVTdMTXhGUmhyRi1CUnYwT0FDWVNqSVNLd1BCNnVVRExOMHBfUUphQQ?oc=5"
   },
   {
    "s": "BBC",
@@ -19,8 +14,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-   "u": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+   "t": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+   "u": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
   },
   {
    "s": "CNBC",
@@ -29,13 +24,13 @@
   },
   {
    "s": "Guardian",
-   "t": "UK’s FTSE 100 share index hits record high as AI fears hurt tech stocks – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
+   "t": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
+   "u": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use"
   },
   {
    "s": "MarketWatch",
-   "t": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-   "u": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories"
+   "t": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
+   "u": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -44,28 +39,28 @@
   },
   {
    "s": "TASS",
-   "t": "OECD raises 2026 global GDP growth forecast to 3.2% — report",
-   "u": "https://tass.com/economy/2229697"
+   "t": "Synthetic investments in crypto assets by Russians total around $54 mln — regulator",
+   "u": "https://tass.com/economy/2229745"
   },
   {
    "s": "Al Jazeera",
-   "t": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
-   "u": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss"
+   "t": "Tech giants sound alarm over encryption tech: What you need to know",
+   "u": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Operational stability is key to retaining foreign investment",
-   "u": "https://www.arabnews.com/opinion/operational-stability-is-key-to-retaining-foreign-investment-3015090"
+   "t": "Polish PM, German FM to visit China next week amid Ukraine, trade woes",
+   "u": "https://www.arabnews.com/world/polish-pm-german-fm-to-visit-china-next-week-amid-ukraine-trade-woes-3015216"
   },
   {
    "s": "CNA",
-   "t": "Singapore unlikely to import electricity from Indonesia at proposed 27 US cents per kWh: METI",
-   "u": "https://www.channelnewsasia.com/singapore/meti-indonesia-electricity-energy-import-bahlil-27-cents-kwh-6604956"
+   "t": "Family of US journalist killed in Syria turns heat on firms investing in the country",
+   "u": "https://www.channelnewsasia.com/world/war-journalist-marie-colvin-family-legal-challenge-syria-government-6605291"
   },
   {
    "s": "Straits Times",
-   "t": "Sembcorp unit enters agreement with Malaysia’s Petronas to trade LNG",
-   "u": "https://www.straitstimes.com/business/sembcorp-unit-enters-agreement-with-malaysias-petronas-to-trade-lng"
+   "t": "OECD hikes global growth outlook despite energy shock",
+   "u": "https://www.straitstimes.com/business/economy/oecd-hikes-global-growth-outlook-despite-energy-shock"
   },
   {
    "s": "Bangkok Post",
@@ -104,8 +99,8 @@
   },
   {
    "s": "BBC",
-   "t": "Bitcoin hits two-year low over AI encryption fears",
-   "u": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
+   "t": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "u": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo"
   },
   {
    "s": "BBC",
@@ -114,8 +109,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-   "u": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
+   "t": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "u": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
   },
   {
    "s": "CNBC",
@@ -124,13 +119,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Jensen Huang Senate hearing exposes Republicans’ growing rift with Trump",
-   "u": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump"
+   "t": "UK’s FTSE 100 share index hits record high as AI fears hurt tech stocks – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
   },
   {
    "s": "MarketWatch",
-   "t": "Micron’s stock tends to look cheapest right before a bust. Is this time different?",
-   "u": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories"
+   "t": "We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
+   "u": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -139,18 +134,23 @@
   },
   {
    "s": "TASS",
-   "t": "European Commission transferred 1.79 bln euro to Kiev for missiles, drones",
-   "u": "https://tass.com/world/2229695"
+   "t": "OECD raises global GDP growth forecast to 3.2% for 2026",
+   "u": "https://tass.com/economy/2229747"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
+   "u": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "How do you put a price on genocide?",
-   "u": "https://www.arabnews.com/opinion/how-do-you-put-a-price-on-genocide-3014851"
+   "t": "Hungary reassesses Russian-backed Paks nuclear project amid energy shift",
+   "u": "https://www.arabnews.com/world/hungary-reassesses-russian-backed-paks-nuclear-project-amid-energy-shift-3015213"
   },
   {
    "s": "CNA",
-   "t": "South America's Mercosur leaders gather amid Milei-Lula tensions, trade disputes",
-   "u": "https://www.channelnewsasia.com/world/south-america-mercosur-leaders-gather-trade-disputes-6604901"
+   "t": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources",
+   "u": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271"
   }
  ]
 }
