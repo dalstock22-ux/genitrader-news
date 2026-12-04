@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:40+09:00",
+ "updated": "2026-12-04T16:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,18 +9,13 @@
   },
   {
    "s": "BBC",
-   "t": "Bitcoin hits two-year low over AI encryption fears",
-   "u": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
-  },
-  {
-   "s": "BBC",
-   "t": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-   "u": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o"
+   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
   },
   {
    "s": "CNBC",
-   "t": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-   "u": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html"
+   "t": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+   "u": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html"
   },
   {
    "s": "CNBC",
@@ -29,8 +24,8 @@
   },
   {
    "s": "Guardian",
-   "t": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea"
+   "t": "Thirst for power: rush to build 140 UK datacentres could blow up net zero goals",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
   },
   {
    "s": "MarketWatch",
@@ -44,8 +39,8 @@
   },
   {
    "s": "TASS",
-   "t": "Moscow, Tehran yield excellent results in politics, science, economy — Iranian politician",
-   "u": "https://tass.com/world/2229377"
+   "t": "Arctic regions may receive annually up to $240 million from investment projects — expert",
+   "u": "https://tass.com/economy/2229401"
   },
   {
    "s": "Al Jazeera",
@@ -54,18 +49,18 @@
   },
   {
    "s": "Arab News",
-   "t": "Board of Peace urges Israel, Hamas to act as flooding deepens Gaza’s humanitarian crisis",
-   "u": "https://www.arabnews.com/middle-east/board-of-peace-urges-israel-hamas-to-act-as-flooding-deepens-gazas-humanitarian-crisis-3015162"
+   "t": "Saudi-US business council urges practical steps on trade ties at Washington roundtable",
+   "u": "https://www.arabnews.com/business/saudi-us-business-council-urges-practical-steps-on-trade-ties-at-washington-roundtable-3015169"
   },
   {
    "s": "CNA",
-   "t": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
-   "u": "https://www.channelnewsasia.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-6604376"
+   "t": "Kioxia files draft registration to list shares in US",
+   "u": "https://www.channelnewsasia.com/business/kioxia-files-draft-registration-list-shares-in-us-6604506"
   },
   {
    "s": "Straits Times",
-   "t": "Asian shares rise on tech rally, Bitcoin extends fall on encryption fear",
-   "u": "https://www.straitstimes.com/business/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+   "t": "Cantor-backed BGC alerts police over unusual trades by Singapore-based trader",
+   "u": "https://www.straitstimes.com/business/cantor-backed-bgc-alerts-police-over-unusual-trades"
   },
   {
    "s": "Bangkok Post",
@@ -74,8 +69,8 @@
   },
   {
    "s": "Euronews",
-   "t": "AI helps African exporters navigate trade rules [Business Africa]",
-   "u": "https://www.euronews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa"
+   "t": "Portugal Christmas basket of 16 products now costs almost 11% more than a year ago",
+   "u": "https://www.euronews.com/2026/12/04/portugal-christmas-basket-of-16-products-now-costs-almost-11-more-than-a-year-ago"
   },
   {
    "s": "MercoPress",
@@ -89,13 +84,13 @@
   },
   {
    "s": "SCMP",
-   "t": "Post-quantum stocks soar in Hong Kong, mainland after security concerns spark bitcoin rout",
-   "u": "https://www.scmp.com/business/china-business/article/3376820/post-quantum-stocks-soar-hong-kong-mainland-after-security-concerns-spark-bitcoin-rout"
+   "t": "Bitcoin’s 11% plunge, Warren Buffett’s legacy: 5 figures investors are watching this week",
+   "u": "https://www.scmp.com/business/banking-finance/article/3376813/bitcoins-11-plunge-warren-buffetts-legacy-5-figures-investors-are-watching-week"
   },
   {
    "s": "Economic Times",
-   "t": "Why RBI raised repo rate by 50 bps to 6%",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-repo-rate-decision-december-2026-why-mpc-hiked-interest-rates-inflation-growth/articleshow/136441645.cms"
+   "t": "Uttar Pradesh bank holidays 2027: Check list",
+   "u": "https://economictimes.indiatimes.com/wealth/save/uttar-pradesh-bank-holidays-2027-banks-to-remain-closed-on-these-days-check-full-holiday-lists/articleshow/136439904.cms"
   },
   {
    "s": "CNN",
@@ -104,8 +99,13 @@
   },
   {
    "s": "CNN",
-   "t": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QdTNTQnl4b0UyS09Za2d4UW5DSnVIS28ybnVoSmhqYk1qZmQ0ZlgtMTJfdTRzY0twcEZjMGRoWWo4MWN1OHFzSTR6M2FOS0hnSWdNeVlPcW9JRnF4YV92LVFReWZwa0NXYzBzOHZKVlQ?oc=5"
+   "t": "Trump administration & tech giants warn about threats to keeping your data safe",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQy1KSnRfMHlOSnlWYm9NNnFhS1dMd1NabzliMUVnWlIzeGNBZkk4OUZmaUhKMnM2QXlORi1OUjVBTm0tdTBPaXk5eWhuWEY2SHJTUDl6bk14TS16WDd2ZzloSEd4bjdneWtyVVk1bTZXUHdTMEtjbnl2RHJjb0pUbzVDMHdsdw?oc=5"
+  },
+  {
+   "s": "BBC",
+   "t": "Who are the winners and losers from the Scottish Budget?",
+   "u": "https://www.bbc.co.uk/news/articles/cm868vjl9502o"
   },
   {
    "s": "BBC",
@@ -114,8 +114,8 @@
   },
   {
    "s": "CNBC",
-   "t": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "u": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+   "t": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+   "u": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html"
   },
   {
    "s": "CNBC",
@@ -124,8 +124,8 @@
   },
   {
    "s": "Guardian",
-   "t": "New York city council passes legislation banning fastest ebikes",
-   "u": "https://www.theguardian.com/us-news/2026/dec/03/ebike-restrictions-new-york-city"
+   "t": "Trump seems more than willing to hand control to the Huang gang",
+   "u": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power"
   },
   {
    "s": "MarketWatch",
@@ -139,8 +139,8 @@
   },
   {
    "s": "TASS",
-   "t": "Austria becomes safe haven for Ukrainian economic criminals — newspaper",
-   "u": "https://tass.com/world/2229349"
+   "t": "Europe withdraws quarter of gas volumes injected into UGS facilities in summer",
+   "u": "https://tass.com/economy/2229397"
   },
   {
    "s": "Al Jazeera",
@@ -149,8 +149,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
-   "u": "https://www.arabnews.com/middle-east/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions-3015160"
+   "t": "Board of Peace urges Israel, Hamas to act as flooding deepens Gaza’s humanitarian crisis",
+   "u": "https://www.arabnews.com/middle-east/board-of-peace-urges-israel-hamas-to-act-as-flooding-deepens-gazas-humanitarian-crisis-3015162"
   }
  ]
 }
