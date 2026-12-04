@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-05T00:40+09:00",
+ "updated": "2026-12-05T01:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "The US unexpectedly lost 6,000 jobs in November, raising fresh questions about the labor market",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IYjU1WmFIUmNlMTZzS2FxdUFXeURDNFF6cjk4cFpYcjZFcWwybnlKQWJDcEhIWVQ0eWZRdTJ3NzZtT2RvV21rYkFmSTAySmNTZXRKSVJmRUFTRm5ScnpWQU1JbElKOW9XVzA1aDBzbw?oc=5"
+   "t": "Did Jay-Z invent billionaire business casual?",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FTFM5QVJlMEY1Ulh4cFFPYWF2S3BWSUNPUHlhbDRlZlo1cGhXcWNsV0ozVFVDYXE4T0UxNklxZlNBMlFSSzlsRjVCcUo5LTRwdEVoQ2VLT3dYRjBnZUpscUNKWlVBYWVDV1E?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "The Odds: Job Approval?",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pTjU4LURqd0VPZDNEYmE3Z01JUjBPazBneW1pWGFUeWFkVlRVeDM1aV9wbThXNDNQY3FScVZBd0x0UEV0OVdkMlhaUTZTYlNDT3VtRi1sX3hsOHhNZzRPUHRIOURtdWZ2NDlNcmtfd3pORUhtOXc?oc=5"
   },
   {
    "s": "BBC",
@@ -14,8 +19,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-   "u": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   "t": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+   "u": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
   },
   {
    "s": "CNBC",
@@ -29,8 +34,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
+   "t": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+   "u": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -39,23 +44,23 @@
   },
   {
    "s": "TASS",
-   "t": "London Stock Exchange index exceeds 11,000 points for the first time",
-   "u": "https://tass.com/economy/2229847"
+   "t": "Ukraine’s grain, flour exports down 34%",
+   "u": "https://tass.com/economy/2229863"
   },
   {
    "s": "Al Jazeera",
-   "t": "Tech giants sound alarm over encryption tech: What you need to know",
-   "u": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss"
+   "t": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
+   "u": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Polish PM, German FM to visit China next week amid Ukraine, trade woes",
-   "u": "https://www.arabnews.com/world/polish-pm-german-fm-to-visit-china-next-week-amid-ukraine-trade-woes-3015216"
+   "t": "Alfaisal University hosts forum exploring AI’s role in promoting health",
+   "u": "https://www.arabnews.com/saudi-arabia/alfaisal-university-hosts-forum-exploring-ais-role-in-promoting-health-3015191"
   },
   {
    "s": "CNA",
-   "t": "EU antitrust chief Ribera backs digital tax on Big Tech, calls it 'peanuts'",
-   "u": "https://www.channelnewsasia.com/business/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-6605571"
+   "t": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+   "u": "https://www.channelnewsasia.com/business/crypto-rout-unlikely-fuel-unwind-stablecoin-treasury-holdings-6605691"
   },
   {
    "s": "Straits Times",
@@ -89,18 +94,18 @@
   },
   {
    "s": "Economic Times",
-   "t": "Indian households expect higher price pressures",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indian-households-see-price-pressures-rising-food-inflation-cloud-consumption-outlook/articleshow/136457982.cms"
+   "t": "What's love got to do with chips? Huang's big mess",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/whats-love-got-to-do-with-chips-jensen-huang-stares-at-a-bigger-mess/articleshow/136457999.cms"
   },
   {
    "s": "CNN",
-   "t": "Swipe right on androids? China proposes rulebook on robot romance",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzAzUXVmNlN2RGFnTjVJWVB0T1lVdUpIMDJ4b2xQa2ZFTkMwNHBXRlF4VERDTFlVUEZzNFI5UFN6U0MtcDdsTmszNWlURU1jaVhDcjdpYkhreXd1TnFOV0I1NndXU1NpRndSWHF2cXhCel8zZWZ6ZENjVkZMc2c2bQ?oc=5"
+   "t": "November jobs report: US unexpectedly lost 6,000 jobs",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZlNsamVJOXcyTjQwa1lLUTZ6clFSTjVVUWZPTVd4S3NXYlZfdm5jSTJqQUc3NFcyRnQ5ZGRHNzgzZ25PbFdwY09BMnZlSXpOaENDaVpaaVdXczlPa0NSLWo3WVBtNzJjb0hYY2Z2T2VfUEI2Q25zekM4dURyRHJWY2F5VzRwSkJrSkE?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+   "t": "Wall Street to launch all-night share trading",
+   "u": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o"
   },
   {
    "s": "BBC",
@@ -109,8 +114,8 @@
   },
   {
    "s": "CNBC",
-   "t": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-   "u": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html"
+   "t": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+   "u": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
   },
   {
    "s": "CNBC",
@@ -119,13 +124,13 @@
   },
   {
    "s": "Guardian",
-   "t": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
-   "u": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
+   "t": "What has gone wrong at UK social housing specialist Vistry Group?",
+   "u": "https://www.theguardian.com/business/2026/dec/04/what-has-gone-wrong-at-uk-social-housing-specialist-vistry-group"
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "u": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
+   "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -134,23 +139,18 @@
   },
   {
    "s": "TASS",
-   "t": "Experts link drop in Bitcoin to concerns over security of cryptocurrencies",
-   "u": "https://tass.com/economy/2229843"
+   "t": "Iran puts forward five initiatives for developing Economic Cooperation Organization",
+   "u": "https://tass.com/world/2229867"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Tech giants sound alarm over AI threat to encryption: What you need to know",
+   "u": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Hungary reassesses Russian-backed Paks nuclear project amid energy shift",
-   "u": "https://www.arabnews.com/world/hungary-reassesses-russian-backed-paks-nuclear-project-amid-energy-shift-3015213"
-  },
-  {
-   "s": "CNA",
    "t": "Family of US journalist killed in Syria turns heat on firms investing in the country",
-   "u": "https://www.channelnewsasia.com/world/war-journalist-marie-colvin-family-legal-challenge-syria-government-6605291"
-  },
-  {
-   "s": "Straits Times",
-   "t": "OECD hikes global growth outlook despite energy shock",
-   "u": "https://www.straitstimes.com/business/economy/oecd-hikes-global-growth-outlook-despite-energy-shock"
+   "u": "https://www.arabnews.com/media/family-of-us-journalist-killed-in-syria-turns-heat-on-firms-investing-in-the-country-3015239"
   }
  ]
 }
