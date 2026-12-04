@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-04T14:40+09:00",
+ "updated": "2026-12-04T15:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "How young love, money and greed led to an influencer’s murder",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHpFMmF5YlVtSDl2N2ZzRXJnUW0zTWxhS05ZbEdrYW5qZGRFSGtlNFMyZmtUb09vQU0tNF9vQUFTZTRhangyeHFQRDctT1lTZmViSDZMODdEU1UzUE92cnYxSF9hSlFDd3FMVGotVXBGSUc3OWlkenMyMjBESDZRS2h3aDRnVzV4SVRDMA?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QdTNTQnl4b0UyS09Za2d4UW5DSnVIS28ybnVoSmhqYk1qZmQ0ZlgtMTJfdTRzY0twcEZjMGRoWWo4MWN1OHFzSTR6M2FOS0hnSWdNeVlPcW9JRnF4YV92LVFReWZwa0NXYzBzOHZKVlQ?oc=5"
+   "t": "DoorDash says customer data exposed in AI-assisted breach",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5"
   },
   {
    "s": "BBC",
@@ -24,18 +19,18 @@
   },
   {
    "s": "CNBC",
-   "t": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "u": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+   "t": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+   "u": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html"
   },
   {
    "s": "CNBC",
-   "t": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-   "u": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+   "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
   },
   {
    "s": "Guardian",
-   "t": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
-   "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+   "t": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea"
   },
   {
    "s": "MarketWatch",
@@ -49,33 +44,33 @@
   },
   {
    "s": "TASS",
-   "t": "Austria becomes safe haven for Ukrainian economic criminals — newspaper",
-   "u": "https://tass.com/world/2229349"
+   "t": "Moscow, Tehran yield excellent results in politics, science, economy — Iranian politician",
+   "u": "https://tass.com/world/2229377"
   },
   {
    "s": "Al Jazeera",
-   "t": "AI enables mass surveillance and profiling of the public, study warns",
-   "u": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss"
+   "t": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+   "u": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
-   "u": "https://www.arabnews.com/middle-east/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions-3015160"
+   "t": "Board of Peace urges Israel, Hamas to act as flooding deepens Gaza’s humanitarian crisis",
+   "u": "https://www.arabnews.com/middle-east/board-of-peace-urges-israel-hamas-to-act-as-flooding-deepens-gazas-humanitarian-crisis-3015162"
   },
   {
    "s": "CNA",
-   "t": "Oil extends decline as rising US supply offsets Middle East disruptions",
-   "u": "https://www.channelnewsasia.com/business/oil-extends-decline-rising-us-supply-offsets-middle-east-disruptions-6603811"
+   "t": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+   "u": "https://www.channelnewsasia.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-6604376"
   },
   {
    "s": "Straits Times",
-   "t": "Business Insider to cut nearly half of staff in Singapore in global layoffs",
-   "u": "https://www.straitstimes.com/business/business-insider-to-cut-nearly-half-of-staff-in-singapore-in-global-layoffs"
+   "t": "Asian shares rise on tech rally, Bitcoin extends fall on encryption fear",
+   "u": "https://www.straitstimes.com/business/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
   },
   {
    "s": "Bangkok Post",
-   "t": "Vietnam sets regional data centre hub goal for 2030",
-   "u": "https://www.bangkokpost.com/business/general/3366375/vietnam-sets-regional-data-centre-hub-goal-for-2030"
+   "t": "Asia gold price drop draws some Indian buyers back, others wait for deeper fall",
+   "u": "https://www.bangkokpost.com/business/general/3366379/asia-gold-price-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall"
   },
   {
    "s": "Euronews",
@@ -99,18 +94,18 @@
   },
   {
    "s": "Economic Times",
-   "t": "RBI allows banks to issue general purpose bonds",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/soon-bond-investors-can-invest-in-general-purpose-bonds-issued-by-banks-in-india-rbi-mpc-proposal/articleshow/136441106.cms"
+   "t": "Why RBI raised repo rate by 50 bps to 6%",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-repo-rate-decision-december-2026-why-mpc-hiked-interest-rates-inflation-growth/articleshow/136441645.cms"
   },
   {
    "s": "CNN",
-   "t": "Kennedy presses Huang on status of employee he had an affair with",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbUJfanhNMGU3NXdjNUxXZ3BaRkN0UTk0UFhqLVphRXd1N2NtSG80ZmlZM0lMbGRaVnhSWHQxdDBOUXljQUFnd3dGak04VHhVbUxpQjZjWExmYkthcUtXZzZ3VEhRVkpSX2tvLXhVVXVlT2Y0N3FDbVZHR0pnM0JLYkJJWGxPbkY0UEY5dGNBZUsxbVpwOTFkUTJWMVdySGRJM01OMExOVEQ1RUhiOE1RR3A5dDNHeFdzNk9VMnRfSFBtdUlNbGc?oc=5"
+   "t": "How young love, money and greed led to an influencer’s murder",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHpFMmF5YlVtSDl2N2ZzRXJnUW0zTWxhS05ZbEdrYW5qZGRFSGtlNFMyZmtUb09vQU0tNF9vQUFTZTRhangyeHFQRDctT1lTZmViSDZMODdEU1UzUE92cnYxSF9hSlFDd3FMVGotVXBGSUc3OWlkenMyMjBESDZRS2h3aDRnVzV4SVRDMA?oc=5"
   },
   {
    "s": "CNN",
-   "t": "Jared Kushner sues Simon & Schuster and journalist over book alleging foreign bribery",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdDBkM0Q2cFUxaS1sOFNBR3RILUlXSTRhbDZvT0pWeF9ZNXZKY3U2eXpSS3NfWTFzWWpQVi1HM3hOQmZnZ1dqaGlGYUhhZ0VZZk9hY01PcGhPbjgwTmRaMzRuenBtblctWXlkZUVOV0NMS2pGbFdNRl9uQkkxd1FFc3h5RmZPVV9zWkIwYjdQeUU3M3o4?oc=5"
+   "t": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QdTNTQnl4b0UyS09Za2d4UW5DSnVIS28ybnVoSmhqYk1qZmQ0ZlgtMTJfdTRzY0twcEZjMGRoWWo4MWN1OHFzSTR6M2FOS0hnSWdNeVlPcW9JRnF4YV92LVFReWZwa0NXYzBzOHZKVlQ?oc=5"
   },
   {
    "s": "BBC",
@@ -119,18 +114,18 @@
   },
   {
    "s": "CNBC",
-   "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
+   "t": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "u": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
   },
   {
    "s": "CNBC",
-   "t": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-   "u": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+   "t": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "u": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
   },
   {
    "s": "Guardian",
-   "t": "Burnham revives idea of levy on all households to replace BBC licence fee",
-   "u": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks"
+   "t": "New York city council passes legislation banning fastest ebikes",
+   "u": "https://www.theguardian.com/us-news/2026/dec/03/ebike-restrictions-new-york-city"
   },
   {
    "s": "MarketWatch",
@@ -144,13 +139,18 @@
   },
   {
    "s": "TASS",
-   "t": "Only AI, robots can resolve US national debt issue — Musk",
-   "u": "https://tass.com/world/2229347"
+   "t": "Austria becomes safe haven for Ukrainian economic criminals — newspaper",
+   "u": "https://tass.com/world/2229349"
   },
   {
    "s": "Al Jazeera",
-   "t": "Can Ghana turn its raw commodities into industrial wealth?",
-   "u": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss"
+   "t": "AI enables mass surveillance and profiling of the public, study warns",
+   "u": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss"
+  },
+  {
+   "s": "Arab News",
+   "t": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+   "u": "https://www.arabnews.com/middle-east/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions-3015160"
   }
  ]
 }
