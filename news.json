@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:37:51+09:00",
+  "updated": "2026-12-04T12:02:55+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,34 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "[속보] 코스피, 장중 하락전환해 보합권…코스닥 2%대 하락",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204081200008",
+      "published": "2026-12-04T11:50:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "국고채 금리 혼조세…3년물 장중 연 3.797%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204079800008",
+      "published": "2026-12-04T11:42:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "젠슨 황, 미 의회에서 시험대에 오르다[이번주 WSJ]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612049494i",
+      "published": "2026-12-04T11:01:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "지방마다 최소 1개씩 철도망 신설…제5차 국가철도망 정부안 나왔다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612048859i",
+      "published": "2026-12-04T09:30:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "코스피, 7거래일째 오르며 5,600선 탈환 시도…코스닥은 보합",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261204034500008",
@@ -59,6 +87,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261204031600008",
       "published": "2026-12-04T09:02:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "SSD에 밀렸던 HDD의 부활…AI 데이터센터가 살렸다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612048828i",
+      "published": "2026-12-04T08:29:00+09:00"
     },
     {
       "category": "해외시장",
@@ -115,6 +150,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120380791",
       "published": "2026-12-03T17:15:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'공사비 해결' 방배13·수색8, 연내 착공",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120380751",
+      "published": "2026-12-03T17:13:00+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120241456",
       "published": "2026-12-02T11:02:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "허위 계약으로 시세 조작?…국토부, 미등기 아파트 전수조사",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612023860i",
-      "published": "2026-12-02T11:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "100조원+α 시장안정프로그램 내년 연장…연말 변동성 대비",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261202078000002",
-      "published": "2026-12-02T10:49:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "바클레이스 \"AI 투자 수요 여전…2027년 증시 붕괴 없다\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612023863i",
-      "published": "2026-12-02T10:03:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "5차 철도망 103조…수서~평택 등 '병목 3곳' 선로 늘린다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612023773i",
-      "published": "2026-12-02T09:40:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "오픈AI, 몸값 낮춰도 투자 유치 난항…상장 내년으로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612023395i",
-      "published": "2026-12-02T08:23:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] '오마하의 현인' 워런 버핏 96세로 사망 [AFP]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120234057",
-      "published": "2026-12-02T08:22:00+09:00"
     }
   ]
 }
