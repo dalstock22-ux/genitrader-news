@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T23:40+09:00",
+ "updated": "2026-12-05T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "The US economy unexpectedly lost 6,000 jobs in November",
+   "t": "The US unexpectedly lost 6,000 jobs in November, raising fresh questions about the labor market",
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IYjU1WmFIUmNlMTZzS2FxdUFXeURDNFF6cjk4cFpYcjZFcWwybnlKQWJDcEhIWVQ0eWZRdTJ3NzZtT2RvV21rYkFmSTAySmNTZXRKSVJmRUFTRm5ScnpWQU1JbElKOW9XVzA1aDBzbw?oc=5"
   },
   {
@@ -13,14 +13,9 @@
    "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
   },
   {
-   "s": "BBC",
-   "t": "Number of billionaires hits record high, banking giant says",
-   "u": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
-  },
-  {
    "s": "CNBC",
-   "t": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-   "u": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+   "t": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "u": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
   },
   {
    "s": "CNBC",
@@ -34,8 +29,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "A new memory stock could soon be headed to the U.S. market",
-   "u": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories"
+   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -44,8 +39,8 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia purchases yuan worth almost $182 mln with settlements on December 3",
-   "u": "https://tass.com/economy/2229799"
+   "t": "London Stock Exchange index exceeds 11,000 points for the first time",
+   "u": "https://tass.com/economy/2229847"
   },
   {
    "s": "Al Jazeera",
@@ -59,13 +54,13 @@
   },
   {
    "s": "CNA",
-   "t": "Family of US journalist killed in Syria turns heat on firms investing in the country",
-   "u": "https://www.channelnewsasia.com/world/war-journalist-marie-colvin-family-legal-challenge-syria-government-6605291"
+   "t": "EU antitrust chief Ribera backs digital tax on Big Tech, calls it 'peanuts'",
+   "u": "https://www.channelnewsasia.com/business/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-6605571"
   },
   {
    "s": "Straits Times",
-   "t": "OECD hikes global growth outlook despite energy shock",
-   "u": "https://www.straitstimes.com/business/economy/oecd-hikes-global-growth-outlook-despite-energy-shock"
+   "t": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4%",
+   "u": "https://www.straitstimes.com/business/economy/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0"
   },
   {
    "s": "Bangkok Post",
@@ -78,19 +73,24 @@
    "u": "https://www.euronews.com/2026/12/04/france-and-italy-push-for-mandatory-country-of-origin-labels-on-imports"
   },
   {
+   "s": "MercoPress",
+   "t": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+   "u": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "Milei takes Mercosur presidency amid tensions over trade strategy",
    "u": "https://www.batimes.com.ar/news/economy/milei-takes-mercosur-presidency-amid-tensions-over-trade-strategy.phtml"
   },
   {
    "s": "SCMP",
-   "t": "In a first, Chinese court cites data sovereignty to block multimillion-dollar US claim",
-   "u": "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim"
+   "t": "As US, China clash over business risks, companies on the ground point to a calmer reality",
+   "u": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality"
   },
   {
    "s": "Economic Times",
-   "t": "Rhenium, Tungsten to be banned in gold jewellery",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/bis-to-ban-rhenium-tungsten-in-gold-jewellery-amid-adulteration-concerns/articleshow/136455150.cms"
+   "t": "Indian households expect higher price pressures",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indian-households-see-price-pressures-rising-food-inflation-cloud-consumption-outlook/articleshow/136457982.cms"
   },
   {
    "s": "CNN",
@@ -104,13 +104,13 @@
   },
   {
    "s": "BBC",
-   "t": "Tech companies issue urgent call for advanced security over AI threat",
-   "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+   "t": "Number of billionaires hits record high, banking giant says",
+   "u": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
   },
   {
    "s": "CNBC",
-   "t": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-   "u": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   "t": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+   "u": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html"
   },
   {
    "s": "CNBC",
@@ -124,8 +124,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
-   "u": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories"
+   "t": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "u": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -134,8 +134,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russian oil and gas sector improved financial standing — Central Bank",
-   "u": "https://tass.com/economy/2229777"
+   "t": "Experts link drop in Bitcoin to concerns over security of cryptocurrencies",
+   "u": "https://tass.com/economy/2229843"
   },
   {
    "s": "Arab News",
@@ -144,13 +144,13 @@
   },
   {
    "s": "CNA",
-   "t": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources",
-   "u": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271"
+   "t": "Family of US journalist killed in Syria turns heat on firms investing in the country",
+   "u": "https://www.channelnewsasia.com/world/war-journalist-marie-colvin-family-legal-challenge-syria-government-6605291"
   },
   {
    "s": "Straits Times",
-   "t": "Sembcorp unit enters agreement with Malaysia’s Petronas to trade LNG",
-   "u": "https://www.straitstimes.com/business/sembcorp-unit-enters-agreement-with-malaysias-petronas-to-trade-lng"
+   "t": "OECD hikes global growth outlook despite energy shock",
+   "u": "https://www.straitstimes.com/business/economy/oecd-hikes-global-growth-outlook-despite-energy-shock"
   }
  ]
 }
