@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:02:55+09:00",
+  "updated": "2026-12-04T18:11:24+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204156900002",
+      "published": "2026-12-04T17:47:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "디에이치 반포124 분양가 평당 9천768만원…분상제 역대 최고",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204152700003",
+      "published": "2026-12-04T17:30:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "한국 조선업 11월 수주 점유율 14%로 1년 새 반토막…중국은 81%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204147700003",
+      "published": "2026-12-04T17:29:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日키옥시아 18조원대 자사주 매입…美 증시 상장도 속도",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120404777",
+      "published": "2026-12-04T17:20:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "대출규제 장기화…'집주인 대출' 늘어난다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120404961",
+      "published": "2026-12-04T17:19:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "오픈AI 무슨 일?…\"신버전 부진에 4분기 내부 목표 20% 미달\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120499827",
+      "published": "2026-12-04T14:47:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "[속보] 코스피, 장중 하락전환해 보합권…코스닥 2%대 하락",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261202163800003",
       "published": "2026-12-02T17:14:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 정부, 엔비디아 주주 되나…'지분 인수설'에 주가 들썩 [이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612025283i",
-      "published": "2026-12-02T17:06:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "추경호 현장 행정으로 국내생산세액공제 대상에 '전기차' 포함",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261202154500053",
-      "published": "2026-12-02T17:05:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.762%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261202096400008",
-      "published": "2026-12-02T11:40:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 2%대 오르며 5,400선 등락…외인, 1조원 이상 순매수",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261202089100008",
-      "published": "2026-12-02T11:18:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "LH, 내년 64.8조 '역대 최대' 투자…택지 확보에 29.8조",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612024247i",
-      "published": "2026-12-02T11:17:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"빚 갚기용\"…엘앤에프, 2000억 CB 발행에 장중 8%대 급락",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120241456",
-      "published": "2026-12-02T11:02:00+09:00"
     }
   ]
 }
