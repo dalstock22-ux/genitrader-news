@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-04T16:40+09:00",
+ "updated": "2026-12-04T17:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "DoorDash says customer data exposed in AI-assisted breach",
    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5"
+  },
+  {
+   "s": "BBC",
+   "t": "Bitcoin hits two-year low over AI encryption fears",
+   "u": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
   },
   {
    "s": "BBC",
@@ -24,13 +29,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Thirst for power: rush to build 140 UK datacentres could blow up net zero goals",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
+   "t": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
   },
   {
    "s": "MarketWatch",
-   "t": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-   "u": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+   "t": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+   "u": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -39,28 +44,28 @@
   },
   {
    "s": "TASS",
-   "t": "Arctic regions may receive annually up to $240 million from investment projects — expert",
-   "u": "https://tass.com/economy/2229401"
+   "t": "Russian ministry readies proposals to ban export of LPG by non-producers",
+   "u": "https://tass.com/economy/2229437"
   },
   {
    "s": "Al Jazeera",
-   "t": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-   "u": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss"
+   "t": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
+   "u": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Saudi-US business council urges practical steps on trade ties at Washington roundtable",
-   "u": "https://www.arabnews.com/business/saudi-us-business-council-urges-practical-steps-on-trade-ties-at-washington-roundtable-3015169"
+   "t": "100 days into the \"economic pariah\"... When will the embargo reach the coffers of the \"Revolutionary Guard\"?",
+   "u": "https://www.arabnews.com/middle-east/100-days-into-the-economic-pariah-when-will-the-embargo-reach-the-coffers-of-the-revolutionary-guard-3015179"
   },
   {
    "s": "CNA",
-   "t": "Kioxia files draft registration to list shares in US",
-   "u": "https://www.channelnewsasia.com/business/kioxia-files-draft-registration-list-shares-in-us-6604506"
+   "t": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says",
+   "u": "https://www.channelnewsasia.com/business/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-6604621"
   },
   {
    "s": "Straits Times",
-   "t": "Cantor-backed BGC alerts police over unusual trades by Singapore-based trader",
-   "u": "https://www.straitstimes.com/business/cantor-backed-bgc-alerts-police-over-unusual-trades"
+   "t": "Ninja Van to end pick-up, drop-off services and consumer-to-consumer deliveries in Singapore",
+   "u": "https://www.straitstimes.com/business/ninja-van-to-end-pick-up-drop-off-services-and-consumer-to-consumer-deliveries-in-singapore"
   },
   {
    "s": "Bangkok Post",
@@ -69,8 +74,8 @@
   },
   {
    "s": "Euronews",
-   "t": "Portugal Christmas basket of 16 products now costs almost 11% more than a year ago",
-   "u": "https://www.euronews.com/2026/12/04/portugal-christmas-basket-of-16-products-now-costs-almost-11-more-than-a-year-ago"
+   "t": "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
+   "u": "https://www.euronews.com/2026/12/04/whats-next-for-nvidia-after-jensen-huangs-senate-grilling"
   },
   {
    "s": "MercoPress",
@@ -84,13 +89,13 @@
   },
   {
    "s": "SCMP",
-   "t": "Bitcoin’s 11% plunge, Warren Buffett’s legacy: 5 figures investors are watching this week",
-   "u": "https://www.scmp.com/business/banking-finance/article/3376813/bitcoins-11-plunge-warren-buffetts-legacy-5-figures-investors-are-watching-week"
+   "t": "Chinese EV battery maker Eve Energy to fight Panasonic unit’s US patent claim",
+   "u": "https://www.scmp.com/business/china-evs/article/3376850/chinese-ev-battery-maker-eve-energy-fight-panasonic-units-us-patent-claim"
   },
   {
    "s": "Economic Times",
-   "t": "Uttar Pradesh bank holidays 2027: Check list",
-   "u": "https://economictimes.indiatimes.com/wealth/save/uttar-pradesh-bank-holidays-2027-banks-to-remain-closed-on-these-days-check-full-holiday-lists/articleshow/136439904.cms"
+   "t": "Five data points that could move RBI's rate needle",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/rbis-next-rate-move-economists-flag-key-data-points-malhotra-will-watch/articleshow/136444978.cms"
   },
   {
    "s": "CNN",
@@ -101,11 +106,6 @@
    "s": "CNN",
    "t": "Trump administration & tech giants warn about threats to keeping your data safe",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQy1KSnRfMHlOSnlWYm9NNnFhS1dMd1NabzliMUVnWlIzeGNBZkk4OUZmaUhKMnM2QXlORi1OUjVBTm0tdTBPaXk5eWhuWEY2SHJTUDl6bk14TS16WDd2ZzloSEd4bjdneWtyVVk1bTZXUHdTMEtjbnl2RHJjb0pUbzVDMHdsdw?oc=5"
-  },
-  {
-   "s": "BBC",
-   "t": "Who are the winners and losers from the Scottish Budget?",
-   "u": "https://www.bbc.co.uk/news/articles/cm868vjl9502o"
   },
   {
    "s": "BBC",
@@ -124,13 +124,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump seems more than willing to hand control to the Huang gang",
-   "u": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power"
+   "t": "Thirst for power: plans for 140 datacentres in UK could see sector use half country’s electricity",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "u": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
+   "t": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+   "u": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -139,18 +139,18 @@
   },
   {
    "s": "TASS",
-   "t": "Europe withdraws quarter of gas volumes injected into UGS facilities in summer",
-   "u": "https://tass.com/economy/2229397"
+   "t": "Damage to homes, businesses in Nizhny Novgorod Region, 332 downed UAVs: attacks’ aftermath",
+   "u": "https://tass.com/politics/2229423"
   },
   {
    "s": "Al Jazeera",
-   "t": "AI enables mass surveillance and profiling of the public, study warns",
-   "u": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss"
+   "t": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+   "u": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Board of Peace urges Israel, Hamas to act as flooding deepens Gaza’s humanitarian crisis",
-   "u": "https://www.arabnews.com/middle-east/board-of-peace-urges-israel-hamas-to-act-as-flooding-deepens-gazas-humanitarian-crisis-3015162"
+   "t": "Saudi-US business council urges practical steps on trade ties at Washington roundtable",
+   "u": "https://www.arabnews.com/business/saudi-us-business-council-urges-practical-steps-on-trade-ties-at-washington-roundtable-3015169"
   }
  ]
 }
