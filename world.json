@@ -1,31 +1,26 @@
 {
- "updated": "2026-12-04T10:40+09:00",
+ "updated": "2026-12-04T11:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Exclusive: Huang held a high-level security clearance between 2019 and earlier this year, sources say",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkJCRzFJbXFuS3FPc2ROa0F6N0Z6NXBqMnJLaHRidUtZZHRKbzJoQ0diWHR1dUFnNEtGejUwZ0dRRWYwLVJwWFZOV0RKWERQMlVjd2ZyWmEtQklqb0dhdGNhSXFNWElBUy1Pd0tfMEZLUXk0dmpsT0RIeG56SHpMM05XYS05dGVCa3NuZFdIc2g?oc=5"
+   "t": "Kennedy presses Huang on status of employee he had an affair with",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYmlQNHZpV1EzY0JvRFFDMG9ZbklRamJEZjlXZlN4ejYtWHRFem1zX1VLLURjNG1qY2R6eFlFYVFkdjZmYkxCWmRRamhHTHNCdlF1VHlMZDB6YklLSTJJdDN6ZHZMcy0tek5yN0RKVTNQVmY5aUw5ZUdyZG5uUG96Y2RJeHFHcGlhWEFaMkFza2I5RWNkUWhkamZaRlRkY3d0Qms5NWJoTC00RTBMQWFmc0hPam01QWFXQ2dmSmNwd3Y?oc=5"
   },
   {
    "s": "CNN",
    "t": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QdTNTQnl4b0UyS09Za2d4UW5DSnVIS28ybnVoSmhqYk1qZmQ0ZlgtMTJfdTRzY0twcEZjMGRoWWo4MWN1OHFzSTR6M2FOS0hnSWdNeVlPcW9JRnF4YV92LVFReWZwa0NXYzBzOHZKVlQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rdEV4OHI0WklGM1NfMi1taDVCQl9PXzdxTVpVbzZSOHpqZ3VoeC1KajhOWk1Lc1k3RkM3M3NidmFUcnZ1dmt5QUx5eDlIRk11R2tWaTEwX18wYndLbjZETHVPT2I3cUFUQkdn?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Why people see totally different social media comments",
-   "u": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo"
+   "t": "Number of billionaires hits record high, report says",
+   "u": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
   },
   {
    "s": "BBC",
    "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
-  },
-  {
-   "s": "CNBC",
-   "t": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-   "u": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
   },
   {
    "s": "CNBC",
@@ -39,8 +34,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "u": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+   "t": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+   "u": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -64,13 +59,13 @@
   },
   {
    "s": "CNA",
-   "t": "CNA Now: Nvidia CEO says he knew of possible Megaspeed chip diversion, plus other news as it happens",
-   "u": "https://www.channelnewsasia.com/singapore/cna-now-dec-4-live-blog-6602081"
+   "t": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear",
+   "u": "https://www.channelnewsasia.com/business/asian-shares-rise-tech-rally-bitcoin-extends-fall-encryption-fear-6603886"
   },
   {
    "s": "Straits Times",
-   "t": "Nvidia fallout hastens global investor exodus from TSMC shares",
-   "u": "https://www.straitstimes.com/business/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares"
+   "t": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+   "u": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride"
   },
   {
    "s": "Bangkok Post",
@@ -94,8 +89,8 @@
   },
   {
    "s": "SCMP",
-   "t": "Morgan Stanley cuts Hong Kong home price growth forecast as headwinds rise",
-   "u": "https://www.scmp.com/business/article/3376758/morgan-stanley-cuts-hong-kong-home-price-growth-forecast-headwinds-rise"
+   "t": "Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’",
+   "u": "https://www.scmp.com/business/cryptocurrency/article/3376790/bitcoin-plunges-2-year-low-ai-encryption-warnings-spark-panic"
   },
   {
    "s": "Economic Times",
@@ -104,13 +99,18 @@
   },
   {
    "s": "CNN",
+   "t": "Exclusive: Huang held a high-level security clearance between 2019 and earlier this year, sources say",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkJCRzFJbXFuS3FPc2ROa0F6N0Z6NXBqMnJLaHRidUtZZHRKbzJoQ0diWHR1dUFnNEtGejUwZ0dRRWYwLVJwWFZOV0RKWERQMlVjd2ZyWmEtQklqb0dhdGNhSXFNWElBUy1Pd0tfMEZLUXk0dmpsT0RIeG56SHpMM05XYS05dGVCa3NuZFdIc2g?oc=5"
+  },
+  {
+   "s": "CNN",
    "t": "Jared Kushner sues Simon & Schuster and journalist over book alleging foreign bribery",
    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdDBkM0Q2cFUxaS1sOFNBR3RILUlXSTRhbDZvT0pWeF9ZNXZKY3U2eXpSS3NfWTFzWWpQVi1HM3hOQmZnZ1dqaGlGYUhhZ0VZZk9hY01PcGhPbjgwTmRaMzRuenBtblctWXlkZUVOV0NMS2pGbFdNRl9uQkkxd1FFc3h5RmZPVV9zWkIwYjdQeUU3M3o4?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Three pairs of scissors? How to win at Secret Santa gifting",
-   "u": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o"
+   "t": "Why people see totally different social media comments",
+   "u": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo"
   },
   {
    "s": "BBC",
@@ -119,8 +119,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-   "u": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
+   "t": "Jensen Huang testimony shows national security commitment, Nvidia says",
+   "u": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
   },
   {
    "s": "CNBC",
@@ -134,8 +134,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-   "u": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+   "t": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "u": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
