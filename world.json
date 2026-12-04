@@ -1,31 +1,36 @@
 {
- "updated": "2026-12-04T02:40+09:00",
+ "updated": "2026-12-04T09:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Federal regulator proposes sportsbook-style consumer protections for prediction markets",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1hxSU5mWHhqQkZieW50VzNFbnhwUU5TVFpnVk5aTVJFc3NRZm5Eb0pOdmJzOXRITXgxYlZ0MUdMM2hGaW10RnpER0N6NmE0bFAyRUE0a1R0SHdZbHlRVUdFZGtDWXdRWEVpbS1IZlNpN1RVYW5adXQ4M29fTEF3V2x0RlN0WElkY3BqZWlHaHRqQQ?oc=5"
+   "t": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rdEV4OHI0WklGM1NfMi1taDVCQl9PXzdxTVpVbzZSOHpqZ3VoeC1KajhOWk1Lc1k3RkM3M3NidmFUcnZ1dmt5QUx5eDlIRk11R2tWaTEwX18wYndLbjZETHVPT2I3cUFUQkdn?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Tech companies issue urgent call for advanced security over AI threat",
-   "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+   "t": "Why people see totally different social media comments",
+   "u": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo"
+  },
+  {
+   "s": "BBC",
+   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
   },
   {
    "s": "CNBC",
-   "t": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-   "u": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+   "t": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "u": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
   },
   {
    "s": "Guardian",
-   "t": "Senators attack Jensen Huang over affair with alleged Chinese spy and national security risks of Nvidia chip smuggling – live",
+   "t": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
    "u": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
   },
   {
    "s": "MarketWatch",
-   "t": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-   "u": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories"
+   "t": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+   "u": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -34,33 +39,33 @@
   },
   {
    "s": "TASS",
-   "t": "Russian Export Center to systematize promotion streams",
-   "u": "https://tass.com/economy/2229213"
+   "t": "Russia’s wearable AI device market to double in 2027 — analysts",
+   "u": "https://tass.com/economy/2229285"
   },
   {
    "s": "Al Jazeera",
-   "t": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
-   "u": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss"
+   "t": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Gambia’s would-be migrants hope next president can create jobs at home",
-   "u": "https://www.arabnews.com/world/gambias-would-be-migrants-hope-next-president-can-create-jobs-at-home-3015114"
+   "t": "Argentine President Milei’s AI video attacking journalists met with disbelief",
+   "u": "https://www.arabnews.com/media/argentine-president-mileis-ai-video-attacking-journalists-met-with-disbelief-3015150"
   },
   {
    "s": "CNA",
-   "t": "Explainer-Why the race is on to protect encryption from AI and quantum computers",
-   "u": "https://www.channelnewsasia.com/business/explainer-why-race-protect-encryption-ai-and-quantum-computers-6602986"
+   "t": "Florida court seeks investigation into prison AI use over inmate's filings",
+   "u": "https://www.channelnewsasia.com/business/florida-court-seeks-investigation-prison-ai-use-over-inmates-filings-6603616"
   },
   {
    "s": "Straits Times",
-   "t": "Wilmar CEO Kuok Khoon Hong raises stake in company after China court setback",
-   "u": "https://www.straitstimes.com/business/wilmar-ceo-kuok-khoon-hong-raises-stake-in-company-after-china-court-setback"
+   "t": "Gold surges as Bitcoin selloff sparks investor flight to safety",
+   "u": "https://www.straitstimes.com/business/gold-surges-as-bitcoin-selloff-sparks-investor-flight-to-safety"
   },
   {
    "s": "Bangkok Post",
-   "t": "Bitcoin ​dives 12%, ether down ⁠almost 9% after big ⁠tech warns on encryption",
-   "u": "https://www.bangkokpost.com/business/investment/3365816/crypto-market-value-falls-below-2-trillion-after-big-tech-encryption-warning"
+   "t": "Hotels say bribery measures ineffective",
+   "u": "https://www.bangkokpost.com/business/general/3366035/hotels-say-bribery-measures-ineffective"
   },
   {
    "s": "Euronews",
@@ -69,63 +74,63 @@
   },
   {
    "s": "MercoPress",
-   "t": "Warren Buffett, the world's most famous investor, dies at 96",
-   "u": "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "t": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+   "u": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
-   "t": "BHP and Lundin approve US$8.7-billion copper mine in Argentina",
-   "u": "https://www.batimes.com.ar/news/economy/bhp-and-lundin-approve-us87-billion-copper-mine-in-argentina.phtml"
+   "t": "Milei shares AI video of himself as superhero beating up journalists",
+   "u": "https://www.batimes.com.ar/news/argentina/milei-shares-ai-video-of-himself-as-superhero-beating-up-journalists.phtml"
   },
   {
    "s": "SCMP",
-   "t": "Young Hongkongers need to save HK$1 million for ‘sense of security’, study finds",
-   "u": "https://www.scmp.com/business/money/wealth/article/3376743/young-hongkongers-need-save-hk1-million-feel-secure-study-finds"
+   "t": "Morgan Stanley cuts Hong Kong home price growth forecast as headwinds rise",
+   "u": "https://www.scmp.com/business/article/3376758/morgan-stanley-cuts-hong-kong-home-price-growth-forecast-headwinds-rise"
   },
   {
    "s": "Economic Times",
-   "t": "Bitcoin wallets wake up after 17 years: Why now?",
-   "u": "https://economictimes.indiatimes.com/world/us/bitcoins-oldest-wallets-just-woke-up-after-17-years-which-looks-like-an-owner-upgrading-old-coins-for-safety/articleshow/136422506.cms"
+   "t": "India best market for Temasek: CEO",
+   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/india-best-market-for-temasek-in-a-decade-thats-its-power-dilhan-pillay-sandrasegara-ceo/articleshow/136433305.cms"
   },
   {
    "s": "CNN",
-   "t": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlcxWUVEZkxrVU55Q2VpNW5jblVpUVNtNFlzY0FoanItZHlCcDl0X0VUakQtdGc0VmlqNXdjU3VJU2NISlpPV3Vnd2t3WHdxdl9kMlBtZHRtcm5BYWc5dUZmMmt5N0JnTzVLQ3dHc3FTbG56VGJIOVBaMWtwVXhjRlJSNlAwVmhRWEdObWlR?oc=5"
+   "t": "Huang details his affairs, gets a rare bipartisan pile-on and other takeaways from high-stakes hearing",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kWWJpcFdhcFlMWkNZdzNCZVZzUjMxVDlFSVNEREN3UEpfdlhLMFQzTE5lWWI2dGN0WFZteEs0RjJhdUR6eFZjZE9FOEdlUHJrWk82Q2dHazVZeFJSbjkzVWQ1cUdRZ3MwWi0xNTM0SUo1X2xRSmZpOFZn?oc=5"
   },
   {
    "s": "CNN",
-   "t": "The Odds: Will the new Epstein bill become law?",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcEg5Qlhjb0hBdWF0eERidWZLYzQ2bWhqc1FwN3pWeHlzZXZzc2xuVEo0SEpab05ScHBlc3lITExjcUgtbUsxaERYczRweXhGSXVOVjZodEVmR2s2QVN0RWsxRWdwc3E0amVUTFA2R0pkam10Rklsd0UtU1p6ay13MnI3YmwzU0NiRkUteHdHX1dGS010QUE?oc=5"
+   "t": "Jared Kushner sues Simon & Schuster and journalist over book alleging foreign bribery",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdDBkM0Q2cFUxaS1sOFNBR3RILUlXSTRhbDZvT0pWeF9ZNXZKY3U2eXpSS3NfWTFzWWpQVi1HM3hOQmZnZ1dqaGlGYUhhZ0VZZk9hY01PcGhPbjgwTmRaMzRuenBtblctWXlkZUVOV0NMS2pGbFdNRl9uQkkxd1FFc3h5RmZPVV9zWkIwYjdQeUU3M3o4?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o"
+   "t": "Three pairs of scissors? How to win at Secret Santa gifting",
+   "u": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o"
   },
   {
    "s": "BBC",
-   "t": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-   "u": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo"
+   "t": "Tech companies issue urgent call for advanced security over AI threat",
+   "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
   },
   {
    "s": "CNBC",
-   "t": "Bitcoin drops 10% as quantum security worries grow",
-   "u": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+   "t": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "u": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
   },
   {
    "s": "CNBC",
-   "t": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-   "u": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+   "t": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+   "u": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
   },
   {
    "s": "Guardian",
-   "t": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
-   "u": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings"
+   "t": "Burnham revives idea of levy on all households to replace BBC licence fee",
+   "u": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks"
   },
   {
    "s": "MarketWatch",
-   "t": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-   "u": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories"
+   "t": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+   "u": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -134,23 +139,18 @@
   },
   {
    "s": "TASS",
-   "t": "US Department of Commerce renews cancellation of S7 Airlines’ export privileges",
-   "u": "https://tass.com/economy/2229209"
+   "t": "Hungary’s gas stocks decline with onset of winter but remain above EU average",
+   "u": "https://tass.com/world/2229263"
   },
   {
    "s": "Al Jazeera",
-   "t": "US oil reserve hits lowest level in more than four decades",
-   "u": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss"
+   "t": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
+   "u": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "UN chief warns of famine risk in Horn of Africa, seeks $2.8 billion in aid",
-   "u": "https://www.arabnews.com/world/un-chief-warns-of-famine-risk-in-horn-of-africa-seeks-28-billion-in-aid-3015109"
-  },
-  {
-   "s": "CNA",
-   "t": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal'",
-   "u": "https://www.channelnewsasia.com/business/senator-warren-calls-trump-ownership-nvidia-stock-huge-corruption-scandal-6602961"
+   "t": "US companies sue for $31 billion in tariff refunds",
+   "u": "https://www.arabnews.com/world/us-companies-sue-for-31-billion-in-tariff-refunds-3015148"
   }
  ]
 }
