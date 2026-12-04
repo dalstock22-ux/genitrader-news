@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:11:24+09:00",
+  "updated": "2026-12-04T22:56:30+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "\"조선주 잔치 끝났나\"…개미들 술렁이는데 나온 '반전 전망' [종목+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120403146",
+      "published": "2026-12-04T22:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'지구마불' 원지도 감동했던 코끼리 천국…보츠와나에 무슨 일이",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120408307",
+      "published": "2026-12-04T21:52:44+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "러 '핵무기 개발 산실' 사로프 핵센터서 화재…직원 5명 사망",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120408317",
+      "published": "2026-12-04T21:08:43+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'하룻밤 묵었을 뿐인데 단골 됐다'…호텔 욕실의 은밀한 비밀 [씬메이커]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612048826g",
+      "published": "2026-12-04T21:00:01+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "춘천~원주, 청주공항~김천…지방 철도에 54조",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120405401",
+      "published": "2026-12-04T18:00:53+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "강남까지 18분?…'103조' 역대급 프로젝트에 들썩이는 곳",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120405411",
+      "published": "2026-12-04T17:56:16+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120257997",
       "published": "2026-12-02T22:36:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "시세 95%로 최장 20년 거주…입주 문턱도 낮춰 세입자 숨통",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120254811",
-      "published": "2026-12-02T18:25:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "5차 철도망에 103조 투입…GTX 3개 노선 구축도 가속페달",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120254821",
-      "published": "2026-12-02T18:22:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "등록임대주택, LH에 팔면 양도세 2억 감면",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120254411",
-      "published": "2026-12-02T17:58:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "마벨, 호실적에도 주가 급락한 까닭",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120254311",
-      "published": "2026-12-02T17:45:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "국토부 '집값 띄우기' 잡는다…미등기 아파트 거래 전수조사",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120252631",
-      "published": "2026-12-02T17:18:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "3분기 낸드플래시 매출 25% 증가…일본 키옥시아 3위 탈환",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261202163800003",
-      "published": "2026-12-02T17:14:00+09:00"
     }
   ]
 }
