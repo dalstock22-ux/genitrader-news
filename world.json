@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-05T01:40+09:00",
+ "updated": "2026-12-05T06:58+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Did Jay-Z invent billionaire business casual?",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FTFM5QVJlMEY1Ulh4cFFPYWF2S3BWSUNPUHlhbDRlZlo1cGhXcWNsV0ozVFVDYXE4T0UxNklxZlNBMlFSSzlsRjVCcUo5LTRwdEVoQ2VLT3dYRjBnZUpscUNKWlVBYWVDV1E?oc=5"
+   "t": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmtkNFhoU3Q0YXJNSTN2RkFfT0RkWTlQZHU5MVJwd2k2ZzRTaEJicDZwLUNTcFRmQnVjWVBQakhCMloxNTE5bWdFd0RncnB2a1dud0hrZi1hZDE3Y0tLTUozd2JuenJlYnFUTWdlMXEzZjk1VVFNcV9nVTVQakdTeHhsQXo0eG8?oc=5",
+   "k": "은행 대기업에 따르면, AI 붐 속에서 억만장자의 수가 5년 만에 가장 높은 증가율을 보이고 있다고 합니다."
   },
   {
    "s": "CNN",
-   "t": "The Odds: Job Approval?",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pTjU4LURqd0VPZDNEYmE3Z01JUjBPazBneW1pWGFUeWFkVlRVeDM1aV9wbThXNDNQY3FScVZBd0x0UEV0OVdkMlhaUTZTYlNDT3VtRi1sX3hsOHhNZzRPUHRIOURtdWZ2NDlNcmtfd3pORUhtOXc?oc=5"
+   "t": "NCAA creates new database to help athletes make an informed transfer portal choice",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01TFlTMGkxdE9COVRYeTczZ3RfdFdDd3o4SkoxcHp0eHpDdThIWmdIOV8xTmk0TWl0djN6LWRVVFpmV1ZmeVVVVFk1SkcwMFdmU1p5dGw5N3J4RjFlUWJEWFV2dy1TZUJUa3Rxd1hRM2d3dGc1?oc=5",
+   "k": "NCAA, 운동선수들이 정보에 입각한 전학 포털 선택을 할 수 있도록 새로운 데이터베이스 구축"
   },
   {
    "s": "BBC",
-   "t": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
+   "t": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "u": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+   "k": "Nvidia 주가 급락 및 AI 관련 우려로 인한 미국 시장 하락"
   },
   {
    "s": "CNBC",
-   "t": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
-   "u": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
+   "t": "Nvidia says quarterly earnings filing will be delayed",
+   "u": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "k": "Nvidia, 분기 실적 보고서 제출 지연 예정이라고 밝혀"
   },
   {
    "s": "CNBC",
-   "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
+   "t": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "u": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "k": "젠슨 황이 엔비디아를 떠날 확률이 의회 증언 후 다시 상승"
   },
   {
    "s": "Guardian",
-   "t": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
+   "t": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+   "u": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+   "k": "미국, 11월에 일자리 6,000개가 사라졌지만 실업률은 소폭 하락"
   },
   {
    "s": "MarketWatch",
-   "t": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-   "u": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories"
+   "t": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+   "u": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+   "k": "한 펀드 매니저가 말하길, 이 3가지 주식은 번창하는 헬스케어 부문에서 유망한 투자 대상으로 보인다고 합니다."
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Waives Excess Pollution Fees for Businesses Hit by Drones",
-   "u": "https://www.themoscowtimes.com/2026/12/04/russian-government-waives-excess-pollution-fees-for-businesses-hit-by-drones-a812452"
+   "u": "https://www.themoscowtimes.com/2026/12/04/russian-government-waives-excess-pollution-fees-for-businesses-hit-by-drones-a812452",
+   "k": "러시아 정부, 드론 공격을 받은 기업에 대한 초과 오염 부담금 면제"
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s grain, flour exports down 34%",
-   "u": "https://tass.com/economy/2229863"
+   "t": "Explosion occurs on tanker while transshipping oil in Strait of Hormuz — IRGC",
+   "u": "https://tass.com/world/2229979",
+   "k": "호르무즈 해협에서 석유를 환적하는 동안 유조선에서 폭발 발생 — 이란혁명수비대(IRGC)"
   },
   {
    "s": "Al Jazeera",
-   "t": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-   "u": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss"
+   "t": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+   "u": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
+   "k": "2026년 미국인 약 3천만 명이 건강보험 미가입 상태: CDC"
   },
   {
    "s": "Arab News",
-   "t": "Alfaisal University hosts forum exploring AI’s role in promoting health",
-   "u": "https://www.arabnews.com/saudi-arabia/alfaisal-university-hosts-forum-exploring-ais-role-in-promoting-health-3015191"
+   "t": "Eastern Province launches AI tool to match student volunteers with opportunities",
+   "u": "https://www.arabnews.com/saudi-arabia/eastern-province-launches-ai-tool-to-match-student-volunteers-with-opportunities-3015205",
+   "k": "동부주, 학생 자원봉사자와 기회를 연결해 주는 AI 도구 도입"
   },
   {
    "s": "CNA",
-   "t": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
-   "u": "https://www.channelnewsasia.com/business/crypto-rout-unlikely-fuel-unwind-stablecoin-treasury-holdings-6605691"
-  },
-  {
-   "s": "Straits Times",
-   "t": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4%",
-   "u": "https://www.straitstimes.com/business/economy/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0"
+   "t": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+   "u": "https://www.channelnewsasia.com/world/wall-street-us-stocks-jobs-nvidia-ai-6606081",
+   "k": "엔비디아가 새로운 AI 우려를 불러일으키면서 월스트리트가 급락세를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
    "t": "Wall Street gears up for 23/5 trading",
-   "u": "https://www.bangkokpost.com/business/general/3366501/wall-street-gears-up-for-235-trading"
+   "u": "https://www.bangkokpost.com/business/general/3366501/wall-street-gears-up-for-235-trading",
+   "k": "월스트리트, 5월 23일 거래에 대비"
   },
   {
    "s": "Euronews",
-   "t": "France and Italy push for mandatory country-of-origin labels on imports",
-   "u": "https://www.euronews.com/2026/12/04/france-and-italy-push-for-mandatory-country-of-origin-labels-on-imports"
+   "t": "Christine Lagarde elected as head of World Economic Forum",
+   "u": "https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum",
+   "k": "크리스틴 라가르드, 세계경제포럼 수장으로 선출"
   },
   {
    "s": "MercoPress",
    "t": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
-   "u": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "젠슨 황, 상원에 엔비디아 칩이 탑재된 컴퓨터가 중국으로 밀수되고 있다고 밝힘"
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Milei takes Mercosur presidency amid tensions over trade strategy",
-   "u": "https://www.batimes.com.ar/news/economy/milei-takes-mercosur-presidency-amid-tensions-over-trade-strategy.phtml"
+   "t": "Mercosur fracture laid bare as Lula-Milei clash over trade",
+   "u": "https://www.batimes.com.ar/news/economy/mercosur-fracture-laid-bare-as-lula-milei-clash-over-trade.phtml",
+   "k": "무역을 둘러싼 룰라-밀레이 갈등으로 메르코수르의 균열이 드러나다"
   },
   {
    "s": "SCMP",
    "t": "As US, China clash over business risks, companies on the ground point to a calmer reality",
-   "u": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality"
+   "u": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality",
+   "k": "미국과 중국이 비즈니스 리스크를 놓고 대립하는 가운데, 현지의 기업들은 더 평온한 현실을 지적합니다."
   },
   {
    "s": "Economic Times",
-   "t": "What's love got to do with chips? Huang's big mess",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/whats-love-got-to-do-with-chips-jensen-huang-stares-at-a-bigger-mess/articleshow/136457999.cms"
+   "t": "Tech cos fired less in India & lesser with a silence",
+   "u": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/oracle-amazon-microsoft-layoffs-2026-companies-fired-less-in-india-this-year-lesser-with-silencer-on-tech-giants-it-firms/articleshow/136464210.cms",
+   "k": "인도에서는 기술 기업의 해고가 적었고, 조용히 진행되는 해고도 적었습니다."
   },
   {
    "s": "CNN",
-   "t": "November jobs report: US unexpectedly lost 6,000 jobs",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZlNsamVJOXcyTjQwa1lLUTZ6clFSTjVVUWZPTVd4S3NXYlZfdm5jSTJqQUc3NFcyRnQ5ZGRHNzgzZ25PbFdwY09BMnZlSXpOaENDaVpaaVdXczlPa0NSLWo3WVBtNzJjb0hYY2Z2T2VfUEI2Q25zekM4dURyRHJWY2F5VzRwSkJrSkE?oc=5"
+   "t": "Did Jay-Z invent billionaire business casual?",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FTFM5QVJlMEY1Ulh4cFFPYWF2S3BWSUNPUHlhbDRlZlo1cGhXcWNsV0ozVFVDYXE4T0UxNklxZlNBMlFSSzlsRjVCcUo5LTRwdEVoQ2VLT3dYRjBnZUpscUNKWlVBYWVDV1E?oc=5",
+   "k": "제이지가 억만장자 비즈니스 캐주얼을 발명했나요?"
   },
   {
    "s": "BBC",
-   "t": "Wall Street to launch all-night share trading",
-   "u": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o"
+   "t": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+   "k": "트럼프, 젠슨 황 엔비디아 CEO가 의회에서 집중 질의를 받은 다음 날 그를 옹호하다"
   },
   {
    "s": "BBC",
-   "t": "Number of billionaires hits record high, banking giant says",
-   "u": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
+   "t": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+   "k": "연준의 금리 결정에 앞서 11월 미국 고용이 6,000명 감소하는 이변이 발생했습니다."
   },
   {
    "s": "CNBC",
-   "t": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-   "u": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+   "t": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "u": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "k": "TSMC, 트럼프 연설에 앞서 애리조나 반도체 공장 건설에 1,000억 달러 추가 투자"
   },
   {
    "s": "CNBC",
-   "t": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-   "u": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+   "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+   "k": "중국 최고급 골프장들이 '최대 규모'의 단속으로 갑자기 폐쇄"
   },
   {
    "s": "Guardian",
-   "t": "What has gone wrong at UK social housing specialist Vistry Group?",
-   "u": "https://www.theguardian.com/business/2026/dec/04/what-has-gone-wrong-at-uk-social-housing-specialist-vistry-group"
+   "t": "Is Trump’s hold on the Federal Communications Commission cracking?",
+   "u": "https://www.theguardian.com/us-news/2026/dec/04/trump-federal-communications-commission",
+   "k": "트럼프 대통령이 연방통신위원회(FCC)에 행사하는 영향력이 약화되고 있는 것일까요?"
   },
   {
    "s": "MarketWatch",
-   "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+   "t": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+   "u": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+   "k": "Nvidia의 주가가 하락한 가운데, 보고서에 따르면 해당 기업이 10-Q 신고 마감일을 지키지 못할 수 있다고 합니다."
   },
   {
    "s": "Moscow Times",
    "t": "Ukrainian Drones Kill 2, Strike Tatarstan’s Industrial Hub",
-   "u": "https://www.themoscowtimes.com/2026/12/03/ukrainian-drones-kill-2-strike-tatarstan-s-industrial-hub-a812440"
+   "u": "https://www.themoscowtimes.com/2026/12/03/ukrainian-drones-kill-2-strike-tatarstan-s-industrial-hub-a812440",
+   "k": "우크라이나 드론, 타타르스탄 산업 중심지 공격해 2명 사망"
   },
   {
    "s": "TASS",
-   "t": "Iran puts forward five initiatives for developing Economic Cooperation Organization",
-   "u": "https://tass.com/world/2229867"
+   "t": "Transneft’s oil transportation tariffs to increase by 5% in 2027",
+   "u": "https://tass.com/economy/2229949",
+   "k": "트란스네프트의 원유 운송 요금, 2027년 5% 인상 예정"
   },
   {
    "s": "Al Jazeera",
-   "t": "Tech giants sound alarm over AI threat to encryption: What you need to know",
-   "u": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss"
+   "t": "Trump joins TSMC groundbreaking for Arizona chip campus",
+   "u": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+   "k": "트럼프, 애리조나 반도체 캠퍼스 기공식에 참석한 TSMC"
   },
   {
    "s": "Arab News",
-   "t": "Family of US journalist killed in Syria turns heat on firms investing in the country",
-   "u": "https://www.arabnews.com/media/family-of-us-journalist-killed-in-syria-turns-heat-on-firms-investing-in-the-country-3015239"
+   "t": "Outgoing ECB chief Lagarde named World Economic Forum chief",
+   "u": "https://www.arabnews.com/world/outgoing-ecb-chief-lagarde-named-world-economic-forum-chief-3015257",
+   "k": "라가르드 전 ECB 총재, 세계경제포럼 총재로 임명"
+  },
+  {
+   "s": "CNA",
+   "t": "TSMC to invest additional $100 billion in US",
+   "u": "https://www.channelnewsasia.com/business/tsmc-invest-additional-100-billion-in-us-6605976",
+   "k": "TSMC, 미국에 1,000억 달러 추가 투자 예정"
   }
  ]
 }
