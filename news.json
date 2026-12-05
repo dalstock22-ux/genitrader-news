@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:12:25+09:00",
+  "updated": "2026-12-05T12:02:31+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612040847i",
+      "published": "2026-12-05T11:00:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "예산 4분의1 국채로 메우는 日…현금지원에 소비세 감세까지 [도쿄나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612051125i",
+      "published": "2026-12-05T09:49:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"트럼프 2기 미국 달러정책 변화…강달러서 외환시장 개입으로\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204165500002",
+      "published": "2026-12-05T09:00:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] \"미 F-16, 이란인근 추락…조종사 수상드론으로 구조\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120510537",
+      "published": "2026-12-05T08:16:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
@@ -142,7 +170,7 @@
       "title": "수도권 지하철 2·6·8호선 연장",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120406341",
-      "published": "2026-12-04T17:54:17+09:00"
+      "published": "2026-12-04T17:54:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -230,6 +258,13 @@
     },
     {
       "category": "부동산",
+      "title": "7만원이 75만원 됐다…1년 만에 10배 뛴 종부세 고지서 '발칵'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612049067H",
+      "published": "2026-12-04T10:29:00+09:00"
+    },
+    {
+      "category": "부동산",
       "title": "지방마다 최소 1개씩 철도망 신설…제5차 국가철도망 정부안 나왔다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612048859i",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120383271",
       "published": "2026-12-03T17:53:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "현대차, 30년만에 국내 신공장…\"울산을 전기차 심장으로\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612038310i",
-      "published": "2026-12-03T17:49:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "집값 95주만에 하락…전셋값 95주째 상승",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120382701",
-      "published": "2026-12-03T17:40:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "자금조달 부담에…도심복합사업 줄줄이 유찰",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120380791",
-      "published": "2026-12-03T17:15:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'공사비 해결' 방배13·수색8, 연내 착공",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120380751",
-      "published": "2026-12-03T17:13:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "AI 투자 열풍에 美 회사채 시장 균열…10년 만에 최대 격차",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612036540i",
-      "published": "2026-12-03T14:13:00+09:00"
     }
   ]
 }
