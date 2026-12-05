@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:18+09:00",
+ "updated": "2026-12-06T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -19,8 +19,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump names Michael Waltz as White House press secretary",
-   "u": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+   "t": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "u": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
   },
   {
    "s": "CNBC",
@@ -49,8 +49,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "‘The public needs to know which voting records are AI’",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss"
+   "t": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+   "u": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -114,8 +114,8 @@
   },
   {
    "s": "CNBC",
-   "t": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
-   "u": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html"
+   "t": "Trump names Michael Waltz as White House press secretary",
+   "u": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
   },
   {
    "s": "CNBC",
@@ -138,9 +138,9 @@
    "u": "https://tass.com/economy/2230085"
   },
   {
-   "s": "Arab News",
-   "t": "Pakistan says 5 killed as militants attack gold mine in southwest, seize foreign hostages",
-   "u": "https://www.arabnews.com/world/pakistan-says-5-killed-as-militants-attack-gold-mine-in-southwest-seize-foreign-hostages-3015292"
+   "s": "Al Jazeera",
+   "t": "‘The public needs to know which voting records are AI’",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss"
   },
   {
    "s": "CNA",
