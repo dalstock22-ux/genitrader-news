@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:02:31+09:00",
+  "updated": "2026-12-05T21:40:25+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261205049800030",
+      "published": "2026-12-05T19:29:54+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204169900051",
+      "published": "2026-12-05T19:27:34+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120382231",
       "published": "2026-12-03T17:56:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'MATCH 법' 속도내는 美, 반도체 장비도 통제 강화",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120382221",
-      "published": "2026-12-03T17:55:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "42억 찍었던 은마아파트마저 꺾였다…심상찮은 서울 집값",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120383271",
-      "published": "2026-12-03T17:53:00+09:00"
     }
   ]
 }
