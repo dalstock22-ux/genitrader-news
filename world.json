@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-05T10:15+09:00",
+ "updated": "2026-12-05T10:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Nvidia is investigating Jensen Huang over conflicts of interest",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Foreigners among hostages taken in attack on Pakistan’s largest copper mine",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjNUTFpSODVLTFlmak4xVk84T1hQR3cxQTJBS0tpc2dkdXZENko1aV9tcDh1WlBVdW1HNkpyTWxqZTNyeUlsLW9WZldmbi1VNlB4WnRQcXlPRk9Ianc1R2xDNWdfdGFKR3k5eHZNLUVpWG45VGZnTU1qSnBSeXpWQg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzE5a2Q0U3ZOQ21nSjdvMVpTX0pnY0FveEk1aHd2QXZ4LUhVNXJhTFZESTFiWnhjS0lxWFR2MDkydlhDbkZpaU5EWVVZQkZzSkRwam02RFJGMmRGazlUanZoelZwZE5KVkVJcktuSy0xVU1hdW9FdWFKWFd3bkxrd1doZUpTSTlfa3o4X0hDMA?oc=5"
   },
   {
    "s": "BBC",
@@ -58,6 +53,11 @@
    "u": "https://www.arabnews.com/world/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-3015291"
   },
   {
+   "s": "CNA",
+   "t": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+   "u": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351"
+  },
+  {
    "s": "Straits Times",
    "t": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
    "u": "https://www.straitstimes.com/business/companies-markets/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries"
@@ -79,8 +79,8 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Authorities investigate chemical plant spill on Patagonia coast",
-   "u": "https://www.batimes.com.ar/news/argentina/authorities-investigate-chemical-plant-spill-on-patagonia-coast.phtml"
+   "t": "OECD cuts Argentina 2026 growth forecast to just 0.8%",
+   "u": "https://www.batimes.com.ar/news/economy/oecd-cuts-argentina-2026-growth-forecast-to-just-08.phtml"
   },
   {
    "s": "SCMP",
@@ -148,9 +148,9 @@
    "u": "https://www.arabnews.com/saudi-arabia/eastern-province-launches-ai-tool-to-match-student-volunteers-with-opportunities-3015205"
   },
   {
-   "s": "CNA",
-   "t": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
-   "u": "https://www.channelnewsasia.com/business/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-6606276"
+   "s": "Straits Times",
+   "t": "Good legacy planning means not sending your kids on a wild goose chase",
+   "u": "https://www.straitstimes.com/business/invest/good-legacy-planning-means-not-sending-your-kids-on-a-wild-goose-chase"
   }
  ]
 }
