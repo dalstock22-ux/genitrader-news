@@ -1,21 +1,12 @@
 {
- "updated": "2026-12-05T16:40+09:00",
+ "updated": "2026-12-05T21:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
-   "s": "CNN",
-   "t": "Nvidia is investigating Jensen Huang over conflicts of interest",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzE5a2Q0U3ZOQ21nSjdvMVpTX0pnY0FveEk1aHd2QXZ4LUhVNXJhTFZESTFiWnhjS0lxWFR2MDkydlhDbkZpaU5EWVVZQkZzSkRwam02RFJGMmRGazlUanZoelZwZE5KVkVJcktuSy0xVU1hdW9FdWFKWFd3bkxrd1doZUpTSTlfa3o4X0hDMA?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Militants storm Barrick copper mine in Pakistan, take foreign hostages",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjNUTFpSODVLTFlmak4xVk84T1hQR3cxQTJBS0tpc2dkdXZENko1aV9tcDh1WlBVdW1HNkpyTWxqZTNyeUlsLW9WZldmbi1VNlB4WnRQcXlPRk9Ianc1R2xDNWdfdGFKR3k5eHZNLUVpWG45VGZnTU1qSnBSeXpWQg?oc=5"
-  },
-  {
    "s": "BBC",
    "t": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+   "k": "트럼프, 젠슨 황 엔비디아 CEO가 의회에서 집중 질의를 받은 다음 날 그를 옹호하다"
   },
   {
    "s": "BBC",
@@ -24,73 +15,71 @@
   },
   {
    "s": "CNBC",
-   "t": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-   "u": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
+   "t": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+   "u": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
   },
   {
    "s": "CNBC",
    "t": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "u": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
+   "u": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "k": "젠슨 황이 엔비디아를 떠날 확률이 의회 증언 후 다시 상승"
   },
   {
    "s": "Guardian",
-   "t": "FT journalists escalate row over order to return to office four days a week",
-   "u": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute"
+   "t": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+   "u": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+   "k": "Nvidia, CEO 황씨에 대한 이사회 조사가 진행되는 가운데 분기 보고서 제출 연기"
   },
   {
    "s": "MarketWatch",
-   "t": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-   "u": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories"
+   "t": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+   "u": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Waives Excess Pollution Fees for Businesses Hit by Drones",
-   "u": "https://www.themoscowtimes.com/2026/12/04/russian-government-waives-excess-pollution-fees-for-businesses-hit-by-drones-a812452"
+   "u": "https://www.themoscowtimes.com/2026/12/04/russian-government-waives-excess-pollution-fees-for-businesses-hit-by-drones-a812452",
+   "k": "러시아 정부, 드론 공격을 받은 기업에 대한 초과 오염 부담금 면제"
   },
   {
    "s": "TASS",
-   "t": "Ukraine owes IMF $167.87 mln by year-end",
-   "u": "https://tass.com/world/2230055"
+   "t": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day",
+   "u": "https://tass.com/defense/2230093"
   },
   {
    "s": "Al Jazeera",
-   "t": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-   "u": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
+   "t": "‘The public needs to know which voting records are AI’",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Cost of living crisis, political division driving Libyans to seek asylum in Europe",
-   "u": "https://www.arabnews.com/middle-east/cost-of-living-crisis-political-division-driving-libyans-to-seek-asylum-in-europe-3015307"
+   "t": "Saudi Arabia to attend military industry shows in China, South Korea",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-to-attend-military-industry-shows-in-china-south-korea-3015327"
   },
   {
    "s": "CNA",
-   "t": "Case for Johor-Singapore SEZ 'more compelling' in uncertain global trade environment: PM Wong",
-   "u": "https://www.channelnewsasia.com/singapore/malaysia-singapore-sez-tariffs-ai-chips-lawrence-wong-anwar-6604511"
+   "t": "Cross-border payments platform Instarem suspends services over 'irregular activity', says customer funds safe",
+   "u": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746"
   },
   {
    "s": "Straits Times",
-   "t": "Honda set to name Mahito Shikama, 49, as president, Nikkei reports",
-   "u": "https://www.straitstimes.com/business/companies-markets/honda-set-to-name-mahito-shikama-49-as-president-nikkei-reports"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "BoT seeks to enhance small firms' access to loans with alternative data",
-   "u": "https://www.bangkokpost.com/business/general/3366755/bot-seeks-to-enhance-small-firms-access-to-loans-with-alternative-data"
+   "t": "Binance launches US$10 million programme to help crypto prepare for AI-driven encryption threats",
+   "u": "https://www.straitstimes.com/business/binance-launches-us10-million-programme-to-help-crypto-prepare-for-ai-driven-encryption-threats"
   },
   {
    "s": "Euronews",
-   "t": "Christine Lagarde elected as head of World Economic Forum",
-   "u": "https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum"
+   "t": "Qatar Energy minister wishes he could erase 2026 from his memory as 'billions and billions' lost",
+   "u": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-"
   },
   {
    "s": "MercoPress",
-   "t": "Mercosur presidents back Argentina over oil activity in the Falklands",
-   "u": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "t": "Mercosur voices concern over EU restrictive trade measures",
+   "u": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
-   "t": "OECD cuts Argentina 2026 growth forecast to just 0.8%",
-   "u": "https://www.batimes.com.ar/news/economy/oecd-cuts-argentina-2026-growth-forecast-to-just-08.phtml"
+   "t": "Dollar flight from banks reaches highest level in a year",
+   "u": "https://www.batimes.com.ar/news/economy/dollar-flight-from-banks-reaches-highest-level-in-a-year.phtml"
   },
   {
    "s": "SCMP",
@@ -99,23 +88,14 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold rates today: Check prices across brands",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-5-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136471674.cms"
-  },
-  {
-   "s": "CNN",
-   "t": "What November’s shockingly weak jobs data means for you",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWThYekRnVVlXYzJHSXVtdXdmYTNqbEpIQU5VWGVWYWJrZXJXY25VVDg2R0FUUk5YZHpwMUZlT25pNnJBd19XRHhFd2hvQldNSy1hZktiMnB4VzFBa3ZBQ0J0YWRUVmFBcDR6RF9TdXZJdzVScF9uWFBJQ1BtRkZqNkhTOHFhdHhweFVOXzBtdFFIUQ?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Weak November jobs report reverses strong gains in October",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnlwVW1WMXlpXzBrdl9XcUVlS1l0SUxTamhqZW9obVhLTEk3MlNvdGpROWx1NXNtSVM3X0M0RXJpV0txQ1dTYXlfUGFzUXd6X3dOcHJaNUJXcnlTOVI2cHA2Y2FPelZsamk4cXlJdlo1QjVzWUpzNGFzY25GQm1NbGtrOUhsSXd6d0VPTmk2THIwMjdUbHo5VkI4cVJJMnNiS3Q2RzZCaWdmSUI2NVl1bE52cw?oc=5"
+   "t": "Akhilesh targets BJP over Ram Temple fund row",
+   "u": "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/akhilesh-yadav-targets-bjp-over-alleged-ram-temple-fund-theft-vows-action-if-sp-wins-up-polls/articleshow/136479251.cms"
   },
   {
    "s": "BBC",
    "t": "The biggest revelations of Jensen Huang's week in Washington",
-   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+   "k": "젠슨 황이 공개 청문회에 출석하면서 우리가 알게 된 것과 아직 모르는 것"
   },
   {
    "s": "BBC",
@@ -124,33 +104,65 @@
   },
   {
    "s": "CNBC",
-   "t": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-   "u": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html"
+   "t": "Trump names Michael Waltz as White House press secretary",
+   "u": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
   },
   {
    "s": "CNBC",
    "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
+   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+   "k": "중국 최고급 골프장들이 '최대 규모'의 단속으로 갑자기 폐쇄"
   },
   {
    "s": "Guardian",
-   "t": "Trump signs order to rename national forest for John Wayne after airport dispute",
-   "u": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
+   "t": "World chess president hit with US fraud suit during $2.5m title match his company sponsors",
+   "u": "https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding",
+   "k": "세계 체스 연맹 회장, 자사 후원 250만 달러 타이틀 매치 중 미국 사기 소송에 휘말려"
   },
   {
    "s": "MarketWatch",
-   "t": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-   "u": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories"
-  },
-  {
-   "s": "Moscow Times",
-   "t": "Ukrainian Drones Kill 2, Strike Tatarstan’s Industrial Hub",
-   "u": "https://www.themoscowtimes.com/2026/12/03/ukrainian-drones-kill-2-strike-tatarstan-s-industrial-hub-a812440"
+   "t": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+   "u": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+   "k": "엔비디아 CEO가 앨리스 황과의 연락을 끊었다고 말한 이유 — 그리고 그의 의회 증언에서 얻은 다른 교훈"
   },
   {
    "s": "TASS",
-   "t": "Russian Foreign Ministry strongly condemns US economic pressure on Cuba",
-   "u": "https://tass.com/politics/2230023"
+   "t": "TASS: Europe withdrawing gas in early December at pace close to historic record",
+   "u": "https://tass.com/economy/2230085"
+  },
+  {
+   "s": "Arab News",
+   "t": "Pakistan says 5 killed as militants attack gold mine in southwest, seize foreign hostages",
+   "u": "https://www.arabnews.com/world/pakistan-says-5-killed-as-militants-attack-gold-mine-in-southwest-seize-foreign-hostages-3015292"
+  },
+  {
+   "s": "CNA",
+   "t": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+   "u": "https://www.channelnewsasia.com/business/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-threats-6606686"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Honda set to name Mahito Shikama, 49, as president, Nikkei reports",
+   "u": "https://www.straitstimes.com/business/companies-markets/honda-set-to-name-mahito-shikama-49-as-president-nikkei-reports",
+   "k": "닛케이 보도에 따르면 혼다는 49세의 시카마 마히토를 사장으로 임명할 예정이라고 합니다."
+  },
+  {
+   "s": "Euronews",
+   "t": "Christine Lagarde elected as head of World Economic Forum",
+   "u": "https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum",
+   "k": "크리스틴 라가르드, 세계경제포럼 수장으로 선출"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Mercosur presidents back Argentina over oil activity in the Falklands",
+   "u": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "메르코수르(Mercosur) 정상들, 포클랜드 제도 석유 개발을 둘러싼 논쟁에서 아르헨티나 지지"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "OECD cuts Argentina 2026 growth forecast to just 0.8%",
+   "u": "https://www.batimes.com.ar/news/economy/oecd-cuts-argentina-2026-growth-forecast-to-just-08.phtml",
+   "k": "OECD, 아르헨티나 2026년 성장률 전망치를 단 0.8%로 하향 조정"
   }
  ]
 }
