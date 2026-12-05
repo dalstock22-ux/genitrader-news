@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:58:15+09:00",
+  "updated": "2026-12-05T10:12:25+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204154600003",
+      "published": "2026-12-05T08:05:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120510077",
+      "published": "2026-12-05T08:01:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]",
@@ -103,11 +117,18 @@
       "published": "2026-12-04T21:00:01+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "'친기업' 대선주자 떠오르자…佛 국채금리, 3개월來 최저",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120405691",
+      "published": "2026-12-04T18:07:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "춘천~원주, 청주공항~김천…지방 철도에 54조",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120405401",
-      "published": "2026-12-04T18:00:53+09:00"
+      "published": "2026-12-04T18:00:00+09:00"
     },
     {
       "category": "부동산",
@@ -164,6 +185,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120404961",
       "published": "2026-12-04T17:19:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "디에이치 반포124 연내 분양한다…3.3㎡당 9768만원",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612040389i",
+      "published": "2026-12-04T16:52:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "젠슨 황, 진짜 다시 퇴진?…中공산당과 비공개 합의 인정",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120400447",
+      "published": "2026-12-04T15:03:00+09:00"
     },
     {
       "category": "해외시장",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612036540i",
       "published": "2026-12-03T14:13:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 아파트값 95주 만에 꺾였다…강남 '급급급매'까지 속출",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120366196",
-      "published": "2026-12-03T14:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.771%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203094900008",
-      "published": "2026-12-03T11:40:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'저PBR 기업' 공개 효과?…지난달 11개사 자사주 취득·소각",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203087400008",
-      "published": "2026-12-03T11:25:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 2%대로 상승폭 확대…5,500선 탈환 시도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203087100008",
-      "published": "2026-12-03T11:22:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "공사비 두 배 올려달라던 방배13구역…서울시 중재로 평당 192만원 낮췄다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612036489i",
-      "published": "2026-12-03T11:15:00+09:00"
     }
   ]
 }
