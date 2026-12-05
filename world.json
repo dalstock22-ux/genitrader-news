@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-05T10:40+09:00",
+ "updated": "2026-12-05T11:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Nvidia is investigating Jensen Huang over conflicts of interest",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzE5a2Q0U3ZOQ21nSjdvMVpTX0pnY0FveEk1aHd2QXZ4LUhVNXJhTFZESTFiWnhjS0lxWFR2MDkydlhDbkZpaU5EWVVZQkZzSkRwam02RFJGMmRGazlUanZoelZwZE5KVkVJcktuSy0xVU1hdW9FdWFKWFd3bkxrd1doZUpTSTlfa3o4X0hDMA?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "Foreigners among hostages taken in attack on Pakistan’s largest copper mine",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjNUTFpSODVLTFlmak4xVk84T1hQR3cxQTJBS0tpc2dkdXZENko1aV9tcDh1WlBVdW1HNkpyTWxqZTNyeUlsLW9WZldmbi1VNlB4WnRQcXlPRk9Ianc1R2xDNWdfdGFKR3k5eHZNLUVpWG45VGZnTU1qSnBSeXpWQg?oc=5"
+  },
+  {
+   "s": "BBC",
+   "t": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
   },
   {
    "s": "BBC",
@@ -24,13 +34,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
-   "u": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos"
+   "t": "Trump signs order to rename national forest for John Wayne after airport dispute",
+   "u": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
   },
   {
    "s": "MarketWatch",
-   "t": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
-   "u": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories"
+   "t": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+   "u": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -39,8 +49,8 @@
   },
   {
    "s": "TASS",
-   "t": "Bitcoin value drops below $45,000 first time since February 2024",
-   "u": "https://tass.com/economy/2230001"
+   "t": "Russian Foreign Ministry strongly condemns US economic pressure on Cuba",
+   "u": "https://tass.com/politics/2230023"
   },
   {
    "s": "Al Jazeera",
@@ -49,8 +59,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-   "u": "https://www.arabnews.com/world/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-3015291"
+   "t": "Nvidia chief admits chip smuggling to China, details affair with woman accused of spy links",
+   "u": "https://www.arabnews.com/world/nvidia-chief-admits-chip-smuggling-to-china-details-affair-with-woman-accused-of-spy-links-3015296"
   },
   {
    "s": "CNA",
@@ -98,9 +108,14 @@
    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWThYekRnVVlXYzJHSXVtdXdmYTNqbEpIQU5VWGVWYWJrZXJXY25VVDg2R0FUUk5YZHpwMUZlT25pNnJBd19XRHhFd2hvQldNSy1hZktiMnB4VzFBa3ZBQ0J0YWRUVmFBcDR6RF9TdXZJdzVScF9uWFBJQ1BtRkZqNkhTOHFhdHhweFVOXzBtdFFIUQ?oc=5"
   },
   {
+   "s": "CNN",
+   "t": "Weak November jobs report reverses strong gains in October",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnlwVW1WMXlpXzBrdl9XcUVlS1l0SUxTamhqZW9obVhLTEk3MlNvdGpROWx1NXNtSVM3X0M0RXJpV0txQ1dTYXlfUGFzUXd6X3dOcHJaNUJXcnlTOVI2cHA2Y2FPelZsamk4cXlJdlo1QjVzWUpzNGFzY25GQm1NbGtrOUhsSXd6d0VPTmk2THIwMjdUbHo5VkI4cVJJMnNiS3Q2RzZCaWdmSUI2NVl1bE52cw?oc=5"
+  },
+  {
    "s": "BBC",
-   "t": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+   "t": "The biggest revelations of Jensen Huang's week in Washington",
+   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
   },
   {
    "s": "BBC",
@@ -119,13 +134,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
-   "u": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning"
+   "t": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
+   "u": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos"
   },
   {
    "s": "MarketWatch",
-   "t": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-   "u": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories"
+   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -134,23 +149,8 @@
   },
   {
    "s": "TASS",
-   "t": "Top Russian diplomat to outline Russia’s approach to Persian Gulf crisis in Doha",
-   "u": "https://tass.com/politics/2229991"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Trump joins TSMC groundbreaking for Arizona chip campus",
-   "u": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss"
-  },
-  {
-   "s": "Arab News",
-   "t": "Eastern Province launches AI tool to match student volunteers with opportunities",
-   "u": "https://www.arabnews.com/saudi-arabia/eastern-province-launches-ai-tool-to-match-student-volunteers-with-opportunities-3015205"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Good legacy planning means not sending your kids on a wild goose chase",
-   "u": "https://www.straitstimes.com/business/invest/good-legacy-planning-means-not-sending-your-kids-on-a-wild-goose-chase"
+   "t": "Bitcoin value drops below $45,000 first time since February 2024",
+   "u": "https://tass.com/economy/2230001"
   }
  ]
 }
