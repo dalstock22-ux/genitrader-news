@@ -1,12 +1,16 @@
 {
- "updated": "2026-12-05T21:40+09:00",
+ "updated": "2026-12-06T00:18+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
+   "s": "CNN",
+   "t": "Inside the ‘horrible game of telephone’ that set off panic on AI and encryption",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXN4eHRDTFMtYm01Y2pSdElDc3VEOGdpRDNVMWtwMjNDOE9HN2VzMV9aRmNsOEwzNjNMMmxTTEN6eWx1WnZuSnpTOWs3SDVKMTllLS1DWExqNW9sTVN6a1Q1MmVPd3FlSnJUWmJucmVqcEF3Q2xBUU0xdW1pdTNOQzAxSFBzSDdSR3c?oc=5"
+  },
+  {
    "s": "BBC",
    "t": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-   "k": "트럼프, 젠슨 황 엔비디아 CEO가 의회에서 집중 질의를 받은 다음 날 그를 옹호하다"
+   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
   },
   {
    "s": "BBC",
@@ -15,31 +19,28 @@
   },
   {
    "s": "CNBC",
-   "t": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-   "u": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+   "t": "Trump names Michael Waltz as White House press secretary",
+   "u": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
   },
   {
    "s": "CNBC",
-   "t": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "u": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "k": "젠슨 황이 엔비디아를 떠날 확률이 의회 증언 후 다시 상승"
+   "t": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
   },
   {
    "s": "Guardian",
-   "t": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-   "u": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
-   "k": "Nvidia, CEO 황씨에 대한 이사회 조사가 진행되는 가운데 분기 보고서 제출 연기"
+   "t": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset"
   },
   {
    "s": "MarketWatch",
-   "t": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-   "u": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories"
+   "t": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+   "u": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Waives Excess Pollution Fees for Businesses Hit by Drones",
-   "u": "https://www.themoscowtimes.com/2026/12/04/russian-government-waives-excess-pollution-fees-for-businesses-hit-by-drones-a812452",
-   "k": "러시아 정부, 드론 공격을 받은 기업에 대한 초과 오염 부담금 면제"
+   "u": "https://www.themoscowtimes.com/2026/12/04/russian-government-waives-excess-pollution-fees-for-businesses-hit-by-drones-a812452"
   },
   {
    "s": "TASS",
@@ -58,13 +59,18 @@
   },
   {
    "s": "CNA",
-   "t": "Cross-border payments platform Instarem suspends services over 'irregular activity', says customer funds safe",
-   "u": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746"
+   "t": "Bitcoin down 13.8% at $41,399",
+   "u": "https://www.channelnewsasia.com/business/bitcoin-down-138-41399-6606826"
   },
   {
    "s": "Straits Times",
    "t": "Binance launches US$10 million programme to help crypto prepare for AI-driven encryption threats",
    "u": "https://www.straitstimes.com/business/binance-launches-us10-million-programme-to-help-crypto-prepare-for-ai-driven-encryption-threats"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Binance commits $10m to encryption research",
+   "u": "https://www.bangkokpost.com/business/general/3366999/binance-commits-10m-to-encryption-research"
   },
   {
    "s": "Euronews",
@@ -88,14 +94,18 @@
   },
   {
    "s": "Economic Times",
-   "t": "Akhilesh targets BJP over Ram Temple fund row",
-   "u": "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/akhilesh-yadav-targets-bjp-over-alleged-ram-temple-fund-theft-vows-action-if-sp-wins-up-polls/articleshow/136479251.cms"
+   "t": "India, Canada discuss progress of trade pact talks",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-discuss-progress-of-cepa-talks-focus-on-market-access-investments/articleshow/136481336.cms"
+  },
+  {
+   "s": "CNN",
+   "t": "Americans are already buying less food, yet grocery bills could go up anyways",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSUVYY3dBYU1qY2tvcWdMWU5yNEZlVEJrS19GTHkyYnBGeFMxXy03MkNfbV91QWNDVDRPd1VuWXo0T0VpUDVBQUFHX3Zqc0pSSTB6VkRUVkhzOE9YWWZjaWItVWRPSGs1YkF2N1VHRnhmb1RDcnpuTQ?oc=5"
   },
   {
    "s": "BBC",
    "t": "The biggest revelations of Jensen Huang's week in Washington",
-   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-   "k": "젠슨 황이 공개 청문회에 출석하면서 우리가 알게 된 것과 아직 모르는 것"
+   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
   },
   {
    "s": "BBC",
@@ -104,26 +114,23 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump names Michael Waltz as White House press secretary",
-   "u": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+   "t": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
+   "u": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html"
   },
   {
    "s": "CNBC",
-   "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-   "k": "중국 최고급 골프장들이 '최대 규모'의 단속으로 갑자기 폐쇄"
+   "t": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "u": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
   },
   {
    "s": "Guardian",
-   "t": "World chess president hit with US fraud suit during $2.5m title match his company sponsors",
-   "u": "https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding",
-   "k": "세계 체스 연맹 회장, 자사 후원 250만 달러 타이틀 매치 중 미국 사기 소송에 휘말려"
+   "t": "‘I used to put my kids in the car’: the problems faced by female delivery drivers",
+   "u": "https://www.theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk"
   },
   {
    "s": "MarketWatch",
-   "t": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-   "u": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-   "k": "엔비디아 CEO가 앨리스 황과의 연락을 끊었다고 말한 이유 — 그리고 그의 의회 증언에서 얻은 다른 교훈"
+   "t": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+   "u": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories"
   },
   {
    "s": "TASS",
@@ -137,32 +144,13 @@
   },
   {
    "s": "CNA",
-   "t": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
-   "u": "https://www.channelnewsasia.com/business/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-threats-6606686"
+   "t": "Cross-border payments platform Instarem suspends services over 'irregular activity', says customer funds safe",
+   "u": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746"
   },
   {
    "s": "Straits Times",
    "t": "Honda set to name Mahito Shikama, 49, as president, Nikkei reports",
-   "u": "https://www.straitstimes.com/business/companies-markets/honda-set-to-name-mahito-shikama-49-as-president-nikkei-reports",
-   "k": "닛케이 보도에 따르면 혼다는 49세의 시카마 마히토를 사장으로 임명할 예정이라고 합니다."
-  },
-  {
-   "s": "Euronews",
-   "t": "Christine Lagarde elected as head of World Economic Forum",
-   "u": "https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum",
-   "k": "크리스틴 라가르드, 세계경제포럼 수장으로 선출"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Mercosur presidents back Argentina over oil activity in the Falklands",
-   "u": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "메르코수르(Mercosur) 정상들, 포클랜드 제도 석유 개발을 둘러싼 논쟁에서 아르헨티나 지지"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "OECD cuts Argentina 2026 growth forecast to just 0.8%",
-   "u": "https://www.batimes.com.ar/news/economy/oecd-cuts-argentina-2026-growth-forecast-to-just-08.phtml",
-   "k": "OECD, 아르헨티나 2026년 성장률 전망치를 단 0.8%로 하향 조정"
+   "u": "https://www.straitstimes.com/business/companies-markets/honda-set-to-name-mahito-shikama-49-as-president-nikkei-reports"
   }
  ]
 }
