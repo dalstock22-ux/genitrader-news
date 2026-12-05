@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-06T00:40+09:00",
+ "updated": "2026-12-06T05:57+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Inside the ‘horrible game of telephone’ that set off panic on AI and encryption",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXN4eHRDTFMtYm01Y2pSdElDc3VEOGdpRDNVMWtwMjNDOE9HN2VzMV9aRmNsOEwzNjNMMmxTTEN6eWx1WnZuSnpTOWs3SDVKMTllLS1DWExqNW9sTVN6a1Q1MmVPd3FlSnJUWmJucmVqcEF3Q2xBUU0xdW1pdTNOQzAxSFBzSDdSR3c?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXN4eHRDTFMtYm01Y2pSdElDc3VEOGdpRDNVMWtwMjNDOE9HN2VzMV9aRmNsOEwzNjNMMmxTTEN6eWx1WnZuSnpTOWs3SDVKMTllLS1DWExqNW9sTVN6a1Q1MmVPd3FlSnJUWmJucmVqcEF3Q2xBUU0xdW1pdTNOQzAxSFBzSDdSR3c?oc=5",
+   "k": "AI와 암호화에 대한 공포를 불러일으킨 '끔찍한 전화 게임'의 내막"
+  },
+  {
+   "s": "CNN",
+   "t": "Rep. Troy Carter not ruling out impeachment for Howard Lutnick",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRWNySFo2QTJtS1N0ZTVKQ2szME12NUVRR194a1d5cFpCLXlpcWpMOWVYY2c3azN6RnVxUnNxWnBIY292c2lwQW8xUnNFbV8yZnRlNXoxUDluekh3Qzd1SVM5UHlNQnNXaFhUNEE0V1YtbmRISTRJT2tmSDVwdDByNC1GalVRdkdUUmt1OTRsR0xCbl9pUGc?oc=5",
+   "k": "트로이 카터 하원의원, 하워드 러트닉에 대한 탄핵 가능성 배제하지 않아"
   },
   {
    "s": "BBC",
    "t": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+   "k": "트럼프, 젠슨 황 엔비디아 CEO가 의회에서 집중 질의를 받은 다음 날 그를 옹호하다"
   },
   {
    "s": "BBC",
-   "t": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "u": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o"
+   "t": "Greece tax site temporarily taken offline over cyber-attack",
+   "u": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+   "k": "그리스 세무 당국 웹사이트, 사이버 공격으로 인해 일시적으로 오프라인 전환"
   },
   {
    "s": "CNBC",
-   "t": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-   "u": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+   "t": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+   "u": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+   "k": "전직 육군 소령 니달 하산, 자신이 13명을 살해한 포트 후드에서 총살형 집행"
   },
   {
    "s": "CNBC",
-   "t": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
-   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
   },
   {
    "s": "Guardian",
-   "t": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset"
+   "t": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+   "u": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+   "k": "‘트럼프는 나쁜 남자를 좋아한다’: 왜 성 스캔들이 미국의 권력 있는 남성들을 끌어내리지 못하는가"
   },
   {
    "s": "MarketWatch",
-   "t": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-   "u": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories"
+   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "k": "저는 70만 달러의 투자 계좌를 보유하고 있습니다. 제 자문사가 제 뮤추얼 펀드를 매도하고 세금 손실 환급을 시작하라고 합니다. 현명한 결정일까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Waives Excess Pollution Fees for Businesses Hit by Drones",
-   "u": "https://www.themoscowtimes.com/2026/12/04/russian-government-waives-excess-pollution-fees-for-businesses-hit-by-drones-a812452"
+   "u": "https://www.themoscowtimes.com/2026/12/04/russian-government-waives-excess-pollution-fees-for-businesses-hit-by-drones-a812452",
+   "k": "러시아 정부, 드론 공격을 받은 기업에 대한 초과 오염 부담금 면제"
   },
   {
    "s": "TASS",
-   "t": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day",
-   "u": "https://tass.com/defense/2230093"
+   "t": "Power supply to Zaporozhye plant restored",
+   "u": "https://tass.com/economy/2230185",
+   "k": "자포리자 원자력 발전소 전력 공급 복구"
   },
   {
    "s": "Al Jazeera",
-   "t": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-   "u": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss"
+   "t": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+   "u": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+   "k": "학생 운동가 단체, \"세르비아 차기 정부는 이스라엘로의 무기 수출을 중단해야 한다\"고 주장"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia to attend military industry shows in China, South Korea",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-to-attend-military-industry-shows-in-china-south-korea-3015327"
+   "t": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
+   "u": "https://www.arabnews.com/world/australian-south-african-nationals-among-eight-killed-in-pakistans-barricks-gold-mine-attack-3015378",
+   "k": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주, 남아프리카공화국 국적자 포함"
   },
   {
    "s": "CNA",
-   "t": "Bitcoin down 13.8% at $41,399",
-   "u": "https://www.channelnewsasia.com/business/bitcoin-down-138-41399-6606826"
+   "t": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+   "u": "https://www.channelnewsasia.com/business/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-6607051",
+   "k": "OpenAI, Anthropic, 암호화 공격 방지 노력 가속화"
   },
   {
    "s": "Straits Times",
    "t": "Binance launches US$10 million programme to help crypto prepare for AI-driven encryption threats",
-   "u": "https://www.straitstimes.com/business/binance-launches-us10-million-programme-to-help-crypto-prepare-for-ai-driven-encryption-threats"
+   "u": "https://www.straitstimes.com/business/binance-launches-us10-million-programme-to-help-crypto-prepare-for-ai-driven-encryption-threats",
+   "k": "바이낸스, AI 기반 암호화 위협에 대비한 암호화폐 지원을 위한 1천만 달러 규모의 프로그램 개시"
   },
   {
    "s": "Bangkok Post",
    "t": "Binance commits $10m to encryption research",
-   "u": "https://www.bangkokpost.com/business/general/3366999/binance-commits-10m-to-encryption-research"
+   "u": "https://www.bangkokpost.com/business/general/3366999/binance-commits-10m-to-encryption-research",
+   "k": "바이낸스, 암호화 연구에 1,000만 달러 투자"
   },
   {
    "s": "Euronews",
    "t": "Qatar Energy minister wishes he could erase 2026 from his memory as 'billions and billions' lost",
-   "u": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-"
+   "u": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-",
+   "k": "카타르 에너지부 장관, '수조 달러'의 손실이 발생한 2026년을 기억에서 지우고 싶다고 밝혀"
   },
   {
    "s": "MercoPress",
    "t": "Mercosur voices concern over EU restrictive trade measures",
-   "u": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "메르코수르, EU의 무역 제한 조치에 우려 표명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Dollar flight from banks reaches highest level in a year",
-   "u": "https://www.batimes.com.ar/news/economy/dollar-flight-from-banks-reaches-highest-level-in-a-year.phtml"
+   "u": "https://www.batimes.com.ar/news/economy/dollar-flight-from-banks-reaches-highest-level-in-a-year.phtml",
+   "k": "은행에서 달러가 빠져나가는 현상이 1년 만에 최고 수준에 달함"
   },
   {
    "s": "SCMP",
    "t": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
-   "u": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning"
+   "u": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
+   "k": "미국 국가안보국(NSA)의 경고로 자산 가치가 2,000억 달러 하락하면서 암호화폐 부문에 '적색 경보'가 발령되고 '극도의 공포'가 확산"
   },
   {
    "s": "Economic Times",
-   "t": "India, Canada discuss progress of trade pact talks",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-discuss-progress-of-cepa-talks-focus-on-market-access-investments/articleshow/136481336.cms"
+   "t": "Saudi urges civilians to evacuate oil facility",
+   "u": "https://economictimes.indiatimes.com/news/defence/saudi-led-coalition-urges-civilians-to-evacuate-oil-facility-in-houthi-controlled-sanaa/articleshow/136484469.cms",
+   "k": "사우디아라비아, 민간인에게 석유 시설 대피 촉구"
   },
   {
    "s": "CNN",
-   "t": "Americans are already buying less food, yet grocery bills could go up anyways",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSUVYY3dBYU1qY2tvcWdMWU5yNEZlVEJrS19GTHkyYnBGeFMxXy03MkNfbV91QWNDVDRPd1VuWXo0T0VpUDVBQUFHX3Zqc0pSSTB6VkRUVkhzOE9YWWZjaWItVWRPSGs1YkF2N1VHRnhmb1RDcnpuTQ?oc=5"
+   "t": "Americans are already buying less food, yet grocery bills could go up anyway",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSUVYY3dBYU1qY2tvcWdMWU5yNEZlVEJrS19GTHkyYnBGeFMxXy03MkNfbV91QWNDVDRPd1VuWXo0T0VpUDVBQUFHX3Zqc0pSSTB6VkRUVkhzOE9YWWZjaWItVWRPSGs1YkF2N1VHRnhmb1RDcnpuTQ?oc=5",
+   "k": "미국인들은 이미 식료품을 덜 구매하고 있지만, 식료품 비용은 여전히 오를 수 있습니다."
   },
   {
    "s": "BBC",
    "t": "The biggest revelations of Jensen Huang's week in Washington",
-   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+   "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+   "k": "젠슨 황이 공개 청문회에 출석하면서 우리가 알게 된 것과 아직 모르는 것"
   },
   {
    "s": "BBC",
    "t": "Meet the face behind a viral AI chatbot",
-   "u": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o"
+   "u": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o",
+   "k": "바이럴 AI 챗봇의 개발자를 만나보세요"
   },
   {
    "s": "CNBC",
-   "t": "Trump names Michael Waltz as White House press secretary",
-   "u": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+   "t": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "u": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+   "k": "사이버 보안주 급등, 엔비디아 주가 하락, 세일즈포스 실적 부진"
   },
   {
    "s": "CNBC",
    "t": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "u": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
+   "u": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "k": "젠슨 황이 엔비디아를 떠날 확률이 의회 증언 후 다시 상승"
   },
   {
    "s": "Guardian",
-   "t": "‘I used to put my kids in the car’: the problems faced by female delivery drivers",
-   "u": "https://www.theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk"
+   "t": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+   "u": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+   "k": "Nvidia, CEO 황씨에 대한 이사회 조사가 진행되는 가운데 분기 보고서 제출 연기"
   },
   {
    "s": "MarketWatch",
-   "t": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-   "u": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories"
+   "t": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "u": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "k": "젠슨 황의 상원 청문회 모습은 많은 것을 보여주었지만, 그의 답변 때문은 아니었습니다."
   },
   {
    "s": "TASS",
-   "t": "TASS: Europe withdrawing gas in early December at pace close to historic record",
-   "u": "https://tass.com/economy/2230085"
+   "t": "Russian economy shows resilience despite Western — Foreign Ministry",
+   "u": "https://tass.com/economy/2230153",
+   "k": "러시아 경제, 서방의 제재에도 불구하고 회복력 보여 — 외무부"
   },
   {
    "s": "Al Jazeera",
-   "t": "‘The public needs to know which voting records are AI’",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss"
+   "t": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+   "u": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+   "k": "영국 정보기관 수장, AI가 초래하는 위험을 억제하기 위해 지도자들에게 '지금 행동할 것'을 촉구"
   },
   {
-   "s": "CNA",
-   "t": "Cross-border payments platform Instarem suspends services over 'irregular activity', says customer funds safe",
-   "u": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Honda set to name Mahito Shikama, 49, as president, Nikkei reports",
-   "u": "https://www.straitstimes.com/business/companies-markets/honda-set-to-name-mahito-shikama-49-as-president-nikkei-reports"
+   "s": "Arab News",
+   "t": "Burnout concerns as F1 chases growth, commercial success",
+   "u": "https://www.arabnews.com/motorsport/burnout-concerns-as-f1-chases-growth-commercial-success-3015364",
+   "k": "F1이 성장과 상업적 성공을 추구함에 따라 번아웃 우려"
   }
  ]
 }
