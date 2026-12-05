@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:40:25+09:00",
+  "updated": "2026-12-06T05:57:41+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,34 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261205043400002",
+      "published": "2026-12-06T05:50:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'공쿠르상' 우엘벡 신작 보류…佛국민배우와 집단성폭행 혐의 받아",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120514797",
+      "published": "2026-12-05T21:07:12+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120514747",
+      "published": "2026-12-05T20:48:37+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "파키스탄 금·구리 광산 습격에 5명 숨져…외국인 등 20여명 인질",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120514337",
+      "published": "2026-12-05T20:02:14+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261205049800030",
@@ -68,11 +96,25 @@
       "published": "2026-12-05T11:00:00+09:00"
     },
     {
+      "category": "부동산",
+      "title": "\"내 생애 재건축 될까 했는데\"…요즘 분위기 확 달라진 동네 [이슬기의 새집다오]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120377776",
+      "published": "2026-12-05T10:30:02+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "예산 4분의1 국채로 메우는 日…현금지원에 소비세 감세까지 [도쿄나우]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612051125i",
       "published": "2026-12-05T09:49:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "보증금 3000만원부터 22억까지…실버타운 가격 뜯어보니 [집 100세 시대]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612036270i",
+      "published": "2026-12-05T09:00:12+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612048859i",
       "published": "2026-12-04T09:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 7거래일째 오르며 5,600선 탈환 시도…코스닥은 보합",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204034500008",
-      "published": "2026-12-04T09:06:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "하나증권 \"美 2년만에 최대 은행파산, 아파트대출 부실이 원인\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204031600008",
-      "published": "2026-12-04T09:02:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "SSD에 밀렸던 HDD의 부활…AI 데이터센터가 살렸다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612048828i",
-      "published": "2026-12-04T08:29:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "젠슨 황, 美 상원 공개청문회 출석…의원들 집중 추궁",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612048566i",
-      "published": "2026-12-04T01:59:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "HD한국조선해양, LNG운반선 3척 1조원 수주",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120382321",
-      "published": "2026-12-03T17:58:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美, 젠슨 황 사태에 화들짝…AI칩 새는 틈 막아 '中 고사작전'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120382231",
-      "published": "2026-12-03T17:56:00+09:00"
     }
   ]
 }
