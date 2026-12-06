@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:18:00+09:00",
+  "updated": "2026-12-06T19:42:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "전력기기 ETF 급등…파킹형 상품에 뭉칫돈",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120624111",
+      "published": "2026-12-06T18:09:11+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "내 퇴직연금 지킬 세 가지 원칙 [한경 프리미엄9 TODAY]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120624211",
+      "published": "2026-12-06T18:06:56+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "아파트값도 강남 찬바람, 강북은 고공행진",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120623911",
+      "published": "2026-12-06T18:06:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 데이터센터 장비 타깃…'화물 가로채기' 범죄 기승",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120623891",
+      "published": "2026-12-06T18:02:05+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "EU, 유럽산 車 보호조치 강화…韓 배터리 예외",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120623881",
+      "published": "2026-12-06T18:01:48+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'강남도 아닌데' 평당 9000만원 넘었다…요즘 뜨는 동네",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120623931",
+      "published": "2026-12-06T17:46:41+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "건설 추락사고 막을 국민 아이디어 16건 선정…현장 적용 검토",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120404891",
       "published": "2026-12-04T17:23:53+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日키옥시아 18조원대 자사주 매입…美 증시 상장도 속도",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120404777",
-      "published": "2026-12-04T17:20:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "대출규제 장기화…'집주인 대출' 늘어난다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120404961",
-      "published": "2026-12-04T17:19:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "디에이치 반포124 연내 분양한다…3.3㎡당 9768만원",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612040389i",
-      "published": "2026-12-04T16:52:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "젠슨 황, 진짜 다시 퇴진?…中공산당과 비공개 합의 인정",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120400447",
-      "published": "2026-12-04T15:03:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "오픈AI 무슨 일?…\"신버전 부진에 4분기 내부 목표 20% 미달\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120499827",
-      "published": "2026-12-04T14:47:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[속보] 코스피, 장중 하락전환해 보합권…코스닥 2%대 하락",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204081200008",
-      "published": "2026-12-04T11:50:00+09:00"
     }
   ]
 }
