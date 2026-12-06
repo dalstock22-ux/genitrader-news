@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:42:04+09:00",
+  "updated": "2026-12-07T03:54:36+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,34 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207001500071",
+      "published": "2026-12-07T01:38:43+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "한 달 만에 겨우 잡았는데…동물원서 사라진 '식인 호랑이'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120626217",
+      "published": "2026-12-06T21:23:10+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'에이스' 최민정이 해냈다…혼성계주 시즌 첫 우승 따내",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120625817",
+      "published": "2026-12-06T20:08:55+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120403526",
+      "published": "2026-12-06T20:00:07+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "전력기기 ETF 급등…파킹형 상품에 뭉칫돈",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120624111",
@@ -87,6 +115,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120623931",
       "published": "2026-12-06T17:46:41+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "강남 빌딩에 140억 쏟아부었는데…2년도 안 돼 '날벼락'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120623941",
+      "published": "2026-12-06T17:39:43+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'강남 불패' 꼬마빌딩, 13년 만에 꺾였다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120623991",
+      "published": "2026-12-06T17:38:13+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120405401",
       "published": "2026-12-04T18:00:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "강남까지 18분?…'103조' 역대급 프로젝트에 들썩이는 곳",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120405411",
-      "published": "2026-12-04T17:56:16+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "수도권 지하철 2·6·8호선 연장",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120406341",
-      "published": "2026-12-04T17:54:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204156900002",
-      "published": "2026-12-04T17:47:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "디에이치 반포124 분양가 평당 9천768만원…분상제 역대 최고",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204152700003",
-      "published": "2026-12-04T17:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한국 조선업 11월 수주 점유율 14%로 1년 새 반토막…중국은 81%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204147700003",
-      "published": "2026-12-04T17:29:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'한경주거문화대상' 주인공들…챔피언스시티·더샵 송도그란테르·힐스테이트 레이크 송도",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120404891",
-      "published": "2026-12-04T17:23:53+09:00"
     }
   ]
 }
