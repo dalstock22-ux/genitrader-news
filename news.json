@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:57:41+09:00",
+  "updated": "2026-12-06T11:18:00+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "건설 추락사고 막을 국민 아이디어 16건 선정…현장 적용 검토",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204153500530",
+      "published": "2026-12-06T11:00:03+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "국립종자원, 보리·밀 정부 보급종 124t 추가 공급",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204137800030",
+      "published": "2026-12-06T11:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "관광객이 꼽은 日먹거리 1위...\"초밥·라멘 아니라 ○○\" [도쿄나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612061866i",
+      "published": "2026-12-06T10:43:37+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "미군, '군기지 난사' 니달 하산 총살형 집행…2차대전 이후 처음",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120618527",
+      "published": "2026-12-06T10:41:03+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261204081200008",
       "published": "2026-12-04T11:50:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 혼조세…3년물 장중 연 3.797%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204079800008",
-      "published": "2026-12-04T11:42:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "젠슨 황, 미 의회에서 시험대에 오르다[이번주 WSJ]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612049494i",
-      "published": "2026-12-04T11:01:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "7만원이 75만원 됐다…1년 만에 10배 뛴 종부세 고지서 '발칵'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612049067H",
-      "published": "2026-12-04T10:29:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "지방마다 최소 1개씩 철도망 신설…제5차 국가철도망 정부안 나왔다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612048859i",
-      "published": "2026-12-04T09:30:00+09:00"
     }
   ]
 }
