@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:57+09:00",
+ "updated": "2026-12-06T11:17+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-   "k": "저는 70만 달러의 투자 계좌를 보유하고 있습니다. 제 자문사가 제 뮤추얼 펀드를 매도하고 세금 손실 환급을 시작하라고 합니다. 현명한 결정일까요?"
+   "t": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "u": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "k": "젠슨 황의 상원 청문회 모습은 많은 것을 보여주었지만, 그의 답변 때문은 아니었습니다."
   },
   {
    "s": "Moscow Times",
@@ -58,33 +58,33 @@
   },
   {
    "s": "TASS",
-   "t": "Power supply to Zaporozhye plant restored",
-   "u": "https://tass.com/economy/2230185",
-   "k": "자포리자 원자력 발전소 전력 공급 복구"
+   "t": "Absence of Pentagon budget undermines US military aid to Ukraine — Hegseth",
+   "u": "https://tass.com/world/2230213",
+   "k": "펜타곤 예산 부재가 우크라이나에 대한 미국 군사 지원을 약화시키다 — 헤그세스"
   },
   {
    "s": "Al Jazeera",
-   "t": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-   "u": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-   "k": "학생 운동가 단체, \"세르비아 차기 정부는 이스라엘로의 무기 수출을 중단해야 한다\"고 주장"
+   "t": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+   "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+   "k": "이란, 호르무즈 해협에서 유조선 5척 화재 발생했다고 밝혀"
   },
   {
    "s": "Arab News",
-   "t": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
-   "u": "https://www.arabnews.com/world/australian-south-african-nationals-among-eight-killed-in-pakistans-barricks-gold-mine-attack-3015378",
-   "k": "파키스탄 배릭 금광 공격으로 사망한 8명 중 호주, 남아프리카공화국 국적자 포함"
+   "t": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+   "u": "https://www.arabnews.com/world/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead-3015395",
+   "k": "영국 정보기관 수장, AI의 '재앙적 위험'과 사이버 혼란이 다가오고 있다고 경고"
   },
   {
    "s": "CNA",
-   "t": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
-   "u": "https://www.channelnewsasia.com/business/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-6607051",
-   "k": "OpenAI, Anthropic, 암호화 공격 방지 노력 가속화"
+   "t": "Standard Chartered Singapore's online and mobile banking services remain unavailable amid disruption",
+   "u": "https://www.channelnewsasia.com/singapore/standard-chartered-bank-singapore-digital-services-down-6607326",
+   "k": "Standard Chartered Singapore의 온라인 및 모바일 뱅킹 서비스, 서비스 중단 사태 속 여전히 이용 불가"
   },
   {
    "s": "Straits Times",
-   "t": "Binance launches US$10 million programme to help crypto prepare for AI-driven encryption threats",
-   "u": "https://www.straitstimes.com/business/binance-launches-us10-million-programme-to-help-crypto-prepare-for-ai-driven-encryption-threats",
-   "k": "바이낸스, AI 기반 암호화 위협에 대비한 암호화폐 지원을 위한 1천만 달러 규모의 프로그램 개시"
+   "t": "US Federal Reserve expected to raise rates as inflation bites",
+   "u": "https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
+   "k": "인플레이션이 심화됨에 따라 미국 연방준비제도가 금리를 인상할 것으로 예상"
   },
   {
    "s": "Bangkok Post",
@@ -118,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Saudi urges civilians to evacuate oil facility",
-   "u": "https://economictimes.indiatimes.com/news/defence/saudi-led-coalition-urges-civilians-to-evacuate-oil-facility-in-houthi-controlled-sanaa/articleshow/136484469.cms",
-   "k": "사우디아라비아, 민간인에게 석유 시설 대피 촉구"
+   "t": "5 oil tankers exploded trying to transit Hormuz: Iran",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/iran-claims-5-oil-tankers-exploded-trying-to-transit-strait-of-hormuz/articleshow/136491837.cms",
+   "k": "호르무즈 해협을 통과하려던 유조선 5척 폭발: 이란"
   },
   {
    "s": "CNN",
@@ -160,27 +160,27 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-   "u": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-   "k": "젠슨 황의 상원 청문회 모습은 많은 것을 보여주었지만, 그의 답변 때문은 아니었습니다."
+   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "k": "저는 70만 달러의 투자 계좌를 보유하고 있습니다. 제 자문사가 제 뮤추얼 펀드를 매도하고 세금 손실 환급을 시작하라고 합니다. 현명한 결정일까요?"
   },
   {
    "s": "TASS",
-   "t": "Russian economy shows resilience despite Western — Foreign Ministry",
-   "u": "https://tass.com/economy/2230153",
-   "k": "러시아 경제, 서방의 제재에도 불구하고 회복력 보여 — 외무부"
+   "t": "Police investigate appearance of Russophobic inscriptions in Vilnius",
+   "u": "https://tass.com/world/2230207",
+   "k": "경찰, 빌뉴스에서 러시아 혐오 문구가 나타난 사건 조사"
   },
   {
    "s": "Al Jazeera",
-   "t": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-   "u": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-   "k": "영국 정보기관 수장, AI가 초래하는 위험을 억제하기 위해 지도자들에게 '지금 행동할 것'을 촉구"
+   "t": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+   "u": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+   "k": "학생 운동가 단체, \"세르비아 차기 정부는 이스라엘로의 무기 수출을 중단해야 한다\"고 주장"
   },
   {
    "s": "Arab News",
-   "t": "Burnout concerns as F1 chases growth, commercial success",
-   "u": "https://www.arabnews.com/motorsport/burnout-concerns-as-f1-chases-growth-commercial-success-3015364",
-   "k": "F1이 성장과 상업적 성공을 추구함에 따라 번아웃 우려"
+   "t": "Attacks on Balochistan mines threaten jobs, foreign investment, officials warn",
+   "u": "https://www.arabnews.com/world/attacks-on-balochistan-mines-threaten-jobs-foreign-investment-officials-warn-3015389",
+   "k": "공무원들, 발루치스탄 광산에 대한 공격이 일자리와 외국인 투자를 위협한다고 경고"
   }
  ]
 }
