@@ -1,30 +1,36 @@
 {
- "updated": "2026-12-06T19:42+09:00",
+ "updated": "2026-12-07T03:54+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Investigation underway into how US F-16 jet crashed near Strait of Hormuz",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkhTa2dLUXRaRVVKaDFGVmxpNjdPSUFiR1FYNFdkTUg2SHpJS01CdVdyVXhmVG9RS3RMa3o1MWh0djhuUG40d0Y4NnUzMjFYRmw0MWMtZ3VMZzk0MXZPS0I4VmdWTVd3Vy1rYjFFZTBuYTJkWHZvZ3ZNamlZem9EbV9TTUx0MC1sUkc4T1paU1o0d0lSSFpqejlTejdKZFoxVEdfQXkxb0k?oc=5",
-   "k": "호르무즈 해협 인근에서 추락한 미국 F-16 전투기에 대한 조사 진행 중"
+   "t": "Arkansas governor declares state of emergency after tornado tears through Siloam Springs",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZQ1BMR29tbjRRVEdtcGNjRFFCSlBBVjlyWEV6c1JXMFFlWjZWWEJrNzFiM2Q4TWp5anFkZmR3SWZOTjk0ek5OeUhTRHc3RWNCZ1BmajZ4S0ViQS1iSVYySlUzaEx6MkxzamF4WW02VVZpN0Ixcm5v?oc=5",
+   "k": "아칸소 주지사, 실로암 스프링스를 강타한 토네이도로 인해 비상사태 선포"
+  },
+  {
+   "s": "CNN",
+   "t": "In Tehran, a semblance of normality masks the toll of war",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43RFlhUU43aVZWdjZid3hNVmVJSm9HUFNRbmJQeE9DUi1ZcUg4VklhMmFCWUV1cUE4NjZqMlpvWUtKYm1YUHh0UEN6cFh0M09WVnFkMEJvUkJJdHVjcUNzNGNKcUNCQUhGb3Q4Wmdfakdyc05OY0t6bzhYTQ?oc=5",
+   "k": "테헤란에서는 일상적인 모습이 전쟁의 피해를 가리고 있습니다."
   },
   {
    "s": "BBC",
-   "t": "Two British men freed after 18 years in Dubai prison",
-   "u": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
-   "k": "두 명의 영국인, 두바이 교도소에서 18년 만에 석방"
+   "t": "Business secretary warns against laws to slow AI development",
+   "u": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+   "k": "영국 비즈니스부 장관, AI 개발 속도를 늦추는 법안에 대해 경고"
   },
   {
    "s": "BBC",
-   "t": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-   "u": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
-   "k": "젠슨 황의 상원 청문회는 빅테크 기업의 미래를 엿볼 수 있는 예고편에 불과할 수 있습니다."
+   "t": "Greece tax site temporarily taken offline over cyber-attack",
+   "u": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+   "k": "그리스 세무 당국 웹사이트, 사이버 공격으로 인해 일시적으로 오프라인 전환"
   },
   {
    "s": "CNBC",
-   "t": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-   "u": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-   "k": "OpenAI와 Anthropic, 암호화 공격 방지 노력 가속화 중이라고 밝혀"
+   "t": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+   "u": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+   "k": "상원 민주당 원내대표인 척 슈머 의원이 2028년 재선을 포기하고 본인의 의지에 따라 오랜 정치 생활을 마무리할 예정입니다."
   },
   {
    "s": "CNBC",
@@ -34,57 +40,51 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
-   "u": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-   "k": "‘트럼프는 나쁜 남자를 좋아한다’: 왜 성 스캔들이 미국의 권력 있는 남성들을 끌어내리지 못하는가"
+   "t": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+   "u": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+   "k": "하루 23시간 거래가 시작되면서 월스트리트 개장 벨 소리가 달라집니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-   "u": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-   "k": "젠슨 황의 상원 청문회 모습은 많은 것을 보여주었지만, 그의 답변 때문은 아니었습니다."
-  },
-  {
-   "s": "Moscow Times",
-   "t": "Russian Government Waives Excess Pollution Fees for Businesses Hit by Drones",
-   "u": "https://www.themoscowtimes.com/2026/12/04/russian-government-waives-excess-pollution-fees-for-businesses-hit-by-drones-a812452",
-   "k": "러시아 정부, 드론 공격을 받은 기업에 대한 초과 오염 부담금 면제"
+   "t": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+   "u": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+   "k": "새로운 연구에 따르면 적당히 술을 마시는 사람들이 더 오래 산다고 합니다. 하지만 이는 와인보다는 부와 더 관련이 있을 수 있습니다."
   },
   {
    "s": "TASS",
-   "t": "Russian Armed Forces hit transport, energy facilities used by Ukrainian army",
-   "u": "https://tass.com/defense/2230329",
-   "k": "러시아군, 우크라이나군이 사용하는 교통·에너지 시설 타격"
+   "t": "Active restoration of refineries, difficult situation in fuel market: statements by Novak",
+   "u": "https://tass.com/economy/2230427",
+   "k": "정유 공장 적극적인 복구, 연료 시장의 어려운 상황: 노박 장관의 발언"
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli settlers are targeting West Bank workers to cripple civilian life",
-   "u": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
-   "k": "이스라엘 정착민들이 민간인의 삶을 마비시키기 위해 요르단강 서안 지구 노동자들을 겨냥하고 있습니다."
+   "t": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+   "k": "이란 외무부 장관: 봉쇄와 제재는 우리의 주권을 지키기 위해 치러야 할 대가"
   },
   {
    "s": "Arab News",
-   "t": "Gold, silver boost Saudi cyclists’ medal tally to 5 in Track Asia Cup",
-   "u": "https://www.arabnews.com/sport/gold-silver-boost-saudi-cyclists-medal-tally-to-5-in-track-asia-cup-3015421",
-   "k": "사우디아라비아 사이클 선수들이 트랙 아시아컵에서 금메달과 은메달을 획득하며 메달 수를 5개로 늘렸습니다."
+   "t": "Riyadh pioneering the OPEC+ of AI",
+   "u": "https://www.arabnews.com/opinion/riyadh-pioneering-the-opec-of-ai-3014551",
+   "k": "인공지능(AI) 분야의 OPEC+를 선도하는 리야드"
   },
   {
    "s": "CNA",
-   "t": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
-   "u": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636",
-   "k": "교도통신에 따르면, 일본은행이 다음 주 금리를 1.5%로 인상할 계획이라고 일본 정부에 밝혔다고 합니다."
+   "t": "Blanche says US is investigating Nvidia 'because of who they are'",
+   "u": "https://www.channelnewsasia.com/business/blanche-says-us-investigating-nvidia-because-who-they-are-6607936",
+   "k": "블랑슈, \"미국이 엔비디아를 조사하는 이유는 엔비디아가 어떤 회사이기 때문\"이라고 말해"
   },
   {
    "s": "Straits Times",
-   "t": "US Federal Reserve expected to raise rates as inflation bites",
-   "u": "https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
-   "k": "인플레이션이 심화됨에 따라 미국 연방준비제도가 금리를 인상할 것으로 예상"
+   "t": "Investing in 2027: When resilience is put to the test",
+   "u": "https://www.straitstimes.com/business/investing-in-2027-when-resilience-is-put-to-the-test",
+   "k": "2027년 투자: 회복탄력성이 시험대에 오를 때"
   },
   {
    "s": "Bangkok Post",
-   "t": "Binance commits $10m to encryption research",
-   "u": "https://www.bangkokpost.com/business/general/3366999/binance-commits-10m-to-encryption-research",
-   "k": "바이낸스, 암호화 연구에 1,000만 달러 투자"
+   "t": "Taylor’s University Retains #1 Private University Spot in Southeast Asia",
+   "u": "https://www.bangkokpost.com/business/general/3352859/taylors-university-retains-1-private-university-spot-in-southeast-asia",
+   "k": "테일러스 대학교, 동남아시아 사립 대학교 1위 자리를 지켜"
   },
   {
    "s": "Euronews",
@@ -112,27 +112,27 @@
   },
   {
    "s": "Economic Times",
-   "t": "SpiceJet posts Rs 705 cr March qtr loss",
-   "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-posts-rs-705-cr-march-qtr-loss-ajay-singh-says-co-in-process-of-raising-funds/articleshow/136496975.cms",
-   "k": "스파이스젯, 3월 분기 70억 5천만 루피 손실 기록"
+   "t": "Bitcoin crashes to $40K: Why ETF investors are stuck",
+   "u": "https://economictimes.indiatimes.com/world/business/bitcoin-btc-usd-crashed-to-40782-on-saturday-but-why-cant-etf-investors-trade-while-us-markets-are-closed/articleshow/136502153.cms",
+   "k": "비트코인 가격이 4만 달러로 폭락: ETF 투자자들이 곤경에 처한 이유"
   },
   {
    "s": "CNN",
-   "t": "'A complete lack of common sense\": Senator blasts Nvidia CEO",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUVJtZ1hoNnd6QnJGTXA1Y1UzWEYzdU9ZdFRHRFBpdVl3VklQWk5oM19EeDEwRUxoN0s1MFpITUFHek1BUElzTmpXVGo0YXdqOVJtd2I4VV9tNENGS1FVbWw0TVBkaDE5STJQQ1d2SThwOGtIb0oxV1RWZVFzTVMtdHhHRmlwanlhczdkTmxMUEdfbDB6ekJDNzlPSEEzdw?oc=5",
-   "k": "'상식의 완전한 부재': 상원의원이 엔비디아 CEO를 비난하다"
+   "t": "Sen. Chuck Schumer to retire in 2028",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjFnWDZ3ZFlNeWFjVTdWaG5kWExaYkxDSkV1Y2FiZDZpWlhJVS1UVnZ4WGQyNmZZRDlnRTIxWl9zeUprdzJKNWxINi1aRGl3N19fVmpGeGpwYmR1R2ZTdnZERWUtQUhwUGowWG9HLXhIZGZsczFSbG00OXdDX0o1MlBmbGxxbVBiS2hTTWFKUERWMW5QNFNnOG9WSQ?oc=5",
+   "k": "척 슈머 상원의원, 2028년 은퇴 예정"
   },
   {
    "s": "BBC",
-   "t": "Greece tax site temporarily taken offline over cyber-attack",
-   "u": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
-   "k": "그리스 세무 당국 웹사이트, 사이버 공격으로 인해 일시적으로 오프라인 전환"
+   "t": "Burnham's meetings with Man City to be published 'shortly', minister says",
+   "u": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo",
+   "k": "번햄 시장, 맨체스터 시티와의 회의 내용 '곧' 공개 예정이라고 밝혀"
   },
   {
    "s": "CNBC",
-   "t": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-   "u": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-   "k": "제약회사부터 IVF(체외수정) 클리닉까지, 사이버 공격으로 인해 민감한 환자 데이터가 위험에 노출되고 있습니다."
+   "t": "5 big things we're watching in the stock market in the week ahead",
+   "u": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "k": "다가오는 주에 주식 시장에서 주목할 5가지 주요 사항"
   },
   {
    "s": "CNBC",
@@ -142,45 +142,45 @@
   },
   {
    "s": "Guardian",
-   "t": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-   "u": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
-   "k": "Nvidia, CEO 황씨에 대한 이사회 조사가 진행되는 가운데 분기 보고서 제출 연기"
+   "t": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+   "u": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+   "k": "‘그냥 세금일 뿐’: 연말연시 쇼핑 시즌이 다가오면서 중소 소매업체들이 트럼프의 관세로 어려움을 겪고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-   "k": "저는 70만 달러의 투자 계좌를 보유하고 있습니다. 제 자문사가 제 뮤추얼 펀드를 매도하고 세금 손실 환급을 시작하라고 합니다. 현명한 결정일까요?"
+   "t": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+   "u": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+   "k": "미국이 초가공 식품에 대한 최초의 정의를 제안했습니다. 그리고 대부분의 통밀빵을 탄산음료와 같은 카테고리에 분류합니다."
   },
   {
    "s": "TASS",
-   "t": "TASS: Europe reaches record rates of gas withdrawal from UGS facilities in December",
-   "u": "https://tass.com/economy/2230293",
-   "k": "타스 통신: 유럽, 12월 지하 가스 저장시설(UGS)에서 가스 인출량 사상 최고치 기록"
+   "t": "EU looking at lifting anti-Russian sanctions with potential snapback — media",
+   "u": "https://tass.com/world/2230435",
+   "k": "EU, 러시아 제재 해제 검토 중... 잠재적 재제재 가능성도 있어 — 언론 보도"
   },
   {
-   "s": "CNA",
-   "t": "Man under police probe for allegedly inserting power bank into beverage container return machine",
-   "u": "https://www.channelnewsasia.com/singapore/bcrs-nea-beverage-container-return-machine-mischief-power-bank-6607591",
-   "k": "음료수 용기 회수기에 보조 배터리를 넣은 혐의로 경찰 조사를 받는 남성"
+   "s": "Al Jazeera",
+   "t": "UK protesters demand more AI oversight",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
+   "k": "영국 시위대, AI 감독 강화 요구"
+  },
+  {
+   "s": "Arab News",
+   "t": "Turkiye and Syria launch 500MW electricity project for economic recovery",
+   "u": "https://www.arabnews.com/middle-east/turkiye-and-syria-launch-500mw-electricity-project-for-economic-recovery-3015467",
+   "k": "튀르키예와 시리아, 경제 회복을 위한 500MW 발전 프로젝트 개시"
   },
   {
    "s": "Straits Times",
-   "t": "Woman sues sisters over late mum’s jewellery and household items in good-class bungalow",
-   "u": "https://www.straitstimes.com/business/invest/woman-sued-sisters-over-late-mums-household-items-in-good-class-bungalow-and-missing-jewellery",
-   "k": "한 여성이 고인이 된 어머니의 고급 단독주택에 있는 보석과 가재도구를 놓고 자매들을 상대로 소송을 제기했습니다."
+   "t": "US Federal Reserve expected to raise rates as inflation bites",
+   "u": "https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
+   "k": "인플레이션이 심화됨에 따라 미국 연방준비제도가 금리를 인상할 것으로 예상"
   },
   {
    "s": "Bangkok Post",
-   "t": "Stocks wobble amid doubts about AI rally",
-   "u": "https://www.bangkokpost.com/business/general/3366765/stocks-wobble-amid-doubts-about-ai-rally",
-   "k": "AI 랠리에 대한 의구심 속에서 주가 변동"
-  },
-  {
-   "s": "Euronews",
-   "t": "Qatar Energy minister wishes he could erase 2026 from his memory as 'billions and billions' lost",
-   "u": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-",
-   "k": "카타르 에너지부 장관, '수조 달러'의 손실이 발생한 2026년을 기억에서 지우고 싶다고 밝혀"
+   "t": "Binance commits $10m to encryption research",
+   "u": "https://www.bangkokpost.com/business/general/3366999/binance-commits-10m-to-encryption-research",
+   "k": "바이낸스, 암호화 연구에 1,000만 달러 투자"
   }
  ]
 }
