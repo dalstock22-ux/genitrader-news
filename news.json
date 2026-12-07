@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:14:20+09:00",
+  "updated": "2026-12-08T08:57:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,41 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "유안타증권 \"LG엔솔, 3번째 보안 침해…주가 변동성 클 것\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208031100008",
+      "published": "2026-12-08T08:44:59+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "렌터카업계 \"장기렌터카 증세안 철회해야…업체 줄폐업 우려\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208029800030",
+      "published": "2026-12-08T08:40:43+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"일본선 모으기 힘든 돈\"…호주 성매매 업소 향하는 日 여성들",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120854307",
+      "published": "2026-12-08T08:15:14+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "800억 주고 샀는데 핸들이 '먹통'…中 전기버스에 날벼락 [도쿄나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612085476i",
+      "published": "2026-12-08T08:11:29+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "이 돈 주고 전세 살 바엔 차라리…30대 몰려간 '이 동네' [시장톡]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120738486",
+      "published": "2026-12-08T06:30:09+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "우박·호우 피해 5천969㏊…농식품부, 긴급 복구 지원",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261207155700030",
@@ -87,6 +122,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120749341",
       "published": "2026-12-07T18:09:09+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "GTX만 3개 노선 들어선다고?…한꺼번에 호재 몰린 '이 동네'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120747881",
+      "published": "2026-12-07T17:45:02+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261204169900051",
       "published": "2026-12-05T19:27:34+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612040847i",
-      "published": "2026-12-05T11:00:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"내 생애 재건축 될까 했는데\"…요즘 분위기 확 달라진 동네 [이슬기의 새집다오]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120377776",
-      "published": "2026-12-05T10:30:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "예산 4분의1 국채로 메우는 日…현금지원에 소비세 감세까지 [도쿄나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612051125i",
-      "published": "2026-12-05T09:49:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "보증금 3000만원부터 22억까지…실버타운 가격 뜯어보니 [집 100세 시대]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612036270i",
-      "published": "2026-12-05T09:00:12+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"트럼프 2기 미국 달러정책 변화…강달러서 외환시장 개입으로\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204165500002",
-      "published": "2026-12-05T09:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] \"미 F-16, 이란인근 추락…조종사 수상드론으로 구조\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120510537",
-      "published": "2026-12-05T08:16:00+09:00"
     }
   ]
 }
