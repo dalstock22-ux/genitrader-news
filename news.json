@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:54:36+09:00",
+  "updated": "2026-12-07T10:09:24+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "원주시, 마을의 기억 담은 지역문화기록집 발간",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207048900062",
+      "published": "2026-12-07T09:56:09+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "원주시, 청년이 머물고 싶은 산업단지 조성 아이디어 발굴",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207047900062",
+      "published": "2026-12-07T09:54:36+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "[한경 매물마당] 용인 역세권 반도체 수혜 호텔 등 6건",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120623541",
+      "published": "2026-12-07T09:27:50+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "골프 치고 빵도 먹고…청라에 문 여는 '복합 놀이터'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120730676",
+      "published": "2026-12-07T09:13:03+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "다 잡은 물고기 버렸는데…30억 날렸던 어민들 '환호' [도쿄나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612073040i",
+      "published": "2026-12-07T08:51:54+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "엔화 \"달러당 164엔까지 떨어질수도\"…美·日 금리 인상이 변수",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612072995i",
+      "published": "2026-12-07T08:29:26+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120408617",
       "published": "2026-12-04T22:18:09+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"조선주 잔치 끝났나\"…개미들 술렁이는데 나온 '반전 전망' [종목+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120403146",
-      "published": "2026-12-04T22:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'지구마불' 원지도 감동했던 코끼리 천국…보츠와나에 무슨 일이",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120408307",
-      "published": "2026-12-04T21:52:44+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "러 '핵무기 개발 산실' 사로프 핵센터서 화재…직원 5명 사망",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120408317",
-      "published": "2026-12-04T21:08:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'하룻밤 묵었을 뿐인데 단골 됐다'…호텔 욕실의 은밀한 비밀 [씬메이커]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612048826g",
-      "published": "2026-12-04T21:00:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'친기업' 대선주자 떠오르자…佛 국채금리, 3개월來 최저",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120405691",
-      "published": "2026-12-04T18:07:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "춘천~원주, 청주공항~김천…지방 철도에 54조",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120405401",
-      "published": "2026-12-04T18:00:00+09:00"
     }
   ]
 }
