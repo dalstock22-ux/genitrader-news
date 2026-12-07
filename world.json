@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T10:09+09:00",
+ "updated": "2026-12-07T19:14+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Israeli opposition leader Gadi Eisenkot announces new government, setting stage for Netanyahu’s exit",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaU5OUTRHc0pYWU1lNW1VdlVvbld2NlVhYktnQm1jVzJXY0w2SUE3QXdsOXNzc190cnRPRklRbHNWTE52R1k0RnQ4d3ozZXRYMnUzdnFIR3RuQ1FNZWh5eUJ4SnF5d3haZmtUeFBCclJPUFFONVlYdnFvc2Rpam82dEppS2QyQ0JkY0VScjl2LWl5ZktNa25F?oc=5",
-   "k": "이스라엘 야당 대표 가디 아이젠코트, 새 정부 구성 발표로 네타냐후 퇴진의 발판 마련"
+   "t": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5",
+   "k": "블랑슈는 입법자들이 회사에 대한 의혹을 계속 제기하고 있지만, 황 또는 엔비디아가 법을 위반했다는 증거는 없다고 말합니다."
   },
   {
    "s": "CNN",
@@ -16,27 +16,21 @@
   },
   {
    "s": "BBC",
-   "t": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-   "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-   "k": "인도의 반도체 제조 야망이 시작되고 있지만, 진정한 도전은 아직 남아 있습니다."
+   "t": "Distilleries say tax rises forcing them to change how they work",
+   "u": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o",
+   "k": "증류주 제조업체들은 세금 인상이 업무 방식 변경을 강요한다고 말합니다."
   },
   {
-   "s": "BBC",
-   "t": "Greece tax site temporarily taken offline over cyber-attack",
-   "u": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
-   "k": "그리스 세무 당국 웹사이트, 사이버 공격으로 인해 일시적으로 오프라인 전환"
+   "s": "CNBC",
+   "t": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+   "u": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+   "k": "젤렌스키 대통령이 미국에 재고를 촉구하는 가운데, CIA 국장은 푸틴 대통령이 올겨울 우크라이나 전쟁을 끝낼 가능성이 낮다고 밝혔다."
   },
   {
    "s": "CNBC",
    "t": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
    "u": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
    "k": "중국의 3조 달러 규모 승계 계획이 베이징의 '공동 번영'을 시험하다"
-  },
-  {
-   "s": "CNBC",
-   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
   },
   {
    "s": "Guardian",
@@ -46,51 +40,57 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "u": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "k": "워런 버핏은 부를 키우는 3가지 '마법의 콩'을 발견했습니다. 저는 이 세 가지가 매우 가치 있다고 생각합니다."
+   "t": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+   "u": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+   "k": "번스타인이 마이크론의 메모리 칩 우위가 뒤집힐 수 있다고 경고하면서 마이크론 주가가 하락할 것으로 예상"
+  },
+  {
+   "s": "TASS",
+   "t": "New customs regime optimizes structure of Hainan’s economy — Xinhua",
+   "u": "https://tass.com/economy/2230625",
+   "k": "새로운 관세 제도가 하이난 경제 구조를 최적화하다 — 신화사"
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-   "u": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-   "k": "트럼프 대통령, 연방준비제도이사회 회의를 앞두고 '대폭적인' 금리 인하 촉구"
+   "t": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
+   "k": "FIFA, '도덕적 위기'에 직면했다고 말하는 대통령 선거 후보 필립 디알로"
   },
   {
    "s": "Arab News",
-   "t": "Australia investigates possible Ebola case in traveler returning from Congo",
-   "u": "https://www.arabnews.com/world/australia-investigates-possible-ebola-case-in-traveler-returning-from-congo-3015500",
-   "k": "호주, 콩고에서 귀국한 여행객의 에볼라 감염 가능성 조사"
+   "t": "Investors will inevitably come to Saudi Arabia, US investment tycoon Ken Fisher tells Al-Eqtisadiah",
+   "u": "https://www.arabnews.com/business/investors-will-inevitably-come-to-saudi-arabia-us-investment-tycoon-ken-fisher-tells-al-eqtisadiah-3015529",
+   "k": "미국의 투자 거물 켄 피셔, 알이그티사디아에 \"투자자들이 필연적으로 사우디아라비아로 몰려들 것\"이라고 밝혀"
   },
   {
    "s": "CNA",
-   "t": "Spain handed favourable Euro 2028 route, co-hosts must qualify",
-   "u": "https://www.channelnewsasia.com/sport/spain-handed-favourable-euro-2028-route-co-hosts-must-qualify-6608156",
-   "k": "스페인, 유리한 유로 2028 개최권 획득. 공동 개최국은 예선 통과해야"
+   "t": "US banks face pushback on efforts to shift liability for AI agents to consumers",
+   "u": "https://www.channelnewsasia.com/business/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers-6615651",
+   "k": "미국 은행들이 AI 에이전트에 대한 책임 소재를 소비자에게 전가하려는 시도에 반발에 직면하다"
   },
   {
    "s": "Straits Times",
-   "t": "Abu Dhabi energy giant well placed to boost crude oil supply to Singapore: Acting chief",
-   "u": "https://www.straitstimes.com/business/abu-dhabi-owned-energy-giant-says-it-plans-to-supply-more-crude-oil-and-gas-to-singapore-ceo",
-   "k": "아부다비 에너지 대기업, 싱가포르 원유 공급 확대에 유리한 위치에 있음: 최고경영자 직무대행"
+   "t": "China property stocks jump as Politburo pledges support for housing, capital markets",
+   "u": "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets",
+   "k": "중국 정치국이 주택 및 자본 시장 지원을 약속하면서 중국 부동산 주가가 급등했습니다."
   },
   {
    "s": "Bangkok Post",
-   "t": "WorldHotels targets 200 more branches in Asia",
-   "u": "https://www.bangkokpost.com/business/general/3367725/worldhotels-targets-200-more-branches-in-asia",
-   "k": "WorldHotels, 아시아에 200개 지점 추가 목표"
+   "t": "China-built C909 jet set for first scheduled flights to Australia",
+   "u": "https://www.bangkokpost.com/business/general/3367990/chinabuilt-c909-jet-set-for-first-scheduled-flights-to-australia",
+   "k": "중국산 C909 제트기, 호주 정기 항공편 첫 취항 예정"
   },
   {
    "s": "Euronews",
-   "t": "Fake orders, real thrills: Why young South Koreans are turning to 'dopamine shopping'",
-   "u": "https://www.euronews.com/2026/12/06/fake-orders-real-thrills-why-young-south-koreans-are-turning-to-dopamine-shopping",
-   "k": "가짜 주문, 진짜 스릴: 젊은 한국인들이 '도파민 쇼핑'에 빠지는 이유"
+   "t": "Lufthansa offers €2.552bn for TAP as Portuguese government urges full, immediate privatisation",
+   "u": "https://www.euronews.com/2026/12/07/lufthansa-offers-2552bn-for-tap-as-portuguese-government-urges-full-immediate-privatisatio",
+   "k": "루프트한자가 TAP에 25억 5,200만 유로를 제시하며 포르투갈 정부는 즉각적인 완전 민영화 촉구"
   },
   {
    "s": "MercoPress",
-   "t": "Mercosur voices concern over EU restrictive trade measures",
-   "u": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "메르코수르, EU의 무역 제한 조치에 우려 표명"
+   "t": "One in three Argentines is poor as recession widens gap between macro figures and households",
+   "u": "https://en.mercopress.com/2026/12/07/one-in-three-argentines-is-poor-as-recession-widens-gap-between-macro-figures-and-households?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "경기 침체로 거시경제 지표와 가계 간 격차가 확대되면서 아르헨티나인 3명 중 1명이 빈곤층에 속하는 것으로 나타났습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -100,33 +100,39 @@
   },
   {
    "s": "SCMP",
-   "t": "Overseas expansion puts supply chain resilience, business agility and trust to the test",
-   "u": "https://www.scmp.com/presented/business/topics/moving-cash-across-markets/article/3376572/overseas-expansion-puts-supply-chain-resilience-business-agility-and-trust-test",
-   "k": "해외 진출로 인해 공급망 회복탄력성, 비즈니스 민첩성 및 신뢰가 시험대에 오름"
+   "t": "AI’s cybersecurity concerns just keep on growing",
+   "u": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
+   "k": "AI의 사이버 보안 우려가 계속 증가하고 있습니다."
   },
   {
    "s": "Economic Times",
-   "t": "ET Analysis: The EMI paradox in RBI’s rate hike",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/et-analysis-the-emi-paradox-in-rbis-rate-hike-longer-tenure-or-higher-monthly-payment/articleshow/136508192.cms",
-   "k": "ET 분석: RBI의 금리 인상에 따른 EMI 역설"
+   "t": "Gold jewellery replacement: Do this to save tax",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/gold-jewellery-replacement-exchanging-it-for-new-gold-can-attract-income-tax-but-you-can-save-this-tax-by-doing-this/articleshow/136522029.cms",
+   "k": "금 보석 교체: 세금을 절약하려면 이렇게 하세요"
   },
   {
    "s": "CNN",
-   "t": "Sen. Justice: ‘it’s not likely’ GOP will reclaim power in 2028",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVBhclZKc2NhWWZreVEwMEN3RTRJeGlrNk9oQmZQaDd5SV9Tc3BlSHRYOGxtWkF4Z2hvYkR0eXU3am0wZE5xQndWakJJN3F0QWdnWW5kMGg5b1RRTVlkbFNxM3B6NWdyTGNrSkYxck85Y2lzLXRnb2hsWDJTYmxab2cxTUh2UW5sTnNfdWFkM1dqWEVkZ25lalRJSk9kLUZZTERHd1AyQmFabnl5VWlzZzRHd1ljLUpLbElvLS1CSjJCeEpPbmdPdFotaw?oc=5",
-   "k": "저스티스 상원의원: '공화당이 2028년에 권력을 되찾을 가능성은 낮다'"
+   "t": "Israeli opposition leader Gadi Eisenkot announces new government, setting stage for Netanyahu’s exit",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaU5OUTRHc0pYWU1lNW1VdlVvbld2NlVhYktnQm1jVzJXY0w2SUE3QXdsOXNzc190cnRPRklRbHNWTE52R1k0RnQ4d3ozZXRYMnUzdnFIR3RuQ1FNZWh5eUJ4SnF5d3haZmtUeFBCclJPUFFONVlYdnFvc2Rpam82dEppS2QyQ0JkY0VScjl2LWl5ZktNa25F?oc=5",
+   "k": "이스라엘 야당 대표 가디 아이젠코트, 새 정부 구성 발표로 네타냐후 퇴진의 발판 마련"
   },
   {
    "s": "BBC",
-   "t": "Will more budget airlines go bankrupt and ticket prices go up?",
-   "u": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
-   "k": "더 많은 저가 항공사가 파산하고 항공권 가격이 오를까요?"
+   "t": "Three ways to spend less this December",
+   "u": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo",
+   "k": "이번 12월 지출을 줄일 수 있는 세 가지 방법"
   },
   {
    "s": "CNBC",
-   "t": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-   "u": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-   "k": "젠슨 황(Jensen Huang)의 의회 증언으로 엔비디아의 딜레마가 심화되고 있습니다. 이것이 제가 생각하는 주식에 대한 계획입니다."
+   "t": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+   "u": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+   "k": "바이낸스 공동 CEO, 임박한 양자 컴퓨팅 위험을 일축하며 비트코인이 '바닥에 가까워졌다'고 말함"
+  },
+  {
+   "s": "CNBC",
+   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
   },
   {
    "s": "Guardian",
@@ -136,51 +142,45 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-   "k": "저는 70만 달러의 투자 계좌를 보유하고 있습니다. 제 자문사가 제 뮤추얼 펀드를 매도하고 세금 손실 환급을 시작하라고 합니다. 현명한 결정일까요?"
+   "t": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
+   "u": "https://www.marketwatch.com/story/halle-berry-sells-her-longtime-hollywood-hills-mansion-for-10-5-million-in-just-7-weeks-f96fae15?mod=mw_rss_topstories",
+   "k": "할리 베리, 7주 만에 1,050만 달러에 할리우드 힐스 저택 매각"
+  },
+  {
+   "s": "TASS",
+   "t": "MF, World Bank, WTO reform to be discussed at fourth G20 sherpa meeting",
+   "u": "https://tass.com/politics/2230615",
+   "k": "IMF, 세계은행, WTO 개혁이 제4차 G20 셰르파 회의에서 논의될 예정"
   },
   {
    "s": "Arab News",
-   "t": "Ukraine army chief says battlefield losses fell 25 percent after reinforcement changes",
-   "u": "https://www.arabnews.com/world/ukraine-army-chief-says-battlefield-losses-fell-25-percent-after-reinforcement-changes-3015496",
-   "k": "우크라이나 육군 참모총장, 증원 병력 변경 후 전장에서의 손실이 25% 감소했다고 밝혀"
+   "t": "UAE non-oil PMI climbs to 32-month high as new orders accelerate",
+   "u": "https://www.arabnews.com/business/uae-non-oil-pmi-climbs-to-32-month-high-as-new-orders-accelerate-3015521",
+   "k": "UAE 비석유 PMI, 신규 주문 증가에 힘입어 32개월 만에 최고치 기록"
+  },
+  {
+   "s": "CNA",
+   "t": "Oil rises almost 2% on supply concerns, tanker attacks",
+   "u": "https://www.channelnewsasia.com/business/oil-rises-almost-2-supply-concerns-tanker-attacks-6608471",
+   "k": "공급 우려와 유조선 공격으로 유가 거의 2% 상승"
   },
   {
    "s": "Straits Times",
-   "t": "What 23-hour trading on Wall Street means for investors in Asia",
-   "u": "https://www.straitstimes.com/business/what-23-hour-trading-on-wall-street-means-for-investors-in-asia",
-   "k": "월스트리트의 23시간 거래가 아시아 투자자들에게 의미하는 바"
+   "t": "More S’pore manufacturers look to markets like Johor in ‘redesign of footprint’",
+   "u": "https://www.straitstimes.com/business/more-spore-manufacturers-look-to-markets-like-johor-in-redesign-of-footprint",
+   "k": "더 많은 싱가포르 제조업체들이 '사업 기반 재설계'를 위해 조호르와 같은 시장을 찾고 있습니다."
   },
   {
    "s": "Bangkok Post",
-   "t": "Analysts upbeat about long-term data centre outlook",
-   "u": "https://www.bangkokpost.com/business/investment/3367780/analysts-upbeat-about-longterm-data-centre-outlook",
-   "k": "장기적인 데이터 센터 전망에 대해 낙관적인 분석가들"
+   "t": "US stock market starts trading round-the-clock",
+   "u": "https://www.bangkokpost.com/business/general/3367740/us-stock-market-starts-trading-roundtheclock",
+   "k": "미국 주식 시장, 24시간 거래 시작"
   },
   {
    "s": "Euronews",
-   "t": "Qatar Energy minister wishes he could erase 2026 from his memory as 'billions and billions' lost",
-   "u": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-",
-   "k": "카타르 에너지부 장관, '수조 달러'의 손실이 발생한 2026년을 기억에서 지우고 싶다고 밝혀"
-  },
-  {
-   "s": "SCMP",
-   "t": "Does Tesla have to dispose of its Shanghai assembly amid merger talks with SpaceX?",
-   "u": "https://www.scmp.com/business/china-evs/article/3376966/does-tesla-have-dispose-its-shanghai-assembly-amid-merger-talks-spacex",
-   "k": "테슬라는 스페이스X와의 합병 논의 중에 상하이 조립 공장을 매각해야 하나요?"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Open up banking to industrialists: Sanjiv Bajaj",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/opening-up-banking-to-high-quality-industrialists-will-aid-indias-growth-sanjiv-bajaj-chairman-bajaj-finserv/articleshow/136507698.cms",
-   "k": "산업계에 은행 업무 개방: 산지브 바자즈(Sanjiv Bajaj)"
-  },
-  {
-   "s": "CNN",
-   "t": "Sen. Tillis: Lutnick’s actions on Nvidia are ‘undefendable, he needs to go’",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wTmVpcDNoNWNTTWQ0Wk5ZT2ZzLUI3eHBIeDdCTnRKZ1hWUEc1SUdFVzR2UzZBcUk4Q1FvbFBJbWpvVFZEbWJFNHRtZzFvSGZLTnF6UFFsWXV5UzRZRTdxN0VFUkNHVmI4dmRZeURDZUhseUE?oc=5",
-   "k": "틸리스 상원의원: \"럿닉의 엔비디아 관련 행위는 변명의 여지가 없으며, 그는 물러나야 한다\""
+   "t": "French billionaire Vincent Bolloré on trial over alleged corruption in Togo and Guinea",
+   "u": "https://www.euronews.com/2026/12/07/vincent-bollore-in-paris-court-over-african-ports-corruption-case-in-togo-and-guinea",
+   "k": "프랑스 억만장자 뱅상 볼로레, 토고와 기니에서의 부패 혐의로 재판에 회부"
   }
  ]
 }
