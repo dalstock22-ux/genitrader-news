@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:09:24+09:00",
+  "updated": "2026-12-07T19:14:20+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "우박·호우 피해 5천969㏊…농식품부, 긴급 복구 지원",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207155700030",
+      "published": "2026-12-07T18:52:21+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "삼전닉스 독주에 도전장…\"中 CXMT, 지난달 HBM3E 양산 시작\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120750467",
+      "published": "2026-12-07T18:46:16+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "인천공항 3터미널 짓고 제주에 '제2 공항' 건설",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120748851",
+      "published": "2026-12-07T18:14:21+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "현대건설, 해외 누적수주…올해 1500억달러 돌파",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120749451",
+      "published": "2026-12-07T18:12:23+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "네타냐후 19년 집권 막내린다…이스라엘, 새 정부 구성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120749381",
+      "published": "2026-12-07T18:11:40+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日 우정그룹, 우편 줄자 아파트 분양시장 기웃",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120749341",
+      "published": "2026-12-07T18:09:09+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "원주시, 마을의 기억 담은 지역문화기록집 발간",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120510537",
       "published": "2026-12-05T08:16:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204154600003",
-      "published": "2026-12-05T08:05:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120510077",
-      "published": "2026-12-05T08:01:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612050956i",
-      "published": "2026-12-05T06:23:31+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261205007500071",
-      "published": "2026-12-05T06:06:19+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] 트럼프, 中·北 정상과 회담 질문에 \"만나게 될 것\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120408847",
-      "published": "2026-12-04T23:13:58+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"산타 어딨어요?\" 공군 대령에 전화 걸었더니…'감동 사연'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120408617",
-      "published": "2026-12-04T22:18:09+09:00"
     }
   ]
 }
