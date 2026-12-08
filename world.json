@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:07+09:00",
+ "updated": "2026-12-08T12:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Australia charges man over alleged China foreign interference",
-   "u": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-   "k": "호주, 중국의 외국 개입 혐의로 남성 기소"
+   "t": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
+   "u": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+   "k": "중국의 11월 수입, 5년여 만에 가장 빠른 속도로 증가하며 2개월 연속 수출을 앞질러"
   },
   {
    "s": "CNBC",
@@ -70,9 +70,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Air India names former SIA executive Balagopal Kunduvara as next group CFO: Memo",
-   "u": "https://www.straitstimes.com/business/air-india-names-former-sia-executive-balagopal-kunduvara-as-next-group-cfo-memo",
-   "k": "에어인디아, 전 싱가포르항공 임원 발라고팔 쿤두바라를 차기 그룹 CFO로 임명: 내부 통신"
+   "t": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+   "u": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
+   "k": "AI 불안감이 가중되면서 아시아 증시 하락세 지속, 유가 및 호주 달러 하락"
   },
   {
    "s": "Bangkok Post",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-   "u": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-   "k": "중국의 11월 수입, 5년여 만에 가장 빠른 속도로 증가하며 2개월 연속 수출을 앞질러"
+   "t": "Australia charges man over alleged China foreign interference",
+   "u": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+   "k": "호주, 중국의 외국 개입 혐의로 남성 기소"
   },
   {
    "s": "CNBC",
@@ -171,16 +171,16 @@
    "k": "Nvidia, 핵심 기술을 얻기 위해 중국과 '비공개' 조건에 합의한 것으로 증언에 나타나"
   },
   {
-   "s": "CNA",
-   "t": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
-   "u": "https://www.channelnewsasia.com/business/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar-fall-6618991",
-   "k": "AI 우려로 아시아 주식 하락세 지속, 유가 및 호주 달러 하락"
+   "s": "Straits Times",
+   "t": "LG Energy expects to restart all battery plants by Dec 9",
+   "u": "https://www.straitstimes.com/business/lg-energy-expects-to-restart-all-battery-plants-by-dec-9",
+   "k": "LG에너지솔루션, 12월 9일까지 모든 배터리 공장 가동 재개 예상"
   },
   {
-   "s": "Straits Times",
-   "t": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-   "u": "https://www.straitstimes.com/business/companies-markets/wall-street-drops-as-ai-growth-worries-mount-tesla-tumbles",
-   "k": "AI 성장 우려가 커지면서 월스트리트 하락, 테슬라 주가 급락"
+   "s": "Bangkok Post",
+   "t": "Thammasat University Hospital lifts bed capacity",
+   "u": "https://www.bangkokpost.com/business/general/3368324/thammasat-university-hospital-lifts-bed-capacity",
+   "k": "탐마삿 대학교 병원, 병상 수 확대"
   }
  ]
 }
