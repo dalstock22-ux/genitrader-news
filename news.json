@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:57:06+09:00",
+  "updated": "2026-12-08T09:21:08+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -75,11 +75,39 @@
       "published": "2026-12-08T08:11:29+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "[마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208021700008",
+      "published": "2026-12-08T08:03:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "반도체 호황에 10월 경상흑자 503억6천만달러…역대 2위",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208018400002",
+      "published": "2026-12-08T08:00:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 \"셧다운 땐 아시아·유럽 미군 이동\"…예산 협상 압박",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120853947",
+      "published": "2026-12-08T07:48:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "이 돈 주고 전세 살 바엔 차라리…30대 몰려간 '이 동네' [시장톡]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120738486",
       "published": "2026-12-08T06:30:09+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "테슬라·스페이스X '3.6조달러' 합병 좌절…서로가 너무 비쌌다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612075187i",
+      "published": "2026-12-07T22:19:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -129,6 +157,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120747881",
       "published": "2026-12-07T17:45:02+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울 경매 낙찰가율, 1년9개월 만에 최저",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120747971",
+      "published": "2026-12-07T17:43:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'30억 로또' 디에이치반포124 분양가 확정…3.3㎡당 9768만원",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120739556",
+      "published": "2026-12-07T14:00:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120618527",
       "published": "2026-12-06T10:41:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261205043400002",
-      "published": "2026-12-06T05:50:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'공쿠르상' 우엘벡 신작 보류…佛국민배우와 집단성폭행 혐의 받아",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120514797",
-      "published": "2026-12-05T21:07:12+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120514747",
-      "published": "2026-12-05T20:48:37+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "파키스탄 금·구리 광산 습격에 5명 숨져…외국인 등 20여명 인질",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120514337",
-      "published": "2026-12-05T20:02:14+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261205049800030",
-      "published": "2026-12-05T19:29:54+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204169900051",
-      "published": "2026-12-05T19:27:34+09:00"
     }
   ]
 }
