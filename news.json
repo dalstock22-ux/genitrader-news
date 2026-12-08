@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:07:58+09:00",
+  "updated": "2026-12-09T07:20:37+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,41 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "“여친과 헤어지고 주식 샀다”…미래 불안에 지갑 닫는 일본 [도쿄나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612087708i",
+      "published": "2026-12-09T07:10:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[글로컬] 견제받지 않는 '황제들'의 위험한 독주",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208167700546",
+      "published": "2026-12-09T07:07:01+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "양재생 회장 독주 예상됐던 부산상의 선거, 경쟁 구도 가능성",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208113100051",
+      "published": "2026-12-09T07:00:06+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "젠슨 황 해명 일주일 만에…美 검찰서 터진 또 다른 악재",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120978597",
+      "published": "2026-12-09T06:31:27+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "국평 매매가 10억 뚫고 경매선 8억대 낙찰…병점서 벌어진 일 [주간이집]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120860356",
+      "published": "2026-12-09T06:30:04+09:00"
+    },
     {
       "category": "해외시장",
       "title": "\"비싼 무기의 시대는 끝났다... 對 드론 기술 먼저 성공시키는 쪽이 이길 것\" [이상은의 워싱턴나우]",
@@ -173,6 +208,13 @@
       "published": "2026-12-08T17:34:42+09:00"
     },
     {
+      "category": "부동산",
+      "title": "\"전철역 생긴다고 오르는 건 아냐\"…토지 고수가 알려주는 성공 조건",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202611296971i",
+      "published": "2026-12-08T17:30:02+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "한국증권학회 창립 50주년 기념식…\"깊이 있는 정책 제안할 것\"",
       "source": "연합뉴스",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120738486",
       "published": "2026-12-08T06:30:09+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "테슬라·스페이스X '3.6조달러' 합병 좌절…서로가 너무 비쌌다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612075187i",
-      "published": "2026-12-07T22:19:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "우박·호우 피해 5천969㏊…농식품부, 긴급 복구 지원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261207155700030",
-      "published": "2026-12-07T18:52:21+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "삼전닉스 독주에 도전장…\"中 CXMT, 지난달 HBM3E 양산 시작\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120750467",
-      "published": "2026-12-07T18:46:16+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "인천공항 3터미널 짓고 제주에 '제2 공항' 건설",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120748851",
-      "published": "2026-12-07T18:14:21+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "현대건설, 해외 누적수주…올해 1500억달러 돌파",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120749451",
-      "published": "2026-12-07T18:12:23+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "네타냐후 19년 집권 막내린다…이스라엘, 새 정부 구성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120749381",
-      "published": "2026-12-07T18:11:40+09:00"
     }
   ]
 }
