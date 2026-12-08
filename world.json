@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-08T21:40+09:00",
+ "updated": "2026-12-08T22:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Mamdani unveils how he plans to ‘tax the rich’",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LOVc3elV2UVZmQkl6ZWNfVkZTamhJTU40QTg1d01USGotaGhMbzc0Z1ZIZVVxTUlITEVKdURSOGkzbl93ME00ekx0czRjSWgzNmdVc3VOZGtZZndvX0V6R25yQ1ZCTHZNLU51djZrTVZEamVIWTRTTg?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iTnhNc0lfLW5QS1JzOWNGbUptQ1p5c1J2N0Q2UTRUUWVhZWw5aGNJeFNudDlUZjF6VEhXRDd0c1B6bkdoVGxyRDhUVVFhRVlQRTRNYk03X29IbXZtWUJYXzYxaUEyQWctOTctWGt1c3J4X3hpQkJ6R2taUTJGeFk?oc=5"
+   "t": "How cashmere went from department store luxury to a $45 big-box staple",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMZm82Q1lySUVFWmFNOGVfYWhQZ0o4STluY2lBWFYtMjhVWDRnZUJoVTZNbkF6Mkl6STh6eTZOTFRrRnhoN3pPOGl4YXNCUExFVnZDQ3hLOEt2RUFoakh2cm5iTmtDbmxMRFNna2t0SW5VenNLTUtXQw?oc=5",
+   "k": "캐시미어가 백화점의 고급품에서 45달러짜리 대형 매장의 필수품이 된 경위"
   },
   {
    "s": "BBC",
-   "t": "'Knock louder!' - Parcel delivery firms face stricter rules",
-   "u": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo"
+   "t": "Tories pledge to scrap stamp duty on shares for most companies",
+   "u": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo",
+   "k": "영국 보수당, 대부분의 기업에 대한 주식 인지세 폐지 공약"
   },
   {
    "s": "BBC",
    "t": "White House uses $300m in settlement funds for Trump's DC projects",
-   "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o"
+   "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
+   "k": "백악관, 트럼프의 워싱턴 D.C. 프로젝트에 합의금 3억 달러 사용"
   },
   {
    "s": "CNBC",
    "t": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "u": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+   "u": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "k": "피터슨: 케빈 워시는 연준의 비공개 회의에서 더 열린 토론을 원합니다."
   },
   {
    "s": "CNBC",
    "t": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "u": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
-  },
-  {
-   "s": "Guardian",
-   "t": "Grid operator issues power supply alert in Great Britain for second day in a row",
-   "u": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
-   "u": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69?mod=mw_rss_topstories"
-  },
-  {
-   "s": "Moscow Times",
-   "t": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
-   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474"
-  },
-  {
-   "s": "TASS",
-   "t": "Russian forces pound Ukrainian army’s transport, energy infrastructure over past day",
-   "u": "https://tass.com/politics/2231247"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Mapped like never before: Gaia finds 2.8 billion stars, giant black holes",
-   "u": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss"
-  },
-  {
-   "s": "Arab News",
-   "t": "Saudi commerce ministry: Growth in commercial records for infrastructure activities during 2026",
-   "u": "https://www.arabnews.com/business/saudi-commerce-ministry-growth-in-commercial-records-for-infrastructure-activities-during-2026-3015654"
-  },
-  {
-   "s": "CNA",
-   "t": "Coe warns of tougher safeguarding sanctions after Ethiopian runner's death",
-   "u": "https://www.channelnewsasia.com/sport/coe-warns-tougher-safeguarding-sanctions-after-ethiopian-runners-death-6637281"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Singapore’s DayOne joins Portugal’s data centre boom with $7 billion project",
-   "u": "https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Encryption fears: Is bitcoin facing an existential threat?",
-   "u": "https://www.bangkokpost.com/business/general/3368651/encryption-fears-is-bitcoin-facing-an-existential-threat"
-  },
-  {
-   "s": "Euronews",
-   "t": "Airline profits set to plunge despite passenger traffic rebound",
-   "u": "https://www.euronews.com/2026/12/08/airline-profits-set-to-plunge-despite-passenger-traffic-rebound"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Tesla and SpaceX call off merger over valuation dispute, sending Tesla shares tumbling",
-   "u": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-  },
-  {
-   "s": "SCMP",
-   "t": "Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’",
-   "u": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster"
-  },
-  {
-   "s": "Economic Times",
-   "t": "RBI eases investment rules for NRIs and OCIs",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/rbi-eases-investment-rules-for-nris-and-ocis-allows-investments-in-fpi-permitted-debt-instruments-without-limit-nps-amount-can-be-repatriated-now/articleshow/136557717.cms"
-  },
-  {
-   "s": "CNN",
-   "t": "'Pain and anguish': Andrew Yang speaks out against anti-Asian hate crime after chef beaten to death in subway assault",
-   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVmxDWjNHRlNTQkFzaTZhN1dKaTcxS2QtMUUzQ29INF9GU0N2WmhwM1MyU3ZxRFBpZFpzSHdHYkYzeXRSZ1duSVVMSlpKVWxIRmpGVm9aSnRuOVBpS21vSi1CZnJ2VUh2Vy1NTGpDOU00RjdCeW1wZlVMSlVkZXB1cmhNd0xRaHVSdWhiZUktZzJLRE5uTjBpNk1hVGNYMWxUcFNUV1kybkxBREp1aGo5dVZMR1NQcFp4RG41c3lMTjRkdVd5SlpuX3E2bTdVdkdGak8tSHJZY1k3cUhxNW54MmU3TUJrem5YWWxXMFM2SXNIZEY2Ykhv?oc=5"
-  },
-  {
-   "s": "BBC",
-   "t": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
-  },
-  {
-   "s": "BBC",
-   "t": "India wants to be a chip powerhouse. What's standing in its way?",
-   "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
-  },
-  {
-   "s": "CNBC",
-   "t": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "u": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
-  },
-  {
-   "s": "CNBC",
-   "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
+   "u": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "k": "미 연준의 임박한 금리 인상은 쉬운 부분이다. 그 다음 단계는 더 어려울 것이다."
   },
   {
    "s": "Guardian",
    "t": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m"
+   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+   "k": "킷캣 소유주 네슬레, 해커들이 '8천만 달러를 요구하는' 사이버 공격 조사 중"
   },
   {
    "s": "MarketWatch",
-   "t": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-   "u": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+   "t": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
+   "u": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
+   "k": "'맥맨션' 제조업체의 실적 부진이 뜻밖의 신호로 나타나면서 심지어 백만 달러짜리 주택 구매자들조차 주춤하고 있습니다."
+  },
+  {
+   "s": "Moscow Times",
+   "t": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
+   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474",
+   "k": "푸틴 대통령, ING 은행의 러시아 자회사 매각 승인"
+  },
+  {
+   "s": "TASS",
+   "t": "Russian pharma companies interested in localization in the UAE",
+   "u": "https://tass.com/economy/2231295",
+   "k": "UAE 현지화에 관심을 보이는 러시아 제약사들"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "NASA’s new telescope captures 300 million stars in an image",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss",
+   "k": "NASA의 새로운 망원경이 한 장의 이미지에 3억 개의 별을 포착하다"
+  },
+  {
+   "s": "Arab News",
+   "t": "Saudi commerce ministry: Growth in commercial records for infrastructure activities during 2026",
+   "u": "https://www.arabnews.com/business/saudi-commerce-ministry-growth-in-commercial-records-for-infrastructure-activities-during-2026-3015654",
+   "k": "사우디아라비아 상무부: 2026년 인프라 활동 관련 상업 기록 증가"
+  },
+  {
+   "s": "CNA",
+   "t": "Coe warns of tougher safeguarding sanctions after Ethiopian runner's death",
+   "u": "https://www.channelnewsasia.com/sport/coe-warns-tougher-safeguarding-sanctions-after-ethiopian-runners-death-6637281",
+   "k": "코 회장, 에티오피아 육상 선수의 사망 이후 더 엄격한 보호 조치 제재를 경고"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Singapore’s DayOne joins Portugal’s data centre boom with $7 billion project",
+   "u": "https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project",
+   "k": "싱가포르의 DayOne, 70억 달러 규모의 프로젝트로 포르투갈의 데이터 센터 붐에 동참"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Encryption fears: Is bitcoin facing an existential threat?",
+   "u": "https://www.bangkokpost.com/business/general/3368651/encryption-fears-is-bitcoin-facing-an-existential-threat",
+   "k": "암호화에 대한 우려: 비트코인은 실존적 위기에 직면해 있나요?"
+  },
+  {
+   "s": "Euronews",
+   "t": "Airline profits set to plunge despite passenger traffic rebound",
+   "u": "https://www.euronews.com/2026/12/08/airline-profits-set-to-plunge-despite-passenger-traffic-rebound",
+   "k": "여객 수요 회복에도 불구하고 항공사 수익 급감 전망"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Tesla and SpaceX call off merger over valuation dispute, sending Tesla shares tumbling",
+   "u": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "테슬라와 스페이스X, 기업 가치 평가 분쟁으로 합병 중단, 테슬라 주가 급락"
+  },
+  {
+   "s": "SCMP",
+   "t": "Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’",
+   "u": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster",
+   "k": "군비 경쟁을 위한 지출: 중국의 5조 달러 규모 산업 진출이 미국 및 전 세계 경쟁국을 '더 빠르게 움직이게' 만들다"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Realme scare: 17,000 jobs & Rs 8,000 cr at risk",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/electronics/realme-job-scare-17000-jobs-rs-8000-crore-at-risk-as-indian-distributors-allege-sudden-exit-from-existing-sales-network-company-responds/articleshow/136561145.cms",
+   "k": "리얼미(Realme)의 위기: 17,000개의 일자리와 8,000억 루피가 위험에 처함"
+  },
+  {
+   "s": "CNN",
+   "t": "Mamdani unveils how he plans to ‘tax the rich’",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LOVc3elV2UVZmQkl6ZWNfVkZTamhJTU40QTg1d01USGotaGhMbzc0Z1ZIZVVxTUlITEVKdURSOGkzbl93ME00ekx0czRjSWgzNmdVc3VOZGtZZndvX0V6R25yQ1ZCTHZNLU51djZrTVZEamVIWTRTTg?oc=5",
+   "k": "맘다니, '부유층 과세' 계획 공개"
+  },
+  {
+   "s": "CNN",
+   "t": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGRPTExxLXhfcXppbTgyNnFZSkJ5ZFNqNnIxdXpBdlM3ZjNRQjJEblN0alZ3cEJyY3NaX0ZUZ2NQeHBxMmROclQ2WHhmT1h0dkVVTmMtVnFPWWNabEYyODRLUlMwZExWSlFmYUdLX1FDTzE2LW1DaXpR?oc=5",
+   "k": "베트남, 미국과의 고위급 무역 협상 중 트럼프 타워 건설 계획 발표"
+  },
+  {
+   "s": "BBC",
+   "t": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+   "u": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
+   "k": "'더 크게 노크하세요!' - 택배 배송업체에 적용되는 더 엄격한 규정"
+  },
+  {
+   "s": "BBC",
+   "t": "India wants to be a chip powerhouse. What's standing in its way?",
+   "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+   "k": "인도의 반도체 제조 야망이 시작되고 있지만, 진정한 도전은 아직 남아 있습니다."
+  },
+  {
+   "s": "CNBC",
+   "t": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "u": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "k": "연준 설문조사: 12월 금리 인상 후, 인플레이션 우려로 인해 봄에 또 한 차례 금리 인상이 예상됨"
+  },
+  {
+   "s": "CNBC",
+   "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "k": "칼시, 스포츠 예측 시장 사건에 대해 대법원이 결정을 미루기를 원해"
+  },
+  {
+   "s": "Guardian",
+   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "k": "뉴욕타임스, 일론 머스크의 AI 기업을 저작권 침해로 고소"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
+   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "k": "저는 70만 달러의 투자 계좌를 보유하고 있습니다. 제 자문사가 제 뮤추얼 펀드를 매도하고 세금 손실 환급을 시작하라고 합니다. 현명한 결정일까요?"
   },
   {
    "s": "Moscow Times",
    "t": "FSB Arrests Foreign National Accused of Planning to Attack Ivanovo Gas Facility",
-   "u": "https://www.themoscowtimes.com/2026/12/07/fsb-arrests-foreign-national-accused-of-planning-to-attack-ivanovo-gas-facility-a812465"
+   "u": "https://www.themoscowtimes.com/2026/12/07/fsb-arrests-foreign-national-accused-of-planning-to-attack-ivanovo-gas-facility-a812465",
+   "k": "FSB, 이바노보 가스 시설 공격 계획 혐의로 외국인 체포"
   },
   {
    "s": "TASS",
-   "t": "New Serbian cabinet seeks long-term gas contract with Russia, expert says",
-   "u": "https://tass.com/economy/2231231"
+   "t": "Russian forces pound Ukrainian army’s transport, energy infrastructure over past day",
+   "u": "https://tass.com/politics/2231247",
+   "k": "러시아군, 지난 하루 동안 우크라이나군의 수송 및 에너지 인프라 공격"
   },
   {
    "s": "Al Jazeera",
-   "t": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
-   "u": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss"
+   "t": "Mapped like never before: Gaia finds 2.8 billion stars, giant black holes",
+   "u": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss",
+   "k": "전례 없는 수준의 지도 작성: 가이아가 28억 개의 별과 거대한 블랙홀을 발견하다"
   },
   {
    "s": "Arab News",
    "t": "Coalition: Houthi drone targets Saudi gas facility, four people reported injured",
-   "u": "https://www.arabnews.com/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3015658"
+   "u": "https://www.arabnews.com/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3015658",
+   "k": "연합군: 후티족 드론이 사우디아라비아 가스 시설을 공격, 4명이 부상을 입은 것으로 보고됨"
   }
  ]
 }
