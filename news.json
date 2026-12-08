@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:08:07+09:00",
+  "updated": "2026-12-09T01:08:07+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,34 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "테슬라 주가 더 떨어지면…스페이스X와 합병 가능성 커진다?",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612097787i",
+      "published": "2026-12-09T00:40:25+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목?[박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612097783i",
+      "published": "2026-12-09T00:29:26+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "홀로그램으로 만나는 최애…뉴욕 홀린 K팬덤의 힘",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612097778i",
+      "published": "2026-12-09T00:02:30+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "테슬라·스페이스X 합병 무산에도 월가 “재추진 가능” [월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612087756i",
+      "published": "2026-12-08T23:07:35+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261208185400002",
@@ -87,6 +115,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120873971",
       "published": "2026-12-08T18:19:20+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"반도체 공장 옆이면 다 오를까?\"…철길 늦어진 용인 배후지의 미래는",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612086010i",
+      "published": "2026-12-08T18:00:15+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"매일 길에서 1시간 넘게 버렸는데…\" 수도권 직장인 '들썩'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120874901",
+      "published": "2026-12-08T17:59:59+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261207047900062",
       "published": "2026-12-07T09:54:36+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "[한경 매물마당] 용인 역세권 반도체 수혜 호텔 등 6건",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120623541",
-      "published": "2026-12-07T09:27:50+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "골프 치고 빵도 먹고…청라에 문 여는 '복합 놀이터'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120730676",
-      "published": "2026-12-07T09:13:03+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "다 잡은 물고기 버렸는데…30억 날렸던 어민들 '환호' [도쿄나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612073040i",
-      "published": "2026-12-07T08:51:54+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "엔화 \"달러당 164엔까지 떨어질수도\"…美·日 금리 인상이 변수",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612072995i",
-      "published": "2026-12-07T08:29:26+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261207001500071",
-      "published": "2026-12-07T01:38:43+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "한 달 만에 겨우 잡았는데…동물원서 사라진 '식인 호랑이'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120626217",
-      "published": "2026-12-06T21:23:10+09:00"
     }
   ]
 }
