@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-08T15:38+09:00",
+ "updated": "2026-12-08T15:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "k": "중국, 2년 연속 사상 최대 무역 흑자 달성 전망 - 무역 상대국과의 긴장 고조 예상"
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5"
   },
   {
    "s": "BBC",
    "t": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
-   "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
-   "k": "호주 소매 대기업 울워스(Woolworths)의 웹사이트가 새로운 사이버 공격 의심 사건 이후 다운됨"
+   "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
   },
   {
    "s": "BBC",
    "t": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "u": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
-   "k": "황 CEO의 불륜 스캔들로 재무 보고서 제출이 지연되면서 엔비디아 주가가 추가 하락"
+   "u": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
   },
   {
    "s": "CNBC",
    "t": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-   "u": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-   "k": "미 해군, 이란 전쟁 발발 이후 항공모함에 배치된 군인들 사이에서 14건의 자살 사건이 발생했다고 보고"
+   "u": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html"
   },
   {
    "s": "CNBC",
    "t": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "u": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-   "k": "미 연준의 임박한 금리 인상은 쉬운 부분이다. 그 다음 단계는 더 어려울 것이다."
+   "u": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
   },
   {
    "s": "Guardian",
-   "t": "Elon Musk’s Tesla and SpaceX end merger talks",
-   "u": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-   "k": "일론 머스크의 테슬라와 스페이스X, 합병 협상 종료"
+   "t": "Burnham’s first-time buyers scheme ‘will mostly benefit those already able to get on ladder’",
+   "u": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation"
   },
   {
    "s": "MarketWatch",
    "t": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-   "u": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
-   "k": "애널리스트에 따르면, Apple 주식이 포트폴리오 내 '슈퍼' 필수품이라는 타이틀을 얻은 방법"
+   "u": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "FSB Arrests Foreign National Accused of Planning to Attack Ivanovo Gas Facility",
-   "u": "https://www.themoscowtimes.com/2026/12/07/fsb-arrests-foreign-national-accused-of-planning-to-attack-ivanovo-gas-facility-a812465",
-   "k": "FSB, 이바노보 가스 시설 공격 계획 혐의로 외국인 체포"
+   "u": "https://www.themoscowtimes.com/2026/12/07/fsb-arrests-foreign-national-accused-of-planning-to-attack-ivanovo-gas-facility-a812465"
   },
   {
    "s": "TASS",
    "t": "Russian stock indices up as main trading session opens on Moscow Exchange",
-   "u": "https://tass.com/economy/2231027",
-   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가지수가 상승했습니다."
+   "u": "https://tass.com/economy/2231027"
   },
   {
    "s": "Al Jazeera",
    "t": "Australia’s business conditions plummet amid recession fears, survey finds",
-   "u": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
-   "k": "호주의 경기 상황이 침체 우려 속에서 급격히 악화되었다는 설문조사 결과가 나왔습니다."
+   "u": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Schumer says Democrats will launch majority with bills on stock trading, health care and tariffs",
-   "u": "https://www.arabnews.com/world/schumer-says-democrats-will-launch-majority-with-bills-on-stock-trading-health-care-and-tariffs-3015599",
-   "k": "슈머 상원 원내대표, 민주당이 주식 거래, 의료 서비스, 관세 관련 법안을 통해 다수당 지위를 확보할 것이라고 밝혀"
+   "u": "https://www.arabnews.com/world/schumer-says-democrats-will-launch-majority-with-bills-on-stock-trading-health-care-and-tariffs-3015599"
   },
   {
    "s": "CNA",
    "t": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
-   "u": "https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101",
-   "k": "뉴욕타임스, AI 훈련 관련 저작권 침해로 머스크의 SpaceXSI를 고소"
+   "u": "https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101"
   },
   {
    "s": "Straits Times",
    "t": "Changi’s new service lets arriving passengers leave airport without collecting checked bags",
-   "u": "https://www.straitstimes.com/business/changis-new-service-lets-arriving-passengers-leave-airport-without-collecting-checked-bags",
-   "k": "창이공항의 새로운 서비스로 도착한 승객이 위탁 수하물을 찾지 않고도 공항을 떠날 수 있게 되었습니다."
+   "u": "https://www.straitstimes.com/business/changis-new-service-lets-arriving-passengers-leave-airport-without-collecting-checked-bags"
   },
   {
    "s": "Bangkok Post",
    "t": "PTT showcases energy innovation at Bangkok flower exhibition",
-   "u": "https://www.bangkokpost.com/business/general/3366444/ptt-showcases-energy-innovation-at-bangkok-flower-exhibition",
-   "k": "PTT, 방콕 꽃 전시회에서 에너지 혁신 선보여"
+   "u": "https://www.bangkokpost.com/business/general/3366444/ptt-showcases-energy-innovation-at-bangkok-flower-exhibition"
   },
   {
    "s": "Euronews",
    "t": "SpaceX and Tesla walk away from $3.4 trillion merger",
-   "u": "https://www.euronews.com/2026/12/07/spacex-and-tesla-walk-away-from-34-trillion-merger",
-   "k": "SpaceX와 Tesla, 3조 4천억 달러 규모의 합병 계획 철회"
+   "u": "https://www.euronews.com/2026/12/07/spacex-and-tesla-walk-away-from-34-trillion-merger"
   },
   {
    "s": "MercoPress",
    "t": "Tesla and SpaceX call off merger over valuation dispute, sending Tesla shares tumbling",
-   "u": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "테슬라와 스페이스X, 기업 가치 평가 분쟁으로 합병 중단, 테슬라 주가 급락"
+   "u": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "SCMP",
    "t": "China’s second-richest man donates US$1.5 billion Nongfu Spring stake to build university",
-   "u": "https://www.scmp.com/business/china-business/article/3377223/chinas-second-richest-man-donates-us15-billion-nongfu-spring-stake-build-university",
-   "k": "중국에서 두 번째로 부유한 인물이 대학 설립을 위해 눙푸스프링 지분 15억 달러를 기부했습니다."
+   "u": "https://www.scmp.com/business/china-business/article/3377223/chinas-second-richest-man-donates-us15-billion-nongfu-spring-stake-build-university"
   },
   {
    "s": "Economic Times",
    "t": "Gold and silver rates today across major cities",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-8-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136548549.cms",
-   "k": "오늘 주요 도시의 금과 은 시세"
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-8-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136548549.cms"
   },
   {
    "s": "CNN",
    "t": "How a hair dryer was key to an alleged Nvidia chip smuggling plot",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjhIOTZNVTBneUFRLUZ4SC04RmNYdDE1QTVUOGZ0cnh0RWxuNkREcTlqRlZXWmQ5cFdBaVFCU0VueTVFb3RXakNaRW1kRnZ5Z2lDNVZMVDhaLTV3WFF1ZlRiRmRqZXpTZUJVTVpkS2JRQjlBQ3YtTWdBOFNrLXhER2ZCTGJxSWVZckR5ZjdoSVpLazlwRlJobl9sR0hUc0ltTzBOQ2dzb19BV1NfQW1R?oc=5",
-   "k": "헤어드라이어가 엔비디아 칩 밀수 음모의 핵심이 된 사연"
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjhIOTZNVTBneUFRLUZ4SC04RmNYdDE1QTVUOGZ0cnh0RWxuNkREcTlqRlZXWmQ5cFdBaVFCU0VueTVFb3RXakNaRW1kRnZ5Z2lDNVZMVDhaLTV3WFF1ZlRiRmRqZXpTZUJVTVpkS2JRQjlBQ3YtTWdBOFNrLXhER2ZCTGJxSWVZckR5ZjdoSVpLazlwRlJobl9sR0hUc0ltTzBOQ2dzb19BV1NfQW1R?oc=5"
   },
   {
    "s": "BBC",
    "t": "Moment French billionaire is slapped in the face as he arrives at court",
-   "u": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
-   "k": "프랑스 억만장자가 법원에 도착하자마자 얼굴을 맞고 있는 순간"
+   "u": "https://www.bbc.co.uk/news/videos/cx24e80149deo"
   },
   {
    "s": "BBC",
    "t": "White House uses $300m in settlement funds for Trump's DC projects",
-   "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
-   "k": "백악관, 트럼프의 워싱턴 D.C. 프로젝트에 합의금 3억 달러 사용"
+   "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o"
   },
   {
    "s": "CNBC",
    "t": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
-   "u": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
-   "k": "도이치방크는 비트코인 하락세가 '팅커벨 효과'를 시험하고 있다고 말합니다. 주목해야 할 사항은 다음과 같습니다."
+   "u": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html"
   },
   {
    "s": "CNBC",
    "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "k": "칼시, 스포츠 예측 시장 사건에 대해 대법원이 결정을 미루기를 원해"
+   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
   },
   {
    "s": "Guardian",
-   "t": "New York Times agrees to acquire film platform Letterboxd for $330m",
-   "u": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
-   "k": "뉴욕타임스, 영화 플랫폼 Letterboxd를 3억 3천만 달러에 인수하기로 합의"
+   "t": "Elon Musk’s Tesla and SpaceX end merger talks",
+   "u": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
   },
   {
    "s": "MarketWatch",
    "t": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-   "u": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-   "k": "나스닥과 NYSE Arca가 야간 거래를 시작하면서 23/5 주식 거래가 어떻게 진행되고 있는지"
+   "u": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Tatneft Becomes Latest Gas Station Chain in Russia to Reimpose Fuel Rationing",
-   "u": "https://www.themoscowtimes.com/2026/12/07/tatneft-becomes-latest-gas-station-chain-in-russia-to-reimpose-fuel-rationing-a812464",
-   "k": "타트네프트, 러시아에서 가장 최근에 연료 배급제를 다시 도입한 주유소 체인으로 등극"
+   "u": "https://www.themoscowtimes.com/2026/12/07/tatneft-becomes-latest-gas-station-chain-in-russia-to-reimpose-fuel-rationing-a812464"
   },
   {
    "s": "TASS",
    "t": "Russia-China actions important for global stability — top security official",
-   "u": "https://tass.com/politics/2231021",
-   "k": "러시아-중국 간 협력, 세계 안정에 중요 — 최고 안보 당국자"
+   "u": "https://tass.com/politics/2231021"
   },
   {
    "s": "Al Jazeera",
    "t": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-   "u": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-   "k": "트럼프 대통령, 민주당과의 예산 갈등으로 우크라이나 지원 및 군사적 전환 위협"
+   "u": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-   "u": "https://www.arabnews.com/world/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows-3015595",
-   "k": "Nvidia, 핵심 기술을 얻기 위해 중국과 '비공개' 조건에 합의한 것으로 증언에 나타나"
+   "u": "https://www.arabnews.com/world/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows-3015595"
   },
   {
    "s": "CNA",
    "t": "NUS offers new nuclear engineering minor as Singapore explores future energy options",
-   "u": "https://www.channelnewsasia.com/singapore/nus-new-minor-nuclear-engineering-future-energy-options-6626596",
-   "k": "싱가포르가 미래 에너지 옵션을 모색함에 따라 NUS가 새로운 원자력 공학 부전공 과정을 제공합니다"
+   "u": "https://www.channelnewsasia.com/singapore/nus-new-minor-nuclear-engineering-future-energy-options-6626596"
   }
  ]
 }
