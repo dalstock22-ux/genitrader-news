@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:08+09:00",
+ "updated": "2026-12-08T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Tories pledge to scrap stamp duty on shares for most companies",
-   "u": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo",
-   "k": "영국 보수당, 대부분의 기업에 대한 주식 인지세 폐지 공약"
+   "t": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+   "u": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
+   "k": "'더 크게 노크하세요!' - 택배 배송업체에 적용되는 더 엄격한 규정"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "u": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "k": "피터슨: 케빈 워시는 연준의 비공개 회의에서 더 열린 토론을 원합니다."
+   "t": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "u": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+   "k": "트럼프, 엔비디아 관련 주식 손실 1억 400만 달러에 직면한 후 젠슨 황 복귀 지원"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
-   "u": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
-   "k": "'맥맨션' 제조업체의 실적 부진이 뜻밖의 신호로 나타나면서 심지어 백만 달러짜리 주택 구매자들조차 주춤하고 있습니다."
+   "t": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+   "u": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+   "k": "미국 정부는 인공지능(AI)과 국방 분야를 위해 희토류를 적극적으로 확보해 왔습니다. 이제 구리를 찾고 있다고 합니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russian pharma companies interested in localization in the UAE",
-   "u": "https://tass.com/economy/2231295",
-   "k": "UAE 현지화에 관심을 보이는 러시아 제약사들"
+   "t": "Putin tasks Russian government with launching new investment cycle",
+   "u": "https://tass.com/economy/2231331"
   },
   {
    "s": "Al Jazeera",
@@ -76,9 +75,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "Singapore’s DayOne joins Portugal’s data centre boom with $7 billion project",
-   "u": "https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project",
-   "k": "싱가포르의 DayOne, 70억 달러 규모의 프로젝트로 포르투갈의 데이터 센터 붐에 동참"
+   "t": "Directors of Eight Korean BBQ fined $190k for bootlegging Korean rice wine, evading alcohol duties",
+   "u": "https://www.straitstimes.com/business/directors-of-eight-korean-bbq-fined-190k-for-bootlegging-korean-rice-wine-to-evade-alcohol-duties"
   },
   {
    "s": "Bangkok Post",
@@ -88,9 +86,8 @@
   },
   {
    "s": "Euronews",
-   "t": "Airline profits set to plunge despite passenger traffic rebound",
-   "u": "https://www.euronews.com/2026/12/08/airline-profits-set-to-plunge-despite-passenger-traffic-rebound",
-   "k": "여객 수요 회복에도 불구하고 항공사 수익 급감 전망"
+   "t": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package",
+   "u": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package"
   },
   {
    "s": "MercoPress",
@@ -112,33 +109,20 @@
   },
   {
    "s": "CNN",
-   "t": "Mamdani unveils how he plans to ‘tax the rich’",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LOVc3elV2UVZmQkl6ZWNfVkZTamhJTU40QTg1d01USGotaGhMbzc0Z1ZIZVVxTUlITEVKdURSOGkzbl93ME00ekx0czRjSWgzNmdVc3VOZGtZZndvX0V6R25yQ1ZCTHZNLU51djZrTVZEamVIWTRTTg?oc=5",
-   "k": "맘다니, '부유층 과세' 계획 공개"
-  },
-  {
-   "s": "CNN",
-   "t": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGRPTExxLXhfcXppbTgyNnFZSkJ5ZFNqNnIxdXpBdlM3ZjNRQjJEblN0alZ3cEJyY3NaX0ZUZ2NQeHBxMmROclQ2WHhmT1h0dkVVTmMtVnFPWWNabEYyODRLUlMwZExWSlFmYUdLX1FDTzE2LW1DaXpR?oc=5",
-   "k": "베트남, 미국과의 고위급 무역 협상 중 트럼프 타워 건설 계획 발표"
+   "t": "Data Center ‘Hellscape’",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YMnAxMHE3UWV4NW13bzNoSUlJYm5ldUcySjhoenRPc2puQ0pFTzgzRlhXTUtDbGQtX3RqRDdyTmh4SE9Ua3lRdGhlaUtmMVN2bktLZkVreHN6QS1iR2RRTktrTkVzVlpmc2FkV2hUc0cwTUtPUmRPYk9naHE?oc=5"
   },
   {
    "s": "BBC",
-   "t": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-   "u": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
-   "k": "'더 크게 노크하세요!' - 택배 배송업체에 적용되는 더 엄격한 규정"
-  },
-  {
-   "s": "BBC",
-   "t": "India wants to be a chip powerhouse. What's standing in its way?",
-   "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-   "k": "인도의 반도체 제조 야망이 시작되고 있지만, 진정한 도전은 아직 남아 있습니다."
+   "t": "Tories pledge to scrap stamp duty on shares for most companies",
+   "u": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo",
+   "k": "영국 보수당, 대부분의 기업에 대한 주식 인지세 폐지 공약"
   },
   {
    "s": "CNBC",
-   "t": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "u": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "k": "연준 설문조사: 12월 금리 인상 후, 인플레이션 우려로 인해 봄에 또 한 차례 금리 인상이 예상됨"
+   "t": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+   "u": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+   "k": "트럼프 대통령, 정부 업무가 중단될 경우 해외 주둔군 철수 및 우크라이나 지원 중단 위협"
   },
   {
    "s": "CNBC",
@@ -154,9 +138,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
-   "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-   "k": "저는 70만 달러의 투자 계좌를 보유하고 있습니다. 제 자문사가 제 뮤추얼 펀드를 매도하고 세금 손실 환급을 시작하라고 합니다. 현명한 결정일까요?"
+   "t": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
+   "u": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +149,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian forces pound Ukrainian army’s transport, energy infrastructure over past day",
-   "u": "https://tass.com/politics/2231247",
-   "k": "러시아군, 지난 하루 동안 우크라이나군의 수송 및 에너지 인프라 공격"
+   "t": "Russian pharma companies interested in localization in the UAE",
+   "u": "https://tass.com/economy/2231295",
+   "k": "UAE 현지화에 관심을 보이는 러시아 제약사들"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +164,18 @@
    "t": "Coalition: Houthi drone targets Saudi gas facility, four people reported injured",
    "u": "https://www.arabnews.com/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3015658",
    "k": "연합군: 후티족 드론이 사우디아라비아 가스 시설을 공격, 4명이 부상을 입은 것으로 보고됨"
+  },
+  {
+   "s": "CNA",
+   "t": "Trafigura posts record $8.3 billion profit, nearly triples dividend",
+   "u": "https://www.channelnewsasia.com/business/trafigura-posts-record-83-billion-profit-nearly-triples-dividend-6636731",
+   "k": "트라피구라, 사상 최대 83억 달러의 이익을 기록하고 배당금을 거의 3배로 늘려"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Singapore’s DayOne joins Portugal’s data centre boom with $7 billion project",
+   "u": "https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project",
+   "k": "싱가포르의 DayOne, 70억 달러 규모의 프로젝트로 포르투갈의 데이터 센터 붐에 동참"
   }
  ]
 }
