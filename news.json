@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:08:02+09:00",
+  "updated": "2026-12-08T17:07:56+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "한국증권학회 창립 50주년 기념식…\"깊이 있는 정책 제안할 것\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208090900008",
+      "published": "2026-12-08T17:00:01+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "국고채 금리, 외인 순매수·내년 발행 비중 대기에 하락(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208153151008",
+      "published": "2026-12-08T16:54:20+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "서울정비구역 63곳 세입자비율 68%…경실련 \"전셋값에 재정착 난항\"",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120623891",
       "published": "2026-12-06T18:02:05+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "EU, 유럽산 車 보호조치 강화…韓 배터리 예외",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120623881",
-      "published": "2026-12-06T18:01:48+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'강남도 아닌데' 평당 9000만원 넘었다…요즘 뜨는 동네",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120623931",
-      "published": "2026-12-06T17:46:41+09:00"
     }
   ]
 }
