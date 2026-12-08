@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:08:07+09:00",
+  "updated": "2026-12-09T05:07:58+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,13 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "\"비싼 무기의 시대는 끝났다... 對 드론 기술 먼저 성공시키는 쪽이 이길 것\" [이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612097796i",
+      "published": "2026-12-09T03:13:11+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "테슬라 주가 더 떨어지면…스페이스X와 합병 가능성 커진다?",
       "source": "한국경제",
@@ -55,10 +62,24 @@
     },
     {
       "category": "경제·증시",
+      "title": "월가 “12월 25bp 인상” 한목소리…관건은 내년 한 번이냐, 두 번이냐 [Fed 워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612097780i",
+      "published": "2026-12-09T00:30:02+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "\"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목?[박신영의 개장전 요것만]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612097783i",
       "published": "2026-12-09T00:29:26+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "엔비디아 충격 딛고 반등 출발한 美 증시…소프트웨어주 강세 [월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612097784i",
+      "published": "2026-12-09T00:19:17+09:00"
     },
     {
       "category": "해외시장",
@@ -73,6 +94,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612087756i",
       "published": "2026-12-08T23:07:35+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "獨 극우, 州정부 집권…2차대전 이후 80년만",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120877431",
+      "published": "2026-12-08T22:54:46+09:00"
     },
     {
       "category": "경제·증시",
@@ -129,6 +157,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120874901",
       "published": "2026-12-08T17:59:59+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "문주장학재단, 첫 '미래디벨로퍼상'…종합대상에 부경대 '복합장묘시설'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612087390i",
+      "published": "2026-12-08T17:34:57+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "전주권, 새롭게 편입…새만금 철도 등 신설",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120873961",
+      "published": "2026-12-08T17:34:42+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120749381",
       "published": "2026-12-07T18:11:40+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日 우정그룹, 우편 줄자 아파트 분양시장 기웃",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120749341",
-      "published": "2026-12-07T18:09:09+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "GTX만 3개 노선 들어선다고?…한꺼번에 호재 몰린 '이 동네'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120747881",
-      "published": "2026-12-07T17:45:02+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 경매 낙찰가율, 1년9개월 만에 최저",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120747971",
-      "published": "2026-12-07T17:43:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'30억 로또' 디에이치반포124 분양가 확정…3.3㎡당 9768만원",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120739556",
-      "published": "2026-12-07T14:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "원주시, 마을의 기억 담은 지역문화기록집 발간",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261207048900062",
-      "published": "2026-12-07T09:56:09+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "원주시, 청년이 머물고 싶은 산업단지 조성 아이디어 발굴",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261207047900062",
-      "published": "2026-12-07T09:54:36+09:00"
     }
   ]
 }
