@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:07:56+09:00",
+  "updated": "2026-12-08T21:08:07+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208185400002",
+      "published": "2026-12-08T20:59:38+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "한은총재 \"반도체 호황에도 K자형 경제 뚜렷…긴축 유지\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208186300002",
+      "published": "2026-12-08T20:47:22+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "부모님 집 물려받으니 어느새 '환갑'…달라진 부동산 상속",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120876477",
+      "published": "2026-12-08T20:08:26+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "젠슨황과 트럼프의 '대마불사' 게임…미중갈등에 끼인 韓 반도체 [워싱턴나우+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612085362i",
+      "published": "2026-12-08T19:57:16+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 정부 또 문 닫을 위기…트럼프 \"셧다운시 한국에도 영향\" [이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612086469i",
+      "published": "2026-12-08T19:56:37+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'출퇴근 지옥' 막을 복합환승센터, 하남·판교·죽전에 만든다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120873971",
+      "published": "2026-12-08T18:19:20+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "한국증권학회 창립 50주년 기념식…\"깊이 있는 정책 제안할 것\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120626217",
       "published": "2026-12-06T21:23:10+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'에이스' 최민정이 해냈다…혼성계주 시즌 첫 우승 따내",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120625817",
-      "published": "2026-12-06T20:08:55+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120403526",
-      "published": "2026-12-06T20:00:07+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "전력기기 ETF 급등…파킹형 상품에 뭉칫돈",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120624111",
-      "published": "2026-12-06T18:09:11+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "내 퇴직연금 지킬 세 가지 원칙 [한경 프리미엄9 TODAY]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120624211",
-      "published": "2026-12-06T18:06:56+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "아파트값도 강남 찬바람, 강북은 고공행진",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120623911",
-      "published": "2026-12-06T18:06:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 데이터센터 장비 타깃…'화물 가로채기' 범죄 기승",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120623891",
-      "published": "2026-12-06T18:02:05+09:00"
     }
   ]
 }
