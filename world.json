@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:07+09:00",
+ "updated": "2026-12-08T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "'Pain & anguish': Andrew Yang speaks out against anti-Asian hate crime after chef beaten to death in subway assault",
    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVmxDWjNHRlNTQkFzaTZhN1dKaTcxS2QtMUUzQ29INF9GU0N2WmhwM1MyU3ZxRFBpZFpzSHdHYkYzeXRSZ1duSVVMSlpKVWxIRmpGVm9aSnRuOVBpS21vSi1CZnJ2VUh2Vy1NTGpDOU00RjdCeW1wZlVMSlVkZXB1cmhNd0xRaHVSdWhiZUktZzJLRE5uTjBpNk1hVGNYMWxUcFNUV1kybkxBREp1aGo5dVZMR1NQcFp4RG41c3lMTjRkdVd5SlpuX3E2bTdVdkdGak8tSHJZY1k3cUhxNW54MmU3TUJrem5YWWxXMFM2SXNIZEY2Ykhv?oc=5",
    "k": "'고통과 괴로움': 앤드루 양, 지하철 폭행 사건으로 셰프가 맞아 죽은 후 반아시아 증오 범죄에 대해 목소리 내"
+  },
+  {
+   "s": "CNN",
+   "t": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iTnhNc0lfLW5QS1JzOWNGbUptQ1p5c1J2N0Q2UTRUUWVhZWw5aGNJeFNudDlUZjF6VEhXRDd0c1B6bkdoVGxyRDhUVVFhRVlQRTRNYk03X29IbXZtWUJYXzYxaUEyQWctOTctWGt1c3J4X3hpQkJ6R2taUTJGeFk?oc=5",
+   "k": "베트남, 미국과의 고위급 무역 협상 중 트럼프 타워 건설 계획 발표"
   },
   {
    "s": "BBC",
@@ -23,7 +29,8 @@
   {
    "s": "CNBC",
    "t": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-   "u": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
+   "u": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+   "k": "밴스 상원의원이 미국이 이란에 대해 '대규모 전투 작전'을 고려하고 있지 않다고 밝힌 가운데 호르무즈 해협에서 LNG 탱커가 공격을 받았습니다."
   },
   {
    "s": "CNBC",
@@ -51,8 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "What we know about Russian overnight drone strikes on Ukrainian industrial sites",
-   "u": "https://tass.com/defense/2231049"
+   "t": "China-Russia trade grows 33.4% year-on-year to $271.79 bln in January-November",
+   "u": "https://tass.com/economy/2231069",
+   "k": "중국-러시아 무역액, 전년 동기 대비 33.4% 증가한 2,717억 9,000만 달러(1~11월)"
   },
   {
    "s": "Al Jazeera",
@@ -62,25 +70,33 @@
   },
   {
    "s": "Arab News",
-   "t": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth",
-   "u": "https://www.arabnews.com/world/russia-displays-weapons-upgraded-helicopter-at-china-air-show-as-ukraine-war-fuels-arms-growth-3015616",
-   "k": "러시아, 우크라이나 전쟁으로 무기 수요 증가에 힘입어 중국 에어쇼에서 무기 및 개량형 헬리콥터 전시"
+   "t": "Saudi non-oil activities expand 2.8% in Q3",
+   "u": "https://www.arabnews.com/business/saudi-non-oil-activities-expand-28-in-q3-3015609",
+   "k": "사우디아라비아의 비석유 부문 활동, 3분기에 2.8% 성장"
   },
   {
    "s": "CNA",
-   "t": "World Bank cuts Myanmar growth outlook on Iran war, El Nino",
-   "u": "https://www.channelnewsasia.com/asia/world-bank-cuts-myanmar-iranar-el-nino-6633176"
+   "t": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+   "u": "https://www.channelnewsasia.com/business/amazon-microsoft-ordered-comply-eus-big-tech-gatekeeper-rules-6634091",
+   "k": "아마존, 마이크로소프트, EU의 빅테크 게이트키퍼 규정 준수 명령 받아"
   },
   {
    "s": "Straits Times",
-   "t": "DBS’ Tan Su Shan to investors: Stay invested, pick Hong Kong",
-   "u": "https://www.straitstimes.com/business/tan-su-shan-to-investors-stay-invested-pick-hong-kong",
-   "k": "탄 수 샨, 투자자들에게 전하는 메시지: 투자를 지속하고 홍콩을 선택하세요"
+   "t": "Fewer Chinese businesses plan to increase investment in Singapore next year: Survey",
+   "u": "https://www.straitstimes.com/business/fewer-chinese-businesses-plan-to-invest-more-in-singapore-in-2027-survey",
+   "k": "내년 싱가포르 투자 확대 계획을 세운 중국 기업 감소: 설문조사"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Lululemon faces Q3 earnings test as shares tumble",
+   "u": "https://www.bangkokpost.com/business/general/3368564/lululemon-faces-q3-earnings-test-as-shares-tumble",
+   "k": "Lululemon, 주가 하락 속 3분기 실적 발표 앞둬"
   },
   {
    "s": "Euronews",
    "t": "QatarEnergy turns to US LNG as Hormuz crisis puts pressure on global energy markets",
-   "u": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets"
+   "u": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets",
+   "k": "호르무즈 위기로 인해 글로벌 에너지 시장에 압박이 가해지면서 카타르에너지, 미국산 LNG로 눈 돌려"
   },
   {
    "s": "MercoPress",
@@ -97,7 +113,8 @@
   {
    "s": "Economic Times",
    "t": "How to save LTCG tax on selling residential flat?",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/i-plan-to-sell-my-rs-21-8-lakh-2bhk-flat-in-malad-west-how-to-save-ltcg-tax/articleshow/136551675.cms"
+   "u": "https://economictimes.indiatimes.com/wealth/tax/i-plan-to-sell-my-rs-21-8-lakh-2bhk-flat-in-malad-west-how-to-save-ltcg-tax/articleshow/136551675.cms",
+   "k": "주거용 아파트를 매도할 때 LTCG(장기자본이득)세를 절감하는 방법은 무엇인가요?"
   },
   {
    "s": "CNN",
@@ -113,9 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "Warning ticket prices will rise if more budget airlines collapse",
-   "u": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
-   "k": "더 많은 저가 항공사가 파산하고 항공권 가격이 오를까요?"
+   "t": "India wants to be a chip powerhouse. What's standing in its way?",
+   "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+   "k": "인도의 반도체 제조 야망이 시작되고 있지만, 진정한 도전은 아직 남아 있습니다."
   },
   {
    "s": "CNBC",
@@ -149,32 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock indices up as main trading session opens on Moscow Exchange",
-   "u": "https://tass.com/economy/2231027",
-   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가지수가 상승했습니다."
+   "t": "Europe already withdraws 30% of gas injected into storage over summer",
+   "u": "https://tass.com/economy/2231053",
+   "k": "유럽은 이미 여름 동안 저장 시설에 주입된 가스의 30%를 인출하고 있습니다."
   },
   {
    "s": "Arab News",
-   "t": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million at Abu Dhabi auction",
-   "u": "https://www.arabnews.com/lifestyle/michael-jacksons-iconic-thriller-jacket-sells-for-133-million-at-abu-dhabi-auction-3015619",
-   "k": "마이클 잭슨의 상징적인 '스릴러' 재킷이 아부다비 경매에서 1,330만 달러에 낙찰되었습니다."
+   "t": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth",
+   "u": "https://www.arabnews.com/world/russia-displays-weapons-upgraded-helicopter-at-china-air-show-as-ukraine-war-fuels-arms-growth-3015616",
+   "k": "러시아, 우크라이나 전쟁으로 무기 수요 증가에 힘입어 중국 에어쇼에서 무기 및 개량형 헬리콥터 전시"
   },
   {
    "s": "CNA",
-   "t": "DBS begins selling tokenised physical gold via its Digibank app in first for Singapore",
-   "u": "https://www.channelnewsasia.com/singapore/dbs-gold-tokenised-first-retail-investors-6631331",
-   "k": "DBS, 싱가포르 최초로 Digibank 앱을 통해 토큰화된 실물 금 판매 시작"
-  },
-  {
-   "s": "Straits Times",
-   "t": "DBS Bank launches tokenised physical gold in Singapore, starting from 1g",
-   "u": "https://www.straitstimes.com/business/dbs-bank-launches-tokenised-physical-gold-in-singapore-starting-from-1g",
-   "k": "DBS 은행, 싱가포르에서 1g부터 시작하는 토큰화된 실물 금 출시"
-  },
-  {
-   "s": "Euronews",
-   "t": "Turkic states launch trade platform and expand investment ties at Baku summit",
-   "u": "https://www.euronews.com/2026/12/08/turkic-states-launch-trade-platform-and-expand-investment-ties-at-baku-summit"
+   "t": "World Bank cuts Myanmar growth outlook on Iran war, El Nino",
+   "u": "https://www.channelnewsasia.com/asia/world-bank-cuts-myanmar-iranar-el-nino-6633176",
+   "k": "세계은행, 이란 전쟁과 엘니뇨로 인한 미얀마 성장 전망 하향 조정"
   }
  ]
 }
