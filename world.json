@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T19:51+09:00",
+ "updated": "2026-12-08T20:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "'Pain & anguish': Andrew Yang speaks out against anti-Asian hate crime after chef beaten to death in subway assault",
+   "t": "'Pain and anguish': Andrew Yang speaks out against anti-Asian hate crime after chef beaten to death in subway assault",
    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVmxDWjNHRlNTQkFzaTZhN1dKaTcxS2QtMUUzQ29INF9GU0N2WmhwM1MyU3ZxRFBpZFpzSHdHYkYzeXRSZ1duSVVMSlpKVWxIRmpGVm9aSnRuOVBpS21vSi1CZnJ2VUh2Vy1NTGpDOU00RjdCeW1wZlVMSlVkZXB1cmhNd0xRaHVSdWhiZUktZzJLRE5uTjBpNk1hVGNYMWxUcFNUV1kybkxBREp1aGo5dVZMR1NQcFp4RG41c3lMTjRkdVd5SlpuX3E2bTdVdkdGak8tSHJZY1k3cUhxNW54MmU3TUJrem5YWWxXMFM2SXNIZEY2Ykhv?oc=5",
    "k": "'고통과 괴로움': 앤드루 양, 지하철 폭행 사건으로 셰프가 맞아 죽은 후 반아시아 증오 범죄에 대해 목소리 내"
   },
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
-   "u": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
-   "k": "세계에서 가장 뜨거운 주식시장이 가치의 절반 가까이를 잃었습니다. 이제 JPMorgan이 마침내 목표치를 하향 조정하고 있습니다."
+   "t": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+   "u": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+   "k": "미국 정부는 인공지능(AI)과 국방 분야를 위해 희토류를 적극적으로 확보해 왔습니다. 이제 구리를 찾고 있다고 합니다."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian agricultural exports above $50 bln in 2026 — minister",
-   "u": "https://tass.com/economy/2231145",
-   "k": "2026년 러시아 농산물 수출액 500억 달러 초과 전망 — 장관"
+   "t": "Putin to hold meeting on economic issues today — Kremlin",
+   "u": "https://tass.com/politics/2231221",
+   "k": "푸틴 대통령, 오늘 경제 문제 관련 회의 개최 — 크렘린"
   },
   {
    "s": "Al Jazeera",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
-   "u": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
-   "k": "드라마 '시스터, 시스터'의 스타 타메라 모우리-하우스리가 나파 밸리에 꿈의 농장을 짓는 진짜 이유"
+   "t": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+   "u": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+   "k": "세계에서 가장 뜨거운 주식시장이 가치의 절반 가까이를 잃었습니다. 이제 JPMorgan이 마침내 목표치를 하향 조정하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bruce Lee’s daughter uses AI to recreate father’s image in new movie",
-   "u": "https://tass.com/society/2231133",
-   "k": "이소룡의 딸, 새로운 영화에서 인공지능을 활용해 아버지의 모습을 재현하다"
+   "t": "Russian agricultural exports above $50 bln in 2026 — minister",
+   "u": "https://tass.com/economy/2231145",
+   "k": "2026년 러시아 농산물 수출액 500억 달러 초과 전망 — 장관"
   },
   {
    "s": "Al Jazeera",
