@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:20+09:00",
+ "updated": "2026-12-09T07:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-   "u": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "k": "기술주를 제외하면, 미국 주식은 이번 분기에 실제로 선전하고 있습니다."
+   "t": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+   "u": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+   "k": "마이크론, 사상 최대 규모의 자사주 매입 추진 중이지만 '아무도 믿지 않는다'고 분석가 지적"
   },
   {
    "s": "Moscow Times",
@@ -118,6 +118,12 @@
   },
   {
    "s": "CNN",
+   "t": "Trump’s combative communications director plans to depart the White House",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzU2ZWJ0b3B0ZnA4N2Y3VVNiRlR5ZW5uXzF1d2s5Z0hlWUNmaXoxa3FNaXM0NkJFdlVPVzBwUmNrMElIOWdWZDF5MVBSSlVXZ1VkbmJubUliSTExVFhIa2Jwa0Nxa3hmZmJLaTdNc1hNMk43bFZxSy0tUHhEdXlEbw?oc=5",
+   "k": "트럼프 대통령의 공격적인 커뮤니케이션 담당 국장이 백악관을 떠날 예정입니다."
+  },
+  {
+   "s": "CNN",
    "t": "Trump’s recent election flub was one of his less concerning verbal gaffes",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56Tkl3cExKd2xnUzdRcWZtSEVfVmN0WENRam5aZmliSEU3TDlRTmFWVEJHbVFhV2RfVW5pSHV6WlZZQnR4WURMQTZGZ1Z2dlVxcXhZOEU1VUpiSlQzZHVGQnFRRjJNR3FlZ21idTd3MUM2MkJGSjVIWU9pa28?oc=5",
    "k": "트럼프 대통령의 최근 선거 관련 실언은 그의 말실수 중에서도 덜 우려스러운 것이었습니다."
@@ -148,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-   "u": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-   "k": "투자자들은 연방준비제도의 금리 결정에 앞서 불안해하고 있습니다. 이 차트가 그 이유를 보여줍니다."
+   "t": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+   "u": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+   "k": "곧 새로운 SpaceX 주식이 시장에 출시될 예정입니다. 다음 보호예수 만료에 대해 알아두어야 할 사항은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -175,12 +181,6 @@
    "t": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
    "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
    "k": "사우디아라비아 카미스 무샤이트의 가스 시설 공격으로 근로자 4명 부상"
-  },
-  {
-   "s": "CNA",
-   "t": "Global debt hits record US$372 trillion as AI, sovereigns compete for cash",
-   "u": "https://www.channelnewsasia.com/world/global-debt-hits-record-ai-soverigns-china-us-6641721",
-   "k": "AI, 국가 간 현금 경쟁으로 글로벌 부채가 사상 최고인 372조 달러에 달함"
   }
  ]
 }
