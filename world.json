@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:38+09:00",
+ "updated": "2026-12-09T07:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-   "u": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-   "k": "엔비디아의 신용등급이 젠슨 황 스캔들의 다음 피해자가 될 수 있습니다."
+   "t": "Lululemon says it will exit footwear category, reports declining sales",
+   "u": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "k": "룰루레몬, 신발 부문 철수 계획 발표 및 매출 감소 보고"
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Aside from tech, U.S. stocks are actually holding up this quarter",
-   "u": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "k": "기술주를 제외하면, 미국 주식은 이번 분기에 실제로 선전하고 있습니다."
+   "t": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+   "u": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+   "k": "투자자들은 연방준비제도의 금리 결정에 앞서 불안해하고 있습니다. 이 차트가 그 이유를 보여줍니다."
   },
   {
    "s": "Moscow Times",
@@ -58,27 +58,27 @@
   },
   {
    "s": "Arab News",
-   "t": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
-   "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
-   "k": "사우디아라비아 카미스 무샤이트의 가스 시설 공격으로 근로자 4명 부상"
+   "t": "Feisty Mourinho takes swipe at Man City over ‘economical corruption’",
+   "u": "https://www.arabnews.com/football/feisty-mourinho-takes-swipe-at-man-city-over-economical-corruption-3015728",
+   "k": "모리뉴 감독, '경제적 부패'를 이유로 맨체스터 시티를 비난"
   },
   {
    "s": "CNA",
-   "t": "Global debt hits record US$372 trillion as AI, sovereigns compete for cash",
-   "u": "https://www.channelnewsasia.com/world/global-debt-hits-record-ai-soverigns-china-us-6641721",
-   "k": "AI, 국가 간 현금 경쟁으로 글로벌 부채가 사상 최고인 372조 달러에 달함"
+   "t": "Commentary: US stock markets move towards around-the-clock trading - is that a good thing?",
+   "u": "https://www.channelnewsasia.com/commentary/wall-street-nasdaq-us-stock-markets-23-hour-trading-6634796",
+   "k": "해설: 미국 주식 시장이 24시간 거래 체제로 전환하고 있습니다. 이것이 좋은 일일까요?"
   },
   {
    "s": "Straits Times",
-   "t": "When Wall Street never sleeps, is it a trading opportunity or a liquidity trap for S’pore investors?",
-   "u": "https://www.straitstimes.com/business/when-wall-street-never-sleeps-is-it-a-trading-opportunity-or-a-liquidity-trap-for-spore-investors",
-   "k": "월스트리트가 결코 잠들지 않는다면, 이는 싱가포르 투자자들에게 거래 기회일까요, 아니면 유동성 함정일까요?"
+   "t": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+   "u": "https://www.straitstimes.com/business/companies-markets/wall-street-indexes-advance-as-tech-rebounds-investors-await-fed-decision",
+   "k": "기술주가 반등하고 투자자들이 연준의 결정을 기다리면서 월스트리트 지수가 상승했습니다."
   },
   {
    "s": "Bangkok Post",
-   "t": "Encryption fears: Is bitcoin facing an existential threat?",
-   "u": "https://www.bangkokpost.com/business/general/3368651/encryption-fears-is-bitcoin-facing-an-existential-threat",
-   "k": "암호화에 대한 우려: 비트코인은 실존적 위기에 직면해 있나요?"
+   "t": "Policy overhaul to unlock independent power vendors",
+   "u": "https://www.bangkokpost.com/business/general/3369114/policy-overhaul-to-unlock-independent-power-vendors",
+   "k": "독립 전력 공급업체의 진입을 위한 정책 개편"
   },
   {
    "s": "Euronews",
@@ -91,6 +91,12 @@
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
    "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Milei floats sovereign bond buyback after Argentina debt rout",
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
+   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
   },
   {
    "s": "SCMP",
@@ -124,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-   "u": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-   "k": "공화당 의원들, 민주당이 권력을 잡기 전에 주식 거래 금지안 통과시키기 위해 서두르고 있다"
+   "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "u": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "k": "Nvidia 기술을 중국으로 유출하려는 음모 혐의로 기소된 중국인 CEO"
   },
   {
    "s": "CNBC",
@@ -142,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
-   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "k": "돈 걱정 때문에 휴가를 망치는 것을 막는 방법 — 재정 상황을 무시하지 않으면서"
+   "t": "Lululemon has gotten off to a tough start this holiday season",
+   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "BBC News names Nick Marsh as Middle East business correspondent",
-   "u": "https://www.arabnews.com/media/bbc-news-names-nick-marsh-as-middle-east-business-correspondent-3015704",
-   "k": "BBC 뉴스, 닉 마시를 중동 비즈니스 특파원으로 임명"
+   "t": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
+   "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
+   "k": "사우디아라비아 카미스 무샤이트의 가스 시설 공격으로 근로자 4명 부상"
   },
   {
    "s": "CNA",
-   "t": "Nobel laureates urge AI lab employees to define limits of AI development",
-   "u": "https://www.channelnewsasia.com/business/nobel-laureates-urge-ai-lab-employees-define-limits-ai-development-6641816",
-   "k": "노벨상 수상자들이 AI 연구소 직원들에게 AI 개발의 한계를 정의할 것을 촉구하다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Directors of Eight Korean BBQ fined $190k for bootlegging Korean rice wine, evading alcohol duties",
-   "u": "https://www.straitstimes.com/business/directors-of-eight-korean-bbq-fined-190k-for-bootlegging-korean-rice-wine-to-evade-alcohol-duties",
-   "k": "Eight Korean BBQ 대표, 한국 막걸리 밀수 및 주세 포탈로 19만 달러 벌금형"
+   "t": "Global debt hits record US$372 trillion as AI, sovereigns compete for cash",
+   "u": "https://www.channelnewsasia.com/world/global-debt-hits-record-ai-soverigns-china-us-6641721",
+   "k": "AI, 국가 간 현금 경쟁으로 글로벌 부채가 사상 최고인 372조 달러에 달함"
   }
  ]
 }
