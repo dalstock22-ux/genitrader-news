@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:08+09:00",
+ "updated": "2026-12-08T18:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -11,8 +11,7 @@
   {
    "s": "CNN",
    "t": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iTnhNc0lfLW5QS1JzOWNGbUptQ1p5c1J2N0Q2UTRUUWVhZWw5aGNJeFNudDlUZjF6VEhXRDd0c1B6bkdoVGxyRDhUVVFhRVlQRTRNYk03X29IbXZtWUJYXzYxaUEyQWctOTctWGt1c3J4X3hpQkJ6R2taUTJGeFk?oc=5",
-   "k": "베트남, 미국과의 고위급 무역 협상 중 트럼프 타워 건설 계획 발표"
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGRPTExxLXhfcXppbTgyNnFZSkJ5ZFNqNnIxdXpBdlM3ZjNRQjJEblN0alZ3cEJyY3NaX0ZUZ2NQeHBxMmROclQ2WHhmT1h0dkVVTmMtVnFPWWNabEYyODRLUlMwZExWSlFmYUdLX1FDTzE2LW1DaXpR?oc=5"
   },
   {
    "s": "BBC",
@@ -57,6 +56,11 @@
    "k": "FSB, 이바노보 가스 시설 공격 계획 혐의로 외국인 체포"
   },
   {
+   "s": "TASS",
+   "t": "Russia-China bond serves as main stabilizing factor in world affairs — Shoigu",
+   "u": "https://tass.com/politics/2231097"
+  },
+  {
    "s": "Al Jazeera",
    "t": "Brazil proposes tax on Big Tech companies",
    "u": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
@@ -79,12 +83,6 @@
    "t": "Singapore’s DayOne joins Portugal’s data centre boom with $7 billion project",
    "u": "https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project",
    "k": "싱가포르의 DayOne, 70억 달러 규모의 프로젝트로 포르투갈의 데이터 센터 붐에 동참"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Koh Tao’s New Underwater Gallery: Where Art Meets Marine Conservation",
-   "u": "https://www.bangkokpost.com/business/general/3361665/koh-taos-new-underwater-gallery-where-art-meets-marine-conservation",
-   "k": "꼬따오의 새로운 수중 갤러리: 예술과 해양 보호가 만나는 곳"
   },
   {
    "s": "Euronews",
@@ -159,6 +157,12 @@
    "k": "타트네프트, 러시아에서 가장 최근에 연료 배급제를 다시 도입한 주유소 체인으로 등극"
   },
   {
+   "s": "TASS",
+   "t": "China-Russia trade grows 33.4% year-on-year to $271.79 bln in January-November",
+   "u": "https://tass.com/economy/2231069",
+   "k": "중국-러시아 무역액, 전년 동기 대비 33.4% 증가한 2,717억 9,000만 달러(1~11월)"
+  },
+  {
    "s": "Al Jazeera",
    "t": "Australia’s business conditions plummet amid recession fears, survey finds",
    "u": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
@@ -175,12 +179,6 @@
    "t": "China says supports global framework to ensure AI safety",
    "u": "https://www.channelnewsasia.com/east-asia/china-says-supports-global-framework-ensure-ai-safety-6634766",
    "k": "중국, AI 안전을 보장하기 위한 글로벌 프레임워크 지지 선언"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Ferrari CEO admits wrong colour used for launch of Luce EV model",
-   "u": "https://www.straitstimes.com/business/ferrari-ceo-admits-wrong-colour-used-for-launch-of-luce-ev-model",
-   "k": "페라리 CEO, 루체 EV 모델 출시 시 잘못된 색상 사용 사실 인정"
   }
  ]
 }
