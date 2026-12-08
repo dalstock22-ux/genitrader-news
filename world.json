@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:07+09:00",
+ "updated": "2026-12-09T06:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-   "u": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-   "k": "공화당 의원들, 민주당이 권력을 잡기 전에 주식 거래 금지안 통과시키기 위해 서두르고 있다"
+   "t": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "u": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "k": "엔비디아의 신용등급이 젠슨 황 스캔들의 다음 피해자가 될 수 있습니다."
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
-   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "k": "돈 걱정 때문에 휴가를 망치는 것을 막는 방법 — 재정 상황을 무시하지 않으면서"
+   "t": "Aside from tech, U.S. stocks are actually holding up this quarter",
+   "u": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+   "k": "기술주를 제외하면, 미국 주식은 이번 분기에 실제로 선전하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,15 +52,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
-   "u": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
-   "k": "조hran Mamdani 뉴욕시장, 공공 프로그램 자금 조달을 위한 대담한 세금 계획 발표"
+   "t": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+   "u": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+   "k": "유럽의 에너지 위기 속에서 프랑스가 원자력에 수십억 달러를 투자하는 이유"
   },
   {
    "s": "Arab News",
-   "t": "BBC News names Nick Marsh as Middle East business correspondent",
-   "u": "https://www.arabnews.com/media/bbc-news-names-nick-marsh-as-middle-east-business-correspondent-3015704",
-   "k": "BBC 뉴스, 닉 마시를 중동 비즈니스 특파원으로 임명"
+   "t": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
+   "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
+   "k": "사우디아라비아 카미스 무샤이트의 가스 시설 공격으로 근로자 4명 부상"
   },
   {
    "s": "CNA",
@@ -124,9 +124,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-   "u": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
-   "k": "J&J 목표 주가를 상향 조정하는 이유 — 그리고 보잉의 최근 인도 실적"
+   "t": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+   "u": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+   "k": "공화당 의원들, 민주당이 권력을 잡기 전에 주식 거래 금지안 통과시키기 위해 서두르고 있다"
   },
   {
    "s": "CNBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-   "u": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-   "k": "미국 법무부가 3명을 엔비디아 칩을 중국으로 밀수입한 혐의로 기소했습니다. 이들 중 누구도 해당 회사에서 근무하지 않습니다."
+   "t": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+   "k": "돈 걱정 때문에 휴가를 망치는 것을 막는 방법 — 재정 상황을 무시하지 않으면서"
   },
   {
    "s": "Moscow Times",
@@ -160,15 +160,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US surveillance agency pledges to work with AI firms against foreign actors",
-   "u": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
-   "k": "미국 감시 기관, 외국 세력에 맞서 AI 기업과 협력하겠다고 약속"
+   "t": "French government faces no-confidence vote over budget provision",
+   "u": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+   "k": "프랑스 정부, 예산 편성안으로 인한 불신임 투표에 직면"
   },
   {
    "s": "Arab News",
-   "t": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
-   "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
-   "k": "사우디아라비아 카미스 무샤이트의 가스 시설 공격으로 근로자 4명 부상"
+   "t": "BBC News names Nick Marsh as Middle East business correspondent",
+   "u": "https://www.arabnews.com/media/bbc-news-names-nick-marsh-as-middle-east-business-correspondent-3015704",
+   "k": "BBC 뉴스, 닉 마시를 중동 비즈니스 특파원으로 임명"
   },
   {
    "s": "CNA",
