@@ -1,59 +1,46 @@
 {
- "updated": "2026-12-08T18:37+09:00",
+ "updated": "2026-12-08T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "'Pain & anguish': Andrew Yang speaks out against anti-Asian hate crime after chef beaten to death in subway assault",
-   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVmxDWjNHRlNTQkFzaTZhN1dKaTcxS2QtMUUzQ29INF9GU0N2WmhwM1MyU3ZxRFBpZFpzSHdHYkYzeXRSZ1duSVVMSlpKVWxIRmpGVm9aSnRuOVBpS21vSi1CZnJ2VUh2Vy1NTGpDOU00RjdCeW1wZlVMSlVkZXB1cmhNd0xRaHVSdWhiZUktZzJLRE5uTjBpNk1hVGNYMWxUcFNUV1kybkxBREp1aGo5dVZMR1NQcFp4RG41c3lMTjRkdVd5SlpuX3E2bTdVdkdGak8tSHJZY1k3cUhxNW54MmU3TUJrem5YWWxXMFM2SXNIZEY2Ykhv?oc=5",
-   "k": "'고통과 괴로움': 앤드루 양, 지하철 폭행 사건으로 셰프가 맞아 죽은 후 반아시아 증오 범죄에 대해 목소리 내"
-  },
-  {
-   "s": "CNN",
-   "t": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGRPTExxLXhfcXppbTgyNnFZSkJ5ZFNqNnIxdXpBdlM3ZjNRQjJEblN0alZ3cEJyY3NaX0ZUZ2NQeHBxMmROclQ2WHhmT1h0dkVVTmMtVnFPWWNabEYyODRLUlMwZExWSlFmYUdLX1FDTzE2LW1DaXpR?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVmxDWjNHRlNTQkFzaTZhN1dKaTcxS2QtMUUzQ29INF9GU0N2WmhwM1MyU3ZxRFBpZFpzSHdHYkYzeXRSZ1duSVVMSlpKVWxIRmpGVm9aSnRuOVBpS21vSi1CZnJ2VUh2Vy1NTGpDOU00RjdCeW1wZlVMSlVkZXB1cmhNd0xRaHVSdWhiZUktZzJLRE5uTjBpNk1hVGNYMWxUcFNUV1kybkxBREp1aGo5dVZMR1NQcFp4RG41c3lMTjRkdVd5SlpuX3E2bTdVdkdGak8tSHJZY1k3cUhxNW54MmU3TUJrem5YWWxXMFM2SXNIZEY2Ykhv?oc=5"
   },
   {
    "s": "BBC",
    "t": "Retail giant Woolworths websites down after new suspected cyberattack",
-   "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
-   "k": "호주 소매 대기업 울워스(Woolworths)의 웹사이트가 새로운 사이버 공격 의심 사건 이후 다운됨"
+   "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
   },
   {
    "s": "BBC",
    "t": "White House uses $300m in settlement funds for Trump's DC projects",
-   "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
-   "k": "백악관, 트럼프의 워싱턴 D.C. 프로젝트에 합의금 3억 달러 사용"
+   "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o"
   },
   {
    "s": "CNBC",
    "t": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-   "u": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-   "k": "밴스 상원의원이 미국이 이란에 대해 '대규모 전투 작전'을 고려하고 있지 않다고 밝힌 가운데 호르무즈 해협에서 LNG 탱커가 공격을 받았습니다."
+   "u": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
   },
   {
    "s": "CNBC",
    "t": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "u": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-   "k": "미 연준의 임박한 금리 인상은 쉬운 부분이다. 그 다음 단계는 더 어려울 것이다."
+   "u": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
   },
   {
    "s": "Guardian",
-   "t": "Elon Musk’s Tesla and SpaceX end merger talks",
-   "u": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-   "k": "일론 머스크의 테슬라와 스페이스X, 합병 협상 종료"
+   "t": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+   "u": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026"
   },
   {
    "s": "MarketWatch",
    "t": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
-   "u": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
-   "k": "Nvidia는 SEC 제출 마감일을 맞추기 위해 분투하고 있습니다. 과거 사례를 보면, 제출 기한을 넘긴 기업의 주가는 부진한 모습을 보였습니다."
+   "u": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "FSB Arrests Foreign National Accused of Planning to Attack Ivanovo Gas Facility",
-   "u": "https://www.themoscowtimes.com/2026/12/07/fsb-arrests-foreign-national-accused-of-planning-to-attack-ivanovo-gas-facility-a812465",
-   "k": "FSB, 이바노보 가스 시설 공격 계획 혐의로 외국인 체포"
+   "u": "https://www.themoscowtimes.com/2026/12/07/fsb-arrests-foreign-national-accused-of-planning-to-attack-ivanovo-gas-facility-a812465"
   },
   {
    "s": "TASS",
@@ -63,122 +50,107 @@
   {
    "s": "Al Jazeera",
    "t": "Brazil proposes tax on Big Tech companies",
-   "u": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
-   "k": "브라질, 빅테크 기업에 대한 과세안 제안"
+   "u": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Saudi Arabia, UAE economic recovery exceeds IMF expectations",
-   "u": "https://www.arabnews.com/business/saudi-arabia-uae-economic-recovery-exceeds-imf-expectations-3015628",
-   "k": "사우디아라비아, UAE 경제 회복이 IMF의 예상치를 상회"
+   "u": "https://www.arabnews.com/business/saudi-arabia-uae-economic-recovery-exceeds-imf-expectations-3015628"
   },
   {
    "s": "CNA",
    "t": "Dollar near 21-month high as risk sentiment stays shaky, Fed in focus",
-   "u": "https://www.channelnewsasia.com/business/dollar-near-21-month-high-risk-sentiment-stays-shaky-fed-in-focus-6618931",
-   "k": "위험 선호 심리가 불안정한 가운데 연준에 이목이 집중되면서 달러화가 21개월 만에 최고치에 근접"
+   "u": "https://www.channelnewsasia.com/business/dollar-near-21-month-high-risk-sentiment-stays-shaky-fed-in-focus-6618931"
   },
   {
    "s": "Straits Times",
    "t": "Singapore’s DayOne joins Portugal’s data centre boom with $7 billion project",
-   "u": "https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project",
-   "k": "싱가포르의 DayOne, 70억 달러 규모의 프로젝트로 포르투갈의 데이터 센터 붐에 동참"
+   "u": "https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Koh Tao’s New Underwater Gallery: Where Art Meets Marine Conservation",
+   "u": "https://www.bangkokpost.com/business/general/3361665/koh-taos-new-underwater-gallery-where-art-meets-marine-conservation"
   },
   {
    "s": "Euronews",
    "t": "QatarEnergy turns to US LNG as Hormuz crisis puts pressure on global energy markets",
-   "u": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets",
-   "k": "호르무즈 위기로 인해 글로벌 에너지 시장에 압박이 가해지면서 카타르에너지, 미국산 LNG로 눈 돌려"
+   "u": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets"
   },
   {
    "s": "MercoPress",
    "t": "Tesla and SpaceX call off merger over valuation dispute, sending Tesla shares tumbling",
-   "u": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "테슬라와 스페이스X, 기업 가치 평가 분쟁으로 합병 중단, 테슬라 주가 급락"
+   "u": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "SCMP",
    "t": "China’s second-richest man donates US$1.5 billion Nongfu Spring stake to build university",
-   "u": "https://www.scmp.com/business/china-business/article/3377223/chinas-second-richest-man-donates-us15-billion-nongfu-spring-stake-build-university",
-   "k": "중국에서 두 번째로 부유한 인물이 대학 설립을 위해 눙푸스프링 지분 15억 달러를 기부했습니다."
+   "u": "https://www.scmp.com/business/china-business/article/3377223/chinas-second-richest-man-donates-us15-billion-nongfu-spring-stake-build-university"
   },
   {
    "s": "Economic Times",
    "t": "ICICI Bank, Canara Bank revise SMS alert rules",
-   "u": "https://economictimes.indiatimes.com/wealth/save/hdfc-bank-icici-bank-canara-bank-revise-sms-alert-rules-from-january-2027-which-banking-transactions-will-no-longer-trigger-sms-notifications/articleshow/136553491.cms",
-   "k": "ICICI 은행, 카나라 은행이 SMS 알림 규칙을 개정했습니다."
+   "u": "https://economictimes.indiatimes.com/wealth/save/hdfc-bank-icici-bank-canara-bank-revise-sms-alert-rules-from-january-2027-which-banking-transactions-will-no-longer-trigger-sms-notifications/articleshow/136553491.cms"
   },
   {
    "s": "CNN",
    "t": "Nvidia lawyer: Huang ‘ultimate policymaker’ for company",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEt0TjJWbTlVS3BoTlY0SHFHWjJid0Vtd0M2X2Q5X2xEWEhYSUo5b0pFSlR4T3I2bnhRbENfVHRfSHRKdWhhOWxhTjgtTnFtMXoyS0lnb1oyR1o1NEtDaXJodWZQdUUtSGJta2MzMGZfOUVjd0s3ZDRiMmRFVldwaWhfb0xhRDZRa1BoNjRlSWxDWnlOdlowMjFNR0FPbElWY1pBUA?oc=5",
-   "k": "Nvidia 변호사: 황은 회사의 '최고 정책 입안자'"
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEt0TjJWbTlVS3BoTlY0SHFHWjJid0Vtd0M2X2Q5X2xEWEhYSUo5b0pFSlR4T3I2bnhRbENfVHRfSHRKdWhhOWxhTjgtTnFtMXoyS0lnb1oyR1o1NEtDaXJodWZQdUUtSGJta2MzMGZfOUVjd0s3ZDRiMmRFVldwaWhfb0xhRDZRa1BoNjRlSWxDWnlOdlowMjFNR0FPbElWY1pBUA?oc=5"
   },
   {
    "s": "BBC",
    "t": "Moment French billionaire is slapped in the face as he arrives at court",
-   "u": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
-   "k": "프랑스 억만장자가 법원에 도착하자마자 얼굴을 맞고 있는 순간"
+   "u": "https://www.bbc.co.uk/news/videos/cx24e80149deo"
   },
   {
    "s": "BBC",
    "t": "India wants to be a chip powerhouse. What's standing in its way?",
-   "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-   "k": "인도의 반도체 제조 야망이 시작되고 있지만, 진정한 도전은 아직 남아 있습니다."
+   "u": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no"
   },
   {
    "s": "CNBC",
    "t": "Treasury yields little changed ahead of Fed’s December meeting",
-   "u": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-   "k": "연준의 12월 회의를 앞두고 국채 수익률은 거의 변동이 없었습니다."
+   "u": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
   },
   {
    "s": "CNBC",
    "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "k": "칼시, 스포츠 예측 시장 사건에 대해 대법원이 결정을 미루기를 원해"
+   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
   },
   {
    "s": "Guardian",
-   "t": "New York Times agrees to acquire film platform Letterboxd for $330m",
-   "u": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
-   "k": "뉴욕타임스, 영화 플랫폼 Letterboxd를 3억 3천만 달러에 인수하기로 합의"
+   "t": "AI demand drives China trade surplus to record; FTSE 100 hits new all-time high – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
   },
   {
    "s": "MarketWatch",
    "t": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-   "u": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
-   "k": "애널리스트에 따르면, Apple 주식이 포트폴리오 내 '슈퍼' 필수품이라는 타이틀을 얻은 방법"
+   "u": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Tatneft Becomes Latest Gas Station Chain in Russia to Reimpose Fuel Rationing",
-   "u": "https://www.themoscowtimes.com/2026/12/07/tatneft-becomes-latest-gas-station-chain-in-russia-to-reimpose-fuel-rationing-a812464",
-   "k": "타트네프트, 러시아에서 가장 최근에 연료 배급제를 다시 도입한 주유소 체인으로 등극"
+   "u": "https://www.themoscowtimes.com/2026/12/07/tatneft-becomes-latest-gas-station-chain-in-russia-to-reimpose-fuel-rationing-a812464"
   },
   {
    "s": "TASS",
    "t": "China-Russia trade grows 33.4% year-on-year to $271.79 bln in January-November",
-   "u": "https://tass.com/economy/2231069",
-   "k": "중국-러시아 무역액, 전년 동기 대비 33.4% 증가한 2,717억 9,000만 달러(1~11월)"
+   "u": "https://tass.com/economy/2231069"
   },
   {
    "s": "Al Jazeera",
    "t": "Australia’s business conditions plummet amid recession fears, survey finds",
-   "u": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
-   "k": "호주의 경기 상황이 침체 우려 속에서 급격히 악화되었다는 설문조사 결과가 나왔습니다."
+   "u": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "SC Ventures to launch banking partnerships in Saudi Arabia and Egypt",
-   "u": "https://www.arabnews.com/finance/sc-ventures-to-launch-banking-partnerships-in-saudi-arabia-and-egypt-3015615",
-   "k": "SC Ventures, 사우디아라비아 및 이집트에서 은행 파트너십 출범 예정"
+   "u": "https://www.arabnews.com/finance/sc-ventures-to-launch-banking-partnerships-in-saudi-arabia-and-egypt-3015615"
   },
   {
    "s": "CNA",
    "t": "China says supports global framework to ensure AI safety",
-   "u": "https://www.channelnewsasia.com/east-asia/china-says-supports-global-framework-ensure-ai-safety-6634766",
-   "k": "중국, AI 안전을 보장하기 위한 글로벌 프레임워크 지지 선언"
+   "u": "https://www.channelnewsasia.com/east-asia/china-says-supports-global-framework-ensure-ai-safety-6634766"
   }
  ]
 }
