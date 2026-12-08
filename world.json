@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:07+09:00",
+ "updated": "2026-12-08T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Moment French billionaire is slapped in the face as he arrives at court",
-   "u": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
-   "k": "프랑스 억만장자가 법원에 도착하자마자 얼굴을 맞고 있는 순간"
+   "t": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
+   "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+   "k": "호주 소매 대기업 울워스(Woolworths)의 웹사이트가 새로운 사이버 공격 의심 사건 이후 다운됨"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-   "u": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-   "k": "이란 전쟁으로 피해를 입은 인도 항공사 스파이스젯의 감사인이 사임하고 항공편 운항이 중단되었습니다."
+   "t": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+   "u": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+   "k": "미 해군, 이란 전쟁 발발 이후 항공모함에 배치된 군인들 사이에서 14건의 자살 사건이 발생했다고 보고"
   },
   {
    "s": "CNBC",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s Geran drones hit Kievstar office, gas compressor station, TPP — top brass",
-   "u": "https://tass.com/defense/2231017",
-   "k": "러시아의 게란 드론, 키이프스타르 사무실, 가스 압축기 스테이션, TPP 공격 — 고위 장성"
+   "t": "Russian stock indices up as main trading session opens on Moscow Exchange",
+   "u": "https://tass.com/economy/2231027",
+   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가지수가 상승했습니다."
   },
   {
    "s": "Al Jazeera",
@@ -70,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "NUS offers new nuclear engineering minor as Singapore explores future energy options",
-   "u": "https://www.channelnewsasia.com/singapore/nus-new-minor-nuclear-engineering-future-energy-options-6626596",
-   "k": "싱가포르가 미래 에너지 옵션을 모색함에 따라 NUS가 새로운 원자력 공학 부전공 과정을 제공합니다"
+   "t": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+   "u": "https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101",
+   "k": "뉴욕타임스, AI 훈련 관련 저작권 침해로 머스크의 SpaceXSI를 고소"
   },
   {
    "s": "Straits Times",
-   "t": "Glencore CEO says review into past activities with Radiant World ongoing",
-   "u": "https://www.straitstimes.com/business/companies-markets/glencore-ceo-says-review-into-past-activities-with-radiant-world-ongoing",
-   "k": "글렌코어 CEO, Radiant World와의 과거 거래에 대한 검토가 진행 중이라고 밝혀"
+   "t": "Changi’s new service lets arriving passengers leave airport without collecting checked bags",
+   "u": "https://www.straitstimes.com/business/changis-new-service-lets-arriving-passengers-leave-airport-without-collecting-checked-bags",
+   "k": "창이공항의 새로운 서비스로 도착한 승객이 위탁 수하물을 찾지 않고도 공항을 떠날 수 있게 되었습니다."
   },
   {
    "s": "Bangkok Post",
@@ -117,16 +117,10 @@
    "k": "헤어드라이어가 엔비디아 칩 밀수 음모의 핵심이 된 사연"
   },
   {
-   "s": "CNN",
-   "t": "Balloon-powered aviation could take space tourism to new heights",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFl2NHM3MU4wQ19Mb19EN3BJN2ppVHpwTGFHeEN6c2FrWjU1alg4RllkdmJDX2NNSHdWY040UU41a1JhQ1Z5b2tPQUx4TEFoXzRYbGpfZlc1SlBGWW9QMVJoY0VxVU9jcXFMQ3JUbWUtOTRfY1FYTnhpUHptQnRNVXBBUUdWekM1OXcyanBFTkE?oc=5",
-   "k": "풍선 추진 항공 기술이 우주 관광을 새로운 차원으로 끌어올릴 수 있습니다."
-  },
-  {
    "s": "BBC",
-   "t": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-   "u": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-   "k": "Nvidia의 수석 변호사는 황씨의 불륜에 대해 알게 된 것이 '좋지 않았다'고 말합니다."
+   "t": "Moment French billionaire is slapped in the face as he arrives at court",
+   "u": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
+   "k": "프랑스 억만장자가 법원에 도착하자마자 얼굴을 맞고 있는 순간"
   },
   {
    "s": "BBC",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "China’s November import growth hit five-year high, outpacing exports for second month",
-   "u": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-   "k": "중국의 11월 수입, 5년여 만에 가장 빠른 속도로 증가하며 2개월 연속 수출을 앞질러"
+   "t": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+   "u": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+   "k": "도이치방크는 비트코인 하락세가 '팅커벨 효과'를 시험하고 있다고 말합니다. 주목해야 할 사항은 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -165,6 +159,12 @@
    "k": "타트네프트, 러시아에서 가장 최근에 연료 배급제를 다시 도입한 주유소 체인으로 등극"
   },
   {
+   "s": "TASS",
+   "t": "Russia-China actions important for global stability — top security official",
+   "u": "https://tass.com/politics/2231021",
+   "k": "러시아-중국 간 협력, 세계 안정에 중요 — 최고 안보 당국자"
+  },
+  {
    "s": "Al Jazeera",
    "t": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
    "u": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
@@ -178,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "India markets regulator partners with WhatsApp on scam alerts",
-   "u": "https://www.channelnewsasia.com/business/india-markets-regulator-partners-whatsapp-scam-alerts-6629181",
-   "k": "인도 시장 규제 기관, 사기 경고를 위해 WhatsApp과 파트너십 체결"
+   "t": "NUS offers new nuclear engineering minor as Singapore explores future energy options",
+   "u": "https://www.channelnewsasia.com/singapore/nus-new-minor-nuclear-engineering-future-energy-options-6626596",
+   "k": "싱가포르가 미래 에너지 옵션을 모색함에 따라 NUS가 새로운 원자력 공학 부전공 과정을 제공합니다"
   }
  ]
 }
