@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-09T04:38+09:00",
+ "updated": "2026-12-09T04:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Executive ‘worked on behalf of Megaspeed’ to funnel servers with Nvidia chips to China, indictment says",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHlRMWZqNXF0Z19sUktuRjgzLXRxeXNDT1ZFd0Exa1R3MFYwNHVtTnQ5cms4TlU0V1RhYTlOeVlRb3VveDNDUDlMbkxPQndscmhYU0cwSllmUlhRWHVCak1idHhHWUN2bkRpS1ZPQlIxMFpIWkYybklURUVCbjZPVGxOZENTUQ?oc=5",
-   "k": "기소장에 따르면 중국인 임원이 '메가스피드를 대신하여' 엔비디아 칩이 탑재된 서버를 유통했다고 합니다."
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHlRMWZqNXF0Z19sUktuRjgzLXRxeXNDT1ZFd0Exa1R3MFYwNHVtTnQ5cms4TlU0V1RhYTlOeVlRb3VveDNDUDlMbkxPQndscmhYU0cwSllmUlhRWHVCak1idHhHWUN2bkRpS1ZPQlIxMFpIWkYybklURUVCbjZPVGxOZENTUQ?oc=5"
   },
   {
    "s": "CNN",
    "t": "Trump’s recent election flub was one of his less concerning verbal gaffes",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56Tkl3cExKd2xnUzdRcWZtSEVfVmN0WENRam5aZmliSEU3TDlRTmFWVEJHbVFhV2RfVW5pSHV6WlZZQnR4WURMQTZGZ1Z2dlVxcXhZOEU1VUpiSlQzZHVGQnFRRjJNR3FlZ21idTd3MUM2MkJGSjVIWU9pa28?oc=5",
-   "k": "트럼프 대통령의 최근 선거 관련 실언은 그의 말실수 중에서도 덜 우려스러운 것이었습니다."
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56Tkl3cExKd2xnUzdRcWZtSEVfVmN0WENRam5aZmliSEU3TDlRTmFWVEJHbVFhV2RfVW5pSHV6WlZZQnR4WURMQTZGZ1Z2dlVxcXhZOEU1VUpiSlQzZHVGQnFRRjJNR3FlZ21idTd3MUM2MkJGSjVIWU9pa28?oc=5"
   },
   {
    "s": "BBC",
    "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-   "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
+   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
   },
   {
    "s": "CNBC",
    "t": "Amazon testing four-legged delivery robots in Austin",
-   "u": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-   "k": "아마존, 오스틴에서 네 발 달린 배달 로봇 테스트 중"
+   "u": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
   },
   {
    "s": "CNBC",
    "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "k": "칼시, 스포츠 예측 시장 사건에 대해 대법원이 결정을 미루기를 원해"
+   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
   },
   {
    "s": "Guardian",
-   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
-   "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-   "k": "뉴욕타임스, 일론 머스크의 AI 기업을 저작권 침해로 고소"
+   "t": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+   "u": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
   },
   {
    "s": "MarketWatch",
    "t": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-   "u": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-   "k": "AI의 급격한 변화에 지치셨나요? 한 펀드 매니저에 따르면, 대신 이 4가지 '병목 지점' 주식을 매수하라고 합니다."
+   "u": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
-   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
   },
   {
    "s": "TASS",
    "t": "US adds two Russian individuals, one Russian company to its Iran-related sanctions lists",
-   "u": "https://tass.com/world/2231535",
-   "k": "미국, 이란 관련 제재 명단에 러시아인 2명과 러시아 기업 1곳 추가"
+   "u": "https://tass.com/world/2231535"
   },
   {
    "s": "Al Jazeera",
    "t": "US surveillance agency pledges to work with AI firms against foreign actors",
-   "u": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
-   "k": "미국 감시 기관, 외국 세력에 맞서 AI 기업과 협력하겠다고 약속"
+   "u": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "BBC News names Nick Marsh as Middle East business correspondent",
-   "u": "https://www.arabnews.com/media/bbc-news-names-nick-marsh-as-middle-east-business-correspondent-3015704",
-   "k": "BBC 뉴스, 닉 마시를 중동 비즈니스 특파원으로 임명"
+   "u": "https://www.arabnews.com/media/bbc-news-names-nick-marsh-as-middle-east-business-correspondent-3015704"
   },
   {
    "s": "CNA",
    "t": "Microsoft sounds alarm on AI risks, urges self-improvement limits",
-   "u": "https://www.channelnewsasia.com/world/microsoft-ai-president-brad-smith-slowdown-anthropic-6641701",
-   "k": "Microsoft, AI 위험에 대해 경고하고 자기 개선 한계 설정 촉구"
+   "u": "https://www.channelnewsasia.com/world/microsoft-ai-president-brad-smith-slowdown-anthropic-6641701"
   },
   {
    "s": "Straits Times",
    "t": "When Wall Street never sleeps, is it a trading opportunity or a liquidity trap for S’pore investors?",
-   "u": "https://www.straitstimes.com/business/when-wall-street-never-sleeps-is-it-a-trading-opportunity-or-a-liquidity-trap-for-spore-investors",
-   "k": "월스트리트가 결코 잠들지 않는다면, 이는 싱가포르 투자자들에게 거래 기회일까요, 아니면 유동성 함정일까요?"
+   "u": "https://www.straitstimes.com/business/when-wall-street-never-sleeps-is-it-a-trading-opportunity-or-a-liquidity-trap-for-spore-investors"
   },
   {
    "s": "Bangkok Post",
    "t": "Encryption fears: Is bitcoin facing an existential threat?",
-   "u": "https://www.bangkokpost.com/business/general/3368651/encryption-fears-is-bitcoin-facing-an-existential-threat",
-   "k": "암호화에 대한 우려: 비트코인은 실존적 위기에 직면해 있나요?"
+   "u": "https://www.bangkokpost.com/business/general/3368651/encryption-fears-is-bitcoin-facing-an-existential-threat"
   },
   {
    "s": "Euronews",
    "t": "Trust at its lowest point since WW2, but global economy stays resilient, WEF official tells Euronews",
-   "u": "https://www.euronews.com/2026/12/08/trust-at-its-lowest-point-since-ww2-but-global-economy-stays-resilient-wef-official-tells-",
-   "k": "세계경제포럼(WEF) 관계자가 유로뉴스에 밝힌 바에 따르면, 신뢰도는 제2차 세계대전 이후 최저 수준이지만 세계 경제는 여전히 회복력을 유지하고 있습니다."
+   "u": "https://www.euronews.com/2026/12/08/trust-at-its-lowest-point-since-ww2-but-global-economy-stays-resilient-wef-official-tells-"
   },
   {
    "s": "MercoPress",
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "SCMP",
    "t": "Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’",
-   "u": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster",
-   "k": "군비 경쟁을 위한 지출: 중국의 5조 달러 규모 산업 진출이 미국 및 전 세계 경쟁국을 '더 빠르게 움직이게' 만들다"
+   "u": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster"
   },
   {
    "s": "Economic Times",
    "t": "Japan's chip giants get India's big ask",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms",
-   "k": "일본의 반도체 대기업들이 인도로부터 큰 요청을 받다"
+   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms"
   },
   {
    "s": "CNN",
    "t": "Thanks to birds, airliners may soon be flying close behind other aircraft",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDc5eWs1NW9OcTZCUE5pbHMxaGtXdmpqczNuZS0wUWVQYjY5anJHa3JmMGR3UjYyUXFKbS16NFBGa3dpdXNrOXBYaU5wRTd5RWlIUzk1MzhQeWZPX05YazBFVkxkUDFUY0pXekVOZ3hXc01wLVdTN1RLUkZMX2xBZXd6NEFvZw?oc=5",
-   "k": "조류 덕분에 곧 여객기가 다른 항공기 바로 뒤를 따라 비행할 수 있을지도 모릅니다."
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDc5eWs1NW9OcTZCUE5pbHMxaGtXdmpqczNuZS0wUWVQYjY5anJHa3JmMGR3UjYyUXFKbS16NFBGa3dpdXNrOXBYaU5wRTd5RWlIUzk1MzhQeWZPX05YazBFVkxkUDFUY0pXekVOZ3hXc01wLVdTN1RLUkZMX2xBZXd6NEFvZw?oc=5"
   },
   {
    "s": "CNN",
    "t": "Data Center ‘Hellscape’",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TFZIT1RwVFduOXhzRld0WDlZbTFiRnoyVHlnUDUzQVlkTkltdXBPcmhIS19fQk1VMHdzSUcyYnIxRldsd09jVFFEaVRmTGVmMGc?oc=5",
-   "k": "데이터 센터 '지옥 같은 풍경'"
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TFZIT1RwVFduOXhzRld0WDlZbTFiRnoyVHlnUDUzQVlkTkltdXBPcmhIS19fQk1VMHdzSUcyYnIxRldsd09jVFFEaVRmTGVmMGc?oc=5"
   },
   {
    "s": "BBC",
    "t": "World on borrowed time with AI safety, Microsoft warns",
-   "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-   "k": "마이크로소프트, AI 안전과 관련해 세계가 '시간을 빌려 쓰고 있다'고 경고"
+   "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
   },
   {
    "s": "CNBC",
    "t": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-   "u": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-   "k": "2026년이 저물어 가면서 주식 시장은 불안정한 국면에 접어들었습니다. 채권 보유 포트폴리오를 개편하여 수익률을 높이세요"
+   "u": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html"
   },
   {
    "s": "CNBC",
    "t": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-   "u": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-   "k": "칼시와 월스트리트는 헤지(위험 분산)가 위험 관리에 도움이 된다고 주장하며 스포츠 지수를 구축하고 있습니다."
+   "u": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html"
   },
   {
    "s": "Guardian",
-   "t": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-   "k": "킷캣 소유주 네슬레, 해커들이 '8천만 달러를 요구하는' 사이버 공격 조사 중"
+   "t": "Labour should be bolder than the Tories with stamp duty on shares – just abolish it | Nils Pratley",
+   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it"
   },
   {
    "s": "MarketWatch",
    "t": "4 reasons inflation may have peaked",
-   "u": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-   "k": "인플레이션이 정점을 찍었을 수 있는 4가지 이유"
+   "u": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
-   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474",
-   "k": "푸틴 대통령, ING 은행의 러시아 자회사 매각 승인"
+   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474"
   },
   {
    "s": "TASS",
    "t": "Inflation slowdown to 4% in 2027 requires well-calibrated key rate decisions — regulator",
-   "u": "https://tass.com/economy/2231517",
-   "k": "인플레이션이 2027년에 4%로 둔화되려면 적절히 조정된 기준금리 결정이 필요하다고 규제 당국이 밝혔습니다."
+   "u": "https://tass.com/economy/2231517"
   },
   {
    "s": "Al Jazeera",
    "t": "US government accuses executive of diverting Nvidia AI chips to China",
-   "u": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-   "k": "미국 정부, 엔비디아 임원이 AI 칩을 중국으로 유출했다고 비난"
+   "u": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
-   "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
-   "k": "사우디아라비아 카미스 무샤이트의 가스 시설 공격으로 근로자 4명 부상"
+   "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658"
   },
   {
    "s": "CNA",
    "t": "Brazil tax on digital firms to hit up to 14% of MercadoLibre's profit, Itau BBA says",
-   "u": "https://www.channelnewsasia.com/business/brazil-tax-digital-firms-hit-up-14-mercadolibres-profit-itau-bba-says-6641661",
-   "k": "이타우 BBA, 브라질의 디지털 기업에 대한 세금이 MercadoLibre의 이익의 최대 14%에 달할 것이라고 밝힘"
+   "u": "https://www.channelnewsasia.com/business/brazil-tax-digital-firms-hit-up-14-mercadolibres-profit-itau-bba-says-6641661"
   }
  ]
 }
