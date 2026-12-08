@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:07+09:00",
+ "updated": "2026-12-09T05:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "We're buying more shares of this chipmaker ahead of a key catalyst",
-   "u": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
-   "k": "중요한 촉매제가 되기 전에 이 반도체 제조업체의 주식을 더 매수합니다."
+   "t": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+   "u": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+   "k": "공화당 의원들, 민주당이 권력을 잡기 전에 주식 거래 금지안 통과시키기 위해 서두르고 있다"
   },
   {
    "s": "CNBC",
@@ -52,9 +52,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US surveillance agency pledges to work with AI firms against foreign actors",
-   "u": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
-   "k": "미국 감시 기관, 외국 세력에 맞서 AI 기업과 협력하겠다고 약속"
+   "t": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+   "u": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
+   "k": "조hran Mamdani 뉴욕시장, 공공 프로그램 자금 조달을 위한 대담한 세금 계획 발표"
   },
   {
    "s": "Arab News",
@@ -64,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Microsoft sounds alarm on AI risks, urges self-improvement limits",
-   "u": "https://www.channelnewsasia.com/world/microsoft-ai-president-brad-smith-slowdown-anthropic-6641701",
-   "k": "Microsoft, AI 위험에 대해 경고하고 자기 개선 한계 설정 촉구"
+   "t": "Global debt hits record US$372 trillion as AI, sovereigns compete for cash",
+   "u": "https://www.channelnewsasia.com/world/global-debt-hits-record-ai-soverigns-china-us-6641721",
+   "k": "AI, 국가 간 현금 경쟁으로 글로벌 부채가 사상 최고인 372조 달러에 달함"
   },
   {
    "s": "Straits Times",
@@ -124,9 +124,9 @@
   },
   {
    "s": "CNBC",
-   "t": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-   "u": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-   "k": "고용주의 소송 위험을 줄이기 위해 노동부에서 발표한 401(k) 대체 자산 규칙"
+   "t": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+   "u": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+   "k": "J&J 목표 주가를 상향 조정하는 이유 — 그리고 보잉의 최근 인도 실적"
   },
   {
    "s": "CNBC",
@@ -160,9 +160,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US government accuses executive of diverting Nvidia AI chips to China",
-   "u": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-   "k": "미국 정부, 엔비디아 임원이 AI 칩을 중국으로 유출했다고 비난"
+   "t": "US surveillance agency pledges to work with AI firms against foreign actors",
+   "u": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
+   "k": "미국 감시 기관, 외국 세력에 맞서 AI 기업과 협력하겠다고 약속"
   },
   {
    "s": "Arab News",
@@ -172,9 +172,9 @@
   },
   {
    "s": "CNA",
-   "t": "Brazil tax on digital firms to hit up to 14% of MercadoLibre's profit, Itau BBA says",
-   "u": "https://www.channelnewsasia.com/business/brazil-tax-digital-firms-hit-up-14-mercadolibres-profit-itau-bba-says-6641661",
-   "k": "이타우 BBA, 브라질의 디지털 기업에 대한 세금이 MercadoLibre의 이익의 최대 14%에 달할 것이라고 밝힘"
+   "t": "Nobel laureates urge AI lab employees to define limits of AI development",
+   "u": "https://www.channelnewsasia.com/business/nobel-laureates-urge-ai-lab-employees-define-limits-ai-development-6641816",
+   "k": "노벨상 수상자들이 AI 연구소 직원들에게 AI 개발의 한계를 정의할 것을 촉구하다"
   },
   {
    "s": "Straits Times",
