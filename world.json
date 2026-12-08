@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:08+09:00",
+ "updated": "2026-12-09T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,13 +16,13 @@
   },
   {
    "s": "BBC",
-   "t": "World on borrowed time with AI safety, Microsoft warns",
-   "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-   "k": "마이크로소프트, AI 안전과 관련해 세계가 '시간을 빌려 쓰고 있다'고 경고"
+   "t": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+   "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
   },
   {
    "s": "CNBC",
-   "t": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
+   "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
    "u": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
    "k": "Nvidia 기술을 중국으로 유출하려는 음모 혐의로 기소된 중국인 CEO"
   },
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-   "u": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-   "k": "마이크론, 사상 최대 규모의 자사주 매입 추진 중이지만 '아무도 믿지 않는다'고 분석가 지적"
+   "t": "Why the risks for a government shutdown this week are rising in Washington",
+   "u": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories",
+   "k": "이번 주 워싱턴에서 정부 셧다운 위험이 커지고 있는 이유"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russians buy less gold this year compared to last — Federal Assay Chamber",
-   "u": "https://tass.com/economy/2231483",
-   "k": "러시아인들, 지난해에 비해 올해 금 구매량 감소 — 연방 감정원"
+   "t": "Russian economy maintains steady growth in October-November — Central Bank analysts",
+   "u": "https://tass.com/economy/2231489",
+   "k": "러시아 경제, 10~11월에도 안정적인 성장세 유지 — 중앙은행 분석가들"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "US trade deficit widens as imports hit record high in October",
-   "u": "https://www.channelnewsasia.com/world/us-trade-deficit-widens-imports-hit-record-high-in-october-6641466",
-   "k": "10월 수입이 사상 최고치를 기록하면서 미국의 무역 적자가 확대됨"
+   "t": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+   "u": "https://www.channelnewsasia.com/business/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-6641571",
+   "k": "JPMorgan, 데이터 유출 의혹 조사 중이나 유출 증거는 발견하지 못함"
   },
   {
    "s": "Straits Times",
@@ -94,9 +94,9 @@
   },
   {
    "s": "MercoPress",
-   "t": "Milei opens the door to a debt buyback if Argentine bond prices keep falling",
-   "u": "https://en.mercopress.com/2026/12/08/milei-opens-the-door-to-a-debt-buyback-if-argentine-bond-prices-keep-falling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "아르헨티나 채권 가격이 계속 하락할 경우, 밀레이 대통령이 채무 매입에 나설 가능성"
+   "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
   },
   {
    "s": "SCMP",
@@ -112,21 +112,27 @@
   },
   {
    "s": "CNN",
-   "t": "Microsoft calls for urgent action to legally restrict AI before a ‘crisis’",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlOG14aVlmMmt0WENXNmV4SlNzamV2SXhmQlJUN1hGY1RtWVh5S0V4dXBwRkpPeXhNTkRjOGUyS2l6QTBVWGFZcm5XbFJuMVRYZlRiV2Q1alVNQkJiWjlpbXJn?oc=5",
-   "k": "Microsoft, '위기'가 닥치기 전에 AI를 법적으로 제한하기 위한 긴급 조치를 촉구"
+   "t": "Thanks to birds, airliners may soon be flying close behind other aircraft",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDc5eWs1NW9OcTZCUE5pbHMxaGtXdmpqczNuZS0wUWVQYjY5anJHa3JmMGR3UjYyUXFKbS16NFBGa3dpdXNrOXBYaU5wRTd5RWlIUzk1MzhQeWZPX05YazBFVkxkUDFUY0pXekVOZ3hXc01wLVdTN1RLUkZMX2xBZXd6NEFvZw?oc=5",
+   "k": "조류 덕분에 곧 여객기가 다른 항공기 바로 뒤를 따라 비행할 수 있을지도 모릅니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Alexandria Ocasio-Cortez announces 2028 Senate run to replace Schumer",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkxEQ0xFOFU3SDYwWm1yV3VsRnlVc3pzX2FrdzZYMWpOdGJudkdnOFRPa2RrQmViakVQWmdIMjdZNXc2MGN2ZEpSeEJac1ZCZmEwVGxveHhlSk9FYWcxdXg5MUxIM210NUJqRWpGLUVHMzVrQUoyQV9Mc0J5dmxGM1F1UmdfZjU1?oc=5",
+   "k": "알렉산드리아 오카시오-코르테스, 2028년 상원 선거 출마 선언하며 슈머 의원 대체 의향 밝혀"
   },
   {
    "s": "BBC",
-   "t": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
-   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-   "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
+   "t": "World on borrowed time with AI safety, Microsoft warns",
+   "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+   "k": "마이크로소프트, AI 안전과 관련해 세계가 '시간을 빌려 쓰고 있다'고 경고"
   },
   {
    "s": "CNBC",
-   "t": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-   "u": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-   "k": "베센트, \"미국이 경제적 압박을 가중하는 가운데 이란은 불황에 빠져 있다\"고 언급"
+   "t": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "u": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "k": "마이크로소프트 사장, AI가 '우리의 통제 범위를 벗어나고 있다'며 안전 규제 필요성을 강조"
   },
   {
    "s": "CNBC",
@@ -142,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why AT&T’s stock is falling in the wake of new financial projections",
-   "u": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
-   "k": "새로운 재무 전망 발표 후 AT&T 주가가 하락하는 이유"
+   "t": "Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why.",
+   "u": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories",
+   "k": "Charter의 주가는 S&P 500 지수 상승세를 주도하고 있으며, Comcast의 주가도 뒤처지지 않습니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -154,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "IN BRIEF: Economic situation in Russia stable, Putin says",
-   "u": "https://tass.com/economy/2231477",
-   "k": "요약: 푸틴 대통령, 러시아 경제 상황은 안정적이라고 밝혀"
+   "t": "Russians buy less gold this year compared to last — Federal Assay Chamber",
+   "u": "https://tass.com/economy/2231483",
+   "k": "러시아인들, 지난해에 비해 올해 금 구매량 감소 — 연방 감정원"
   },
   {
    "s": "Al Jazeera",
@@ -172,15 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Saudi consortium eyes potential $10 billion takeover of Manchester United, reports say",
-   "u": "https://www.channelnewsasia.com/sport/saudi-consortium-eyes-potential-10-billion-takeover-manchester-united-reports-say-6641481",
-   "k": "사우디 컨소시엄, 맨체스터 유나이티드 인수 가능성 타진 중…인수가 100억 달러 전망"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Directors of Eight Korean BBQ fined $190k for bootlegging Korean rice wine, evading alcohol duties",
-   "u": "https://www.straitstimes.com/business/directors-of-eight-korean-bbq-fined-190k-for-bootlegging-korean-rice-wine-to-evade-alcohol-duties",
-   "k": "Eight Korean BBQ 대표, 한국 막걸리 밀수 및 주세 포탈로 19만 달러 벌금형"
+   "t": "US trade deficit widens as imports hit record high in October",
+   "u": "https://www.channelnewsasia.com/world/us-trade-deficit-widens-imports-hit-record-high-in-october-6641466",
+   "k": "10월 수입이 사상 최고치를 기록하면서 미국의 무역 적자가 확대됨"
   }
  ]
 }
