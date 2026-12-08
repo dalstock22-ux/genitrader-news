@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-08T11:07+09:00",
+ "updated": "2026-12-08T11:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "\"It was a matter of time\": Mayor of San Antonio responds to ICE shooting and outstanding questions",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMjkzb0FuNWFMenRMOFVfMDVMY1Z5MDZrcm9EcDhFNkxCM1JhMFd2OEZ4WFBiaGxzZm9DTDZTc2VWLUxiS3I2U19QajVLTFVBWElpX24yT1M4OWRNblJ3aXlMeDBkN25fSEVFbDF3QTQ1NzdLeVhfVEt1MmRYeGpRMWdzVDdTMnRQVTRYS0xDYmxWcGRTLW82aGtTZ3hQQm1DeHJHeHJGRnlvLWVnRE8xanRYaHhhSl9ESTZUSFY5ZHlkOWxMZFVZSw?oc=5",
-   "k": "\"시간 문제였습니다\": 샌안토니오 시장이 ICE 총격 사건과 미해결 의문에 대해 답변하다"
-  },
-  {
-   "s": "CNN",
-   "t": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT3hGel83dkpBR29GTXhEdUNUX1Riei1Yc240eXZOZHF6SUJrYlVGRkZWbGZGdTdhREFaOWp6VUpoREVvV0Jab3JzQlFOeHFBdTBYc1NwZE5odG5mNm5xYWMyNGFzeE4zY2NRcHdWOEtYa09ieU4xQUp5R2VfUy1yUg?oc=5",
-   "k": "미국 최고 사령관, 이란에 대한 '승리'가 어떤 모습인지 묻고 트럼프 대통령의 전략에 대한 혼란을 강조"
+   "t": "Balloon-powered aviation could take space tourism to new heights",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFl2NHM3MU4wQ19Mb19EN3BJN2ppVHpwTGFHeEN6c2FrWjU1alg4RllkdmJDX2NNSHdWY040UU41a1JhQ1Z5b2tPQUx4TEFoXzRYbGpfZlc1SlBGWW9QMVJoY0VxVU9jcXFMQ3JUbWUtOTRfY1FYTnhpUHptQnRNVXBBUUdWekM1OXcyanBFTkE?oc=5",
+   "k": "풍선 추진 항공 기술이 우주 관광을 새로운 차원으로 끌어올릴 수 있습니다."
   },
   {
    "s": "BBC",
-   "t": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-   "u": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-   "k": "Nvidia의 수석 변호사는 황씨의 불륜에 대해 알게 된 것이 '좋지 않았다'고 말합니다."
+   "t": "Moment French billionaire is slapped in the face as he arrives at court",
+   "u": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
+   "k": "프랑스 억만장자가 법원에 도착하자마자 얼굴을 맞고 있는 순간"
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
-   "u": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
-   "k": "CNBC의 The China Connection 뉴스레터: 글로벌 기업의 고민이 커지고 있습니다"
+   "t": "U.S. State Department payment system hacked, shut down: NBC",
+   "u": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+   "k": "미 국무부 결제 시스템 해킹으로 인해 시스템 중단: NBC"
   },
   {
    "s": "CNBC",
@@ -76,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
-   "u": "https://www.channelnewsasia.com/business/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar-fall-6618991",
-   "k": "AI 우려로 아시아 주식 하락세 지속, 유가 및 호주 달러 하락"
+   "t": "New York Times acquires Letterboxd for US$330 million",
+   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/new-york-times-acquires-letterboxd-6619346",
+   "k": "뉴욕타임스, 3억 3천만 달러에 Letterboxd 인수"
   },
   {
    "s": "Straits Times",
@@ -112,21 +106,27 @@
   },
   {
    "s": "Economic Times",
-   "t": "No tax for wife for selling her gold & equity shares",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/wife-sells-marriage-gold-and-shares-to-buy-rs-7-5-crore-bungalow-gets-income-tax-notice-but-wins-the-case-in-itat-for-this-reason/articleshow/136528204.cms",
-   "k": "아내가 금과 주식을 매도하는 경우 세금 없음"
+   "t": "TK Kurien to exit Premji Invest; Hofi eyes fresh funding",
+   "u": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/tk-kurien-to-exit-premji-invest-hofi-eyes-fresh-funding/articleshow/136545545.cms",
+   "k": "TK 쿠리엔, 프렘지 인베스트(Premji Invest)에서 퇴사 예정. 호피, 신규 자금 조달 모색"
   },
   {
    "s": "CNN",
-   "t": "The Odds: Schumer Says Adios",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPay0tcHRzZUd0WkE3bUZOOUFWajBWVTM0amN2RGphU3lJYnREblhNa2dlaHh1cnRXT0s0Ri05UjdjQlFrT1lJQzdJT0w2dVlLRjNabUxxcU5UcEZqOF9ZdWNjcFFBY0ZPMV9ra2pmNktiT1J5ZU5FVVVBZGpHcWFvaUdxV1VCY3ZRQk9kNg?oc=5",
-   "k": "가능성: 슈머 의원, 의회에서 물러나다"
+   "t": "\"It was a matter of time\": Mayor of San Antonio responds to ICE shooting and outstanding questions",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMjkzb0FuNWFMenRMOFVfMDVMY1Z5MDZrcm9EcDhFNkxCM1JhMFd2OEZ4WFBiaGxzZm9DTDZTc2VWLUxiS3I2U19QajVLTFVBWElpX24yT1M4OWRNblJ3aXlMeDBkN25fSEVFbDF3QTQ1NzdLeVhfVEt1MmRYeGpRMWdzVDdTMnRQVTRYS0xDYmxWcGRTLW82aGtTZ3hQQm1DeHJHeHJGRnlvLWVnRE8xanRYaHhhSl9ESTZUSFY5ZHlkOWxMZFVZSw?oc=5",
+   "k": "\"시간 문제였습니다\": 샌안토니오 시장이 ICE 총격 사건과 미해결 의문에 대해 답변하다"
+  },
+  {
+   "s": "CNN",
+   "t": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT3hGel83dkpBR29GTXhEdUNUX1Riei1Yc240eXZOZHF6SUJrYlVGRkZWbGZGdTdhREFaOWp6VUpoREVvV0Jab3JzQlFOeHFBdTBYc1NwZE5odG5mNm5xYWMyNGFzeE4zY2NRcHdWOEtYa09ieU4xQUp5R2VfUy1yUg?oc=5",
+   "k": "미국 최고 사령관, 이란에 대한 '승리'가 어떤 모습인지 묻고 트럼프 대통령의 전략에 대한 혼란을 강조"
   },
   {
    "s": "BBC",
-   "t": "UK social media ban for under-16s to start on 26 May",
-   "u": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
-   "k": "영국, 5월 26일부터 16세 미만 아동의 소셜 미디어 이용 금지"
+   "t": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+   "u": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+   "k": "Nvidia의 수석 변호사는 황씨의 불륜에 대해 알게 된 것이 '좋지 않았다'고 말합니다."
   },
   {
    "s": "BBC",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
-   "u": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-   "k": "뉴욕타임스, 틱톡의 3억 달러 합의금이 트럼프의 워싱턴 D.C. 리모델링에 사용됐다고 보도"
+   "t": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+   "u": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+   "k": "Nvidia 변호사, 자신이 기억하는 가장 이른 시기의 중국 칩 유출 우려에는 Supermicro가 연루되었을 가능성이 높다고 밝힘"
   },
   {
    "s": "CNBC",
@@ -178,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "CNA Now: AI worries pull down stocks, plus other news as it happens",
-   "u": "https://www.channelnewsasia.com/singapore/cna-now-dec-8-live-blog-6618161",
-   "k": "CNA Now: AI에 대한 우려로 주가 하락, 그 외 주요 뉴스"
+   "t": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+   "u": "https://www.channelnewsasia.com/business/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar-fall-6618991",
+   "k": "AI 우려로 아시아 주식 하락세 지속, 유가 및 호주 달러 하락"
   }
  ]
 }
