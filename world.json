@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-09T07:08+09:00",
+ "updated": "2026-12-09T07:20+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Ukraine's capital is battered by strikes, and blackouts, as Moscow tries to make it uninhabitable",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWGdVZTJwSm5kRWxGdmNQWTQ1UnBvRWI4WlhURnR2ODBuV0F1SU9vakRLa3pkTGNfelcyaTdkSndqN1JqVFJQTnFaUHV0eUFZYkhabWZuS1hidGFFQXYyX0VMcjBDV3VKeDZvXzlRNWdzb0JWQVhlTlh5Qk9OXzE1Ykl5ZXlpSlhyQVBmOG51Z2VQSFZhWF9pTnltTmoxSUIyQnNsRTI5blFMcUtCSWdicmpNNHlSWEMyUE9Icw?oc=5",
+   "k": "모스크바가 우크라이나 수도를 거주 불가능한 곳으로 만들려 하면서 공습과 정전으로 피해가 심각합니다."
+  },
   {
    "s": "CNN",
    "t": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-   "u": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-   "k": "투자자들은 연방준비제도의 금리 결정에 앞서 불안해하고 있습니다. 이 차트가 그 이유를 보여줍니다."
+   "t": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+   "u": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+   "k": "기술주를 제외하면, 미국 주식은 이번 분기에 실제로 선전하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -112,12 +118,6 @@
   },
   {
    "s": "CNN",
-   "t": "Executive ‘worked on behalf’ of Megaspeed to funnel servers with Nvidia chips to China, indictment says",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHlRMWZqNXF0Z19sUktuRjgzLXRxeXNDT1ZFd0Exa1R3MFYwNHVtTnQ5cms4TlU0V1RhYTlOeVlRb3VveDNDUDlMbkxPQndscmhYU0cwSllmUlhRWHVCak1idHhHWUN2bkRpS1ZPQlIxMFpIWkYybklURUVCbjZPVGxOZENTUQ?oc=5",
-   "k": "기소장에 따르면 중국인 임원이 '메가스피드를 대신하여' 엔비디아 칩이 탑재된 서버를 유통했다고 합니다."
-  },
-  {
-   "s": "CNN",
    "t": "Trump’s recent election flub was one of his less concerning verbal gaffes",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56Tkl3cExKd2xnUzdRcWZtSEVfVmN0WENRam5aZmliSEU3TDlRTmFWVEJHbVFhV2RfVW5pSHV6WlZZQnR4WURMQTZGZ1Z2dlVxcXhZOEU1VUpiSlQzZHVGQnFRRjJNR3FlZ21idTd3MUM2MkJGSjVIWU9pa28?oc=5",
    "k": "트럼프 대통령의 최근 선거 관련 실언은 그의 말실수 중에서도 덜 우려스러운 것이었습니다."
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Lululemon has gotten off to a tough start this holiday season",
-   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
+   "t": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+   "u": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+   "k": "투자자들은 연방준비제도의 금리 결정에 앞서 불안해하고 있습니다. 이 차트가 그 이유를 보여줍니다."
   },
   {
    "s": "Moscow Times",
