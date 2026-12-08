@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:07+09:00",
+ "updated": "2026-12-08T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "s": "BBC",
-   "t": "Retail giant Woolworths websites down after new suspected cyber-attack",
+   "t": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
    "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
    "k": "호주 소매 대기업 울워스(Woolworths)의 웹사이트가 새로운 사이버 공격 의심 사건 이후 다운됨"
   },
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-   "u": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-   "k": "트럼프 대통령, 정부 업무가 중단될 경우 해외 주둔군 철수 및 우크라이나 지원 중단 위협"
+   "t": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "u": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+   "k": "트럼프, 엔비디아 관련 주식 손실 1억 400만 달러에 직면한 후 젠슨 황 복귀 지원"
   },
   {
    "s": "CNBC",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Putin to hold meeting on economic issues today — Kremlin",
-   "u": "https://tass.com/politics/2231221",
-   "k": "푸틴 대통령, 오늘 경제 문제 관련 회의 개최 — 크렘린"
+   "t": "Russian forces pound Ukrainian army’s transport, energy infrastructure over past day",
+   "u": "https://tass.com/politics/2231247",
+   "k": "러시아군, 지난 하루 동안 우크라이나군의 수송 및 에너지 인프라 공격"
   },
   {
    "s": "Al Jazeera",
@@ -70,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi non-oil activities expand 2.8% in Q3",
-   "u": "https://www.arabnews.com/business/saudi-non-oil-activities-expand-28-in-q3-3015609",
-   "k": "사우디아라비아의 비석유 부문 활동, 3분기에 2.8% 성장"
+   "t": "Iraq outlines oil, electricity ambitions in talks with US business council",
+   "u": "https://www.arabnews.com/energy/iraq-outlines-oil-electricity-ambitions-in-talks-with-us-business-council-3015642",
+   "k": "이라크, 미-이라크 비즈니스 협의회와의 회담에서 석유 및 전력 부문 목표 제시"
   },
   {
    "s": "CNA",
-   "t": "Australia Post says hack exposes data of 5 million customers",
-   "u": "https://www.channelnewsasia.com/business/australia-post-says-hack-exposes-data-5-million-customers-6635811",
-   "k": "호주우정공사, 해킹으로 500만 명 고객 데이터 유출됐다고 밝혀"
+   "t": "Trafigura posts record $8.3 billion profit, nearly triples dividend",
+   "u": "https://www.channelnewsasia.com/business/trafigura-posts-record-83-billion-profit-nearly-triples-dividend-6636731",
+   "k": "트라피구라, 사상 최대 83억 달러의 이익을 기록하고 배당금을 거의 3배로 늘려"
   },
   {
    "s": "Straits Times",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "ThaiBev: Sale of KFC would require ‘unbelievably good’ offer",
-   "u": "https://www.bangkokpost.com/business/general/3368616/thaibev-sale-of-kfc-would-require-unbelievably-good-offer",
-   "k": "ThaiBev: KFC 매각에는 '믿기 힘들 정도로 좋은' 제안이 필요"
+   "t": "Encryption fears: Is bitcoin facing an existential threat?",
+   "u": "https://www.bangkokpost.com/business/general/3368651/encryption-fears-is-bitcoin-facing-an-existential-threat",
+   "k": "암호화에 대한 우려: 비트코인은 실존적 위기에 직면해 있나요?"
   },
   {
    "s": "Euronews",
@@ -106,9 +106,9 @@
   },
   {
    "s": "SCMP",
-   "t": "China’s second-richest man donates US$1.5 billion Nongfu Spring stake to build university",
-   "u": "https://www.scmp.com/business/china-business/article/3377223/chinas-second-richest-man-donates-us15-billion-nongfu-spring-stake-build-university",
-   "k": "중국에서 두 번째로 부유한 인물이 대학 설립을 위해 눙푸스프링 지분 15억 달러를 기부했습니다."
+   "t": "Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’",
+   "u": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster",
+   "k": "군비 경쟁을 위한 지출: 중국의 5조 달러 규모 산업 진출이 미국 및 전 세계 경쟁국을 '더 빠르게 움직이게' 만들다"
   },
   {
    "s": "Economic Times",
@@ -124,9 +124,9 @@
   },
   {
    "s": "BBC",
-   "t": "Moment French billionaire is slapped in the face as he arrives at court",
-   "u": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
-   "k": "프랑스 억만장자가 법원에 도착하자마자 얼굴을 맞고 있는 순간"
+   "t": "'Knock louder!' - Parcel delivery firms face stricter rules",
+   "u": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
+   "k": "'더 크게 노크하세요!' - 택배 배송업체에 적용되는 더 엄격한 규정"
   },
   {
    "s": "BBC",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "u": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "k": "피터슨: 케빈 워시는 연준의 비공개 회의에서 더 열린 토론을 원합니다."
+   "t": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+   "u": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+   "k": "트럼프 대통령, 정부 업무가 중단될 경우 해외 주둔군 철수 및 우크라이나 지원 중단 위협"
   },
   {
    "s": "CNBC",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian agricultural exports above $50 bln in 2026 — minister",
-   "u": "https://tass.com/economy/2231145",
-   "k": "2026년 러시아 농산물 수출액 500억 달러 초과 전망 — 장관"
+   "t": "New Serbian cabinet seeks long-term gas contract with Russia, expert says",
+   "u": "https://tass.com/economy/2231231",
+   "k": "전문가, 세르비아 신임 내각이 러시아와 장기 가스 계약을 추진하고 있다고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "UN chief says AI adding to myriad pressures on water supplies",
-   "u": "https://www.arabnews.com/world/un-chief-says-ai-adding-to-myriad-pressures-on-water-supplies-3015634",
-   "k": "유엔 사무총장, AI가 수자원 공급에 대한 수많은 압박을 가중시키고 있다고 밝혀"
+   "t": "Saudi non-oil activities expand 2.8% in Q3",
+   "u": "https://www.arabnews.com/business/saudi-non-oil-activities-expand-28-in-q3-3015609",
+   "k": "사우디아라비아의 비석유 부문 활동, 3분기에 2.8% 성장"
   }
  ]
 }
