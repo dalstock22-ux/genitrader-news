@@ -195,7 +195,11 @@ def publish(ko: dict, dry: bool) -> int:
     if dry:
         print(json.dumps(data, ensure_ascii=False, indent=1)); return 0
     try:
-        git("pull", "--ff-only", "origin", "main")
+        # 지난 실행이 충돌로 멈춘 채 남아 있으면 되돌린다 (2026-12-06~08 게시 중단 원인)
+        if os.path.isdir(os.path.join(REPO, ".git", "rebase-merge")):
+            git("rebase", "--abort")
+        # -X ours: 자동 생성 파일이 겹치면 서버 쪽 것을 남긴다
+        git("pull", "--rebase", "--autostash", "-X", "ours", "origin", "main")
         with open(os.path.join(REPO, "world.json"), "w", encoding="utf-8", newline="\n") as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
         files = ["world.json"] + (["world_ko_cache.json"] if CI and os.path.exists(os.path.join(REPO, "world_ko_cache.json")) else [])
