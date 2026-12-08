@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-08T13:08+09:00",
+ "updated": "2026-12-08T13:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Balloon-powered aviation could take space tourism to new heights",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFl2NHM3MU4wQ19Mb19EN3BJN2ppVHpwTGFHeEN6c2FrWjU1alg4RllkdmJDX2NNSHdWY040UU41a1JhQ1Z5b2tPQUx4TEFoXzRYbGpfZlc1SlBGWW9QMVJoY0VxVU9jcXFMQ3JUbWUtOTRfY1FYTnhpUHptQnRNVXBBUUdWekM1OXcyanBFTkE?oc=5",
-   "k": "풍선 추진 항공 기술이 우주 관광을 새로운 차원으로 끌어올릴 수 있습니다."
+   "t": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5"
   },
   {
    "s": "BBC",
@@ -22,9 +21,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Australia charges man who allegedly hired private investigator to spy for China",
-   "u": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-   "k": "호주, 중국의 외국 개입 혐의로 남성 기소"
+   "t": "China’s November import growth hit five-year high, outpacing exports for second month",
+   "u": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+   "k": "중국의 11월 수입, 5년여 만에 가장 빠른 속도로 증가하며 2개월 연속 수출을 앞질러"
   },
   {
    "s": "CNBC",
@@ -69,6 +68,11 @@
    "k": "수출 호조에 힘입어 중국의 무역 흑자액이 사상 최대인 1조 1,600억 달러를 기록했다."
   },
   {
+   "s": "Straits Times",
+   "t": "Stock on the move: First Resources falls 7.8% after Nestle and Bunge halt purchases",
+   "u": "https://www.straitstimes.com/business/stock-on-the-move-first-resources-falls-7-8-after-nestle-and-bunge-halt-purchases"
+  },
+  {
    "s": "Bangkok Post",
    "t": "PTT showcases energy innovation at Bangkok flower exhibition",
    "u": "https://www.bangkokpost.com/business/general/3366444/ptt-showcases-energy-innovation-at-bangkok-flower-exhibition",
@@ -100,15 +104,9 @@
   },
   {
    "s": "CNN",
-   "t": "Todd Blanche’s remarkable PR spin for Jensen Huang and Nvidia",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XOExpMW1pUDQ5Nl8tRV9BcDI2dW5pbjVuOVVCN0hhU09aNXdpRlh2RmJKVnhsMzBOT19DRUdQOWVyYjhYVFZBRGRpM012dGl0SlNhYi1Rc09SY0xyTXg4U1EtVEZvYzY4cVVMUmJqVFRQTkI0MTFVckJIa28?oc=5",
-   "k": "젠슨 황과 엔비디아를 위한 토드 블랑슈의 놀라운 PR 전략"
-  },
-  {
-   "s": "CNN",
-   "t": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT3hGel83dkpBR29GTXhEdUNUX1Riei1Yc240eXZOZHF6SUJrYlVGRkZWbGZGdTdhREFaOWp6VUpoREVvV0Jab3JzQlFOeHFBdTBYc1NwZE5odG5mNm5xYWMyNGFzeE4zY2NRcHdWOEtYa09ieU4xQUp5R2VfUy1yUg?oc=5",
-   "k": "미국 최고 사령관, 이란에 대한 '승리'가 어떤 모습인지 묻고 트럼프 대통령의 전략에 대한 혼란을 강조"
+   "t": "Balloon-powered aviation could take space tourism to new heights",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFl2NHM3MU4wQ19Mb19EN3BJN2ppVHpwTGFHeEN6c2FrWjU1alg4RllkdmJDX2NNSHdWY040UU41a1JhQ1Z5b2tPQUx4TEFoXzRYbGpfZlc1SlBGWW9QMVJoY0VxVU9jcXFMQ3JUbWUtOTRfY1FYTnhpUHptQnRNVXBBUUdWekM1OXcyanBFTkE?oc=5",
+   "k": "풍선 추진 항공 기술이 우주 관광을 새로운 차원으로 끌어올릴 수 있습니다."
   },
   {
    "s": "BBC",
@@ -171,16 +169,15 @@
    "k": "뉴욕타임스, 3억 3천만 달러에 Letterboxd 인수"
   },
   {
-   "s": "Straits Times",
-   "t": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
-   "u": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
-   "k": "AI 불안감이 가중되면서 아시아 증시 하락세 지속, 유가 및 호주 달러 하락"
-  },
-  {
    "s": "Bangkok Post",
    "t": "AI course enrolments show massive growth in Thailand",
    "u": "https://www.bangkokpost.com/business/general/3368364/ai-course-enrolments-show-massive-growth-in-thailand",
    "k": "태국에서 AI 과정 등록이 대폭 증가했습니다."
+  },
+  {
+   "s": "Euronews",
+   "t": "Baku tech innovation summit turns to AI, energy and the future of work",
+   "u": "https://www.euronews.com/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work"
   }
  ]
 }
