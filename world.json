@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-08T10:08+09:00",
+ "updated": "2026-12-08T10:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Balloon-powered aviation could take space tourism to new heights",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFl2NHM3MU4wQ19Mb19EN3BJN2ppVHpwTGFHeEN6c2FrWjU1alg4RllkdmJDX2NNSHdWY040UU41a1JhQ1Z5b2tPQUx4TEFoXzRYbGpfZlc1SlBGWW9QMVJoY0VxVU9jcXFMQ3JUbWUtOTRfY1FYTnhpUHptQnRNVXBBUUdWekM1OXcyanBFTkE?oc=5",
-   "k": "풍선 추진 항공 기술이 우주 관광을 새로운 차원으로 끌어올릴 수 있습니다."
+   "t": "Todd Blanche’s remarkable PR spin for Jensen Huang and Nvidia",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XOExpMW1pUDQ5Nl8tRV9BcDI2dW5pbjVuOVVCN0hhU09aNXdpRlh2RmJKVnhsMzBOT19DRUdQOWVyYjhYVFZBRGRpM012dGl0SlNhYi1Rc09SY0xyTXg4U1EtVEZvYzY4cVVMUmJqVFRQTkI0MTFVckJIa28?oc=5",
+   "k": "젠슨 황과 엔비디아를 위한 토드 블랑슈의 놀라운 PR 전략"
+  },
+  {
+   "s": "CNN",
+   "t": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT3hGel83dkpBR29GTXhEdUNUX1Riei1Yc240eXZOZHF6SUJrYlVGRkZWbGZGdTdhREFaOWp6VUpoREVvV0Jab3JzQlFOeHFBdTBYc1NwZE5odG5mNm5xYWMyNGFzeE4zY2NRcHdWOEtYa09ieU4xQUp5R2VfUy1yUg?oc=5",
+   "k": "미국 최고 사령관, 이란에 대한 '승리'가 어떤 모습인지 묻고 트럼프 대통령의 전략에 대한 혼란을 강조"
   },
   {
    "s": "BBC",
-   "t": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+   "t": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
    "u": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
    "k": "Nvidia의 수석 변호사는 황씨의 불륜에 대해 알게 된 것이 '좋지 않았다'고 말합니다."
   },
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-   "u": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-   "k": "Nvidia의 변호사 팀 테터가 메가스피드 판매 차단과 관련해 젠슨 황의 발언에 반박: 녹취록"
+   "t": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
+   "u": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+   "k": "뉴욕타임스, 틱톡의 3억 달러 합의금이 트럼프의 워싱턴 D.C. 리모델링에 사용됐다고 보도"
   },
   {
    "s": "CNBC",
@@ -64,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-   "u": "https://www.arabnews.com/world/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows-3015595",
-   "k": "Nvidia, 핵심 기술을 얻기 위해 중국과 '비공개' 조건에 합의한 것으로 증언에 나타나"
+   "t": "Schumer says Democrats will launch majority with bills on stock trading, health care and tariffs",
+   "u": "https://www.arabnews.com/world/schumer-says-democrats-will-launch-majority-with-bills-on-stock-trading-health-care-and-tariffs-3015599",
+   "k": "슈머 상원 원내대표, 민주당이 주식 거래, 의료 서비스, 관세 관련 법안을 통해 다수당 지위를 확보할 것이라고 밝혀"
   },
   {
    "s": "CNA",
-   "t": "Japan's Q3 GDP contracts more than initially estimated on weak exports",
-   "u": "https://www.channelnewsasia.com/business/japans-q3-gdp-contracts-more-initially-estimated-weak-exports-6618826",
-   "k": "일본의 3분기 GDP, 부진한 수출로 인해 당초 추정치보다 더 큰 폭으로 감소"
+   "t": "CNA Now: AI worries pull down stocks, plus other news as it happens",
+   "u": "https://www.channelnewsasia.com/singapore/cna-now-dec-8-live-blog-6618161",
+   "k": "CNA Now: AI에 대한 우려로 주가 하락, 그 외 주요 뉴스"
   },
   {
    "s": "Straits Times",
@@ -112,15 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Todd Blanche’s remarkable PR spin for Jensen Huang and Nvidia",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XOExpMW1pUDQ5Nl8tRV9BcDI2dW5pbjVuOVVCN0hhU09aNXdpRlh2RmJKVnhsMzBOT19DRUdQOWVyYjhYVFZBRGRpM012dGl0SlNhYi1Rc09SY0xyTXg4U1EtVEZvYzY4cVVMUmJqVFRQTkI0MTFVckJIa28?oc=5",
-   "k": "젠슨 황과 엔비디아를 위한 토드 블랑슈의 놀라운 PR 전략"
-  },
-  {
-   "s": "CNN",
-   "t": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT3hGel83dkpBR29GTXhEdUNUX1Riei1Yc240eXZOZHF6SUJrYlVGRkZWbGZGdTdhREFaOWp6VUpoREVvV0Jab3JzQlFOeHFBdTBYc1NwZE5odG5mNm5xYWMyNGFzeE4zY2NRcHdWOEtYa09ieU4xQUp5R2VfUy1yUg?oc=5",
-   "k": "미국 최고 사령관, 이란에 대한 '승리'가 어떤 모습인지 묻고 트럼프 대통령의 전략에 대한 혼란을 강조"
+   "t": "\"It was a matter of time\": Mayor of San Antonio responds to ICE shooting and outstanding questions",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMjkzb0FuNWFMenRMOFVfMDVMY1Z5MDZrcm9EcDhFNkxCM1JhMFd2OEZ4WFBiaGxzZm9DTDZTc2VWLUxiS3I2U19QajVLTFVBWElpX24yT1M4OWRNblJ3aXlMeDBkN25fSEVFbDF3QTQ1NzdLeVhfVEt1MmRYeGpRMWdzVDdTMnRQVTRYS0xDYmxWcGRTLW82aGtTZ3hQQm1DeHJHeHJGRnlvLWVnRE8xanRYaHhhSl9ESTZUSFY5ZHlkOWxMZFVZSw?oc=5",
+   "k": "\"시간 문제였습니다\": 샌안토니오 시장이 ICE 총격 사건과 미해결 의문에 대해 답변하다"
   },
   {
    "s": "BBC",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Uncle Nearest whiskey founders charged in $250 million fraud",
-   "u": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-   "k": "Uncle Nearest 위스키 창립자, 2억 5천만 달러 사기 혐의로 기소"
+   "t": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+   "u": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+   "k": "Nvidia의 변호사 팀 테터가 메가스피드 판매 차단과 관련해 젠슨 황의 발언에 반박: 녹취록"
   },
   {
    "s": "CNBC",
@@ -172,15 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
-   "u": "https://www.arabnews.com/world/us-removes-8-iran-linked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-3015593",
-   "k": "미국, 이란과 연계된 유조선 8척을 제재 명단에서 제외하며 폐선 처리 길 열어"
+   "t": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+   "u": "https://www.arabnews.com/world/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows-3015595",
+   "k": "Nvidia, 핵심 기술을 얻기 위해 중국과 '비공개' 조건에 합의한 것으로 증언에 나타나"
   },
   {
    "s": "CNA",
-   "t": "LG Energy Solution resumes operations at 13 of its 15 plants after cyberattack",
-   "u": "https://www.channelnewsasia.com/business/lg-energy-solution-resumes-operations-13-its-15-plants-after-cyberattack-6618821",
-   "k": "LG에너지솔루션, 사이버 공격 후 15개 공장 중 13개 공장 가동 재개"
+   "t": "Japan's Q3 GDP contracts more than initially estimated on weak exports",
+   "u": "https://www.channelnewsasia.com/business/japans-q3-gdp-contracts-more-initially-estimated-weak-exports-6618826",
+   "k": "일본의 3분기 GDP, 부진한 수출로 인해 당초 추정치보다 더 큰 폭으로 감소"
   }
  ]
 }
