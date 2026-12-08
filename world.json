@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-08T22:40+09:00",
+ "updated": "2026-12-08T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "How cashmere went from department store luxury to a $45 big-box staple",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMZm82Q1lySUVFWmFNOGVfYWhQZ0o4STluY2lBWFYtMjhVWDRnZUJoVTZNbkF6Mkl6STh6eTZOTFRrRnhoN3pPOGl4YXNCUExFVnZDQ3hLOEt2RUFoakh2cm5iTmtDbmxMRFNna2t0SW5VenNLTUtXQw?oc=5"
+   "t": "Microsoft calls for urgent action to legally restrict AI before a ‘crisis’",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlOG14aVlmMmt0WENXNmV4SlNzamV2SXhmQlJUN1hGY1RtWVh5S0V4dXBwRkpPeXhNTkRjOGUyS2l6QTBVWGFZcm5XbFJuMVRYZlRiV2Q1alVNQkJiWjlpbXJn?oc=5",
+   "k": "Microsoft, '위기'가 닥치기 전에 AI를 법적으로 제한하기 위한 긴급 조치를 촉구"
   },
   {
    "s": "BBC",
    "t": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-   "u": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo"
+   "u": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
+   "k": "'더 크게 노크하세요!' - 택배 배송업체에 적용되는 더 엄격한 규정"
   },
   {
    "s": "BBC",
    "t": "White House uses $300m in settlement funds for Trump's DC projects",
-   "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o"
+   "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
+   "k": "백악관, 트럼프의 워싱턴 D.C. 프로젝트에 합의금 3억 달러 사용"
   },
   {
    "s": "CNBC",
-   "t": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "u": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+   "t": "Congress eyes first farm bill passage since 2018",
+   "u": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
+   "k": "의회, 2018년 이후 첫 농업법안 통과 추진"
   },
   {
    "s": "CNBC",
    "t": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "u": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+   "u": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "k": "미 연준의 임박한 금리 인상은 쉬운 부분이다. 그 다음 단계는 더 어려울 것이다."
   },
   {
    "s": "Guardian",
-   "t": "Trump called TikTok a national security threat. He sure seems less worried about Nvidia | Arwa Mahdawi",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/08/trump-tiktok-nvidia-national-security-threat"
+   "t": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+   "k": "킷캣 소유주 네슬레, 해커들이 '8천만 달러를 요구하는' 사이버 공격 조사 중"
   },
   {
    "s": "MarketWatch",
-   "t": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
-   "u": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories"
+   "t": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
+   "u": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
+   "k": "애널리스트들은 IBM의 주가가 워싱턴의 사이버 보안 개편에서 유리한 위치에 있다고 말합니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
-   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474"
+   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474",
+   "k": "푸틴 대통령, ING 은행의 러시아 자회사 매각 승인"
   },
   {
    "s": "TASS",
-   "t": "Putin tasks Russian government with launching new investment cycle",
-   "u": "https://tass.com/economy/2231331"
+   "t": "Russia hopes to reach $260 bln trade turnover with China — special envoy",
+   "u": "https://tass.com/economy/2231365",
+   "k": "러시아, 중국과의 무역액 2,600억 달러 달성 기대 — 특사"
   },
   {
    "s": "Al Jazeera",
    "t": "NASA’s new telescope captures 300 million stars in an image",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss",
+   "k": "NASA의 새로운 망원경이 한 장의 이미지에 3억 개의 별을 포착하다"
   },
   {
    "s": "Arab News",
-   "t": "Saudi commerce ministry: Growth in commercial records for infrastructure activities during 2026",
-   "u": "https://www.arabnews.com/business/saudi-commerce-ministry-growth-in-commercial-records-for-infrastructure-activities-during-2026-3015654"
+   "t": "Saudi data centre executives prioritise AI capacity amid rising demand",
+   "u": "https://www.arabnews.com/business/saudi-data-centre-executives-prioritise-ai-capacity-amid-rising-demand-3015660",
+   "k": "사우디아라비아 데이터 센터 경영진, 수요 증가에 따라 AI 역량에 우선순위 부여"
   },
   {
    "s": "CNA",
-   "t": "Coe warns of tougher safeguarding sanctions after Ethiopian runner's death",
-   "u": "https://www.channelnewsasia.com/sport/coe-warns-tougher-safeguarding-sanctions-after-ethiopian-runners-death-6637281"
+   "t": "UK PM Burnham and OpenAI's Altman discuss international AI safeguards",
+   "u": "https://www.channelnewsasia.com/business/uk-pm-burnham-and-openais-altman-discuss-international-ai-safeguards-6639841",
+   "k": "영국 버넘 총리와 OpenAI의 알트먼, 국제적 AI 안전 장치 논의"
   },
   {
    "s": "Straits Times",
-   "t": "Directors of Eight Korean BBQ fined $190k for bootlegging Korean rice wine, evading alcohol duties",
-   "u": "https://www.straitstimes.com/business/directors-of-eight-korean-bbq-fined-190k-for-bootlegging-korean-rice-wine-to-evade-alcohol-duties"
+   "t": "When Wall Street never sleeps, is it a trading opportunity or a liquidity trap for S’pore investors?",
+   "u": "https://www.straitstimes.com/business/when-wall-street-never-sleeps-is-it-a-trading-opportunity-or-a-liquidity-trap-for-spore-investors",
+   "k": "월스트리트가 결코 잠들지 않는다면, 이는 싱가포르 투자자들에게 거래 기회일까요, 아니면 유동성 함정일까요?"
   },
   {
    "s": "Bangkok Post",
    "t": "Encryption fears: Is bitcoin facing an existential threat?",
-   "u": "https://www.bangkokpost.com/business/general/3368651/encryption-fears-is-bitcoin-facing-an-existential-threat"
+   "u": "https://www.bangkokpost.com/business/general/3368651/encryption-fears-is-bitcoin-facing-an-existential-threat",
+   "k": "암호화에 대한 우려: 비트코인은 실존적 위기에 직면해 있나요?"
   },
   {
    "s": "Euronews",
    "t": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package",
-   "u": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package"
+   "u": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
+   "k": "'킬 스위치', 다각화, 커넥티드 카: EU의 새로운 중국 무역 패키지의 내용"
   },
   {
    "s": "MercoPress",
    "t": "Tesla and SpaceX call off merger over valuation dispute, sending Tesla shares tumbling",
-   "u": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "테슬라와 스페이스X, 기업 가치 평가 분쟁으로 합병 중단, 테슬라 주가 급락"
   },
   {
    "s": "SCMP",
    "t": "Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’",
-   "u": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster"
+   "u": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster",
+   "k": "군비 경쟁을 위한 지출: 중국의 5조 달러 규모 산업 진출이 미국 및 전 세계 경쟁국을 '더 빠르게 움직이게' 만들다"
   },
   {
    "s": "Economic Times",
-   "t": "Realme scare: 17,000 jobs & Rs 8,000 cr at risk",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/electronics/realme-job-scare-17000-jobs-rs-8000-crore-at-risk-as-indian-distributors-allege-sudden-exit-from-existing-sales-network-company-responds/articleshow/136561145.cms"
+   "t": "Realme scare: 17,000 jobs & Rs 8,000 cr at risk?",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/electronics/realme-job-scare-17000-jobs-rs-8000-crore-at-risk-as-indian-distributors-allege-sudden-exit-from-existing-sales-network-company-responds/articleshow/136561145.cms",
+   "k": "리얼미(Realme)의 위기: 17,000개의 일자리와 8,000억 루피가 위험에 처함"
   },
   {
    "s": "CNN",
-   "t": "Data Center ‘Hellscape’",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YMnAxMHE3UWV4NW13bzNoSUlJYm5ldUcySjhoenRPc2puQ0pFTzgzRlhXTUtDbGQtX3RqRDdyTmh4SE9Ua3lRdGhlaUtmMVN2bktLZkVreHN6QS1iR2RRTktrTkVzVlpmc2FkV2hUc0cwTUtPUmRPYk9naHE?oc=5"
+   "t": "How cashmere went from department store luxury to a $45 big-box staple",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMZm82Q1lySUVFWmFNOGVfYWhQZ0o4STluY2lBWFYtMjhVWDRnZUJoVTZNbkF6Mkl6STh6eTZOTFRrRnhoN3pPOGl4YXNCUExFVnZDQ3hLOEt2RUFoakh2cm5iTmtDbmxMRFNna2t0SW5VenNLTUtXQw?oc=5",
+   "k": "캐시미어가 백화점의 고급품에서 45달러짜리 대형 매장의 필수품이 된 경위"
   },
   {
    "s": "BBC",
    "t": "Tories pledge to scrap stamp duty on shares for most companies",
-   "u": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo"
+   "u": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo",
+   "k": "영국 보수당, 대부분의 기업에 대한 주식 인지세 폐지 공약"
   },
   {
    "s": "CNBC",
-   "t": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-   "u": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+   "t": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+   "u": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+   "k": "고용주의 소송 위험을 줄이기 위해 노동부에서 발표한 401(k) 대체 자산 규칙"
   },
   {
    "s": "CNBC",
    "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
+   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "k": "칼시, 스포츠 예측 시장 사건에 대해 대법원이 결정을 미루기를 원해"
   },
   {
    "s": "Guardian",
-   "t": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
+   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "k": "뉴욕타임스, 일론 머스크의 AI 기업을 저작권 침해로 고소"
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
-   "u": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories"
+   "t": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+   "u": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+   "k": "미국 정부는 인공지능(AI)과 국방 분야를 위해 희토류를 적극적으로 확보해 왔습니다. 이제 구리를 찾고 있다고 합니다."
   },
   {
    "s": "Moscow Times",
    "t": "FSB Arrests Foreign National Accused of Planning to Attack Ivanovo Gas Facility",
-   "u": "https://www.themoscowtimes.com/2026/12/07/fsb-arrests-foreign-national-accused-of-planning-to-attack-ivanovo-gas-facility-a812465"
+   "u": "https://www.themoscowtimes.com/2026/12/07/fsb-arrests-foreign-national-accused-of-planning-to-attack-ivanovo-gas-facility-a812465",
+   "k": "FSB, 이바노보 가스 시설 공격 계획 혐의로 외국인 체포"
   },
   {
    "s": "TASS",
-   "t": "Russian pharma companies interested in localization in the UAE",
-   "u": "https://tass.com/economy/2231295"
+   "t": "Switzerland follows EU in imposing sanctions on 826 Russian companies, their management",
+   "u": "https://tass.com/world/2231349",
+   "k": "스위스, EU에 이어 러시아 기업 826곳과 경영진에 제재 가해"
   },
   {
    "s": "Al Jazeera",
    "t": "Mapped like never before: Gaia finds 2.8 billion stars, giant black holes",
-   "u": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss",
+   "k": "전례 없는 수준의 지도 작성: 가이아가 28억 개의 별과 거대한 블랙홀을 발견하다"
   },
   {
    "s": "Arab News",
-   "t": "Coalition: Houthi drone targets Saudi gas facility, four people reported injured",
-   "u": "https://www.arabnews.com/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3015658"
+   "t": "Closing Bell: Saudi stocks retreat 0.37% to close at 10,182",
+   "u": "https://www.arabnews.com/finance/closing-bell-saudi-stocks-retreat-037-to-close-at-10182-3015663",
+   "k": "장 마감: 사우디아라비아 증시 0.37% 하락하며 10,182로 마감"
   },
   {
    "s": "CNA",
-   "t": "Trafigura posts record $8.3 billion profit, nearly triples dividend",
-   "u": "https://www.channelnewsasia.com/business/trafigura-posts-record-83-billion-profit-nearly-triples-dividend-6636731"
+   "t": "Coe warns of tougher safeguarding sanctions after Ethiopian runner's death",
+   "u": "https://www.channelnewsasia.com/sport/coe-warns-tougher-safeguarding-sanctions-after-ethiopian-runners-death-6637281",
+   "k": "코 회장, 에티오피아 육상 선수의 사망 이후 더 엄격한 보호 조치 제재를 경고"
   },
   {
    "s": "Straits Times",
-   "t": "Singapore’s DayOne joins Portugal’s data centre boom with $7 billion project",
-   "u": "https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project"
+   "t": "Directors of Eight Korean BBQ fined $190k for bootlegging Korean rice wine, evading alcohol duties",
+   "u": "https://www.straitstimes.com/business/directors-of-eight-korean-bbq-fined-190k-for-bootlegging-korean-rice-wine-to-evade-alcohol-duties",
+   "k": "Eight Korean BBQ 대표, 한국 막걸리 밀수 및 주세 포탈로 19만 달러 벌금형"
   }
  ]
 }
