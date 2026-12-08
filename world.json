@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:07+09:00",
+ "updated": "2026-12-09T08:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-   "u": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-   "k": "엔비디아의 신용등급이 젠슨 황 스캔들의 다음 피해자가 될 수 있습니다."
+   "t": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+   "u": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+   "k": "삼성, AI 냉각 기술 강화 차원에서 145억 달러에 모덱서스 솔루션 인수"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-   "u": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-   "k": "마이크론, 사상 최대 규모의 자사주 매입 추진 중이지만 '아무도 믿지 않는다'고 분석가 지적"
+   "t": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+   "u": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+   "k": "애널리스트는 SpaceX와의 합병이 무산된 지금, 테슬라 주가가 26% 더 하락할 수 있다고 말합니다."
   },
   {
    "s": "Moscow Times",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "US indicts Megaspeed intermediary in Chinese Nvidia chip scam",
-   "u": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001",
-   "k": "미국, 중국 엔비디아 칩 사기 사건의 중개업체인 메가스피드 기소"
+   "t": "Samsung Electronics to buy Modexus Solutions for $14.5 billion",
+   "u": "https://www.channelnewsasia.com/business/samsung-electronics-buy-modexus-solutions-145-billion-6642016",
+   "k": "삼성전자, 145억 달러에 모덱서스 솔루션 인수"
   },
   {
    "s": "Straits Times",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-   "u": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-   "k": "곧 새로운 SpaceX 주식이 시장에 출시될 예정입니다. 다음 보호예수 만료에 대해 알아두어야 할 사항은 다음과 같습니다."
+   "t": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+   "u": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+   "k": "마이크론, 사상 최대 규모의 자사주 매입 추진 중이지만 '아무도 믿지 않는다'고 분석가 지적"
   },
   {
    "s": "Moscow Times",
