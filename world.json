@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-09T03:08+09:00",
+ "updated": "2026-12-09T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Thanks to birds, airliners may soon be flying close behind other aircraft",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDc5eWs1NW9OcTZCUE5pbHMxaGtXdmpqczNuZS0wUWVQYjY5anJHa3JmMGR3UjYyUXFKbS16NFBGa3dpdXNrOXBYaU5wRTd5RWlIUzk1MzhQeWZPX05YazBFVkxkUDFUY0pXekVOZ3hXc01wLVdTN1RLUkZMX2xBZXd6NEFvZw?oc=5",
-   "k": "조류 덕분에 곧 여객기가 다른 항공기 바로 뒤를 따라 비행할 수 있을지도 모릅니다."
+   "t": "Executive ‘worked on behalf of Megaspeed’ to funnel servers with Nvidia chips to China, indictment says",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHlRMWZqNXF0Z19sUktuRjgzLXRxeXNDT1ZFd0Exa1R3MFYwNHVtTnQ5cms4TlU0V1RhYTlOeVlRb3VveDNDUDlMbkxPQndscmhYU0cwSllmUlhRWHVCak1idHhHWUN2bkRpS1ZPQlIxMFpIWkYybklURUVCbjZPVGxOZENTUQ?oc=5",
+   "k": "기소장에 따르면 중국인 임원이 '메가스피드를 대신하여' 엔비디아 칩이 탑재된 서버를 유통했다고 합니다."
   },
   {
    "s": "CNN",
-   "t": "Data Center ‘Hellscape’",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TFZIT1RwVFduOXhzRld0WDlZbTFiRnoyVHlnUDUzQVlkTkltdXBPcmhIS19fQk1VMHdzSUcyYnIxRldsd09jVFFEaVRmTGVmMGc?oc=5",
-   "k": "데이터 센터 '지옥 같은 풍경'"
+   "t": "Trump’s recent election flub was one of his less concerning verbal gaffes",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56Tkl3cExKd2xnUzdRcWZtSEVfVmN0WENRam5aZmliSEU3TDlRTmFWVEJHbVFhV2RfVW5pSHV6WlZZQnR4WURMQTZGZ1Z2dlVxcXhZOEU1VUpiSlQzZHVGQnFRRjJNR3FlZ21idTd3MUM2MkJGSjVIWU9pa28?oc=5",
+   "k": "트럼프 대통령의 최근 선거 관련 실언은 그의 말실수 중에서도 덜 우려스러운 것이었습니다."
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "u": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "k": "Nvidia 기술을 중국으로 유출하려는 음모 혐의로 기소된 중국인 CEO"
+   "t": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "u": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+   "k": "Anthropic은 Claude AI 모델이 암호화를 해독하는 데 사용되는 것을 제한합니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
+   "t": "The right — and wrong — reasons to buy value stocks in 2027",
+   "u": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
+   "k": "2027년에 가치주를 매수해야 하는 올바른 이유와 잘못된 이유"
   },
   {
    "s": "Moscow Times",
@@ -52,27 +52,27 @@
   },
   {
    "s": "TASS",
-   "t": "Ministry discussing new experimental legal regime for interaction of AI agents with Sber",
-   "u": "https://tass.com/economy/2231493",
-   "k": "AI 에이전트와 스베르은행의 상호작용을 위한 새로운 실험적 법적 체제에 대해 논의하는 정부 부처"
+   "t": "Russian stocks close in the red on Tuesday",
+   "u": "https://tass.com/economy/2231513",
+   "k": "러시아 주식, 화요일에 하락세로 장 마감"
   },
   {
    "s": "Al Jazeera",
-   "t": "‘Drowning in debt’: Two British sisters see little hope after university",
-   "u": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
-   "k": "'빚더미에 파묻힌 삶': 대학 졸업 후 희망을 잃은 두 영국인 자매"
+   "t": "US government accuses executive of diverting Nvidia AI chips to China",
+   "u": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+   "k": "미국 정부, 엔비디아 임원이 AI 칩을 중국으로 유출했다고 비난"
   },
   {
    "s": "Arab News",
-   "t": "Arab states, MWL condemn Houthi drone strike on Saudi Arabia’s Khamis Mushait gas facility",
-   "u": "https://www.arabnews.com/middle-east/arab-states-mwl-condemn-houthi-drone-strike-on-saudi-arabias-khamis-mushait-gas-facility-3015698",
-   "k": "아랍 국가들과 무슬림 세계 연맹(MWL), 사우디아라비아 카미스 무샤이트 가스 시설에 대한 후티족의 드론 공격을 규탄"
+   "t": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
+   "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
+   "k": "사우디아라비아 카미스 무샤이트의 가스 시설 공격으로 근로자 4명 부상"
   },
   {
    "s": "CNA",
-   "t": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO",
-   "u": "https://www.channelnewsasia.com/business/australias-canva-unveils-anti-slop-ai-model-eyes-return-growth-and-ipo-6641631",
-   "k": "호주의 Canva, '안티-슬롭' AI 모델 공개, 성장 및 IPO 재개 목표"
+   "t": "Brazil tax on digital firms to hit up to 14% of MercadoLibre's profit, Itau BBA says",
+   "u": "https://www.channelnewsasia.com/business/brazil-tax-digital-firms-hit-up-14-mercadolibres-profit-itau-bba-says-6641661",
+   "k": "이타우 BBA, 브라질의 디지털 기업에 대한 세금이 MercadoLibre의 이익의 최대 14%에 달할 것이라고 밝힘"
   },
   {
    "s": "Straits Times",
@@ -112,9 +112,15 @@
   },
   {
    "s": "CNN",
-   "t": "Alexandria Ocasio-Cortez announces 2028 Senate run to replace Schumer",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkxEQ0xFOFU3SDYwWm1yV3VsRnlVc3pzX2FrdzZYMWpOdGJudkdnOFRPa2RrQmViakVQWmdIMjdZNXc2MGN2ZEpSeEJac1ZCZmEwVGxveHhlSk9FYWcxdXg5MUxIM210NUJqRWpGLUVHMzVrQUoyQV9Mc0J5dmxGM1F1UmdfZjU1?oc=5",
-   "k": "알렉산드리아 오카시오-코르테스, 2028년 상원 선거 출마 선언하며 슈머 의원 대체 의향 밝혀"
+   "t": "Thanks to birds, airliners may soon be flying close behind other aircraft",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDc5eWs1NW9OcTZCUE5pbHMxaGtXdmpqczNuZS0wUWVQYjY5anJHa3JmMGR3UjYyUXFKbS16NFBGa3dpdXNrOXBYaU5wRTd5RWlIUzk1MzhQeWZPX05YazBFVkxkUDFUY0pXekVOZ3hXc01wLVdTN1RLUkZMX2xBZXd6NEFvZw?oc=5",
+   "k": "조류 덕분에 곧 여객기가 다른 항공기 바로 뒤를 따라 비행할 수 있을지도 모릅니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Data Center ‘Hellscape’",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TFZIT1RwVFduOXhzRld0WDlZbTFiRnoyVHlnUDUzQVlkTkltdXBPcmhIS19fQk1VMHdzSUcyYnIxRldsd09jVFFEaVRmTGVmMGc?oc=5",
+   "k": "데이터 센터 '지옥 같은 풍경'"
   },
   {
    "s": "BBC",
@@ -124,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-   "u": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "k": "마이크로소프트 사장, AI가 '우리의 통제 범위를 벗어나고 있다'며 안전 규제 필요성을 강조"
+   "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "u": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "k": "Nvidia 기술을 중국으로 유출하려는 음모 혐의로 기소된 중국인 CEO"
   },
   {
    "s": "CNBC",
@@ -142,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-   "u": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-   "k": "곧 새로운 SpaceX 주식이 시장에 출시될 예정입니다. 다음 보호예수 만료에 대해 알아두어야 할 사항은 다음과 같습니다."
+   "t": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
+   "u": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
+   "k": "이러한 S&P 500 지수에 대한 대안적 접근 방식은 기술 부문이 부진한 가운데 시장을 앞섰습니다."
   },
   {
    "s": "Moscow Times",
@@ -154,33 +160,27 @@
   },
   {
    "s": "TASS",
-   "t": "Russian economy maintains steady growth in October-November — Central Bank analysts",
-   "u": "https://tass.com/economy/2231489",
-   "k": "러시아 경제, 10~11월에도 안정적인 성장세 유지 — 중앙은행 분석가들"
+   "t": "Ministry discussing new experimental legal regime for interaction of AI agents with Sber",
+   "u": "https://tass.com/economy/2231493",
+   "k": "AI 에이전트와 스베르은행의 상호작용을 위한 새로운 실험적 법적 체제에 대해 논의하는 정부 부처"
   },
   {
    "s": "Al Jazeera",
-   "t": "France’s Macron announces major nuclear energy expansion",
-   "u": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
-   "k": "프랑스의 마크롱 대통령, 대규모 원자력 에너지 확대 계획 발표"
+   "t": "Pakistan’s desert communities face a deepening climate crisis",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
+   "k": "파키스탄의 사막 지역 주민들이 심화되는 기후 위기에 직면하다"
   },
   {
    "s": "Arab News",
-   "t": "Russia’s seaborne oil exports set to rise as drone attacks curb refining",
-   "u": "https://www.arabnews.com/world/russias-seaborne-oil-exports-set-to-rise-as-drone-attacks-curb-refining-3015691",
-   "k": "러시아의 해상 석유 수출, 정제 감소로 증가 전망"
+   "t": "Arab states, MWL condemn Houthi drone strike on Saudi Arabia’s Khamis Mushait gas facility",
+   "u": "https://www.arabnews.com/middle-east/arab-states-mwl-condemn-houthi-drone-strike-on-saudi-arabias-khamis-mushait-gas-facility-3015698",
+   "k": "아랍 국가들과 무슬림 세계 연맹(MWL), 사우디아라비아 카미스 무샤이트 가스 시설에 대한 후티족의 드론 공격을 규탄"
   },
   {
    "s": "CNA",
-   "t": "JPMorgan investigating alleged data breach, finds no evidence of leak",
-   "u": "https://www.channelnewsasia.com/business/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-6641571",
-   "k": "JPMorgan, 데이터 유출 의혹 조사 중이나 유출 증거는 발견하지 못함"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Directors of Eight Korean BBQ fined $190k for bootlegging Korean rice wine, evading alcohol duties",
-   "u": "https://www.straitstimes.com/business/directors-of-eight-korean-bbq-fined-190k-for-bootlegging-korean-rice-wine-to-evade-alcohol-duties",
-   "k": "Eight Korean BBQ 대표, 한국 막걸리 밀수 및 주세 포탈로 19만 달러 벌금형"
+   "t": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO",
+   "u": "https://www.channelnewsasia.com/business/australias-canva-unveils-anti-slop-ai-model-eyes-return-growth-and-ipo-6641631",
+   "k": "호주의 Canva, '안티-슬롭' AI 모델 공개, 성장 및 IPO 재개 목표"
   }
  ]
 }
