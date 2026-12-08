@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:08+09:00",
+ "updated": "2026-12-09T04:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic restricts Claude AI models from being used to break cryptography",
-   "u": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-   "k": "Anthropic은 Claude AI 모델이 암호화를 해독하는 데 사용되는 것을 제한합니다."
+   "t": "Amazon testing four-legged delivery robots in Austin",
+   "u": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "k": "아마존, 오스틴에서 네 발 달린 배달 로봇 테스트 중"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "4 reasons why inflation may have peaked",
-   "u": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-   "k": "인플레이션이 정점을 찍었을 수 있는 4가지 이유"
+   "t": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+   "u": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+   "k": "AI의 급격한 변화에 지치셨나요? 한 펀드 매니저에 따르면, 대신 이 4가지 '병목 지점' 주식을 매수하라고 합니다."
   },
   {
    "s": "Moscow Times",
@@ -52,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Inflation slowdown to 4% in 2027 requires well-calibrated key rate decisions — regulator",
-   "u": "https://tass.com/economy/2231517",
-   "k": "인플레이션이 2027년에 4%로 둔화되려면 적절히 조정된 기준금리 결정이 필요하다고 규제 당국이 밝혔습니다."
+   "t": "US adds two Russian individuals, one Russian company to its Iran-related sanctions lists",
+   "u": "https://tass.com/world/2231535",
+   "k": "미국, 이란 관련 제재 명단에 러시아인 2명과 러시아 기업 1곳 추가"
   },
   {
    "s": "Al Jazeera",
-   "t": "US government accuses executive of diverting Nvidia AI chips to China",
-   "u": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-   "k": "미국 정부, 엔비디아 임원이 AI 칩을 중국으로 유출했다고 비난"
+   "t": "US surveillance agency pledges to work with AI firms against foreign actors",
+   "u": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
+   "k": "미국 감시 기관, 외국 세력에 맞서 AI 기업과 협력하겠다고 약속"
   },
   {
    "s": "Arab News",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "u": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "k": "Nvidia 기술을 중국으로 유출하려는 음모 혐의로 기소된 중국인 CEO"
+   "t": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+   "u": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+   "k": "2026년이 저물어 가면서 주식 시장은 불안정한 국면에 접어들었습니다. 채권 보유 포트폴리오를 개편하여 수익률을 높이세요"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-   "u": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-   "k": "미국 법무부가 3명을 엔비디아 칩을 중국으로 밀수입한 혐의로 기소했습니다. 이들 중 누구도 해당 회사에서 근무하지 않습니다."
+   "t": "4 reasons inflation may have peaked",
+   "u": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+   "k": "인플레이션이 정점을 찍었을 수 있는 4가지 이유"
   },
   {
    "s": "Moscow Times",
@@ -160,15 +160,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stocks close in the red on Tuesday",
-   "u": "https://tass.com/economy/2231513",
-   "k": "러시아 주식, 화요일에 하락세로 장 마감"
+   "t": "Inflation slowdown to 4% in 2027 requires well-calibrated key rate decisions — regulator",
+   "u": "https://tass.com/economy/2231517",
+   "k": "인플레이션이 2027년에 4%로 둔화되려면 적절히 조정된 기준금리 결정이 필요하다고 규제 당국이 밝혔습니다."
   },
   {
    "s": "Al Jazeera",
-   "t": "Pakistan’s desert communities face a deepening climate crisis",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
-   "k": "파키스탄의 사막 지역 주민들이 심화되는 기후 위기에 직면하다"
+   "t": "US government accuses executive of diverting Nvidia AI chips to China",
+   "u": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+   "k": "미국 정부, 엔비디아 임원이 AI 칩을 중국으로 유출했다고 비난"
   },
   {
    "s": "Arab News",
