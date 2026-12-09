@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-10T05:08+09:00",
+ "updated": "2026-12-10T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "See how data centers are building their own power plants to fuel AI energy needs",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLW9VaEllN1lmR2VPckE2ak9lSENsU2xIZGUyQzJKQUhEaUpFb3UxRk4xTG5VSjJ1SzJwQkhJRk5vMkFFdEJHTi1fd1RhVlBVaHA1NVBUcVBFQlBNVVY2TVNQdk05VVVhUms2V3AwaXVoemZ0c1JZYXJoNFBfWUFMOTVCNFRJMnFT?oc=5",
-   "k": "데이터 센터가 AI 에너지 수요를 충족하기 위해 자체 발전소를 건설하는 방법을 알아보세요."
-  },
   {
    "s": "CNN",
    "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-   "u": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-   "k": "OpenAI, 잠재적으로 유해한 상황을 제한하기 위한 ChatGPT 개입 조치 발표"
+   "t": "How Lowe's plans to gain more market share in a slow housing market",
+   "u": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+   "k": "Lowe's가 침체된 주택 시장에서 시장 점유율을 높이기 위해 계획하는 전략"
   },
   {
    "s": "CNBC",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
-   "u": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-   "k": "2027년에 부채를 상환하고 더 많은 금액을 저축할 계획이신가요? 수요일 연준의 결정이 여러분의 재정적 결심에 중요한 이유."
+   "t": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+   "u": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+   "k": "은행주가 시장의 다른 부분에서는 아직 파악하지 못한 소비자 및 경제에 대한 경고 신호를 보내고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -64,27 +58,27 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
-   "u": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
-   "k": "이스라엘, 스모트리츠 장관의 요르단강 서안 정착촌 권한 박탈 가능성... 다음 단계는?"
+   "t": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+   "u": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+   "k": "미국 군인의 마두로 베팅 재판이 예측 시장에 미칠 수 있는 영향"
   },
   {
    "s": "Arab News",
-   "t": "Debt, aging stadiums and World Cup pain loom over Italian football leadership vote",
-   "u": "https://www.arabnews.com/football/debt-aging-stadiums-and-world-cup-pain-loom-over-italian-football-leadership-vote-3015843",
-   "k": "이탈리아 축구 협회 회장 선거에 드리운 부채, 노후화된 경기장, 월드컵의 아픔"
+   "t": "Indonesian firms explore investment in Saudi real estate, tourism",
+   "u": "https://www.arabnews.com/world/indonesian-firms-explore-investment-in-saudi-real-estate-tourism-3015774",
+   "k": "인도네시아 기업, 사우디아라비아 부동산 및 관광 분야 투자 모색"
   },
   {
    "s": "CNA",
-   "t": "More than 80 crypto firms jointly commit to developing post-quantum security measures",
-   "u": "https://www.channelnewsasia.com/business/more-80-crypto-firms-jointly-commit-developing-post-quantum-security-measures-6659936",
-   "k": "80개 이상의 암호화폐 기업이 양자컴퓨터 시대 이후의 보안 조치를 공동으로 개발하기로 약속했습니다."
+   "t": "US stocks and yields fall; Fed hikes, signals more rate increases",
+   "u": "https://www.channelnewsasia.com/business/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases-6642396",
+   "k": "미국 주식 및 채권 수익률 하락, 연준 금리 인상 및 추가 인상 시사"
   },
   {
    "s": "Straits Times",
-   "t": "SMEs urged to identify business challenges before chasing AI adoption: DBS panel",
-   "u": "https://www.straitstimes.com/business/smes-urged-to-identify-business-challenges-before-chasing-ai-adoption-dbs-panel",
-   "k": "DBS 패널, AI 도입에 앞서 비즈니스 과제를 파악할 것을 중소기업에 촉구"
+   "t": "Skincare is like fitness – if you go running only once a month, there’s no effect: Pierre Fabre CEO",
+   "u": "https://www.straitstimes.com/business/skincare-is-like-fitness-if-you-go-running-only-once-a-month-theres-no-effect-pierre-fabre-ceo",
+   "k": "피부 관리는 피트니스와 같습니다. 한 달에 한 번만 달리러 나간다면 효과가 없습니다. – 피에르 파브레(Pierre Fabre) CEO"
   },
   {
    "s": "Bangkok Post",
@@ -106,15 +100,15 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
-   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
+   "t": "Argentina's unconventional oil production now almost triple conventional output",
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-unconventional-oil-production-now-almost-triple-conventional-output.phtml",
+   "k": "아르헨티나의 비전통적 석유 생산량은 현재 전통적 생산량의 거의 3배에 달합니다."
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong passes bill to give fund managers tax breaks on carried interest",
-   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
-   "k": "홍콩, 캐리드 인터레스트에 대한 펀드 매니저의 세금 감면을 위한 법안 통과"
+   "t": "Making Smart Technology Feel at Home",
+   "u": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377298/making-smart-technology-feel-home",
+   "k": "스마트 기술을 집에서 편안하게 사용하기"
   },
   {
    "s": "Economic Times",
@@ -124,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "AOC explains her decision not to run for president in 2028",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdnZla0pqdEIxcDdBS20tNjlnQXBTTUxpcWszSENtcVFrUGRVbHIyNFdLMzR5MFNIbDg3blA0bVpWYXh4RF9fZ05ORzFfRlJSVTdhX3hoNDN4bGlpZ1BmVjROZDQ1Q0dKZHZnMktzVXd2aVo1T0Ntd19QOFR1YUJQTGFxS254UlR6VTc3RWtVSTVpbTJMX3FRVXJmU0duOWpwOS1KQUI1Yw?oc=5",
-   "k": "AOC, 2028년 대선 불출마 결정 이유 설명"
+   "t": "See how data centers are building their own power plants to fuel AI energy needs",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLW9VaEllN1lmR2VPckE2ak9lSENsU2xIZGUyQzJKQUhEaUpFb3UxRk4xTG5VSjJ1SzJwQkhJRk5vMkFFdEJHTi1fd1RhVlBVaHA1NVBUcVBFQlBNVVY2TVNQdk05VVVhUms2V3AwaXVoemZ0c1JZYXJoNFBfWUFMOTVCNFRJMnFT?oc=5",
+   "k": "데이터 센터가 AI 에너지 수요를 충족하기 위해 자체 발전소를 건설하는 방법을 알아보세요."
   },
   {
    "s": "CNN",
@@ -136,9 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-   "u": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
-   "k": "Hargreaves Lansdown 사이버 공격으로 사회보장번호 도난당함"
+   "t": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+   "k": "미 연방준비제도, 미국 금리 인상 및 2027년 추가 인상 가능성 시사"
   },
   {
    "s": "BBC",
@@ -148,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia prioritized growth over governance. Now it's paying the price",
-   "u": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
-   "k": "Nvidia는 거버넌스보다 성장을 우선시했습니다. 이제 그 대가를 치르고 있습니다."
+   "t": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+   "u": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+   "k": "옵션 액션 라이브 트레이딩: 연준, 엔비디아 10-Q, 브로드컴 실적"
   },
   {
    "s": "CNBC",
@@ -166,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
-   "u": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-   "k": "은행주가 시장의 다른 부분에서는 아직 파악하지 못한 소비자 및 경제에 대한 경고 신호를 보내고 있습니다."
+   "t": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
+   "u": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+   "k": "새로운 '페리조브' 변이가 '더 많은 사람을 감염시킬 준비가 된 것'으로 보이면서 코로나19 확진자가 급증하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -181,6 +175,12 @@
    "t": "Inflation in Russia reached 0.31% from December 1 to 7 — statistics",
    "u": "https://tass.com/economy/2232095",
    "k": "러시아의 인플레이션, 12월 1일부터 7일까지 0.31%에 도달 — 통계청"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+   "u": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+   "k": "이스라엘, 스모트리츠 장관의 요르단강 서안 정착촌 권한 박탈 가능성... 다음 단계는?"
   }
  ]
 }
