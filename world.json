@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T07:21+09:00",
+ "updated": "2026-12-10T07:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "What the latest interest rate hike from the Fed means for your wallet",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0VlMy1DS0M5alg0c0Y3T1lfUVAzendGdU1ZVjMtdVBHRnpPajU3Sm5UZVdaVEt0b2NVMTA1S2xaTFMxNEZtV25qX2xiaEZaWUdveElMNFBfcEs5bmlMbmY2V2tCbzRCSUtTSTRNS3pUeWtBY2ZhOWNoSDVucGh0QTg0Zw?oc=5",
-   "k": "연준의 최근 금리 인상이 지갑에 미치는 영향"
+   "t": "Nvidia files delayed quarterly financial statement with SEC",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZDNYX0JkellEbTNYUEF3T3pnN2l1dTY1cnNqUWxvTWRDT04zR1NJbDA2Wk1TYk8xUUxMQWtGdE5aM09sbjliVnltVTF2QWNZbjYwc3Azak8zU3MtSU1jdkJNZjRRa2x5aVFSMkJHaWFETnZ3VzdZalBB?oc=5",
+   "k": "Nvidia, SEC에 분기별 재무제표 제출 지연"
   },
   {
    "s": "BBC",
@@ -22,15 +22,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-   "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "k": "Nvidia, 지난주 마감 시한을 넘긴 후 10-Q 보고서 제출 지연"
+   "t": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "u": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "k": "리비안, 테슬라와의 경쟁력 강화 위해 새로운 핸즈프리 포인트 투 포인트 주행 시스템 출시"
   },
   {
    "s": "CNBC",
-   "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "k": "다음은 연준의 금리 결정과 워시 위원의 기자회견에서 얻은 5가지 핵심 사항입니다."
+   "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
   },
   {
    "s": "Guardian",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-   "k": "Nvidia, 분기 보고서(10-Q)를 마침내 제출하며 주가 변동성과 투자자 소송에 대해 경고"
+   "t": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+   "u": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+   "k": "더 많은 아빠들이 육아 휴직을 사용하여 가족의 비용을 수천 달러 절약하고 있지만, 여전히 '상사 복권'에 당첨되어야 합니다."
   },
   {
    "s": "Moscow Times",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
-   "u": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
-   "k": "일본은행, 12월 금리 인상 및 내년 2% 달성을 위한 추가 인상 2회 전망: 로이터 설문조사"
+   "t": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+   "u": "https://www.channelnewsasia.com/business/trump-meets-ai-advisers-corporate-executives-about-ai-powered-hacks-6660226",
+   "k": "트럼프, AI 기반 해킹에 대해 AI 자문단 및 기업 임원들과 회동"
   },
   {
    "s": "Straits Times",
@@ -118,15 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
-   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
-  },
-  {
-   "s": "CNN",
-   "t": "Kash Patel made an unannounced visit to Russia, sources say",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OaGdRMEh3Mnc5bmlFNDE4VFlzcHRRTktyMXVlT2JHRkhVczFNSTgyQzlab01YUnFMU2xSc0NzTTg3VmR4Snp3aVVvc21DQUJTMW9yVWtCY3FvYkJIZHN5eGl1bEtiQ1E0bkJxQWM0ZTQ?oc=5",
-   "k": "소식통에 따르면 카시 파텔이 사전 통보 없이 러시아를 방문했다고 합니다."
+   "t": "What the latest interest rate hike from the Fed means for your wallet",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0VlMy1DS0M5alg0c0Y3T1lfUVAzendGdU1ZVjMtdVBHRnpPajU3Sm5UZVdaVEt0b2NVMTA1S2xaTFMxNEZtV25qX2xiaEZaWUdveElMNFBfcEs5bmlMbmY2V2tCbzRCSUtTSTRNS3pUeWtBY2ZhOWNoSDVucGh0QTg0Zw?oc=5",
+   "k": "연준의 최근 금리 인상이 지갑에 미치는 영향"
   },
   {
    "s": "BBC",
@@ -136,9 +130,15 @@
   },
   {
    "s": "CNBC",
-   "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
+   "t": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+   "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "k": "Nvidia, 지난주 마감 시한을 넘긴 후 10-Q 보고서 제출 지연"
+  },
+  {
+   "s": "CNBC",
+   "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "k": "다음은 연준의 금리 결정과 워시 위원의 기자회견에서 얻은 5가지 핵심 사항입니다."
   },
   {
    "s": "Guardian",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-   "u": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-   "k": "연준이 추가 금리 인상을 경고한 후에도 주가가 늦게 반등한 이유"
+   "t": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "u": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "k": "연준, 인플레이션과의 싸움에 칼을 빼들다: 내년 금리 인상 3회 전망"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "CNA",
-   "t": "How China is adapting to US chip curbs - and whether homegrown alternatives can fill the gap",
-   "u": "https://www.channelnewsasia.com/east-asia/us-china-ai-chip-curbs-nvidia-security-6598876",
-   "k": "중국이 미국 반도체 규제에 적응하는 방법 - 그리고 국산 대체품이 그 공백을 메울 수 있는지 여부"
+   "t": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
+   "u": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
+   "k": "일본은행, 12월 금리 인상 및 내년 2% 달성을 위한 추가 인상 2회 전망: 로이터 설문조사"
   },
   {
    "s": "Straits Times",
