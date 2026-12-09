@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:07+09:00",
+ "updated": "2026-12-09T13:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -11,7 +11,8 @@
   {
    "s": "BBC",
    "t": "Ferrari boss says controversial EV was launched in wrong colour",
-   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o"
+   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
+   "k": "페라리 사장, 논란의 전기차를 잘못된 색상으로 출시했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -39,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
+   "t": "How to stop money anxiety from ruining your holidays",
+   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+   "k": "돈 걱정 때문에 휴가를 망치는 것을 막는 방법 — 재정 상황을 무시하지 않으면서"
   },
   {
    "s": "Moscow Times",
@@ -63,19 +64,27 @@
   },
   {
    "s": "Arab News",
-   "t": "Feisty Mourinho takes swipe at Man City over ‘economical corruption’",
-   "u": "https://www.arabnews.com/football/feisty-mourinho-takes-swipe-at-man-city-over-economical-corruption-3015728",
-   "k": "모리뉴 감독, '경제적 부패'를 이유로 맨체스터 시티를 비난"
+   "t": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
+   "u": "https://www.arabnews.com/tourism-transport/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737",
+   "k": "IATA, 이란 전쟁으로 인한 공역 제한으로 항공사들이 7,330만km를 더 비행해야 했다고 밝혀"
   },
   {
    "s": "CNA",
    "t": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows",
-   "u": "https://www.channelnewsasia.com/business/walmart-backed-indian-payments-firm-phonepe-turns-profitable-ahead-public-debut-filing-shows-6643351"
+   "u": "https://www.channelnewsasia.com/business/walmart-backed-indian-payments-firm-phonepe-turns-profitable-ahead-public-debut-filing-shows-6643351",
+   "k": "월마트가 지원하는 인도 결제 회사 PhonePe, 상장 전 흑자 전환"
   },
   {
    "s": "Straits Times",
-   "t": "Barclays names Joanne Chan as Singapore country CEO",
-   "u": "https://www.straitstimes.com/business/barclays-names-joanne-chan-as-singapore-country-ceo"
+   "t": "ByteDance reshuffles leadership to quicken AI development",
+   "u": "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development",
+   "k": "ByteDance, AI 개발 가속화를 위한 경영진 개편"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "BDMS tightens security after data leak",
+   "u": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak",
+   "k": "BDMS, 데이터 유출 후 보안 강화"
   },
   {
    "s": "Euronews",
@@ -103,14 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Delhi liquor price hike: How much will it get costlier",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/delhi-liquor-price-new-list-how-much-will-alcohol-costlier-when-will-new-rates-apply-and-which-shops-will-shut-after-the-new-policy-announcement/articleshow/136578697.cms"
+   "t": "IPO-bound PhonePe turns profitable",
+   "u": "https://economictimes.indiatimes.com/tech/startups/ipo-bound-phonepe-turns-profitable-posts-rs-201-crore-net-profit-in-h1/articleshow/136578542.cms",
+   "k": "IPO를 앞둔 PhonePe, 흑자 전환"
   },
   {
    "s": "CNN",
-   "t": "Arkansas to suspend some attorneys amid bar exam scandal",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFJmMzI3LWtLUGFaWUg4RVdnLXJyY0dfLTBFVzduUUV2Mmw5Z1Vvd182RjBrZ1BQdm9ldjJQaG5IRnpBVTZaUk0wWlEtNHpJV1FLNkxNWkdlQUFUS1YtTnhJdWlmRmVvWkVGNVpiY1FEU3NVbjVlWmItLTU3T0ZuN1J2SFdEZEpCR08zdzlRNGRSOXFDNlUyU0RB?oc=5",
-   "k": "아칸소주, 사법고시 스캔들로 일부 변호사 자격 정지"
+   "t": "Nancy Pelosi reflects on historic election as first woman House speaker in farewell address",
+   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaDh3eE1BczZqYV9YTGFudkdPNjJwWG1wLVpCN3N0Vm5EZW51NjhUUUtjbjUxRGZRQ3dDcHRrRkhJbjNBcERyZzd1cGVucm13MHJGWXNMWDl1ZEpTQ0dnNklvSm54dFFmLVc5N01OaTEwdWtjMG9QUk1iUnBmQThsTHYya1p5Qlo0d3pOVUlxMnIwams4MXc1WjZIZXQ2SVZZSW9vcVhGNVhraVBlWTJqNUJnNnRyRktwT3ExZG1XSXZGd0NhQm9CN2s2cjRPWlNXdXFxZzIyM1pQYjRwR2gxT1VhNGVRRVk?oc=5",
+   "k": "낸시 펠로시 의장, 하원 최초의 여성 의장으로서의 역사적인 선거에 대해 회고하는 작별 연설"
   },
   {
    "s": "CNN",
@@ -150,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
+   "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
   },
   {
    "s": "Moscow Times",
@@ -171,12 +181,6 @@
    "t": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
    "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
    "k": "경제적 '보복'? 미국 재무부의 베센트, 새로운 이란 제재 발표"
-  },
-  {
-   "s": "Arab News",
-   "t": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
-   "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
-   "k": "사우디아라비아 카미스 무샤이트의 가스 시설 공격으로 근로자 4명 부상"
   }
  ]
 }
