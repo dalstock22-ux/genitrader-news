@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:19:28+09:00",
+  "updated": "2026-12-09T12:02:25+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,20 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "국고채 금리 대체로 상승…3년물 장중 연 3.683%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209089000008",
+      "published": "2026-12-09T11:44:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "코오롱 \"계열사 코오롱티슈진 주식 1천억원에 추가취득\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209078000008",
+      "published": "2026-12-09T11:07:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261209052500002",
@@ -59,6 +73,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261209019551002",
       "published": "2026-12-09T09:56:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "일산 마지막 대규모 주거용지 나온다…공급예정가 5648억원",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612098339i",
+      "published": "2026-12-09T09:25:00+09:00"
     },
     {
       "category": "해외시장",
@@ -177,7 +198,7 @@
       "title": "젠슨황과 트럼프의 '대마불사' 게임…미중갈등에 끼인 韓 반도체 [워싱턴나우+]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612085362i",
-      "published": "2026-12-08T19:57:16+09:00"
+      "published": "2026-12-08T19:57:00+09:00"
     },
     {
       "category": "해외시장",
@@ -215,6 +236,13 @@
       "published": "2026-12-08T17:40:00+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "日, 내수 부진 발목…3분기 -0.2% 성장",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120874021",
+      "published": "2026-12-08T17:38:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "문주장학재단, 첫 '미래디벨로퍼상'…종합대상에 부경대 '복합장묘시설'",
       "source": "한국경제",
@@ -234,6 +262,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202611296971i",
       "published": "2026-12-08T17:30:02+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "3분기 지식산업센터 거래…금리 상승 부담에 35% '뚝'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120872591",
+      "published": "2026-12-08T17:07:00+09:00"
     },
     {
       "category": "부동산",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612086265i",
       "published": "2026-12-08T11:12:30+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "롯데건설 '원주 롯데캐슬 시그니처', 제26회 자연환경대상 수상",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612086112i",
-      "published": "2026-12-08T10:31:25+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 중앙정보국 \"푸틴, 우크라전 끝낼 생각 없어\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612085976i",
-      "published": "2026-12-08T10:19:50+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "유안타증권 \"LG엔솔, 3번째 보안 침해…주가 변동성 클 것\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208031100008",
-      "published": "2026-12-08T08:44:59+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "렌터카업계 \"장기렌터카 증세안 철회해야…업체 줄폐업 우려\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208029800030",
-      "published": "2026-12-08T08:40:43+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"일본선 모으기 힘든 돈\"…호주 성매매 업소 향하는 日 여성들",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120854307",
-      "published": "2026-12-08T08:15:14+09:00"
     }
   ]
 }
