@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:07+09:00",
+ "updated": "2026-12-09T14:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,25 +58,33 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-   "u": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-   "k": "마이크로소프트 최고 경영진, \"AI가 우리의 통제 범위를 벗어나고 있다\"고 경고"
+   "t": "EU set to unveil ‘kill switch’ in case of trade war with China",
+   "u": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+   "k": "EU, 중국과의 무역 전쟁에 대비해 '킬 스위치' 공개 예정"
   },
   {
    "s": "Arab News",
    "t": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
-   "u": "https://www.arabnews.com/middle-east/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737"
+   "u": "https://www.arabnews.com/middle-east/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737",
+   "k": "IATA, 이란 전쟁으로 인한 영공 제한으로 항공사들이 7,330만km를 더 비행해야 했다고 밝혀"
   },
   {
    "s": "CNA",
-   "t": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows",
-   "u": "https://www.channelnewsasia.com/business/walmart-backed-indian-payments-firm-phonepe-turns-profitable-ahead-public-debut-filing-shows-6643351",
-   "k": "월마트가 지원하는 인도 결제 회사 PhonePe, 상장 전 흑자 전환"
+   "t": "Japan protests US demands to fund nuclear reactors, mineral projects, FT reports",
+   "u": "https://www.channelnewsasia.com/business/japan-protests-us-demands-fund-nuclear-reactors-mineral-projects-ft-reports-6645256",
+   "k": "파이낸셜타임스(FT), 일본이 원자로 및 광물 프로젝트 자금 지원을 요구하는 미국의 요구에 항의했다고 보도"
   },
   {
    "s": "Straits Times",
    "t": "Lululemon cuts outlook, exits footwear as new CEO looks to reset expectations",
-   "u": "https://www.straitstimes.com/business/lululemon-cuts-outlook-exits-footwear-as-new-ceo-looks-to-reset-expectations"
+   "u": "https://www.straitstimes.com/business/lululemon-cuts-outlook-exits-footwear-as-new-ceo-looks-to-reset-expectations",
+   "k": "룰루레몬, 전망치 하향 조정 및 신발 사업 철수... 새 CEO, 기대치 재조정 모색"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "BDMS tightens security after data leak",
+   "u": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak",
+   "k": "BDMS, 데이터 유출 후 보안 강화"
   },
   {
    "s": "Euronews",
@@ -99,25 +107,20 @@
   {
    "s": "SCMP",
    "t": "US AI cracks: why foreign investors are warming to China’s tech sector again",
-   "u": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again"
+   "u": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again",
+   "k": "미국 AI의 균열: 외국인 투자자들이 중국의 기술 부문에 다시 관심을 보이는 이유"
   },
   {
    "s": "Economic Times",
-   "t": "IPO-bound PhonePe turns profitable",
-   "u": "https://economictimes.indiatimes.com/tech/startups/ipo-bound-phonepe-turns-profitable-posts-rs-201-crore-net-profit-in-h1/articleshow/136578542.cms",
-   "k": "IPO를 앞둔 PhonePe, 흑자 전환"
+   "t": "Wholesale inflation may stay in double digits in FY27",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/wholesale-inflation-likely-to-remain-in-double-digits-in-fy27-despite-nov-moderation-report/articleshow/136580635.cms",
+   "k": "도매 물가상승률은 2027회계연도에도 두 자릿수를 유지할 수 있음"
   },
   {
    "s": "CNN",
    "t": "Nancy Pelosi reflects on historic election as first woman House speaker in farewell address",
    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaDh3eE1BczZqYV9YTGFudkdPNjJwWG1wLVpCN3N0Vm5EZW51NjhUUUtjbjUxRGZRQ3dDcHRrRkhJbjNBcERyZzd1cGVucm13MHJGWXNMWDl1ZEpTQ0dnNklvSm54dFFmLVc5N01OaTEwdWtjMG9QUk1iUnBmQThsTHYya1p5Qlo0d3pOVUlxMnIwams4MXc1WjZIZXQ2SVZZSW9vcVhGNVhraVBlWTJqNUJnNnRyRktwT3ExZG1XSXZGd0NhQm9CN2s2cjRPWlNXdXFxZzIyM1pQYjRwR2gxT1VhNGVRRVk?oc=5",
    "k": "낸시 펠로시 의장, 하원 최초의 여성 의장으로서의 역사적인 선거에 대해 회고하는 작별 연설"
-  },
-  {
-   "s": "CNN",
-   "t": "North Korea: Kim Jong Un turns to crowdfunding to build his warships",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjdvLW8wb2owU3dyUkthSkxqaS1WV1hhanhxOERQRXJ5MWhWVkVFd2RFZDBMQUUzVXE3WXgwbmZPcS1YU2NscjNKdjlvcUNvc0NBTkhfaVNldkxSOWg1MHVGQ3FNMlFHbUpsX2RmOHNMM1hFUlFjSHlHVGZzeTc4cTVnTktFYnpDS1hJU0RvOGN5RlRCbnc?oc=5",
-   "k": "북한: 김정은, 군함 건조를 위해 크라우드펀딩에 의존"
   },
   {
    "s": "BBC",
@@ -169,9 +172,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-   "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-   "k": "경제적 '보복'? 미국 재무부의 베센트, 새로운 이란 제재 발표"
+   "t": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+   "u": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+   "k": "마이크로소프트 최고 경영진, \"AI가 우리의 통제 범위를 벗어나고 있다\"고 경고"
   },
   {
    "s": "Arab News",
