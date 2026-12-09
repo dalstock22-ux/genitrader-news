@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:08+09:00",
+ "updated": "2026-12-10T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "WMT Stock Quote Price and Forecast",
    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5",
    "k": "WMT 주가 시세 및 전망"
+  },
+  {
+   "s": "CNN",
+   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
+   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
   },
   {
    "s": "BBC",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "November home sales plunge nearly 15%, even as prices finally fall",
-   "u": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
-   "k": "11월 주택 판매가 마침내 가격이 하락했음에도 불구하고 거의 15% 급감"
+   "t": "Options traders see historic earnings move for this Nvidia-linked giant",
+   "u": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+   "k": "옵션 트레이더들은 이 엔비디아 관련 대기업의 사상적인 실적 변동을 주목하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-   "u": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
-   "k": "저는 화가 나서 직장을 그만두고 401(k) 퇴직연금으로 생활하고 싶습니다. 30세에 이렇게 하는 것이 나쁜 생각일까요?"
+   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
   },
   {
    "s": "Moscow Times",
@@ -52,27 +58,27 @@
   },
   {
    "s": "TASS",
-   "t": "IN BRIEF: Two million questions received: how preparations for Putin Q&A show are going",
-   "u": "https://tass.com/politics/2232017",
-   "k": "요약: 2백만 개의 질문 접수: 푸틴 대통령의 질의응답 쇼 준비 상황"
+   "t": "Price of Bitcoin up by more than 6% to over $50,000",
+   "u": "https://tass.com/economy/2232071",
+   "k": "비트코인 가격이 6% 이상 상승하여 5만 달러를 초과했습니다."
   },
   {
    "s": "Al Jazeera",
-   "t": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
-   "u": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
-   "k": "EU의 무역 '킬 스위치': 억제 수단인가, 무역 전쟁으로 향하는 한 걸음인가?"
+   "t": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
+   "u": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+   "k": "메가스피드, 엔비디아 스캔들 피의자인 중국 사업가와의 연관성 부인"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Gold Refinery secures its first license in Egypt under a plan to invest $200m",
-   "u": "https://www.arabnews.com/business/saudi-gold-refinery-secures-its-first-license-in-egypt-under-a-plan-to-invest-200m-3015786",
-   "k": "사우디아라비아 금 정제소, 2억 달러 투자 계획에 따라 이집트에서 첫 번째 면허 취득"
+   "t": "Development of Saudi Arabia's defense industry is a national priority; WDS top official",
+   "u": "https://www.arabnews.com/saudi-arabia/development-of-saudi-arabias-defense-industry-is-a-national-priority-wds-top-official-3015812",
+   "k": "사우디아라비아 방위 산업의 발전은 국가적 우선순위입니다. - WDS 고위 관계자"
   },
   {
    "s": "CNA",
-   "t": "Chinese national in US chip case once led Singapore firm that helped businesses ease chip bottlenecks",
-   "u": "https://www.channelnewsasia.com/singapore/china-us-nvidia-chip-export-singapore-6658901",
-   "k": "미국 반도체 사건의 중국인, 한때 반도체 수급난 완화에 도움을 준 싱가포르 기업을 이끌었다"
+   "t": "UK investigates Meta over alleged curbs on rival AI assistants on WhatsApp",
+   "u": "https://www.channelnewsasia.com/business/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-6659006",
+   "k": "영국, WhatsApp에서 경쟁사 AI 어시스턴트에 대한 제한 조치 의혹으로 Meta 조사"
   },
   {
    "s": "Straits Times",
@@ -123,6 +129,12 @@
    "k": "후티 반군의 공격이 의심되는 가운데 리야드의 킹덤 센터 타워 근처에서 연기가 피어오르는 모습"
   },
   {
+   "s": "CNN",
+   "t": "Will the government shut down? What to know as funding deadline looms",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
+   "k": "정부 업무가 중단될까요? 예산안 통과 시한이 다가옴에 따라 알아두어야 할 사항"
+  },
+  {
    "s": "BBC",
    "t": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
    "u": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo",
@@ -136,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-   "u": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-   "k": "하원 정보위원회 위원장 크로퍼드, 중국 스파이 활동 위험에 대해 젠슨 황에게 압박 가할 예정"
+   "t": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+   "u": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "k": "트럼프 대통령의 보좌관인 나탈리 하프가 연방준비제도이사회 위원들에게 이메일을 보내 금리 인하를 요구했습니다."
   },
   {
    "s": "CNBC",
@@ -154,9 +166,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-   "u": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
-   "k": "경쟁사가 간질환 치료제 임상시험 결과를 지연시키면서 이 바이오텍 기업의 주가가 상승하고 있습니다."
+   "t": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+   "u": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+   "k": "저는 화가 나서 직장을 그만두고 401(k) 퇴직연금으로 생활하고 싶습니다. 30세에 이렇게 하는 것이 나쁜 생각일까요?"
   },
   {
    "s": "Moscow Times",
@@ -166,21 +178,9 @@
   },
   {
    "s": "TASS",
-   "t": "Hungary’s inflation goes from highest in EU to one of the lowest — minister",
-   "u": "https://tass.com/economy/2232021",
-   "k": "헝가리의 인플레이션, EU 최고 수준에서 최저 수준 중 하나로 하락 — 장관"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
-   "u": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
-   "k": "영국, \"이란이 산업용 기기를 공격한 사이버 공격 배후일 가능성 매우 높다\"고 밝혀"
-  },
-  {
-   "s": "Arab News",
-   "t": "Closing Bell: Saudi stocks edge down 0.54% to close at 10,128",
-   "u": "https://www.arabnews.com/finance/closing-bell-saudi-stocks-edge-down-054-to-close-at-10128-3015803",
-   "k": "장 마감: 사우디아라비아 주식 0.54% 하락하며 10,128로 마감"
+   "t": "Bank of Russia lowers dollar exchange rate to 82.8 rubles for December 10",
+   "u": "https://tass.com/economy/2232069",
+   "k": "러시아 중앙은행, 12월 10일 달러 환율을 82.8루블로 하향 조정"
   }
  ]
 }
