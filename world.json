@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:08+09:00",
+ "updated": "2026-12-10T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
-   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
+   "t": "UK prosecutors charge Andrew Tate with sexual activity with a 15-year-old girl",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSM3psdURiQ3diUjdUb0YzWEJ6dDJPakxSaTE4Y1FWZF9ZdlY5ZFZESUJsbEJVTFY4YndlZjRSSVgwQjJyUklVTHlSMEJUd3BaUFNuZlB0SnVuZ281ZTN0TVFYZjdpVHQ2a0NVTlFzcXZsRThudlhkZw?oc=5",
+   "k": "영국 검찰, 앤드루 테이트에게 15세 소녀와의 성관계 혐의 제기"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-   "u": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "k": "리비안, 테슬라와의 경쟁력 강화 위해 새로운 핸즈프리 포인트 투 포인트 주행 시스템 출시"
+   "t": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+   "u": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+   "k": "구글 보고서가 양자 컴퓨팅에 대한 우려를 완화하면서 암호화폐 주가가 상승하고 비트코인이 5만 달러를 회복했습니다."
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
-   "u": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
-   "k": "AI 구축은 SpaceX에 수익성이 있는 것으로 입증되고 있으며, 속도를 늦출 기미가 보이지 않습니다."
+   "t": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+   "u": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+   "k": "401(k)에 사모펀드 투자? 트럼프는 찬성하고, 워런 버핏은 반대합니다."
   },
   {
    "s": "Moscow Times",
@@ -129,6 +129,12 @@
    "k": "젤렌스키 대통령, 트럼프 행정부가 우크라이나의 전쟁 승리를 원하지 않는다고 밝혀"
   },
   {
+   "s": "CNN",
+   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
+   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
+  },
+  {
    "s": "BBC",
    "t": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
    "u": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
@@ -142,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-   "u": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-   "k": "펩시코, 경영 쇄신 과정에서 미국 내 경영진 개편 및 공급망 변경 중단"
+   "t": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+   "u": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+   "k": "Palo Alto CEO, AI로 인해 사이버 보안 팀에 부담이 가중되는 가운데 양자 내성 암호화 전환을 'Y2K 사태'에 비유"
   },
   {
    "s": "CNBC",
@@ -160,9 +166,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-   "k": "만 65세 이상이신가요? 이 세금 감면 혜택을 받아 로스 IRA로 전환할 수 있는 기간이 2년 남았습니다."
+   "t": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+   "u": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+   "k": "이 '메가 백도어' 로스 전략을 통해 고소득자는 2027년에 401(k)에 $75,000를 적립할 수 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -175,12 +181,6 @@
    "t": "Inflation in Russia reached 0.31% from December 1 to 7 — statistics",
    "u": "https://tass.com/economy/2232095",
    "k": "러시아의 인플레이션, 12월 1일부터 7일까지 0.31%에 도달 — 통계청"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "UN rights chief renews call for tighter AI regulation",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
-   "k": "UN 인권 수장, AI 규제 강화 촉구 재차 강조"
   }
  ]
 }
