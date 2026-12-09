@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-09T15:38+09:00",
+ "updated": "2026-12-09T15:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Trump aide emailed Fed’s board urging lower rates",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5",
-   "k": "트럼프 대통령 보좌관, 연준 이사회에 금리 인하 촉구 이메일 발송"
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5"
+  },
+  {
+   "s": "BBC",
+   "t": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
   },
   {
    "s": "BBC",
    "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-   "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
+   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
   },
   {
    "s": "CNBC",
    "t": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-   "u": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
-   "k": "미국이 이란 석유 제재를 강화하는 가운데 후티 반군이 리야드 타워를 공격해 13명이 부상을 입었습니다."
+   "u": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
   },
   {
    "s": "CNBC",
    "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
+   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
   },
   {
    "s": "Guardian",
-   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
-   "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-   "k": "뉴욕타임스, 일론 머스크의 AI 기업을 저작권 침해로 고소"
+   "t": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland"
   },
   {
    "s": "MarketWatch",
    "t": "How to stop money anxiety from ruining your holidays",
-   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "k": "돈 걱정 때문에 휴가를 망치는 것을 막는 방법 — 재정 상황을 무시하지 않으면서"
+   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
-   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
   },
   {
    "s": "TASS",
    "t": "EU aims to agree on 22nd sanctions package against Russia on December 9 — Politico",
-   "u": "https://tass.com/world/2231637",
-   "k": "EU, 12월 9일 러시아에 대한 22차 제재 패키지에 합의 목표 — 폴리티코"
+   "u": "https://tass.com/world/2231637"
   },
   {
    "s": "Al Jazeera",
    "t": "EU set to unveil ‘kill switch’ in case of trade war with China",
-   "u": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-   "k": "EU, 중국과의 무역 전쟁에 대비해 '킬 스위치' 공개 예정"
+   "u": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
-   "u": "https://www.arabnews.com/middle-east/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737",
-   "k": "IATA, 이란 전쟁으로 인한 영공 제한으로 항공사들이 7,330만km를 더 비행해야 했다고 밝혀"
+   "u": "https://www.arabnews.com/middle-east/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737"
   },
   {
    "s": "CNA",
    "t": "BTS' Arirang world tour breaks Billboard's year-end gross record with US$586.3 million in ticket sales",
-   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-arirang-world-tour-billboard-record-highest-gross-2026-6642251",
-   "k": "BTS의 아리랑 월드 투어, 티켓 판매액 5억 8,630만 달러로 빌보드 연말 총수입 기록 경신"
+   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-arirang-world-tour-billboard-record-highest-gross-2026-6642251"
   },
   {
    "s": "Straits Times",
    "t": "Indonesia’s first IPO since MSCI threat pops 25% in rare debut",
-   "u": "https://www.straitstimes.com/business/indonesias-first-ipo-since-msci-threat-pops-25-in-rare-debut",
-   "k": "MSCI 경고 이후 인도네시아 최초의 IPO, 드물게 25% 급등으로 데뷔"
+   "u": "https://www.straitstimes.com/business/indonesias-first-ipo-since-msci-threat-pops-25-in-rare-debut"
   },
   {
    "s": "Bangkok Post",
    "t": "BDMS tightens security after data leak",
-   "u": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak",
-   "k": "BDMS, 데이터 유출 후 보안 강화"
+   "u": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak"
   },
   {
    "s": "Euronews",
    "t": "Europe must break its fossil fuel dependency – or be broken by it",
-   "u": "https://www.euronews.com/2026/12/09/europe-must-break-its-fossil-fuel-dependency-or-be-broken-by-it",
-   "k": "유럽은 화석 연료 의존성을 탈피해야 합니다. 그렇지 않으면 화석 연료에 의해 파괴될 것입니다."
+   "u": "https://www.euronews.com/2026/12/09/europe-must-break-its-fossil-fuel-dependency-or-be-broken-by-it"
   },
   {
    "s": "MercoPress",
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
-   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml"
   },
   {
    "s": "SCMP",
    "t": "Tech over stimulus: why China may delay pro-business pivot until after 2027 party congress",
-   "u": "https://www.scmp.com/economy/policy/article/3377312/tech-over-stimulus-why-china-may-delay-pro-business-pivot-until-after-2027-party-congress",
-   "k": "부양책보다 기술: 중국이 2027년 당대회 이후까지 기업 친화적 전환을 지연시킬 수 있는 이유"
+   "u": "https://www.scmp.com/economy/policy/article/3377312/tech-over-stimulus-why-china-may-delay-pro-business-pivot-until-after-2027-party-congress"
   },
   {
    "s": "Economic Times",
-   "t": "ADB bets on India's spending power to lift growth",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/adb-bets-on-indias-spending-power-to-lift-fy26-growth-to-7-1/articleshow/136581116.cms",
-   "k": "아시아개발은행(ADB), 인도의 구매력을 바탕으로 한 성장 촉진에 베팅"
+   "t": "India’s inflation likely accelerated in November",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indias-inflation-likely-rose-in-november-on-elevated-food-prices-reuters-poll/articleshow/136582358.cms"
   },
   {
    "s": "CNN",
    "t": "Pilots struggling with mental health issues fear it could ground them",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODU2SGhTMXZ3ZUVuZzNLQmhhV3Z4VDdoS2NvQWhaNlZnekpWcUR0UERGRWpZcmtHcDRJclYxbG5JN0VmLWVkUlM4Y1k1NFVXMm43NUZEbG5qYjFHcGJpUnR4Wm9pdEc2TG1xLWhkQUVfSkRPaXd5WmpiQkVLcWZiM1gzaFBabVBBVXlTQld5XzVZaGRMYWpUQXMxZDR5cmgzamZLYnRoOFdUdw?oc=5",
-   "k": "정신 건강 문제로 어려움을 겪는 조종사들은 이로 인해 비행 업무에서 배제될 수 있다고 우려합니다."
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODU2SGhTMXZ3ZUVuZzNLQmhhV3Z4VDdoS2NvQWhaNlZnekpWcUR0UERGRWpZcmtHcDRJclYxbG5JN0VmLWVkUlM4Y1k1NFVXMm43NUZEbG5qYjFHcGJpUnR4Wm9pdEc2TG1xLWhkQUVfSkRPaXd5WmpiQkVLcWZiM1gzaFBabVBBVXlTQld5XzVZaGRMYWpUQXMxZDR5cmgzamZLYnRoOFdUdw?oc=5"
+  },
+  {
+   "s": "BBC",
+   "t": "Ferrari boss says controversial EV was launched in wrong colour",
+   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o"
   },
   {
    "s": "BBC",
    "t": "World on borrowed time with AI safety, Microsoft warns",
-   "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-   "k": "마이크로소프트, AI 안전과 관련해 세계가 '시간을 빌려 쓰고 있다'고 경고"
+   "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
   },
   {
    "s": "Guardian",
-   "t": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-   "k": "킷캣 소유주 네슬레, 해커들이 '8천만 달러를 요구하는' 사이버 공격 조사 중"
+   "t": "Britain can’t have a healthy debate about Europe in a miasma of Brexit lies | Rafael Behr",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/09/britain-debate-europe-miasma-brexit-lies"
   },
   {
    "s": "MarketWatch",
    "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
+   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
-   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474",
-   "k": "푸틴 대통령, ING 은행의 러시아 자회사 매각 승인"
+   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474"
   },
   {
    "s": "TASS",
    "t": "Trump family fortune down $700 million since start of 2026 — media",
-   "u": "https://tass.com/economy/2231587",
-   "k": "트럼프 가문의 재산, 2026년 초 이후 7억 달러 감소 — 언론 보도"
+   "u": "https://tass.com/economy/2231587"
   },
   {
    "s": "Al Jazeera",
    "t": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-   "u": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-   "k": "마이크로소프트 최고 경영진, \"AI가 우리의 통제 범위를 벗어나고 있다\"고 경고"
+   "u": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Feisty Mourinho takes swipe at Man City over ‘economical corruption’",
-   "u": "https://www.arabnews.com/football/feisty-mourinho-takes-swipe-at-man-city-over-economical-corruption-3015728",
-   "k": "모리뉴 감독, '경제적 부패'를 이유로 맨체스터 시티를 비난"
+   "u": "https://www.arabnews.com/football/feisty-mourinho-takes-swipe-at-man-city-over-economical-corruption-3015728"
   },
   {
    "s": "CNA",
    "t": "Britain to boost offensive cyber capabilities with £2.5 billion investment",
-   "u": "https://www.channelnewsasia.com/business/britain-boost-offensive-cyber-capabilities-ps25-billion-investment-6646226",
-   "k": "영국, 25억 파운드 투자로 공격적 사이버 역량 강화"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Lululemon cuts outlook, exits footwear as new CEO looks to reset expectations",
-   "u": "https://www.straitstimes.com/business/lululemon-cuts-outlook-exits-footwear-as-new-ceo-looks-to-reset-expectations",
-   "k": "룰루레몬, 전망치 하향 조정 및 신발 사업 철수... 새 CEO, 기대치 재조정 모색"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Policy overhaul to unlock independent power vendors",
-   "u": "https://www.bangkokpost.com/business/general/3369114/policy-overhaul-to-unlock-independent-power-vendors",
-   "k": "독립 전력 공급업체의 진입을 위한 정책 개편"
+   "u": "https://www.channelnewsasia.com/business/britain-boost-offensive-cyber-capabilities-ps25-billion-investment-6646226"
   }
  ]
 }
