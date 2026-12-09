@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:08+09:00",
+ "updated": "2026-12-09T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -23,7 +23,8 @@
   {
    "s": "CNBC",
    "t": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-   "u": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html"
+   "u": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+   "k": "자동차 대기업 스텔란티스의 주가가 2021년 합병 이후 최저 수준을 기록했습니다. 투자자들이 스텔란티스의 회복 가능성에 의문을 제기하고 있기 때문입니다."
   },
   {
    "s": "CNBC",
@@ -39,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "How to stop money anxiety from ruining your holidays",
-   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "k": "돈 걱정 때문에 휴가를 망치는 것을 막는 방법 — 재정 상황을 무시하지 않으면서"
+   "t": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+   "u": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+   "k": "트럼프 대통령이 연준 이사진에게 이메일을 보냈다는 보도가 있었지만, 아직 그가 넘지 않은 선이 하나 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -51,19 +52,21 @@
   },
   {
    "s": "TASS",
-   "t": "Trump’s media company shares fall to record low amid Bitcoin price collapse — FT",
-   "u": "https://tass.com/economy/2231721"
+   "t": "Non-repayable contributions from businesses to federal budget reach $6.63 bln",
+   "u": "https://tass.com/economy/2231739",
+   "k": "기업의 연방 예산에 대한 비상환성 기여금이 66억 3천만 달러에 달함"
   },
   {
    "s": "Al Jazeera",
-   "t": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
-   "u": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
-   "k": "AI 기반 해킹이 증가하면서 호주의 주요 식료품점들이 사이버 공격을 받았습니다."
+   "t": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+   "u": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
+   "k": "위기에 처한 레바논: 격화되는 시위가 돌이킬 수 없는 지점을 의미하는가?"
   },
   {
    "s": "Arab News",
-   "t": "Up to 8 Saudi economic activities contribute $91bn to GDP in Q3 2026",
-   "u": "https://www.arabnews.com/business/up-to-8-saudi-economic-activities-contribute-91bn-to-gdp-in-q3-2026-3015760"
+   "t": "GCC economies poised for strong 2027 rebound, set to lift bank credit growth: S&P Global",
+   "u": "https://www.arabnews.com/business/gcc-economies-poised-for-strong-2027-rebound-set-to-lift-bank-credit-growth-sp-global-3015753",
+   "k": "S&P 글로벌, GCC 경제가 2027년 강력한 반등을 준비 중이며 은행 신용 성장을 촉진할 것으로 전망"
   },
   {
    "s": "CNA",
@@ -73,9 +76,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "K-beauty titans Musinsa, Olive Young clash over who gets the brands",
-   "u": "https://www.straitstimes.com/business/k-beauty-titans-musinsa-olive-young-clash-over-who-gets-the-brands",
-   "k": "K-뷰티 거물 Musinsa와 Olive Young, 브랜드 유치 경쟁으로 충돌"
+   "t": "Hong Kong passes tax-break Bill in major boost for hedge funds",
+   "u": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
+   "k": "홍콩, 헤지펀드에 큰 호재가 될 세금 감면 법안 통과"
   },
   {
    "s": "Bangkok Post",
@@ -134,7 +137,8 @@
   {
    "s": "CNBC",
    "t": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
-   "u": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+   "u": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+   "k": "FBI, \"AI가 공격 속도를 높이면서 해커들이 3시간 이내에 공격할 수 있게 됐다\"고 경고"
   },
   {
    "s": "CNBC",
@@ -150,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
+   "t": "How to stop money anxiety from ruining your holidays",
+   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+   "k": "돈 걱정 때문에 휴가를 망치는 것을 막는 방법 — 재정 상황을 무시하지 않으면서"
   },
   {
    "s": "Moscow Times",
@@ -162,21 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "China’s inflation rate stands at 0.9% in January-November",
-   "u": "https://tass.com/economy/2231699",
-   "k": "중국의 1~11월 물가상승률은 0.9%"
+   "t": "Trump’s media company shares fall to record low amid Bitcoin price collapse — FT",
+   "u": "https://tass.com/economy/2231721",
+   "k": "비트코인 가격 폭락 속 트럼프 미디어 기업 주가 사상 최저치로 하락 — FT"
   },
   {
    "s": "Al Jazeera",
-   "t": "Mamdani unveils plan to tax the super rich",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
-   "k": "맘다니, 초부유층에 대한 과세 계획 발표"
+   "t": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+   "u": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
+   "k": "AI 기반 해킹이 증가하면서 호주의 주요 식료품점들이 사이버 공격을 받았습니다."
   },
   {
    "s": "Arab News",
-   "t": "UK targets 7 promising sectors to strengthen investment ties with Saudi Arabia",
-   "u": "https://www.arabnews.com/business/uk-targets-7-promising-sectors-to-strengthen-investment-ties-with-saudi-arabia-3015755",
-   "k": "영국, 사우디아라비아와의 투자 관계를 강화하기 위해 유망한 7개 부문을 목표로 삼다"
+   "t": "World Bank’s Ousmane Dione: Water vital for ‘survival’ and reforms urgently needed",
+   "u": "https://www.arabnews.com/middle-east/world-banks-ousmane-dione-water-vital-for-survival-and-reforms-urgently-needed-3015765",
+   "k": "세계은행의 우스만 디오네: '생존'에 필수적인 물과 시급히 필요한 개혁"
   }
  ]
 }
