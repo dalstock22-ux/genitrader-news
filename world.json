@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-10T07:08+09:00",
+ "updated": "2026-12-10T07:21+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
-   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
-  },
-  {
-   "s": "CNN",
-   "t": "New Jensen Huang polling is bad news for him — and Trump",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxaVdEeVNWbEtzTkthY2ZDbnV2Ry1fZURUQ01hV1d2WGhncG9ScG9sQnZveGIzRnh4dXpleGhYekRXaFVDaWhYVzFwRE85WXQ4VnBxUlZuRnVJU3RfOUJGUlc0TEN0Z29HZW5qVzhXRFkwcElO?oc=5",
-   "k": "젠슨 황의 새로운 여론조사 결과는 그와 트럼프에게 나쁜 소식입니다."
+   "t": "What the latest interest rate hike from the Fed means for your wallet",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0VlMy1DS0M5alg0c0Y3T1lfUVAzendGdU1ZVjMtdVBHRnpPajU3Sm5UZVdaVEt0b2NVMTA1S2xaTFMxNEZtV25qX2xiaEZaWUdveElMNFBfcEs5bmlMbmY2V2tCbzRCSUtTSTRNS3pUeWtBY2ZhOWNoSDVucGh0QTg0Zw?oc=5",
+   "k": "연준의 최근 금리 인상이 지갑에 미치는 영향"
   },
   {
    "s": "BBC",
@@ -28,15 +22,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+   "t": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
    "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
    "k": "Nvidia, 지난주 마감 시한을 넘긴 후 10-Q 보고서 제출 지연"
   },
   {
    "s": "CNBC",
-   "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
+   "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "k": "다음은 연준의 금리 결정과 워시 위원의 기자회견에서 얻은 5가지 핵심 사항입니다."
   },
   {
    "s": "Guardian",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-   "u": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-   "k": "부진한 전망으로 소프트웨어 부문의 침체가 가중되면서 Adobe의 주가가 하락했습니다."
+   "t": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "k": "Nvidia, 분기 보고서(10-Q)를 마침내 제출하며 주가 변동성과 투자자 소송에 대해 경고"
   },
   {
    "s": "Moscow Times",
@@ -76,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "How China is adapting to US chip curbs - and whether homegrown alternatives can fill the gap",
-   "u": "https://www.channelnewsasia.com/east-asia/us-china-ai-chip-curbs-nvidia-security-6598876",
-   "k": "중국이 미국 반도체 규제에 적응하는 방법 - 그리고 국산 대체품이 그 공백을 메울 수 있는지 여부"
+   "t": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
+   "u": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
+   "k": "일본은행, 12월 금리 인상 및 내년 2% 달성을 위한 추가 인상 2회 전망: 로이터 설문조사"
   },
   {
    "s": "Straits Times",
-   "t": "Skincare is like fitness – if you go running only once a month, there’s no effect: Pierre Fabre CEO",
-   "u": "https://www.straitstimes.com/business/skincare-is-like-fitness-if-you-go-running-only-once-a-month-theres-no-effect-pierre-fabre-ceo",
-   "k": "피부 관리는 피트니스와 같습니다. 한 달에 한 번만 달리러 나간다면 효과가 없습니다. – 피에르 파브레(Pierre Fabre) CEO"
+   "t": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+   "u": "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes",
+   "k": "S&P 500 지수, 연준의 금리 인상 및 추가 인상 예고 후 거의 보합세로 마감"
   },
   {
    "s": "Bangkok Post",
@@ -124,9 +118,15 @@
   },
   {
    "s": "CNN",
-   "t": "See how data centers are building their own power plants to fuel AI energy needs",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLW9VaEllN1lmR2VPckE2ak9lSENsU2xIZGUyQzJKQUhEaUpFb3UxRk4xTG5VSjJ1SzJwQkhJRk5vMkFFdEJHTi1fd1RhVlBVaHA1NVBUcVBFQlBNVVY2TVNQdk05VVVhUms2V3AwaXVoemZ0c1JZYXJoNFBfWUFMOTVCNFRJMnFT?oc=5",
-   "k": "데이터 센터가 AI 에너지 수요를 충족하기 위해 자체 발전소를 건설하는 방법을 알아보세요."
+   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
+   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
+  },
+  {
+   "s": "CNN",
+   "t": "Kash Patel made an unannounced visit to Russia, sources say",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OaGdRMEh3Mnc5bmlFNDE4VFlzcHRRTktyMXVlT2JHRkhVczFNSTgyQzlab01YUnFMU2xSc0NzTTg3VmR4Snp3aVVvc21DQUJTMW9yVWtCY3FvYkJIZHN5eGl1bEtiQ1E0bkJxQWM0ZTQ?oc=5",
+   "k": "소식통에 따르면 카시 파텔이 사전 통보 없이 러시아를 방문했다고 합니다."
   },
   {
    "s": "BBC",
@@ -136,15 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "House advances government shutdown patch, as Senate mulls dueling proposal",
-   "u": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-   "k": "하원이 정부 셧다운 방지안을 상정하고, 상원은 대립하는 안을 검토 중"
-  },
-  {
-   "s": "CNBC",
-   "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
+   "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
   },
   {
    "s": "Guardian",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Broadcom’s stock rises as the chip maker expects revenue to double",
-   "u": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-   "k": "칩 제조업체인 브로드컴이 매출이 두 배로 증가할 것으로 예상하면서 주가가 상승했습니다."
+   "t": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+   "u": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+   "k": "연준이 추가 금리 인상을 경고한 후에도 주가가 늦게 반등한 이유"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +166,21 @@
   },
   {
    "s": "CNA",
-   "t": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
-   "u": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121",
-   "k": "S&P 500 지수, 연준의 금리 인상 및 추가 인상 예고 후 거의 보합세로 마감"
+   "t": "How China is adapting to US chip curbs - and whether homegrown alternatives can fill the gap",
+   "u": "https://www.channelnewsasia.com/east-asia/us-china-ai-chip-curbs-nvidia-security-6598876",
+   "k": "중국이 미국 반도체 규제에 적응하는 방법 - 그리고 국산 대체품이 그 공백을 메울 수 있는지 여부"
   },
   {
    "s": "Straits Times",
-   "t": "US Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
-   "u": "https://www.straitstimes.com/business/economy/us-fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027",
-   "k": "미 연준, 금리 0.25%포인트 인상 및 2027년 다차례 인상 전망"
+   "t": "Skincare is like fitness – if you go running only once a month, there’s no effect: Pierre Fabre CEO",
+   "u": "https://www.straitstimes.com/business/skincare-is-like-fitness-if-you-go-running-only-once-a-month-theres-no-effect-pierre-fabre-ceo",
+   "k": "피부 관리는 피트니스와 같습니다. 한 달에 한 번만 달리러 나간다면 효과가 없습니다. – 피에르 파브레(Pierre Fabre) CEO"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Nations dash to regulate new electric aircraft",
+   "u": "https://www.bangkokpost.com/business/general/3369814/nations-dash-to-regulate-new-electric-aircraft",
+   "k": "각국, 새로운 전기 항공기 규제에 박차"
   }
  ]
 }
