@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:37+09:00",
+ "updated": "2026-12-10T05:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-   "u": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "k": "리비안, 테슬라와의 경쟁력 강화 위해 새로운 핸즈프리 포인트 투 포인트 주행 시스템 출시"
+   "t": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+   "u": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+   "k": "OpenAI, 잠재적으로 유해한 상황을 제한하기 위한 ChatGPT 개입 조치 발표"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
-   "u": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-   "k": "은행주가 시장의 다른 부분에서는 아직 파악하지 못한 소비자 및 경제에 대한 경고 신호를 보내고 있습니다."
+   "t": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+   "u": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+   "k": "2027년에 부채를 상환하고 더 많은 금액을 저축할 계획이신가요? 수요일 연준의 결정이 여러분의 재정적 결심에 중요한 이유."
   },
   {
    "s": "Moscow Times",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US Federal Reserve raises interest rates in final meeting of the year",
-   "u": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
-   "k": "미국 연방준비제도이사회, 올해 마지막 회의에서 기준금리 인상"
+   "t": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+   "u": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+   "k": "이스라엘, 스모트리츠 장관의 요르단강 서안 정착촌 권한 박탈 가능성... 다음 단계는?"
   },
   {
    "s": "Arab News",
@@ -76,15 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "US Fed raises interest rates despite extraordinary Trump pressure",
-   "u": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911",
-   "k": "트럼프 대통령의 비상한 압력에도 불구하고 미국 연방준비제도이사회(Fed)가 금리를 인상했습니다."
+   "t": "More than 80 crypto firms jointly commit to developing post-quantum security measures",
+   "u": "https://www.channelnewsasia.com/business/more-80-crypto-firms-jointly-commit-developing-post-quantum-security-measures-6659936",
+   "k": "80개 이상의 암호화폐 기업이 양자컴퓨터 시대 이후의 보안 조치를 공동으로 개발하기로 약속했습니다."
   },
   {
    "s": "Straits Times",
-   "t": "Volkswagen offers $70,000 bonuses to step up layoffs",
-   "u": "https://www.straitstimes.com/business/companies-markets/volkswagen-offers-70000-bonuses-to-step-up-layoffs",
-   "k": "폭스바겐, 정리 해고를 촉진하기 위해 7만 달러의 보너스 제공"
+   "t": "SMEs urged to identify business challenges before chasing AI adoption: DBS panel",
+   "u": "https://www.straitstimes.com/business/smes-urged-to-identify-business-challenges-before-chasing-ai-adoption-dbs-panel",
+   "k": "DBS 패널, AI 도입에 앞서 비즈니스 과제를 파악할 것을 중소기업에 촉구"
   },
   {
    "s": "Bangkok Post",
@@ -148,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
-   "u": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-   "k": "야구 슈퍼 에이전트 스콧 보라스: 최고의 팀은 최고의 선수를 가질 자격이 있다"
+   "t": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "u": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+   "k": "Nvidia는 거버넌스보다 성장을 우선시했습니다. 이제 그 대가를 치르고 있습니다."
   },
   {
    "s": "CNBC",
@@ -166,9 +166,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-   "u": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-   "k": "401(k)에 사모펀드 투자? 트럼프는 찬성하고, 워런 버핏은 반대합니다."
+   "t": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+   "u": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+   "k": "은행주가 시장의 다른 부분에서는 아직 파악하지 못한 소비자 및 경제에 대한 경고 신호를 보내고 있습니다."
   },
   {
    "s": "Moscow Times",
