@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:08+09:00",
+ "updated": "2026-12-10T08:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-   "k": "Nvidia, 분기 보고서(10-Q)를 마침내 제출하며 주가 변동성과 투자자 소송에 대해 경고"
+   "t": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+   "u": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+   "k": "코인베이스 CFO, 암호화 우려를 경시하며 저장된 비트코인의 대부분이 이미 '양자 내성'을 갖췄다고 밝힘"
   },
   {
    "s": "Moscow Times",
@@ -76,27 +76,21 @@
   },
   {
    "s": "Straits Times",
-   "t": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
-   "u": "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes",
-   "k": "S&P 500 지수, 연준의 금리 인상 및 추가 인상 예고 후 거의 보합세로 마감"
+   "t": "Bitcoin reclaims US$50,000 as forced selling and tech fears ease",
+   "u": "https://www.straitstimes.com/business/bitcoin-reclaims-us50000-as-forced-selling-and-tech-fears-ease",
+   "k": "강제 매도 및 기술적 우려가 완화되면서 비트코인이 50,000달러를 회복했습니다."
   },
   {
    "s": "Bangkok Post",
-   "t": "Cybercriminals face tough SEC crackdown",
-   "u": "https://www.bangkokpost.com/business/general/3369734/cybercriminals-face-tough-sec-crackdown",
-   "k": "사이버 범죄자, SEC의 강력한 단속에 직면"
+   "t": "Thai growth set to slow amid uneven recovery",
+   "u": "https://www.bangkokpost.com/business/general/3369639/thai-growth-set-to-slow-amid-uneven-recovery",
+   "k": "불균형적인 회복세 속 태국 경제 성장 둔화 전망"
   },
   {
    "s": "Euronews",
    "t": "Egypt steps up port expansion with international investment in bid to become a regional logistics hub",
    "u": "https://www.euronews.com/2026/12/09/egypt-steps-up-port-expansion-with-international-investment-in-bid-to-become-a-regional-lo",
    "k": "이집트, 지역 물류 허브로 거듭나기 위해 국제 투자를 유치하며 항만 확장 가속화"
-  },
-  {
-   "s": "MercoPress",
-   "t": "J.P. Morgan drops Argentina from its preferred markets for 2027 citing election risk",
-   "u": "https://en.mercopress.com/2026/12/09/j.p.-morgan-drops-argentina-from-its-preferred-markets-for-2027-citing-election-risk?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "JP모건, 선거 위험을 이유로 2027년 선호 시장에서 아르헨티나 제외"
   },
   {
    "s": "Buenos Aires Times",
@@ -106,9 +100,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Making Smart Technology Feel at Home",
-   "u": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377298/making-smart-technology-feel-home",
-   "k": "스마트 기술을 집에서 편안하게 사용하기"
+   "t": "Hong Kong follows US Federal Reserve with second base rate increase this year",
+   "u": "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year",
+   "k": "홍콩, 올해 두 번째 기준금리 인상으로 미국 연방준비제도(Fed)의 행보 따르다"
   },
   {
    "s": "Economic Times",
@@ -124,9 +118,9 @@
   },
   {
    "s": "BBC",
-   "t": "Fed raises interest rates as Trump demands a cut - here's what it means",
-   "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
-   "k": "트럼프 대통령이 금리 인하를 요구하는 가운데 연준은 금리 인상을 예상하고 있습니다. 그 의미는 다음과 같습니다."
+   "t": "Can $34,000 buy you a decent job in China? This family thought so",
+   "u": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
+   "k": "34,000달러로 중국에서 괜찮은 직장을 구할 수 있을까요? 이 가족은 그렇게 생각했습니다."
   },
   {
    "s": "BBC",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "u": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "k": "피터슨: 케빈 워시는 월스트리트를 구하러 나서는 것도, 트럼프에게 도움을 주는 것도 아닙니다."
+   "t": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "u": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+   "k": "미 하원, 2042년까지 중국산 차량 미국 수입 금지 법안 통과"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-   "u": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-   "k": "젠슨 황의 엔비디아 급여는 현재 단돈 1달러에 불과하지만, 그의 동료 경영진은 계속 근무할 경우 높은 보너스를 받습니다."
+   "t": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "k": "Nvidia, 분기 보고서(10-Q)를 마침내 제출하며 주가 변동성과 투자자 소송에 대해 경고"
   },
   {
    "s": "Moscow Times",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Skincare is like fitness – if you go running only once a month, there’s no effect: Pierre Fabre CEO",
-   "u": "https://www.straitstimes.com/business/skincare-is-like-fitness-if-you-go-running-only-once-a-month-theres-no-effect-pierre-fabre-ceo",
-   "k": "피부 관리는 피트니스와 같습니다. 한 달에 한 번만 달리러 나간다면 효과가 없습니다. – 피에르 파브레(Pierre Fabre) CEO"
+   "t": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+   "u": "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes",
+   "k": "S&P 500 지수, 연준의 금리 인상 및 추가 인상 예고 후 거의 보합세로 마감"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Minister wants duty-free shops at Suvarnabhumi arrivals",
+   "u": "https://www.bangkokpost.com/business/general/3369729/minister-wants-dutyfree-shops-at-suvarnabhumi-arrivals",
+   "k": "교통부 장관, 수완나품 공항 입국장에 면세점 설치 원해"
   }
  ]
 }
