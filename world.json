@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:08+09:00",
+ "updated": "2026-12-09T19:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "Smoke seen rising near Riyadh’s Kingdom Center Tower after suspected Houthi attack",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5",
    "k": "후티 반군의 공격이 의심되는 가운데 리야드의 킹덤 센터 타워 근처에서 연기가 피어오르는 모습"
-  },
-  {
-   "s": "CNN",
-   "t": "WMT Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5",
-   "k": "WMT 주가 시세 및 전망"
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-   "u": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-   "k": "자동차 대기업 스텔란티스의 주가가 2021년 합병 이후 최저 수준을 기록했습니다. 투자자들이 스텔란티스의 회복 가능성에 의문을 제기하고 있기 때문입니다."
+   "t": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "u": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "k": "Spotify, 직원 5% 감축 예정, 2027년 추가 감축 전망"
   },
   {
    "s": "CNBC",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
-   "u": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5?mod=mw_rss_topstories",
-   "k": "크리스틴 위그, 파사데나의 멋진 주택을 460만 달러에 손해를 감수하고 매각"
+   "t": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "k": "저는 68세의 은퇴자이며 연간 98,000달러로 생활하고 있습니다. 40만 달러의 일시불 합의금이 세금으로 인해 저를 파산시킬까요?"
   },
   {
    "s": "Moscow Times",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
-   "u": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
-   "k": "Microsoft가 경고하는 AI '언어'인 뉴럴리스(neuralese)란 무엇인가요?"
+   "t": "Why Pakistan is battling a wheat crisis despite being a major producer",
+   "u": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer?traffic_source=rss",
+   "k": "파키스탄이 주요 생산국임에도 불구하고 밀 위기를 겪고 있는 이유"
   },
   {
    "s": "Arab News",
@@ -112,15 +106,15 @@
   },
   {
    "s": "SCMP",
-   "t": "Tesla posts a sales rebound in China, easing downturn concern in world’s largest EV market",
-   "u": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
-   "k": "테슬라, 중국에서 판매 회복세 보여 세계 최대 전기차 시장의 침체 우려 완화"
+   "t": "China won’t achieve scale in memory chips for AI until at least 2028, research firm says",
+   "u": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says",
+   "k": "리서치 회사, 중국이 적어도 2028년까지는 AI용 메모리 칩에서 규모의 경제를 달성하지 못할 것이라고 밝혀"
   },
   {
    "s": "Economic Times",
-   "t": "Wangchuk's HIAL gets final notice from tax body",
-   "u": "https://economictimes.indiatimes.com/news/india/sonam-wangchuks-hial-gets-final-notice-from-ladakh-tax-department-over-rs-18-18-crore-contracts-faces-legal-action-threat/articleshow/136586857.cms",
-   "k": "왕축의 HIAL, 세무 당국으로부터 최종 통지서 받음"
+   "t": "North Korea asks citizens to fund Kim's warship push",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/north-koreas-citizens-are-being-asked-to-fund-warships-as-kim-steps-up-naval-ambitions/articleshow/136587205.cms",
+   "k": "북한, 김정은의 군함 건조 계획에 자금 지원을 국민에게 요청"
   },
   {
    "s": "CNN",
@@ -142,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
-   "u": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-   "k": "FBI, \"AI가 공격 속도를 높이면서 해커들이 3시간 이내에 공격할 수 있게 됐다\"고 경고"
+   "t": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+   "u": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+   "k": "폭스바겐, 자발적 인력 감축 속도를 높이기 위해 약 54,000달러의 '스프린트' 보너스 제공"
   },
   {
    "s": "CNBC",
@@ -160,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
-   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
-   "k": "사이버 보안주가 호황을 누리고 있습니다. 마이클 버리가 가장 큰 수혜주 두 곳에 대해 공매도에 나서는 이유를 알아보겠습니다."
+   "t": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
+   "u": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5?mod=mw_rss_topstories",
+   "k": "크리스틴 위그, 파사데나의 멋진 주택을 460만 달러에 손해를 감수하고 매각"
   },
   {
    "s": "Moscow Times",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Lebanon in crisis: Do escalating protests mark a point of no return?",
-   "u": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
-   "k": "위기에 처한 레바논: 격화되는 시위가 돌이킬 수 없는 지점을 의미하는가?"
+   "t": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+   "u": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+   "k": "Microsoft가 경고하는 AI '언어'인 뉴럴리스(neuralese)란 무엇인가요?"
+  },
+  {
+   "s": "Arab News",
+   "t": "World Bank’s Ousmane Dione: Water vital for ‘survival’ and reforms urgently needed",
+   "u": "https://www.arabnews.com/middle-east/world-banks-ousmane-dione-water-vital-for-survival-and-reforms-urgently-needed-3015765",
+   "k": "세계은행의 우스만 디오네: '생존'에 필수적인 물과 시급히 필요한 개혁"
   }
  ]
 }
