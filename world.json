@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:08+09:00",
+ "updated": "2026-12-09T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -52,33 +52,33 @@
   },
   {
    "s": "TASS",
-   "t": "Iran confident Iraq will not yield to US pressure regarding sanctions — Araghchi",
-   "u": "https://tass.com/world/2231685",
-   "k": "아라그치 부장관, 이라크가 제재와 관련해 미국의 압력에 굴복하지 않을 것이라고 확신"
+   "t": "China’s inflation rate stands at 0.9% in January-November",
+   "u": "https://tass.com/economy/2231699",
+   "k": "중국의 1~11월 물가상승률은 0.9%"
   },
   {
    "s": "Al Jazeera",
-   "t": "Mamdani unveils plan to tax the super rich",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
-   "k": "맘다니, 초부유층에 대한 과세 계획 발표"
+   "t": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+   "u": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
+   "k": "AI 기반 해킹이 증가하면서 호주의 주요 식료품점들이 사이버 공격을 받았습니다."
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia’s fixed investment rises 3.9% in Q3",
-   "u": "https://www.arabnews.com/business/saudi-arabias-fixed-investment-rises-39-in-q3-3015743",
-   "k": "사우디아라비아의 고정 투자, 3분기에 3.9% 증가"
+   "t": "UK targets 7 promising sectors to strengthen investment ties with Saudi Arabia",
+   "u": "https://www.arabnews.com/business/uk-targets-7-promising-sectors-to-strengthen-investment-ties-with-saudi-arabia-3015755",
+   "k": "영국, 사우디아라비아와의 투자 관계를 강화하기 위해 유망한 7개 부문을 목표로 삼다"
   },
   {
    "s": "CNA",
-   "t": "US Fed expected to raise rates in battle against sustained inflation",
-   "u": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966",
-   "k": "미 연준, 지속적인 인플레이션과의 싸움에서 금리 인상 예상"
+   "t": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
+   "u": "https://www.channelnewsasia.com/business/boj-seen-raising-rates-2-september-ex-central-bank-executive-says-6649021",
+   "k": "전 일본은행 임원, 9월까지 금리를 2%로 인상할 것으로 전망"
   },
   {
    "s": "Straits Times",
-   "t": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-   "u": "https://www.straitstimes.com/business/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
-   "k": "엔비디아, 연준에 대한 우려로 인한 기술주 하락으로 아시아 주식 하락"
+   "t": "K-beauty titans Musinsa, Olive Young clash over who gets the brands",
+   "u": "https://www.straitstimes.com/business/k-beauty-titans-musinsa-olive-young-clash-over-who-gets-the-brands",
+   "k": "K-뷰티 거물 Musinsa와 Olive Young, 브랜드 유치 경쟁으로 충돌"
   },
   {
    "s": "Bangkok Post",
@@ -106,9 +106,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Despite surging exports, Chinese EVs lose global market share amid weak domestic demand",
-   "u": "https://www.scmp.com/business/china-business/article/3377398/despite-surging-exports-chinese-evs-lose-global-market-share-amid-weak-domestic-demand",
-   "k": "수출이 급증하고 있음에도 불구하고, 중국산 전기차는 국내 수요 부진으로 인해 글로벌 시장 점유율을 잃고 있습니다."
+   "t": "‘This is not a bad sign’: Hong Kong’s IPO market forecast to weather a softer 2027",
+   "u": "https://www.scmp.com/business/markets/article/3377420/not-bad-sign-hong-kongs-ipo-market-forecast-weather-softer-2027",
+   "k": "‘이것은 나쁜 징조가 아닙니다’: 2027년 홍콩 IPO 시장이 다소 침체될 것으로 전망"
   },
   {
    "s": "Economic Times",
@@ -124,7 +124,7 @@
   },
   {
    "s": "BBC",
-   "t": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+   "t": "Anthropic blocks Claude AI from being used to crack security systems",
    "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
    "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
@@ -160,27 +160,27 @@
   },
   {
    "s": "TASS",
-   "t": "Russian army uses AI tech in drones, information processing — deputy defense chief",
-   "u": "https://tass.com/defense/2231665",
-   "k": "러시아군, 드론과 정보 처리에 AI 기술 사용 — 국방부 차관"
+   "t": "Iran confident Iraq will not yield to US pressure regarding sanctions — Araghchi",
+   "u": "https://tass.com/world/2231685",
+   "k": "아라그치 부장관, 이라크가 제재와 관련해 미국의 압력에 굴복하지 않을 것이라고 확신"
   },
   {
    "s": "Al Jazeera",
-   "t": "EU set to unveil ‘kill switch’ in case of trade war with China",
-   "u": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-   "k": "EU, 중국과의 무역 전쟁에 대비해 '킬 스위치' 공개 예정"
+   "t": "Mamdani unveils plan to tax the super rich",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+   "k": "맘다니, 초부유층에 대한 과세 계획 발표"
   },
   {
    "s": "Arab News",
-   "t": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
-   "u": "https://www.arabnews.com/energy/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise-3015746",
-   "k": "미국 원유 재고가 증가함에도 불구하고 운송 위험으로 인해 유가가 소폭 상승"
+   "t": "Saudi Arabia’s fixed investment rises 3.9% in Q3",
+   "u": "https://www.arabnews.com/business/saudi-arabias-fixed-investment-rises-39-in-q3-3015743",
+   "k": "사우디아라비아의 고정 투자, 3분기에 3.9% 증가"
   },
   {
    "s": "CNA",
-   "t": "UK launches cybersecurity plan as AI risks grow",
-   "u": "https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531",
-   "k": "영국, AI 위험 증가에 따라 사이버 보안 계획 수립"
+   "t": "Hong Kong passes carried interest tax break for hedge funds, family offices",
+   "u": "https://www.channelnewsasia.com/business/hong-kong-passes-carried-interest-tax-break-hedge-funds-family-offices-6648856",
+   "k": "홍콩, 헤지펀드 및 패밀리 오피스에 대한 캐리드 인터레스트 세금 감면안 통과"
   }
  ]
 }
