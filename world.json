@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:56+09:00",
+ "updated": "2026-12-09T16:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -64,15 +64,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
-   "u": "https://www.arabnews.com/middle-east/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737",
-   "k": "IATA, 이란 전쟁으로 인한 영공 제한으로 항공사들이 7,330만km를 더 비행해야 했다고 밝혀"
+   "t": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
+   "u": "https://www.arabnews.com/energy/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise-3015746",
+   "k": "미국 원유 재고가 증가함에도 불구하고 운송 위험으로 인해 유가가 소폭 상승"
   },
   {
    "s": "CNA",
-   "t": "BOJ's Ueda vows to keep raising rates to hit 2% inflation target",
-   "u": "https://www.channelnewsasia.com/business/bojs-ueda-vows-keep-raising-rates-hit-2-inflation-target-6646856",
-   "k": "일본은행 우에다 총재, 2% 물가상승률 목표 달성을 위해 금리 인상 지속 약속"
+   "t": "Only half of euro zone workers find AI useful, ECB poll shows",
+   "u": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451",
+   "k": "유로존 근로자의 절반만이 AI가 유용하다고 생각하는 것으로 나타난 ECB 설문조사"
   },
   {
    "s": "Straits Times",
@@ -121,12 +121,6 @@
    "t": "Pilots struggling with mental health issues fear it could ground them",
    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODU2SGhTMXZ3ZUVuZzNLQmhhV3Z4VDdoS2NvQWhaNlZnekpWcUR0UERGRWpZcmtHcDRJclYxbG5JN0VmLWVkUlM4Y1k1NFVXMm43NUZEbG5qYjFHcGJpUnR4Wm9pdEc2TG1xLWhkQUVfSkRPaXd5WmpiQkVLcWZiM1gzaFBabVBBVXlTQld5XzVZaGRMYWpUQXMxZDR5cmgzamZLYnRoOFdUdw?oc=5",
    "k": "정신 건강 문제로 어려움을 겪는 조종사들은 이로 인해 비행 업무에서 배제될 수 있다고 우려합니다."
-  },
-  {
-   "s": "CNN",
-   "t": "North Korea: Kim Jong Un turns to crowdfunding to build his warships",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjdvLW8wb2owU3dyUkthSkxqaS1WV1hhanhxOERQRXJ5MWhWVkVFd2RFZDBMQUUzVXE3WXgwbmZPcS1YU2NscjNKdjlvcUNvc0NBTkhfaVNldkxSOWg1MHVGQ3FNMlFHbUpsX2RmOHNMM1hFUlFjSHlHVGZzeTc4cTVnTktFYnpDS1hJU0RvOGN5RlRCbnc?oc=5",
-   "k": "북한: 김정은, 군함 건조를 위해 크라우드펀딩에 의존"
   },
   {
    "s": "BBC",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Feisty Mourinho takes swipe at Man City over ‘economical corruption’",
-   "u": "https://www.arabnews.com/football/feisty-mourinho-takes-swipe-at-man-city-over-economical-corruption-3015728",
-   "k": "모리뉴 감독, '경제적 부패'를 이유로 맨체스터 시티를 비난"
+   "t": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
+   "u": "https://www.arabnews.com/middle-east/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737",
+   "k": "IATA, 이란 전쟁으로 인한 영공 제한으로 항공사들이 7,330만km를 더 비행해야 했다고 밝혀"
+  },
+  {
+   "s": "CNA",
+   "t": "BOJ's Ueda vows to keep raising rates to hit 2% inflation target",
+   "u": "https://www.channelnewsasia.com/business/bojs-ueda-vows-keep-raising-rates-hit-2-inflation-target-6646856",
+   "k": "일본은행 우에다 총재, 2% 물가상승률 목표 달성을 위해 금리 인상 지속 약속"
   }
  ]
 }
