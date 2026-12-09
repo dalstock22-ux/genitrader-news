@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:38:00+09:00",
+  "updated": "2026-12-10T08:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,41 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[마켓뷰] 엔비디아발 최악 시나리오 피했다…코스피 상승 출발 전망",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210024400008",
+      "published": "2026-12-10T08:03:55+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "부산 북항 돔 아레나 건립 추진상황 공유…환승센터 기능 논의",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210028900051",
+      "published": "2026-12-10T08:03:47+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"할머니가 마시던 거 아니야?\"…술 대신 '이것' 찾는 20대들 [도쿄나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612100629i",
+      "published": "2026-12-10T07:52:53+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "다이애나비의 '복수 드레스' 뭐길래…무려 95억에 팔렸다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121005497",
+      "published": "2026-12-10T07:19:19+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'14억이면 집주인 될 수 있었는데…' 3년 만에 벌어진 일 [시장톡]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120996056",
+      "published": "2026-12-10T06:30:01+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "[속보] Fed, 예상보다 '강한 긴축' 신호…내년 최소 '두 차례' 추가 인상 [Fed 워치]",
@@ -173,6 +208,13 @@
       "published": "2026-12-09T18:02:04+09:00"
     },
     {
+      "category": "부동산",
+      "title": "LH, 서울 신축매입약정 1만가구 돌파",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120999431",
+      "published": "2026-12-09T18:01:38+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "허약해진 日체력 '백약이 무효'…\"엔저 탈출은 美에 달렸다\"",
       "source": "한국경제",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261209019551002",
       "published": "2026-12-09T09:56:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "일산 마지막 대규모 주거용지 나온다…공급예정가 5648억원",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612098339i",
-      "published": "2026-12-09T09:25:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "“여친과 헤어지고 주식 샀다”…미래 불안에 지갑 닫는 일본 [도쿄나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612087708i",
-      "published": "2026-12-09T07:10:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[글로컬] 견제받지 않는 '황제들'의 위험한 독주",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208167700546",
-      "published": "2026-12-09T07:07:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "양재생 회장 독주 예상됐던 부산상의 선거, 경쟁 구도 가능성",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208113100051",
-      "published": "2026-12-09T07:00:06+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "젠슨 황 해명 일주일 만에…美 검찰서 터진 또 다른 악재",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120978597",
-      "published": "2026-12-09T06:31:27+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "국평 매매가 10억 뚫고 경매선 8억대 낙찰…병점서 벌어진 일 [주간이집]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120860356",
-      "published": "2026-12-09T06:30:04+09:00"
     }
   ]
 }
