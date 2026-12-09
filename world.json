@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:08+09:00",
+ "updated": "2026-12-10T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-   "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
-   "k": "트럼프 대통령이 금리 인하를 요구하는 가운데 연준은 금리 인상을 예상하고 있습니다. 그 의미는 다음과 같습니다."
+   "t": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+   "u": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+   "k": "Hargreaves Lansdown 사이버 공격으로 사회보장번호 도난당함"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
-   "u": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
-   "k": "수요일 반도체 주가 상승의 배경 — 그리고 나쁜 주식, 좋은 기업에 대한 논쟁"
+   "t": "Some students still can’t apply for college financial aid after a cybersecurity incident",
+   "u": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
+   "k": "사이버 보안 사고 이후에도 여전히 일부 학생들은 대학 재정 지원을 신청할 수 없습니다."
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-   "u": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-   "k": "이러한 인플레이션 수치는 2027년 연준의 금리 인상에 핵심적인 역할을 할 것입니다. 알아두어야 할 사항은 다음과 같습니다."
+   "t": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
+   "u": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+   "k": "2027년에 부채를 상환하고 더 많은 금액을 저축할 계획이신가요? 수요일 연준의 결정이 여러분의 재정적 결심에 중요한 이유."
   },
   {
    "s": "Moscow Times",
@@ -70,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Record November temps hit one billion people: AFP analysis of Copernicus data",
-   "u": "https://www.arabnews.com/world/record-november-temps-hit-one-billion-people-afp-analysis-of-copernicus-data-3015838",
-   "k": "11월 기록적 기온이 10억 명에게 영향을 미침: 코페르니쿠스 데이터에 대한 AFP 분석"
+   "t": "Debt, aging stadiums and World Cup pain loom over Italian football leadership vote",
+   "u": "https://www.arabnews.com/football/debt-aging-stadiums-and-world-cup-pain-loom-over-italian-football-leadership-vote-3015843",
+   "k": "이탈리아 축구 협회 회장 선거에 드리운 부채, 노후화된 경기장, 월드컵의 아픔"
   },
   {
    "s": "CNA",
-   "t": "Here's how human forerunners butchered an elephant 2.6 million years ago",
-   "u": "https://www.channelnewsasia.com/business/heres-how-human-forerunners-butchered-elephant-26-million-years-ago-6659211",
-   "k": "260만 년 전, 인류의 선조가 코끼리를 도축한 방법은 다음과 같습니다."
+   "t": "Debt, ageing stadiums and World Cup pain loom over Italian football leadership vote",
+   "u": "https://www.channelnewsasia.com/sport/debt-ageing-stadiums-and-world-cup-pain-loom-over-italian-football-leadership-vote-6659656",
+   "k": "이탈리아 축구 협회장 선거에 드리운 부채, 노후화된 경기장, 월드컵의 아픔"
   },
   {
    "s": "Straits Times",
@@ -124,21 +124,15 @@
   },
   {
    "s": "CNN",
-   "t": "AOC explains her decision not to run for president in 2028",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdnZla0pqdEIxcDdBS20tNjlnQXBTTUxpcWszSENtcVFrUGRVbHIyNFdLMzR5MFNIbDg3blA0bVpWYXh4RF9fZ05ORzFfRlJSVTdhX3hoNDN4bGlpZ1BmVjROZDQ1Q0dKZHZnMktzVXd2aVo1T0Ntd19QOFR1YUJQTGFxS254UlR6VTc3RWtVSTVpbTJMX3FRVXJmU0duOWpwOS1KQUI1Yw?oc=5",
-   "k": "AOC, 2028년 대선 불출마 결정 이유 설명"
-  },
-  {
-   "s": "CNN",
-   "t": "Will the government shut down? What to know as funding deadline looms",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
-   "k": "정부 업무가 중단될까요? 예산안 통과 시한이 다가옴에 따라 알아두어야 할 사항"
+   "t": "Zelensky says Trump administration does not want Ukraine to win war",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcWVqQXQzckxQNFBBN2NyeUFwN3RSMk8wcWpjN3Q1U0hNd3M2UnVXZkw5MlZXMDNab0NpdVNJLXVlNm5pd1RRM0RtaGRMNmQ4U29jNm1Jbm9zTnItMHRUSXpvNGJDLTRIRHhkenBnSTFweHh0TzR1emtLZTdUT0gtNkpmWEF5NEF6a0E?oc=5",
+   "k": "젤렌스키 대통령, 트럼프 행정부가 우크라이나의 전쟁 승리를 원하지 않는다고 밝혀"
   },
   {
    "s": "BBC",
-   "t": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
-   "k": "JCB 사장, 굴착기 러시아 판매 의혹으로 의원들 앞에 소환"
+   "t": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+   "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+   "k": "트럼프 대통령이 금리 인하를 요구하는 가운데 연준은 금리 인상을 예상하고 있습니다. 그 의미는 다음과 같습니다."
   },
   {
    "s": "BBC",
@@ -148,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-   "u": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-   "k": "구글 보고서가 양자 컴퓨팅에 대한 우려를 완화하면서 암호화폐 주가가 상승하고 비트코인이 5만 달러를 회복했습니다."
+   "t": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+   "u": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+   "k": "사우스웨스트 항공, 덴버에 미국 최대 규모의 공항 라운지 건설 예정"
   },
   {
    "s": "CNBC",
@@ -166,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-   "k": "저는 68세의 은퇴자이며 연간 98,000달러로 생활하고 있습니다. 40만 달러의 일시불 합의금이 세금으로 인해 저를 파산시킬까요?"
+   "t": "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
+   "u": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
+   "k": "Oracle의 주식 심리는 '최대 비관에 가까움'입니다. 하지만 애널리스트들은 이것이 상승장에 유리할 수 있다고 말합니다."
   },
   {
    "s": "Moscow Times",
@@ -181,6 +175,12 @@
    "t": "Annual inflation in Russia registered at 7.52% from December 1 to 7",
    "u": "https://tass.com/economy/2232093",
    "k": "12월 1일부터 7일까지 러시아의 연간 인플레이션율은 7.52%로 집계됨"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "UN rights chief renews call for tighter AI regulation",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
+   "k": "UN 인권 수장, AI 규제 강화 촉구 재차 강조"
   }
  ]
 }
