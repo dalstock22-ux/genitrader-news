@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:08:03+09:00",
+  "updated": "2026-12-10T02:08:09+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,41 @@
   "items": [
     {
       "category": "해외시장",
+      "title": "S&P500에 가려진 AI 투자 충격…\"테슬라 주가 26% 더 떨어질 수도\" [박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612100414i",
+      "published": "2026-12-10T00:21:45+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612090399i",
+      "published": "2026-12-10T00:05:20+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612090409i",
+      "published": "2026-12-09T23:59:54+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "美 금리 인상 앞두고 뉴욕증시 기술주 약세 출발…AI 투자 위축 우려 [월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612090398i",
+      "published": "2026-12-09T23:42:51+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "李대통령 \"동의율 50%정도 되면…'공공방식 반쯤 강제' 연구\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612090390i",
+      "published": "2026-12-09T23:11:29+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "[속보] 이스라엘 초정통파 정당 UTJ, 아이젠코트 연정 합류",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120903597",
@@ -73,6 +108,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120901817",
       "published": "2026-12-09T20:37:29+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日 치과서 총격으로 2명 사망…용의자 '한국 국적' 85세 남성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120903137",
+      "published": "2026-12-09T20:34:44+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612097778i",
       "published": "2026-12-09T00:02:30+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "테슬라·스페이스X 합병 무산에도 월가 “재추진 가능” [월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612087756i",
-      "published": "2026-12-08T23:07:35+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "獨 극우, 州정부 집권…2차대전 이후 80년만",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120877431",
-      "published": "2026-12-08T22:54:46+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208185400002",
-      "published": "2026-12-08T20:59:38+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한은총재 \"반도체 호황에도 K자형 경제 뚜렷…긴축 유지\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208186300002",
-      "published": "2026-12-08T20:47:22+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "부모님 집 물려받으니 어느새 '환갑'…달라진 부동산 상속",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120876477",
-      "published": "2026-12-08T20:08:26+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "젠슨황과 트럼프의 '대마불사' 게임…미중갈등에 끼인 韓 반도체 [워싱턴나우+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612085362i",
-      "published": "2026-12-08T19:57:00+09:00"
     }
   ]
 }
