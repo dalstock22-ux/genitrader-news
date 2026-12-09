@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:11:58+09:00",
+  "updated": "2026-12-09T22:08:03+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "[속보] 이스라엘 초정통파 정당 UTJ, 아이젠코트 연정 합류",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120903597",
+      "published": "2026-12-09T21:59:26+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "美,반도체 3법으로 中 AI칩 봉쇄…삼성·SK 현지공장 예외",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612090319i",
+      "published": "2026-12-09T21:23:06+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209053551071",
+      "published": "2026-12-09T21:16:20+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "17년 만에 결국 문 닫는다…유튜브서 친숙한 '이곳'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120901817",
+      "published": "2026-12-09T20:37:29+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울~부산 1시간대…'시속 400㎞' 고속철 추진",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120901121",
+      "published": "2026-12-09T18:13:25+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "영등포·동자동 쪽방촌, 4396가구 복합단지로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120999411",
+      "published": "2026-12-09T18:03:42+09:00"
+    },
     {
       "category": "해외시장",
       "title": "허약해진 日체력 '백약이 무효'…\"엔저 탈출은 美에 달렸다\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612085362i",
       "published": "2026-12-08T19:57:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 정부 또 문 닫을 위기…트럼프 \"셧다운시 한국에도 영향\" [이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612086469i",
-      "published": "2026-12-08T19:56:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'출퇴근 지옥' 막을 복합환승센터, 하남·판교·죽전에 만든다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120873971",
-      "published": "2026-12-08T18:19:20+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"반도체 공장 옆이면 다 오를까?\"…철길 늦어진 용인 배후지의 미래는",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612086010i",
-      "published": "2026-12-08T18:00:15+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"매일 길에서 1시간 넘게 버렸는데…\" 수도권 직장인 '들썩'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120874901",
-      "published": "2026-12-08T17:59:59+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'킹달러'가 돌아왔다…신흥국 부채 부담 눈덩이",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120874001",
-      "published": "2026-12-08T17:40:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日, 내수 부진 발목…3분기 -0.2% 성장",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120874021",
-      "published": "2026-12-08T17:38:00+09:00"
     }
   ]
 }
