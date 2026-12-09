@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:08+09:00",
+ "updated": "2026-12-09T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,15 +16,21 @@
   },
   {
    "s": "BBC",
+   "t": "JCB has questions to answer over claims it sold diggers to Russia, says No 10",
+   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+   "k": "JCB 사장, 굴착기 러시아 판매 의혹으로 의원들 앞에 소환"
+  },
+  {
+   "s": "BBC",
    "t": "Anthropic tries to block Claude AI from being used to crack security systems",
    "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
    "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "CNBC",
-   "t": "The AI industry’s era of ‘tremendous self-policing’ is over",
-   "u": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
-   "k": "AI 업계의 '엄청난 자율 규제' 시대는 끝났습니다."
+   "t": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "u": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "k": "Spotify, 직원 5% 감축 예정, 2027년 추가 감축 전망"
   },
   {
    "s": "CNBC",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-   "u": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-   "k": "Petco에 따르면, 반려동물 소유주들이 인플레이션으로 인해 동물병원 방문을 미루고 처방약량을 줄이고 있다고 합니다."
+   "t": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "k": "저는 68세의 은퇴자이며 연간 98,000달러로 생활하고 있습니다. 40만 달러의 일시불 합의금이 세금으로 인해 저를 파산시킬까요?"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s 2026 GDP growth forecast upgraded to 0.7% from 0.6%",
-   "u": "https://tass.com/economy/2231991",
-   "k": "러시아의 2026년 GDP 성장률 전망치가 0.6%에서 0.7%로 상향 조정되었습니다."
+   "t": "IN BRIEF: Two million questions received: how preparations for Putin Q&A show are going",
+   "u": "https://tass.com/politics/2232017",
+   "k": "요약: 2백만 개의 질문 접수: 푸틴 대통령의 질의응답 쇼 준비 상황"
   },
   {
    "s": "Al Jazeera",
@@ -64,21 +70,21 @@
   },
   {
    "s": "Arab News",
-   "t": "Football, AI, government services top Saudi Arabia’s Google Year in Search 2026",
-   "u": "https://www.arabnews.com/media/football-ai-government-services-top-saudi-arabias-google-year-in-search-2026-3015807",
-   "k": "축구, AI, 정부 서비스가 사우디아라비아의 2023년 Google 검색 동향 1위 차지"
+   "t": "Saudi Gold Refinery secures its first license in Egypt under a plan to invest $200m",
+   "u": "https://www.arabnews.com/business/saudi-gold-refinery-secures-its-first-license-in-egypt-under-a-plan-to-invest-200m-3015786",
+   "k": "사우디아라비아 금 정제소, 2억 달러 투자 계획에 따라 이집트에서 첫 번째 면허 취득"
   },
   {
    "s": "CNA",
-   "t": "Australian bank confirms cyberattack, as supermarkets also fight hack",
-   "u": "https://www.channelnewsasia.com/world/australia-bank-cyberattack-supermarkets-woolworths-6656521",
-   "k": "호주 은행, 사이버 공격 사실 확인. 슈퍼마켓도 해킹에 맞서 싸워"
+   "t": "Rivian starts limited rollout of Point to Point assisted driving tech",
+   "u": "https://www.channelnewsasia.com/business/rivian-starts-limited-rollout-point-point-assisted-driving-tech-6658771",
+   "k": "리비안, '지점 간(Point to Point)' 보조 주행 기술 제한적 출시 시작"
   },
   {
    "s": "Straits Times",
-   "t": "Singapore’s Temasek plans to add AI exposure after stock sell-off",
-   "u": "https://www.straitstimes.com/business/singapores-temasek-plans-to-add-ai-exposure-after-stock-sell-off",
-   "k": "싱가포르의 테마섹, 주식 매도 후 AI 투자 확대 계획"
+   "t": "Megaspeed says it never authorised Chinese businessman Shuwei Shao to act on its behalf",
+   "u": "https://www.straitstimes.com/business/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf",
+   "k": "메가스피드는 중국인 사업가인 슈웨이 샤오(Shuwei Shao)에게 자사 대리인으로서 활동하도록 승인한 적이 없다고 밝혔습니다."
   },
   {
    "s": "Bangkok Post",
@@ -88,15 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Uzbekistan to become a donor to World Bank development fund in 2028",
-   "u": "https://www.euronews.com/2026/12/09/uzbekistan-to-become-a-donor-to-world-bank-development-fund-in-2028",
-   "k": "우즈베키스탄, 2028년 세계은행 개발기금 공여국이 될 예정"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
+   "t": "Hormuz disruption could push 45 million into hunger, UNOPS chief tells Euronews",
+   "u": "https://www.euronews.com/2026/12/09/hormuz-disruption-could-push-45-million-into-hunger-unops-chief-tells-euronews",
+   "k": "유엔프로젝트관리국(UNOPS) 총재, 유로뉴스에 \"호르무즈 사태로 4,500만 명이 기아에 내몰릴 수 있다\"고 밝혀"
   },
   {
    "s": "Buenos Aires Times",
@@ -112,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Canara Bank, South Indian Bank revise FD rates",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/canara-bank-south-indian-bank-uco-bank-revise-fd-rates-check-which-bank-is-offering-7-70-rate-to-senior-citizens/articleshow/136592793.cms",
-   "k": "카나라 은행, 사우스 인디언 은행의 정기예금 금리 조정"
+   "t": "Hardeep Puri says oil discovery is almost here",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/hardeep-singh-puri-says-indias-oil-gas-discovery-is-almost-here-minister-reveals-how-the-country-is-going-all-out-to-find-its-next-big-energy-jackpot/articleshow/136594878.cms",
+   "k": "하르딥 푸리 장관, 석유 발견 임박했다고 밝혀"
   },
   {
    "s": "CNN",
@@ -124,21 +124,15 @@
   },
   {
    "s": "BBC",
-   "t": "L&G confirms it will lose more than 300 staff",
-   "u": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o",
-   "k": "L&G, 300명 이상의 직원 감축 확정"
-  },
-  {
-   "s": "BBC",
    "t": "Iran in public shutdown over flu outbreak and gas shortages",
    "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
    "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-   "u": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-   "k": "짐 크레이머가 선정한 수요일 주식 시장에서 주목해야 할 10가지 사항"
+   "t": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+   "u": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+   "k": "야구 슈퍼 에이전트 스콧 보라스: 최고의 팀은 최고의 선수를 가질 자격이 있다"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-   "u": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
-   "k": "경쟁사가 간질환 치료제 임상시험 결과를 지연시키면서 이 바이오텍 기업의 주가가 상승하고 있습니다."
+   "t": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+   "u": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+   "k": "Petco에 따르면, 반려동물 소유주들이 인플레이션으로 인해 동물병원 방문을 미루고 처방약량을 줄이고 있다고 합니다."
   },
   {
    "s": "Moscow Times",
@@ -166,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Northern Arctic University patents water purification technology in mining",
-   "u": "https://tass.com/science/2231975",
-   "k": "노르웨이 북극권 대학교, 광업 분야 수질 정화 기술 특허 출원"
+   "t": "Hungary’s inflation goes from highest in EU to one of the lowest — minister",
+   "u": "https://tass.com/economy/2232021",
+   "k": "헝가리의 인플레이션, EU 최고 수준에서 최저 수준 중 하나로 하락 — 장관"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Iran shuts govt to conserve fuel as war strains energy supplies",
-   "u": "https://www.arabnews.com/middle-east/iran-shuts-govt-to-conserve-fuel-as-war-strains-energy-supplies-3015808",
-   "k": "이란, 전쟁으로 인한 에너지 공급 차질에 대비해 연료 절약을 위해 정부 기관 문 닫아"
+   "t": "Closing Bell: Saudi stocks edge down 0.54% to close at 10,128",
+   "u": "https://www.arabnews.com/finance/closing-bell-saudi-stocks-edge-down-054-to-close-at-10128-3015803",
+   "k": "장 마감: 사우디아라비아 주식 0.54% 하락하며 10,128로 마감"
+  },
+  {
+   "s": "CNA",
+   "t": "EU unveils tools to fight back in case of China trade war",
+   "u": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736",
+   "k": "EU, 중국과의 무역 전쟁에 대비한 대응 수단 공개"
   }
  ]
 }
