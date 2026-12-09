@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-09T16:40+09:00",
+ "updated": "2026-12-09T17:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Trump aide emailed Fed’s board urging lower rates",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5",
+   "k": "트럼프 대통령 보좌관, 연준 이사회에 금리 인하 촉구 이메일 발송"
   },
   {
    "s": "BBC",
    "t": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo"
+   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+   "k": "JCB 사장, 굴착기 러시아 판매 의혹으로 의원들 앞에 소환"
   },
   {
    "s": "BBC",
-   "t": "Iran declares public shutdown over flu outbreak and gas shortages",
-   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+   "t": "Iran in public shutdown over flu outbreak and gas shortages",
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
   },
   {
    "s": "CNBC",
    "t": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-   "u": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+   "u": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "k": "미국이 이란 석유 제재를 강화하는 가운데 후티 반군이 리야드 타워를 공격해 13명이 부상을 입었습니다."
   },
   {
    "s": "CNBC",
    "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
   },
   {
    "s": "Guardian",
-   "t": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along | George Monbiot",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws"
+   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "k": "뉴욕타임스, 일론 머스크의 AI 기업을 저작권 침해로 고소"
   },
   {
    "s": "MarketWatch",
    "t": "How to stop money anxiety from ruining your holidays",
-   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+   "k": "돈 걱정 때문에 휴가를 망치는 것을 막는 방법 — 재정 상황을 무시하지 않으면서"
   },
   {
    "s": "Moscow Times",
    "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
+   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
   },
   {
    "s": "TASS",
-   "t": "Russian army uses AI tech in drones, information processing — deputy defense chief",
-   "u": "https://tass.com/defense/2231665"
+   "t": "Iran confident Iraq will not yield to US pressure regarding sanctions — Araghchi",
+   "u": "https://tass.com/world/2231685",
+   "k": "아라그치 부장관, 이라크가 제재와 관련해 미국의 압력에 굴복하지 않을 것이라고 확신"
   },
   {
    "s": "Al Jazeera",
-   "t": "EU set to unveil ‘kill switch’ in case of trade war with China",
-   "u": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss"
+   "t": "Mamdani unveils plan to tax the super rich",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+   "k": "맘다니, 초부유층에 대한 과세 계획 발표"
   },
   {
    "s": "Arab News",
-   "t": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
-   "u": "https://www.arabnews.com/energy/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise-3015746"
+   "t": "Saudi Arabia’s fixed investment rises 3.9% in Q3",
+   "u": "https://www.arabnews.com/business/saudi-arabias-fixed-investment-rises-39-in-q3-3015743",
+   "k": "사우디아라비아의 고정 투자, 3분기에 3.9% 증가"
   },
   {
    "s": "CNA",
    "t": "US Fed expected to raise rates in battle against sustained inflation",
-   "u": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966"
+   "u": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966",
+   "k": "미 연준, 지속적인 인플레이션과의 싸움에서 금리 인상 예상"
   },
   {
    "s": "Straits Times",
-   "t": "Indonesia’s first IPO since MSCI threat pops 25% in rare debut",
-   "u": "https://www.straitstimes.com/business/indonesias-first-ipo-since-msci-threat-pops-25-in-rare-debut"
+   "t": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+   "u": "https://www.straitstimes.com/business/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
+   "k": "엔비디아, 연준에 대한 우려로 인한 기술주 하락으로 아시아 주식 하락"
   },
   {
    "s": "Bangkok Post",
-   "t": "BDMS tightens security after data leak",
-   "u": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak"
+   "t": "PTT Group to buy 100 tonnes of longan to ease oversupply",
+   "u": "https://www.bangkokpost.com/business/general/3369290/ptt-group-to-buy-100-tonnes-of-longan-to-ease-oversupply",
+   "k": "PTT 그룹, 과잉 공급 완화를 위해 용안 100톤 구매 예정"
   },
   {
    "s": "Euronews",
    "t": "Europe must break its fossil fuel dependency – or be broken by it",
-   "u": "https://www.euronews.com/2026/12/09/europe-must-break-its-fossil-fuel-dependency-or-be-broken-by-it"
+   "u": "https://www.euronews.com/2026/12/09/europe-must-break-its-fossil-fuel-dependency-or-be-broken-by-it",
+   "k": "유럽은 화석 연료 의존성을 탈피해야 합니다. 그렇지 않으면 화석 연료에 의해 파괴될 것입니다."
   },
   {
    "s": "MercoPress",
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml"
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
+   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
   },
   {
    "s": "SCMP",
-   "t": "Chinese carmakers eye Canada; BYD and Geely’s resilience in slowing markets: 7 EV reads",
-   "u": "https://www.scmp.com/business/china-evs/article/3377395/chinese-carmakers-eye-canada-byd-and-geelys-resilience-slowing-markets-7-ev-reads"
+   "t": "Despite surging exports, Chinese EVs lose global market share amid weak domestic demand",
+   "u": "https://www.scmp.com/business/china-business/article/3377398/despite-surging-exports-chinese-evs-lose-global-market-share-amid-weak-domestic-demand",
+   "k": "수출이 급증하고 있음에도 불구하고, 중국산 전기차는 국내 수요 부진으로 인해 글로벌 시장 점유율을 잃고 있습니다."
   },
   {
    "s": "Economic Times",
    "t": "AAP's 7-MP merger with BJP reaches Supreme Court",
-   "u": "https://economictimes.indiatimes.com/news/india/sc-asks-centre-to-respond-to-aap-plea-against-raghav-chadha-6-mps-bjp-merger/articleshow/136583911.cms"
+   "u": "https://economictimes.indiatimes.com/news/india/sc-asks-centre-to-respond-to-aap-plea-against-raghav-chadha-6-mps-bjp-merger/articleshow/136583911.cms",
+   "k": "AAP의 7-MP와 BJP의 합병이 대법원에 상정되다"
   },
   {
    "s": "CNN",
    "t": "Pilots struggling with mental health issues fear it could ground them",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODU2SGhTMXZ3ZUVuZzNLQmhhV3Z4VDdoS2NvQWhaNlZnekpWcUR0UERGRWpZcmtHcDRJclYxbG5JN0VmLWVkUlM4Y1k1NFVXMm43NUZEbG5qYjFHcGJpUnR4Wm9pdEc2TG1xLWhkQUVfSkRPaXd5WmpiQkVLcWZiM1gzaFBabVBBVXlTQld5XzVZaGRMYWpUQXMxZDR5cmgzamZLYnRoOFdUdw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODU2SGhTMXZ3ZUVuZzNLQmhhV3Z4VDdoS2NvQWhaNlZnekpWcUR0UERGRWpZcmtHcDRJclYxbG5JN0VmLWVkUlM4Y1k1NFVXMm43NUZEbG5qYjFHcGJpUnR4Wm9pdEc2TG1xLWhkQUVfSkRPaXd5WmpiQkVLcWZiM1gzaFBabVBBVXlTQld5XzVZaGRMYWpUQXMxZDR5cmgzamZLYnRoOFdUdw?oc=5",
+   "k": "정신 건강 문제로 어려움을 겪는 조종사들은 이로 인해 비행 업무에서 배제될 수 있다고 우려합니다."
   },
   {
    "s": "BBC",
    "t": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "BBC",
    "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+   "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
   },
   {
    "s": "Guardian",
-   "t": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland"
+   "t": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+   "k": "킷캣 소유주 네슬레, 해커들이 '8천만 달러를 요구하는' 사이버 공격 조사 중"
   },
   {
    "s": "MarketWatch",
    "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
-   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474"
+   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474",
+   "k": "푸틴 대통령, ING 은행의 러시아 자회사 매각 승인"
   },
   {
    "s": "TASS",
-   "t": "Russian stock indices decline as main trading session opens on Moscow Exchange",
-   "u": "https://tass.com/economy/2231645"
+   "t": "Russian army uses AI tech in drones, information processing — deputy defense chief",
+   "u": "https://tass.com/defense/2231665",
+   "k": "러시아군, 드론과 정보 처리에 AI 기술 사용 — 국방부 차관"
   },
   {
    "s": "Al Jazeera",
-   "t": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-   "u": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss"
+   "t": "EU set to unveil ‘kill switch’ in case of trade war with China",
+   "u": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+   "k": "EU, 중국과의 무역 전쟁에 대비해 '킬 스위치' 공개 예정"
   },
   {
    "s": "Arab News",
-   "t": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
-   "u": "https://www.arabnews.com/middle-east/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737"
+   "t": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
+   "u": "https://www.arabnews.com/energy/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise-3015746",
+   "k": "미국 원유 재고가 증가함에도 불구하고 운송 위험으로 인해 유가가 소폭 상승"
   },
   {
    "s": "CNA",
    "t": "UK launches cybersecurity plan as AI risks grow",
-   "u": "https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531"
+   "u": "https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531",
+   "k": "영국, AI 위험 증가에 따라 사이버 보안 계획 수립"
   }
  ]
 }
