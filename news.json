@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:20:37+09:00",
+  "updated": "2026-12-09T10:17:42+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209052500002",
+      "published": "2026-12-09T09:58:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "3분기 명목GDP 성장률 47년만 최고…\"올해 1인당 4만5천달러\"(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209019551002",
+      "published": "2026-12-09T09:56:00+09:00"
+    },
     {
       "category": "해외시장",
       "title": "“여친과 헤어지고 주식 샀다”…미래 불안에 지갑 닫는 일본 [도쿄나우]",
@@ -170,7 +184,7 @@
       "title": "美 정부 또 문 닫을 위기…트럼프 \"셧다운시 한국에도 영향\" [이상은의 워싱턴나우]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612086469i",
-      "published": "2026-12-08T19:56:37+09:00"
+      "published": "2026-12-08T19:56:00+09:00"
     },
     {
       "category": "부동산",
@@ -194,6 +208,13 @@
       "published": "2026-12-08T17:59:59+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "'킹달러'가 돌아왔다…신흥국 부채 부담 눈덩이",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120874001",
+      "published": "2026-12-08T17:40:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "문주장학재단, 첫 '미래디벨로퍼상'…종합대상에 부경대 '복합장묘시설'",
       "source": "한국경제",
@@ -213,6 +234,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202611296971i",
       "published": "2026-12-08T17:30:02+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "토허제에 주춤했던 동탄·기흥·구리…지난달 신고가 늘었다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120872491",
+      "published": "2026-12-08T17:06:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "분양시장 4개월 연속 '먹구름'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120872571",
+      "published": "2026-12-08T17:06:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120854307",
       "published": "2026-12-08T08:15:14+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "800억 주고 샀는데 핸들이 '먹통'…中 전기버스에 날벼락 [도쿄나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612085476i",
-      "published": "2026-12-08T08:11:29+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[마켓뷰] 美 반도체주·테슬라 급락…겹악재 속 코스피 약세 출발할 듯",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208021700008",
-      "published": "2026-12-08T08:03:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "반도체 호황에 10월 경상흑자 503억6천만달러…역대 2위",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208018400002",
-      "published": "2026-12-08T08:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 \"셧다운 땐 아시아·유럽 미군 이동\"…예산 협상 압박",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120853947",
-      "published": "2026-12-08T07:48:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "이 돈 주고 전세 살 바엔 차라리…30대 몰려간 '이 동네' [시장톡]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120738486",
-      "published": "2026-12-08T06:30:09+09:00"
     }
   ]
 }
