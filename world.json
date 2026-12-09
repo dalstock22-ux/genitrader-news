@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T11:08+09:00",
+ "updated": "2026-12-09T11:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Trump’s combative communications director plans to depart the White House",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzU2ZWJ0b3B0ZnA4N2Y3VVNiRlR5ZW5uXzF1d2s5Z0hlWUNmaXoxa3FNaXM0NkJFdlVPVzBwUmNrMElIOWdWZDF5MVBSSlVXZ1VkbmJubUliSTExVFhIa2Jwa0Nxa3hmZmJLaTdNc1hNMk43bFZxSy0tUHhEdXlEbw?oc=5",
-   "k": "트럼프 대통령의 공격적인 커뮤니케이션 담당 국장이 백악관을 떠날 예정입니다."
+   "t": "Arkansas to suspend some attorneys amid bar exam scandal",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFJmMzI3LWtLUGFaWUg4RVdnLXJyY0dfLTBFVzduUUV2Mmw5Z1Vvd182RjBrZ1BQdm9ldjJQaG5IRnpBVTZaUk0wWlEtNHpJV1FLNkxNWkdlQUFUS1YtTnhJdWlmRmVvWkVGNVpiY1FEU3NVbjVlWmItLTU3T0ZuN1J2SFdEZEpCR08zdzlRNGRSOXFDNlUyU0RB?oc=5",
+   "k": "아칸소주, 사법고시 스캔들로 일부 변호사 자격 정지"
   },
   {
    "s": "CNN",
@@ -16,7 +16,7 @@
   },
   {
    "s": "BBC",
-   "t": "Anthropic restricts new Claude AI models over hacking fears",
+   "t": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
    "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
    "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
@@ -25,12 +25,6 @@
    "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
    "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
    "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
-  },
-  {
-   "s": "CNBC",
-   "t": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-   "u": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "k": "트럼프 대통령, 연준 정책 결정에 앞서 '어느 나라보다도' 낮은 금리 요구"
   },
   {
    "s": "CNBC",
@@ -58,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Congress passes bill to shield US firms from Russian rulings over sanctions compliance",
-   "u": "https://tass.com/world/2231571",
-   "k": "미 의회, 제재 준수와 관련한 러시아 판결로부터 미국 기업을 보호하는 법안 통과"
+   "t": "CIA shares top-secret intelligence, analysis with US AI companies — media",
+   "u": "https://tass.com/world/2231583",
+   "k": "CIA, 미국 AI 기업들과 최고 기밀 정보 및 분석 공유 — 언론 보도"
   },
   {
    "s": "Al Jazeera",
-   "t": "US says Iran’s economic collapse in ‘acceleration phase’",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-   "k": "미국, 이란의 경제 붕괴가 '가속 단계'에 진입했다고 밝혀"
+   "t": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+   "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+   "k": "경제적 '보복'? 미국 재무부의 베센트, 새로운 이란 제재 발표"
   },
   {
    "s": "Arab News",
@@ -118,9 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Three charged in US over Nvidia server exports to China",
-   "u": "https://economictimes.indiatimes.com/news/international/business/three-charged-in-us-over-alleged-conspiracy-to-divert-nvidia-powered-servers-worth-billions-to-china/articleshow/136577219.cms",
-   "k": "Nvidia 서버를 중국에 수출한 혐의로 미국에서 3명 기소"
+   "t": "29K chats, 500 warnings: AI's role in Canada shooting",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/500-warnings-1800-refusals-29000-chats-how-chatgpt-allegedly-helped-teen-evade-safeguards-before-canada-school-shooting/articleshow/136577404.cms",
+   "k": "29,000건의 채팅, 500건의 경고: 캐나다 총격 사건에서 AI의 역할"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump’s combative communications director plans to depart the White House",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzU2ZWJ0b3B0ZnA4N2Y3VVNiRlR5ZW5uXzF1d2s5Z0hlWUNmaXoxa3FNaXM0NkJFdlVPVzBwUmNrMElIOWdWZDF5MVBSSlVXZ1VkbmJubUliSTExVFhIa2Jwa0Nxa3hmZmJLaTdNc1hNMk43bFZxSy0tUHhEdXlEbw?oc=5",
+   "k": "트럼프 대통령의 공격적인 커뮤니케이션 담당 국장이 백악관을 떠날 예정입니다."
   },
   {
    "s": "CNN",
@@ -142,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-   "u": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-   "k": "ChatGPT가 텀블러리지 총격범을 위해 끔찍하고 폭력적인 시나리오를 생성했다는 법원 소장"
+   "t": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
+   "u": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "k": "중국 소비자 물가 상승률, 에너지 가격 상승세 둔화로 11월 4개월 만에 최저치 기록"
   },
   {
    "s": "CNBC",
@@ -172,15 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "US adds two Russian individuals, one Russian company to its Iran-related sanctions lists",
-   "u": "https://tass.com/world/2231535",
-   "k": "미국, 이란 관련 제재 명단에 러시아인 2명과 러시아 기업 1곳 추가"
+   "t": "Congress passes bill to shield US firms from Russian rulings over sanctions compliance",
+   "u": "https://tass.com/world/2231571",
+   "k": "미 의회, 제재 준수와 관련한 러시아 판결로부터 미국 기업을 보호하는 법안 통과"
   },
   {
    "s": "Al Jazeera",
-   "t": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
-   "u": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
-   "k": "항구, 금, 권력: 아프리카에서 확대되는 UAE의 역할 속으로"
+   "t": "US says Iran’s economic collapse in ‘acceleration phase’",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "k": "미국, 이란의 경제 붕괴가 '가속 단계'에 진입했다고 밝혀"
   }
  ]
 }
