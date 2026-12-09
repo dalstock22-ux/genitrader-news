@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-09T20:38+09:00",
+ "updated": "2026-12-09T20:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "WMT Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5",
-   "k": "WMT 주가 시세 및 전망"
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5"
   },
   {
    "s": "BBC",
    "t": "Ferrari boss says controversial EV was launched in wrong colour",
-   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
-   "k": "페라리 사장, 논란의 전기차를 잘못된 색상으로 출시했다고 밝혀"
+   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o"
   },
   {
    "s": "BBC",
    "t": "TikTok first company to be fined under Australia's social media ban",
-   "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
-   "k": "TikTok, 호주 소셜 미디어 금지 조치에 따라 처음으로 벌금 부과된 기업"
+   "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
   },
   {
    "s": "CNBC",
    "t": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
-   "u": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
-   "k": "정치적 불확실성과 예산안 논쟁의 격화 속에서 프랑스 채권 시장에 다시 혼란이 발생"
+   "u": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
   },
   {
    "s": "CNBC",
    "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
+   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
   },
   {
    "s": "Guardian",
-   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
-   "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-   "k": "뉴욕타임스, 일론 머스크의 AI 기업을 저작권 침해로 고소"
+   "t": "Melrose shares jump after FTSE 100 aerospace group receives £8.8bn private equity takeover offer - business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/09/spotify-cut-400-jobs-asian-markets-slide-worries-nvidia-ai-boom-jcb-federal-reserve-rate-hike-live-updates"
   },
   {
    "s": "MarketWatch",
    "t": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
-   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
-   "k": "사이버 보안주가 호황을 누리고 있습니다. 마이클 버리가 가장 큰 수혜주 두 곳에 대해 공매도에 나서는 이유를 알아보겠습니다."
+   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
-   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
   },
   {
    "s": "TASS",
    "t": "Russia consistently strengthens economic, technological sovereignty — Lavrov",
-   "u": "https://tass.com/politics/2231907",
-   "k": "러시아, 경제·기술 주권 지속적으로 강화 — 라브로프 장관"
+   "u": "https://tass.com/politics/2231907"
   },
   {
    "s": "Al Jazeera",
    "t": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
-   "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
-   "k": "이란의 아라그치 외무장관, 국경, 석유, 쿠르드족 단체 논의를 위해 이라크 방문"
+   "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "US eases Syria export controls, widening access to commercial goods",
-   "u": "https://www.arabnews.com/business/us-eases-syria-export-controls-widening-access-to-commercial-goods-3015767",
-   "k": "미국, 시리아 수출 통제 완화로 상업용품 접근 확대"
+   "u": "https://www.arabnews.com/business/us-eases-syria-export-controls-widening-access-to-commercial-goods-3015767"
   },
   {
    "s": "CNA",
-   "t": "Analysis:Corporate resistance tests SEC's vision for blockchain-based stock trading",
-   "u": "https://www.channelnewsasia.com/business/analysiscorporate-resistance-tests-secs-vision-blockchain-based-stock-trading-6652991",
-   "k": "분석: 블록체인 기반 주식 거래에 대한 SEC의 비전에 대한 기업의 저항 테스트"
+   "t": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case",
+   "u": "https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046"
   },
   {
    "s": "Straits Times",
    "t": "Chinese CEO charged by US for illegal Nvidia shipments held director role at S’pore firm for 5 years",
-   "u": "https://www.straitstimes.com/business/economy/chinese-ceo-charged-by-us-for-illegal-nvidia-shipments-held-director-role-at-spore-firm-for-5-years",
-   "k": "미국이 엔비디아 제품 불법 수출 혐의로 기소한 중국 CEO, 5년간 싱가포르 기업에서 이사직 역임"
+   "u": "https://www.straitstimes.com/business/economy/chinese-ceo-charged-by-us-for-illegal-nvidia-shipments-held-director-role-at-spore-firm-for-5-years"
   },
   {
    "s": "Bangkok Post",
    "t": "CPF’s “Partner to Grow” Initiative Strengthens Supply Chain Sustainability Amid New World Orders",
-   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders",
-   "k": "CPF의 '성장을 위한 파트너십(Partner to Grow)' 이니셔티브, 새로운 세계 질서 속에서 공급망 지속 가능성 강화"
+   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders"
   },
   {
    "s": "Euronews",
    "t": "Spotify to cut 400 jobs and plans to close Dutch office",
-   "u": "https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office",
-   "k": "Spotify, 400명 감원 및 네덜란드 사무소 폐쇄 계획"
+   "u": "https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office"
   },
   {
    "s": "MercoPress",
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
-   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml"
   },
   {
    "s": "SCMP",
    "t": "Hong Kong passes bill to give fund managers tax breaks on carried interest",
-   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
-   "k": "홍콩, 캐리드 인터레스트에 대한 펀드 매니저의 세금 감면을 위한 법안 통과"
+   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest"
   },
   {
    "s": "Economic Times",
    "t": "Forget flight booking hacks! Do this to check price",
-   "u": "https://economictimes.indiatimes.com/wealth/spend/tuesday-wednesday-bookings-for-cheaper-flights-airlines-calculate-flight-costs-best-deals-new-airfare-rules-2026/articleshow/136562006.cms",
-   "k": "항공권 예약 꿀팁은 이제 그만! 가격을 확인하려면 이렇게 하세요"
+   "u": "https://economictimes.indiatimes.com/wealth/spend/tuesday-wednesday-bookings-for-cheaper-flights-airlines-calculate-flight-costs-best-deals-new-airfare-rules-2026/articleshow/136562006.cms"
   },
   {
    "s": "CNN",
    "t": "Smoke seen rising near Riyadh’s Kingdom Center Tower after suspected Houthi attack",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5",
-   "k": "후티 반군의 공격이 의심되는 가운데 리야드의 킹덤 센터 타워 근처에서 연기가 피어오르는 모습"
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5"
   },
   {
    "s": "BBC",
    "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
   },
   {
    "s": "CNBC",
    "t": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-   "u": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-   "k": "Spotify, 직원 5% 감축 예정, 2027년 추가 감축 전망"
+   "u": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
   },
   {
    "s": "Guardian",
-   "t": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-   "k": "킷캣 소유주 네슬레, 해커들이 '8천만 달러를 요구하는' 사이버 공격 조사 중"
+   "t": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
   },
   {
    "s": "MarketWatch",
    "t": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
-   "u": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-   "k": "Microsoft는 20만 명의 직원과 비교해 100만 개의 AI 에이전트를 운영하고 있습니다. Microsoft의 보안 책임자는 최첨단 AI 연구소가 사이버 보안 전쟁에서 승리하지 못할 것이라고 말합니다."
+   "u": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
-   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
   },
   {
    "s": "TASS",
    "t": "AmurExpo Russian-Chinese Economic Forum to be held May 27-30, 2027",
-   "u": "https://tass.com/economy/2231835",
-   "k": "2027년 5월 27~30일, 아무르엑스포(AmurExpo) 한-중 경제 포럼 개최 예정"
+   "u": "https://tass.com/economy/2231835"
   },
   {
    "s": "Al Jazeera",
    "t": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-   "u": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-   "k": "이란의 석유 거래에 대한 미국의 새로운 제재: 그 내용은 무엇이며, 누구를 대상으로 하는가?"
+   "u": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "GCC economies poised for strong 2027 rebound, set to lift bank credit growth: S&P Global",
-   "u": "https://www.arabnews.com/business/gcc-economies-poised-for-strong-2027-rebound-set-to-lift-bank-credit-growth-sp-global-3015753",
-   "k": "S&P 글로벌, GCC 경제가 2027년 강력한 반등을 준비 중이며 은행 신용 성장을 촉진할 것으로 전망"
+   "u": "https://www.arabnews.com/business/gcc-economies-poised-for-strong-2027-rebound-set-to-lift-bank-credit-growth-sp-global-3015753"
   },
   {
    "s": "CNA",
-   "t": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports",
-   "u": "https://www.channelnewsasia.com/business/trump-administration-seeks-ai-cybersecurity-engineers-protect-federal-systems-axios-reports-6652996",
-   "k": "트럼프 행정부, 연방 시스템 보호를 위해 AI 사이버 보안 엔지니어 채용 추진 - Axios 보도"
+   "t": "Fed poised to unveil rate hike, updated policymaker projections",
+   "u": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891"
   }
  ]
 }
