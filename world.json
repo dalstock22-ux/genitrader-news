@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:38+09:00",
+ "updated": "2026-12-09T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,6 +16,12 @@
   },
   {
    "s": "BBC",
+   "t": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+   "u": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
+   "k": "수백만 명의 사람들이 £10의 크리스마스 보너스를 받게 됩니다. 누가 언제 받게 될까요?"
+  },
+  {
+   "s": "BBC",
    "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
    "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
    "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
@@ -28,9 +34,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "k": "칼시, 스포츠 예측 시장 사건에 대해 대법원이 결정을 미루기를 원해"
+   "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
   },
   {
    "s": "Guardian",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-   "u": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
-   "k": "애널리스트는 SpaceX와의 합병이 무산된 지금, 테슬라 주가가 26% 더 하락할 수 있다고 말합니다."
+   "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "US adds two Russian individuals, one Russian company to its Iran-related sanctions lists",
-   "u": "https://tass.com/world/2231535",
-   "k": "미국, 이란 관련 제재 명단에 러시아인 2명과 러시아 기업 1곳 추가"
+   "t": "Congress passes bill to shield US firms from Russian rulings over sanctions compliance",
+   "u": "https://tass.com/world/2231571",
+   "k": "미 의회, 제재 준수와 관련한 러시아 판결로부터 미국 기업을 보호하는 법안 통과"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "Samsung Electronics to buy Modexus Solutions for $14.5 billion",
-   "u": "https://www.channelnewsasia.com/business/samsung-electronics-buy-modexus-solutions-145-billion-6642016",
-   "k": "삼성전자, 145억 달러에 모덱서스 솔루션 인수"
+   "t": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
+   "u": "https://www.channelnewsasia.com/business/south-korean-won-remains-undervalued-despite-rally-two-year-high-sp-economist-says-6642071",
+   "k": "S&P 이코노미스트, \"원화 가치, 2년 만에 최고치로 상승했음에도 여전히 저평가\""
   },
   {
    "s": "Straits Times",
@@ -106,9 +112,9 @@
   },
   {
    "s": "SCMP",
-   "t": "As crypto sees poor performance this year, top investors remain split over bitcoin",
-   "u": "https://www.scmp.com/business/cryptocurrency/article/3377278/crypto-sees-poor-performance-year-top-investors-remain-split-over-bitcoin",
-   "k": "올해 암호화폐의 부진한 성과 속에서도, 주요 투자자들은 비트코인에 대해 여전히 의견이 분분합니다."
+   "t": "Li Ka-shing’s HutchMed sees US$1b China market for newly approved blood disorder drug",
+   "u": "https://www.scmp.com/business/companies/article/3377335/li-ka-shings-hutchmed-sees-us1b-china-market-newly-approved-blood-disorder-drug",
+   "k": "리자청의 HutchMed, 새로 승인된 혈액 질환 치료제로 중국 시장에서 10억 달러 규모의 매출 예상"
   },
   {
    "s": "Economic Times",
@@ -130,6 +136,12 @@
   },
   {
    "s": "BBC",
+   "t": "A resurgence for the soap that grows on trees",
+   "u": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
+   "k": "나무에서 자라는 비누의 부활"
+  },
+  {
+   "s": "BBC",
    "t": "World on borrowed time with AI safety, Microsoft warns",
    "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
    "k": "마이크로소프트, AI 안전과 관련해 세계가 '시간을 빌려 쓰고 있다'고 경고"
@@ -142,9 +154,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-   "u": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-   "k": "칼시와 월스트리트는 헤지(위험 분산)가 위험 관리에 도움이 된다고 주장하며 스포츠 지수를 구축하고 있습니다."
+   "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "k": "칼시, 스포츠 예측 시장 사건에 대해 대법원이 결정을 미루기를 원해"
   },
   {
    "s": "Guardian",
@@ -154,9 +166,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-   "u": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-   "k": "마이크론, 사상 최대 규모의 자사주 매입 추진 중이지만 '아무도 믿지 않는다'고 분석가 지적"
+   "t": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+   "u": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+   "k": "애널리스트는 SpaceX와의 합병이 무산된 지금, 테슬라 주가가 26% 더 하락할 수 있다고 말합니다."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +178,9 @@
   },
   {
    "s": "TASS",
-   "t": "Inflation slowdown to 4% in 2027 requires well-calibrated key rate decisions — regulator",
-   "u": "https://tass.com/economy/2231517",
-   "k": "인플레이션이 2027년에 4%로 둔화되려면 적절히 조정된 기준금리 결정이 필요하다고 규제 당국이 밝혔습니다."
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-   "u": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-   "k": "Nvidia AI 칩을 중국으로 유출하기 위해 일하고 있다고 알려진 CEO는 누구인가요?"
-  },
-  {
-   "s": "Arab News",
-   "t": "Attack on gas facility in Saudi Arabia’s Khamis Mushayt injures 4 workers",
-   "u": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658",
-   "k": "사우디아라비아 카미스 무샤이트의 가스 시설 공격으로 근로자 4명 부상"
+   "t": "US adds two Russian individuals, one Russian company to its Iran-related sanctions lists",
+   "u": "https://tass.com/world/2231535",
+   "k": "미국, 이란 관련 제재 명단에 러시아인 2명과 러시아 기업 1곳 추가"
   }
  ]
 }
