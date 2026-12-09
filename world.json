@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-10T01:40+09:00",
+ "updated": "2026-12-10T02:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Zelensky says Trump administration does not want Ukraine to win war",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcWVqQXQzckxQNFBBN2NyeUFwN3RSMk8wcWpjN3Q1U0hNd3M2UnVXZkw5MlZXMDNab0NpdVNJLXVlNm5pd1RRM0RtaGRMNmQ4U29jNm1Jbm9zTnItMHRUSXpvNGJDLTRIRHhkenBnSTFweHh0TzR1emtLZTdUT0gtNkpmWEF5NEF6a0E?oc=5"
+   "t": "See how data centers are building their own power plants to fuel AI energy needs",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLW9VaEllN1lmR2VPckE2ak9lSENsU2xIZGUyQzJKQUhEaUpFb3UxRk4xTG5VSjJ1SzJwQkhJRk5vMkFFdEJHTi1fd1RhVlBVaHA1NVBUcVBFQlBNVVY2TVNQdk05VVVhUms2V3AwaXVoemZ0c1JZYXJoNFBfWUFMOTVCNFRJMnFT?oc=5",
+   "k": "데이터 센터가 AI 에너지 수요를 충족하기 위해 자체 발전소를 건설하는 방법을 알아보세요."
   },
   {
    "s": "CNN",
    "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
+   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
   },
   {
    "s": "BBC",
    "t": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-   "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o"
+   "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+   "k": "트럼프 대통령이 금리 인하를 요구하는 가운데 연준은 금리 인상을 예상하고 있습니다. 그 의미는 다음과 같습니다."
   },
   {
    "s": "BBC",
    "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "CNBC",
-   "t": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-   "u": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html"
+   "t": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
+   "u": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
+   "k": "수요일 반도체 주가 상승의 배경 — 그리고 나쁜 주식, 좋은 기업에 대한 논쟁"
   },
   {
    "s": "CNBC",
    "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
   },
   {
    "s": "Guardian",
-   "t": "‘Why am I doing your job for you?’ How the music industry is exploiting unpaid fans for their expertise",
-   "u": "https://www.theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour"
+   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
   },
   {
    "s": "MarketWatch",
-   "t": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories"
+   "t": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
+   "u": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
+   "k": "이러한 인플레이션 수치는 2027년 연준의 금리 인상에 핵심적인 역할을 할 것입니다. 알아두어야 할 사항은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
+   "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
+   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
   },
   {
    "s": "TASS",
    "t": "Inflation in Russia reached 0.31% from December 1 to 7 — statistics",
-   "u": "https://tass.com/economy/2232095"
+   "u": "https://tass.com/economy/2232095",
+   "k": "러시아의 인플레이션, 12월 1일부터 7일까지 0.31%에 도달 — 통계청"
   },
   {
    "s": "Al Jazeera",
-   "t": "Does the world still need OPEC?",
-   "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss"
+   "t": "The 1980s in the Arab World: Politics, Economy and Society",
+   "u": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
+   "k": "1980년대 아랍 세계: 정치, 경제, 사회"
   },
   {
    "s": "Arab News",
-   "t": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company",
-   "u": "https://www.arabnews.com/world/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company-3015829"
+   "t": "Record November temps hit one billion people: AFP analysis of Copernicus data",
+   "u": "https://www.arabnews.com/world/record-november-temps-hit-one-billion-people-afp-analysis-of-copernicus-data-3015838",
+   "k": "11월 기록적 기온이 10억 명에게 영향을 미침: 코페르니쿠스 데이터에 대한 AFP 분석"
   },
   {
    "s": "CNA",
    "t": "Here's how human forerunners butchered an elephant 2.6 million years ago",
-   "u": "https://www.channelnewsasia.com/business/heres-how-human-forerunners-butchered-elephant-26-million-years-ago-6659211"
+   "u": "https://www.channelnewsasia.com/business/heres-how-human-forerunners-butchered-elephant-26-million-years-ago-6659211",
+   "k": "260만 년 전, 인류의 선조가 코끼리를 도축한 방법은 다음과 같습니다."
   },
   {
    "s": "Straits Times",
-   "t": "Megaspeed says it never authorised Chinese businessman Shuwei Shao to act on its behalf",
-   "u": "https://www.straitstimes.com/business/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf"
+   "t": "Volkswagen offers $70,000 bonuses to step up layoffs",
+   "u": "https://www.straitstimes.com/business/companies-markets/volkswagen-offers-70000-bonuses-to-step-up-layoffs",
+   "k": "폭스바겐, 정리 해고를 촉진하기 위해 7만 달러의 보너스 제공"
   },
   {
    "s": "Bangkok Post",
    "t": "CPF’s “Partner to Grow” Initiative Strengthens Supply Chain Sustainability Amid New World Orders",
-   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders"
+   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders",
+   "k": "CPF의 '성장을 위한 파트너십(Partner to Grow)' 이니셔티브, 새로운 세계 질서 속에서 공급망 지속 가능성 강화"
   },
   {
    "s": "Euronews",
    "t": "Europe is arming itself for a trade fight with China. Will it pull the trigger?",
-   "u": "https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger"
+   "u": "https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger",
+   "k": "유럽은 중국과의 무역 전쟁을 대비해 무장하고 있습니다. 방아쇠를 당길 것인가?"
   },
   {
    "s": "MercoPress",
-   "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "t": "J.P. Morgan drops Argentina from its preferred markets for 2027 citing election risk",
+   "u": "https://en.mercopress.com/2026/12/09/j.p.-morgan-drops-argentina-from-its-preferred-markets-for-2027-citing-election-risk?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "JP모건, 선거 위험을 이유로 2027년 선호 시장에서 아르헨티나 제외"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml"
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
+   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
   },
   {
    "s": "SCMP",
    "t": "Hong Kong passes bill to give fund managers tax breaks on carried interest",
-   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest"
+   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
+   "k": "홍콩, 캐리드 인터레스트에 대한 펀드 매니저의 세금 감면을 위한 법안 통과"
   },
   {
    "s": "Economic Times",
    "t": "Hardeep Puri says oil discovery is almost here",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/hardeep-singh-puri-says-indias-oil-gas-discovery-is-almost-here-minister-reveals-how-the-country-is-going-all-out-to-find-its-next-big-energy-jackpot/articleshow/136594878.cms"
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/hardeep-singh-puri-says-indias-oil-gas-discovery-is-almost-here-minister-reveals-how-the-country-is-going-all-out-to-find-its-next-big-energy-jackpot/articleshow/136594878.cms",
+   "k": "하르딥 푸리 장관, 석유 발견 임박했다고 밝혀"
   },
   {
    "s": "CNN",
    "t": "AOC explains her decision not to run for president in 2028",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdnZla0pqdEIxcDdBS20tNjlnQXBTTUxpcWszSENtcVFrUGRVbHIyNFdLMzR5MFNIbDg3blA0bVpWYXh4RF9fZ05ORzFfRlJSVTdhX3hoNDN4bGlpZ1BmVjROZDQ1Q0dKZHZnMktzVXd2aVo1T0Ntd19QOFR1YUJQTGFxS254UlR6VTc3RWtVSTVpbTJMX3FRVXJmU0duOWpwOS1KQUI1Yw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdnZla0pqdEIxcDdBS20tNjlnQXBTTUxpcWszSENtcVFrUGRVbHIyNFdLMzR5MFNIbDg3blA0bVpWYXh4RF9fZ05ORzFfRlJSVTdhX3hoNDN4bGlpZ1BmVjROZDQ1Q0dKZHZnMktzVXd2aVo1T0Ntd19QOFR1YUJQTGFxS254UlR6VTc3RWtVSTVpbTJMX3FRVXJmU0duOWpwOS1KQUI1Yw?oc=5",
+   "k": "AOC, 2028년 대선 불출마 결정 이유 설명"
   },
   {
    "s": "CNN",
    "t": "Will the government shut down? What to know as funding deadline looms",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
+   "k": "정부 업무가 중단될까요? 예산안 통과 시한이 다가옴에 따라 알아두어야 할 사항"
   },
   {
    "s": "BBC",
    "t": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo"
+   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+   "k": "JCB 사장, 굴착기 러시아 판매 의혹으로 의원들 앞에 소환"
   },
   {
    "s": "BBC",
    "t": "Iran in public shutdown over flu outbreak and gas shortages",
-   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
   },
   {
    "s": "CNBC",
-   "t": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-   "u": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+   "t": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+   "u": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+   "k": "구글 보고서가 양자 컴퓨팅에 대한 우려를 완화하면서 암호화폐 주가가 상승하고 비트코인이 5만 달러를 회복했습니다."
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
   },
   {
    "s": "Guardian",
-   "t": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump"
+   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
+   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
+   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "AI agents are now communicating with each other in a language humans don’t understand, Microsoft executive warns",
-   "u": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories"
+   "t": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "k": "저는 68세의 은퇴자이며 연간 98,000달러로 생활하고 있습니다. 40만 달러의 일시불 합의금이 세금으로 인해 저를 파산시킬까요?"
   },
   {
    "s": "Moscow Times",
-   "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
+   "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
+   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
   },
   {
    "s": "TASS",
    "t": "Annual inflation in Russia registered at 7.52% from December 1 to 7",
-   "u": "https://tass.com/economy/2232093"
+   "u": "https://tass.com/economy/2232093",
+   "k": "12월 1일부터 7일까지 러시아의 연간 인플레이션율은 7.52%로 집계됨"
   }
  ]
 }
