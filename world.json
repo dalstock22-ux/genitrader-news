@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:08+09:00",
+ "updated": "2026-12-09T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,21 +10,15 @@
   },
   {
    "s": "BBC",
-   "t": "L&G confirms it will lose more than 300 staff",
-   "u": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o",
-   "k": "L&G, 300명 이상의 직원 감축 확정"
-  },
-  {
-   "s": "BBC",
-   "t": "Iran in public shutdown over flu outbreak and gas shortages",
-   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
+   "t": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "CNBC",
-   "t": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-   "u": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-   "k": "트럼프 대통령의 보좌관인 나탈리 하프가 연방준비제도이사회 위원들에게 이메일을 보내 금리 인하를 요구했습니다."
+   "t": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "u": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+   "k": "이스라엘은 네타냐후 이후의 시대를 맞이하기까지 단 한 표만을 남겨두고 있습니다. 변화가 예상되는 사항은 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
-   "u": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
-   "k": "미국 기업의 성공을 돕기 위해 워싱턴은 중국산 기술 제품의 수입을 제한해야 합니다."
+   "t": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+   "u": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+   "k": "경쟁사가 간질환 치료제 임상시험 결과를 지연시키면서 이 바이오텍 기업의 주가가 상승하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,15 +46,15 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s trade balance deficit surge to record high $58.5 bln in 11M 2026",
-   "u": "https://tass.com/economy/2231963",
-   "k": "우크라이나의 무역수지 적자, 2026년 11개월 동안 사상 최고치인 585억 달러로 급증"
+   "t": "Northern Arctic University patents water purification technology in mining",
+   "u": "https://tass.com/science/2231975",
+   "k": "노르웨이 북극권 대학교, 광업 분야 수질 정화 기술 특허 출원"
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
-   "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
-   "k": "이란의 아라그치 외무장관, 국경, 석유, 쿠르드족 단체 논의를 위해 이라크 방문"
+   "t": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+   "u": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
+   "k": "영국, \"이란이 산업용 기기를 공격한 사이버 공격 배후일 가능성 매우 높다\"고 밝혀"
   },
   {
    "s": "Arab News",
@@ -70,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Three portfolio plays for investors looking beyond the AI whiplash",
-   "u": "https://www.channelnewsasia.com/business/three-portfolio-plays-investors-looking-beyond-ai-whiplash-6654651",
-   "k": "AI 충격파 너머를 내다보는 투자자를 위한 세 가지 포트폴리오 전략"
+   "t": "Australian bank confirms cyberattack, as supermarkets also fight hack",
+   "u": "https://www.channelnewsasia.com/asia/australia-bank-cyberattack-supermarkets-woolworths-6656521",
+   "k": "호주 은행, 사이버 공격 사실 확인. 슈퍼마켓도 해킹에 맞서 싸워"
   },
   {
    "s": "Straits Times",
@@ -88,9 +82,9 @@
   },
   {
    "s": "Euronews",
-   "t": "How commodities trader Trafigura made a record profit and declared $8bn in dividends",
-   "u": "https://www.euronews.com/2026/12/09/how-commodities-trader-trafigura-made-a-record-profit-and-declared-8bn-in-dividends",
-   "k": "원자재 거래업체 트라피구라, 사상 최대 이익을 내고 배당금 80억 달러를 선언하다"
+   "t": "Putin decree lets state seize Russian data centres that refuse to share capacity",
+   "u": "https://www.euronews.com/2026/12/09/putin-decree-lets-state-seize-russian-data-centres-that-refuse-to-share-capacity",
+   "k": "푸틴 대통령의 명령으로, 용량 공유를 거부하는 러시아 데이터 센터를 국가가 압수할 수 있게 되었습니다."
   },
   {
    "s": "MercoPress",
@@ -112,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Advance tax deadline in Dec 15: Who needs to pay",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/advance-tax-payment-december-15-deadline-who-needs-to-pay-how-much-is-due-and-who-is-exempt/articleshow/136591868.cms",
-   "k": "12월 15일 선납세 마감일: 납부 대상자"
+   "t": "Canara Bank, South Indian Bank revise FD rates",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/canara-bank-south-indian-bank-uco-bank-revise-fd-rates-check-which-bank-is-offering-7-70-rate-to-senior-citizens/articleshow/136592793.cms",
+   "k": "카나라 은행, 사우스 인디언 은행의 정기예금 금리 조정"
   },
   {
    "s": "CNN",
@@ -124,21 +118,21 @@
   },
   {
    "s": "BBC",
-   "t": "Ferrari boss says controversial EV was launched in wrong colour",
-   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
-   "k": "페라리 사장, 논란의 전기차를 잘못된 색상으로 출시했다고 밝혀"
+   "t": "L&G confirms it will lose more than 300 staff",
+   "u": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o",
+   "k": "L&G, 300명 이상의 직원 감축 확정"
   },
   {
    "s": "BBC",
-   "t": "TikTok first company to be fined under Australia's social media ban",
-   "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
-   "k": "TikTok, 호주 소셜 미디어 금지 조치에 따라 처음으로 벌금 부과된 기업"
+   "t": "Iran in public shutdown over flu outbreak and gas shortages",
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
   },
   {
    "s": "CNBC",
-   "t": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "u": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-   "k": "CNBC, 1월 11일 새로운 디지털 구독 서비스 및 AI 기반 투자 도구 출시 예정"
+   "t": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+   "u": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+   "k": "FBI, \"AI가 공격 속도를 높이면서 해커들이 3시간 이내에 공격할 수 있게 됐다\"고 경고"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle.",
-   "u": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-   "k": "Microsoft는 20만 명의 직원과 비교해 100만 개의 AI 에이전트를 운영하고 있습니다. Microsoft의 보안 책임자는 최첨단 AI 연구소가 사이버 보안 전쟁에서 승리하지 못할 것이라고 말합니다."
+   "t": "Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
+   "u": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
+   "k": "미국 기업의 성공을 돕기 위해 워싱턴은 중국산 기술 제품의 수입을 제한해야 합니다."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +160,27 @@
   },
   {
    "s": "TASS",
-   "t": "Putin addresses winter provisions for Russian army, strikes on Ukraine’s defense industry",
-   "u": "https://tass.com/defense/2231957",
-   "k": "푸틴 대통령, 러시아군의 동계 준비 및 우크라이나 방위 산업에 대한 공격 언급"
+   "t": "German investigators identify suspected Ukrainian saboteurs behind Nord Stream blasts",
+   "u": "https://tass.com/world/2231969",
+   "k": "독일 수사 당국, 노르트스트림 폭발 사건의 배후로 우크라이나인 사보타주 용의자 특정"
   },
   {
    "s": "Al Jazeera",
-   "t": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-   "u": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-   "k": "이란의 석유 거래에 대한 미국의 새로운 제재: 그 내용은 무엇이며, 누구를 대상으로 하는가?"
+   "t": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
+   "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
+   "k": "이란의 아라그치 외무장관, 국경, 석유, 쿠르드족 단체 논의를 위해 이라크 방문"
   },
   {
    "s": "Arab News",
    "t": "Riyadh municipality uses AI to improve flood response",
    "u": "https://www.arabnews.com/saudi-arabia/riyadh-municipality-uses-ai-to-improve-flood-response-3015794",
    "k": "리야드 시 당국, 홍수 대응 개선을 위해 AI 활용"
+  },
+  {
+   "s": "CNA",
+   "t": "US Democratic lawmaker presses financial regulators to step up AI scrutiny",
+   "u": "https://www.channelnewsasia.com/business/us-democratic-lawmaker-presses-financial-regulators-step-up-ai-scrutiny-6655986",
+   "k": "미국 민주당 의원, 금융 규제 당국에 AI 감시 강화 촉구"
   }
  ]
 }
