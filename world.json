@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T06:08+09:00",
+ "updated": "2026-12-10T06:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
-   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
+   "t": "What the latest interest rate hike from the Fed means for your wallet",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0VlMy1DS0M5alg0c0Y3T1lfUVAzendGdU1ZVjMtdVBHRnpPajU3Sm5UZVdaVEt0b2NVMTA1S2xaTFMxNEZtV25qX2xiaEZaWUdveElMNFBfcEs5bmlMbmY2V2tCbzRCSUtTSTRNS3pUeWtBY2ZhOWNoSDVucGh0QTg0Zw?oc=5",
+   "k": "연준의 최근 금리 인상이 지갑에 미치는 영향"
   },
   {
    "s": "BBC",
@@ -22,15 +22,15 @@
   },
   {
    "s": "CNBC",
-   "t": "How Lowe's plans to gain more market share in a slow housing market",
-   "u": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
-   "k": "Lowe's가 침체된 주택 시장에서 시장 점유율을 높이기 위해 계획하는 전략"
+   "t": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "u": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "k": "브로드컴, AI 칩 매출 245% 급증에 힘입어 실적을 상회하고 강력한 가이던스 제시"
   },
   {
    "s": "CNBC",
-   "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
+   "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
   },
   {
    "s": "Guardian",
@@ -40,21 +40,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
-   "u": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-   "k": "은행주가 시장의 다른 부분에서는 아직 파악하지 못한 소비자 및 경제에 대한 경고 신호를 보내고 있습니다."
+   "t": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+   "u": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "k": "연준, 인플레이션과의 싸움에 칼을 빼들다: 내년 금리 인상 3회 전망"
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
    "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
    "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
-  },
-  {
-   "s": "TASS",
-   "t": "Zaporozhye nuclear plant suffered short-term loss of external power supply",
-   "u": "https://tass.com/economy/2232125",
-   "k": "자포리자 원자력 발전소, 외부 전력 공급 단기 중단 피해"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "US stocks and yields fall; Fed hikes, signals more rate increases",
-   "u": "https://www.channelnewsasia.com/business/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases-6642396",
-   "k": "미국 주식 및 채권 수익률 하락, 연준 금리 인상 및 추가 인상 시사"
+   "t": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+   "u": "https://www.channelnewsasia.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-6660076",
+   "k": "브로드컴, AI 수요에 힘입어 1분기 매출이 예상치를 상회할 것으로 전망"
   },
   {
    "s": "Straits Times",
@@ -118,15 +112,15 @@
   },
   {
    "s": "CNN",
-   "t": "See how data centers are building their own power plants to fuel AI energy needs",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLW9VaEllN1lmR2VPckE2ak9lSENsU2xIZGUyQzJKQUhEaUpFb3UxRk4xTG5VSjJ1SzJwQkhJRk5vMkFFdEJHTi1fd1RhVlBVaHA1NVBUcVBFQlBNVVY2TVNQdk05VVVhUms2V3AwaXVoemZ0c1JZYXJoNFBfWUFMOTVCNFRJMnFT?oc=5",
-   "k": "데이터 센터가 AI 에너지 수요를 충족하기 위해 자체 발전소를 건설하는 방법을 알아보세요."
+   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
+   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
   },
   {
    "s": "CNN",
-   "t": "Will the government shut down? What to know as funding deadline looms",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
-   "k": "정부 업무가 중단될까요? 예산안 통과 시한이 다가옴에 따라 알아두어야 할 사항"
+   "t": "New Jensen Huang polling is bad news for him — and Trump",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxaVdEeVNWbEtzTkthY2ZDbnV2Ry1fZURUQ01hV1d2WGhncG9ScG9sQnZveGIzRnh4dXpleGhYekRXaFVDaWhYVzFwRE85WXQ4VnBxUlZuRnVJU3RfOUJGUlc0TEN0Z29HZW5qVzhXRFkwcElO?oc=5",
+   "k": "젠슨 황의 새로운 여론조사 결과는 그와 트럼프에게 나쁜 소식입니다."
   },
   {
    "s": "BBC",
@@ -142,15 +136,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-   "u": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
-   "k": "옵션 액션 라이브 트레이딩: 연준, 엔비디아 10-Q, 브로드컴 실적"
+   "t": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+   "u": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
+   "k": "민주당은 2026년 미국으로 향하는 캐나다 자동차 여행이 트럼프 이전 시기보다 훨씬 적을 것이라고 말합니다."
   },
   {
    "s": "CNBC",
-   "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
+   "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
   },
   {
    "s": "Guardian",
@@ -160,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-   "u": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-   "k": "새로운 '페리조브' 변이가 '더 많은 사람을 감염시킬 준비가 된 것'으로 보이면서 코로나19 확진자가 급증하고 있습니다."
+   "t": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+   "u": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+   "k": "Petco에 따르면, 반려동물 소유주들이 인플레이션으로 인해 동물병원 방문을 미루고 처방약량을 줄이고 있다고 합니다."
   },
   {
    "s": "Moscow Times",
@@ -171,16 +165,22 @@
    "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
   },
   {
-   "s": "TASS",
-   "t": "Inflation in Russia reached 0.31% from December 1 to 7 — statistics",
-   "u": "https://tass.com/economy/2232095",
-   "k": "러시아의 인플레이션, 12월 1일부터 7일까지 0.31%에 도달 — 통계청"
-  },
-  {
    "s": "Al Jazeera",
    "t": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
    "u": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
    "k": "이스라엘, 스모트리츠 장관의 요르단강 서안 정착촌 권한 박탈 가능성... 다음 단계는?"
+  },
+  {
+   "s": "CNA",
+   "t": "US stocks and yields fall; Fed hikes, signals more rate increases",
+   "u": "https://www.channelnewsasia.com/business/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases-6642396",
+   "k": "미국 주식 및 채권 수익률 하락, 연준 금리 인상 및 추가 인상 시사"
+  },
+  {
+   "s": "Straits Times",
+   "t": "US Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
+   "u": "https://www.straitstimes.com/business/economy/us-fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027",
+   "k": "미 연준, 금리 0.25%포인트 인상 및 2027년 다차례 인상 전망"
   }
  ]
 }
