@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:08+09:00",
+ "updated": "2026-12-09T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,15 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "TikTok first company to be fined under Australia's social media ban",
-   "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
-   "k": "TikTok, 호주 소셜 미디어 금지 조치에 따라 처음으로 벌금 부과된 기업"
-  },
-  {
-   "s": "CNBC",
-   "t": "The AI industry’s era of ‘tremendous self-policing’ is over",
-   "u": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
-   "k": "AI 업계의 '엄청난 자율 규제' 시대는 끝났습니다."
+   "t": "Iran in public shutdown over flu outbreak and gas shortages",
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
   },
   {
    "s": "CNBC",
@@ -34,15 +28,15 @@
   },
   {
    "s": "Guardian",
-   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
-   "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-   "k": "뉴욕타임스, 일론 머스크의 AI 기업을 저작권 침해로 고소"
+   "t": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
   },
   {
    "s": "MarketWatch",
-   "t": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
-   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
-   "k": "사이버 보안주가 호황을 누리고 있습니다. 마이클 버리가 가장 큰 수혜주 두 곳에 대해 공매도에 나서는 이유를 알아보겠습니다."
+   "t": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+   "u": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+   "k": "기술주를 제외하면, 미국 주식은 이번 분기에 실제로 선전하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia consistently strengthens economic, technological sovereignty — Lavrov",
-   "u": "https://tass.com/politics/2231907",
-   "k": "러시아, 경제·기술 주권 지속적으로 강화 — 라브로프 장관"
+   "t": "Japan expands military-technical activities with NATO’s assistance — Russian diplomat",
+   "u": "https://tass.com/politics/2231951",
+   "k": "일본, 나토의 지원을 받아 군사 기술 활동 확대 — 러시아 외교관"
   },
   {
    "s": "Al Jazeera",
@@ -64,15 +58,15 @@
   },
   {
    "s": "Arab News",
-   "t": "US eases Syria export controls, widening access to commercial goods",
-   "u": "https://www.arabnews.com/business/us-eases-syria-export-controls-widening-access-to-commercial-goods-3015767",
-   "k": "미국, 시리아 수출 통제 완화로 상업용품 접근 확대"
+   "t": "Saudi PIF-backed GPLC to expand partnerships across 8 business areas",
+   "u": "https://www.arabnews.com/business/saudi-pif-backed-gplc-to-expand-partnerships-across-8-business-areas-3015787",
+   "k": "사우디 PIF의 지원을 받는 GPLC, 8개 사업 분야에서 파트너십 확대"
   },
   {
    "s": "CNA",
-   "t": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case",
-   "u": "https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046",
-   "k": "애플, 스포티파이 사건과 관련해 '놀랍고 전례 없는' 20억 달러의 EU 과징금에 이의 제기"
+   "t": "Three portfolio plays for investors looking beyond the AI whiplash",
+   "u": "https://www.channelnewsasia.com/business/three-portfolio-plays-investors-looking-beyond-ai-whiplash-6654651",
+   "k": "AI 충격파 너머를 내다보는 투자자를 위한 세 가지 포트폴리오 전략"
   },
   {
    "s": "Straits Times",
@@ -112,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "NYU’s Gary Marcus flags AI’s cyber threat",
-   "u": "https://economictimes.indiatimes.com/ai/ai-insights/gitex-2026-nyus-gary-marcus-warns-ai-may-have-pushed-cybersecurity-into-its-most-dangerous-moment/articleshow/136591118.cms",
-   "k": "뉴욕대학교의 게리 마커스 교수가 AI의 사이버 위협을 경고하다"
+   "t": "Advance tax deadline in Dec 15: Who needs to pay",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/advance-tax-payment-december-15-deadline-who-needs-to-pay-how-much-is-due-and-who-is-exempt/articleshow/136591868.cms",
+   "k": "12월 15일 선납세 마감일: 납부 대상자"
   },
   {
    "s": "CNN",
@@ -130,15 +124,15 @@
   },
   {
    "s": "BBC",
-   "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
+   "t": "TikTok first company to be fined under Australia's social media ban",
+   "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
+   "k": "TikTok, 호주 소셜 미디어 금지 조치에 따라 처음으로 벌금 부과된 기업"
   },
   {
    "s": "CNBC",
-   "t": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-   "u": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-   "k": "연준의 금리 결정에 앞서 주간 모기지 수요 정체"
+   "t": "French biotech Inventiva stock falls 86% after liver disease trial setback",
+   "u": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
+   "k": "프랑스 생명공학 기업 인벤티바(Inventiva), 간질환 임상시험 실패로 주가 86% 하락"
   },
   {
    "s": "CNBC",
@@ -148,15 +142,15 @@
   },
   {
    "s": "Guardian",
-   "t": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-   "k": "킷캣 소유주 네슬레, 해커들이 '8천만 달러를 요구하는' 사이버 공격 조사 중"
+   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
+   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
+   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
-   "u": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-   "k": "Microsoft는 20만 명의 직원과 비교해 100만 개의 AI 에이전트를 운영하고 있습니다. Microsoft의 보안 책임자는 최첨단 AI 연구소가 사이버 보안 전쟁에서 승리하지 못할 것이라고 말합니다."
+   "t": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+   "u": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
+   "k": "연준 결정일에 다우지수와 S&P 500지수가 '데드시크로스'를 맞이할 가능성이 있는 이유"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "AmurExpo Russian-Chinese Economic Forum to be held May 27-30, 2027",
-   "u": "https://tass.com/economy/2231835",
-   "k": "2027년 5월 27~30일, 아무르엑스포(AmurExpo) 한-중 경제 포럼 개최 예정"
+   "t": "Owners of Lithuanian refinery prepare to lay off 150 people due to new tax",
+   "u": "https://tass.com/economy/2231939",
+   "k": "리투아니아 정유소 소유주, 신규 세금 부과로 인해 150명 감원 준비"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "GCC economies poised for strong 2027 rebound, set to lift bank credit growth: S&P Global",
-   "u": "https://www.arabnews.com/business/gcc-economies-poised-for-strong-2027-rebound-set-to-lift-bank-credit-growth-sp-global-3015753",
-   "k": "S&P 글로벌, GCC 경제가 2027년 강력한 반등을 준비 중이며 은행 신용 성장을 촉진할 것으로 전망"
+   "t": "US eases Syria export controls, widening access to commercial goods",
+   "u": "https://www.arabnews.com/business/us-eases-syria-export-controls-widening-access-to-commercial-goods-3015767",
+   "k": "미국, 시리아 수출 통제 완화로 상업용품 접근 확대"
+  },
+  {
+   "s": "CNA",
+   "t": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case",
+   "u": "https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046",
+   "k": "애플, 스포티파이 사건과 관련해 '놀랍고 전례 없는' 20억 달러의 EU 과징금에 이의 제기"
   }
  ]
 }
