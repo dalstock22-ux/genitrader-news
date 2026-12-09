@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:07+09:00",
+ "updated": "2026-12-09T16:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,15 +10,13 @@
   },
   {
    "s": "BBC",
-   "t": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
+   "t": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo"
   },
   {
    "s": "BBC",
-   "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-   "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
+   "t": "Iran declares public shutdown over flu outbreak and gas shortages",
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
   },
   {
    "s": "CNBC",
@@ -52,9 +50,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock indices decline as main trading session opens on Moscow Exchange",
-   "u": "https://tass.com/economy/2231645",
-   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가지수가 하락했습니다."
+   "t": "Russian army uses AI tech in drones, information processing — deputy defense chief",
+   "u": "https://tass.com/defense/2231665"
   },
   {
    "s": "Al Jazeera",
@@ -70,21 +67,14 @@
   },
   {
    "s": "CNA",
-   "t": "Only half of euro zone workers find AI useful, ECB poll shows",
-   "u": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451",
-   "k": "유로존 근로자의 절반만이 AI가 유용하다고 생각하는 것으로 나타난 ECB 설문조사"
+   "t": "US Fed expected to raise rates in battle against sustained inflation",
+   "u": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966"
   },
   {
    "s": "Straits Times",
    "t": "Indonesia’s first IPO since MSCI threat pops 25% in rare debut",
    "u": "https://www.straitstimes.com/business/indonesias-first-ipo-since-msci-threat-pops-25-in-rare-debut",
    "k": "MSCI 경고 이후 인도네시아 최초의 IPO, 드물게 25% 급등으로 데뷔"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "BDMS tightens security after data leak",
-   "u": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak",
-   "k": "BDMS, 데이터 유출 후 보안 강화"
   },
   {
    "s": "Euronews",
@@ -106,15 +96,13 @@
   },
   {
    "s": "SCMP",
-   "t": "Tech over stimulus: why China may delay pro-business pivot until after 2027 party congress",
-   "u": "https://www.scmp.com/economy/policy/article/3377312/tech-over-stimulus-why-china-may-delay-pro-business-pivot-until-after-2027-party-congress",
-   "k": "부양책보다 기술: 중국이 2027년 당대회 이후까지 기업 친화적 전환을 지연시킬 수 있는 이유"
+   "t": "Chinese carmakers eye Canada; BYD and Geely’s resilience in slowing markets: 7 EV reads",
+   "u": "https://www.scmp.com/business/china-evs/article/3377395/chinese-carmakers-eye-canada-byd-and-geelys-resilience-slowing-markets-7-ev-reads"
   },
   {
    "s": "Economic Times",
-   "t": "India’s inflation likely accelerated in November",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indias-inflation-likely-rose-in-november-on-elevated-food-prices-reuters-poll/articleshow/136582358.cms",
-   "k": "인도의 인플레이션, 11월에 가속화되었을 가능성"
+   "t": "AAP's 7-MP merger with BJP reaches Supreme Court",
+   "u": "https://economictimes.indiatimes.com/news/india/sc-asks-centre-to-respond-to-aap-plea-against-raghav-chadha-6-mps-bjp-merger/articleshow/136583911.cms"
   },
   {
    "s": "CNN",
@@ -124,15 +112,15 @@
   },
   {
    "s": "BBC",
-   "t": "Ferrari boss says controversial EV was launched in wrong colour",
-   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
-   "k": "페라리 사장, 논란의 전기차를 잘못된 색상으로 출시했다고 밝혀"
+   "t": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "BBC",
-   "t": "World on borrowed time with AI safety, Microsoft warns",
-   "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-   "k": "마이크로소프트, AI 안전과 관련해 세계가 '시간을 빌려 쓰고 있다'고 경고"
+   "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+   "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
   },
   {
    "s": "CNBC",
@@ -160,9 +148,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU aims to agree on 22nd sanctions package against Russia on December 9 — Politico",
-   "u": "https://tass.com/world/2231637",
-   "k": "EU, 12월 9일 러시아에 대한 22차 제재 패키지에 합의 목표 — 폴리티코"
+   "t": "Russian stock indices decline as main trading session opens on Moscow Exchange",
+   "u": "https://tass.com/economy/2231645",
+   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가지수가 하락했습니다."
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +166,14 @@
   },
   {
    "s": "CNA",
-   "t": "BOJ's Ueda vows to keep raising rates to hit 2% inflation target",
-   "u": "https://www.channelnewsasia.com/business/bojs-ueda-vows-keep-raising-rates-hit-2-inflation-target-6646856",
-   "k": "일본은행 우에다 총재, 2% 물가상승률 목표 달성을 위해 금리 인상 지속 약속"
+   "t": "UK launches cybersecurity plan as AI risks grow",
+   "u": "https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Lululemon cuts outlook, exits footwear as new CEO looks to reset expectations",
+   "u": "https://www.straitstimes.com/business/lululemon-cuts-outlook-exits-footwear-as-new-ceo-looks-to-reset-expectations",
+   "k": "룰루레몬, 전망치 하향 조정 및 신발 사업 철수... 새 CEO, 기대치 재조정 모색"
   }
  ]
 }
