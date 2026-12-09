@@ -1,56 +1,66 @@
 {
- "updated": "2026-12-09T13:40+09:00",
+ "updated": "2026-12-09T14:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Pilots struggling with mental health issues fear it could ground them",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODU2SGhTMXZ3ZUVuZzNLQmhhV3Z4VDdoS2NvQWhaNlZnekpWcUR0UERGRWpZcmtHcDRJclYxbG5JN0VmLWVkUlM4Y1k1NFVXMm43NUZEbG5qYjFHcGJpUnR4Wm9pdEc2TG1xLWhkQUVfSkRPaXd5WmpiQkVLcWZiM1gzaFBabVBBVXlTQld5XzVZaGRMYWpUQXMxZDR5cmgzamZLYnRoOFdUdw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODU2SGhTMXZ3ZUVuZzNLQmhhV3Z4VDdoS2NvQWhaNlZnekpWcUR0UERGRWpZcmtHcDRJclYxbG5JN0VmLWVkUlM4Y1k1NFVXMm43NUZEbG5qYjFHcGJpUnR4Wm9pdEc2TG1xLWhkQUVfSkRPaXd5WmpiQkVLcWZiM1gzaFBabVBBVXlTQld5XzVZaGRMYWpUQXMxZDR5cmgzamZLYnRoOFdUdw?oc=5",
+   "k": "정신 건강 문제로 어려움을 겪는 조종사들은 이로 인해 비행 업무에서 배제될 수 있다고 우려합니다."
   },
   {
    "s": "BBC",
    "t": "Ferrari boss says controversial EV was launched in wrong colour",
-   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o"
+   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
+   "k": "페라리 사장, 논란의 전기차를 잘못된 색상으로 출시했다고 밝혀"
   },
   {
    "s": "BBC",
    "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+   "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
   },
   {
    "s": "CNBC",
-   "t": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-   "u": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+   "t": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "u": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "k": "중국 소비자 물가 상승률, 에너지 가격 상승세 둔화로 11월 4개월 만에 최저치 기록"
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
   },
   {
    "s": "Guardian",
-   "t": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
-   "u": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms"
+   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "k": "뉴욕타임스, 일론 머스크의 AI 기업을 저작권 침해로 고소"
   },
   {
    "s": "MarketWatch",
    "t": "How to stop money anxiety from ruining your holidays",
-   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+   "k": "돈 걱정 때문에 휴가를 망치는 것을 막는 방법 — 재정 상황을 무시하지 않으면서"
   },
   {
    "s": "Moscow Times",
    "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
+   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
   },
   {
    "s": "TASS",
    "t": "Trump family fortune down $700 million since start of 2026 — media",
-   "u": "https://tass.com/economy/2231587"
+   "u": "https://tass.com/economy/2231587",
+   "k": "트럼프 가문의 재산, 2026년 초 이후 7억 달러 감소 — 언론 보도"
   },
   {
    "s": "Al Jazeera",
    "t": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-   "u": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss"
+   "u": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+   "k": "마이크로소프트 최고 경영진, \"AI가 우리의 통제 범위를 벗어나고 있다\"고 경고"
   },
   {
    "s": "Arab News",
@@ -60,97 +70,114 @@
   {
    "s": "CNA",
    "t": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows",
-   "u": "https://www.channelnewsasia.com/business/walmart-backed-indian-payments-firm-phonepe-turns-profitable-ahead-public-debut-filing-shows-6643351"
+   "u": "https://www.channelnewsasia.com/business/walmart-backed-indian-payments-firm-phonepe-turns-profitable-ahead-public-debut-filing-shows-6643351",
+   "k": "월마트가 지원하는 인도 결제 회사 PhonePe, 상장 전 흑자 전환"
   },
   {
    "s": "Straits Times",
-   "t": "ByteDance reshuffles leadership to quicken AI development",
-   "u": "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "BDMS tightens security after data leak",
-   "u": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak"
+   "t": "Lululemon cuts outlook, exits footwear as new CEO looks to reset expectations",
+   "u": "https://www.straitstimes.com/business/lululemon-cuts-outlook-exits-footwear-as-new-ceo-looks-to-reset-expectations"
   },
   {
    "s": "Euronews",
    "t": "Trust at its lowest point since WW2, but global economy stays resilient, WEF official tells Euronews",
-   "u": "https://www.euronews.com/2026/12/08/trust-at-its-lowest-point-since-ww2-but-global-economy-stays-resilient-wef-official-tells-"
+   "u": "https://www.euronews.com/2026/12/08/trust-at-its-lowest-point-since-ww2-but-global-economy-stays-resilient-wef-official-tells-",
+   "k": "세계경제포럼(WEF) 관계자가 유로뉴스에 밝힌 바에 따르면, 신뢰도는 제2차 세계대전 이후 최저 수준이지만 세계 경제는 여전히 회복력을 유지하고 있습니다."
   },
   {
    "s": "MercoPress",
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml"
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
+   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
   },
   {
    "s": "SCMP",
-   "t": "Li Ka-shing’s HutchMed sees US$1b China market for newly approved blood disorder drug",
-   "u": "https://www.scmp.com/business/companies/article/3377335/li-ka-shings-hutchmed-sees-us1b-china-market-newly-approved-blood-disorder-drug"
+   "t": "US AI cracks: why foreign investors are warming to China’s tech sector again",
+   "u": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again"
   },
   {
    "s": "Economic Times",
    "t": "IPO-bound PhonePe turns profitable",
-   "u": "https://economictimes.indiatimes.com/tech/startups/ipo-bound-phonepe-turns-profitable-posts-rs-201-crore-net-profit-in-h1/articleshow/136578542.cms"
+   "u": "https://economictimes.indiatimes.com/tech/startups/ipo-bound-phonepe-turns-profitable-posts-rs-201-crore-net-profit-in-h1/articleshow/136578542.cms",
+   "k": "IPO를 앞둔 PhonePe, 흑자 전환"
   },
   {
    "s": "CNN",
    "t": "Nancy Pelosi reflects on historic election as first woman House speaker in farewell address",
-   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaDh3eE1BczZqYV9YTGFudkdPNjJwWG1wLVpCN3N0Vm5EZW51NjhUUUtjbjUxRGZRQ3dDcHRrRkhJbjNBcERyZzd1cGVucm13MHJGWXNMWDl1ZEpTQ0dnNklvSm54dFFmLVc5N01OaTEwdWtjMG9QUk1iUnBmQThsTHYya1p5Qlo0d3pOVUlxMnIwams4MXc1WjZIZXQ2SVZZSW9vcVhGNVhraVBlWTJqNUJnNnRyRktwT3ExZG1XSXZGd0NhQm9CN2s2cjRPWlNXdXFxZzIyM1pQYjRwR2gxT1VhNGVRRVk?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaDh3eE1BczZqYV9YTGFudkdPNjJwWG1wLVpCN3N0Vm5EZW51NjhUUUtjbjUxRGZRQ3dDcHRrRkhJbjNBcERyZzd1cGVucm13MHJGWXNMWDl1ZEpTQ0dnNklvSm54dFFmLVc5N01OaTEwdWtjMG9QUk1iUnBmQThsTHYya1p5Qlo0d3pOVUlxMnIwams4MXc1WjZIZXQ2SVZZSW9vcVhGNVhraVBlWTJqNUJnNnRyRktwT3ExZG1XSXZGd0NhQm9CN2s2cjRPWlNXdXFxZzIyM1pQYjRwR2gxT1VhNGVRRVk?oc=5",
+   "k": "낸시 펠로시 의장, 하원 최초의 여성 의장으로서의 역사적인 선거에 대해 회고하는 작별 연설"
   },
   {
    "s": "CNN",
-   "t": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5"
+   "t": "North Korea: Kim Jong Un turns to crowdfunding to build his warships",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjdvLW8wb2owU3dyUkthSkxqaS1WV1hhanhxOERQRXJ5MWhWVkVFd2RFZDBMQUUzVXE3WXgwbmZPcS1YU2NscjNKdjlvcUNvc0NBTkhfaVNldkxSOWg1MHVGQ3FNMlFHbUpsX2RmOHNMM1hFUlFjSHlHVGZzeTc4cTVnTktFYnpDS1hJU0RvOGN5RlRCbnc?oc=5",
+   "k": "북한: 김정은, 군함 건조를 위해 크라우드펀딩에 의존"
   },
   {
    "s": "BBC",
    "t": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "BBC",
    "t": "World on borrowed time with AI safety, Microsoft warns",
-   "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
+   "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+   "k": "마이크로소프트, AI 안전과 관련해 세계가 '시간을 빌려 쓰고 있다'고 경고"
   },
   {
    "s": "CNBC",
-   "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "u": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+   "t": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+   "u": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+   "k": "미국이 칩 유출 혐의를 제기함에 따라 Megaspeed 경영진이 중국 스파이 기관과 연계된 것으로 알려짐"
   },
   {
    "s": "CNBC",
    "t": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
+   "u": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "k": "칼시, 스포츠 예측 시장 사건에 대해 대법원이 결정을 미루기를 원해"
   },
   {
    "s": "Guardian",
-   "t": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-   "u": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+   "t": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+   "k": "킷캣 소유주 네슬레, 해커들이 '8천만 달러를 요구하는' 사이버 공격 조사 중"
   },
   {
    "s": "MarketWatch",
    "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
-   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474"
+   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474",
+   "k": "푸틴 대통령, ING 은행의 러시아 자회사 매각 승인"
   },
   {
    "s": "TASS",
    "t": "CIA shares top-secret intelligence, analysis with US AI companies — media",
-   "u": "https://tass.com/world/2231583"
+   "u": "https://tass.com/world/2231583",
+   "k": "CIA, 미국 AI 기업들과 최고 기밀 정보 및 분석 공유 — 언론 보도"
   },
   {
    "s": "Al Jazeera",
    "t": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-   "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+   "k": "경제적 '보복'? 미국 재무부의 베센트, 새로운 이란 제재 발표"
+  },
+  {
+   "s": "Arab News",
+   "t": "Feisty Mourinho takes swipe at Man City over ‘economical corruption’",
+   "u": "https://www.arabnews.com/football/feisty-mourinho-takes-swipe-at-man-city-over-economical-corruption-3015728",
+   "k": "모리뉴 감독, '경제적 부패'를 이유로 맨체스터 시티를 비난"
   }
  ]
 }
