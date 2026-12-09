@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-09T18:40+09:00",
+ "updated": "2026-12-09T19:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Trump aide emailed Fed’s board urging lower rates",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5"
+   "t": "Smoke seen rising near Riyadh’s Kingdom Center Tower after suspected Houthi attack",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5",
+   "k": "후티 반군의 공격이 의심되는 가운데 리야드의 킹덤 센터 타워 근처에서 연기가 피어오르는 모습"
+  },
+  {
+   "s": "CNN",
+   "t": "WMT Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5",
+   "k": "WMT 주가 시세 및 전망"
   },
   {
    "s": "BBC",
-   "t": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo"
+   "t": "Ferrari boss says controversial EV was launched in wrong colour",
+   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
+   "k": "페라리 사장, 논란의 전기차를 잘못된 색상으로 출시했다고 밝혀"
   },
   {
    "s": "BBC",
    "t": "Iran in public shutdown over flu outbreak and gas shortages",
-   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
   },
   {
    "s": "CNBC",
    "t": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-   "u": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html"
+   "u": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+   "k": "자동차 대기업 스텔란티스의 주가가 2021년 합병 이후 최저 수준을 기록했습니다. 투자자들이 스텔란티스의 회복 가능성에 의문을 제기하고 있기 때문입니다."
   },
   {
    "s": "CNBC",
    "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
   },
   {
    "s": "Guardian",
-   "t": "JCB boss called to answer questions from MPs over claims its diggers are sold to Russia – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/09/spotify-cut-400-jobs-asian-markets-slide-worries-nvidia-ai-boom-jcb-federal-reserve-rate-hike-live-updates"
+   "t": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "k": "뉴욕타임스, 일론 머스크의 AI 기업을 저작권 침해로 고소"
   },
   {
    "s": "MarketWatch",
-   "t": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
-   "u": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories"
+   "t": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
+   "u": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5?mod=mw_rss_topstories",
+   "k": "크리스틴 위그, 파사데나의 멋진 주택을 460만 달러에 손해를 감수하고 매각"
   },
   {
    "s": "Moscow Times",
    "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
+   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
   },
   {
    "s": "TASS",
-   "t": "Non-repayable contributions from businesses to federal budget reach $6.63 bln",
-   "u": "https://tass.com/economy/2231739"
+   "t": "West resists establishment of fair balance in global economy — Lavrov",
+   "u": "https://tass.com/politics/2231769",
+   "k": "서방, 세계 경제에서 공정한 균형 확립에 저항 — 라브로프"
   },
   {
    "s": "Al Jazeera",
-   "t": "Lebanon in crisis: Do escalating protests mark a point of no return?",
-   "u": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss"
+   "t": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+   "u": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+   "k": "Microsoft가 경고하는 AI '언어'인 뉴럴리스(neuralese)란 무엇인가요?"
   },
   {
    "s": "Arab News",
    "t": "GCC economies poised for strong 2027 rebound, set to lift bank credit growth: S&P Global",
-   "u": "https://www.arabnews.com/business/gcc-economies-poised-for-strong-2027-rebound-set-to-lift-bank-credit-growth-sp-global-3015753"
+   "u": "https://www.arabnews.com/business/gcc-economies-poised-for-strong-2027-rebound-set-to-lift-bank-credit-growth-sp-global-3015753",
+   "k": "S&P 글로벌, GCC 경제가 2027년 강력한 반등을 준비 중이며 은행 신용 성장을 촉진할 것으로 전망"
   },
   {
    "s": "CNA",
-   "t": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
-   "u": "https://www.channelnewsasia.com/business/boj-seen-raising-rates-2-september-ex-central-bank-executive-says-6649021"
+   "t": "UN human rights chief urges AI regulation amid growing risk concerns",
+   "u": "https://www.channelnewsasia.com/business/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-6650846",
+   "k": "UN 인권최고대표, 위험에 대한 우려가 커지는 가운데 AI 규제를 촉구하다"
   },
   {
    "s": "Straits Times",
-   "t": "Hong Kong passes tax-break Bill in major boost for hedge funds",
-   "u": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds"
+   "t": "Chinese CEO charged by US for illegal Nvidia shipments held director role at S’pore firm for 5 years",
+   "u": "https://www.straitstimes.com/business/economy/chinese-ceo-charged-by-us-for-illegal-nvidia-shipments-held-director-role-at-spore-firm-for-5-years",
+   "k": "미국이 엔비디아 제품 불법 수출 혐의로 기소한 중국 CEO, 5년간 싱가포르 기업에서 이사직 역임"
   },
   {
    "s": "Bangkok Post",
    "t": "PTT Group to buy 100 tonnes of longan to ease oversupply",
-   "u": "https://www.bangkokpost.com/business/general/3369290/ptt-group-to-buy-100-tonnes-of-longan-to-ease-oversupply"
+   "u": "https://www.bangkokpost.com/business/general/3369290/ptt-group-to-buy-100-tonnes-of-longan-to-ease-oversupply",
+   "k": "PTT 그룹, 과잉 공급 완화를 위해 용안 100톤 구매 예정"
   },
   {
    "s": "Euronews",
    "t": "Europe must break its fossil fuel dependency – or be broken by it",
-   "u": "https://www.euronews.com/2026/12/09/europe-must-break-its-fossil-fuel-dependency-or-be-broken-by-it"
+   "u": "https://www.euronews.com/2026/12/09/europe-must-break-its-fossil-fuel-dependency-or-be-broken-by-it",
+   "k": "유럽은 화석 연료 의존성을 탈피해야 합니다. 그렇지 않으면 화석 연료에 의해 파괴될 것입니다."
   },
   {
    "s": "MercoPress",
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml"
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
+   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
   },
   {
    "s": "SCMP",
-   "t": "‘This is not a bad sign’: Hong Kong’s IPO market forecast to weather a softer 2027",
-   "u": "https://www.scmp.com/business/markets/article/3377420/not-bad-sign-hong-kongs-ipo-market-forecast-weather-softer-2027"
+   "t": "Tesla posts a sales rebound in China, easing downturn concern in world’s largest EV market",
+   "u": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
+   "k": "테슬라, 중국에서 판매 회복세 보여 세계 최대 전기차 시장의 침체 우려 완화"
   },
   {
    "s": "Economic Times",
    "t": "Wangchuk's HIAL gets final notice from tax body",
-   "u": "https://economictimes.indiatimes.com/news/india/sonam-wangchuks-hial-gets-final-notice-from-ladakh-tax-department-over-rs-18-18-crore-contracts-faces-legal-action-threat/articleshow/136586857.cms"
+   "u": "https://economictimes.indiatimes.com/news/india/sonam-wangchuks-hial-gets-final-notice-from-ladakh-tax-department-over-rs-18-18-crore-contracts-faces-legal-action-threat/articleshow/136586857.cms",
+   "k": "왕축의 HIAL, 세무 당국으로부터 최종 통지서 받음"
   },
   {
    "s": "CNN",
-   "t": "Pilots struggling with mental health issues fear it could ground them",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODU2SGhTMXZ3ZUVuZzNLQmhhV3Z4VDdoS2NvQWhaNlZnekpWcUR0UERGRWpZcmtHcDRJclYxbG5JN0VmLWVkUlM4Y1k1NFVXMm43NUZEbG5qYjFHcGJpUnR4Wm9pdEc2TG1xLWhkQUVfSkRPaXd5WmpiQkVLcWZiM1gzaFBabVBBVXlTQld5XzVZaGRMYWpUQXMxZDR5cmgzamZLYnRoOFdUdw?oc=5"
+   "t": "Trump aide emailed Fed’s board urging lower rates",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5",
+   "k": "트럼프 대통령 보좌관, 연준 이사회에 금리 인하 촉구 이메일 발송"
   },
   {
    "s": "BBC",
-   "t": "Anthropic blocks Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+   "t": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "BBC",
    "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+   "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+   "k": "Nvidia 칩을 중국으로 유출하기 위한 공모 혐의로 기소된 메가스피드(Megaspeed) 관련 임원"
   },
   {
    "s": "CNBC",
    "t": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
-   "u": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+   "u": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+   "k": "FBI, \"AI가 공격 속도를 높이면서 해커들이 3시간 이내에 공격할 수 있게 됐다\"고 경고"
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
   },
   {
    "s": "Guardian",
-   "t": "‘Rent on steroids’: the YouTubers teaching landlords how to cash in on homelessness crisis",
-   "u": "https://www.theguardian.com/society/2026/dec/09/homelessness-tycoons-temporary-accomodation-councils"
+   "t": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+   "u": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+   "k": "킷캣 소유주 네슬레, 해커들이 '8천만 달러를 요구하는' 사이버 공격 조사 중"
   },
   {
    "s": "MarketWatch",
-   "t": "How to stop money anxiety from ruining your holidays",
-   "u": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories"
+   "t": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+   "k": "사이버 보안주가 호황을 누리고 있습니다. 마이클 버리가 가장 큰 수혜주 두 곳에 대해 공매도에 나서는 이유를 알아보겠습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
-   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474"
+   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474",
+   "k": "푸틴 대통령, ING 은행의 러시아 자회사 매각 승인"
   },
   {
    "s": "TASS",
-   "t": "Trump’s media company shares fall to record low amid Bitcoin price collapse — FT",
-   "u": "https://tass.com/economy/2231721"
+   "t": "Non-repayable contributions from businesses to federal budget reach $6.63 bln",
+   "u": "https://tass.com/economy/2231739",
+   "k": "기업의 연방 예산에 대한 비상환성 기여금이 66억 3천만 달러에 달함"
   },
   {
    "s": "Al Jazeera",
-   "t": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
-   "u": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss"
-  },
-  {
-   "s": "Arab News",
-   "t": "World Bank’s Ousmane Dione: Water vital for ‘survival’ and reforms urgently needed",
-   "u": "https://www.arabnews.com/middle-east/world-banks-ousmane-dione-water-vital-for-survival-and-reforms-urgently-needed-3015765"
+   "t": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+   "u": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
+   "k": "위기에 처한 레바논: 격화되는 시위가 돌이킬 수 없는 지점을 의미하는가?"
   }
  ]
 }
