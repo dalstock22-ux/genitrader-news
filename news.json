@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:02:25+09:00",
+  "updated": "2026-12-09T15:57:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,41 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "퇴직연금 수익률 담합 의혹…공정위, 대형 증권사 6곳 조사",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209137900002",
+      "published": "2026-12-09T15:49:27+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[특징주] 한화오션, 3.2조 대형 수주에 1.5%↑…상승폭은 줄어(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209057651008",
+      "published": "2026-12-09T15:48:22+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "북악산 자락 정릉동, 높이 규제 완화…885가구 숲세권 단지 조성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612099163i",
+      "published": "2026-12-09T13:59:35+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "한미글로벌, 부사장 2명 승진…SMR 사업 조직 신설",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612099126i",
+      "published": "2026-12-09T13:57:14+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "젠슨 황 스캔들 후폭풍 어디까지…몸값 두 배 뛴 '귀하신 몸'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612098319i",
+      "published": "2026-12-09T12:56:45+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "국고채 금리 대체로 상승…3년물 장중 연 3.683%",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261209089000008",
@@ -59,6 +94,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261209078000008",
       "published": "2026-12-09T11:07:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 관세 위협에…베트남, 1.2조원 '초고층 트럼프타워' 짓는다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612098516i",
+      "published": "2026-12-09T11:04:26+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120872571",
       "published": "2026-12-08T17:06:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한국증권학회 창립 50주년 기념식…\"깊이 있는 정책 제안할 것\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208090900008",
-      "published": "2026-12-08T17:00:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리, 외인 순매수·내년 발행 비중 대기에 하락(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208153151008",
-      "published": "2026-12-08T16:54:20+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "서울정비구역 63곳 세입자비율 68%…경실련 \"전셋값에 재정착 난항\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208098300004",
-      "published": "2026-12-08T12:58:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "최태원 \"인재 양성으로 대구 명성 이어야…AX대학 고민\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208099100003",
-      "published": "2026-12-08T12:54:07+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 국무부도 털렸다…해킹에 해외 지급 시스템 중단",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120863487",
-      "published": "2026-12-08T11:51:44+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "부동산마케팅협회, 343개사 참여 프롭테크포럼과 AI 전환 협약",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612086265i",
-      "published": "2026-12-08T11:12:30+09:00"
     }
   ]
 }
