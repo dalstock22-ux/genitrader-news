@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:08+09:00",
+ "updated": "2026-12-09T09:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
-   "u": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-   "k": "삼성, AI 냉각 기술 강화 차원에서 145억 달러에 모덱서스 솔루션 인수"
+   "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "u": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "k": "Nvidia 기술을 중국으로 유출하려는 음모 혐의로 기소된 중국인 CEO"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
+   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
   },
   {
    "s": "Moscow Times",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
-   "k": "친팔레스타인 활동가가 이스라엘에 무기를 공급하는 공장의 창문을 부쉈습니다."
+   "t": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+   "u": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
+   "k": "항구, 금, 권력: 아프리카에서 확대되는 UAE의 역할 속으로"
   },
   {
    "s": "Arab News",
@@ -76,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
-   "u": "https://www.channelnewsasia.com/business/south-korean-won-remains-undervalued-despite-rally-two-year-high-sp-economist-says-6642071",
-   "k": "S&P 이코노미스트, \"원화 가치, 2년 만에 최고치로 상승했음에도 여전히 저평가\""
+   "t": "Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says",
+   "u": "https://www.channelnewsasia.com/business/trump-ai-task-force-host-cybersecurity-roundtable-critical-infrastructure-executives-official-says-6642106",
+   "k": "트럼프 AI 태스크포스, 핵심 인프라 임원들과 사이버 보안 라운드테이블 개최 예정이라고 관계자 전해"
   },
   {
    "s": "Straits Times",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Policy overhaul to unlock independent power vendors",
-   "u": "https://www.bangkokpost.com/business/general/3369114/policy-overhaul-to-unlock-independent-power-vendors",
-   "k": "독립 전력 공급업체의 진입을 위한 정책 개편"
+   "t": "BDMS tightens security after data leak",
+   "u": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak",
+   "k": "BDMS, 데이터 유출 후 보안 강화"
   },
   {
    "s": "Euronews",
@@ -118,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Japan's chip giants get India's big ask",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms",
-   "k": "일본의 반도체 대기업들이 인도로부터 큰 요청을 받다"
+   "t": "ET CEO Roundtable: AI's impact on Indian IT cos",
+   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/et-ceo-roundtable-how-world-stays-a-step-ahead-of-tech-evolution/articleshow/136572503.cms",
+   "k": "ET CEO 원탁 회의: AI가 인도 IT 기업에 미치는 영향"
   },
   {
    "s": "CNN",
@@ -166,9 +166,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-   "u": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
-   "k": "애널리스트는 SpaceX와의 합병이 무산된 지금, 테슬라 주가가 26% 더 하락할 수 있다고 말합니다."
+   "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+   "u": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "k": "Lululemon은 이번 연말연시 시즌을 힘겹게 시작했습니다."
   },
   {
    "s": "Moscow Times",
