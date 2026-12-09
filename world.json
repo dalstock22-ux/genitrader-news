@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-10T00:38+09:00",
+ "updated": "2026-12-10T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "WMT Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5",
-   "k": "WMT 주가 시세 및 전망"
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5"
   },
   {
    "s": "CNN",
    "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
-   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5"
   },
   {
    "s": "BBC",
    "t": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-   "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
-   "k": "트럼프 대통령이 금리 인하를 요구하는 가운데 연준은 금리 인상을 예상하고 있습니다. 그 의미는 다음과 같습니다."
+   "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o"
   },
   {
    "s": "BBC",
    "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
   },
   {
    "s": "CNBC",
    "t": "Options traders see historic earnings move for this Nvidia-linked giant",
-   "u": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-   "k": "옵션 트레이더들은 이 엔비디아 관련 대기업의 사상적인 실적 변동을 주목하고 있습니다."
+   "u": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html"
   },
   {
    "s": "CNBC",
    "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
+   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
   },
   {
    "s": "Guardian",
-   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
+   "t": "‘Why am I doing your job for you?’ How the music industry is exploiting unpaid fans for their expertise",
+   "u": "https://www.theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour"
   },
   {
    "s": "MarketWatch",
    "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
+   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
-   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
   },
   {
    "s": "TASS",
    "t": "Price of Bitcoin up by more than 6% to over $50,000",
-   "u": "https://tass.com/economy/2232071",
-   "k": "비트코인 가격이 6% 이상 상승하여 5만 달러를 초과했습니다."
+   "u": "https://tass.com/economy/2232071"
   },
   {
    "s": "Al Jazeera",
    "t": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
-   "u": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
-   "k": "메가스피드, 엔비디아 스캔들 피의자인 중국 사업가와의 연관성 부인"
+   "u": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Development of Saudi Arabia's defense industry is a national priority; WDS top official",
-   "u": "https://www.arabnews.com/saudi-arabia/development-of-saudi-arabias-defense-industry-is-a-national-priority-wds-top-official-3015812",
-   "k": "사우디아라비아 방위 산업의 발전은 국가적 우선순위입니다. - WDS 고위 관계자"
+   "u": "https://www.arabnews.com/saudi-arabia/development-of-saudi-arabias-defense-industry-is-a-national-priority-wds-top-official-3015812"
   },
   {
    "s": "CNA",
    "t": "UK investigates Meta over alleged curbs on rival AI assistants on WhatsApp",
-   "u": "https://www.channelnewsasia.com/business/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-6659006",
-   "k": "영국, WhatsApp에서 경쟁사 AI 어시스턴트에 대한 제한 조치 의혹으로 Meta 조사"
+   "u": "https://www.channelnewsasia.com/business/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-6659006"
   },
   {
    "s": "Straits Times",
    "t": "Megaspeed says it never authorised Chinese businessman Shuwei Shao to act on its behalf",
-   "u": "https://www.straitstimes.com/business/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf",
-   "k": "메가스피드는 중국인 사업가인 슈웨이 샤오(Shuwei Shao)에게 자사 대리인으로서 활동하도록 승인한 적이 없다고 밝혔습니다."
+   "u": "https://www.straitstimes.com/business/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf"
   },
   {
    "s": "Bangkok Post",
    "t": "CPF’s “Partner to Grow” Initiative Strengthens Supply Chain Sustainability Amid New World Orders",
-   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders",
-   "k": "CPF의 '성장을 위한 파트너십(Partner to Grow)' 이니셔티브, 새로운 세계 질서 속에서 공급망 지속 가능성 강화"
+   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders"
   },
   {
    "s": "Euronews",
    "t": "Web Summit reports record €101 million in revenue for 2025, nearly six times its 2020 level",
-   "u": "https://www.euronews.com/2026/12/09/web-summit-reports-record-101-million-in-revenue-for-2025-nearly-six-times-its-2020-level",
-   "k": "Web Summit, 2025년 매출 1억 100만 유로 기록 전망, 2020년 대비 거의 6배 증가"
+   "u": "https://www.euronews.com/2026/12/09/web-summit-reports-record-101-million-in-revenue-for-2025-nearly-six-times-its-2020-level"
   },
   {
    "s": "MercoPress",
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
-   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml"
   },
   {
    "s": "SCMP",
    "t": "Hong Kong passes bill to give fund managers tax breaks on carried interest",
-   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
-   "k": "홍콩, 캐리드 인터레스트에 대한 펀드 매니저의 세금 감면을 위한 법안 통과"
+   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest"
   },
   {
    "s": "Economic Times",
    "t": "Hardeep Puri says oil discovery is almost here",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/hardeep-singh-puri-says-indias-oil-gas-discovery-is-almost-here-minister-reveals-how-the-country-is-going-all-out-to-find-its-next-big-energy-jackpot/articleshow/136594878.cms",
-   "k": "하르딥 푸리 장관, 석유 발견 임박했다고 밝혀"
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/hardeep-singh-puri-says-indias-oil-gas-discovery-is-almost-here-minister-reveals-how-the-country-is-going-all-out-to-find-its-next-big-energy-jackpot/articleshow/136594878.cms"
   },
   {
    "s": "CNN",
    "t": "Smoke seen rising near Riyadh’s Kingdom Center Tower after suspected Houthi attack",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5",
-   "k": "후티 반군의 공격이 의심되는 가운데 리야드의 킹덤 센터 타워 근처에서 연기가 피어오르는 모습"
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5"
   },
   {
    "s": "CNN",
    "t": "Will the government shut down? What to know as funding deadline looms",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
-   "k": "정부 업무가 중단될까요? 예산안 통과 시한이 다가옴에 따라 알아두어야 할 사항"
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5"
   },
   {
    "s": "BBC",
    "t": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-   "u": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo",
-   "k": "맨체스터 시티 스캔들에 아부다비가 침묵으로 일관하는 이유"
+   "u": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo"
   },
   {
    "s": "BBC",
    "t": "Iran in public shutdown over flu outbreak and gas shortages",
-   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
   },
   {
    "s": "CNBC",
    "t": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-   "u": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-   "k": "트럼프 대통령의 보좌관인 나탈리 하프가 연방준비제도이사회 위원들에게 이메일을 보내 금리 인하를 요구했습니다."
+   "u": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
   },
   {
    "s": "Guardian",
-   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
-   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
-   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
+   "t": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump"
   },
   {
    "s": "MarketWatch",
    "t": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-   "u": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
-   "k": "저는 화가 나서 직장을 그만두고 401(k) 퇴직연금으로 생활하고 싶습니다. 30세에 이렇게 하는 것이 나쁜 생각일까요?"
+   "u": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
-   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
   },
   {
    "s": "TASS",
    "t": "Bank of Russia lowers dollar exchange rate to 82.8 rubles for December 10",
-   "u": "https://tass.com/economy/2232069",
-   "k": "러시아 중앙은행, 12월 10일 달러 환율을 82.8루블로 하향 조정"
+   "u": "https://tass.com/economy/2232069"
   }
  ]
 }
