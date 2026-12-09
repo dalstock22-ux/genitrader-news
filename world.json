@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-09T20:08+09:00",
+ "updated": "2026-12-09T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "See how data centers are building their own power plants to fuel AI energy needs",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLW9VaEllN1lmR2VPckE2ak9lSENsU2xIZGUyQzJKQUhEaUpFb3UxRk4xTG5VSjJ1SzJwQkhJRk5vMkFFdEJHTi1fd1RhVlBVaHA1NVBUcVBFQlBNVVY2TVNQdk05VVVhUms2V3AwaXVoemZ0c1JZYXJoNFBfWUFMOTVCNFRJMnFT?oc=5",
-   "k": "데이터 센터가 AI 에너지 수요를 충족하기 위해 자체 발전소를 건설하는 방법을 알아보세요."
-  },
   {
    "s": "CNN",
    "t": "WMT Stock Quote Price and Forecast",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-   "u": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-   "k": "Spotify, 직원 5% 감축 예정, 2027년 추가 감축 전망"
+   "t": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+   "u": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+   "k": "정치적 불확실성과 예산안 논쟁의 격화 속에서 프랑스 채권 시장에 다시 혼란이 발생"
   },
   {
    "s": "CNBC",
@@ -46,39 +40,39 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
-   "u": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
-   "k": "엔비디아의 분기보고서(10-Q) 제출 기한이 오늘입니다. 무엇이 걸려 있는지 알아보겠습니다."
+   "t": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+   "k": "사이버 보안주가 호황을 누리고 있습니다. 마이클 버리가 가장 큰 수혜주 두 곳에 대해 공매도에 나서는 이유를 알아보겠습니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
-   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
+   "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
+   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
   },
   {
    "s": "TASS",
-   "t": "AmurExpo Russian-Chinese Economic Forum to be held May 27-30, 2027",
-   "u": "https://tass.com/economy/2231835",
-   "k": "2027년 5월 27~30일, 아무르엑스포(AmurExpo) 한-중 경제 포럼 개최 예정"
+   "t": "Russia consistently strengthens economic, technological sovereignty — Lavrov",
+   "u": "https://tass.com/politics/2231907",
+   "k": "러시아, 경제·기술 주권 지속적으로 강화 — 라브로프 장관"
   },
   {
    "s": "Al Jazeera",
-   "t": "Why Pakistan is battling a wheat crisis despite being a major producer",
-   "u": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer?traffic_source=rss",
-   "k": "파키스탄이 주요 생산국임에도 불구하고 밀 위기를 겪고 있는 이유"
+   "t": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
+   "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
+   "k": "이란의 아라그치 외무장관, 국경, 석유, 쿠르드족 단체 논의를 위해 이라크 방문"
   },
   {
    "s": "Arab News",
-   "t": "GCC economies poised for strong 2027 rebound, set to lift bank credit growth: S&P Global",
-   "u": "https://www.arabnews.com/business/gcc-economies-poised-for-strong-2027-rebound-set-to-lift-bank-credit-growth-sp-global-3015753",
-   "k": "S&P 글로벌, GCC 경제가 2027년 강력한 반등을 준비 중이며 은행 신용 성장을 촉진할 것으로 전망"
+   "t": "US eases Syria export controls, widening access to commercial goods",
+   "u": "https://www.arabnews.com/business/us-eases-syria-export-controls-widening-access-to-commercial-goods-3015767",
+   "k": "미국, 시리아 수출 통제 완화로 상업용품 접근 확대"
   },
   {
    "s": "CNA",
-   "t": "Iran shuts govt to conserve fuel as war strains energy supplies",
-   "u": "https://www.channelnewsasia.com/world/iran-government-shuts-down-conserve-fuel-6652096",
-   "k": "이란, 전쟁으로 인한 에너지 공급난에 대비해 정부 기관 문 닫아"
+   "t": "Analysis:Corporate resistance tests SEC's vision for blockchain-based stock trading",
+   "u": "https://www.channelnewsasia.com/business/analysiscorporate-resistance-tests-secs-vision-blockchain-based-stock-trading-6652991",
+   "k": "분석: 블록체인 기반 주식 거래에 대한 SEC의 비전에 대한 기업의 저항 테스트"
   },
   {
    "s": "Straits Times",
@@ -88,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "PTT Group to buy 100 tonnes of longan to ease oversupply",
-   "u": "https://www.bangkokpost.com/business/general/3369290/ptt-group-to-buy-100-tonnes-of-longan-to-ease-oversupply",
-   "k": "PTT 그룹, 과잉 공급 완화를 위해 용안 100톤 구매 예정"
+   "t": "CPF’s “Partner to Grow” Initiative Strengthens Supply Chain Sustainability Amid New World Orders",
+   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders",
+   "k": "CPF의 '성장을 위한 파트너십(Partner to Grow)' 이니셔티브, 새로운 세계 질서 속에서 공급망 지속 가능성 강화"
   },
   {
    "s": "Euronews",
@@ -118,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "North Korea asks citizens to fund Kim's warship push",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/north-koreas-citizens-are-being-asked-to-fund-warships-as-kim-steps-up-naval-ambitions/articleshow/136587205.cms",
-   "k": "북한, 김정은의 군함 건조 계획에 자금 지원을 국민에게 요청"
+   "t": "Forget flight booking hacks! Do this to check price",
+   "u": "https://economictimes.indiatimes.com/wealth/spend/tuesday-wednesday-bookings-for-cheaper-flights-airlines-calculate-flight-costs-best-deals-new-airfare-rules-2026/articleshow/136562006.cms",
+   "k": "항공권 예약 꿀팁은 이제 그만! 가격을 확인하려면 이렇게 하세요"
   },
   {
    "s": "CNN",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-   "u": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-   "k": "자동차 대기업 스텔란티스의 주가가 2021년 합병 이후 최저 수준을 기록했습니다. 투자자들이 스텔란티스의 회복 가능성에 의문을 제기하고 있기 때문입니다."
+   "t": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "u": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "k": "Spotify, 직원 5% 감축 예정, 2027년 추가 감축 전망"
   },
   {
    "s": "CNBC",
@@ -154,33 +148,39 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-   "k": "저는 68세의 은퇴자이며 연간 98,000달러로 생활하고 있습니다. 40만 달러의 일시불 합의금이 세금으로 인해 저를 파산시킬까요?"
+   "t": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
+   "u": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+   "k": "Microsoft는 20만 명의 직원과 비교해 100만 개의 AI 에이전트를 운영하고 있습니다. Microsoft의 보안 책임자는 최첨단 AI 연구소가 사이버 보안 전쟁에서 승리하지 못할 것이라고 말합니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
-   "u": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474",
-   "k": "푸틴 대통령, ING 은행의 러시아 자회사 매각 승인"
+   "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
+   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
   },
   {
    "s": "TASS",
-   "t": "Europe sets daily record for gas withdrawals from storage in December",
-   "u": "https://tass.com/economy/2231827",
-   "k": "유럽, 12월 가스 저장량 인출량 일일 최고 기록 경신"
+   "t": "AmurExpo Russian-Chinese Economic Forum to be held May 27-30, 2027",
+   "u": "https://tass.com/economy/2231835",
+   "k": "2027년 5월 27~30일, 아무르엑스포(AmurExpo) 한-중 경제 포럼 개최 예정"
   },
   {
    "s": "Al Jazeera",
-   "t": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
-   "u": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
-   "k": "Microsoft가 경고하는 AI '언어'인 뉴럴리스(neuralese)란 무엇인가요?"
+   "t": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+   "u": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+   "k": "이란의 석유 거래에 대한 미국의 새로운 제재: 그 내용은 무엇이며, 누구를 대상으로 하는가?"
   },
   {
    "s": "Arab News",
-   "t": "World Bank’s Ousmane Dione: Water vital for ‘survival’ and reforms urgently needed",
-   "u": "https://www.arabnews.com/middle-east/world-banks-ousmane-dione-water-vital-for-survival-and-reforms-urgently-needed-3015765",
-   "k": "세계은행의 우스만 디오네: '생존'에 필수적인 물과 시급히 필요한 개혁"
+   "t": "GCC economies poised for strong 2027 rebound, set to lift bank credit growth: S&P Global",
+   "u": "https://www.arabnews.com/business/gcc-economies-poised-for-strong-2027-rebound-set-to-lift-bank-credit-growth-sp-global-3015753",
+   "k": "S&P 글로벌, GCC 경제가 2027년 강력한 반등을 준비 중이며 은행 신용 성장을 촉진할 것으로 전망"
+  },
+  {
+   "s": "CNA",
+   "t": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports",
+   "u": "https://www.channelnewsasia.com/business/trump-administration-seeks-ai-cybersecurity-engineers-protect-federal-systems-axios-reports-6652996",
+   "k": "트럼프 행정부, 연방 시스템 보호를 위해 AI 사이버 보안 엔지니어 채용 추진 - Axios 보도"
   }
  ]
 }
