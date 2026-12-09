@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-09T21:38+09:00",
+ "updated": "2026-12-09T21:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "WMT Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5",
-   "k": "WMT 주가 시세 및 전망"
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5"
   },
   {
    "s": "BBC",
    "t": "L&G confirms it will lose more than 300 staff",
-   "u": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o",
-   "k": "L&G, 300명 이상의 직원 감축 확정"
+   "u": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o"
   },
   {
    "s": "BBC",
    "t": "Iran in public shutdown over flu outbreak and gas shortages",
-   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
   },
   {
    "s": "CNBC",
    "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
+   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
   },
   {
    "s": "Guardian",
-   "t": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
+   "t": "JCB boss faces questioning by MPs over Russian war equipment claims",
+   "u": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims"
   },
   {
    "s": "MarketWatch",
    "t": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-   "u": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "k": "기술주를 제외하면, 미국 주식은 이번 분기에 실제로 선전하고 있습니다."
+   "u": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
-   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
   },
   {
    "s": "TASS",
    "t": "Japan expands military-technical activities with NATO’s assistance — Russian diplomat",
-   "u": "https://tass.com/politics/2231951",
-   "k": "일본, 나토의 지원을 받아 군사 기술 활동 확대 — 러시아 외교관"
+   "u": "https://tass.com/politics/2231951"
   },
   {
    "s": "Al Jazeera",
    "t": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
-   "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
-   "k": "이란의 아라그치 외무장관, 국경, 석유, 쿠르드족 단체 논의를 위해 이라크 방문"
+   "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Saudi PIF-backed GPLC to expand partnerships across 8 business areas",
-   "u": "https://www.arabnews.com/business/saudi-pif-backed-gplc-to-expand-partnerships-across-8-business-areas-3015787",
-   "k": "사우디 PIF의 지원을 받는 GPLC, 8개 사업 분야에서 파트너십 확대"
+   "t": "Saudi Gold Refinery secures its first license in Egypt under a plan to invest $200m",
+   "u": "https://www.arabnews.com/business/saudi-gold-refinery-secures-its-first-license-in-egypt-under-a-plan-to-invest-200m-3015786"
   },
   {
    "s": "CNA",
    "t": "Three portfolio plays for investors looking beyond the AI whiplash",
-   "u": "https://www.channelnewsasia.com/business/three-portfolio-plays-investors-looking-beyond-ai-whiplash-6654651",
-   "k": "AI 충격파 너머를 내다보는 투자자를 위한 세 가지 포트폴리오 전략"
+   "u": "https://www.channelnewsasia.com/business/three-portfolio-plays-investors-looking-beyond-ai-whiplash-6654651"
   },
   {
    "s": "Straits Times",
    "t": "Stock on the move: AEM falls nearly 14% after Jefferies downgrade over market share threat",
-   "u": "https://www.straitstimes.com/business/stock-on-the-move-aem-falls-nearly-14-after-jefferies-downgrade-over-market-share-threat",
-   "k": "주가 변동: 제프리스가 시장 점유율 위협을 이유로 등급을 하향 조정하자 AEM 주가가 14% 가까이 하락"
+   "u": "https://www.straitstimes.com/business/stock-on-the-move-aem-falls-nearly-14-after-jefferies-downgrade-over-market-share-threat"
   },
   {
    "s": "Bangkok Post",
    "t": "CPF’s “Partner to Grow” Initiative Strengthens Supply Chain Sustainability Amid New World Orders",
-   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders",
-   "k": "CPF의 '성장을 위한 파트너십(Partner to Grow)' 이니셔티브, 새로운 세계 질서 속에서 공급망 지속 가능성 강화"
+   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders"
   },
   {
    "s": "Euronews",
    "t": "Spotify to cut 400 jobs and plans to close Dutch office",
-   "u": "https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office",
-   "k": "Spotify, 400명 감원 및 네덜란드 사무소 폐쇄 계획"
+   "u": "https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office"
   },
   {
    "s": "MercoPress",
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
-   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml"
   },
   {
    "s": "SCMP",
    "t": "Hong Kong passes bill to give fund managers tax breaks on carried interest",
-   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
-   "k": "홍콩, 캐리드 인터레스트에 대한 펀드 매니저의 세금 감면을 위한 법안 통과"
+   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest"
   },
   {
    "s": "Economic Times",
-   "t": "Advance tax deadline in Dec 15: Who needs to pay",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/advance-tax-payment-december-15-deadline-who-needs-to-pay-how-much-is-due-and-who-is-exempt/articleshow/136591868.cms",
-   "k": "12월 15일 선납세 마감일: 납부 대상자"
+   "t": "NYU’s Gary Marcus flags AI’s cyber threat",
+   "u": "https://economictimes.indiatimes.com/ai/ai-insights/gitex-2026-nyus-gary-marcus-warns-ai-may-have-pushed-cybersecurity-into-its-most-dangerous-moment/articleshow/136591118.cms"
   },
   {
    "s": "CNN",
    "t": "Smoke seen rising near Riyadh’s Kingdom Center Tower after suspected Houthi attack",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5",
-   "k": "후티 반군의 공격이 의심되는 가운데 리야드의 킹덤 센터 타워 근처에서 연기가 피어오르는 모습"
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5"
   },
   {
    "s": "BBC",
    "t": "Ferrari boss says controversial EV was launched in wrong colour",
-   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
-   "k": "페라리 사장, 논란의 전기차를 잘못된 색상으로 출시했다고 밝혀"
+   "u": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o"
   },
   {
    "s": "BBC",
    "t": "TikTok first company to be fined under Australia's social media ban",
-   "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
-   "k": "TikTok, 호주 소셜 미디어 금지 조치에 따라 처음으로 벌금 부과된 기업"
+   "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
   },
   {
    "s": "CNBC",
    "t": "French biotech Inventiva stock falls 86% after liver disease trial setback",
-   "u": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
-   "k": "프랑스 생명공학 기업 인벤티바(Inventiva), 간질환 임상시험 실패로 주가 86% 하락"
+   "u": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html"
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
   },
   {
    "s": "Guardian",
-   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
-   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
-   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
+   "t": "Volkswagen offers employees ‘sprint bonus’ to leave as carmaker struggles to compete with China",
+   "u": "https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china"
   },
   {
    "s": "MarketWatch",
    "t": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
-   "u": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
-   "k": "연준 결정일에 다우지수와 S&P 500지수가 '데드시크로스'를 맞이할 가능성이 있는 이유"
+   "u": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
-   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
   },
   {
    "s": "TASS",
    "t": "Owners of Lithuanian refinery prepare to lay off 150 people due to new tax",
-   "u": "https://tass.com/economy/2231939",
-   "k": "리투아니아 정유소 소유주, 신규 세금 부과로 인해 150명 감원 준비"
+   "u": "https://tass.com/economy/2231939"
   },
   {
    "s": "Al Jazeera",
    "t": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-   "u": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-   "k": "이란의 석유 거래에 대한 미국의 새로운 제재: 그 내용은 무엇이며, 누구를 대상으로 하는가?"
+   "u": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "US eases Syria export controls, widening access to commercial goods",
-   "u": "https://www.arabnews.com/business/us-eases-syria-export-controls-widening-access-to-commercial-goods-3015767",
-   "k": "미국, 시리아 수출 통제 완화로 상업용품 접근 확대"
+   "t": "Saudi PIF-backed GPLC to expand partnerships across 8 business areas",
+   "u": "https://www.arabnews.com/business/saudi-pif-backed-gplc-to-expand-partnerships-across-8-business-areas-3015787"
   },
   {
    "s": "CNA",
    "t": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case",
-   "u": "https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046",
-   "k": "애플, 스포티파이 사건과 관련해 '놀랍고 전례 없는' 20억 달러의 EU 과징금에 이의 제기"
+   "u": "https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046"
   }
  ]
 }
