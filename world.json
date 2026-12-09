@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-09T22:40+09:00",
+ "updated": "2026-12-09T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "WMT Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NemgtNE5ubzhjTGxSbnpGcTdPSzBWdS1rSmZOMWZCYl9HTmc3ZjhYbkYtbmQtWGpBRElyNjNTM2dGeXNsTnprNmY3QVJkd3c?oc=5",
+   "k": "WMT 주가 시세 및 전망"
+  },
+  {
+   "s": "CNN",
+   "t": "Will the government shut down? What to know as funding deadline looms",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
+   "k": "정부 업무가 중단될까요? 예산안 통과 시한이 다가옴에 따라 알아두어야 할 사항"
   },
   {
    "s": "BBC",
    "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "CNBC",
-   "t": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-   "u": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html"
+   "t": "The AI industry’s era of ‘tremendous self-policing’ is over",
+   "u": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+   "k": "AI 업계의 '엄청난 자율 규제' 시대는 끝났습니다."
   },
   {
    "s": "CNBC",
    "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+   "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "k": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정"
   },
   {
    "s": "Guardian",
-   "t": "Melrose shares jump after FTSE 100 aerospace group receives £8.8bn private equity takeover offer - business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/09/spotify-cut-400-jobs-asian-markets-slide-worries-nvidia-ai-boom-jcb-federal-reserve-rate-hike-live-updates"
+   "t": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
   },
   {
    "s": "MarketWatch",
-   "t": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-   "u": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories"
+   "t": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+   "u": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+   "k": "Petco에 따르면, 반려동물 소유주들이 인플레이션으로 인해 동물병원 방문을 미루고 처방약량을 줄이고 있다고 합니다."
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
+   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
   },
   {
    "s": "TASS",
-   "t": "Northern Arctic University patents water purification technology in mining",
-   "u": "https://tass.com/science/2231975"
+   "t": "Russia’s 2026 GDP growth forecast upgraded to 0.7% from 0.6%",
+   "u": "https://tass.com/economy/2231991",
+   "k": "러시아의 2026년 GDP 성장률 전망치가 0.6%에서 0.7%로 상향 조정되었습니다."
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
-   "u": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss"
+   "t": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
+   "u": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
+   "k": "EU의 무역 '킬 스위치': 억제 수단인가, 무역 전쟁으로 향하는 한 걸음인가?"
   },
   {
    "s": "Arab News",
-   "t": "Mandatory technical accreditation for Riyadh infrastructure contractors to begin next month",
-   "u": "https://www.arabnews.com/saudi-arabia/mandatory-technical-accreditation-for-riyadh-infrastructure-contractors-to-begin-next-month-3015729"
+   "t": "Football, AI, government services top Saudi Arabia’s Google Year in Search 2026",
+   "u": "https://www.arabnews.com/media/football-ai-government-services-top-saudi-arabias-google-year-in-search-2026-3015807",
+   "k": "축구, AI, 정부 서비스가 사우디아라비아의 2023년 Google 검색 동향 1위 차지"
   },
   {
    "s": "CNA",
    "t": "Australian bank confirms cyberattack, as supermarkets also fight hack",
-   "u": "https://www.channelnewsasia.com/asia/australia-bank-cyberattack-supermarkets-woolworths-6656521"
+   "u": "https://www.channelnewsasia.com/world/australia-bank-cyberattack-supermarkets-woolworths-6656521",
+   "k": "호주 은행, 사이버 공격 사실 확인. 슈퍼마켓도 해킹에 맞서 싸워"
   },
   {
    "s": "Straits Times",
-   "t": "MAS can fine errant financial players and revoke licences, but what can clients who lost money do?",
-   "u": "https://www.straitstimes.com/business/mas-can-fine-errant-financial-players-and-revoke-licences-but-what-can-clients-who-lost-money-do"
+   "t": "Singapore’s Temasek plans to add AI exposure after stock sell-off",
+   "u": "https://www.straitstimes.com/business/singapores-temasek-plans-to-add-ai-exposure-after-stock-sell-off",
+   "k": "싱가포르의 테마섹, 주식 매도 후 AI 투자 확대 계획"
   },
   {
    "s": "Bangkok Post",
    "t": "CPF’s “Partner to Grow” Initiative Strengthens Supply Chain Sustainability Amid New World Orders",
-   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders"
+   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders",
+   "k": "CPF의 '성장을 위한 파트너십(Partner to Grow)' 이니셔티브, 새로운 세계 질서 속에서 공급망 지속 가능성 강화"
   },
   {
    "s": "Euronews",
-   "t": "Putin decree lets state seize Russian data centres that refuse to share capacity",
-   "u": "https://www.euronews.com/2026/12/09/putin-decree-lets-state-seize-russian-data-centres-that-refuse-to-share-capacity"
+   "t": "Uzbekistan to become a donor to World Bank development fund in 2028",
+   "u": "https://www.euronews.com/2026/12/09/uzbekistan-to-become-a-donor-to-world-bank-development-fund-in-2028",
+   "k": "우즈베키스탄, 2028년 세계은행 개발기금 공여국이 될 예정"
   },
   {
    "s": "MercoPress",
    "t": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "엘모어 방문 기간 동안 베네수엘라, 영국은행에 보관된 금에 대해 런던에 압박 가해"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei floats sovereign bond buyback after Argentina debt rout",
-   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml"
+   "u": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
+   "k": "밀레이 대통령, 아르헨티나 채무 위기 이후 국채 매입 추진"
   },
   {
    "s": "SCMP",
    "t": "Hong Kong passes bill to give fund managers tax breaks on carried interest",
-   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest"
+   "u": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
+   "k": "홍콩, 캐리드 인터레스트에 대한 펀드 매니저의 세금 감면을 위한 법안 통과"
   },
   {
    "s": "Economic Times",
    "t": "Canara Bank, South Indian Bank revise FD rates",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/canara-bank-south-indian-bank-uco-bank-revise-fd-rates-check-which-bank-is-offering-7-70-rate-to-senior-citizens/articleshow/136592793.cms"
+   "u": "https://economictimes.indiatimes.com/wealth/invest/canara-bank-south-indian-bank-uco-bank-revise-fd-rates-check-which-bank-is-offering-7-70-rate-to-senior-citizens/articleshow/136592793.cms",
+   "k": "카나라 은행, 사우스 인디언 은행의 정기예금 금리 조정"
   },
   {
    "s": "CNN",
    "t": "Smoke seen rising near Riyadh’s Kingdom Center Tower after suspected Houthi attack",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg?oc=5",
+   "k": "후티 반군의 공격이 의심되는 가운데 리야드의 킹덤 센터 타워 근처에서 연기가 피어오르는 모습"
   },
   {
    "s": "BBC",
    "t": "L&G confirms it will lose more than 300 staff",
-   "u": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o"
+   "u": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o",
+   "k": "L&G, 300명 이상의 직원 감축 확정"
   },
   {
    "s": "BBC",
    "t": "Iran in public shutdown over flu outbreak and gas shortages",
-   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
   },
   {
    "s": "CNBC",
-   "t": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-   "u": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+   "t": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+   "u": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "k": "짐 크레이머가 선정한 수요일 주식 시장에서 주목해야 할 10가지 사항"
   },
   {
    "s": "CNBC",
    "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+   "u": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "k": "젠슨 황의 스포트라이트 뒤에 숨겨진 미-중 기술 경쟁의 더 큰 변화"
   },
   {
    "s": "Guardian",
-   "t": "Selling price of builder Berkeley’s London homes falls by almost £100,000",
-   "u": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps"
+   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
+   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
+   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
-   "u": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories"
+   "t": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+   "u": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+   "k": "경쟁사가 간질환 치료제 임상시험 결과를 지연시키면서 이 바이오텍 기업의 주가가 상승하고 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479"
+   "u": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
+   "k": "모스크바 법원, 조직범죄 혐의로 기소된 사업가 마슬로프스키와 야쿠보프스키 무죄 판결"
   },
   {
    "s": "TASS",
-   "t": "German investigators identify suspected Ukrainian saboteurs behind Nord Stream blasts",
-   "u": "https://tass.com/world/2231969"
+   "t": "Northern Arctic University patents water purification technology in mining",
+   "u": "https://tass.com/science/2231975",
+   "k": "노르웨이 북극권 대학교, 광업 분야 수질 정화 기술 특허 출원"
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
-   "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss"
+   "t": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+   "u": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
+   "k": "영국, \"이란이 산업용 기기를 공격한 사이버 공격 배후일 가능성 매우 높다\"고 밝혀"
   },
   {
    "s": "Arab News",
-   "t": "Riyadh municipality uses AI to improve flood response",
-   "u": "https://www.arabnews.com/saudi-arabia/riyadh-municipality-uses-ai-to-improve-flood-response-3015794"
-  },
-  {
-   "s": "CNA",
-   "t": "US Democratic lawmaker presses financial regulators to step up AI scrutiny",
-   "u": "https://www.channelnewsasia.com/business/us-democratic-lawmaker-presses-financial-regulators-step-up-ai-scrutiny-6655986"
+   "t": "Iran shuts govt to conserve fuel as war strains energy supplies",
+   "u": "https://www.arabnews.com/middle-east/iran-shuts-govt-to-conserve-fuel-as-war-strains-energy-supplies-3015808",
+   "k": "이란, 전쟁으로 인한 에너지 공급 차질에 대비해 연료 절약을 위해 정부 기관 문 닫아"
   }
  ]
 }
