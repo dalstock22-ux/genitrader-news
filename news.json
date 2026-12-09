@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:57:01+09:00",
+  "updated": "2026-12-09T18:11:58+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,27 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "허약해진 日체력 '백약이 무효'…\"엔저 탈출은 美에 달렸다\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120900641",
+      "published": "2026-12-09T17:50:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "국고채 금리 하락…FOMC 대기 속 한은 직접 매입 등 영향(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209151551008",
+      "published": "2026-12-09T17:07:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "정부, 보조금 대신 기업 지분투자…내년 4.7조원 규모 사업부터",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209147900002",
+      "published": "2026-12-09T17:00:00+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "퇴직연금 수익률 담합 의혹…공정위, 대형 증권사 6곳 조사",
       "source": "연합뉴스",
@@ -59,6 +80,20 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261209057651008",
       "published": "2026-12-09T15:48:22+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "매물 8만건 쌓인 서울…\"외곽 중저가·공공택지 관심둘만\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120983571",
+      "published": "2026-12-09T15:45:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서초 '디에이치 반포124' 5007가구…분상제 청약 경쟁률에 촉각",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120983641",
+      "published": "2026-12-09T15:42:00+09:00"
     },
     {
       "category": "부동산",
@@ -101,6 +136,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612098516i",
       "published": "2026-12-09T11:04:26+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612098035i",
+      "published": "2026-12-09T10:31:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120874021",
       "published": "2026-12-08T17:38:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "문주장학재단, 첫 '미래디벨로퍼상'…종합대상에 부경대 '복합장묘시설'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612087390i",
-      "published": "2026-12-08T17:34:57+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "전주권, 새롭게 편입…새만금 철도 등 신설",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120873961",
-      "published": "2026-12-08T17:34:42+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"전철역 생긴다고 오르는 건 아냐\"…토지 고수가 알려주는 성공 조건",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611296971i",
-      "published": "2026-12-08T17:30:02+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "3분기 지식산업센터 거래…금리 상승 부담에 35% '뚝'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120872591",
-      "published": "2026-12-08T17:07:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "토허제에 주춤했던 동탄·기흥·구리…지난달 신고가 늘었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120872491",
-      "published": "2026-12-08T17:06:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "분양시장 4개월 연속 '먹구름'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120872571",
-      "published": "2026-12-08T17:06:00+09:00"
     }
   ]
 }
