@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-10T06:38+09:00",
+ "updated": "2026-12-10T07:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "What the latest interest rate hike from the Fed means for your wallet",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0VlMy1DS0M5alg0c0Y3T1lfUVAzendGdU1ZVjMtdVBHRnpPajU3Sm5UZVdaVEt0b2NVMTA1S2xaTFMxNEZtV25qX2xiaEZaWUdveElMNFBfcEs5bmlMbmY2V2tCbzRCSUtTSTRNS3pUeWtBY2ZhOWNoSDVucGh0QTg0Zw?oc=5",
-   "k": "연준의 최근 금리 인상이 지갑에 미치는 영향"
+   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
+   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
+  },
+  {
+   "s": "CNN",
+   "t": "New Jensen Huang polling is bad news for him — and Trump",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxaVdEeVNWbEtzTkthY2ZDbnV2Ry1fZURUQ01hV1d2WGhncG9ScG9sQnZveGIzRnh4dXpleGhYekRXaFVDaWhYVzFwRE85WXQ4VnBxUlZuRnVJU3RfOUJGUlc0TEN0Z29HZW5qVzhXRFkwcElO?oc=5",
+   "k": "젠슨 황의 새로운 여론조사 결과는 그와 트럼프에게 나쁜 소식입니다."
   },
   {
    "s": "BBC",
@@ -16,15 +22,15 @@
   },
   {
    "s": "BBC",
-   "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
+   "t": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+   "k": "미 연방준비제도, 미국 금리 인상 및 2027년 추가 인상 가능성 시사"
   },
   {
    "s": "CNBC",
-   "t": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-   "u": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "k": "브로드컴, AI 칩 매출 245% 급증에 힘입어 실적을 상회하고 강력한 가이던스 제시"
+   "t": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+   "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "k": "Nvidia, 지난주 마감 시한을 넘긴 후 10-Q 보고서 제출 지연"
   },
   {
    "s": "CNBC",
@@ -40,15 +46,21 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-   "u": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-   "k": "연준, 인플레이션과의 싸움에 칼을 빼들다: 내년 금리 인상 3회 전망"
+   "t": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+   "u": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+   "k": "부진한 전망으로 소프트웨어 부문의 침체가 가중되면서 Adobe의 주가가 하락했습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
    "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
    "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
+  },
+  {
+   "s": "TASS",
+   "t": "Zaporozhye nuclear plant suffered short-term loss of external power supply",
+   "u": "https://tass.com/economy/2232125",
+   "k": "자포리자 원자력 발전소, 외부 전력 공급 단기 중단 피해"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
-   "u": "https://www.channelnewsasia.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-6660076",
-   "k": "브로드컴, AI 수요에 힘입어 1분기 매출이 예상치를 상회할 것으로 전망"
+   "t": "How China is adapting to US chip curbs - and whether homegrown alternatives can fill the gap",
+   "u": "https://www.channelnewsasia.com/east-asia/us-china-ai-chip-curbs-nvidia-security-6598876",
+   "k": "중국이 미국 반도체 규제에 적응하는 방법 - 그리고 국산 대체품이 그 공백을 메울 수 있는지 여부"
   },
   {
    "s": "Straits Times",
@@ -76,9 +88,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "CPF’s “Partner to Grow” Initiative Strengthens Supply Chain Sustainability Amid New World Orders",
-   "u": "https://www.bangkokpost.com/business/general/3368559/cpfs-partner-to-grow-initiative-strengthens-supply-chain-sustainability-amid-new-world-orders",
-   "k": "CPF의 '성장을 위한 파트너십(Partner to Grow)' 이니셔티브, 새로운 세계 질서 속에서 공급망 지속 가능성 강화"
+   "t": "Sector preps B10bn for debt purchases",
+   "u": "https://www.bangkokpost.com/business/general/3369759/sector-preps-b10bn-for-debt-purchases",
+   "k": "부채 매입을 위해 100억 파운드 준비하는 부문"
   },
   {
    "s": "Euronews",
@@ -94,9 +106,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Argentina's unconventional oil production now almost triple conventional output",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-unconventional-oil-production-now-almost-triple-conventional-output.phtml",
-   "k": "아르헨티나의 비전통적 석유 생산량은 현재 전통적 생산량의 거의 3배에 달합니다."
+   "t": "Argentina’s industrial output fell 2.7% year-on-year in October, reports INDEC",
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-industrial-output-fell-27-year-on-year-in-october-reports-indec.phtml",
+   "k": "아르헨티나 통계청(INDEC)에 따르면, 아르헨티나의 산업 생산이 10월에 전년 동기 대비 2.7% 감소했다고 합니다."
   },
   {
    "s": "SCMP",
@@ -112,33 +124,21 @@
   },
   {
    "s": "CNN",
-   "t": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28?oc=5",
-   "k": "미국의 경제적 압박이 가중되는 가운데 가스 부족으로 인해 이란이 공공 부문 운영 중단 조치 시행"
-  },
-  {
-   "s": "CNN",
-   "t": "New Jensen Huang polling is bad news for him — and Trump",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxaVdEeVNWbEtzTkthY2ZDbnV2Ry1fZURUQ01hV1d2WGhncG9ScG9sQnZveGIzRnh4dXpleGhYekRXaFVDaWhYVzFwRE85WXQ4VnBxUlZuRnVJU3RfOUJGUlc0TEN0Z29HZW5qVzhXRFkwcElO?oc=5",
-   "k": "젠슨 황의 새로운 여론조사 결과는 그와 트럼프에게 나쁜 소식입니다."
+   "t": "See how data centers are building their own power plants to fuel AI energy needs",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLW9VaEllN1lmR2VPckE2ak9lSENsU2xIZGUyQzJKQUhEaUpFb3UxRk4xTG5VSjJ1SzJwQkhJRk5vMkFFdEJHTi1fd1RhVlBVaHA1NVBUcVBFQlBNVVY2TVNQdk05VVVhUms2V3AwaXVoemZ0c1JZYXJoNFBfWUFMOTVCNFRJMnFT?oc=5",
+   "k": "데이터 센터가 AI 에너지 수요를 충족하기 위해 자체 발전소를 건설하는 방법을 알아보세요."
   },
   {
    "s": "BBC",
-   "t": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-   "k": "미 연방준비제도, 미국 금리 인상 및 2027년 추가 인상 가능성 시사"
-  },
-  {
-   "s": "BBC",
-   "t": "Iran in public shutdown over flu outbreak and gas shortages",
-   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-   "k": "독감 유행과 가스 부족으로 인한 이란의 공공시설 폐쇄"
+   "t": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "CNBC",
-   "t": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
-   "u": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
-   "k": "민주당은 2026년 미국으로 향하는 캐나다 자동차 여행이 트럼프 이전 시기보다 훨씬 적을 것이라고 말합니다."
+   "t": "House advances government shutdown patch, as Senate mulls dueling proposal",
+   "u": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+   "k": "하원이 정부 셧다운 방지안을 상정하고, 상원은 대립하는 안을 검토 중"
   },
   {
    "s": "CNBC",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-   "u": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-   "k": "Petco에 따르면, 반려동물 소유주들이 인플레이션으로 인해 동물병원 방문을 미루고 처방약량을 줄이고 있다고 합니다."
+   "t": "Broadcom’s stock rises as the chip maker expects revenue to double",
+   "u": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "k": "칩 제조업체인 브로드컴이 매출이 두 배로 증가할 것으로 예상하면서 주가가 상승했습니다."
   },
   {
    "s": "Moscow Times",
@@ -172,9 +172,9 @@
   },
   {
    "s": "CNA",
-   "t": "US stocks and yields fall; Fed hikes, signals more rate increases",
-   "u": "https://www.channelnewsasia.com/business/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases-6642396",
-   "k": "미국 주식 및 채권 수익률 하락, 연준 금리 인상 및 추가 인상 시사"
+   "t": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
+   "u": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121",
+   "k": "S&P 500 지수, 연준의 금리 인상 및 추가 인상 예고 후 거의 보합세로 마감"
   },
   {
    "s": "Straits Times",
