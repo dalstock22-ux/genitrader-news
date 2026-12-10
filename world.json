@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T16:08+09:00",
+ "updated": "2026-12-10T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Bakari Sellers: 'Spam the President’s desk with one-issue bills'",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTA3ZjFvMmFoNEU5bHRtQ0Q0cFlvcGhXdHVnelloek9lSUZFQk1OX3Zna2FINTdvbnByNXFLSGVKeXdmZ2JFSk4ySGJrU1BXUFZRWEJzMlNqYThTVHlldDgwS2t5ZVBFSHJuZEZ5c0ZrRkZhOGptOVh2eVlVR29mNmpJRjBPamZCcnBqdmt3Y0ZDSDkxVFFPdHJ5MjBjX0NpUUJ5aw?oc=5",
-   "k": "바카리 셀러스: '단일 사안 법안으로 대통령 책상을 도배하라'"
+   "t": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5",
+   "k": "트럼프 행정부, 미국 변호사협회의 법과대학 공인 권한 철회"
   },
   {
    "s": "CNN",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-   "u": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
-   "k": "헤지펀드는 AI 변동성 속에서 연패를 기록하고 있습니다. 투자자들이 계속 헤지펀드를 지지할까요?"
+   "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
   },
   {
    "s": "CNBC",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Fallen debris in Stavropol Region’s industrial zone, 122 downed UAVs: aftermath of attacks",
-   "u": "https://tass.com/defense/2232253",
-   "k": "스타브로폴 지역 산업 단지에 떨어진 파편, 격추된 무인기 122대: 공격의 여파"
+   "t": "Trade turnover of Russia, Kyrgyzstan gained 28.7% in 9M 2026 — Russian deputy PM",
+   "u": "https://tass.com/economy/2232273",
+   "k": "러시아와 키르기스스탄의 무역액, 2026년 9개월 동안 28.7% 증가 — 러시아 부총리"
   },
   {
    "s": "Al Jazeera",
@@ -76,15 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "US House passes ban on government officials buying stocks",
-   "u": "https://www.channelnewsasia.com/world/us-house-passes-ban-government-officials-buying-stocks-6660316",
-   "k": "미 하원, 정부 공무원의 주식 매수 금지안 통과"
+   "t": "Cathay Pacific introduces fully flat beds and direct aisle access in regional business class",
+   "u": "https://www.channelnewsasia.com/lifestyle/travel/cathay-pacific-new-regional-business-class-seats-6679981",
+   "k": "캐세이패시픽, 지역 노선 비즈니스 클래스에 풀 플랫 베드 및 통로 직접 접근 기능 도입"
   },
   {
    "s": "Straits Times",
-   "t": "Crystal Jade shuts Tampines 1 outlet, its 11th Singapore closure in 2026",
-   "u": "https://www.straitstimes.com/business/companies-markets/crystal-jade-shuts-tampines-1-outlet-its-11th-closure-in-singapore-in-2026",
-   "k": "크리스탈 제이드, 탐피네스 1 매장 폐점... 2026년 싱가포르 내 11번째 폐점"
+   "t": "Singaporean nominee director of firm linked to Chinese CEO in US chips case to resign from role",
+   "u": "https://www.straitstimes.com/business/sporean-nominee-director-of-firm-linked-to-chinese-ceo-in-us-chips-case-to-resign-from-role",
+   "k": "미국 반도체 사건과 관련해 중국 CEO와 연관된 기업의 싱가포르인 명의상 이사가 사임할 예정"
   },
   {
    "s": "Bangkok Post",
@@ -118,15 +118,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Iran can’t stop oil without all-out war it doesn’t want",
-   "u": "https://economictimes.indiatimes.com/news/defence/iran-cant-stop-the-oil-without-all-out-war-it-doesnt-want-strait-of-hormuz-blockade-globak-oil-supplies-us-war-latest/articleshow/136612192.cms",
-   "k": "이란은 원하지 않는 전면전을 치르지 않고는 석유 수출을 중단할 수 없다"
+   "t": "How Mandir, laddus made Ayodhya into Rs 18k cr economy",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/from-1-5-crore-tourists-to-a-projected-rs-18000-crore-economy-how-ram-temple-and-hanuman-laddus-transformed-sleepy-ayodhya-in-7-years/articleshow/136614275.cms",
+   "k": "만디르와 라두가 아요디야를 18,000억 루피 규모의 경제로 만든 방법"
   },
   {
    "s": "CNN",
-   "t": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5",
-   "k": "트럼프 행정부, 미국 변호사협회의 법과대학 공인 권한 철회"
+   "t": "AI agents are now speaking in a secret language",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa096NkQ4aWNtaElMM2VwdXQ3MGN2b0hIWktGWXhKWXZkSFo5UktjMkktTDJ4a1lvUGd1VDB1aXlXeXJFNTdwczR1Z2pndmFMM0VjZDVjMFU2QkVTVUVXOEJ4SXBuRzJ6WUFTOVNUZXlkY1VjVGhSLVlLaTJZRTk2eUZpVHFWY2tQd0U1RU5fZ1k0aUk3LTNEeA?oc=5",
+   "k": "이제 AI 에이전트가 비밀 언어로 대화합니다."
   },
   {
    "s": "CNN",
@@ -148,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "TSMC’s November sales jump as AI chip demand stays strong",
-   "u": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-   "k": "AI 칩 수요가 여전히 강세를 보이는 가운데 TSMC의 11월 매출이 급증했습니다."
+   "t": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+   "u": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+   "k": "헤지펀드는 AI 변동성 속에서 연패를 기록하고 있습니다. 투자자들이 계속 헤지펀드를 지지할까요?"
   },
   {
    "s": "CNBC",
@@ -178,9 +178,9 @@
   },
   {
    "s": "TASS",
-   "t": "Federal Reserve seeks to destroy US economy — Trump",
-   "u": "https://tass.com/world/2232203",
-   "k": "연방준비제도이사회, 미국 경제 파괴를 꾀하고 있다 — 트럼프"
+   "t": "Russian stock market edges higher at start of main trading session",
+   "u": "https://tass.com/economy/2232271",
+   "k": "러시아 주식 시장, 주요 거래 세션 시작과 함께 소폭 상승"
   }
  ]
 }
