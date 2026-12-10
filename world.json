@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:08+09:00",
+ "updated": "2026-12-11T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,11 @@
    "t": "Huang strikes a different tone in closed-door interview: ‘Serious personal mistake’",
    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LZEdfTUFmeXZZYmlFMmM2MUNQNG9ZVlpHN0pjYUh0OXZJRWlNVVVvTm12TFUwZVJkV0dKdDdnTlVIWGdYQXV4RkJ5Zzg1c2F6YjJ5ZmhQcUM1M29ob1B1OXFPWGlIaXg0ci1qbHdVUG4wUEZyR2JOLV96UQ?oc=5",
    "k": "황 대표, 비공개 인터뷰에서 다른 어조로 발언: ‘심각한 개인적 실수’"
+  },
+  {
+   "s": "CNN",
+   "t": "Fauci’s Republican foe takes parting shot before losing power: Releasing more private messages",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTlRb2k1U1FBeEVIa2hwOXpXdm1Sd0gxbmZOLXBTYjJNQVFhZ0RQdHFhamN3MFdHM21iclpzek44NTVwSTh6YkoxMkNxaFZYSnhaLXhNdjdtbkZKazlBTnh0aGRQa3dIckRnSXBoRDc1ZXlqemlORHlXY0s?oc=5"
   },
   {
    "s": "BBC",
@@ -22,9 +27,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-   "u": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-   "k": "미국 재정 적자가 11월에 급증하여, 현재 부채 조달 부담으로 인해 전년 대비 28% 증가"
+   "t": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+   "u": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+   "k": "IBM, 10년 내 연간 양자 컴퓨팅 매출 잠재력 300억 달러 전망"
   },
   {
    "s": "CNBC",
@@ -40,9 +45,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
-   "u": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
-   "k": "저는 예전에는 물건을 반품하는 것을 꺼려했습니다. 이 3가지 팁 덕분에 올가을에 135달러를 환불받을 수 있었습니다."
+   "t": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+   "u": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +56,8 @@
   },
   {
    "s": "TASS",
-   "t": "EAEU creates conditions for companies to enter foreign markets — PM Mishustin",
-   "u": "https://tass.com/economy/2233251",
-   "k": "EAEU, 기업의 해외 시장 진출을 위한 조건 조성 — 미슈스틴 총리"
+   "t": "Spain increases LNG imports from Russia in January-November — Enagas",
+   "u": "https://tass.com/economy/2233271"
   },
   {
    "s": "Al Jazeera",
@@ -136,9 +139,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-   "u": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-   "k": "아마존, 차세대 인터넷 위성 발사를 위해 에릭 슈미트의 Relativity Space에 의뢰"
+   "t": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+   "u": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "k": "Nvidia CEO 젠슨 황, 10일 만에 세 번째로 의회에 출석할 예정"
   },
   {
    "s": "CNBC",
@@ -154,9 +157,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
-   "u": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
-   "k": "타임지의 '올해의 인물' 다리오 아모데이, 이제 AI의 얼굴이 되다"
+   "t": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+   "u": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+   "k": "저는 예전에는 물건을 반품하는 것을 꺼려했습니다. 이 3가지 팁 덕분에 올가을에 135달러를 환불받을 수 있었습니다."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +169,14 @@
   },
   {
    "s": "TASS",
-   "t": "Global oil market has become more manageable thanks to OPEC+",
-   "u": "https://tass.com/economy/2233249",
-   "k": "OPEC+ 덕분에 국제 석유 시장이 보다 안정적으로 관리되고 있습니다."
+   "t": "Russia has fully accumulated winter diesel fuel stocks",
+   "u": "https://tass.com/politics/2233269"
   },
   {
    "s": "Al Jazeera",
    "t": "Trump says US will extend trade truce with China",
    "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
    "k": "트럼프 대통령, 미국이 중국과의 무역 휴전을 연장할 것이라고 밝혀"
-  },
-  {
-   "s": "Arab News",
-   "t": "AI’s growing role in finance raises questions over accountability",
-   "u": "https://www.arabnews.com/eye-on-ai/ais-growing-role-in-finance-raises-questions-over-accountability-3013414",
-   "k": "금융 분야에서 AI의 역할이 커지면서 책임 소재에 대한 의문이 제기되고 있습니다."
   }
  ]
 }
