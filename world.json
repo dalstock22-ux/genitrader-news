@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-10T23:38+09:00",
+ "updated": "2026-12-10T23:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Consumer prices fell in November for first time in five months as gas prices tumbled",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmdyRUMteF9IcTFDTnh0eWNXcDFNRU1lbWJ5bWhDRjMzTWFSNzA2dHJ3MnRyWnpSMGlLZTVQNWpuLWVwdGxUY0RocXFBWUl3bTAtRXBZams1bkNRY00zYkpCd0xHVi15Rk1VUjc0SFpBUlBwMkpobFlpYl9PdjgzeGFtRHZvTnM?oc=5",
-   "k": "11월 소비자물가지수가 가스 가격 하락으로 5개월 만에 처음으로 하락했습니다."
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmdyRUMteF9IcTFDTnh0eWNXcDFNRU1lbWJ5bWhDRjMzTWFSNzA2dHJ3MnRyWnpSMGlLZTVQNWpuLWVwdGxUY0RocXFBWUl3bTAtRXBZams1bkNRY00zYkpCd0xHVi15Rk1VUjc0SFpBUlBwMkpobFlpYl9PdjgzeGFtRHZvTnM?oc=5"
   },
   {
    "s": "BBC",
    "t": "US inflation steady at 3.7% - here's what is happening with prices",
-   "u": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
-   "k": "미국 인플레이션율 3.7%로 안정세 - 물가 동향은 다음과 같습니다."
+   "u": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o"
   },
   {
    "s": "BBC",
    "t": "ChatGPT spots man is having stroke in chat about tech support",
-   "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-   "k": "ChatGPT, 기술 지원에 대한 채팅에서 뇌졸중을 겪고 있는 남성을 발견"
-  },
-  {
-   "s": "CNBC",
-   "t": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-   "u": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "k": "트럼프 전 대통령, 연준 의장 후보 워시가 '이사회에 합류하고 싶어하지 않는다'고 밝혀"
-  },
-  {
-   "s": "CNBC",
-   "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
-  },
-  {
-   "s": "Guardian",
-   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-   "k": "연준, 인플레이션 억제를 위해 올해 들어 두 번째로 금리 인상 결정"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-   "u": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-   "k": "젠슨 황의 엔비디아 급여는 현재 단돈 1달러에 불과하지만, 그의 동료 경영진은 계속 근무할 경우 높은 보너스를 받습니다."
-  },
-  {
-   "s": "Moscow Times",
-   "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
-   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
-  },
-  {
-   "s": "TASS",
-   "t": "Russia maintains unparalleled cooperation with Iran in nuclear energy — Putin",
-   "u": "https://tass.com/politics/2233101",
-   "k": "러시아, 이란과 원자력 분야에서 타의 추종을 불허하는 협력 관계 유지 — 푸틴 대통령"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Why has Egypt raised petrol prices by 10 percent again?",
-   "u": "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss",
-   "k": "이집트가 휘발유 가격을 다시 10% 인상한 이유는 무엇인가요?"
-  },
-  {
-   "s": "Arab News",
-   "t": "Closing Bell: Saudi stocks rebound as TASI edges up 0.18% to 10,146",
-   "u": "https://www.arabnews.com/business/closing-bell-saudi-stocks-rebound-as-tasi-edges-up-018-to-10146-3015978",
-   "k": "장 마감: TASI가 0.18% 상승한 10,146으로 오르면서 사우디아라비아 주가가 반등했습니다."
-  },
-  {
-   "s": "CNA",
-   "t": "Britain publishes draft AI safety standards before G20 talks",
-   "u": "https://www.channelnewsasia.com/business/britain-publishes-draft-ai-safety-standards-g20-talks-6708031",
-   "k": "영국, G20 회담에 앞서 AI 안전 표준 초안 발표"
-  },
-  {
-   "s": "Straits Times",
-   "t": "S’pore borrowers could face higher loan repayments from US rate hike, savers stand to gain",
-   "u": "https://www.straitstimes.com/business/spore-borrowers-could-face-higher-loan-repayments-from-us-rate-hike-savers-stand-to-gain",
-   "k": "싱가포르 차입자, 미국 금리 인상으로 대출 상환액 증가 가능성... 예금자는 이익 볼 듯"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Thailand, Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access",
-   "u": "https://www.bangkokpost.com/business/general/3370034/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-on-chinas-chip-access-sources",
-   "k": "태국, 중국의 칩 접근에 대한 미국의 규제로 동남아시아 데이터 센터 붐이 벽에 부딪히다"
-  },
-  {
-   "s": "Euronews",
-   "t": "'1,000 friends are too few': In Bali, Prabowo pitches a new Indonesia to the world",
-   "u": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
-   "k": "'친구 1,000명은 너무 적다': 발리에서 프라보워가 세계에 새로운 인도네시아를 선보이다"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Milei signs Central Bank reform banning it from financing the state",
-   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "‘Kirchnerite charter, out!’ – Milei hails Central Bank charter reform with rally",
-   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml",
-   "k": "‘키르츠네르주의 헌장, 물러나라!’ – 밀레이 대통령, 집회를 열고 중앙은행 헌장 개혁을 환영하다"
-  },
-  {
-   "s": "SCMP",
-   "t": "Trade surplus keeps China’s yuan on upward path despite softer export growth: analysts",
-   "u": "https://www.scmp.com/economy/china-economy/article/3377546/trade-surplus-keeps-chinas-yuan-upward-path-despite-softer-export-growth-analysts",
-   "k": "수출 증가세 둔화에도 불구하고 무역 흑자로 중국 위안화 강세 지속: 애널리스트"
-  },
-  {
-   "s": "Economic Times",
-   "t": "India's FTA exports rise 22.1% to $42.2 billion in Q2",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-to-fta-partners-surge-221-to-422-billion-amid-global-challenges/articleshow/136626835.cms",
-   "k": "인도, 2분기 FTA 수출액 22.1% 증가한 422억 달러 기록"
-  },
-  {
-   "s": "CNN",
-   "t": "Russian President Vladimir Putin praises First Lady Melania Trump’s humanitarian efforts",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWk3dkdLaFBSNWhaemtubV8yck1uQlFlWS1sQ3ZrT1hzbjJYVFNlUkpiVy1Udi1tc0RBRzY0M3hqRE1KOV9NbGFTaGlVSTlEUXduUEFjTDhHZkY0ZGlBcW5PQ25pN1VOTXQyaVNfZnk2bnlRZzZ4SF9UN0pYZVJTZ2VQRlpsR2NXYXVtWWhn?oc=5",
-   "k": "블라디미르 푸틴 러시아 대통령, 멜라니아 트럼프 여사의 인도주의적 노력에 찬사"
-  },
-  {
-   "s": "CNN",
-   "t": "The White House’s Natalie Harp problem",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOFNCa2NDVlI3YlFscnk1ZU5fMjhGSTBFbVVkd2QtTW9mWmJOYWpiRGNZMGRQMXRKRGtjNU9OQkZaeWlTX0V5S1ZCdWJwUmotYWhUZUpSWnZrZ2RXZVFzWXFqY1NCMk5FMEFlY3g5Z2xFdk0?oc=5",
-   "k": "백악관의 나탈리 하프 문제"
-  },
-  {
-   "s": "BBC",
-   "t": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-   "u": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo",
-   "k": "영국 생활비 부담 완화 챔피언으로 선정되기 전 아이슬란드 슈퍼마켓이 제트기를 구매했습니다."
-  },
-  {
-   "s": "BBC",
-   "t": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-   "u": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
-   "k": "싱가포르 창이공항 해킹으로 170만 명의 승객 데이터 유출"
+   "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o"
   },
   {
    "s": "CNBC",
    "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "k": "11월 미국 소비자물가지수 하락, 연간 상승률은 여전히 3.7%"
+   "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+  },
+  {
+   "s": "CNBC",
+   "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+  },
+  {
+   "s": "Guardian",
+   "t": "Gatwick airport to build second runway and expand terminals in £7bn expansion push – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+   "u": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories"
+  },
+  {
+   "s": "Moscow Times",
+   "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
+  },
+  {
+   "s": "TASS",
+   "t": "Unmanned Systems Group’s UAVs prove effective in combat operations — company",
+   "u": "https://tass.com/defense/2233131"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Why has Egypt raised petrol prices by 10 percent again?",
+   "u": "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss"
+  },
+  {
+   "s": "Arab News",
+   "t": "Closing Bell: Saudi stocks rebound as TASI edges up 0.18% to 10,146",
+   "u": "https://www.arabnews.com/business/closing-bell-saudi-stocks-rebound-as-tasi-edges-up-018-to-10146-3015978"
+  },
+  {
+   "s": "CNA",
+   "t": "Britain publishes draft AI safety standards before G20 talks",
+   "u": "https://www.channelnewsasia.com/business/britain-publishes-draft-ai-safety-standards-g20-talks-6708031"
+  },
+  {
+   "s": "Straits Times",
+   "t": "S’pore borrowers could face higher loan repayments from US rate hike, savers stand to gain",
+   "u": "https://www.straitstimes.com/business/spore-borrowers-could-face-higher-loan-repayments-from-us-rate-hike-savers-stand-to-gain"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Thailand, Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access",
+   "u": "https://www.bangkokpost.com/business/general/3370034/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-on-chinas-chip-access-sources"
+  },
+  {
+   "s": "Euronews",
+   "t": "'1,000 friends are too few': In Bali, Prabowo pitches a new Indonesia to the world",
+   "u": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Milei signs Central Bank reform banning it from financing the state",
+   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "‘Kirchnerite charter, out!’ – Milei hails Central Bank charter reform with rally",
+   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml"
+  },
+  {
+   "s": "SCMP",
+   "t": "Trade surplus keeps China’s yuan on upward path despite softer export growth: analysts",
+   "u": "https://www.scmp.com/economy/china-economy/article/3377546/trade-surplus-keeps-chinas-yuan-upward-path-despite-softer-export-growth-analysts"
+  },
+  {
+   "s": "Economic Times",
+   "t": "India's FTA exports rise 22.1% to $42.2 billion in Q2",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-to-fta-partners-surge-221-to-422-billion-amid-global-challenges/articleshow/136626835.cms"
+  },
+  {
+   "s": "CNN",
+   "t": "Russian President Vladimir Putin praises First Lady Melania Trump’s humanitarian efforts",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWk3dkdLaFBSNWhaemtubV8yck1uQlFlWS1sQ3ZrT1hzbjJYVFNlUkpiVy1Udi1tc0RBRzY0M3hqRE1KOV9NbGFTaGlVSTlEUXduUEFjTDhHZkY0ZGlBcW5PQ25pN1VOTXQyaVNfZnk2bnlRZzZ4SF9UN0pYZVJTZ2VQRlpsR2NXYXVtWWhn?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "The White House’s Natalie Harp problem",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOFNCa2NDVlI3YlFscnk1ZU5fMjhGSTBFbVVkd2QtTW9mWmJOYWpiRGNZMGRQMXRKRGtjNU9OQkZaeWlTX0V5S1ZCdWJwUmotYWhUZUpSWnZrZ2RXZVFzWXFqY1NCMk5FMEFlY3g5Z2xFdk0?oc=5"
+  },
+  {
+   "s": "BBC",
+   "t": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+   "u": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo"
+  },
+  {
+   "s": "BBC",
+   "t": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+   "u": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
+  },
+  {
+   "s": "CNBC",
+   "t": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+   "u": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
   },
   {
    "s": "CNBC",
    "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
   },
   {
    "s": "Guardian",
-   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
+   "t": "Summer train delays were worst on record in England and Wales",
+   "u": "https://www.theguardian.com/business/2026/dec/10/summer-train-delays-were-worst-on-record-england-wales-rail-punctuality"
   },
   {
    "s": "MarketWatch",
    "t": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
-   "u": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
-   "k": "미국 의회가 엔비디아 CEO를 집중적으로 조사하는 가운데, 이 의원들이 회사 주식의 최대 소유주인 것으로 추정됩니다."
+   "u": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
-   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
   },
   {
    "s": "TASS",
-   "t": "Gas stocks in European UGS below 60%, one-third of summer injections withdrawn",
-   "u": "https://tass.com/economy/2233095",
-   "k": "유럽 UGS의 가스 비축량 60% 미만, 여름철 주입량의 3분의 1이 인출됨"
+   "t": "Russia maintains unparalleled cooperation with Iran in nuclear energy — Putin",
+   "u": "https://tass.com/politics/2233101"
   },
   {
    "s": "Al Jazeera",
    "t": "What is the ‘Netflix tax’ row brewing in the UK over BBC funding?",
-   "u": "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss",
-   "k": "BBC 자금 지원을 둘러싸고 영국에서 '넷플릭스 세금' 논란이 일고 있는 이유는 무엇인가요?"
+   "u": "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss"
   }
  ]
 }
