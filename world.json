@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-10T22:38+09:00",
+ "updated": "2026-12-10T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Is it still the party of Trump? Republican leadership challenge tests his hold on GOP",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUFZSkFHcjZUb1VhWXI2dGd4Z3loQ0htZ3Z6ZU5pWnNkQk9TQ0libDhac3lzNWs2Z1hEWjhrcVlZajdnaDFlVmtNbThRVXo5c2U5cG1yVzZfaWc4VlNYSnhBak5fT2dEZ28yZGlFbmZ5LXZOTTloQW15c3Y3SFd4OXZR?oc=5",
-   "k": "여전히 트럼프의 정당인가? 공화당 지도부 도전이 공화당 내 그의 영향력을 시험하다"
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUFZSkFHcjZUb1VhWXI2dGd4Z3loQ0htZ3Z6ZU5pWnNkQk9TQ0libDhac3lzNWs2Z1hEWjhrcVlZajdnaDFlVmtNbThRVXo5c2U5cG1yVzZfaWc4VlNYSnhBak5fT2dEZ28yZGlFbmZ5LXZOTTloQW15c3Y3SFd4OXZR?oc=5"
   },
   {
    "s": "CNN",
    "t": "The White House’s Natalie Harp problem",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOFNCa2NDVlI3YlFscnk1ZU5fMjhGSTBFbVVkd2QtTW9mWmJOYWpiRGNZMGRQMXRKRGtjNU9OQkZaeWlTX0V5S1ZCdWJwUmotYWhUZUpSWnZrZ2RXZVFzWXFqY1NCMk5FMEFlY3g5Z2xFdk0?oc=5",
-   "k": "백악관의 나탈리 하프 문제"
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOFNCa2NDVlI3YlFscnk1ZU5fMjhGSTBFbVVkd2QtTW9mWmJOYWpiRGNZMGRQMXRKRGtjNU9OQkZaeWlTX0V5S1ZCdWJwUmotYWhUZUpSWnZrZ2RXZVFzWXFqY1NCMk5FMEFlY3g5Z2xFdk0?oc=5"
   },
   {
    "s": "BBC",
    "t": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-   "u": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo",
-   "k": "Hargreaves Lansdown 고객, 사이버 공격 후 당좌 예금 서비스 이용에 어려움 겪어"
+   "u": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo"
   },
   {
    "s": "BBC",
    "t": "ChatGPT spots man is having stroke in chat about tech support",
-   "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-   "k": "ChatGPT, 기술 지원에 대한 채팅에서 뇌졸중을 겪고 있는 남성을 발견"
+   "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o"
   },
   {
    "s": "CNBC",
    "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "k": "11월 미국 소비자물가지수 하락, 연간 상승률은 여전히 3.7%"
+   "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
   },
   {
    "s": "CNBC",
    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
   },
   {
    "s": "Guardian",
-   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-   "k": "연준, 인플레이션 억제를 위해 올해 들어 두 번째로 금리 인상 결정"
+   "t": "UK AI firm Nscale halts construction of $45bn Anthropic datacentre amid funding squeeze – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates"
   },
   {
    "s": "MarketWatch",
    "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
+   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
-   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
   },
   {
    "s": "TASS",
-   "t": "Russia not exporting air defense systems abroad now — Putin",
-   "u": "https://tass.com/politics/2232991",
-   "k": "러시아, 현재 해외로 대공 방어 시스템 수출하지 않아 — 푸틴 대통령"
+   "t": "Gas reserves in Baltic UGS facility fall below 50%",
+   "u": "https://tass.com/economy/2233039"
   },
   {
    "s": "Al Jazeera",
    "t": "Why is the US Fed raising interest rates and will it curb inflation?",
-   "u": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-   "k": "미국 연방준비제도가 금리를 인상하는 이유는 무엇이며, 이는 인플레이션을 억제할 수 있을까요?"
+   "u": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Saudi Arabia develops AI-powered system to manage, maintain roads",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-develops-ai-powered-system-to-manage-maintain-roads-3015959",
-   "k": "사우디아라비아, 도로 관리 및 유지보수를 위한 AI 기반 시스템 개발"
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-develops-ai-powered-system-to-manage-maintain-roads-3015959"
   },
   {
    "s": "CNA",
    "t": "US futures fall after hawkish Fed as inflation test looms",
-   "u": "https://www.channelnewsasia.com/business/us-futures-fall-after-hawkish-fed-inflation-test-looms-6661716",
-   "k": "인플레이션 테스트가 다가오면서 매파적인 연준의 태도에 따라 미국 선물 가격 하락"
+   "u": "https://www.channelnewsasia.com/business/us-futures-fall-after-hawkish-fed-inflation-test-looms-6661716"
   },
   {
    "s": "Straits Times",
    "t": "Sea to build $1.2 billion AI data centre on Jurong Island",
-   "u": "https://www.straitstimes.com/business/sea-to-build-1-2-billion-ai-data-centre-on-jurong-island",
-   "k": "Sea, 주롱섬에 12억 달러 규모의 AI 데이터 센터 건설"
+   "u": "https://www.straitstimes.com/business/sea-to-build-1-2-billion-ai-data-centre-on-jurong-island"
   },
   {
    "s": "Bangkok Post",
    "t": "Thailand, Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access",
-   "u": "https://www.bangkokpost.com/business/general/3370034/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-on-chinas-chip-access-sources",
-   "k": "태국, 중국의 칩 접근에 대한 미국의 규제로 동남아시아 데이터 센터 붐이 벽에 부딪히다"
+   "u": "https://www.bangkokpost.com/business/general/3370034/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-on-chinas-chip-access-sources"
   },
   {
    "s": "Euronews",
    "t": "'1,000 friends are too few': In Bali, Prabowo pitches a new Indonesia to the world",
-   "u": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
-   "k": "'친구 1,000명은 너무 적다': 발리에서 프라보워가 세계에 새로운 인도네시아를 선보이다"
+   "u": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world"
   },
   {
    "s": "MercoPress",
    "t": "Milei signs Central Bank reform banning it from financing the state",
-   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
+   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "‘Kirchnerite charter, out!’ – Milei hails Central Bank charter reform with rally",
-   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml",
-   "k": "‘키르츠네르주의 헌장, 물러나라!’ – 밀레이 대통령, 집회를 열고 중앙은행 헌장 개혁을 환영하다"
+   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml"
   },
   {
    "s": "SCMP",
    "t": "Trade surplus keeps China’s yuan on upward path despite softer export growth: analysts",
-   "u": "https://www.scmp.com/economy/china-economy/article/3377546/trade-surplus-keeps-chinas-yuan-upward-path-despite-softer-export-growth-analysts",
-   "k": "수출 증가세 둔화에도 불구하고 무역 흑자로 중국 위안화 강세 지속: 애널리스트"
+   "u": "https://www.scmp.com/economy/china-economy/article/3377546/trade-surplus-keeps-chinas-yuan-upward-path-despite-softer-export-growth-analysts"
   },
   {
    "s": "Economic Times",
    "t": "ADB approves $500 mn facility for infra bonds",
-   "u": "https://economictimes.indiatimes.com/news/economy/finance/adb-approves-500-million-credit-enhancement-facility-for-infra-bonds/articleshow/136625234.cms",
-   "k": "아시아개발은행(ADB), 인프라 채권용 5억 달러 규모의 자금 지원 승인"
+   "u": "https://economictimes.indiatimes.com/news/economy/finance/adb-approves-500-million-credit-enhancement-facility-for-infra-bonds/articleshow/136625234.cms"
   },
   {
    "s": "CNN",
    "t": "Texas is having a bipartisan honeymoon. Will it last?",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUV2dWpZcmdEUXVNcVVHNGlGd3EtOU1UdmJjMXZIWVZNNExaX3NMTnlMbko0SFRNVWlGbzB0TXRpc1M4TGhqeEJpUVFCaV85anV5Wnk5S0M0LWFsdS1FdG8taDJ0RjZRUDRmYThQcTVsWnpydXdEdVdjbjNsNDItSUR0MUdFUFpvcmxaYVkwcWFadkk?oc=5",
-   "k": "텍사스에서 양당 간 '허니문'이 진행 중입니다. 과연 오래갈까요?"
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUV2dWpZcmdEUXVNcVVHNGlGd3EtOU1UdmJjMXZIWVZNNExaX3NMTnlMbko0SFRNVWlGbzB0TXRpc1M4TGhqeEJpUVFCaV85anV5Wnk5S0M0LWFsdS1FdG8taDJ0RjZRUDRmYThQcTVsWnpydXdEdVdjbjNsNDItSUR0MUdFUFpvcmxaYVkwcWFadkk?oc=5"
   },
   {
    "s": "CNN",
    "t": "Rep. Maxwell Frost says Trump just wants the Epstein files ‘to go away’",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXhIT01odzFWMGtDVE80UFFYSjVSaEZXTlhHNXU3YzNhWUdhcWpDcHhRMWI2RHlkWXdIcy1wYmxBc19KSVFJaFpJOVlFV1lHWHdHX1FURzd0SEdNb3otTHFyb3VEMGRQdEJxeXZ2UGtfVWpZMllGbzdTdGdFYWFidzc5RUZiQ292Q1kwMjNTR1dNRlQ0Smh3bTZoTWR0TlVEM1NpblBpZVVnWFRKOGxUOHVnbjBmUzJXTkE?oc=5",
-   "k": "맥스웰 프로스트 하원의원은 트럼프가 에프스타인 관련 서류를 '없애버리'기를 바란다고 말합니다."
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXhIT01odzFWMGtDVE80UFFYSjVSaEZXTlhHNXU3YzNhWUdhcWpDcHhRMWI2RHlkWXdIcy1wYmxBc19KSVFJaFpJOVlFV1lHWHdHX1FURzd0SEdNb3otTHFyb3VEMGRQdEJxeXZ2UGtfVWpZMllGbzdTdGdFYWFidzc5RUZiQ292Q1kwMjNTR1dNRlQ0Smh3bTZoTWR0TlVEM1NpblBpZVVnWFRKOGxUOHVnbjBmUzJXTkE?oc=5"
   },
   {
    "s": "BBC",
    "t": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
-   "u": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo",
-   "k": "크리스마스 뷰티 선물을 쇼핑하시나요? 온라인에서 가짜 제품을 구매하지 않으려면 이 글을 읽어보세요."
+   "u": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo"
   },
   {
    "s": "BBC",
    "t": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-   "u": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
-   "k": "싱가포르 창이공항 해킹으로 170만 명의 승객 데이터 유출"
+   "u": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
   },
   {
    "s": "CNBC",
    "t": "Scared of getting fired by AI? In Europe, it could soon be banned",
-   "u": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
-   "k": "AI에 의해 해고될까 봐 두려우신가요? 유럽에서는 곧 금지될 수 있습니다."
+   "u": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
   },
   {
    "s": "CNBC",
    "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
   },
   {
    "s": "Guardian",
-   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
+   "t": "Hargreaves Lansdown hack – are customers’ money and data safe?",
+   "u": "https://www.theguardian.com/business/2026/dec/10/hargreaves-lansdown-hack-are-customers-money-and-data-safe"
   },
   {
    "s": "MarketWatch",
    "t": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
-   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
   },
   {
    "s": "TASS",
-   "t": "IN BRIEF: Putin says Russian economy stable",
-   "u": "https://tass.com/economy/2232913",
-   "k": "요약: 푸틴 대통령, 러시아 경제가 안정적이라고 밝혀"
+   "t": "Russia not exporting air defense systems abroad now — Putin",
+   "u": "https://tass.com/politics/2232991"
   }
  ]
 }
