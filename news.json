@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:08:01+09:00",
+  "updated": "2026-12-10T23:38:08+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,34 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "[속보] 美 11월 소비자물가 전년 대비 3.7%↑…예상치 부합",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121030937",
+      "published": "2026-12-10T22:36:11+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[속보] 美 11월 CPI 0.1% 하락…연율 3.7%상승",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612103087i",
+      "published": "2026-12-10T22:33:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "사람 2명 잡아먹은 '식인 호랑이' 탈출했다…비상 걸린 나라",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121030537",
+      "published": "2026-12-10T21:50:28+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 엔비디아 투자 논란…미 고위직 주식매수 전면금지",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121030157",
+      "published": "2026-12-10T21:17:48+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "코닥, 아날로그로 역주행…마이크로필름 되살린다",
       "source": "한국경제",
@@ -87,6 +115,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121028421",
       "published": "2026-12-10T18:11:01+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "같은 단지 같은 크기인데… 윗집은 수억 비싼 이유",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612062622i",
+      "published": "2026-12-10T17:24:40+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "민간 미분양 매입가격, 착공 빠르면 높여준다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121026041",
+      "published": "2026-12-10T17:22:19+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120901817",
       "published": "2026-12-09T20:37:29+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日 치과서 총격으로 2명 사망…용의자 '한국 국적' 85세 남성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120903137",
-      "published": "2026-12-09T20:34:44+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "악어 눈 찌르며 저항, 기적 생존한 69세 남성 '뜻밖의 당부'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120902647",
-      "published": "2026-12-09T19:34:44+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'게이 사냥?' 日 중고생 4명, 동성애자 남성 유인해 폭행·강도질",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120902327",
-      "published": "2026-12-09T18:50:25+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울~부산 1시간대…'시속 400㎞' 고속철 추진",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120901121",
-      "published": "2026-12-09T18:13:25+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "영등포·동자동 쪽방촌, 4396가구 복합단지로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120999411",
-      "published": "2026-12-09T18:03:42+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "올해 청약 10건 중 3건, '전용 60㎡ 이하' 몰렸다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120999461",
-      "published": "2026-12-09T18:02:40+09:00"
     }
   ]
 }
