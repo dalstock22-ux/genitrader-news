@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:08:03+09:00",
+  "updated": "2026-12-10T20:08:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "코닥, 아날로그로 역주행…마이크로필름 되살린다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121029497",
+      "published": "2026-12-10T19:29:31+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "조원태 \"누가 '준비됐는지'가 중요\"…통합 D-7, 호반 겨냥 견제구",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612102689g",
+      "published": "2026-12-10T19:20:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "해수부 \"어항 내 낚시 일률 금지 아냐…전용 공간 조성 검토\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210191800030",
+      "published": "2026-12-10T19:12:57+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "37억 하던 아파트가 31억에 팔렸다…집주인들 '속앓이'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121026061",
+      "published": "2026-12-10T18:19:20+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "과천·분당·용인 집값도 떨어졌다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121028431",
+      "published": "2026-12-10T18:17:32+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121028421",
+      "published": "2026-12-10T18:11:01+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026120999461",
       "published": "2026-12-09T18:02:40+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "잠실까지 30분도 안 걸린다…서울 사람들 몰려간 '이 동네'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120999491",
-      "published": "2026-12-09T18:02:04+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "LH, 서울 신축매입약정 1만가구 돌파",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120999431",
-      "published": "2026-12-09T18:01:38+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "허약해진 日체력 '백약이 무효'…\"엔저 탈출은 美에 달렸다\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120900641",
-      "published": "2026-12-09T17:50:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 하락…FOMC 대기 속 한은 직접 매입 등 영향(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261209151551008",
-      "published": "2026-12-09T17:07:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "정부, 보조금 대신 기업 지분투자…내년 4.7조원 규모 사업부터",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261209147900002",
-      "published": "2026-12-09T17:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "퇴직연금 수익률 담합 의혹…공정위, 대형 증권사 6곳 조사",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261209137900002",
-      "published": "2026-12-09T15:49:27+09:00"
     }
   ]
 }
