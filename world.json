@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-10T19:40+09:00",
+ "updated": "2026-12-10T20:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5",
+   "k": "트럼프 행정부, 미국 변호사협회의 법과대학 공인 권한 철회"
   },
   {
    "s": "CNN",
    "t": "The White House’s Natalie Harp problem",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOFNCa2NDVlI3YlFscnk1ZU5fMjhGSTBFbVVkd2QtTW9mWmJOYWpiRGNZMGRQMXRKRGtjNU9OQkZaeWlTX0V5S1ZCdWJwUmotYWhUZUpSWnZrZ2RXZVFzWXFqY1NCMk5FMEFlY3g5Z2xFdk0?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOFNCa2NDVlI3YlFscnk1ZU5fMjhGSTBFbVVkd2QtTW9mWmJOYWpiRGNZMGRQMXRKRGtjNU9OQkZaeWlTX0V5S1ZCdWJwUmotYWhUZUpSWnZrZ2RXZVFzWXFqY1NCMk5FMEFlY3g5Z2xFdk0?oc=5",
+   "k": "백악관의 나탈리 하프 문제"
   },
   {
    "s": "BBC",
    "t": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo"
+   "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+   "k": "JCB 사장, 굴착기 러시아 판매 의혹으로 의원들 앞에 소환"
   },
   {
    "s": "BBC",
    "t": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-   "u": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o"
+   "u": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
+   "k": "에콰도르 마약 조직이 시체를 악어에게 먹인 것으로 알려짐"
   },
   {
    "s": "CNBC",
    "t": "Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
-   "u": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html"
+   "u": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+   "k": "어쌔신 크리드 제작사 유비소프트, 텐센트의 채무 재융자 지원 약속에 18% 급등"
   },
   {
    "s": "CNBC",
    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
   },
   {
    "s": "Guardian",
-   "t": "UK AI firm Nscale halts construction of $45bn Anthropic datacentre amid funding squeeze – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates"
+   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+   "t": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+   "u": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+   "k": "금 가격이 사상 최고치에서 3분의 1 하락했습니다. 모건 스탠리와 세계금위원회가 여전히 반등 가능성을 보는 이유."
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
+   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
   },
   {
    "s": "TASS",
-   "t": "Russian government intends to prevent local deficits in fuel market — Novak",
-   "u": "https://tass.com/economy/2232477"
+   "t": "Russia’s gold and foreign exchange reserves remain stable — Putin",
+   "u": "https://tass.com/politics/2232665",
+   "k": "러시아의 금 및 외환보유고는 안정적인 상태를 유지하고 있다 — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
    "t": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
-   "u": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+   "k": "영국은행이 왜 베네수엘라의 금 40억 달러를 돌려주지 않는 걸까요?"
   },
   {
    "s": "Arab News",
    "t": "France’s Macron sees ‘new age’ in warfare due to use of AI",
-   "u": "https://www.arabnews.com/world/frances-macron-sees-new-age-in-warfare-due-to-use-of-ai-3015940"
+   "u": "https://www.arabnews.com/world/frances-macron-sees-new-age-in-warfare-due-to-use-of-ai-3015940",
+   "k": "프랑스의 마크롱 대통령, AI 사용으로 인한 전쟁의 '새로운 시대'를 전망하다"
   },
   {
    "s": "CNA",
-   "t": "Only 1 in 10 large firms use frontier AI for cyber defence despite hacker fears, survey shows",
-   "u": "https://www.channelnewsasia.com/business/only-1-in-10-large-firms-use-frontier-ai-cyber-defence-despite-hacker-fears-survey-shows-6690166"
+   "t": "Nearly 4 in 5 household products marketed as green in Singapore carry ‘potentially misleading’ claims: Report",
+   "u": "https://www.channelnewsasia.com/singapore/environmentally-friendly-eco-packaging-green-supermarket-products-misleading-claims-sec-6692246",
+   "k": "싱가포르에서 친환경 제품으로 판매되는 가정용 제품 5개 중 거의 4개가 '잠재적으로 오해의 소지가 있는' 주장을 담고 있음: 보고서"
   },
   {
    "s": "Straits Times",
    "t": "Minority shareholders to get help in calling for meetings under new SGX rules",
-   "u": "https://www.straitstimes.com/business/companies-markets/minority-shareholders-to-get-more-support-in-calling-meetings-under-new-sgx-rules"
+   "u": "https://www.straitstimes.com/business/companies-markets/minority-shareholders-to-get-more-support-in-calling-meetings-under-new-sgx-rules",
+   "k": "소액주주들이 새로운 SGX 규정에 따라 주주총회를 소집하는 데 도움을 받을 수 있게 됩니다."
   },
   {
    "s": "Bangkok Post",
    "t": "Embattled Nvidia CEO faces new Congress grilling",
-   "u": "https://www.bangkokpost.com/business/general/3369945/embattled-nvidia-ceo-faces-new-congress-grilling"
+   "u": "https://www.bangkokpost.com/business/general/3369945/embattled-nvidia-ceo-faces-new-congress-grilling",
+   "k": "곤경에 처한 엔비디아 CEO, 의회에서 또다시 집중 추궁 받아"
   },
   {
    "s": "Euronews",
-   "t": "Which European cities are experts backing for property investors?",
-   "u": "https://www.euronews.com/2026/12/10/which-european-cities-are-experts-backing-for-property-investors"
+   "t": "China annual vehicle exports top 10 million for first time",
+   "u": "https://www.euronews.com/2026/12/10/china-annual-vehicle-exports-top-10-million-for-first-time",
+   "k": "중국 연간 자동차 수출액, 사상 최초로 1천만 대 돌파"
   },
   {
    "s": "MercoPress",
    "t": "Milei signs Central Bank reform banning it from financing the state",
-   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "‘Kirchnerite charter, out!’ – Milei hails Central Bank charter reform with rally",
-   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml"
+   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml",
+   "k": "‘키르츠네르주의 헌장, 물러나라!’ – 밀레이 대통령, 집회를 열고 중앙은행 헌장 개혁을 환영하다"
   },
   {
    "s": "SCMP",
-   "t": "Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access: sources",
-   "u": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
+   "t": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+   "u": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+   "k": "중국의 AI 선도 기업인 DeepSeek, 상하이 IPO를 통해 기업 가치 2,500억 달러 달성 목표"
   },
   {
    "s": "Economic Times",
    "t": "India's export dream has a 'short-term' problem",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-export-ambitions-cea-nageswaran-warns-businesses-short-term-thinking-rd-fta-updates/articleshow/136618265.cms"
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-export-ambitions-cea-nageswaran-warns-businesses-short-term-thinking-rd-fta-updates/articleshow/136618265.cms",
+   "k": "인도의 수출 꿈에는 '단기적' 문제가 있습니다."
   },
   {
    "s": "CNN",
    "t": "AI agents are now speaking in a secret language",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa096NkQ4aWNtaElMM2VwdXQ3MGN2b0hIWktGWXhKWXZkSFo5UktjMkktTDJ4a1lvUGd1VDB1aXlXeXJFNTdwczR1Z2pndmFMM0VjZDVjMFU2QkVTVUVXOEJ4SXBuRzJ6WUFTOVNUZXlkY1VjVGhSLVlLaTJZRTk2eUZpVHFWY2tQd0U1RU5fZ1k0aUk3LTNEeA?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa096NkQ4aWNtaElMM2VwdXQ3MGN2b0hIWktGWXhKWXZkSFo5UktjMkktTDJ4a1lvUGd1VDB1aXlXeXJFNTdwczR1Z2pndmFMM0VjZDVjMFU2QkVTVUVXOEJ4SXBuRzJ6WUFTOVNUZXlkY1VjVGhSLVlLaTJZRTk2eUZpVHFWY2tQd0U1RU5fZ1k0aUk3LTNEeA?oc=5",
+   "k": "이제 AI 에이전트가 비밀 언어로 대화합니다."
   },
   {
    "s": "CNN",
    "t": "Rep. Maxwell Frost says Trump just wants the Epstein files ‘to go away’",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXhIT01odzFWMGtDVE80UFFYSjVSaEZXTlhHNXU3YzNhWUdhcWpDcHhRMWI2RHlkWXdIcy1wYmxBc19KSVFJaFpJOVlFV1lHWHdHX1FURzd0SEdNb3otTHFyb3VEMGRQdEJxeXZ2UGtfVWpZMllGbzdTdGdFYWFidzc5RUZiQ292Q1kwMjNTR1dNRlQ0Smh3bTZoTWR0TlVEM1NpblBpZVVnWFRKOGxUOHVnbjBmUzJXTkE?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXhIT01odzFWMGtDVE80UFFYSjVSaEZXTlhHNXU3YzNhWUdhcWpDcHhRMWI2RHlkWXdIcy1wYmxBc19KSVFJaFpJOVlFV1lHWHdHX1FURzd0SEdNb3otTHFyb3VEMGRQdEJxeXZ2UGtfVWpZMllGbzdTdGdFYWFidzc5RUZiQ292Q1kwMjNTR1dNRlQ0Smh3bTZoTWR0TlVEM1NpblBpZVVnWFRKOGxUOHVnbjBmUzJXTkE?oc=5",
+   "k": "맥스웰 프로스트 하원의원은 트럼프가 에프스타인 관련 서류를 '없애버리'기를 바란다고 말합니다."
   },
   {
    "s": "BBC",
    "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+   "k": "Nvidia, 젠슨 황 CEO의 연봉을 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
   },
   {
    "s": "BBC",
    "t": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
-   "u": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o"
+   "u": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
+   "k": "34,000달러로 중국에서 괜찮은 직장을 구할 수 있을까요? 이 가족은 그렇게 생각했습니다."
   },
   {
    "s": "CNBC",
    "t": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-   "u": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html"
+   "u": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+   "k": "금 가격이 2013년 이후 최악의 한 해를 맞이할 것으로 예상되는 가운데, 시장은 바닥을 찾고 있습니다."
   },
   {
    "s": "CNBC",
    "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
   },
   {
    "s": "Guardian",
-   "t": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
-   "u": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip"
+   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
+   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
+   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-   "u": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories"
+   "t": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
+   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
   },
   {
    "s": "TASS",
-   "t": "Russian stock market in the green as Results of the Year with Putin begins",
-   "u": "https://tass.com/economy/2232429"
+   "t": "Russian government intends to prevent local deficits in fuel market — Novak",
+   "u": "https://tass.com/economy/2232477",
+   "k": "러시아 정부, 연료 시장의 지역적 공급 부족 방지할 계획 — 노박 장관"
   }
  ]
 }
