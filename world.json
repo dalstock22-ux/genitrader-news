@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-10T10:37+09:00",
+ "updated": "2026-12-10T10:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RM19SUkw0YXNpZ0hzSVlBaVRRUW1mbGFfOHBqakpxMUYzcW5yMDNmWmg1OThsQmZHYUVCZXhCdkRvU3hvS3RJdDM1b2RYUWdVN3RBQW5FdmhJM0k5LWxjQWk1aTg?oc=5",
-   "k": "케빈 워시님, 줄타기 경제에 오신 것을 환영합니다!"
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RM19SUkw0YXNpZ0hzSVlBaVRRUW1mbGFfOHBqakpxMUYzcW5yMDNmWmg1OThsQmZHYUVCZXhCdkRvU3hvS3RJdDM1b2RYUWdVN3RBQW5FdmhJM0k5LWxjQWk1aTg?oc=5"
   },
   {
    "s": "CNN",
    "t": "George Conway: Republicans are ‘no longer afraid’ of Donald Trump",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbUdmOVhwM1RaRUxLTWxSZDV1UFhra2VhVC1hU1dqNDZnSktGUGNkOGhBZkJVRGgydkZjRnN2eDRDZUVrWDBubWpIT1gzY0p6cVBJZUFYRXZ2Y01nN1hPcEpCdUczSURqMjl4R3h1eklBWlNzOUxmRGRyM21tV0JOb3Q3enlyWjVDVHQ1QktLY0VEWC1xdWltWW1lUnNsZw?oc=5",
-   "k": "조지 콘웨이: 공화당원들은 더 이상 도널드 트럼프를 '두려워하지 않는다'"
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbUdmOVhwM1RaRUxLTWxSZDV1UFhra2VhVC1hU1dqNDZnSktGUGNkOGhBZkJVRGgydkZjRnN2eDRDZUVrWDBubWpIT1gzY0p6cVBJZUFYRXZ2Y01nN1hPcEpCdUczSURqMjl4R3h1eklBWlNzOUxmRGRyM21tV0JOb3Q3enlyWjVDVHQ1QktLY0VEWC1xdWltWW1lUnNsZw?oc=5"
   },
   {
    "s": "BBC",
    "t": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-   "k": "Nvidia, 젠슨 황 CEO의 연봉을 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
+   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
   },
   {
    "s": "BBC",
    "t": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-   "k": "미 연방준비제도, 미국 금리 인상 및 2027년 추가 인상 가능성 시사"
+   "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
   },
   {
    "s": "CNBC",
    "t": "Senate stumbles on funding proposal, as shutdown looms",
-   "u": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-   "k": "하원이 정부 셧다운 방지안을 상정하고, 상원은 대립하는 안을 검토 중"
+   "u": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
   },
   {
    "s": "CNBC",
    "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
   },
   {
    "s": "Guardian",
-   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
+   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
   },
   {
    "s": "MarketWatch",
    "t": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-   "k": "Nvidia, 분기 보고서(10-Q)를 마침내 제출하며 주가 변동성과 투자자 소송에 대해 경고"
+   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
-   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
   },
   {
    "s": "TASS",
    "t": "Federal Reserve seeks to destroy US economy — Trump",
-   "u": "https://tass.com/world/2232203",
-   "k": "연방준비제도이사회, 미국 경제 파괴를 꾀하고 있다 — 트럼프"
+   "u": "https://tass.com/world/2232203"
   },
   {
    "s": "Al Jazeera",
    "t": "Iran war live: Rubio says economic pressure against Iran will continue",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-   "k": "이란 전쟁 실시간: 루비오 상원의원, 이란에 대한 경제적 압박이 계속될 것이라고 밝힘"
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Egypt raises fuel prices by around 10 percent amid global energy market pressures",
-   "u": "https://www.arabnews.com/world/egypt-raises-fuel-prices-by-around-10-percent-amid-global-energy-market-pressures-3015890",
-   "k": "이집트, 글로벌 에너지 시장의 압박 속에서 연료 가격 약 10% 인상"
+   "u": "https://www.arabnews.com/world/egypt-raises-fuel-prices-by-around-10-percent-amid-global-energy-market-pressures-3015890"
   },
   {
    "s": "CNA",
    "t": "CNA Now: US Fed signals two more rate hikes in 2027, plus other news as it happens",
-   "u": "https://www.channelnewsasia.com/singapore/cna-now-dec-10-live-blog-6650116",
-   "k": "CNA Now: 미국 연준, 2027년 금리 2차례 추가 인상 시사 및 기타 주요 뉴스"
+   "u": "https://www.channelnewsasia.com/singapore/cna-now-dec-10-live-blog-6650116"
   },
   {
    "s": "Straits Times",
    "t": "Bitcoin reclaims US$50,000 as forced selling and tech fears ease",
-   "u": "https://www.straitstimes.com/business/bitcoin-reclaims-us50000-as-forced-selling-and-tech-fears-ease",
-   "k": "강제 매도 및 기술적 우려가 완화되면서 비트코인이 50,000달러를 회복했습니다."
+   "u": "https://www.straitstimes.com/business/bitcoin-reclaims-us50000-as-forced-selling-and-tech-fears-ease"
   },
   {
    "s": "Bangkok Post",
    "t": "Thai sporting goods sales set to increase next year",
-   "u": "https://www.bangkokpost.com/business/general/3369569/thai-sporting-goods-sales-set-to-increase-next-year",
-   "k": "내년 태국 스포츠 용품 판매 증가 전망"
+   "u": "https://www.bangkokpost.com/business/general/3369569/thai-sporting-goods-sales-set-to-increase-next-year"
   },
   {
    "s": "Euronews",
    "t": "Egypt steps up port expansion with international investment in bid to become a regional logistics hub",
-   "u": "https://www.euronews.com/2026/12/09/egypt-steps-up-port-expansion-with-international-investment-in-bid-to-become-a-regional-lo",
-   "k": "이집트, 지역 물류 허브로 거듭나기 위해 국제 투자를 유치하며 항만 확장 가속화"
+   "u": "https://www.euronews.com/2026/12/09/egypt-steps-up-port-expansion-with-international-investment-in-bid-to-become-a-regional-lo"
   },
   {
    "s": "MercoPress",
    "t": "J.P. Morgan drops Argentina from its preferred markets for 2027 citing election risk",
-   "u": "https://en.mercopress.com/2026/12/09/j.p.-morgan-drops-argentina-from-its-preferred-markets-for-2027-citing-election-risk?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "JP모건, 선거 위험을 이유로 2027년 선호 시장에서 아르헨티나 제외"
+   "u": "https://en.mercopress.com/2026/12/09/j.p.-morgan-drops-argentina-from-its-preferred-markets-for-2027-citing-election-risk?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Argentina’s industrial output fell 2.7% year-on-year in October, reports INDEC",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-industrial-output-fell-27-year-on-year-in-october-reports-indec.phtml",
-   "k": "아르헨티나 통계청(INDEC)에 따르면, 아르헨티나의 산업 생산이 10월에 전년 동기 대비 2.7% 감소했다고 합니다."
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-industrial-output-fell-27-year-on-year-in-october-reports-indec.phtml"
   },
   {
    "s": "SCMP",
    "t": "NWD sells luxury flat for record HK$90m as it rushes to reduce debt load",
-   "u": "https://www.scmp.com/business/companies/article/3377474/nwd-sells-luxury-flat-record-hk90m-it-rushes-reduce-debt-load",
-   "k": "NWD, 부채 부담을 줄이기 위해 서둘러 고급 아파트를 사상 최고가인 9천만 홍콩달러에 매각"
+   "u": "https://www.scmp.com/business/companies/article/3377474/nwd-sells-luxury-flat-record-hk90m-it-rushes-reduce-debt-load"
   },
   {
    "s": "Economic Times",
    "t": "Cotton imports may rise 30% as output hits 20-yr low",
-   "u": "https://economictimes.indiatimes.com/news/economy/agriculture/cotton-imports-may-rise-30-as-output-hits-20-year-low/articleshow/136603118.cms",
-   "k": "생산량이 20년 만에 최저치를 기록하면서 면화 수입이 30% 증가할 수 있음"
+   "u": "https://economictimes.indiatimes.com/news/economy/agriculture/cotton-imports-may-rise-30-as-output-hits-20-year-low/articleshow/136603118.cms"
   },
   {
    "s": "CNN",
    "t": "Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZDNYX0JkellEbTNYUEF3T3pnN2l1dTY1cnNqUWxvTWRDT04zR1NJbDA2Wk1TYk8xUUxMQWtGdE5aM09sbjliVnltVTF2QWNZbjYwc3Azak8zU3MtSU1jdkJNZjRRa2x5aVFSMkJHaWFETnZ3VzdZalBB?oc=5",
-   "k": "Nvidia, SEC에 분기별 재무제표 제출 지연"
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZDNYX0JkellEbTNYUEF3T3pnN2l1dTY1cnNqUWxvTWRDT04zR1NJbDA2Wk1TYk8xUUxMQWtGdE5aM09sbjliVnltVTF2QWNZbjYwc3Azak8zU3MtSU1jdkJNZjRRa2x5aVFSMkJHaWFETnZ3VzdZalBB?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "House lawmakers pass bill to restrict Trump, themselves from stock trading",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EVmFlTS15NVNVMm1qaG9JM0l3elpRZFhvYm1OUTc0MkRlTDNFV2c4X3ByMG0wemxwZjRkcVNlWkR2aTZZNUd5UFR2cVJVdXNCVWl1dGpsRnY3MVh5UTZCb24xSU5zMkJYVkpmRW10eG54LXpBcU43S0cxSQ?oc=5"
   },
   {
    "s": "BBC",
    "t": "More teetotallers, more trade wars - the woes facing California's wine industry",
-   "u": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
-   "k": "금주주의자 증가, 무역 전쟁 격화 - 캘리포니아 와인 산업이 직면한 어려움"
+   "u": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno"
   },
   {
    "s": "BBC",
    "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
   },
   {
    "s": "CNBC",
    "t": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-   "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "k": "Nvidia, 지난주 마감 시한을 넘긴 후 10-Q 보고서 제출 지연"
+   "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
   },
   {
    "s": "CNBC",
    "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "k": "다음은 연준의 금리 결정과 워시 위원의 기자회견에서 얻은 5가지 핵심 사항입니다."
+   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
   },
   {
    "s": "Guardian",
-   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
-   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
-   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
+   "t": "Meek surrender would a bad way for Melrose to leave the FTSE 100 index | Nils Pratley",
+   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid"
   },
   {
    "s": "MarketWatch",
    "t": "Broadcom’s stock rises as the chip maker expects revenue to double",
-   "u": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-   "k": "칩 제조업체인 브로드컴이 매출이 두 배로 증가할 것으로 예상하면서 주가가 상승했습니다."
+   "u": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
-   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
   },
   {
    "s": "TASS",
    "t": "Turkey has no plans of re-exporting Russian-made S-400 to UAE or Saudi Arabia — newspaper",
-   "u": "https://tass.com/world/2232199",
-   "k": "터키, 러시아산 S-400을 아랍에미리트나 사우디아라비아로 재수출할 계획 없어 — 신문 보도"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "What a US soldier’s Maduro betting trial could mean for prediction markets",
-   "u": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
-   "k": "미국 군인의 마두로 베팅 재판이 예측 시장에 미칠 수 있는 영향"
+   "u": "https://tass.com/world/2232199"
   }
  ]
 }
