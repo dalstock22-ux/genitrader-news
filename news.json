@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:38:02+09:00",
+  "updated": "2026-12-11T05:38:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -68,11 +68,39 @@
       "published": "2026-12-11T00:22:22+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "美 물가 3.7%에도 기술주 반등…나스닥 상승 전환",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612113125i",
+      "published": "2026-12-11T00:10:40+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "트럼프, '내년 1월 만료' 미중 무역휴전에 \"연장할 것\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121031157",
       "published": "2026-12-10T23:41:54+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "휘발유값이 끌어내린 美 소비자물가…시장은 '덤덤'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612103092i",
+      "published": "2026-12-10T23:30:55+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "美물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612103107i",
+      "published": "2026-12-10T23:29:36+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "16세 미만과 성관계, 동의했어도 '강간' 최대 종신형…칼 빼 들었다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121030837",
+      "published": "2026-12-10T23:01:42+09:00"
     },
     {
       "category": "경제·증시",
@@ -171,6 +199,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121026001",
       "published": "2026-12-10T17:20:56+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "주거 플랫폼 '홈닉' 도입…3년 새 25개 건설사로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121026031",
+      "published": "2026-12-10T17:20:33+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "롯데건설이 연말 음악회 여는 까닭은",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121026021",
+      "published": "2026-12-10T17:20:12+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121005497",
       "published": "2026-12-10T07:19:19+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'14억이면 집주인 될 수 있었는데…' 3년 만에 벌어진 일 [시장톡]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120996056",
-      "published": "2026-12-10T06:30:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[속보] Fed, 예상보다 '강한 긴축' 신호…내년 최소 '두 차례' 추가 인상 [Fed 워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612100461i",
-      "published": "2026-12-10T04:07:44+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[속보] 美 기준금리 연 4~4.25%로 인상…내년 2번 추가인상 전망[Fed 워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612100450i",
-      "published": "2026-12-10T04:02:26+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "S&P500에 가려진 AI 투자 충격…\"테슬라 주가 26% 더 떨어질 수도\" [박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612100414i",
-      "published": "2026-12-10T00:21:45+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612090399i",
-      "published": "2026-12-10T00:05:20+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612090409i",
-      "published": "2026-12-09T23:59:54+09:00"
     }
   ]
 }
