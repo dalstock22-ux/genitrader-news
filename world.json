@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T21:08+09:00",
+ "updated": "2026-12-10T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "16x9 Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQVRIdUFQUWNPdHpTRXRlbUticnpjajZWRW5VM0pzUlNvWU40WkItV25kM0VscjhPNFhlcmJaZkxXQncxejFoWks5UTRNTW5jaXpWNUNQcGZNWTNPX29xd3JRUVZjeXZUVFJfS3d2M2kwbGhkcXAtczZOQjc2YTRfeHhpU3Z0aFFVUGpFU0tucnlaZ1dITFlZN1JLMVNOR3hNb05RWTkzZWE2emZHUk9pRjJlU251Qi1ZRmkzZGY4Q1JPdF9pcTl6aVc5SkFydTNfM01J?oc=5",
-   "k": "16x9 우크라이나 북부 쇼핑센터에 가해진 러시아의 공격으로 1명 사망, 30명 이상 부상"
+   "t": "Is it still the party of Trump? Republican leadership challenge tests his hold on GOP",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUFZSkFHcjZUb1VhWXI2dGd4Z3loQ0htZ3Z6ZU5pWnNkQk9TQ0libDhac3lzNWs2Z1hEWjhrcVlZajdnaDFlVmtNbThRVXo5c2U5cG1yVzZfaWc4VlNYSnhBak5fT2dEZ28yZGlFbmZ5LXZOTTloQW15c3Y3SFd4OXZR?oc=5",
+   "k": "여전히 트럼프의 정당인가? 공화당 지도부 도전이 공화당 내 그의 영향력을 시험하다"
   },
   {
    "s": "CNN",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-   "k": "엔비디아의 분기 보고서 지연 제출으로 '최악의 시나리오'는 사라졌지만,'하지만 황씨의 고민은 여전하다"
+   "t": "Scared of getting fired by AI? In Europe, it could soon be banned",
+   "u": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+   "k": "AI에 의해 해고될까 봐 두려우신가요? 유럽에서는 곧 금지될 수 있습니다."
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-   "u": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-   "k": "금리 인상이 한 번 더 있을까요, 아니면 두세 번 더 있을까요? 케빈 워시 연준 의장의 기자회견 이후 월스트리트 경제학자들의 의견이 엇갈리고 있습니다."
+   "t": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
+   "u": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+   "k": "새로운 '페리조브' 변이가 '더 많은 사람을 감염시킬 준비가 된 것'으로 보이면서 코로나19 확진자가 급증하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -57,10 +57,16 @@
    "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
   },
   {
+   "s": "TASS",
+   "t": "Authorities, companies work on establishing underground data centers in mines — Putin",
+   "u": "https://tass.com/politics/2232897",
+   "k": "당국과 기업들이 광산에 지하 데이터 센터를 구축하기 위해 노력하고 있음 — 푸틴 대통령"
+  },
+  {
    "s": "Al Jazeera",
-   "t": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
-   "u": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
-   "k": "영국은행이 왜 베네수엘라의 금 40억 달러를 돌려주지 않는 걸까요?"
+   "t": "Why is the US Fed raising interest rates and will it curb inflation?",
+   "u": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
+   "k": "미국 연방준비제도가 금리를 인상하는 이유는 무엇이며, 이는 인플레이션을 억제할 수 있을까요?"
   },
   {
    "s": "Arab News",
@@ -70,15 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "Tech giant Sea to invest over S$1.2 billion in AI data centre on Jurong Island",
-   "u": "https://www.channelnewsasia.com/singapore/sea-ai-data-centre-jurong-island-6689991",
-   "k": "기술 대기업 Sea, 주롱섬 AI 데이터 센터에 12억 싱가포르 달러 이상 투자"
+   "t": "China pledges more balanced trade before Trump, Xi meet",
+   "u": "https://www.channelnewsasia.com/east-asia/china-boost-imports-consumption-central-economic-work-conference-6699816",
+   "k": "시진핑 주석과 트럼프 대통령의 회담을 앞두고 중국, 보다 균형 잡힌 무역을 약속"
   },
   {
    "s": "Straits Times",
-   "t": "Minority shareholders to get help in calling for meetings under new SGX rules",
-   "u": "https://www.straitstimes.com/business/companies-markets/minority-shareholders-to-get-more-support-in-calling-meetings-under-new-sgx-rules",
-   "k": "소액주주들이 새로운 SGX 규정에 따라 주주총회를 소집하는 데 도움을 받을 수 있게 됩니다."
+   "t": "SIA shares stage sharp comeback after bruising week to close 6.5% higher",
+   "u": "https://www.straitstimes.com/business/sia-shares-stage-sharp-comeback-after-bruising-week",
+   "k": "싱가포르항공 주가, 힘든 한 주를 보낸 후 급격한 반등을 보이며 6.5% 상승 마감"
   },
   {
    "s": "Bangkok Post",
@@ -88,9 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Beyond oil and gas: Kazakhstan's economic model 'at turning point', study says",
-   "u": "https://www.euronews.com/2026/12/10/beyond-oil-and-gas-kazakhstans-economic-model-at-turning-point-study-says",
-   "k": "석유와 가스를 넘어: 연구에 따르면 카자흐스탄의 경제 모델이 '전환점에' 있다고 합니다."
+   "t": "Nestlé probes data breach as hackers demand $80m ransom in crypto",
+   "u": "https://www.euronews.com/2026/12/10/nestle-probes-data-breach-as-hackers-demand-80m-ransom-in-crypto",
+   "k": "해커들이 암호화폐로 8천만 달러의 몸값을 요구하는 가운데, 네슬레가 데이터 유출을 조사하고 있습니다."
   },
   {
    "s": "MercoPress",
@@ -142,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-   "u": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-   "k": "트럼프 대통령은 세계에서 가장 낮은 금리를 원합니다. 스위스가 어떻게 제로 금리를 유지하는지 알아보겠습니다."
+   "t": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
+   "u": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+   "k": "소매 판매 증가율이 18개월 만에 최저치를 기록했지만, 연말연시를 맞아 쇼핑객들이 지출을 늘리고 있다는 CNBC/NRF 소매 모니터링 결과가 나왔습니다."
   },
   {
    "s": "CNBC",
@@ -160,9 +166,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-   "u": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-   "k": "금 가격이 사상 최고치에서 3분의 1 하락했습니다. 모건 스탠리와 세계금위원회가 여전히 반등 가능성을 보는 이유."
+   "t": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
+   "u": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories",
+   "k": "연준의 금리 인상이 한 번 더 있을까요, 아니면 세 번 더 있을까요? 오늘 발표되는 인플레이션 보고서가 첫 번째 시험대가 될 수 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -171,16 +177,10 @@
    "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
   },
   {
-   "s": "Al Jazeera",
-   "t": "When Israeli raids in occupied West Bank homes kill",
-   "u": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
-   "k": "이스라엘이 점령 중인 서안지구의 가정을 습격하여 사망자가 발생할 때"
-  },
-  {
-   "s": "Arab News",
-   "t": "PIF’s New Murabba signs investment partnership to develop mixed-use project in downtown Riyadh",
-   "u": "https://www.arabnews.com/business/pifs-new-murabba-signs-investment-partnership-to-develop-mixed-use-project-in-downtown-riyadh-3015952",
-   "k": "PIF의 뉴무라바, 리야드 도심에 복합 용도 프로젝트를 개발하기 위한 투자 파트너십 체결"
+   "s": "TASS",
+   "t": "Russian stock market reverses gains",
+   "u": "https://tass.com/economy/2232877",
+   "k": "러시아 주식 시장, 상승세 반전"
   }
  ]
 }
