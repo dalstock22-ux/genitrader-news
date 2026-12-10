@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:07+09:00",
+ "updated": "2026-12-10T10:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,15 +10,15 @@
   },
   {
    "s": "CNN",
-   "t": "House lawmakers pass bill to restrict Trump, themselves from stock trading",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EVmFlTS15NVNVMm1qaG9JM0l3elpRZFhvYm1OUTc0MkRlTDNFV2c4X3ByMG0wemxwZjRkcVNlWkR2aTZZNUd5UFR2cVJVdXNCVWl1dGpsRnY3MVh5UTZCb24xSU5zMkJYVkpmRW10eG54LXpBcU43S0cxSQ?oc=5",
-   "k": "하원 의원들, 트럼프와 자신들의 주식 거래를 제한하는 법안 통과"
+   "t": "George Conway: Republicans are ‘no longer afraid’ of Donald Trump",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbUdmOVhwM1RaRUxLTWxSZDV1UFhra2VhVC1hU1dqNDZnSktGUGNkOGhBZkJVRGgydkZjRnN2eDRDZUVrWDBubWpIT1gzY0p6cVBJZUFYRXZ2Y01nN1hPcEpCdUczSURqMjl4R3h1eklBWlNzOUxmRGRyM21tV0JOb3Q3enlyWjVDVHQ1QktLY0VEWC1xdWltWW1lUnNsZw?oc=5",
+   "k": "조지 콘웨이: 공화당원들은 더 이상 도널드 트럼프를 '두려워하지 않는다'"
   },
   {
    "s": "BBC",
-   "t": "More teetotallers, more trade wars - the woes facing California's wine industry",
-   "u": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
-   "k": "금주주의자 증가, 무역 전쟁 격화 - 캘리포니아 와인 산업이 직면한 어려움"
+   "t": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+   "k": "Nvidia, 젠슨 황 CEO의 연봉을 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
   },
   {
    "s": "BBC",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Turkey has no plans of re-exporting Russian-made S-400 to UAE or Saudi Arabia — newspaper",
-   "u": "https://tass.com/world/2232199",
-   "k": "터키, 러시아산 S-400을 아랍에미리트나 사우디아라비아로 재수출할 계획 없어 — 신문 보도"
+   "t": "Federal Reserve seeks to destroy US economy — Trump",
+   "u": "https://tass.com/world/2232203",
+   "k": "연방준비제도이사회, 미국 경제 파괴를 꾀하고 있다 — 트럼프"
   },
   {
    "s": "Al Jazeera",
@@ -76,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
-   "u": "https://www.channelnewsasia.com/business/japans-wholesale-inflation-accelerates-cements-case-boj-rate-hike-6660356",
-   "k": "일본의 도매 물가 상승률이 가속화되며 일본은행의 금리 인상 근거가 더욱 확고해짐"
+   "t": "CNA Now: US Fed signals two more rate hikes in 2027, plus other news as it happens",
+   "u": "https://www.channelnewsasia.com/singapore/cna-now-dec-10-live-blog-6650116",
+   "k": "CNA Now: 미국 연준, 2027년 금리 2차례 추가 인상 시사 및 기타 주요 뉴스"
   },
   {
    "s": "Straits Times",
@@ -130,9 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-   "k": "Nvidia, 젠슨 황 CEO의 연봉을 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
+   "t": "More teetotallers, more trade wars - the woes facing California's wine industry",
+   "u": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
+   "k": "금주주의자 증가, 무역 전쟁 격화 - 캘리포니아 와인 산업이 직면한 어려움"
   },
   {
    "s": "BBC",
@@ -171,16 +171,16 @@
    "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
   },
   {
+   "s": "TASS",
+   "t": "Turkey has no plans of re-exporting Russian-made S-400 to UAE or Saudi Arabia — newspaper",
+   "u": "https://tass.com/world/2232199",
+   "k": "터키, 러시아산 S-400을 아랍에미리트나 사우디아라비아로 재수출할 계획 없어 — 신문 보도"
+  },
+  {
    "s": "Al Jazeera",
    "t": "What a US soldier’s Maduro betting trial could mean for prediction markets",
    "u": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
    "k": "미국 군인의 마두로 베팅 재판이 예측 시장에 미칠 수 있는 영향"
-  },
-  {
-   "s": "Arab News",
-   "t": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-   "u": "https://www.arabnews.com/offbeat/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million-3015883",
-   "k": "다이애나 왕세자비의 상징적인 블랙 '복수 드레스', 경매에서 720만 달러에 낙찰"
   }
  ]
 }
