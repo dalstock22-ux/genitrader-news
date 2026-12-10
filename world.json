@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T20:07+09:00",
+ "updated": "2026-12-10T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5",
-   "k": "트럼프 행정부, 미국 변호사협회의 법과대학 공인 권한 철회"
+   "t": "Bakari Sellers: 'Spam the President’s desk with one-issue bills'",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTA3ZjFvMmFoNEU5bHRtQ0Q0cFlvcGhXdHVnelloek9lSUZFQk1OX3Zna2FINTdvbnByNXFLSGVKeXdmZ2JFSk4ySGJrU1BXUFZRWEJzMlNqYThTVHlldDgwS2t5ZVBFSHJuZEZ5c0ZrRkZhOGptOVh2eVlVR29mNmpJRjBPamZCcnBqdmt3Y0ZDSDkxVFFPdHJ5MjBjX0NpUUJ5aw?oc=5",
+   "k": "바카리 셀러스: '단일 사안 법안으로 대통령 책상을 도배하라'"
   },
   {
    "s": "CNN",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
-   "u": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-   "k": "어쌔신 크리드 제작사 유비소프트, 텐센트의 채무 재융자 지원 약속에 18% 급등"
+   "t": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+   "u": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+   "k": "푸틴 대통령, 연례 기자회견에서 칼리닌그라드 외딴 지역의 방어력 강화 약속"
   },
   {
    "s": "CNBC",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s gold and foreign exchange reserves remain stable — Putin",
-   "u": "https://tass.com/politics/2232665",
-   "k": "러시아의 금 및 외환보유고는 안정적인 상태를 유지하고 있다 — 푸틴 대통령"
+   "t": "Damaged oil refineries recover quickly — Putin",
+   "u": "https://tass.com/politics/2232769",
+   "k": "손상된 정유 시설, 신속하게 복구 중 — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "France’s Macron sees ‘new age’ in warfare due to use of AI",
-   "u": "https://www.arabnews.com/world/frances-macron-sees-new-age-in-warfare-due-to-use-of-ai-3015940",
-   "k": "프랑스의 마크롱 대통령, AI 사용으로 인한 전쟁의 '새로운 시대'를 전망하다"
+   "t": "Saudi industrial production rises 2.1% as mining output rebounds",
+   "u": "https://www.arabnews.com/mining/saudi-industrial-production-rises-21-as-mining-output-rebounds-3015931",
+   "k": "광업 생산이 회복되면서 사우디아라비아의 산업 생산이 2.1% 증가"
   },
   {
    "s": "CNA",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "China annual vehicle exports top 10 million for first time",
-   "u": "https://www.euronews.com/2026/12/10/china-annual-vehicle-exports-top-10-million-for-first-time",
-   "k": "중국 연간 자동차 수출액, 사상 최초로 1천만 대 돌파"
+   "t": "Beyond oil and gas: Kazakhstan's economic model 'at turning point', study says",
+   "u": "https://www.euronews.com/2026/12/10/beyond-oil-and-gas-kazakhstans-economic-model-at-turning-point-study-says",
+   "k": "석유와 가스를 넘어: 연구에 따르면 카자흐스탄의 경제 모델이 '전환점에' 있다고 합니다."
   },
   {
    "s": "MercoPress",
@@ -112,9 +112,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
-   "u": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
-   "k": "중국의 AI 선도 기업인 DeepSeek, 상하이 IPO를 통해 기업 가치 2,500억 달러 달성 목표"
+   "t": "Huawei chip unit HiSilicon doubles smartphone market share, defying dip",
+   "u": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip",
+   "k": "화웨이 칩 부문 하이실리콘, 스마트폰 시장 점유율 2배로 늘리며 침체 극복"
   },
   {
    "s": "Economic Times",
@@ -124,9 +124,9 @@
   },
   {
    "s": "CNN",
-   "t": "AI agents are now speaking in a secret language",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa096NkQ4aWNtaElMM2VwdXQ3MGN2b0hIWktGWXhKWXZkSFo5UktjMkktTDJ4a1lvUGd1VDB1aXlXeXJFNTdwczR1Z2pndmFMM0VjZDVjMFU2QkVTVUVXOEJ4SXBuRzJ6WUFTOVNUZXlkY1VjVGhSLVlLaTJZRTk2eUZpVHFWY2tQd0U1RU5fZ1k0aUk3LTNEeA?oc=5",
-   "k": "이제 AI 에이전트가 비밀 언어로 대화합니다."
+   "t": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5",
+   "k": "트럼프 행정부, 미국 변호사협회의 법과대학 공인 권한 철회"
   },
   {
    "s": "CNN",
@@ -148,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-   "u": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-   "k": "금 가격이 2013년 이후 최악의 한 해를 맞이할 것으로 예상되는 가운데, 시장은 바닥을 찾고 있습니다."
+   "t": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+   "u": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+   "k": "어쌔신 크리드 제작사 유비소프트, 텐센트의 채무 재융자 지원 약속에 18% 급등"
   },
   {
    "s": "CNBC",
@@ -178,9 +178,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian government intends to prevent local deficits in fuel market — Novak",
-   "u": "https://tass.com/economy/2232477",
-   "k": "러시아 정부, 연료 시장의 지역적 공급 부족 방지할 계획 — 노박 장관"
+   "t": "Russia’s gold and foreign exchange reserves remain stable — Putin",
+   "u": "https://tass.com/politics/2232665",
+   "k": "러시아의 금 및 외환보유고는 안정적인 상태를 유지하고 있다 — 푸틴 대통령"
   }
  ]
 }
