@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-11T02:38+09:00",
+ "updated": "2026-12-11T03:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "For the first time, the UK has banned citizens of an entire country from visiting",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FeS1CNHFxWWlaYTN3cG9ER1NBSm5vLUVEeGxUNXZfb0RoQUF1TExpSDVMbzRVamRtTU9xTWx3c0lWdXVUaE10MnZYaXNHcTMyRWVkRzA2ZldQd3VuWE41b3F4dlJmYVVIUy0tNHRvVkRGTFp5YnNSS2p2Rzg?oc=5",
-   "k": "영국이 특정 국가의 모든 국민의 입국을 금지한 것은 이번이 처음입니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yVEVxdUgtRlZJV0gwQWlLYjlQTmpIUGRFX1VnTWd3XzkyVnA4RjI4M0syRGJPdXp6d1RmMEVkRDRQek0yUVpGeXRCZVdxLS1RQW9fVmcybHBPQVkxYmNNSDlfZlBiTjdGTVM5bQ?oc=5",
-   "k": "Google의 AI 안경이 Meta에 도전장을 내밀었습니다. 그럴 만한 가치가 있을까요?"
+   "t": "Headphones that listen to your lips: The startup betting on ‘silent speech’",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmlzaTVuc3N4bzl4WV9TZTI5Z05oREtfOUpHY3psLWlVR1FLUE9ON21fT3lCcWM1clE2emdfYWduWXdVYW12azYzRVkxb3NfU1NaOS1yTEpVUkpRSVNwbHVySkJBcVB6WjU5eDB5N3VFWVM4S0JmTVNPRmVTYk95OE9B?oc=5"
   },
   {
    "s": "BBC",
@@ -28,9 +21,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia’s China problem: A map through the indictments",
-   "u": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-   "k": "Nvidia의 중국 문제 파악: 기소 내용 시각화"
+   "t": "Why Gen Z is choosing screen-free gifts this holiday season",
+   "u": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html"
   },
   {
    "s": "CNBC",
@@ -46,9 +38,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
+   "t": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
+   "u": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +49,8 @@
   },
   {
    "s": "TASS",
-   "t": "Novak calls OPEC+ key mechanism for maintaining oil market stability",
-   "u": "https://tass.com/economy/2233215",
-   "k": "노바크 장관, OPEC+를 석유 시장 안정 유지를 위한 핵심 메커니즘으로 지칭"
+   "t": "Bank of Russia to assess possibility of lowering 4% inflation target in 2028",
+   "u": "https://tass.com/economy/2233221"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +60,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Inside Asia’s drive to secure the resources powering industry",
-   "u": "https://www.arabnews.com/world/inside-asias-drive-to-secure-the-resources-powering-industry-3015951",
-   "k": "산업을 뒷받침하는 자원을 확보하려는 아시아의 노력 속으로"
+   "t": "Can Christine Lagarde recommit the World Economic Forum to its mission?",
+   "u": "https://www.arabnews.com/opinion/can-christine-lagarde-recommit-the-world-economic-forum-to-its-mission-3016004"
   },
   {
    "s": "CNA",
@@ -124,9 +113,14 @@
   },
   {
    "s": "CNN",
-   "t": "Consumer prices fell in November for first time in five months, but inflation isn’t going away",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmdyRUMteF9IcTFDTnh0eWNXcDFNRU1lbWJ5bWhDRjMzTWFSNzA2dHJ3MnRyWnpSMGlLZTVQNWpuLWVwdGxUY0RocXFBWUl3bTAtRXBZams1bkNRY00zYkpCd0xHVi15Rk1VUjc0SFpBUlBwMkpobFlpYl9PdjgzeGFtRHZvTnM?oc=5",
-   "k": "11월 소비자물가지수가 가스 가격 하락으로 5개월 만에 처음으로 하락했습니다."
+   "t": "For the first time, the UK has banned citizens of an entire country from visiting",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FeS1CNHFxWWlaYTN3cG9ER1NBSm5vLUVEeGxUNXZfb0RoQUF1TExpSDVMbzRVamRtTU9xTWx3c0lWdXVUaE10MnZYaXNHcTMyRWVkRzA2ZldQd3VuWE41b3F4dlJmYVVIUy0tNHRvVkRGTFp5YnNSS2p2Rzg?oc=5",
+   "k": "영국이 특정 국가의 모든 국민의 입국을 금지한 것은 이번이 처음입니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Trump ‘disappointed’ with Warsh’s support for hiking Fed interest rate",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTlaLU5QU3A4czZhTE1sY1ZlZndoaHItLTZoSFpldno4UUVxRjEyT20tTzJ6R2Q1Y3NfWjZreUdRNnZFZWthVmxWV0QxRGVVSHJ0QXRCQXdvaWNFdXRSMF9yRGNlYXlvNmVhQk01MkMtX05pS1locU93QlB5eElreUU5aGhuaFBy?oc=5"
   },
   {
    "s": "BBC",
@@ -142,9 +136,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "k": "Nvidia CEO 젠슨 황, 10일 만에 세 번째로 의회에 출석할 예정"
+   "t": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+   "u": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html"
   },
   {
    "s": "CNBC",
@@ -160,9 +153,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-   "u": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
-   "k": "이 '메가 백도어' 로스 전략을 통해 고소득자는 2027년에 401(k)에 $75,000를 적립할 수 있습니다."
+   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -172,9 +165,9 @@
   },
   {
    "s": "TASS",
-   "t": "Share of national currencies in settlements with EAEU countries exceeds 98% — PM Mishustin",
-   "u": "https://tass.com/economy/2233207",
-   "k": "EAEU 국가와의 결제에서 자국 통화 비중이 98%를 초과 — 미슈스틴 총리"
+   "t": "Novak calls OPEC+ key mechanism for maintaining oil market stability",
+   "u": "https://tass.com/economy/2233215",
+   "k": "노바크 장관, OPEC+를 석유 시장 안정 유지를 위한 핵심 메커니즘으로 지칭"
   },
   {
    "s": "Al Jazeera",
