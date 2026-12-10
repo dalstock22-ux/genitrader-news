@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T04:08+09:00",
+ "updated": "2026-12-11T04:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Stocks slide as rate hike reality collides with AI worries",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3BBWDE2X1pTRFdIUzNjMVRFbHhSbFR4eVlUU3VURnI1bFJIYTdrVUNFTGVBNjU0Wm1IODlkTXlJMHlBazdBZzAwYkQ3WmdjOXgwR2hnenMwRTVGN3NDYy1jV0JsYTJIN3VsQmc4c2pBVVlDYW9VS1QyR2s2RHhiTFBNVWVxcU0?oc=5",
-   "k": "금리 인상 현실이 AI 우려와 충돌하면서 주가 하락"
+   "t": "Huang strikes a different tone in closed-door interview: ‘Serious personal mistake’",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LZEdfTUFmeXZZYmlFMmM2MUNQNG9ZVlpHN0pjYUh0OXZJRWlNVVVvTm12TFUwZVJkV0dKdDdnTlVIWGdYQXV4RkJ5Zzg1c2F6YjJ5ZmhQcUM1M29ob1B1OXFPWGlIaXg0ci1qbHdVUG4wUEZyR2JOLV96UQ?oc=5",
+   "k": "황 대표, 비공개 인터뷰에서 다른 어조로 발언: ‘심각한 개인적 실수’"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Here's the inflation breakdown for November 2026 — in one chart",
-   "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-   "k": "다음은 2026년 11월 인플레이션 내역을 한눈에 보여주는 차트입니다."
+   "t": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+   "u": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+   "k": "실업 관련 사이버 공격으로 인해 주정부 복지 웹사이트가 마비되었습니다. 실업자가 알아두어야 할 사항"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-   "u": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-   "k": "연준의 금리 인상으로 인해 다시 수익률 곡선이 평탄해지고 있습니다. 다음 단계는 경기 침체 경고일까요?"
+   "t": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
+   "u": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
+   "k": "타임지의 '올해의 인물' 다리오 아모데이, 이제 AI의 얼굴이 되다"
   },
   {
    "s": "Moscow Times",
@@ -64,15 +64,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Can Christine Lagarde recommit the World Economic Forum to its mission?",
-   "u": "https://www.arabnews.com/opinion/can-christine-lagarde-recommit-the-world-economic-forum-to-its-mission-3016004",
-   "k": "크리스틴 라가르드가 세계경제포럼을 그 사명에 다시 헌신시킬 수 있을까요?"
+   "t": "Naval blockade of Iran cut off $35b in oil revenue, US military says",
+   "u": "https://www.arabnews.com/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3016002",
+   "k": "미국 군 당국, 이란 해상 봉쇄로 석유 수입 350억 달러 감소했다고 밝혀"
   },
   {
    "s": "CNA",
-   "t": "ECB engaging with individual banks on cyber resilience plans, supervisor says",
-   "u": "https://www.channelnewsasia.com/business/ecb-engaging-individual-banks-cyber-resilience-plans-supervisor-says-6708536",
-   "k": "감독 당국, ECB가 개별 은행과 사이버 복원력 계획에 대해 논의하고 있다고 밝힘"
+   "t": "Senator Blumenthal questions Hertz's use of AI scanners to inspect rental cars",
+   "u": "https://www.channelnewsasia.com/business/senator-blumenthal-questions-hertzs-use-ai-scanners-inspect-rental-cars-6708696",
+   "k": "블루멘탈 상원의원, Hertz의 렌터카 검사 시 AI 스캐너 사용에 의문 제기"
   },
   {
    "s": "Straits Times",
@@ -100,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Inflation in Buenos Aires City slowed to 1.6% in November",
-   "u": "https://www.batimes.com.ar/news/economy/inflation-in-buenos-aires-city-slowed-to-16-in-november.phtml",
-   "k": "11월 부에노스아이레스시의 인플레이션이 1.6%로 둔화"
+   "t": "Three years on, Milei's economic model under scrutiny",
+   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml",
+   "k": "3년 후, 밀레이 대통령의 경제 모델에 대한 면밀한 검토"
   },
   {
    "s": "SCMP",
@@ -112,21 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "His father's death shaped Dario Amodei's AI vision",
-   "u": "https://economictimes.indiatimes.com/world/business/his-father-died-of-hepatitis-c-four-years-later-its-cure-rate-had-reached-95-how-that-loss-shaped-times-person-of-the-year-dario-amodeis-thinking-about-ai/articleshow/136631059.cms",
-   "k": "다리오 아모데이의 AI 비전은 아버지의 죽음으로 인해 형성되었습니다."
+   "t": "Federal, South Indian Banks hike deposit rates",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/race-for-savers-funds-federal-south-indian-banks-latest-to-hike-deposit-rates/articleshow/136635323.cms",
+   "k": "페더럴, 사우스 인디언 은행 예금 금리 인상"
   },
   {
    "s": "CNN",
-   "t": "Senate expected to vote to avert government shut down as broader compromise with Democrats languishes",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LSDZQaGIySEZKQWdRVEJPcXFfaWZ5cFlCVE5xMFhNcU5jeHRxTVA4U1g4TXZwMno0NUxQOWRma2M5cXlNTk1iMDlydHdwS3dOVUhhRFBsTWpFWV84RU9aRzlDbGdsbjk5dE9tY1c2akp0V1ltb2xYdjl4dw?oc=5",
-   "k": "민주당과의 광범위한 타협이 지지부진한 가운데, 상원이 정부 업무 중단을 막기 위한 표결에 나설 것으로 예상됩니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Headphones that listen to your lips: The startup betting on ‘silent speech’",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmlzaTVuc3N4bzl4WV9TZTI5Z05oREtfOUpHY3psLWlVR1FLUE9ON21fT3lCcWM1clE2emdfYWduWXdVYW12azYzRVkxb3NfU1NaOS1yTEpVUkpRSVNwbHVySkJBcVB6WjU5eDB5N3VFWVM4S0JmTVNPRmVTYk95OE9B?oc=5",
-   "k": "입술 소리를 듣는 헤드폰: '무음 음성'에 베팅하는 스타트업"
+   "t": "Stocks slide as rate hike reality collides with AI worries",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcElXeHpfX1ZLLTN5NWNMb2dDRUVsczRqaFBKQUtxQlVmSHk0OXk2VndQaXRxSjA2MHBzd2VEQ3hzTXJXSEZlT2wxVThPSl82QTNfNFNTb1lzUllhel8yZ1BKaGhET0ZFWHZFamNldS1lQkdHbmh5QmRVM2ZUOXdXT3lR?oc=5",
+   "k": "금리 인상 현실이 AI 우려와 충돌하면서 주가 하락"
   },
   {
    "s": "BBC",
@@ -142,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
-   "k": "엔비디아 주가, 황 젠선 CEO의 깜짝 복귀 전 수준 이하로 하락"
+   "t": "Here's the inflation breakdown for November 2026 — in one chart",
+   "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+   "k": "다음은 2026년 11월 인플레이션 내역을 한눈에 보여주는 차트입니다."
   },
   {
    "s": "CNBC",
@@ -160,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-   "k": "만 65세 이상이신가요? 이 세금 감면 혜택을 받아 로스 IRA로 전환할 수 있는 기간이 2년 남았습니다."
+   "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "k": "이란 전쟁으로 인해 미국 가정당 2,340달러의 비용이 소요되고 있습니다. 연준의 금리 인상은 상황을 악화시킬 수 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -181,6 +175,12 @@
    "t": "Trump says US will extend trade truce with China",
    "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
    "k": "트럼프 대통령, 미국이 중국과의 무역 휴전을 연장할 것이라고 밝혀"
+  },
+  {
+   "s": "Arab News",
+   "t": "AI’s growing role in finance raises questions over accountability",
+   "u": "https://www.arabnews.com/eye-on-ai/ais-growing-role-in-finance-raises-questions-over-accountability-3013414",
+   "k": "금융 분야에서 AI의 역할이 커지면서 책임 소재에 대한 의문이 제기되고 있습니다."
   }
  ]
 }
