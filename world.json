@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-10T08:38+09:00",
+ "updated": "2026-12-10T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Nvidia files delayed quarterly financial statement with SEC",
+   "t": "Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC",
    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZDNYX0JkellEbTNYUEF3T3pnN2l1dTY1cnNqUWxvTWRDT04zR1NJbDA2Wk1TYk8xUUxMQWtGdE5aM09sbjliVnltVTF2QWNZbjYwc3Azak8zU3MtSU1jdkJNZjRRa2x5aVFSMkJHaWFETnZ3VzdZalBB?oc=5",
    "k": "Nvidia, SEC에 분기별 재무제표 제출 지연"
   },
   {
    "s": "BBC",
-   "t": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-   "k": "Nvidia, 젠슨 황 CEO의 연봉을 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
+   "t": "More teetotallers, more trade wars - the woes facing California's wine industry",
+   "u": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno"
   },
   {
    "s": "BBC",
@@ -22,9 +21,9 @@
   },
   {
    "s": "CNBC",
-   "t": "House advances bill to curb congressional stock trading, with few legislative days left",
-   "u": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-   "k": "의회 주식 거래를 제한하는 법안이 하원을 통과했으며, 입법 기간이 얼마 남지 않았습니다."
+   "t": "Senate stumbles on funding proposal, as shutdown looms",
+   "u": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+   "k": "하원이 정부 셧다운 방지안을 상정하고, 상원은 대립하는 안을 검토 중"
   },
   {
    "s": "CNBC",
@@ -40,9 +39,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-   "u": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-   "k": "코인베이스 CFO, 암호화 우려를 경시하며 저장된 비트코인의 대부분이 이미 '양자 내성'을 갖췄다고 밝힘"
+   "t": "Broadcom’s stock rises as the chip maker expects revenue to double",
+   "u": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "k": "칩 제조업체인 브로드컴이 매출이 두 배로 증가할 것으로 예상하면서 주가가 상승했습니다."
   },
   {
    "s": "Moscow Times",
@@ -64,15 +63,13 @@
   },
   {
    "s": "Arab News",
-   "t": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-   "u": "https://www.arabnews.com/offbeat/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million-3015883",
-   "k": "다이애나 왕세자비의 상징적인 블랙 '복수 드레스', 경매에서 720만 달러에 낙찰"
+   "t": "Egypt raises fuel prices by around 10 percent amid global energy market pressures",
+   "u": "https://www.arabnews.com/world/egypt-raises-fuel-prices-by-around-10-percent-amid-global-energy-market-pressures-3015890"
   },
   {
    "s": "CNA",
-   "t": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
-   "u": "https://www.channelnewsasia.com/business/trump-meets-ai-advisers-corporate-executives-about-ai-powered-hacks-6660226",
-   "k": "트럼프, AI 기반 해킹에 대해 AI 자문단 및 기업 임원들과 회동"
+   "t": "Australia calls for global response to wave of AI-fuelled hacks",
+   "u": "https://www.channelnewsasia.com/business/australia-calls-global-response-wave-ai-fuelled-hacks-6660341"
   },
   {
    "s": "Straits Times",
@@ -93,6 +90,12 @@
    "k": "이집트, 지역 물류 허브로 거듭나기 위해 국제 투자를 유치하며 항만 확장 가속화"
   },
   {
+   "s": "MercoPress",
+   "t": "J.P. Morgan drops Argentina from its preferred markets for 2027 citing election risk",
+   "u": "https://en.mercopress.com/2026/12/09/j.p.-morgan-drops-argentina-from-its-preferred-markets-for-2027-citing-election-risk?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "JP모건, 선거 위험을 이유로 2027년 선호 시장에서 아르헨티나 제외"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "Argentina’s industrial output fell 2.7% year-on-year in October, reports INDEC",
    "u": "https://www.batimes.com.ar/news/economy/argentinas-industrial-output-fell-27-year-on-year-in-october-reports-indec.phtml",
@@ -100,9 +103,8 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong follows US Federal Reserve with second base rate increase this year",
-   "u": "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year",
-   "k": "홍콩, 올해 두 번째 기준금리 인상으로 미국 연방준비제도(Fed)의 행보 따르다"
+   "t": "China’s new EV battery safety rules could accelerate shift to solid-state tech: analysts",
+   "u": "https://www.scmp.com/business/china-evs/article/3377436/chinas-new-ev-battery-safety-rules-could-accelerate-shift-solid-state-tech-analysts"
   },
   {
    "s": "Economic Times",
@@ -112,15 +114,14 @@
   },
   {
    "s": "CNN",
-   "t": "What the latest interest rate hike from the Fed means for your wallet",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0VlMy1DS0M5alg0c0Y3T1lfUVAzendGdU1ZVjMtdVBHRnpPajU3Sm5UZVdaVEt0b2NVMTA1S2xaTFMxNEZtV25qX2xiaEZaWUdveElMNFBfcEs5bmlMbmY2V2tCbzRCSUtTSTRNS3pUeWtBY2ZhOWNoSDVucGh0QTg0Zw?oc=5",
-   "k": "연준의 최근 금리 인상이 지갑에 미치는 영향"
+   "t": "Nvidia files delayed quarterly financial statement with SEC",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80SE9DbkI3N2MzdDBJd2NBVFRod1p6MzhUcEY2SVV0Z05xbWFvc28tc250aDd6aUc0NXh0b1hMLWtsM3BHMjBuRzNCemRyMW1IUC1oc1o3WGhBYlc3aE10WXpvbVVXVEJNRFIzRC1BeHljdDFhTzEyTA?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Can $34,000 buy you a decent job in China? This family thought so",
-   "u": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
-   "k": "34,000달러로 중국에서 괜찮은 직장을 구할 수 있을까요? 이 가족은 그렇게 생각했습니다."
+   "t": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+   "k": "Nvidia, 젠슨 황 CEO의 연봉을 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
   },
   {
    "s": "BBC",
@@ -130,9 +131,9 @@
   },
   {
    "s": "CNBC",
-   "t": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-   "u": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-   "k": "미 하원, 2042년까지 중국산 차량 미국 수입 금지 법안 통과"
+   "t": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "k": "Nvidia, 지난주 마감 시한을 넘긴 후 10-Q 보고서 제출 지연"
   },
   {
    "s": "CNBC",
@@ -148,9 +149,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-   "k": "Nvidia, 분기 보고서(10-Q)를 마침내 제출하며 주가 변동성과 투자자 소송에 대해 경고"
+   "t": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+   "u": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+   "k": "코인베이스 CFO, 암호화 우려를 경시하며 저장된 비트코인의 대부분이 이미 '양자 내성'을 갖췄다고 밝힘"
   },
   {
    "s": "Moscow Times",
@@ -165,22 +166,16 @@
    "k": "이스라엘, 스모트리츠 장관의 요르단강 서안 정착촌 권한 박탈 가능성... 다음 단계는?"
   },
   {
+   "s": "Arab News",
+   "t": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+   "u": "https://www.arabnews.com/offbeat/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million-3015883",
+   "k": "다이애나 왕세자비의 상징적인 블랙 '복수 드레스', 경매에서 720만 달러에 낙찰"
+  },
+  {
    "s": "CNA",
-   "t": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
-   "u": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
-   "k": "일본은행, 12월 금리 인상 및 내년 2% 달성을 위한 추가 인상 2회 전망: 로이터 설문조사"
-  },
-  {
-   "s": "Straits Times",
-   "t": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
-   "u": "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes",
-   "k": "S&P 500 지수, 연준의 금리 인상 및 추가 인상 예고 후 거의 보합세로 마감"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Minister wants duty-free shops at Suvarnabhumi arrivals",
-   "u": "https://www.bangkokpost.com/business/general/3369729/minister-wants-dutyfree-shops-at-suvarnabhumi-arrivals",
-   "k": "교통부 장관, 수완나품 공항 입국장에 면세점 설치 원해"
+   "t": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+   "u": "https://www.channelnewsasia.com/business/trump-meets-ai-advisers-corporate-executives-about-ai-powered-hacks-6660226",
+   "k": "트럼프, AI 기반 해킹에 대해 AI 자문단 및 기업 임원들과 회동"
   }
  ]
 }
