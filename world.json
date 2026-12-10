@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-11T03:08+09:00",
+ "updated": "2026-12-11T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
+   "t": "Senate expected to vote to avert government shut down as broader compromise with Democrats languishes",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LSDZQaGIySEZKQWdRVEJPcXFfaWZ5cFlCVE5xMFhNcU5jeHRxTVA4U1g4TXZwMno0NUxQOWRma2M5cXlNTk1iMDlydHdwS3dOVUhhRFBsTWpFWV84RU9aRzlDbGdsbjk5dE9tY1c2akp0V1ltb2xYdjl4dw?oc=5",
+   "k": "민주당과의 광범위한 타협이 지지부진한 가운데, 상원이 정부 업무 중단을 막기 위한 표결에 나설 것으로 예상됩니다."
+  },
+  {
+   "s": "CNN",
    "t": "Headphones that listen to your lips: The startup betting on ‘silent speech’",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmlzaTVuc3N4bzl4WV9TZTI5Z05oREtfOUpHY3psLWlVR1FLUE9ON21fT3lCcWM1clE2emdfYWduWXdVYW12azYzRVkxb3NfU1NaOS1yTEpVUkpRSVNwbHVySkJBcVB6WjU5eDB5N3VFWVM4S0JmTVNPRmVTYk95OE9B?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmlzaTVuc3N4bzl4WV9TZTI5Z05oREtfOUpHY3psLWlVR1FLUE9ON21fT3lCcWM1clE2emdfYWduWXdVYW12azYzRVkxb3NfU1NaOS1yTEpVUkpRSVNwbHVySkJBcVB6WjU5eDB5N3VFWVM4S0JmTVNPRmVTYk95OE9B?oc=5",
+   "k": "입술 소리를 듣는 헤드폰: '무음 음성'에 베팅하는 스타트업"
   },
   {
    "s": "BBC",
@@ -21,8 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Why Gen Z is choosing screen-free gifts this holiday season",
-   "u": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html"
+   "t": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "u": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "k": "엔비디아의 분기 보고서 지연 제출으로 '최악의 시나리오'는 사라졌지만,'하지만 황씨의 고민은 여전하다"
   },
   {
    "s": "CNBC",
@@ -38,8 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-   "u": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories"
+   "t": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+   "u": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+   "k": "401(k)에 사모펀드 투자? 트럼프는 찬성하고, 워런 버핏은 반대합니다."
   },
   {
    "s": "Moscow Times",
@@ -49,19 +58,21 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia to assess possibility of lowering 4% inflation target in 2028",
-   "u": "https://tass.com/economy/2233221"
+   "t": "Establishment of OPEC+ improved oil price environment — Novak",
+   "u": "https://tass.com/economy/2233237",
+   "k": "OPEC+ 설립으로 유가 환경 개선 — 노박 장관"
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump says US will extend trade truce with China",
-   "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
-   "k": "트럼프 대통령, 미국이 중국과의 무역 휴전을 연장할 것이라고 밝혀"
+   "t": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+   "u": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+   "k": "걸프 지역 경제, 지역적 위기에도 불구하고 '평소와 같은' 비즈니스 신호 발신"
   },
   {
    "s": "Arab News",
    "t": "Can Christine Lagarde recommit the World Economic Forum to its mission?",
-   "u": "https://www.arabnews.com/opinion/can-christine-lagarde-recommit-the-world-economic-forum-to-its-mission-3016004"
+   "u": "https://www.arabnews.com/opinion/can-christine-lagarde-recommit-the-world-economic-forum-to-its-mission-3016004",
+   "k": "크리스틴 라가르드가 세계경제포럼을 그 사명에 다시 헌신시킬 수 있을까요?"
   },
   {
    "s": "CNA",
@@ -107,20 +118,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Delhi man invests ₹5 cr, loses all in 4 yrs",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/delhi-man-invests-rs-5-crore-over-4-years-loses-all-in-a-single-day-promised-share-in-rs-20000-crore-rbi-deal-in-2022-he-pays-taxes-for-file-clearance-rti-finds-scheme-never-existed/articleshow/136629193.cms",
-   "k": "델리 남성, 5천만 루피 투자 후 4년 만에 전액 손실"
-  },
-  {
-   "s": "CNN",
-   "t": "For the first time, the UK has banned citizens of an entire country from visiting",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FeS1CNHFxWWlaYTN3cG9ER1NBSm5vLUVEeGxUNXZfb0RoQUF1TExpSDVMbzRVamRtTU9xTWx3c0lWdXVUaE10MnZYaXNHcTMyRWVkRzA2ZldQd3VuWE41b3F4dlJmYVVIUy0tNHRvVkRGTFp5YnNSS2p2Rzg?oc=5",
-   "k": "영국이 특정 국가의 모든 국민의 입국을 금지한 것은 이번이 처음입니다."
+   "t": "His father's death shaped Dario Amodei's AI vision",
+   "u": "https://economictimes.indiatimes.com/world/business/his-father-died-of-hepatitis-c-four-years-later-its-cure-rate-had-reached-95-how-that-loss-shaped-times-person-of-the-year-dario-amodeis-thinking-about-ai/articleshow/136631059.cms",
+   "k": "다리오 아모데이의 AI 비전은 아버지의 죽음으로 인해 형성되었습니다."
   },
   {
    "s": "CNN",
    "t": "Trump ‘disappointed’ with Warsh’s support for hiking Fed interest rate",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTlaLU5QU3A4czZhTE1sY1ZlZndoaHItLTZoSFpldno4UUVxRjEyT20tTzJ6R2Q1Y3NfWjZreUdRNnZFZWthVmxWV0QxRGVVSHJ0QXRCQXdvaWNFdXRSMF9yRGNlYXlvNmVhQk01MkMtX05pS1locU93QlB5eElreUU5aGhuaFBy?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTlaLU5QU3A4czZhTE1sY1ZlZndoaHItLTZoSFpldno4UUVxRjEyT20tTzJ6R2Q1Y3NfWjZreUdRNnZFZWthVmxWV0QxRGVVSHJ0QXRCQXdvaWNFdXRSMF9yRGNlYXlvNmVhQk01MkMtX05pS1locU93QlB5eElreUU5aGhuaFBy?oc=5",
+   "k": "트럼프 대통령, 워시가 연준의 금리 인상을 지지한 것에 대해 '실망'"
   },
   {
    "s": "BBC",
@@ -136,8 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-   "u": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html"
+   "t": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+   "u": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "k": "Nvidia CEO 젠슨 황, 10일 만에 세 번째로 의회에 출석할 예정"
   },
   {
    "s": "CNBC",
@@ -153,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
+   "t": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -165,15 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Novak calls OPEC+ key mechanism for maintaining oil market stability",
-   "u": "https://tass.com/economy/2233215",
-   "k": "노바크 장관, OPEC+를 석유 시장 안정 유지를 위한 핵심 메커니즘으로 지칭"
+   "t": "Bank of Russia to assess possibility of lowering 4% inflation target in 2028",
+   "u": "https://tass.com/economy/2233221",
+   "k": "러시아 중앙은행, 2028년 물가상승률 목표치 4% 하향 가능성 평가 예정"
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran closes some schools to save energy as Rubio defends US pressure",
-   "u": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
-   "k": "루비오 상원의원이 미국의 대이란 압박을 옹호하는 가운데 이란, 에너지 절약을 위해 일부 학교 휴교"
+   "t": "Trump says US will extend trade truce with China",
+   "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
+   "k": "트럼프 대통령, 미국이 중국과의 무역 휴전을 연장할 것이라고 밝혀"
   }
  ]
 }
