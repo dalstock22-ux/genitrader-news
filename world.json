@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-11T00:08+09:00",
+ "updated": "2026-12-11T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Consumer prices fell in November for first time in five months as gas prices tumbled",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmdyRUMteF9IcTFDTnh0eWNXcDFNRU1lbWJ5bWhDRjMzTWFSNzA2dHJ3MnRyWnpSMGlLZTVQNWpuLWVwdGxUY0RocXFBWUl3bTAtRXBZams1bkNRY00zYkpCd0xHVi15Rk1VUjc0SFpBUlBwMkpobFlpYl9PdjgzeGFtRHZvTnM?oc=5",
-   "k": "11월 소비자물가지수가 가스 가격 하락으로 5개월 만에 처음으로 하락했습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Russian President Vladimir Putin praises First Lady Melania Trump’s humanitarian efforts",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWk3dkdLaFBSNWhaemtubV8yck1uQlFlWS1sQ3ZrT1hzbjJYVFNlUkpiVy1Udi1tc0RBRzY0M3hqRE1KOV9NbGFTaGlVSTlEUXduUEFjTDhHZkY0ZGlBcW5PQ25pN1VOTXQyaVNfZnk2bnlRZzZ4SF9UN0pYZVJTZ2VQRlpsR2NXYXVtWWhn?oc=5",
-   "k": "블라디미르 푸틴 러시아 대통령, 멜라니아 트럼프 여사의 인도주의적 노력에 찬사"
+   "t": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yVEVxdUgtRlZJV0gwQWlLYjlQTmpIUGRFX1VnTWd3XzkyVnA4RjI4M0syRGJPdXp6d1RmMEVkRDRQek0yUVpGeXRCZVdxLS1RQW9fVmcybHBPQVkxYmNNSDlfZlBiTjdGTVM5bQ?oc=5",
+   "k": "Google의 AI 안경이 Meta에 도전장을 내밀었습니다. 그럴 만한 가치가 있을까요?"
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-   "u": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
-   "k": "루비오 상원의원, 젤렌스키 대통령을 '배은망덕'하다고 비난하며 러시아-우크라이나 전쟁 종식을 위한 협상에 대해 비관적인 전망 제시"
+   "t": "Mapping Nvidia's China problem: A visualization from the indictments",
+   "u": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+   "k": "Nvidia의 중국 문제 파악: 기소 내용 시각화"
   },
   {
    "s": "CNBC",
@@ -64,15 +58,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Why has Egypt raised petrol prices by 10 percent again?",
-   "u": "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss",
-   "k": "이집트가 휘발유 가격을 다시 10% 인상한 이유는 무엇인가요?"
+   "t": "US consumer inflation eases slightly in November, but stays stubbornly high",
+   "u": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
+   "k": "미국 소비자 물가 상승률이 11월에 소폭 하락했지만 여전히 높은 수준을 유지"
   },
   {
    "s": "Arab News",
-   "t": "Ukraine parliament passes 2027 budget with record defense spending",
-   "u": "https://www.arabnews.com/world/ukraine-parliament-passes-2027-budget-with-record-defense-spending-3015984",
-   "k": "우크라이나 의회, 사상 최대 규모의 국방비를 포함한 2027년 예산안 통과"
+   "t": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year",
+   "u": "https://www.arabnews.com/world/greece-tightens-cybersecurity-after-major-ai-assisted-attack-concerns-raised-ahead-of-election-year-3015992",
+   "k": "그리스, 대규모 AI 지원 공격 후 사이버 보안 강화, 선거를 앞두고 우려 제기"
   },
   {
    "s": "CNA",
@@ -124,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "The White House’s Natalie Harp problem",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOFNCa2NDVlI3YlFscnk1ZU5fMjhGSTBFbVVkd2QtTW9mWmJOYWpiRGNZMGRQMXRKRGtjNU9OQkZaeWlTX0V5S1ZCdWJwUmotYWhUZUpSWnZrZ2RXZVFzWXFqY1NCMk5FMEFlY3g5Z2xFdk0?oc=5",
-   "k": "백악관의 나탈리 하프 문제"
+   "t": "Consumer prices fell in November for first time in five months, but inflation isn’t going away",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmdyRUMteF9IcTFDTnh0eWNXcDFNRU1lbWJ5bWhDRjMzTWFSNzA2dHJ3MnRyWnpSMGlLZTVQNWpuLWVwdGxUY0RocXFBWUl3bTAtRXBZams1bkNRY00zYkpCd0xHVi15Rk1VUjc0SFpBUlBwMkpobFlpYl9PdjgzeGFtRHZvTnM?oc=5",
+   "k": "11월 소비자물가지수가 가스 가격 하락으로 5개월 만에 처음으로 하락했습니다."
   },
   {
    "s": "BBC",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "What is the ‘Netflix tax’ row brewing in the UK over BBC funding?",
-   "u": "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss",
-   "k": "BBC 자금 지원을 둘러싸고 영국에서 '넷플릭스 세금' 논란이 일고 있는 이유는 무엇인가요?"
+   "t": "EU delays budget talks to January as Spain unable to negotiate",
+   "u": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
+   "k": "스페인, 협상 불능으로 EU 예산 협상 1월로 연기"
+  },
+  {
+   "s": "Arab News",
+   "t": "Ukraine parliament passes 2027 budget with record defense spending",
+   "u": "https://www.arabnews.com/world/ukraine-parliament-passes-2027-budget-with-record-defense-spending-3015984",
+   "k": "우크라이나 의회, 사상 최대 규모의 국방비를 포함한 2027년 예산안 통과"
   }
  ]
 }
