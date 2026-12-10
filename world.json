@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T17:08+09:00",
+ "updated": "2026-12-10T17:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5",
-   "k": "트럼프 행정부, 미국 변호사협회의 법과대학 공인 권한 철회"
+   "t": "Bakari Sellers: 'Spam the President’s desk with one-issue bills'",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTA3ZjFvMmFoNEU5bHRtQ0Q0cFlvcGhXdHVnelloek9lSUZFQk1OX3Zna2FINTdvbnByNXFLSGVKeXdmZ2JFSk4ySGJrU1BXUFZRWEJzMlNqYThTVHlldDgwS2t5ZVBFSHJuZEZ5c0ZrRkZhOGptOVh2eVlVR29mNmpJRjBPamZCcnBqdmt3Y0ZDSDkxVFFPdHJ5MjBjX0NpUUJ5aw?oc=5",
+   "k": "바카리 셀러스: '단일 사안 법안으로 대통령 책상을 도배하라'"
   },
   {
    "s": "CNN",
@@ -58,15 +58,13 @@
   },
   {
    "s": "TASS",
-   "t": "Food exports from United Kingdom dropped to record low",
-   "u": "https://tass.com/economy/2232283",
-   "k": "영국의 식량 수출이 사상 최저 수준으로 하락했습니다."
+   "t": "Tor air defense missile systems have 90% success rate — Almaz-Antey",
+   "u": "https://tass.com/defense/2232261"
   },
   {
    "s": "Al Jazeera",
-   "t": "When Israeli raids in occupied West Bank homes kill",
-   "u": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
-   "k": "이스라엘이 점령 중인 서안지구의 가정을 습격하여 사망자가 발생할 때"
+   "t": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
+   "u": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -76,21 +74,13 @@
   },
   {
    "s": "CNA",
-   "t": "Cathay Pacific introduces fully flat beds and direct aisle access in regional business class",
-   "u": "https://www.channelnewsasia.com/lifestyle/travel/cathay-pacific-new-regional-business-class-seats-6679981",
-   "k": "캐세이패시픽, 지역 노선 비즈니스 클래스에 풀 플랫 베드 및 통로 직접 접근 기능 도입"
+   "t": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid",
+   "u": "https://www.channelnewsasia.com/asia/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid-6682216"
   },
   {
    "s": "Straits Times",
-   "t": "India hopes to become a hub for ship-to-ship transfers of oil",
-   "u": "https://www.straitstimes.com/business/india-hopes-to-become-a-hub-for-ship-to-ship-transfers-of-oil",
-   "k": "인도는 선박 간 석유 환적의 허브가 되기를 기대하고 있다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Embattled NBTC chief files criminal complaints",
-   "u": "https://www.bangkokpost.com/business/general/3369891/embattled-nbtc-chief-files-criminal-complaints",
-   "k": "곤경에 처한 NBTC 위원장이 형사 고소 제기"
+   "t": "Explainer: Why is India’s Tata Sons facing pressure to list?",
+   "u": "https://www.straitstimes.com/business/explainer-why-is-indias-tata-sons-facing-pressure-to-list"
   },
   {
    "s": "Euronews",
@@ -118,15 +108,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "How Mandir, laddus made Ayodhya into Rs 18k cr economy",
+   "t": "Mandir, laddus make Ayodhya a Rs 18k cr economy",
    "u": "https://economictimes.indiatimes.com/news/new-updates/from-1-5-crore-tourists-to-a-projected-rs-18000-crore-economy-how-ram-temple-and-hanuman-laddus-transformed-sleepy-ayodhya-in-7-years/articleshow/136614275.cms",
    "k": "만디르와 라두가 아요디야를 18,000억 루피 규모의 경제로 만든 방법"
   },
   {
    "s": "CNN",
-   "t": "AI agents are now speaking in a secret language",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa096NkQ4aWNtaElMM2VwdXQ3MGN2b0hIWktGWXhKWXZkSFo5UktjMkktTDJ4a1lvUGd1VDB1aXlXeXJFNTdwczR1Z2pndmFMM0VjZDVjMFU2QkVTVUVXOEJ4SXBuRzJ6WUFTOVNUZXlkY1VjVGhSLVlLaTJZRTk2eUZpVHFWY2tQd0U1RU5fZ1k0aUk3LTNEeA?oc=5",
-   "k": "이제 AI 에이전트가 비밀 언어로 대화합니다."
+   "t": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5",
+   "k": "트럼프 행정부, 미국 변호사협회의 법과대학 공인 권한 철회"
   },
   {
    "s": "CNN",
@@ -172,15 +162,20 @@
   },
   {
    "s": "TASS",
-   "t": "Trade turnover of Russia, Kyrgyzstan gained 28.7% in 9M 2026 — Russian deputy PM",
-   "u": "https://tass.com/economy/2232273",
-   "k": "러시아와 키르기스스탄의 무역액, 2026년 9개월 동안 28.7% 증가 — 러시아 부총리"
+   "t": "US urges shipowners to take risks to transport oil through Strait of Hormuz, FT reports",
+   "u": "https://tass.com/world/2232301"
   },
   {
    "s": "Al Jazeera",
-   "t": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-   "u": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-   "k": "사우디아라비아와 후티 반군이 더 격렬한 공격을 주고받으며 사나에 대한 공습이 강화되고 있다."
+   "t": "When Israeli raids in occupied West Bank homes kill",
+   "u": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
+   "k": "이스라엘이 점령 중인 서안지구의 가정을 습격하여 사망자가 발생할 때"
+  },
+  {
+   "s": "Arab News",
+   "t": "Oil little changed, growth in supply exerts downward pressure",
+   "u": "https://www.arabnews.com/energy/oil-little-changed-growth-in-supply-exerts-downward-pressure-3015913",
+   "k": "유가는 거의 변동이 없으며, 공급 증가로 인해 하락 압력이 가해지고 있음"
   }
  ]
 }
