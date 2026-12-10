@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:38+09:00",
+ "updated": "2026-12-11T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Mapping Nvidia's China problem: A visualization from the indictments",
-   "u": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-   "k": "Nvidia의 중국 문제 파악: 기소 내용 시각화"
+   "t": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+   "u": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html"
   },
   {
    "s": "CNBC",
@@ -58,9 +57,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US consumer inflation eases slightly in November, but stays stubbornly high",
-   "u": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
-   "k": "미국 소비자 물가 상승률이 11월에 소폭 하락했지만 여전히 높은 수준을 유지"
+   "t": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -106,9 +104,8 @@
   },
   {
    "s": "SCMP",
-   "t": "Trade surplus keeps China’s yuan on upward path despite softer export growth: analysts",
-   "u": "https://www.scmp.com/economy/china-economy/article/3377546/trade-surplus-keeps-chinas-yuan-upward-path-despite-softer-export-growth-analysts",
-   "k": "수출 증가세 둔화에도 불구하고 무역 흑자로 중국 위안화 강세 지속: 애널리스트"
+   "t": "Unlocking New Growth Pathways: How Hong Kong and Malaysia Are Deepening Ties for Regional Expansion",
+   "u": "https://www.scmp.com/presented/business/topics/boosting-hong-kong-malaysia-ties/article/3377375/unlocking-new-growth-pathways-how-hong-kong-and-malaysia-are-deepening-ties-regional-expansion"
   },
   {
    "s": "Economic Times",
@@ -136,9 +133,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-   "u": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "k": "트럼프 전 대통령, 연준 의장 후보 워시가 '이사회에 합류하고 싶어하지 않는다'고 밝혀"
+   "t": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "u": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "k": "엔비디아의 분기 보고서 지연 제출으로 '최악의 시나리오'는 사라졌지만,'하지만 황씨의 고민은 여전하다"
   },
   {
    "s": "CNBC",
@@ -172,15 +169,14 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "EU delays budget talks to January as Spain unable to negotiate",
-   "u": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
-   "k": "스페인, 협상 불능으로 EU 예산 협상 1월로 연기"
+   "t": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
+   "u": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
+   "k": "미국 소비자 물가 상승률이 11월에 소폭 하락했지만 여전히 높은 수준을 유지"
   },
   {
    "s": "Arab News",
-   "t": "Ukraine parliament passes 2027 budget with record defense spending",
-   "u": "https://www.arabnews.com/world/ukraine-parliament-passes-2027-budget-with-record-defense-spending-3015984",
-   "k": "우크라이나 의회, 사상 최대 규모의 국방비를 포함한 2027년 예산안 통과"
+   "t": "Lebanon names judge to investigate Hezbollah explosives case",
+   "u": "https://www.arabnews.com/middle-east/lebanon-names-judge-to-investigate-hezbollah-explosives-case-3015983"
   }
  ]
 }
