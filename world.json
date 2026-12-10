@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:08+09:00",
+ "updated": "2026-12-10T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-   "u": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
-   "k": "금괴와 보안 패치: 부자들이 AI 해커로부터 재산을 보호하는 방법"
+   "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "k": "11월 미국 소비자물가지수 하락, 연간 상승률은 여전히 3.7%"
   },
   {
    "s": "CNBC",
@@ -40,15 +40,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
+   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "k": "연준, 인플레이션 억제를 위해 올해 들어 두 번째로 금리 인상 결정"
   },
   {
    "s": "MarketWatch",
-   "t": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
-   "u": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-   "k": "부진한 전망으로 소프트웨어 부문의 침체가 가중되면서 Adobe의 주가가 하락했습니다."
+   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "IN BRIEF: Putin says Russian economy stable",
-   "u": "https://tass.com/economy/2232913",
-   "k": "요약: 푸틴 대통령, 러시아 경제가 안정적이라고 밝혀"
+   "t": "Russia not exporting air defense systems abroad now — Putin",
+   "u": "https://tass.com/politics/2232991",
+   "k": "러시아, 현재 해외로 대공 방어 시스템 수출하지 않아 — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
@@ -70,27 +70,27 @@
   },
   {
    "s": "Arab News",
-   "t": "Toward a just circular economy",
-   "u": "https://www.arabnews.com/opinion/toward-a-just-circular-economy-3015927",
-   "k": "공정한 순환 경제를 향하여"
+   "t": "Saudi Arabia develops AI-powered system to manage, maintain roads",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-develops-ai-powered-system-to-manage-maintain-roads-3015959",
+   "k": "사우디아라비아, 도로 관리 및 유지보수를 위한 AI 기반 시스템 개발"
   },
   {
    "s": "CNA",
-   "t": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
-   "u": "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336",
-   "k": "게티이미지, AI 이미지 생성기에 대한 영국 저작권 소송 항소에서 패소"
+   "t": "US futures fall after hawkish Fed as inflation test looms",
+   "u": "https://www.channelnewsasia.com/business/us-futures-fall-after-hawkish-fed-inflation-test-looms-6661716",
+   "k": "인플레이션 테스트가 다가오면서 매파적인 연준의 태도에 따라 미국 선물 가격 하락"
   },
   {
    "s": "Straits Times",
-   "t": "SIA shares stage sharp comeback after bruising week to close 6.5% higher",
-   "u": "https://www.straitstimes.com/business/sia-shares-stage-sharp-comeback-after-bruising-week",
-   "k": "싱가포르항공 주가, 힘든 한 주를 보낸 후 급격한 반등을 보이며 6.5% 상승 마감"
+   "t": "Sea to build $1.2 billion AI data centre on Jurong Island",
+   "u": "https://www.straitstimes.com/business/sea-to-build-1-2-billion-ai-data-centre-on-jurong-island",
+   "k": "Sea, 주롱섬에 12억 달러 규모의 AI 데이터 센터 건설"
   },
   {
    "s": "Bangkok Post",
-   "t": "Embattled Nvidia CEO faces new Congress grilling",
-   "u": "https://www.bangkokpost.com/business/general/3369945/embattled-nvidia-ceo-faces-new-congress-grilling",
-   "k": "곤경에 처한 엔비디아 CEO, 의회에서 또다시 집중 추궁 받아"
+   "t": "Thailand, Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access",
+   "u": "https://www.bangkokpost.com/business/general/3370034/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-on-chinas-chip-access-sources",
+   "k": "태국, 중국의 칩 접근에 대한 미국의 규제로 동남아시아 데이터 센터 붐이 벽에 부딪히다"
   },
   {
    "s": "Euronews",
@@ -118,15 +118,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "'AI-native freshers will beat tool-only users'",
-   "u": "https://economictimes.indiatimes.com/ai/ai-insights/ai-native-freshers-will-beat-those-who-only-manage-tools-dscis-vinayak-godse/articleshow/136617718.cms",
-   "k": "'AI 네이티브 신입사원들이 도구만 사용하는 사용자들을 이길 것입니다'"
+   "t": "ADB approves $500 mn facility for infra bonds",
+   "u": "https://economictimes.indiatimes.com/news/economy/finance/adb-approves-500-million-credit-enhancement-facility-for-infra-bonds/articleshow/136625234.cms",
+   "k": "아시아개발은행(ADB), 인프라 채권용 5억 달러 규모의 자금 지원 승인"
   },
   {
    "s": "CNN",
-   "t": "Bakari Sellers: 'Spam the President’s desk with one-issue bills'",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTA3ZjFvMmFoNEU5bHRtQ0Q0cFlvcGhXdHVnelloek9lSUZFQk1OX3Zna2FINTdvbnByNXFLSGVKeXdmZ2JFSk4ySGJrU1BXUFZRWEJzMlNqYThTVHlldDgwS2t5ZVBFSHJuZEZ5c0ZrRkZhOGptOVh2eVlVR29mNmpJRjBPamZCcnBqdmt3Y0ZDSDkxVFFPdHJ5MjBjX0NpUUJ5aw?oc=5",
-   "k": "바카리 셀러스: '단일 사안 법안으로 대통령 책상을 도배하라'"
+   "t": "Texas is having a bipartisan honeymoon. Will it last?",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUV2dWpZcmdEUXVNcVVHNGlGd3EtOU1UdmJjMXZIWVZNNExaX3NMTnlMbko0SFRNVWlGbzB0TXRpc1M4TGhqeEJpUVFCaV85anV5Wnk5S0M0LWFsdS1FdG8taDJ0RjZRUDRmYThQcTVsWnpydXdEdVdjbjNsNDItSUR0MUdFUFpvcmxaYVkwcWFadkk?oc=5",
+   "k": "텍사스에서 양당 간 '허니문'이 진행 중입니다. 과연 오래갈까요?"
   },
   {
    "s": "CNN",
@@ -148,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-   "u": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-   "k": "소매 판매 증가율이 18개월 만에 최저치를 기록했지만, 연말연시를 맞아 쇼핑객들이 지출을 늘리고 있다는 CNBC/NRF 소매 모니터링 결과가 나왔습니다."
+   "t": "Scared of getting fired by AI? In Europe, it could soon be banned",
+   "u": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+   "k": "AI에 의해 해고될까 봐 두려우신가요? 유럽에서는 곧 금지될 수 있습니다."
   },
   {
    "s": "CNBC",
@@ -160,15 +160,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
-   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
-   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
+   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
   },
   {
    "s": "MarketWatch",
-   "t": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-   "u": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-   "k": "새로운 '페리조브' 변이가 '더 많은 사람을 감염시킬 준비가 된 것'으로 보이면서 코로나19 확진자가 급증하고 있습니다."
+   "t": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -178,9 +178,9 @@
   },
   {
    "s": "TASS",
-   "t": "Authorities, companies work on establishing underground data centers in mines — Putin",
-   "u": "https://tass.com/politics/2232897",
-   "k": "당국과 기업들이 광산에 지하 데이터 센터를 구축하기 위해 노력하고 있음 — 푸틴 대통령"
+   "t": "IN BRIEF: Putin says Russian economy stable",
+   "u": "https://tass.com/economy/2232913",
+   "k": "요약: 푸틴 대통령, 러시아 경제가 안정적이라고 밝혀"
   }
  ]
 }
