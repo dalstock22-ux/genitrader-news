@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:38+09:00",
+ "updated": "2026-12-11T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -11,13 +11,14 @@
   {
    "s": "CNN",
    "t": "Fauci’s Republican foe takes parting shot before losing power: Releasing more private messages",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTlRb2k1U1FBeEVIa2hwOXpXdm1Sd0gxbmZOLXBTYjJNQVFhZ0RQdHFhamN3MFdHM21iclpzek44NTVwSTh6YkoxMkNxaFZYSnhaLXhNdjdtbkZKazlBTnh0aGRQa3dIckRnSXBoRDc1ZXlqemlORHlXY0s?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTlRb2k1U1FBeEVIa2hwOXpXdm1Sd0gxbmZOLXBTYjJNQVFhZ0RQdHFhamN3MFdHM21iclpzek44NTVwSTh6YkoxMkNxaFZYSnhaLXhNdjdtbkZKazlBTnh0aGRQa3dIckRnSXBoRDc1ZXlqemlORHlXY0s?oc=5",
+   "k": "파우치 박사의 공화당 적수가 권력을 잃기 전에 마지막 일격을 가합니다. 더 많은 비공개 메시지를 공개합니다."
   },
   {
    "s": "BBC",
-   "t": "Gatwick Airport announces £7bn investment",
-   "u": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o",
-   "k": "개트윅 공항, 70억 파운드 투자 발표"
+   "t": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
   },
   {
    "s": "BBC",
@@ -27,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-   "u": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "k": "IBM, 10년 내 연간 양자 컴퓨팅 매출 잠재력 300억 달러 전망"
+   "t": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+   "u": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+   "k": "나스닥, Cboe, 월스트리트의 토큰화된 증권 시장 진출 가속화"
   },
   {
    "s": "CNBC",
@@ -46,7 +47,8 @@
   {
    "s": "MarketWatch",
    "t": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-   "u": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+   "k": "젠슨 황, 의회에 다시 출석해 엔비디아 칩 밀수 차단을 위한 새로운 계획을 제시하다"
   },
   {
    "s": "Moscow Times",
@@ -56,8 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Spain increases LNG imports from Russia in January-November — Enagas",
-   "u": "https://tass.com/economy/2233271"
+   "t": "Grossi says Zaporozhye nuclear plant’s power supply still unstable",
+   "u": "https://tass.com/world/2233291",
+   "k": "그로시 사무총장, 자포리자 원자력 발전소의 전력 공급이 여전히 불안정하다고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -67,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Naval blockade of Iran cut off $35b in oil revenue, US military says",
-   "u": "https://www.arabnews.com/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3016002",
-   "k": "미국 군 당국, 이란 해상 봉쇄로 석유 수입 350억 달러 감소했다고 밝혀"
+   "t": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+   "u": "https://www.arabnews.com/world/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-3016030",
+   "k": "메가스피드는 기소된 중국인 임원을 부인했지만, 기록에는 비즈니스 거래가 나타나 있습니다."
   },
   {
    "s": "CNA",
@@ -79,9 +82,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "S’pore borrowers could face higher loan repayments from US rate hike, savers stand to gain",
-   "u": "https://www.straitstimes.com/business/spore-borrowers-could-face-higher-loan-repayments-from-us-rate-hike-savers-stand-to-gain",
-   "k": "싱가포르 차입자, 미국 금리 인상으로 대출 상환액 증가 가능성... 예금자는 이익 볼 듯"
+   "t": "How to breeze through a stock market that is on yo-yo",
+   "u": "https://www.straitstimes.com/business/invest/how-to-breeze-through-a-stock-market-that-is-on-yo-yo",
+   "k": "요요 현상을 보이는 주식 시장을 쉽게 헤쳐나가는 방법"
   },
   {
    "s": "Bangkok Post",
@@ -127,9 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "US inflation steady at 3.7% - here's what is happening with prices",
-   "u": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
-   "k": "미국 인플레이션율 3.7%로 안정세 - 물가 동향은 다음과 같습니다."
+   "t": "Gatwick Airport announces £7bn investment",
+   "u": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o",
+   "k": "개트윅 공항, 70억 파운드 투자 발표"
   },
   {
    "s": "BBC",
@@ -139,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "k": "Nvidia CEO 젠슨 황, 10일 만에 세 번째로 의회에 출석할 예정"
+   "t": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "u": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+   "k": "스카이댄스, 제임스 카메론의 라이트스톰과 독점 파트너십 체결"
   },
   {
    "s": "CNBC",
@@ -169,8 +172,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia has fully accumulated winter diesel fuel stocks",
-   "u": "https://tass.com/politics/2233269"
+   "t": "Spain increases LNG imports from Russia in January-November — Enagas",
+   "u": "https://tass.com/economy/2233271",
+   "k": "스페인, 1~11월 러시아산 LNG 수입량 증가 — 에나가스(Enagas)"
   },
   {
    "s": "Al Jazeera",
