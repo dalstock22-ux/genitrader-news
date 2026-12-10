@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-11T01:08+09:00",
+ "updated": "2026-12-11T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "For the first time, the UK has banned citizens of an entire country from visiting",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FeS1CNHFxWWlaYTN3cG9ER1NBSm5vLUVEeGxUNXZfb0RoQUF1TExpSDVMbzRVamRtTU9xTWx3c0lWdXVUaE10MnZYaXNHcTMyRWVkRzA2ZldQd3VuWE41b3F4dlJmYVVIUy0tNHRvVkRGTFp5YnNSS2p2Rzg?oc=5",
+   "k": "영국이 특정 국가의 모든 국민의 입국을 금지한 것은 이번이 처음입니다."
+  },
   {
    "s": "CNN",
    "t": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
@@ -22,8 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-   "u": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html"
+   "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "k": "11월 미국 소비자물가지수 하락, 연간 상승률은 여전히 3.7%"
   },
   {
    "s": "CNBC",
@@ -33,15 +40,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-   "k": "연준, 인플레이션 억제를 위해 올해 들어 두 번째로 금리 인상 결정"
+   "t": "US inflation remains stubbornly high as consumer prices rise",
+   "u": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "k": "소비자 물가가 상승하면서 미국의 인플레이션이 여전히 높은 수준을 유지하고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Millions of taxpayers still haven’t received their refunds this year, just weeks before the new filing season starts",
-   "u": "https://www.marketwatch.com/story/millions-of-taxpayers-still-havent-received-their-refunds-this-year-just-weeks-before-the-new-filing-season-starts-b78fd961?mod=mw_rss_topstories",
-   "k": "신고 기간이 시작되기 불과 몇 주 전인 지금, 올해 아직 환급금을 받지 못한 납세자가 수백만 명에 달합니다."
+   "t": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+   "u": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+   "k": "2027년에 부채를 상환하고 더 많은 금액을 저축할 계획이신가요? 수요일 연준의 결정이 여러분의 재정적 결심에 중요한 이유."
   },
   {
    "s": "Moscow Times",
@@ -51,14 +58,15 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s parliament adopts budget for 2027 as 'shame' chants ring out",
-   "u": "https://tass.com/world/2233157",
-   "k": "우크라이나 의회, '수치'라는 구호가 울려 퍼지는 가운데 2027년 예산안 통과"
+   "t": "Russia sees itself as part of OPEC+ in the future as well — Novak",
+   "u": "https://tass.com/economy/2233183",
+   "k": "러시아, 향후에도 OPEC+의 일원으로 남을 것 — 노박 장관"
   },
   {
    "s": "Al Jazeera",
    "t": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss",
+   "k": "이란 전쟁으로 인한 수입 감소로 카타르, 54억 달러의 예산 적자 전망"
   },
   {
    "s": "Arab News",
@@ -68,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "Britain publishes draft AI safety standards before G20 talks",
-   "u": "https://www.channelnewsasia.com/business/britain-publishes-draft-ai-safety-standards-g20-talks-6708031",
-   "k": "영국, G20 회담에 앞서 AI 안전 표준 초안 발표"
+   "t": "Exclusive-India backs down from SIM-binding rule for WhatsApp and others after industry pushback",
+   "u": "https://www.channelnewsasia.com/business/exclusive-india-backs-down-sim-binding-rule-whatsapp-and-others-after-industry-pushback-6708206",
+   "k": "[단독] 인도, 업계의 반발에 따라 WhatsApp 등 메신저 앱의 SIM 카드 연동 의무화 정책 철회"
   },
   {
    "s": "Straits Times",
@@ -98,14 +106,15 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "‘Kirchnerite charter, out!’ – Milei hails Central Bank charter reform with rally",
-   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml",
-   "k": "‘키르츠네르주의 헌장, 물러나라!’ – 밀레이 대통령, 집회를 열고 중앙은행 헌장 개혁을 환영하다"
+   "t": "Inflation in Buenos Aires City slowed to 1.6% in November",
+   "u": "https://www.batimes.com.ar/news/economy/inflation-in-buenos-aires-city-slowed-to-16-in-november.phtml",
+   "k": "11월 부에노스아이레스시의 인플레이션이 1.6%로 둔화"
   },
   {
    "s": "SCMP",
    "t": "Unlocking New Growth Pathways: How Hong Kong and Malaysia Are Deepening Ties for Regional Expansion",
-   "u": "https://www.scmp.com/presented/business/topics/boosting-hong-kong-malaysia-ties/article/3377375/unlocking-new-growth-pathways-how-hong-kong-and-malaysia-are-deepening-ties-regional-expansion"
+   "u": "https://www.scmp.com/presented/business/topics/boosting-hong-kong-malaysia-ties/article/3377375/unlocking-new-growth-pathways-how-hong-kong-and-malaysia-are-deepening-ties-regional-expansion",
+   "k": "새로운 성장 경로 개척: 홍콩과 말레이시아가 지역 확장을 위해 관계를 심화하는 방법"
   },
   {
    "s": "Economic Times",
@@ -133,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-   "k": "엔비디아의 분기 보고서 지연 제출으로 '최악의 시나리오'는 사라졌지만,'하지만 황씨의 고민은 여전하다"
+   "t": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+   "u": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+   "k": "루비오 상원의원, 젤렌스키 대통령을 '배은망덕'하다고 비난하며 러시아-우크라이나 전쟁 종식을 위한 협상에 대해 비관적인 전망 제시"
   },
   {
    "s": "CNBC",
@@ -145,9 +154,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
+   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "k": "연준, 인플레이션 억제를 위해 올해 들어 두 번째로 금리 인상 결정"
   },
   {
    "s": "MarketWatch",
@@ -163,20 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "IN BRIEF: Russian oil refineries recovering quickly — Putin",
-   "u": "https://tass.com/politics/2233153",
-   "k": "요약: 러시아 정유 공장, 빠르게 회복 중 — 푸틴 대통령"
+   "t": "Ukraine’s parliament adopts budget for 2027 as 'shame' chants ring out",
+   "u": "https://tass.com/world/2233157",
+   "k": "우크라이나 의회, '수치'라는 구호가 울려 퍼지는 가운데 2027년 예산안 통과"
   },
   {
    "s": "Al Jazeera",
    "t": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
    "u": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
    "k": "미국 소비자 물가 상승률이 11월에 소폭 하락했지만 여전히 높은 수준을 유지"
-  },
-  {
-   "s": "Arab News",
-   "t": "Lebanon names judge to investigate Hezbollah explosives case",
-   "u": "https://www.arabnews.com/middle-east/lebanon-names-judge-to-investigate-hezbollah-explosives-case-3015983"
   }
  ]
 }
