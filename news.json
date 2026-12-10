@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:08:00+09:00",
+  "updated": "2026-12-10T16:08:03+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210153500002",
+      "published": "2026-12-10T15:56:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "美반도체주 강세에 삼전 2.4%·SK하닉 3.1% 상승 마감(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210049951008",
+      "published": "2026-12-10T15:55:36+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"한국인 가족 쫓아가 위협\"…뉴욕 지하철 묻지마 몽둥이 난동",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121021367",
+      "published": "2026-12-10T15:16:54+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'이제 한국 비켜?'…中 HBM 뚜껑 열자 삼전닉스 개미들 '깜짝' [차이나 워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612101831i",
+      "published": "2026-12-10T14:07:10+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울 집값 꺾였다는데…'전셋값은 한두 푼이냐' 쏟아진 한숨",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121013026",
+      "published": "2026-12-10T14:00:12+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'대전도안 라온프라이빗' 264가구 이달 분양…도안신도시·관저지구 '더블 생활권'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612101688i",
+      "published": "2026-12-10T12:12:44+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "군 경력증명서도 11일부터 정부24서 발급…전군 8종 통합",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261209137900002",
       "published": "2026-12-09T15:49:27+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[특징주] 한화오션, 3.2조 대형 수주에 1.5%↑…상승폭은 줄어(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261209057651008",
-      "published": "2026-12-09T15:48:22+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "매물 8만건 쌓인 서울…\"외곽 중저가·공공택지 관심둘만\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120983571",
-      "published": "2026-12-09T15:45:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서초 '디에이치 반포124' 5007가구…분상제 청약 경쟁률에 촉각",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120983641",
-      "published": "2026-12-09T15:42:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "북악산 자락 정릉동, 높이 규제 완화…885가구 숲세권 단지 조성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612099163i",
-      "published": "2026-12-09T13:59:35+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "한미글로벌, 부사장 2명 승진…SMR 사업 조직 신설",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612099126i",
-      "published": "2026-12-09T13:57:14+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "젠슨 황 스캔들 후폭풍 어디까지…몸값 두 배 뛴 '귀하신 몸'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612098319i",
-      "published": "2026-12-09T12:56:45+09:00"
     }
   ]
 }
