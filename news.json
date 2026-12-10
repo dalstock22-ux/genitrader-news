@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:38:06+09:00",
+  "updated": "2026-12-11T06:08:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "한국경제硏·한중과기협력센터, 중국 과학기술 전망 서적 발간",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210154600003",
+      "published": "2026-12-11T06:00:07+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "北 과일가공품 '대동강' 국제상표 등록…中·러에 상표보호 요구",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210161900504",
+      "published": "2026-12-11T06:00:06+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "값싼 중국AI반격 끝나나…美AI,성능에 가격도 앞서기 시작",
@@ -173,6 +187,20 @@
       "published": "2026-12-10T18:11:01+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "美 민주당서도 호평 나왔다…고려아연 제련소에 \"인상적\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612102435g",
+      "published": "2026-12-10T17:51:45+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'매파 본색' 워시 \"물가 안정이 우선\"…고금리 터널 길어지나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121027111",
+      "published": "2026-12-10T17:39:38+09:00"
+    },
+    {
       "category": "부동산",
       "title": "같은 단지 같은 크기인데… 윗집은 수억 비싼 이유",
       "source": "한국경제",
@@ -215,6 +243,13 @@
       "published": "2026-12-10T17:20:12+09:00"
     },
     {
+      "category": "부동산",
+      "title": "[모십니다] 숙박시설 투자·운영까지…한경 실전 세미나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121026011",
+      "published": "2026-12-10T17:19:32+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
       "source": "연합뉴스",
@@ -227,6 +262,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261210049951008",
       "published": "2026-12-10T15:55:36+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "LH, 연말 나눔 활동…2억5000만원 김장김치·아동 선물 200세트",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612102213i",
+      "published": "2026-12-10T15:30:24+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612101269i",
       "published": "2026-12-10T10:17:52+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "신반포2차, 통합심의 8개월 만에 사업시행인가… 한강변 랜드마크 조성 속도",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612101261i",
-      "published": "2026-12-10T10:16:13+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"트럼프, 李대통령만 공들인다\"…日서 비판 커지는 다카이치 외교 [도쿄나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612100890i",
-      "published": "2026-12-10T09:20:19+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[마켓뷰] 엔비디아발 최악 시나리오 피했다…코스피 상승 출발 전망",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210024400008",
-      "published": "2026-12-10T08:03:55+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "부산 북항 돔 아레나 건립 추진상황 공유…환승센터 기능 논의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210028900051",
-      "published": "2026-12-10T08:03:47+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"할머니가 마시던 거 아니야?\"…술 대신 '이것' 찾는 20대들 [도쿄나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612100629i",
-      "published": "2026-12-10T07:52:53+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "다이애나비의 '복수 드레스' 뭐길래…무려 95억에 팔렸다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121005497",
-      "published": "2026-12-10T07:19:19+09:00"
     }
   ]
 }
