@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:07+09:00",
+ "updated": "2026-12-10T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-   "k": "엔비디아의 젠슨 황 CEO, 사임 시 최대 1억 8,900만 달러를 포기하고 연봉 1달러를 받기로 함"
+   "t": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+   "u": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html"
   },
   {
    "s": "CNBC",
@@ -88,9 +87,8 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Thai sporting goods sales set to increase next year",
-   "u": "https://www.bangkokpost.com/business/general/3369569/thai-sporting-goods-sales-set-to-increase-next-year",
-   "k": "내년 태국 스포츠 용품 판매 증가 전망"
+   "t": "Embattled NBTC chief files criminal complaints",
+   "u": "https://www.bangkokpost.com/business/general/3369891/embattled-nbtc-chief-files-criminal-complaints"
   },
   {
    "s": "Euronews",
@@ -118,9 +116,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Equity up, gold down: Time to rebalance portfolio?",
-   "u": "https://economictimes.indiatimes.com/wealth/save/equity-debt-real-estate-rise-ibja-mcx-gold-prices-slip-is-it-right-time-to-rebalance-your-investment-portfolio-how-to-rebalance-rs-1-crore-portfolio/articleshow/136593377.cms",
-   "k": "주식은 상승, 금은 하락: 포트폴리오 리밸런싱 시기인가?"
+   "t": "US passes bill to ban imports of Chinese autos",
+   "u": "https://economictimes.indiatimes.com/news/international/business/us-house-of-representatives-passes-bill-to-ban-imports-of-chinese-autos/articleshow/136609434.cms"
   },
   {
    "s": "CNN",
@@ -148,9 +145,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Senate stumbles on funding proposal, as shutdown looms",
-   "u": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-   "k": "하원이 정부 셧다운 방지안을 상정하고, 상원은 대립하는 안을 검토 중"
+   "t": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "u": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+   "k": "엔비디아의 젠슨 황 CEO, 사임 시 최대 1억 8,900만 달러를 포기하고 연봉 1달러를 받기로 함"
   },
   {
    "s": "CNBC",
