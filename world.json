@@ -1,156 +1,180 @@
 {
- "updated": "2026-12-10T13:40+09:00",
+ "updated": "2026-12-10T14:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5",
+   "k": "트럼프 행정부, 미국 변호사협회의 법과대학 공인 권한 철회"
   },
   {
    "s": "CNN",
-   "t": "Zelensky: ‘Of course’ US doesn’t want Ukraine to win, ‘if we will win, Russia will lose’",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSDlSSmpKbzI0QXJDa1dLOTd4R0ptQ2plUm1hMFNURjZTTF9QLUhzQzN0QnIzMGZ5Vnprb0hVbzFhWFl3X1FDYzNYdmpHVlRPY0ozUHFfNEpsb29ObnpiR05JdDRCemRaZU56WUFnNXhrV1oxbkcyOHV2X1VkWGoweG9TMWVrWW11T0UxcG5NZ0t4akRMN1llbmlB?oc=5"
+   "t": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZNWVpVWN0LWthWkZUWnJreDgwSlI2eW5RaVVGVmR1elNQSG52SXdRTFQ4ckFCNjE2cHZZYW5rSXZORzVlMGFQdVNPZHBpZWYyem16VWZNaVJpMm9CckFQaDVYbkExWEVYNHJuenp4dDAxTDdUQ200bw?oc=5"
   },
   {
    "s": "BBC",
    "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+   "k": "Nvidia, 젠슨 황 CEO의 연봉을 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
   },
   {
    "s": "BBC",
    "t": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+   "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+   "k": "미 연방준비제도, 미국 금리 인상 및 2027년 추가 인상 가능성 시사"
   },
   {
    "s": "CNBC",
-   "t": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-   "u": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html"
+   "t": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+   "u": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html"
   },
   {
    "s": "CNBC",
    "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
   },
   {
    "s": "Guardian",
-   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
   },
   {
    "s": "MarketWatch",
    "t": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "k": "저는 68세의 은퇴자이며 연간 98,000달러로 생활하고 있습니다. 40만 달러의 일시불 합의금이 세금으로 인해 저를 파산시킬까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
+   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
   },
   {
    "s": "TASS",
    "t": "Federal Reserve seeks to destroy US economy — Trump",
-   "u": "https://tass.com/world/2232203"
+   "u": "https://tass.com/world/2232203",
+   "k": "연방준비제도이사회, 미국 경제 파괴를 꾀하고 있다 — 트럼프"
   },
   {
    "s": "Al Jazeera",
    "t": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-   "u": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+   "k": "사우디아라비아와 후티 반군이 더 격렬한 공격을 주고받으며 사나에 대한 공습이 강화되고 있다."
   },
   {
    "s": "Arab News",
    "t": "Egypt raises fuel prices by around 10 percent amid global energy market pressures",
-   "u": "https://www.arabnews.com/world/egypt-raises-fuel-prices-by-around-10-percent-amid-global-energy-market-pressures-3015890"
+   "u": "https://www.arabnews.com/world/egypt-raises-fuel-prices-by-around-10-percent-amid-global-energy-market-pressures-3015890",
+   "k": "이집트, 글로벌 에너지 시장의 압박 속에서 연료 가격 약 10% 인상"
   },
   {
    "s": "CNA",
-   "t": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
-   "u": "https://www.channelnewsasia.com/business/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-6667511"
+   "t": "Arteta convinced Arsenal can compete with Real despite Champions League loss",
+   "u": "https://www.channelnewsasia.com/sport/arteta-convinced-arsenal-can-compete-real-despite-champions-league-loss-6673256"
   },
   {
    "s": "Straits Times",
-   "t": "Bank of Japan risks fuelling yen weakness as intervention worries grow",
-   "u": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow"
+   "t": "Market on the move: Singapore banks slip after Fed rate hike but close higher by noon",
+   "u": "https://www.straitstimes.com/business/companies-markets/market-on-the-move-singapore-banks-slip-after-fed-rate-hike-but-close-higher-by-noon"
   },
   {
    "s": "Bangkok Post",
    "t": "Embattled NBTC chief files criminal complaints",
-   "u": "https://www.bangkokpost.com/business/general/3369891/embattled-nbtc-chief-files-criminal-complaints"
+   "u": "https://www.bangkokpost.com/business/general/3369891/embattled-nbtc-chief-files-criminal-complaints",
+   "k": "곤경에 처한 NBTC 위원장이 형사 고소 제기"
   },
   {
    "s": "Euronews",
    "t": "Egypt steps up port expansion with international investment in bid to become a regional logistics hub",
-   "u": "https://www.euronews.com/2026/12/09/egypt-steps-up-port-expansion-with-international-investment-in-bid-to-become-a-regional-lo"
+   "u": "https://www.euronews.com/2026/12/09/egypt-steps-up-port-expansion-with-international-investment-in-bid-to-become-a-regional-lo",
+   "k": "이집트, 지역 물류 허브로 거듭나기 위해 국제 투자를 유치하며 항만 확장 가속화"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Milei signs Central Bank reform banning it from financing the state",
+   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "‘Kirchnerite charter, out!’ – Milei hails Central Bank charter reform with rally",
-   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml"
+   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml",
+   "k": "‘키르츠네르주의 헌장, 물러나라!’ – 밀레이 대통령, 집회를 열고 중앙은행 헌장 개혁을 환영하다"
   },
   {
    "s": "SCMP",
    "t": "US stocks make good start in Asia during longer NYSE, Nasdaq hours, as quantum bets shine",
-   "u": "https://www.scmp.com/business/china-business/article/3377508/us-stocks-make-good-start-asia-during-longer-nyse-nasdaq-hours-quantum-bets-shine"
+   "u": "https://www.scmp.com/business/china-business/article/3377508/us-stocks-make-good-start-asia-during-longer-nyse-nasdaq-hours-quantum-bets-shine",
+   "k": "양자 컴퓨팅 관련 주식이 강세를 보이며 뉴욕증권거래소(NYSE)와 나스닥(Nasdaq)의 거래 시간이 연장된 동안 아시아에서 미국 주식이 좋은 출발을 보였습니다."
   },
   {
    "s": "Economic Times",
-   "t": "Gold prices fall Rs 400/10 gm; silver Rs 1,200/kg",
-   "u": "https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-fall-rs-400/10-gram-silver-dips-rs-1200/kg-as-us-fed-sees-2-more-hikes-after-latest-increase-time-to-sell/articleshow/136610216.cms"
+   "t": "Gold rate today: Check 24k vs 22k vs 20k prices",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-10-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136597045.cms"
   },
   {
    "s": "CNN",
-   "t": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RM19SUkw0YXNpZ0hzSVlBaVRRUW1mbGFfOHBqakpxMUYzcW5yMDNmWmg1OThsQmZHYUVCZXhCdkRvU3hvS3RJdDM1b2RYUWdVN3RBQW5FdmhJM0k5LWxjQWk1aTg?oc=5"
+   "t": "Zelensky: ‘Of course’ US doesn’t want Ukraine to win, ‘if we will win, Russia will lose’",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSDlSSmpKbzI0QXJDa1dLOTd4R0ptQ2plUm1hMFNURjZTTF9QLUhzQzN0QnIzMGZ5Vnprb0hVbzFhWFl3X1FDYzNYdmpHVlRPY0ozUHFfNEpsb29ObnpiR05JdDRCemRaZU56WUFnNXhrV1oxbkcyOHV2X1VkWGoweG9TMWVrWW11T0UxcG5NZ0t4akRMN1llbmlB?oc=5",
+   "k": "젤렌스키: ‘물론’ 미국은 우크라이나가 승리하기를 원하지 않습니다. ‘우리가 승리하면 러시아가 패배할 것이기 때문입니다.’"
   },
   {
    "s": "BBC",
    "t": "More teetotallers, more trade wars - the woes facing California's wine industry",
-   "u": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno"
+   "u": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
+   "k": "금주주의자 증가, 무역 전쟁 격화 - 캘리포니아 와인 산업이 직면한 어려움"
   },
   {
    "s": "BBC",
    "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "CNBC",
-   "t": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+   "t": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+   "u": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html"
   },
   {
    "s": "CNBC",
    "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "k": "다음은 연준의 금리 결정과 워시 위원의 기자회견에서 얻은 5가지 핵심 사항입니다."
   },
   {
    "s": "Guardian",
-   "t": "Meek surrender would a bad way for Melrose to leave the FTSE 100 index | Nils Pratley",
-   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid"
+   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
+   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
+   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "k": "Nvidia, 분기 보고서(10-Q)를 마침내 제출하며 주가 변동성과 투자자 소송에 대해 경고"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
+   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
   },
   {
    "s": "TASS",
    "t": "Turkey has no plans of re-exporting Russian-made S-400 to UAE or Saudi Arabia — newspaper",
-   "u": "https://tass.com/world/2232199"
+   "u": "https://tass.com/world/2232199",
+   "k": "터키, 러시아산 S-400을 아랍에미리트나 사우디아라비아로 재수출할 계획 없어 — 신문 보도"
   },
   {
    "s": "Al Jazeera",
    "t": "What a US soldier’s Maduro betting trial could mean for prediction markets",
-   "u": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss"
-  },
-  {
-   "s": "Arab News",
-   "t": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-   "u": "https://www.arabnews.com/offbeat/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million-3015883"
+   "u": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+   "k": "미국 군인의 마두로 베팅 재판이 예측 시장에 미칠 수 있는 영향"
   }
  ]
 }
