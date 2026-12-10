@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-11T03:38+09:00",
+ "updated": "2026-12-11T04:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Senate expected to vote to avert government shut down as broader compromise with Democrats languishes",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LSDZQaGIySEZKQWdRVEJPcXFfaWZ5cFlCVE5xMFhNcU5jeHRxTVA4U1g4TXZwMno0NUxQOWRma2M5cXlNTk1iMDlydHdwS3dOVUhhRFBsTWpFWV84RU9aRzlDbGdsbjk5dE9tY1c2akp0V1ltb2xYdjl4dw?oc=5",
-   "k": "민주당과의 광범위한 타협이 지지부진한 가운데, 상원이 정부 업무 중단을 막기 위한 표결에 나설 것으로 예상됩니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Headphones that listen to your lips: The startup betting on ‘silent speech’",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmlzaTVuc3N4bzl4WV9TZTI5Z05oREtfOUpHY3psLWlVR1FLUE9ON21fT3lCcWM1clE2emdfYWduWXdVYW12azYzRVkxb3NfU1NaOS1yTEpVUkpRSVNwbHVySkJBcVB6WjU5eDB5N3VFWVM4S0JmTVNPRmVTYk95OE9B?oc=5",
-   "k": "입술 소리를 듣는 헤드폰: '무음 음성'에 베팅하는 스타트업"
+   "t": "Stocks slide as rate hike reality collides with AI worries",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3BBWDE2X1pTRFdIUzNjMVRFbHhSbFR4eVlUU3VURnI1bFJIYTdrVUNFTGVBNjU0Wm1IODlkTXlJMHlBazdBZzAwYkQ3WmdjOXgwR2hnenMwRTVGN3NDYy1jV0JsYTJIN3VsQmc4c2pBVVlDYW9VS1QyR2s2RHhiTFBNVWVxcU0?oc=5",
+   "k": "금리 인상 현실이 AI 우려와 충돌하면서 주가 하락"
   },
   {
    "s": "BBC",
@@ -28,15 +22,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-   "k": "엔비디아의 분기 보고서 지연 제출으로 '최악의 시나리오'는 사라졌지만,'하지만 황씨의 고민은 여전하다"
+   "t": "Here's the inflation breakdown for November 2026 — in one chart",
+   "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+   "k": "다음은 2026년 11월 인플레이션 내역을 한눈에 보여주는 차트입니다."
   },
   {
    "s": "CNBC",
-   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
+   "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "k": "다리오 아모데이(Dario Amodei)가 수상자로 선정된 후 예측 시장에서 타임 '올해의 인물'에 대한 예측이 빗나감"
   },
   {
    "s": "Guardian",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-   "u": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-   "k": "401(k)에 사모펀드 투자? 트럼프는 찬성하고, 워런 버핏은 반대합니다."
+   "t": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+   "u": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+   "k": "연준의 금리 인상으로 인해 다시 수익률 곡선이 평탄해지고 있습니다. 다음 단계는 경기 침체 경고일까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Establishment of OPEC+ improved oil price environment — Novak",
-   "u": "https://tass.com/economy/2233237",
-   "k": "OPEC+ 설립으로 유가 환경 개선 — 노박 장관"
+   "t": "EAEU creates conditions for companies to enter foreign markets — PM Mishustin",
+   "u": "https://tass.com/economy/2233251",
+   "k": "EAEU, 기업의 해외 시장 진출을 위한 조건 조성 — 미슈스틴 총리"
   },
   {
    "s": "Al Jazeera",
@@ -124,9 +118,15 @@
   },
   {
    "s": "CNN",
-   "t": "Trump ‘disappointed’ with Warsh’s support for hiking Fed interest rate",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTlaLU5QU3A4czZhTE1sY1ZlZndoaHItLTZoSFpldno4UUVxRjEyT20tTzJ6R2Q1Y3NfWjZreUdRNnZFZWthVmxWV0QxRGVVSHJ0QXRCQXdvaWNFdXRSMF9yRGNlYXlvNmVhQk01MkMtX05pS1locU93QlB5eElreUU5aGhuaFBy?oc=5",
-   "k": "트럼프 대통령, 워시가 연준의 금리 인상을 지지한 것에 대해 '실망'"
+   "t": "Senate expected to vote to avert government shut down as broader compromise with Democrats languishes",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LSDZQaGIySEZKQWdRVEJPcXFfaWZ5cFlCVE5xMFhNcU5jeHRxTVA4U1g4TXZwMno0NUxQOWRma2M5cXlNTk1iMDlydHdwS3dOVUhhRFBsTWpFWV84RU9aRzlDbGdsbjk5dE9tY1c2akp0V1ltb2xYdjl4dw?oc=5",
+   "k": "민주당과의 광범위한 타협이 지지부진한 가운데, 상원이 정부 업무 중단을 막기 위한 표결에 나설 것으로 예상됩니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Headphones that listen to your lips: The startup betting on ‘silent speech’",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmlzaTVuc3N4bzl4WV9TZTI5Z05oREtfOUpHY3psLWlVR1FLUE9ON21fT3lCcWM1clE2emdfYWduWXdVYW12azYzRVkxb3NfU1NaOS1yTEpVUkpRSVNwbHVySkJBcVB6WjU5eDB5N3VFWVM4S0JmTVNPRmVTYk95OE9B?oc=5",
+   "k": "입술 소리를 듣는 헤드폰: '무음 음성'에 베팅하는 스타트업"
   },
   {
    "s": "BBC",
@@ -142,15 +142,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
-   "u": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "k": "Nvidia CEO 젠슨 황, 10일 만에 세 번째로 의회에 출석할 예정"
+   "t": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
+   "u": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+   "k": "엔비디아 주가, 황 젠선 CEO의 깜짝 복귀 전 수준 이하로 하락"
   },
   {
    "s": "CNBC",
-   "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
+   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
   },
   {
    "s": "Guardian",
@@ -160,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "t": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+   "k": "만 65세 이상이신가요? 이 세금 감면 혜택을 받아 로스 IRA로 전환할 수 있는 기간이 2년 남았습니다."
   },
   {
    "s": "Moscow Times",
@@ -172,9 +172,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia to assess possibility of lowering 4% inflation target in 2028",
-   "u": "https://tass.com/economy/2233221",
-   "k": "러시아 중앙은행, 2028년 물가상승률 목표치 4% 하향 가능성 평가 예정"
+   "t": "Global oil market has become more manageable thanks to OPEC+",
+   "u": "https://tass.com/economy/2233249",
+   "k": "OPEC+ 덕분에 국제 석유 시장이 보다 안정적으로 관리되고 있습니다."
   },
   {
    "s": "Al Jazeera",
