@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-10T17:40+09:00",
+ "updated": "2026-12-10T18:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
-   "s": "CNN",
-   "t": "Bakari Sellers: 'Spam the President’s desk with one-issue bills'",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTA3ZjFvMmFoNEU5bHRtQ0Q0cFlvcGhXdHVnelloek9lSUZFQk1OX3Zna2FINTdvbnByNXFLSGVKeXdmZ2JFSk4ySGJrU1BXUFZRWEJzMlNqYThTVHlldDgwS2t5ZVBFSHJuZEZ5c0ZrRkZhOGptOVh2eVlVR29mNmpJRjBPamZCcnBqdmt3Y0ZDSDkxVFFPdHJ5MjBjX0NpUUJ5aw?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "The White House’s Natalie Harp problem",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOFNCa2NDVlI3YlFscnk1ZU5fMjhGSTBFbVVkd2QtTW9mWmJOYWpiRGNZMGRQMXRKRGtjNU9OQkZaeWlTX0V5S1ZCdWJwUmotYWhUZUpSWnZrZ2RXZVFzWXFqY1NCMk5FMEFlY3g5Z2xFdk0?oc=5"
-  },
-  {
    "s": "BBC",
    "t": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-   "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo"
+   "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo",
+   "k": "Ofcom, 16세 미만 청소년의 소셜 미디어 이용 금지에 대해 기술 기업과 '대립을 피하지 않겠다'고 밝힘"
   },
   {
    "s": "BBC",
    "t": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+   "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+   "k": "미 연방준비제도, 미국 금리 인상 및 2027년 추가 인상 가능성 시사"
   },
   {
    "s": "CNBC",
    "t": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-   "u": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html"
+   "u": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+   "k": "니파 바이러스로 인해 인도에서 5명이 사망하고 거의 700명이 격리 조치됨 — 이 바이러스가 이렇게 치명적인 이유는 무엇인가요?"
   },
   {
    "s": "CNBC",
    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
   },
   {
    "s": "Guardian",
-   "t": "UK house price falls most widespread since late 2023 as demand falters – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates"
+   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "k": "트럼프 대통령의 보좌관이 '연방준비제도이사회(Fed) 관계자들에게 이메일을 보내 금리 인하를 촉구'"
   },
   {
    "s": "MarketWatch",
    "t": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "k": "저는 68세의 은퇴자이며 연간 98,000달러로 생활하고 있습니다. 40만 달러의 일시불 합의금이 세금으로 인해 저를 파산시킬까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
+   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
   },
   {
    "s": "TASS",
    "t": "Tor air defense missile systems have 90% success rate — Almaz-Antey",
-   "u": "https://tass.com/defense/2232261"
+   "u": "https://tass.com/defense/2232261",
+   "k": "토르 대공 미사일 시스템의 성공률은 90% — 알마즈-안테이"
   },
   {
    "s": "Al Jazeera",
    "t": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
-   "u": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+   "k": "영국은행이 왜 베네수엘라의 금 40억 달러를 돌려주지 않는 걸까요?"
   },
   {
    "s": "Arab News",
-   "t": "EXCLUSIVE: Meta rolls out Muse in the region as personal AI agents gain traction",
-   "u": "https://www.arabnews.com/media/exclusive-meta-rolls-out-muse-in-the-region-as-personal-ai-agents-gain-traction-3015876"
+   "t": "Saudi Arabia, Gulf central banks raise interest rates after Fed hike",
+   "u": "https://www.arabnews.com/finance/saudi-arabia-gulf-central-banks-raise-interest-rates-after-fed-hike-3015924",
+   "k": "사우디아라비아, 걸프 지역 중앙은행들이 미 연준의 금리 인상에 따라 금리를 인상하다"
   },
   {
    "s": "CNA",
-   "t": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid",
-   "u": "https://www.channelnewsasia.com/asia/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid-6682216"
+   "t": "Ubisoft jumps as Tencent commits to refinance videogame maker's debt",
+   "u": "https://www.channelnewsasia.com/business/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-6686816",
+   "k": "텐센트, 비디오게임 제작사 유비소프트의 부채 재융자 약속으로 주가 급등"
   },
   {
    "s": "Straits Times",
-   "t": "Explainer: Why is India’s Tata Sons facing pressure to list?",
-   "u": "https://www.straitstimes.com/business/explainer-why-is-indias-tata-sons-facing-pressure-to-list"
+   "t": "Firm loses $26k claim against ex-finance manager over GST errors mostly predating his 3-month stint",
+   "u": "https://www.straitstimes.com/business/firm-loses-26k-claim-against-ex-finance-manager-over-gst-errors-mostly-predating-his-3-month-stint",
+   "k": "한 회사가 전 재무 관리자를 상대로 제기한 GST 오류 관련 손해배상 청구 소송에서 26,000달러의 배상금을 받지 못하게 되었습니다. 이 오류는 대부분 해당 관리자가 3개월 동안 근무한 기간 이전에 발생한 것이었습"
   },
   {
    "s": "Bangkok Post",
    "t": "Embattled Nvidia CEO faces new Congress grilling",
-   "u": "https://www.bangkokpost.com/business/general/3369945/embattled-nvidia-ceo-faces-new-congress-grilling"
+   "u": "https://www.bangkokpost.com/business/general/3369945/embattled-nvidia-ceo-faces-new-congress-grilling",
+   "k": "곤경에 처한 엔비디아 CEO, 의회에서 또다시 집중 추궁 받아"
   },
   {
    "s": "Euronews",
    "t": "Which European cities are experts backing for property investors?",
-   "u": "https://www.euronews.com/2026/12/10/which-european-cities-are-experts-backing-for-property-investors"
+   "u": "https://www.euronews.com/2026/12/10/which-european-cities-are-experts-backing-for-property-investors",
+   "k": "전문가들이 부동산 투자자에게 추천하는 유럽 도시는 어디인가요?"
   },
   {
    "s": "MercoPress",
    "t": "Milei signs Central Bank reform banning it from financing the state",
-   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "‘Kirchnerite charter, out!’ – Milei hails Central Bank charter reform with rally",
-   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml"
+   "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml",
+   "k": "‘키르츠네르주의 헌장, 물러나라!’ – 밀레이 대통령, 집회를 열고 중앙은행 헌장 개혁을 환영하다"
   },
   {
    "s": "SCMP",
    "t": "Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access: sources",
-   "u": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
+   "u": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
+   "k": "미국의 중국 반도체 접근 제한 조치로 동남아시아 데이터 센터 붐이 주춤: 소식통"
   },
   {
    "s": "Economic Times",
-   "t": "Mandir, laddus make Ayodhya a Rs 18k cr economy",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/from-1-5-crore-tourists-to-a-projected-rs-18000-crore-economy-how-ram-temple-and-hanuman-laddus-transformed-sleepy-ayodhya-in-7-years/articleshow/136614275.cms"
-  },
-  {
-   "s": "CNN",
-   "t": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZNWVpVWN0LWthWkZUWnJreDgwSlI2eW5RaVVGVmR1elNQSG52SXdRTFQ4ckFCNjE2cHZZYW5rSXZORzVlMGFQdVNPZHBpZWYyem16VWZNaVJpMm9CckFQaDVYbkExWEVYNHJuenp4dDAxTDdUQ200bw?oc=5"
+   "t": "Cash-strapped SpiceJet seeks $195 million govt relief",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/cash-strapped-spicejets-chair-ajay-singh-pushes-govt-for-195-million-in-tax-refunds-loans/articleshow/136616566.cms",
+   "k": "자금난에 시달리는 스파이스젯, 정부에 1억 9,500만 달러의 구제금융 요청"
   },
   {
    "s": "BBC",
    "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+   "k": "Nvidia, 젠슨 황 CEO의 연봉을 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
   },
   {
    "s": "BBC",
    "t": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "k": "앤트로픽, 해킹 우려로 새로운 Claude AI 모델 제한"
   },
   {
    "s": "CNBC",
    "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
   },
   {
    "s": "Guardian",
-   "t": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
-   "u": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip"
+   "t": "Advocates push to delay Snap cuts as states brace for billions in costs",
+   "u": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
+   "k": "주 정부가 수십억 달러의 비용을 부담할 준비를 하는 가운데, 옹호자들은 SNAP 혜택 삭감을 연기하도록 촉구하고 있습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "k": "Nvidia, 분기 보고서(10-Q)를 마침내 제출하며 주가 변동성과 투자자 소송에 대해 경고"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
+   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
   },
   {
    "s": "TASS",
    "t": "US urges shipowners to take risks to transport oil through Strait of Hormuz, FT reports",
-   "u": "https://tass.com/world/2232301"
+   "u": "https://tass.com/world/2232301",
+   "k": "파이낸셜타임스, 미국이 선주들에게 호르무즈 해협을 통한 유조선 운항 위험 감수를 촉구했다고 보도"
   },
   {
    "s": "Al Jazeera",
    "t": "When Israeli raids in occupied West Bank homes kill",
-   "u": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
+   "k": "이스라엘이 점령 중인 서안지구의 가정을 습격하여 사망자가 발생할 때"
+  },
+  {
+   "s": "Arab News",
+   "t": "EXCLUSIVE: Meta rolls out Muse in the region as personal AI agents gain traction",
+   "u": "https://www.arabnews.com/media/exclusive-meta-rolls-out-muse-in-the-region-as-personal-ai-agents-gain-traction-3015876",
+   "k": "단독 기사: 개인 AI 에이전트가 인기를 끌면서 Meta가 이 지역에 Muse를 출시합니다"
+  },
+  {
+   "s": "CNA",
+   "t": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid",
+   "u": "https://www.channelnewsasia.com/asia/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid-6682216",
+   "k": "AI 붐으로 전력망에 부담이 가중되는 가운데, 말레이시아가 '유령' 데이터 센터 수요에 주목"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Indonesia strengthens stock market law enforcement, orders violators to return illicit gains, regulator says",
+   "u": "https://www.straitstimes.com/business/indonesia-strengthens-stock-market-law-enforcement-orders-violators-to-return-illicit-gains",
+   "k": "인도네시아, 주식 시장 법 집행 강화 및 위반자에게 불법 이익 반환 명령, 규제 당국 발표"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Embattled NBTC chief files criminal complaints",
+   "u": "https://www.bangkokpost.com/business/general/3369891/embattled-nbtc-chief-files-criminal-complaints",
+   "k": "곤경에 처한 NBTC 위원장이 형사 고소 제기"
   }
  ]
 }
