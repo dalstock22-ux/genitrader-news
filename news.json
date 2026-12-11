@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:08:04+09:00",
+  "updated": "2026-12-12T04:38:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,13 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "유가가 진정시킨 AI 매도세…엔비디아·마이크론, 반등 위해 전력[박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612125445i",
+      "published": "2026-12-12T01:35:24+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
       "source": "한국경제",
@@ -59,6 +66,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612125429i",
       "published": "2026-12-12T00:03:49+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "엔비디아, 지금 살 때?…테슬라 로보택시 2030년 긍정 전망 [월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612125426i",
+      "published": "2026-12-12T00:02:45+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121145866",
+      "published": "2026-12-11T22:00:01+09:00"
     },
     {
       "category": "해외시장",
@@ -87,6 +108,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121153827",
       "published": "2026-12-11T21:35:07+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"푸틴 기자회견 끝나자마자…\" 우크라 전역에 대규모 공습",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121153577",
+      "published": "2026-12-11T21:13:30+09:00"
     },
     {
       "category": "경제·증시",
@@ -171,6 +199,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612114367i",
       "published": "2026-12-11T15:06:36+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121145536",
+      "published": "2026-12-11T14:52:41+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "박상신 DL이앤씨 대표, '심야 소집' 논란 사과…\"책임 있게 변화\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121145166",
+      "published": "2026-12-11T14:43:16+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612103092i",
       "published": "2026-12-10T23:30:55+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "美물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612103107i",
-      "published": "2026-12-10T23:29:36+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "16세 미만과 성관계, 동의했어도 '강간' 최대 종신형…칼 빼 들었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121030837",
-      "published": "2026-12-10T23:01:42+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[속보] 美 11월 소비자물가 전년 대비 3.7%↑…예상치 부합",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121030937",
-      "published": "2026-12-10T22:36:11+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[속보] 美 11월 CPI 0.1% 하락…연율 3.7%상승",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612103087i",
-      "published": "2026-12-10T22:33:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "사람 2명 잡아먹은 '식인 호랑이' 탈출했다…비상 걸린 나라",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121030537",
-      "published": "2026-12-10T21:50:28+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 엔비디아 투자 논란…미 고위직 주식매수 전면금지",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121030157",
-      "published": "2026-12-10T21:17:48+09:00"
     }
   ]
 }
