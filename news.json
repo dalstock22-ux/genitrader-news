@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:08:04+09:00",
+  "updated": "2026-12-11T18:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211137100003",
+      "published": "2026-12-11T18:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211155100011",
+      "published": "2026-12-11T18:00:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121151081",
+      "published": "2026-12-11T17:40:53+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "이스라엘, 아이젠코트號 출범…중동분쟁 변곡점 맞나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121150661",
+      "published": "2026-12-11T17:36:53+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "하안주공 시공사 속속 확정…新 주거벨트로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121149651",
+      "published": "2026-12-11T17:17:55+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "부산 'e편한세상 센텀 리버루체'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121149631",
+      "published": "2026-12-11T17:16:42+09:00"
+    },
     {
       "category": "해외시장",
       "title": "마약조직 '고문 센터'서 나온 악어 10마리…\"유해 처리 의심\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121026001",
       "published": "2026-12-10T17:20:56+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "주거 플랫폼 '홈닉' 도입…3년 새 25개 건설사로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026031",
-      "published": "2026-12-10T17:20:33+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "롯데건설이 연말 음악회 여는 까닭은",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026021",
-      "published": "2026-12-10T17:20:12+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "[모십니다] 숙박시설 투자·운영까지…한경 실전 세미나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026011",
-      "published": "2026-12-10T17:19:32+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210153500002",
-      "published": "2026-12-10T15:56:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "美반도체주 강세에 삼전 2.4%·SK하닉 3.1% 상승 마감(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210049951008",
-      "published": "2026-12-10T15:55:36+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "LH, 연말 나눔 활동…2억5000만원 김장김치·아동 선물 200세트",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612102213i",
-      "published": "2026-12-10T15:30:24+09:00"
     }
   ]
 }
