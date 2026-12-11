@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:38+09:00",
+ "updated": "2026-12-12T02:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
+   "t": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+   "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "k": "시카고 연방준비은행 총재 굴스비, 인플레이션이 '악화'되고 있다고 우려"
   },
   {
    "s": "Guardian",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-   "u": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-   "k": "Nvidia가 새로운 칩 공급 방식을 변경하고 있습니다. 이것이 매출에 어떤 영향을 미칠 수 있는지 알아보겠습니다."
+   "t": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
+   "u": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+   "k": "가디 아이젠코트의 이스라엘 집권으로 이란 전쟁 종식을 예상하는 거래자들의 움직임에 따라 유가가 급락하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU representatives approved 22nd package of anti-Russian sanctions — Reuters",
-   "u": "https://tass.com/world/2233781",
-   "k": "EU 대표단, 22차 대러시아 제재 패키지 승인 — 로이터 통신"
+   "t": "Russia keeps plans to boost gas supplies to Uzbekistan to 11 bcm by 2028 — Deputy PM Novak",
+   "u": "https://tass.com/economy/2233823",
+   "k": "러시아, 2028년까지 우즈베키스탄에 대한 가스 공급량을 110억㎥로 늘릴 계획 유지 — 노박 부총리"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "French PM survives no-confidence votes over budget, as standoff with Le Pen drags on",
-   "u": "https://www.arabnews.com/world/french-pm-survives-no-confidence-votes-over-budget-as-standoff-with-le-pen-drags-on-3016128",
-   "k": "르펜과의 대치 국면이 지속되는 가운데, 프랑스 총리가 예산안에 대한 불신임 투표를 넘겼습니다."
+   "t": "China institute accused of spy links funds research across US, Europe",
+   "u": "https://www.arabnews.com/world/china-institute-accused-of-spy-links-funds-research-across-us-europe-3016139",
+   "k": "중국 연구소가 미국, 유럽 전역의 연구 자금을 지원하며 스파이와 연계되어 있다는 혐의를 받고 있습니다."
   },
   {
    "s": "CNA",
@@ -142,15 +142,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-   "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "k": "시카고 연방준비은행 총재 굴스비, 인플레이션이 '악화'되고 있다고 우려"
+   "t": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
+   "u": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
+   "k": "짐 크레이머, 시장의 '부정적인 분위기가 이상할 정도로 높은 수준'이라고 느끼는 이유를 설명하다"
   },
   {
    "s": "CNBC",
-   "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "k": "다리오 아모데이(Dario Amodei)가 수상자로 선정된 후 예측 시장에서 타임 '올해의 인물'에 대한 예측이 빗나감"
+   "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
   },
   {
    "s": "Guardian",
@@ -160,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-   "u": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-   "k": "의회는 정부 셧다운을 막을 준비가 되어 있는 것으로 보이지만, 내년에는 더 많은 예산 논쟁이 있을 것으로 예상됩니다."
+   "t": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
+   "u": "https://www.marketwatch.com/story/how-tesla-and-waymo-threaten-to-topple-uber-and-lyfts-rideshare-duopoly-747743d8?mod=mw_rss_topstories",
+   "k": "테슬라와 웨이모가 우버와 리프트의 차량 공유 '듀오폴리'를 무너뜨릴 위협을 가하는 방법"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russian foreign trade surplus fell to $10.4 bln in October — Central Bank",
-   "u": "https://tass.com/economy/2233765",
-   "k": "러시아의 대외 무역 흑자, 10월 104억 달러로 감소 — 러시아 중앙은행"
+   "t": "EU representatives approved 22nd package of anti-Russian sanctions — Reuters",
+   "u": "https://tass.com/world/2233781",
+   "k": "EU 대표단, 22차 대러시아 제재 패키지 승인 — 로이터 통신"
   },
   {
    "s": "Arab News",
-   "t": "Why carbon data matters for Saudi industry",
-   "u": "https://www.arabnews.com/opinion/why-carbon-data-matters-for-saudi-industry-3015824",
-   "k": "탄소 데이터가 사우디아라비아 산업에 중요한 이유"
+   "t": "French PM survives no-confidence votes over budget, as standoff with Le Pen drags on",
+   "u": "https://www.arabnews.com/world/french-pm-survives-no-confidence-votes-over-budget-as-standoff-with-le-pen-drags-on-3016128",
+   "k": "르펜과의 대치 국면이 지속되는 가운데, 프랑스 총리가 예산안에 대한 불신임 투표를 넘겼습니다."
   }
  ]
 }
