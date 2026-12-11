@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:08:06+09:00",
+  "updated": "2026-12-11T10:07:59+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[경제스냅] 토스뱅크, 유학생 송금 프로모션…1만원 지급·환율우대 70%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211049600002",
+      "published": "2026-12-11T09:46:39+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "동해시, 청년 창업 지원 나서…청년 가치 성장타운 입주자 모집",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211049100062",
+      "published": "2026-12-11T09:46:23+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "한국경제硏·한중과기협력센터, 중국 과학기술 전망 서적 발간",
@@ -311,20 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261210061500530",
       "published": "2026-12-10T12:00:09+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美, 주택 건설 인허가 절차에 AI 도입…주택난 완화할까?",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612101037i",
-      "published": "2026-12-10T10:57:32+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "LH 서울본부, 전세임대 입주수기 공모",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612101269i",
-      "published": "2026-12-10T10:17:52+09:00"
     }
   ]
 }
