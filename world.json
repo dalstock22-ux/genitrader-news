@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-11T21:08+09:00",
+ "updated": "2026-12-11T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "BA Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc2dScnU5N1REM1pqeUJYVE1SR29tR19PS0F2aDl1bnVNdUktVzJ0X2pRN2hBeU9CQVppaU5BZEdHZURGUkRQQlZqOE1fUQ?oc=5",
+   "k": "BA 주가 시세 및 전망"
+  },
   {
    "s": "CNN",
    "t": "The market is starting to separate the AI winners from the losers",
@@ -16,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-   "u": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-   "k": "채무불이행 위험: 금리가 상승함에 따라 사모 신용 시장의 1,070억 달러 규모의 리파이낸싱 테스트가 다가오고 있습니다."
+   "t": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+   "u": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+   "k": "빌 게이츠, AI 확산에 따라 사이버 공격이 '매주 발생할 것'이라고 말해"
   },
   {
    "s": "CNBC",
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-   "u": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-   "k": "젠슨 황이 복귀한 이후 엔비디아는 시가총액이 거의 1조 달러 감소했습니다."
+   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Some EU diplomats doubt reasons for postponing budget summit until January — Politico",
-   "u": "https://tass.com/world/2233643",
-   "k": "일부 EU 외교관들, 예산 정상회담을 1월로 연기하는 이유에 대해 의구심 제기 — 폴리티코"
+   "t": "Digital currency holders total over 600 mln people globally — Russian Deputy PM",
+   "u": "https://tass.com/economy/2233663",
+   "k": "러시아 부총리, 전 세계 디지털 통화 보유자 수는 총 6억 명 이상이라고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -64,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "China's cabinet calls for early action to keep growth stable next year",
-   "u": "https://www.channelnewsasia.com/east-asia/china-cabinet-policy-support-economic-growth-6710556",
-   "k": "중국 국무원, 내년 성장 안정 유지를 위한 조기 조치 촉구"
+   "t": "AI adoption 'shallow' in workplace amid privacy concerns: OECD",
+   "u": "https://www.channelnewsasia.com/world/ai-adoption-workplace-data-privacy-6710596",
+   "k": "OECD, 개인정보 보호 우려로 직장에서의 AI 도입이 '미흡'하다고 평가"
   },
   {
    "s": "Straits Times",
-   "t": "HKEX plans to scrap scandal-ridden GEM market after 27 years",
-   "u": "https://www.straitstimes.com/business/companies-markets/hkex-plans-to-scrap-scandal-ridden-gem-market-after-27-years",
-   "k": "홍콩거래소, 27년 만에 스캔들로 얼룩진 GEM 시장 폐지 계획"
+   "t": "Lego owner to buy Blackstone and CPPIB out of Legoland Park firm",
+   "u": "https://www.straitstimes.com/business/lego-owner-to-buy-blackstone-and-cppib-out-of-legoland-park-firm",
+   "k": "레고 소유주, 블랙스톤과 CPPIB로부터 레고랜드 파크 기업 인수"
   },
   {
    "s": "Bangkok Post",
@@ -100,21 +106,21 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
-   "u": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
-   "k": "UBS, \"투자자들이 AI 부문 이외의 분야를 탐색함에 따라 2027년 홍콩 IPO는 안정세를 유지할 것\""
+   "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
   },
   {
    "s": "Economic Times",
-   "t": "The new-age threat making investors clutch gold",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-hacked-the-new-age-threat-making-investors-clutch-the-yellow-metal-in-their-hands/articleshow/136650516.cms",
-   "k": "투자자들이 금을 움켜쥐게 만드는 새로운 시대의 위협"
+   "t": "Bank of Baroda, Canara Bank hike MCLR rates",
+   "u": "https://economictimes.indiatimes.com/wealth/borrow/bank-of-baroda-canara-bank-hike-mclr-rates-check-revised-lending-rates-across-tenures-and-why-loan-emis-for-many-borrowers-will-increase/articleshow/136654381.cms",
+   "k": "바로드라 은행, 카나라 은행 MCLR 금리 인상"
   },
   {
    "s": "CNN",
-   "t": "Jensen Huang’s fall makes a precarious balancing act between US and China harder",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGMxMHpqZGd3N1AxNDJQRm1xTTVLWE0wbE0waVM4Nkh3ZmJ4Ny1NQTJZeXJsdW5QRC1ZcHFIUXdPbmdESHljblBaUnVTU1FoZ1JhT0EyeTlLTzlnNjNwWG1xenhwRzQ4am4tOHByaE5jUUZsbW03bEtXamwtRGR0Zktn?oc=5",
-   "k": "젠슨 황의 추락으로 미국과 중국 사이의 아슬아슬한 균형 유지 더욱 어려워져"
+   "t": "GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the spy scandal",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYzlKTkhYc05mOXg2YU1ZN0U3WWNRQUREeEd0d1pfdkJGdzFZS29vWHV2WHZrUnJjaVBFYkpEeWd4TlhxUkc5dUhZUlVzYlBxWHhXOExsMnc1c1R3cGhLVmRaNmlsSWdBM2FsUVQxQlVDUGVZVjdMRkE4V3Blbzg?oc=5",
+   "k": "공화당 랜드 폴 상원의원이 스파이 스캔들 속에서 엔비디아 주식을 매수한 후 주식 거래 금지를 촉구했습니다."
   },
   {
    "s": "BBC",
@@ -124,15 +130,15 @@
   },
   {
    "s": "BBC",
-   "t": "AI firms want Australia to change copyright laws - artists are crying foul",
-   "u": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
-   "k": "AI 기업들이 호주에 저작권법 개정을 요구하자 예술가들이 반발하고 있습니다."
+   "t": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+   "u": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
+   "k": "스티브 로젠버그: 우크라이나 전황 악화에도 불구하고 푸틴 대통령, 연례 전화 회의에서 여유로운 모습 연출"
   },
   {
    "s": "CNBC",
-   "t": "Last-mile delivery companies gain ground as retailers diversify carriers",
-   "u": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-   "k": "소매업체가 운송업체를 다양화함에 따라 라스트 마일 배송 업체가 입지를 강화하고 있습니다."
+   "t": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+   "u": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+   "k": "채무불이행 위험: 금리가 상승함에 따라 사모 신용 시장의 1,070억 달러 규모의 리파이낸싱 테스트가 다가오고 있습니다."
   },
   {
    "s": "CNBC",
@@ -148,15 +154,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-   "u": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-   "k": "연준이 금리를 너무 많이 인상한 것일까요? AI 부채와 위험도가 높은 신용에 나타난 균열이 이를 시사합니다."
+   "t": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+   "u": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+   "k": "젠슨 황이 복귀한 이후 엔비디아는 시가총액이 거의 1조 달러 감소했습니다."
   },
   {
    "s": "TASS",
-   "t": "Mexico’s richest businessman buys Lukoil’s stake in Mexican project for $600 mln",
-   "u": "https://tass.com/economy/2233629",
-   "k": "멕시코의 가장 부유한 사업가가 6억 달러에 멕시코 프로젝트에서 루코일의 지분을 매입"
+   "t": "CPC expects to ship 69 mln tons of oil for export in 2026, 71.5 mln tons in 2027",
+   "u": "https://tass.com/economy/2233649",
+   "k": "CPC, 2026년 6,900만 톤, 2027년 7,150만 톤의 원유 수출 예상"
   },
   {
    "s": "Al Jazeera",
@@ -172,15 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "OpenAI loses trade mark opposition case in Singapore involving Chinese tech company's use of 'GPT'",
-   "u": "https://www.channelnewsasia.com/singapore/gpt-openai-loses-trade-mark-opposition-case-6710436",
-   "k": "OpenAI, 중국 기술 기업의 'GPT' 사용과 관련된 싱가포르 상표 이의신청 소송에서 패소"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Thailand’s tourism recovery at risk in 2027 as safety fears deter Chinese visitors",
-   "u": "https://www.straitstimes.com/business/economy/thailands-tourism-recovery-at-risk-in-2027-as-safety-fears-deter-chinese-visitors",
-   "k": "안전에 대한 우려로 중국인 관광객이 감소하면서 2027년 태국의 관광 산업 회복이 위태로워짐"
+   "t": "China's cabinet calls for early action to keep growth stable next year",
+   "u": "https://www.channelnewsasia.com/east-asia/china-cabinet-policy-support-economic-growth-6710556",
+   "k": "중국 국무원, 내년 성장 안정 유지를 위한 조기 조치 촉구"
   }
  ]
 }
