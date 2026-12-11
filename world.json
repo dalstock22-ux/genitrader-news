@@ -1,156 +1,186 @@
 {
- "updated": "2026-12-11T21:40+09:00",
+ "updated": "2026-12-11T22:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "BA Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc2dScnU5N1REM1pqeUJYVE1SR29tR19PS0F2aDl1bnVNdUktVzJ0X2pRN2hBeU9CQVppaU5BZEdHZURGUkRQQlZqOE1fUQ?oc=5"
+   "t": "Stock market sell-off extends globally as AI fears mount",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
+   "k": "AI에 대한 우려가 커지면서 전 세계적으로 주식 시장 매도세가 확산"
   },
   {
-   "s": "CNN",
-   "t": "The market is starting to separate the AI winners from the losers",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkF0TVNxVUUzdnNzY3p1UUFIRVpyV1RLMjhzTk96X0RzR2dKTlZvZ3B3SnZpejRYMWd5eUlnUlpxaFVVYWExeE0tVGszWHJuWGs1V1ZEUGdNLWo4dDdhMl9zSFllc2l6OFFGajY0WEo3NTE4WVpLZjh3VldKUnNiZFU3SG9fcEplakdpUER0eW5ESGVscGdPaWc3ZloyZ1BPYWxR?oc=5"
+   "s": "BBC",
+   "t": "NHS contract with Palantir to cost three times original estimate",
+   "u": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
+   "k": "NHS의 Palantir와의 계약 비용이 최초 추정액의 3배에 달할 전망"
   },
   {
    "s": "BBC",
    "t": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
   },
   {
    "s": "CNBC",
    "t": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-   "u": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
+   "u": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+   "k": "빌 게이츠, AI 확산에 따라 사이버 공격이 '매주 발생할 것'이라고 말해"
   },
   {
    "s": "CNBC",
    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
   },
   {
    "s": "Guardian",
-   "t": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates"
+   "t": "US stocks tumble amid fears over AI overspending and higher interest rates",
+   "u": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "k": "소비자 물가가 상승하면서 미국의 인플레이션이 여전히 높은 수준을 유지하고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
+   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
   },
   {
    "s": "TASS",
-   "t": "Digital currency holders total over 600 mln people globally — Russian Deputy PM",
-   "u": "https://tass.com/economy/2233663"
+   "t": "Bank of Russia buys yuan worth 7.4 bln rubles with settlements on December 10",
+   "u": "https://tass.com/economy/2233679",
+   "k": "러시아 중앙은행, 12월 10일 결제 예정으로 74억 루블 상당의 위안화 매수"
   },
   {
    "s": "Al Jazeera",
    "t": "US chip controls are alienating allies rather than containing China",
-   "u": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss"
+   "u": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
+   "k": "미국의 반도체 규제는 중국을 견제하기보다는 동맹국들을 소외시키고 있다"
   },
   {
    "s": "Arab News",
-   "t": "AI could help Gulf countries monitor groundwater and detect oil spills",
-   "u": "https://www.arabnews.com/eye-on-ai/ai-could-help-gulf-countries-monitor-groundwater-and-detect-oil-spills-3015689"
+   "t": "Incoming Israeli defense chief Lieberman expected to reinstate arrest warrants against West Bank rioters",
+   "u": "https://www.arabnews.com/middle-east/incoming-israeli-defense-chief-lieberman-expected-to-reinstate-arrest-warrants-against-west-bank-rioters-3016112",
+   "k": "이스라엘의 차기 국방장관 리버먼, 요르단강 서안 지구 폭동 가담자들에 대한 체포 영장 재발부 예상"
   },
   {
    "s": "CNA",
    "t": "AI adoption 'shallow' in workplace amid privacy concerns: OECD",
-   "u": "https://www.channelnewsasia.com/world/ai-adoption-workplace-data-privacy-6710596"
+   "u": "https://www.channelnewsasia.com/world/ai-adoption-workplace-data-privacy-6710596",
+   "k": "OECD, 개인정보 보호 우려로 직장에서의 AI 도입이 '미흡'하다고 평가"
   },
   {
    "s": "Straits Times",
    "t": "Lego owner to buy Blackstone and CPPIB out of Legoland Park firm",
-   "u": "https://www.straitstimes.com/business/lego-owner-to-buy-blackstone-and-cppib-out-of-legoland-park-firm"
+   "u": "https://www.straitstimes.com/business/lego-owner-to-buy-blackstone-and-cppib-out-of-legoland-park-firm",
+   "k": "레고 소유주, 블랙스톤과 CPPIB로부터 레고랜드 파크 기업 인수"
   },
   {
    "s": "Bangkok Post",
    "t": "AWR sets new benchmark with Thailand’s largest-ever freehold REIT IPO",
-   "u": "https://www.bangkokpost.com/business/general/3370554/awr-sets-new-benchmark-with-thailands-largestever-freehold-reit-ipo"
+   "u": "https://www.bangkokpost.com/business/general/3370554/awr-sets-new-benchmark-with-thailands-largestever-freehold-reit-ipo",
+   "k": "AWR, 태국 사상 최대 규모의 프리홀드 REIT IPO로 새로운 기준을 제시하다"
   },
   {
    "s": "Euronews",
    "t": "UK economy fails to grow as car sales fall back and Bank of England weighs another rate hike",
-   "u": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi"
+   "u": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
+   "k": "영국 경제, 자동차 판매 감소로 성장 정체 및 영국은행(BOE)의 추가 금리 인상 가능성"
   },
   {
    "s": "MercoPress",
    "t": "Milei signs Central Bank reform banning it from financing the state",
-   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Three years on, Milei's economic model under scrutiny",
-   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml"
+   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml",
+   "k": "3년 후, 밀레이 대통령의 경제 모델에 대한 면밀한 검토"
   },
   {
    "s": "SCMP",
    "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector"
+   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
   },
   {
    "s": "Economic Times",
    "t": "Bank of Baroda, Canara Bank hike MCLR rates",
-   "u": "https://economictimes.indiatimes.com/wealth/borrow/bank-of-baroda-canara-bank-hike-mclr-rates-check-revised-lending-rates-across-tenures-and-why-loan-emis-for-many-borrowers-will-increase/articleshow/136654381.cms"
+   "u": "https://economictimes.indiatimes.com/wealth/borrow/bank-of-baroda-canara-bank-hike-mclr-rates-check-revised-lending-rates-across-tenures-and-why-loan-emis-for-many-borrowers-will-increase/articleshow/136654381.cms",
+   "k": "바로드라 은행, 카나라 은행 MCLR 금리 인상"
   },
   {
    "s": "CNN",
-   "t": "GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the spy scandal",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYzlKTkhYc05mOXg2YU1ZN0U3WWNRQUREeEd0d1pfdkJGdzFZS29vWHV2WHZrUnJjaVBFYkpEeWd4TlhxUkc5dUhZUlVzYlBxWHhXOExsMnc1c1R3cGhLVmRaNmlsSWdBM2FsUVQxQlVDUGVZVjdMRkE4V3Blbzg?oc=5"
-  },
-  {
-   "s": "BBC",
-   "t": "UK economy stalls in October but overall growth robust",
-   "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo"
+   "t": "The market is starting to separate the AI winners from the losers",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkF0TVNxVUUzdnNzY3p1UUFIRVpyV1RLMjhzTk96X0RzR2dKTlZvZ3B3SnZpejRYMWd5eUlnUlpxaFVVYWExeE0tVGszWHJuWGs1V1ZEUGdNLWo4dDdhMl9zSFllc2l6OFFGajY0WEo3NTE4WVpLZjh3VldKUnNiZFU3SG9fcEplakdpUER0eW5ESGVscGdPaWc3ZloyZ1BPYWxR?oc=5",
+   "k": "시장은 AI 분야의 승자와 패자를 구분하기 시작했습니다."
   },
   {
    "s": "BBC",
    "t": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-   "u": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo"
+   "u": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
+   "k": "스티브 로젠버그: 우크라이나 전황 악화에도 불구하고 푸틴 대통령, 연례 전화 회의에서 여유로운 모습 연출"
   },
   {
    "s": "CNBC",
    "t": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-   "u": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html"
+   "u": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+   "k": "채무불이행 위험: 금리가 상승함에 따라 사모 신용 시장의 1,070억 달러 규모의 리파이낸싱 테스트가 다가오고 있습니다."
   },
   {
    "s": "CNBC",
    "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
+   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "k": "다리오 아모데이(Dario Amodei)가 수상자로 선정된 후 예측 시장에서 타임 '올해의 인물'에 대한 예측이 빗나감"
   },
   {
    "s": "Guardian",
-   "t": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-   "u": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
+   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "k": "연준, 인플레이션 억제를 위해 올해 들어 두 번째로 금리 인상 결정"
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-   "u": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
+   "t": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+   "u": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+   "k": "'매수자 파업'이 월스트리트를 휩쓸고 있습니다. 목요일 매도세 속에서 S&P 500 지수 종목 중 단 29개 종목만 상승했습니다."
   },
   {
    "s": "TASS",
-   "t": "CPC expects to ship 69 mln tons of oil for export in 2026, 71.5 mln tons in 2027",
-   "u": "https://tass.com/economy/2233649"
+   "t": "Grossi says Russia-US-China summit 'tremendously important' for arms control discourse",
+   "u": "https://tass.com/world/2233671",
+   "k": "그로시 사무총장, \"러-미-중 정상회담은 군비 통제 논의에 매우 중요하다\"고 밝혀"
   },
   {
    "s": "Al Jazeera",
    "t": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
-   "u": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
+   "k": "‘마비까지 7분’: 영국 국방 기술 책임자의 AI 공격 경고"
   },
   {
    "s": "Arab News",
-   "t": "Middle East sovereign funds become active dealmakers as global assets head for $22.4tn: PwC",
-   "u": "https://www.arabnews.com/finance/middle-east-sovereign-funds-become-active-dealmakers-as-global-assets-head-for-224tn-pwc-3016102"
+   "t": "AI could help Gulf countries monitor groundwater and detect oil spills",
+   "u": "https://www.arabnews.com/eye-on-ai/ai-could-help-gulf-countries-monitor-groundwater-and-detect-oil-spills-3015689",
+   "k": "AI는 걸프만 국가들이 지하수를 모니터링하고 유출된 석유를 감지하는 데 도움이 될 수 있습니다."
   },
   {
    "s": "CNA",
    "t": "China's cabinet calls for early action to keep growth stable next year",
-   "u": "https://www.channelnewsasia.com/east-asia/china-cabinet-policy-support-economic-growth-6710556"
+   "u": "https://www.channelnewsasia.com/east-asia/china-cabinet-policy-support-economic-growth-6710556",
+   "k": "중국 국무원, 내년 성장 안정 유지를 위한 조기 조치 촉구"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Temasek’s Mapletree is said to have filed for Singapore IPO",
+   "u": "https://www.straitstimes.com/business/temaseks-mapletree-is-said-to-have-filed-for-singapore-ipo",
+   "k": "테마섹의 메이플트리, 싱가포르 IPO 신청한 것으로 알려져"
   }
  ]
 }
