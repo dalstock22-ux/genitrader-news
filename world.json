@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:08+09:00",
+ "updated": "2026-12-11T09:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Cramer's lightning round: Buy Nextpower",
-   "u": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
-   "k": "크레이머의 라이트닝 라운드: Nextpower 매수"
+   "t": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+   "u": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+   "k": "청문회 시한이 다가오는 가운데, 백악관과 리사 쿡 변호사가 증거 공유 문제로 대립"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-   "u": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-   "k": "코스트코는 관세 환급금을 활용해 스테이크와 커피 가격을 인하하고 있지만, 이러한 혜택이 곧 사라질 수 있다고 밝혔습니다."
+   "t": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+   "u": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -58,15 +57,13 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
-   "u": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
-   "k": "브라질의 '판다 채권'이 중국에서 미국 달러를 약화시킬 수 있을까?"
+   "t": "Kenya’s femicide crisis: When home is no longer safe",
+   "u": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "US House blocks $1.15 trillion defense bill amid Iran war dispute",
-   "u": "https://www.arabnews.com/world/us-house-blocks-115-trillion-defense-bill-amid-iran-war-dispute-3016043",
-   "k": "미 하원, 이란 전쟁 논쟁 속 1조 1,500억 달러 규모의 국방 예산안 통과를 저지"
+   "t": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+   "u": "https://www.arabnews.com/world/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say-3016055"
   },
   {
    "s": "CNA",
@@ -79,12 +76,6 @@
    "t": "Wall St tumbles as AI fears jolt tech, more rate hikes seen",
    "u": "https://www.straitstimes.com/business/companies-markets/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen",
    "k": "AI에 대한 우려로 인해 기술주가 급락하고 금리 인상이 더 많이 예상되면서 월스트리트가 하락했습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Board okays digital TV disaster early warning system",
-   "u": "https://www.bangkokpost.com/business/general/3370365/board-okays-digital-tv-disaster-early-warning-system",
-   "k": "이사회, 디지털 TV 재난 조기 경보 시스템 승인"
   },
   {
    "s": "Euronews",
@@ -118,15 +109,15 @@
   },
   {
    "s": "CNN",
-   "t": "Huang strikes a different tone in closed-door interview: ‘Serious personal mistake’",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LZEdfTUFmeXZZYmlFMmM2MUNQNG9ZVlpHN0pjYUh0OXZJRWlNVVVvTm12TFUwZVJkV0dKdDdnTlVIWGdYQXV4RkJ5Zzg1c2F6YjJ5ZmhQcUM1M29ob1B1OXFPWGlIaXg0ci1qbHdVUG4wUEZyR2JOLV96UQ?oc=5",
-   "k": "황 대표, 비공개 인터뷰에서 다른 어조로 발언: ‘심각한 개인적 실수’"
+   "t": "Wake Forest fans were living a college football dream. Then came a rude awakening",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vQWkzNnczOExNV1NRSm1EZ09kems4WHpUQVpmZ2tROFJnOVZaY1NjOU50Rk9iRmU5WnNXR21wV0NsZ3FPcUJJcWIxVW1oR1dIWVlDcWtaMjQ1UzlsMVBwdHJwY0lrQnJneEtLSXgydl9JUjF4SGd3LQ?oc=5",
+   "k": "AP 소식통에 따르면, 웨이크 포레스트 대학교의 제이크 디커트 코치가 미시간 대학교의 미식축구 프로그램을 이끌기로 합의했다고 합니다."
   },
   {
    "s": "CNN",
-   "t": "Maxine Waters elected chair of House Financial Services Committee",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFNYNkdTSk5FeThQdVBOQWFQNjBUZ0puTkgyX2FwQXIzYlhPZFhZRklZM0VKYWFzbUQzbnBHU2RSQjdWOEwwQzFFOVI3RFJyY2QySG5UckN6c1czM25fbU1samljWFNHS1ZmQzR6Tjl4SWpmS19GajhNbmVmX3NBY3N0MHR3T1U3U0E?oc=5",
-   "k": "맥신 워터스, 하원 금융서비스위원회 위원장으로 선출"
+   "t": "Why Trump is targeting the American Bar Association",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ielhjVzFRT1RIUHlwc1JqRW1Zcm1pRFpwd0JTOW80U3VTNHc1ZDFkclgtX3BoTkc3d1lEU3F3YU9weWNaazhyaHJQXzFUX1V5amdkTWttbVVsemR3RkRvVkZtUHY4d0lKbExGaEkwNDU4dmVURUpLN2ZB?oc=5",
+   "k": "트럼프 대통령이 미국 변호사 협회를 겨냥하는 이유"
   },
   {
    "s": "BBC",
@@ -142,9 +133,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-   "u": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-   "k": "짐 크레이머가 목요일 매도세의 원인과 매수 기회로 보는 이유를 설명합니다."
+   "t": "Cramer's lightning round: Buy Nextpower",
+   "u": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+   "k": "크레이머의 라이트닝 라운드: Nextpower 매수"
   },
   {
    "s": "CNBC",
@@ -160,9 +151,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "u": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "k": "부모님 댁을 정리하는 일은 법적인 측면에서 악몽과도 같았습니다. 자녀들이 같은 고통을 겪지 않도록 하면서 어떻게 소유물을 줄일 수 있을까요?"
+   "t": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+   "u": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+   "k": "코스트코는 관세 환급금을 활용해 스테이크와 커피 가격을 인하하고 있지만, 이러한 혜택이 곧 사라질 수 있다고 밝혔습니다."
   },
   {
    "s": "Moscow Times",
@@ -178,9 +169,14 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
-   "u": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-   "k": "걸프 지역 경제, 지역적 위기에도 불구하고 '평소와 같은' 비즈니스 신호 발신"
+   "t": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss"
+  },
+  {
+   "s": "Arab News",
+   "t": "US House blocks $1.15 trillion defense bill amid Iran war dispute",
+   "u": "https://www.arabnews.com/world/us-house-blocks-115-trillion-defense-bill-amid-iran-war-dispute-3016043",
+   "k": "미 하원, 이란 전쟁 논쟁 속 1조 1,500억 달러 규모의 국방 예산안 통과를 저지"
   }
  ]
 }
