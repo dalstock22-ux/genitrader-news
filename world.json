@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:46+09:00",
+ "updated": "2026-12-12T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-   "u": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-   "k": "5월 23일 거래 시작 이후 야간 시간에 가장 많이 거래된 S&P 500 주식 5종목"
+   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
   },
   {
    "s": "Moscow Times",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "US to impose export licensing requirement on some quantum, semiconductor technology",
-   "u": "https://www.channelnewsasia.com/business/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-6711296",
-   "k": "미국, 일부 양자 및 반도체 기술에 대해 수출 허가 요건 부과 예정"
+   "t": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+   "u": "https://www.channelnewsasia.com/business/in-potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-6711391",
+   "k": "AI 기업에 잠재적 호재가 될 수 있는 예산안이 트럼프에게 미국 저작권청에 대한 통제권을 부여할 전망입니다."
   },
   {
    "s": "Straits Times",
@@ -123,6 +123,12 @@
    "k": "AI에 대한 우려가 커지면서 전 세계적으로 주식 시장 매도세가 확산"
   },
   {
+   "s": "CNN",
+   "t": "Senate takes key step toward averting a midnight government shutdown",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IVjFMMnVQR01STGhiWk1PVHYyZHlIcU5BOGV5VXg4THlYN0FTVGJXZ0UwQlVHeTd6SEtVeWE5TFZ4RkNyVmpzWHhxUFNVUFotLUVnVzBsd3YzR2tUcXotWFgwZS1JeV9CS3ZpZnQ5UGtETmhId0tOanM5TQ?oc=5",
+   "k": "상원, 자정 정부 업무 중단을 막기 위한 핵심 조치에 착수"
+  },
+  {
    "s": "BBC",
    "t": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
    "u": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
@@ -154,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
-   "u": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
-   "k": "Nvidia의 젠슨 황이 다시 의회를 좌절시켰다. 워싱턴이 그를 축출할 수 있는 방법이 있을까?"
+   "t": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+   "u": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+   "k": "의회는 정부 셧다운을 막을 준비가 되어 있는 것으로 보이지만, 내년에는 더 많은 예산 논쟁이 있을 것으로 예상됩니다."
   },
   {
    "s": "Moscow Times",
@@ -175,12 +181,6 @@
    "t": "UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
    "u": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
    "k": "러시아가 드론 공격에 대한 미국의 더 강력한 조치를 차단함에 따라 유엔이 수단 제재를 2개월 연장"
-  },
-  {
-   "s": "CNA",
-   "t": "Japan's Nissan to invest $1.4 billion in three US auto plants",
-   "u": "https://www.channelnewsasia.com/business/japans-nissan-invest-14-billion-in-three-us-auto-plants-6711251",
-   "k": "일본 닛산, 미국 자동차 공장 3곳에 14억 달러 투자"
   }
  ]
 }
