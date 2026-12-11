@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:08:05+09:00",
+  "updated": "2026-12-11T22:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,34 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "13세 연하 남친인데 \"아들인가요?\"…매장 직원 말에 '발끈'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121153927",
+      "published": "2026-12-11T21:58:17+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "빌 게이츠 여권 털렸다…700만건 정보 뚫린 '이곳'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121153607",
+      "published": "2026-12-11T21:44:08+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"삼성이 선택한 이유는…\" 마케팅 전문가가 본 '갤럭시 이어폰'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121153097",
+      "published": "2026-12-11T20:04:04+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"회장에 밉보인 임원 지하주차장 근무\"…DL이앤씨노조 공개",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211174500003",
+      "published": "2026-12-11T19:53:07+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
       "source": "연합뉴스",
@@ -87,6 +115,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121149631",
       "published": "2026-12-11T17:16:42+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "직업체험·키움센터까지…'양육친화형 주거공간' 나온다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121149591",
+      "published": "2026-12-11T17:15:52+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "연희동에 모아타운 550가구 짓는다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121149641",
+      "published": "2026-12-11T17:15:03+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121028421",
       "published": "2026-12-10T18:11:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 민주당서도 호평 나왔다…고려아연 제련소에 \"인상적\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612102435g",
-      "published": "2026-12-10T17:51:45+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'매파 본색' 워시 \"물가 안정이 우선\"…고금리 터널 길어지나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121027111",
-      "published": "2026-12-10T17:39:38+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "같은 단지 같은 크기인데… 윗집은 수억 비싼 이유",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612062622i",
-      "published": "2026-12-10T17:24:40+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "민간 미분양 매입가격, 착공 빠르면 높여준다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026041",
-      "published": "2026-12-10T17:22:19+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "재개발 '공공전환' 유도…인센티브 확대할 듯",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121025991",
-      "published": "2026-12-10T17:21:33+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "은마 상가 \"관리처분 총회 미뤄달라\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026001",
-      "published": "2026-12-10T17:20:56+09:00"
     }
   ]
 }
