@@ -1,30 +1,22 @@
 {
- "updated": "2026-12-11T20:08+09:00",
+ "updated": "2026-12-11T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Jensen Huang’s fall makes a precarious balancing act between US and China harder",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGMxMHpqZGd3N1AxNDJQRm1xTTVLWE0wbE0waVM4Nkh3ZmJ4Ny1NQTJZeXJsdW5QRC1ZcHFIUXdPbmdESHljblBaUnVTU1FoZ1JhT0EyeTlLTzlnNjNwWG1xenhwRzQ4am4tOHByaE5jUUZsbW03bEtXamwtRGR0Zktn?oc=5",
-   "k": "젠슨 황의 추락으로 미국과 중국 사이의 아슬아슬한 균형 유지 더욱 어려워져"
+   "t": "The market is starting to separate the AI winners from the losers",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkF0TVNxVUUzdnNzY3p1UUFIRVpyV1RLMjhzTk96X0RzR2dKTlZvZ3B3SnZpejRYMWd5eUlnUlpxaFVVYWExeE0tVGszWHJuWGs1V1ZEUGdNLWo4dDdhMl9zSFllc2l6OFFGajY0WEo3NTE4WVpLZjh3VldKUnNiZFU3SG9fcEplakdpUER0eW5ESGVscGdPaWc3ZloyZ1BPYWxR?oc=5"
   },
   {
    "s": "BBC",
-   "t": "UK economy stalls in October but overall growth robust",
-   "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-   "k": "10월 영국 경제, 성장세 보이지 않아"
-  },
-  {
-   "s": "BBC",
-   "t": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "t": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
    "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
    "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
   },
   {
    "s": "CNBC",
-   "t": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-   "u": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-   "k": "미국 연구원이 밝힌 바에 따르면, 국경 사이버 보안 결함으로 인해 샘 알트먼, 빌 게이츠, 영국 왕실의 여권 데이터가 유출되었습니다."
+   "t": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+   "u": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
   },
   {
    "s": "CNBC",
@@ -51,6 +43,11 @@
    "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
   },
   {
+   "s": "TASS",
+   "t": "Russia supports assessment of maximum production capacity of OPEC+ countries",
+   "u": "https://tass.com/economy/2233617"
+  },
+  {
    "s": "Al Jazeera",
    "t": "US chip controls are alienating allies rather than containing China",
    "u": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
@@ -58,21 +55,18 @@
   },
   {
    "s": "Arab News",
-   "t": "Iran says two oil tankers hit naval mines in Strait of Hormuz",
-   "u": "https://www.arabnews.com/middle-east/iran-says-two-oil-tankers-hit-naval-mines-in-strait-of-hormuz-3016101",
-   "k": "이란, 호르무즈 해협에서 유조선 2척이 기뢰에 부딪혔다고 발표"
+   "t": "Middle East sovereign funds become active dealmakers as global assets head for $22.4tn: PwC",
+   "u": "https://www.arabnews.com/finance/middle-east-sovereign-funds-become-active-dealmakers-as-global-assets-head-for-224tn-pwc-3016102"
   },
   {
    "s": "CNA",
-   "t": "China says Xi to attend G20, tight-lipped on trade truce extension",
-   "u": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316",
-   "k": "중국, 시 주석의 G20 참석 발표. 무역 휴전 연장에 대해서는 함구"
+   "t": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
+   "u": "https://www.channelnewsasia.com/business/global-equity-funds-see-renewed-outflows-ai-concerns-fed-rate-hike-bets-6710451"
   },
   {
    "s": "Straits Times",
-   "t": "What if the future of crypto isn’t just about making money? Ethereum’s Vitalik Buterin weighs in",
-   "u": "https://www.straitstimes.com/business/what-if-the-future-of-crypto-isnt-just-about-making-money-ethereums-vitalik-buterin-weighs-in",
-   "k": "만약 암호화폐의 미래가 단순히 돈을 버는 것만이 아니라면 어떨까요? 이더리움의 비탈릭 부테린이 의견을 제시합니다."
+   "t": "HKEX plans to scrap scandal-ridden GEM market after 27 years",
+   "u": "https://www.straitstimes.com/business/companies-markets/hkex-plans-to-scrap-scandal-ridden-gem-market-after-27-years"
   },
   {
    "s": "Bangkok Post",
@@ -82,9 +76,8 @@
   },
   {
    "s": "Euronews",
-   "t": "Von der Leyen and Costa to meet Xi in Miami amid trade tensions between Brussels and Beijing",
-   "u": "https://www.euronews.com/2026/12/11/von-der-leyen-and-costa-to-meet-xi-in-miami-amid-trade-tensions-between-brussels-and-beiji",
-   "k": "폰데어라이엔 위원장과 코스타 총리, 브뤼셀과 베이징 간 무역 갈등 속 마이애미에서 시 주석과 회담 예정"
+   "t": "UK economy fails to grow as car sales fall back and Bank of England weighs another rate hike",
+   "u": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi"
   },
   {
    "s": "MercoPress",
@@ -100,9 +93,8 @@
   },
   {
    "s": "SCMP",
-   "t": "New World Development touts K11 Musea sales record as it seeks to restructure debt",
-   "u": "https://www.scmp.com/business/banking-finance/article/3377724/new-world-development-touts-k11-musea-sales-record-it-seeks-restructure-debt",
-   "k": "뉴월드디벨롭먼트, 부채 구조조정을 추진하며 K11 뮤지아의 판매 기록을 홍보"
+   "t": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
+   "u": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs"
   },
   {
    "s": "Economic Times",
@@ -112,21 +104,15 @@
   },
   {
    "s": "CNN",
-   "t": "Travel documents of Harry and Meghan, Sam Altman and Bill Gates exposed in data breach",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpvcDNSamZYYURydi1yUWpudzRrdWVWUEhGaXpZV1RqYmdKX0RCTFV0Y0Y1UUw1NzRWNndZbGpxMkpCRENPc0lndXp6NE1pQTQ1TnpIbWJ3MmpyaGFnbnVSRkY4NmZtS0ZfdjF2djFyWHpmUEVzTUhjSDVrU25ZZEwwbjFBUTJfbmdn?oc=5",
-   "k": "해리 왕자와 메건 마클, 샘 알트먼, 빌 게이츠의 여행 서류가 데이터 유출로 노출됨"
-  },
-  {
-   "s": "CNN",
-   "t": "Rep. Garcia: Trump can’t stop the Epstein files bill just by ignoring it",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTm9rNW91VjVNZU9BRGxqb3FCaFU5QmlZRUJteTJUR0pIWTE2bWE0ZUZERkNkZnd0R2RZTTNFZ2FLM3Y3VmNfMk0ycUVlc1NCUUViRkhHb2EyM0RnMnprQVlybGc1T25VM1QyWFBZZ0g2bkc4QjZGajk1a1ZrWnZhNUJTdFdaLXp1Zk1uOU81WE9tdXptWjF4Q1F6WjNaNFNQN1ByOFZNTkU0ZWIxSVA4?oc=5",
-   "k": "가르시아 하원의원: 트럼프 대통령은 에프스타인 사건 관련 서류 공개 법안을 무시한다고 해서 막을 수 없다"
+   "t": "Jensen Huang’s fall makes a precarious balancing act between US and China harder",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGMxMHpqZGd3N1AxNDJQRm1xTTVLWE0wbE0waVM4Nkh3ZmJ4Ny1NQTJZeXJsdW5QRC1ZcHFIUXdPbmdESHljblBaUnVTU1FoZ1JhT0EyeTlLTzlnNjNwWG1xenhwRzQ4am4tOHByaE5jUUZsbW03bEtXamwtRGR0Zktn?oc=5",
+   "k": "젠슨 황의 추락으로 미국과 중국 사이의 아슬아슬한 균형 유지 더욱 어려워져"
   },
   {
    "s": "BBC",
-   "t": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "u": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-   "k": "'블랙스팟'에서 휘발유 리터당 최대 12펜스 더 부과되는 운전자"
+   "t": "UK economy stalls in October but overall growth robust",
+   "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+   "k": "10월 영국 경제, 성장세 보이지 않아"
   },
   {
    "s": "BBC",
@@ -136,9 +122,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "k": "미국과 이스라엘의 정치적 변화로 이란 전쟁 긴장 완화에 대한 기대가 높아지면서 유가 하락"
+   "t": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+   "u": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html"
   },
   {
    "s": "CNBC",
@@ -154,15 +139,13 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
-   "u": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
-   "k": "크리스 프랫과 캐서린 슈워제네거, 퍼시픽 팰리세이즈 저택을 1,700만 달러에 매각"
+   "t": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+   "u": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories"
   },
   {
-   "s": "Moscow Times",
-   "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
-   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
+   "s": "TASS",
+   "t": "Japan’s ruling party opposes revising ban on importing US nuclear weapons",
+   "u": "https://tass.com/world/2233611"
   },
   {
    "s": "Al Jazeera",
@@ -172,15 +155,19 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia ranks among top markets for tech spending growth in 2027: NIQ",
-   "u": "https://www.arabnews.com/business/saudi-arabia-ranks-among-top-markets-for-tech-spending-growth-in-2027-niq-3015988",
-   "k": "사우디아라비아, 2027년 기술 지출 증가율이 가장 높은 시장 중 하나로 꼽혀: NIQ"
+   "t": "In Indonesia, youth-led ‘haze shelters’ offer relief during severe toxic smog crisis",
+   "u": "https://www.arabnews.com/world/in-indonesia-youth-led-haze-shelters-offer-relief-during-severe-toxic-smog-crisis-3016096"
   },
   {
    "s": "CNA",
-   "t": "Scammers increasingly using money mules to collect cash, gold in person: SPF",
-   "u": "https://www.channelnewsasia.com/singapore/scams-government-official-impersonation-money-mules-crime-6710166",
-   "k": "사기범들이 현금, 금을 직접 수금하기 위해 머니뮬을 점점 더 많이 이용하고 있음: SPF"
+   "t": "China says Xi to attend G20, tight-lipped on trade truce extension",
+   "u": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316",
+   "k": "중국, 시 주석의 G20 참석 발표. 무역 휴전 연장에 대해서는 함구"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Thailand’s tourism recovery at risk in 2027 as safety fears deter Chinese visitors",
+   "u": "https://www.straitstimes.com/business/economy/thailands-tourism-recovery-at-risk-in-2027-as-safety-fears-deter-chinese-visitors"
   }
  ]
 }
