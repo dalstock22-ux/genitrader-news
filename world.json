@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:08+09:00",
+ "updated": "2026-12-11T11:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -70,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources",
-   "u": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
-   "k": "DeepSeek, 2,500억 달러 규모의 IPO 가치 평가 중, 2월 초까지 신고 예정: 소식통"
+   "t": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+   "u": "https://www.channelnewsasia.com/business/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321",
+   "k": "미 하원, 이란 전쟁 억제 및 네타냐후 축출 투표 후 유가 하락"
   },
   {
    "s": "Straits Times",
-   "t": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-   "u": "https://www.straitstimes.com/business/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings",
-   "k": "메가스피드는 기소된 중국인 임원을 부인했지만, 기록에는 비즈니스 거래가 나타나 있습니다."
+   "t": "Bitcoin battered: Does it still have value in the age of AI and quantum computing?",
+   "u": "https://www.straitstimes.com/business/companies-markets/bitcoin-battered-does-it-still-have-value-in-the-age-of-ai-and-quantum-computing",
+   "k": "휘청이는 비트코인: AI와 양자 컴퓨팅의 시대에도 여전히 가치가 있을까요?"
   },
   {
    "s": "Bangkok Post",
@@ -106,9 +106,9 @@
   },
   {
    "s": "SCMP",
-   "t": "China quant funds get Abu Dhabi sovereign capital in diversification move",
-   "u": "https://www.scmp.com/business/china-business/article/3377661/china-quant-funds-get-abu-dhabi-sovereign-capital-diversification-move",
-   "k": "중국 양적 펀드, 다각화 조치로 아부다비 국부펀드 자금 유치"
+   "t": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
+   "u": "https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters",
+   "k": "미국 주식 시장의 혼란이 AI 자금 조달에 대한 불안감을 부각시키면서 홍콩 주식 하락"
   },
   {
    "s": "Economic Times",
