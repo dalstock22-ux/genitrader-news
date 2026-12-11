@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T23:08+09:00",
+ "updated": "2026-12-11T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Stock market sell-off extends globally as AI fears mount",
+   "t": "Tech sell-off spreads worldwide as higher interest rates threaten AI boom",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
    "k": "AI에 대한 우려가 커지면서 전 세계적으로 주식 시장 매도세가 확산"
   },
@@ -22,8 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-   "u": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html"
+   "t": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+   "u": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+   "k": "이스라엘의 새 총리 가디 아이젠코트는 누구인가?"
   },
   {
    "s": "CNBC",
@@ -33,40 +34,45 @@
   },
   {
    "s": "Guardian",
-   "t": "AI is about to bestow income inequality we’ve never seen before",
-   "u": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy"
+   "t": "Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+   "k": "Hargreaves Lansdown, 사이버 공격으로 인한 집단 소송에 직면할 수 있음. 시장은 AI와 금리 인상 우려로 타격을 받음 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
-   "t": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "u": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories"
+   "t": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
+   "u": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+   "k": "가디 아이젠코트의 이스라엘 집권으로 이란 전쟁 종식을 예상하는 거래자들의 움직임에 따라 유가가 급락하고 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Lukoil Sells Stake in Giant Iraqi Oil Field to Chevron",
-   "u": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506"
+   "u": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506",
+   "k": "루크오일, 이라크 대형 유전 지분 쉐브론에 매각"
   },
   {
    "s": "TASS",
-   "t": "Russian Deputy PM compares investments in Bitcoin with casino",
-   "u": "https://tass.com/economy/2233715"
+   "t": "Moldova pays highest gas price in Central and Eastern Europe — expert",
+   "u": "https://tass.com/economy/2233739",
+   "k": "몰도바, 중동부 유럽에서 가장 높은 가스 가격 지불 — 전문가 의견"
   },
   {
    "s": "Al Jazeera",
    "t": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-   "u": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+   "k": "아이젠코트가 집권하자 이스라엘이 가자지구와 서안지구에서 치명적인 공격을 개시하다"
   },
   {
    "s": "Arab News",
-   "t": "Iran declares public holiday on Saturday to save energy",
-   "u": "https://www.arabnews.com/middle-east/iran-declares-public-holiday-on-saturday-to-save-energy-3016098",
-   "k": "이란, 에너지 절약을 위해 토요일을 공휴일로 지정"
+   "t": "Why carbon data matters for Saudi industry",
+   "u": "https://www.arabnews.com/opinion/why-carbon-data-matters-for-saudi-industry-3015824",
+   "k": "탄소 데이터가 사우디아라비아 산업에 중요한 이유"
   },
   {
    "s": "CNA",
-   "t": "When old is not gold: The problem of ageism in the workplace",
-   "u": "https://www.channelnewsasia.com/cna-insider/big-read/older-workers-workforce-ageism-long-careers-6681551",
-   "k": "나이가 많다고 무조건 좋은 것은 아닐 때: 직장 내 연령 차별 문제"
+   "t": "Indonesia’s new VP Amran brings business clout and policy experience, but faces political hurdles",
+   "u": "https://www.channelnewsasia.com/asia/indonesia-vice-president-amran-sulaiman-6710231",
+   "k": "인도네시아의 신임 부통령 암란, 비즈니스 영향력과 정책 경험을 갖췄지만 정치적 난관에 직면"
   },
   {
    "s": "Straits Times",
@@ -76,14 +82,15 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "AWR sets new benchmark with Thailand’s largest-ever freehold REIT IPO",
-   "u": "https://www.bangkokpost.com/business/general/3370554/awr-sets-new-benchmark-with-thailands-largestever-freehold-reit-ipo",
-   "k": "AWR, 태국 사상 최대 규모의 프리홀드 REIT IPO로 새로운 기준을 제시하다"
+   "t": "Line Man Wongnai expanding into telemedicine",
+   "u": "https://www.bangkokpost.com/business/general/3370696/line-man-wongnai-expanding-into-telemedicine",
+   "k": "Line Man Wongnai, 원격 의료 서비스로 사업 확장"
   },
   {
    "s": "Euronews",
    "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
-   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers"
+   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
+   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
   },
   {
    "s": "MercoPress",
@@ -135,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "u": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "k": "CNBC 설문조사 결과, 정부의 주식 거래 금지 조치에 대한 지지와 부패 우려가 선거 후 미국을 휩쓸고 있는 것으로 나타남"
+   "t": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+   "u": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+   "k": "지금은 케이블 TV 가입이 늘어나는 시기입니다. 왜 일부 TV 시청자들이 지금 다시 케이블 TV에 가입하고 있을까요?"
   },
   {
    "s": "CNBC",
@@ -147,13 +154,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-   "u": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+   "t": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+   "u": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+   "k": "B&Q, Wickes, Travis Perkins 웹사이트가 사이버 공격으로 인해 운영 중단"
   },
   {
    "s": "MarketWatch",
-   "t": "Inside Texas’ AI data center boom: 286 projects and zero customers",
-   "u": "https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories"
+   "t": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "u": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "k": "저는 항공 마일리지를 사용해 파트너와 제 항공권을 구매했습니다. 그는 그게 공짜 돈이라고 주장합니다. 누가 맞는 걸까요?"
   },
   {
    "s": "Moscow Times",
@@ -163,8 +172,9 @@
   },
   {
    "s": "TASS",
-   "t": "France wants US, China, EU to coordinate on AI guardrails — foreign minister",
-   "u": "https://tass.com/world/2233711"
+   "t": "Russian Deputy PM compares investments in Bitcoin with casino",
+   "u": "https://tass.com/economy/2233715",
+   "k": "러시아 부총리, 비트코인 투자를 카지노에 비유"
   },
   {
    "s": "Al Jazeera",
