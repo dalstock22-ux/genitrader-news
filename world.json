@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:07+09:00",
+ "updated": "2026-12-11T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,15 +58,15 @@
   },
   {
    "s": "TASS",
-   "t": "OPEC+ countries have managed to strengthen mutual trust over past decade — Novak",
-   "u": "https://tass.com/economy/2233443",
-   "k": "OPEC+ 회원국들은 지난 10년간 상호 신뢰를 강화하는 데 성공했다 — 노박 장관"
+   "t": "Russia’s foreign trade surplus rises by 12.77% to $131.6 bln in 10 months",
+   "u": "https://tass.com/economy/2233465",
+   "k": "러시아의 대외 무역 흑자, 10개월 만에 12.77% 증가하여 1,316억 달러 기록"
   },
   {
    "s": "Al Jazeera",
-   "t": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-   "u": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-   "k": "정부 지원을 받는 통신사가 예멘의 후티족을 약화시킬 수 있을까요?"
+   "t": "US chip controls are alienating allies rather than containing China",
+   "u": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
+   "k": "미국의 반도체 규제는 중국을 견제하기보다는 동맹국들을 소외시키고 있다"
   },
   {
    "s": "Arab News",
@@ -112,7 +112,7 @@
   },
   {
    "s": "SCMP",
-   "t": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in ‘edge’ AI",
+   "t": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in edge AI",
    "u": "https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai",
    "k": "로열티 없는 기술이 '엣지' AI에서 역할을 담당하면서 중국의 RISC-V 칩 사용이 3배 증가할 전망"
   },
@@ -121,12 +121,6 @@
    "t": "25% gold crash isn't doom's call for shadow banks",
    "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/25-gold-price-crash-isnt-dooms-call-for-indian-shadow-lenders-but-thats-for-just-now/articleshow/136644884.cms",
    "k": "금값 25% 폭락은 그림자 은행에 대한 종말의 신호가 아닙니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYjhaMlJLYXlhTDlDemYxWVJxbGcyLWJTcDBWRGdOQ3BOaUhGNVZlRGZ5RVhfbHRxd1drcUJmRmM5X0t0MHBzSUFfS3JPMjRTN2hGUE1uZWhrNnRVRE9aRV9NS0xieGhvM2FSSXNWck92M2ZxNjJxT1JsSm9rcWZMLQ?oc=5",
-   "k": "캐나다, 무역 및 외교 관련 정보 수집을 위한 해외 정보기관 설립 예정"
   },
   {
    "s": "CNN",
@@ -178,9 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Novak does not rule out expansion of cooperation within OPEC+",
-   "u": "https://tass.com/economy/2233435",
-   "k": "노바크 장관, OPEC+ 내 협력 확대 가능성 배제하지 않아"
+   "t": "OPEC+ countries have managed to strengthen mutual trust over past decade — Novak",
+   "u": "https://tass.com/economy/2233443",
+   "k": "OPEC+ 회원국들은 지난 10년간 상호 신뢰를 강화하는 데 성공했다 — 노박 장관"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+   "u": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
+   "k": "‘마비까지 7분’: 영국 국방 기술 책임자의 AI 공격 경고"
   }
  ]
 }
