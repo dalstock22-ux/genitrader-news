@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:07+09:00",
+ "updated": "2026-12-11T10:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Why packaging is becoming collectable",
-   "u": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
-   "k": "패키지가 수집품이 되어가는 이유"
+   "t": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
   },
   {
    "s": "BBC",
@@ -22,14 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-   "u": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html"
-  },
-  {
-   "s": "CNBC",
-   "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "k": "다리오 아모데이(Dario Amodei)가 수상자로 선정된 후 예측 시장에서 타임 '올해의 인물'에 대한 예측이 빗나감"
+   "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
   },
   {
    "s": "Guardian",
@@ -40,7 +35,8 @@
   {
    "s": "MarketWatch",
    "t": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
-   "u": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+   "k": "GameStop, 주식 수 2배 이상 증가 제안 후 주가 13% 하락"
   },
   {
    "s": "Moscow Times",
@@ -57,24 +53,32 @@
   {
    "s": "Al Jazeera",
    "t": "Kenya’s femicide crisis: When home is no longer safe",
-   "u": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
+   "k": "케냐의 여성 살해 위기: 더 이상 안전하지 않은 가정"
   },
   {
    "s": "Arab News",
-   "t": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
-   "u": "https://www.arabnews.com/world/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say-3016055"
+   "t": "Anthropic CEO Amodei says tech leaders misunderstand AI risks",
+   "u": "https://www.arabnews.com/world/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-3016060",
+   "k": "앤트로픽의 CEO 아모데이는 기술 리더들이 AI의 위험을 오해하고 있다고 말합니다."
   },
   {
    "s": "CNA",
-   "t": "RBNZ urges New Zealanders to have second bank account amid cyber disruption risks",
-   "u": "https://www.channelnewsasia.com/business/rbnz-urges-new-zealanders-have-second-bank-account-amid-cyber-disruption-risks-6709051",
-   "k": "RBNZ, 사이버 공격 위험 속에서 뉴질랜드인들에게 제2의 은행 계좌 개설을 촉구"
+   "t": "Japan steps up currency warnings as officials flag excessive FX moves",
+   "u": "https://www.channelnewsasia.com/business/japan-steps-up-currency-warnings-officials-flag-excessive-fx-moves-6709201",
+   "k": "일본 당국, 과도한 환율 변동에 대한 경고 수위를 높이다"
   },
   {
    "s": "Straits Times",
    "t": "Wall St tumbles as AI fears jolt tech, more rate hikes seen",
    "u": "https://www.straitstimes.com/business/companies-markets/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen",
    "k": "AI에 대한 우려로 인해 기술주가 급락하고 금리 인상이 더 많이 예상되면서 월스트리트가 하락했습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Board okays digital TV disaster early warning system",
+   "u": "https://www.bangkokpost.com/business/general/3370365/board-okays-digital-tv-disaster-early-warning-system",
+   "k": "이사회, 디지털 TV 재난 조기 경보 시스템 승인"
   },
   {
    "s": "Euronews",
@@ -97,7 +101,8 @@
   {
    "s": "SCMP",
    "t": "China quant funds get Abu Dhabi sovereign capital in diversification move",
-   "u": "https://www.scmp.com/business/china-business/article/3377661/china-quant-funds-get-abu-dhabi-sovereign-capital-diversification-move"
+   "u": "https://www.scmp.com/business/china-business/article/3377661/china-quant-funds-get-abu-dhabi-sovereign-capital-diversification-move",
+   "k": "중국 양적 펀드, 다각화 조치로 아부다비 국부펀드 자금 유치"
   },
   {
    "s": "Economic Times",
@@ -113,14 +118,15 @@
   },
   {
    "s": "CNN",
-   "t": "Four Republicans join Democrats in House vote to rebuke Trump’s war in Iran",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMNURtVnpaaklENFdRclQ2VmVjc1BpQ0FxSkQxUUVjVUdtRV9HNTZVeVM3OU4wMEFtVWJWUk14ZlgzLXl2Rkk2eFZ1R0JKZjdkZ3VNaDVyTzNqeHAxZmVNYmFTbWExbFpNU3ZwSlFZWnJvWEcwUVo0OQ?oc=5"
+   "t": "Maxine Waters elected chair of House Financial Services Committee",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFNYNkdTSk5FeThQdVBOQWFQNjBUZ0puTkgyX2FwQXIzYlhPZFhZRklZM0VKYWFzbUQzbnBHU2RSQjdWOEwwQzFFOVI3RFJyY2QySG5UckN6c1czM25fbU1samljWFNHS1ZmQzR6Tjl4SWpmS19GajhNbmVmX3NBY3N0MHR3T1U3U0E?oc=5",
+   "k": "맥신 워터스, 하원 금융서비스위원회 위원장으로 선출"
   },
   {
    "s": "BBC",
-   "t": "Should you always go to work socials?",
-   "u": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
-   "k": "항상 직장 친목 모임에 가야 할까요?"
+   "t": "Why packaging is becoming collectable",
+   "u": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
+   "k": "패키지가 수집품이 되어가는 이유"
   },
   {
    "s": "BBC",
@@ -130,15 +136,15 @@
   },
   {
    "s": "CNBC",
-   "t": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-   "u": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-   "k": "청문회 시한이 다가오는 가운데, 백악관과 리사 쿡 변호사가 증거 공유 문제로 대립"
+   "t": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+   "u": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+   "k": "코스트코는 부활을 이어가고 있으며, 우리는 탄탄한 분기 실적에 힘입어 목표 주가를 상향 조정합니다."
   },
   {
    "s": "CNBC",
-   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
+   "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "k": "다리오 아모데이(Dario Amodei)가 수상자로 선정된 후 예측 시장에서 타임 '올해의 인물'에 대한 예측이 빗나감"
   },
   {
    "s": "Guardian",
@@ -167,13 +173,14 @@
   {
    "s": "Al Jazeera",
    "t": "Iran war live: Tehran closes some schools to save energy as shortages hit",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+   "k": "이란 전쟁 실시간: 에너지 부족으로 테헤란 일부 학교 휴교"
   },
   {
    "s": "Arab News",
-   "t": "US House blocks $1.15 trillion defense bill amid Iran war dispute",
-   "u": "https://www.arabnews.com/world/us-house-blocks-115-trillion-defense-bill-amid-iran-war-dispute-3016043",
-   "k": "미 하원, 이란 전쟁 논쟁 속 1조 1,500억 달러 규모의 국방 예산안 통과를 저지"
+   "t": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+   "u": "https://www.arabnews.com/world/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say-3016055",
+   "k": "트럼프 대통령이 틱톡 합의금으로 워싱턴 D.C. 프로젝트에 자금을 지원하려는 계획은 국립공원에 손해를 끼친다고 지지자들이 말합니다."
   }
  ]
 }
