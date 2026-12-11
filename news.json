@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:08:04+09:00",
+  "updated": "2026-12-12T02:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,20 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612125431i",
+      "published": "2026-12-12T00:29:39+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "웰스파고 “S&P500 7400선 돌파 전까지 매도세 지속”",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612125429i",
+      "published": "2026-12-12T00:03:49+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "13세 연하 남친인데 \"아들인가요?\"…매장 직원 말에 '발끈'",
       "source": "한국경제",
@@ -59,6 +73,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121153607",
       "published": "2026-12-11T21:44:08+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121153867",
+      "published": "2026-12-11T21:39:17+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"잠깐 쉬었다 맞을게요\"…아동 성폭행범에 공개 태형 200대",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121153827",
+      "published": "2026-12-11T21:35:07+09:00"
     },
     {
       "category": "경제·증시",
@@ -129,6 +157,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121149641",
       "published": "2026-12-11T17:15:03+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "장기 공실이었는데…'244억' 손예진 역삼동 빌딩 반전 근황 [집코노미-핫!부동산]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612114372H",
+      "published": "2026-12-11T15:29:55+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "건설기업노조 DL이앤씨 지부 \"건설 현장 안전감시단을 퇴사 압박 도구로 악용\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612114367i",
+      "published": "2026-12-11T15:06:36+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121030157",
       "published": "2026-12-10T21:17:48+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "코닥, 아날로그로 역주행…마이크로필름 되살린다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121029497",
-      "published": "2026-12-10T19:29:31+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "조원태 \"누가 '준비됐는지'가 중요\"…통합 D-7, 호반 겨냥 견제구",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612102689g",
-      "published": "2026-12-10T19:20:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "해수부 \"어항 내 낚시 일률 금지 아냐…전용 공간 조성 검토\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210191800030",
-      "published": "2026-12-10T19:12:57+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "37억 하던 아파트가 31억에 팔렸다…집주인들 '속앓이'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026061",
-      "published": "2026-12-10T18:19:20+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "과천·분당·용인 집값도 떨어졌다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121028431",
-      "published": "2026-12-10T18:17:32+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121028421",
-      "published": "2026-12-10T18:11:01+09:00"
     }
   ]
 }
