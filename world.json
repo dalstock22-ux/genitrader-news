@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-11T10:38+09:00",
+ "updated": "2026-12-11T10:59+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
+   "t": "Business owners worry new hemp ban is ‘extinction level event’ for their industry",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTVzZ3dtN2JlSGtORGhmU01Wek5ndmZCaHg1d0c2MURuaWlDbWhLbHFPenZ2Rnl4YUJVT2lYd3IzUTZjdFNBc3JkOGVQNGNJb2lUWUd0aTJoYm95aWh4NlRDcEV5ZDBNdE1yOUFkZnhLQTlJT0N5SjZYTFlpa0I2Y2ttUE1YMHdfSmRWSEp6dllZZHg5RzhCWFpuc3dlcy1RTmlLdVRndF9qcFlmVmhsRTQzWHRsTlZmS29nOGxjWlpVVjc0X2RDQzd6anBYNDNGV3YzcnY3RQ?oc=5"
+  },
+  {
+   "s": "CNN",
    "t": "‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONTBoUzV6Qk1OTkFMejJHYWM3T3R1dVZtbU1FYkxEbTJyUkxEWGRKa0R3VWs4YUlNbWtEd1ZJRXV6SnNGVEVuNUZQVENTY21EZG9rYkx0ZVRQbDR5SDV6VkozeUR0d1VWMXRqazJiX0dzNm5Oek5GTWNkTUR0UEtZeFNB?oc=5",
-   "k": "‘하루아침에 중범죄자가 되는 겁니다.’ 연방 정부의 헴프 THC 금지 조치로 인해 소규모 기업이 큰 타격을 입고 있습니다."
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONTBoUzV6Qk1OTkFMejJHYWM3T3R1dVZtbU1FYkxEbTJyUkxEWGRKa0R3VWs4YUlNbWtEd1ZJRXV6SnNGVEVuNUZQVENTY21EZG9rYkx0ZVRQbDR5SDV6VkozeUR0d1VWMXRqazJiX0dzNm5Oek5GTWNkTUR0UEtZeFNB?oc=5"
   },
   {
    "s": "BBC",
    "t": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-   "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
+   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
   },
   {
    "s": "BBC",
    "t": "AI firms want Australia to change copyright laws - artists are crying foul",
-   "u": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
-   "k": "AI 기업들이 호주에 저작권법 개정을 요구하자 예술가들이 반발하고 있습니다."
+   "u": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko"
   },
   {
    "s": "CNBC",
    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
   },
   {
    "s": "Guardian",
-   "t": "US stocks tumble amid fears over AI overspending and higher interest rates",
-   "u": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-   "k": "소비자 물가가 상승하면서 미국의 인플레이션이 여전히 높은 수준을 유지하고 있습니다."
+   "t": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+   "u": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
   },
   {
    "s": "MarketWatch",
    "t": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
-   "u": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-   "k": "GameStop, 주식 수 2배 이상 증가 제안 후 주가 13% 하락"
+   "u": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
-   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
   },
   {
    "s": "TASS",
    "t": "This year has shown how quickly oil market can shift into deficit — Novak",
-   "u": "https://tass.com/politics/2233321",
-   "k": "올해는 석유 시장이 얼마나 빠르게 공급 부족으로 전환될 수 있는지를 보여주었습니다 — 노박 장관"
+   "u": "https://tass.com/politics/2233321"
   },
   {
    "s": "Al Jazeera",
    "t": "Kenya’s femicide crisis: When home is no longer safe",
-   "u": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
-   "k": "케냐의 여성 살해 위기: 더 이상 안전하지 않은 가정"
+   "u": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Anthropic CEO Amodei says tech leaders misunderstand AI risks",
-   "u": "https://www.arabnews.com/world/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-3016060",
-   "k": "앤트로픽의 CEO 아모데이는 기술 리더들이 AI의 위험을 오해하고 있다고 말합니다."
+   "u": "https://www.arabnews.com/world/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-3016060"
   },
   {
    "s": "CNA",
    "t": "Japan steps up currency warnings as officials flag excessive FX moves",
-   "u": "https://www.channelnewsasia.com/business/japan-steps-up-currency-warnings-officials-flag-excessive-fx-moves-6709201",
-   "k": "일본 당국, 과도한 환율 변동에 대한 경고 수위를 높이다"
+   "u": "https://www.channelnewsasia.com/business/japan-steps-up-currency-warnings-officials-flag-excessive-fx-moves-6709201"
   },
   {
    "s": "Straits Times",
-   "t": "Wall St tumbles as AI fears jolt tech, more rate hikes seen",
-   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen",
-   "k": "AI에 대한 우려로 인해 기술주가 급락하고 금리 인상이 더 많이 예상되면서 월스트리트가 하락했습니다."
+   "t": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+   "u": "https://www.straitstimes.com/business/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings"
   },
   {
    "s": "Bangkok Post",
    "t": "Board okays digital TV disaster early warning system",
-   "u": "https://www.bangkokpost.com/business/general/3370365/board-okays-digital-tv-disaster-early-warning-system",
-   "k": "이사회, 디지털 TV 재난 조기 경보 시스템 승인"
+   "u": "https://www.bangkokpost.com/business/general/3370365/board-okays-digital-tv-disaster-early-warning-system"
   },
   {
    "s": "Euronews",
    "t": "'1,000 friends are too few': In Bali, Prabowo pitches a new Indonesia to the world",
-   "u": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
-   "k": "'친구 1,000명은 너무 적다': 발리에서 프라보워가 세계에 새로운 인도네시아를 선보이다"
+   "u": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world"
   },
   {
    "s": "MercoPress",
    "t": "Milei signs Central Bank reform banning it from financing the state",
-   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
+   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Three years on, Milei's economic model under scrutiny",
-   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml",
-   "k": "3년 후, 밀레이 대통령의 경제 모델에 대한 면밀한 검토"
+   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml"
   },
   {
    "s": "SCMP",
    "t": "China quant funds get Abu Dhabi sovereign capital in diversification move",
-   "u": "https://www.scmp.com/business/china-business/article/3377661/china-quant-funds-get-abu-dhabi-sovereign-capital-diversification-move",
-   "k": "중국 양적 펀드, 다각화 조치로 아부다비 국부펀드 자금 유치"
+   "u": "https://www.scmp.com/business/china-business/article/3377661/china-quant-funds-get-abu-dhabi-sovereign-capital-diversification-move"
   },
   {
    "s": "Economic Times",
    "t": "Federal, South Indian Banks hike deposit rates",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/race-for-savers-funds-federal-south-indian-banks-latest-to-hike-deposit-rates/articleshow/136635323.cms",
-   "k": "페더럴, 사우스 인디언 은행 예금 금리 인상"
-  },
-  {
-   "s": "CNN",
-   "t": "Wake Forest fans were living a college football dream. Then came a rude awakening",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vQWkzNnczOExNV1NRSm1EZ09kems4WHpUQVpmZ2tROFJnOVZaY1NjOU50Rk9iRmU5WnNXR21wV0NsZ3FPcUJJcWIxVW1oR1dIWVlDcWtaMjQ1UzlsMVBwdHJwY0lrQnJneEtLSXgydl9JUjF4SGd3LQ?oc=5",
-   "k": "AP 소식통에 따르면, 웨이크 포레스트 대학교의 제이크 디커트 코치가 미시간 대학교의 미식축구 프로그램을 이끌기로 합의했다고 합니다."
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/race-for-savers-funds-federal-south-indian-banks-latest-to-hike-deposit-rates/articleshow/136635323.cms"
   },
   {
    "s": "CNN",
    "t": "Maxine Waters elected chair of House Financial Services Committee",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFNYNkdTSk5FeThQdVBOQWFQNjBUZ0puTkgyX2FwQXIzYlhPZFhZRklZM0VKYWFzbUQzbnBHU2RSQjdWOEwwQzFFOVI3RFJyY2QySG5UckN6c1czM25fbU1samljWFNHS1ZmQzR6Tjl4SWpmS19GajhNbmVmX3NBY3N0MHR3T1U3U0E?oc=5",
-   "k": "맥신 워터스, 하원 금융서비스위원회 위원장으로 선출"
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFNYNkdTSk5FeThQdVBOQWFQNjBUZ0puTkgyX2FwQXIzYlhPZFhZRklZM0VKYWFzbUQzbnBHU2RSQjdWOEwwQzFFOVI3RFJyY2QySG5UckN6c1czM25fbU1samljWFNHS1ZmQzR6Tjl4SWpmS19GajhNbmVmX3NBY3N0MHR3T1U3U0E?oc=5"
   },
   {
    "s": "BBC",
    "t": "Why packaging is becoming collectable",
-   "u": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
-   "k": "패키지가 수집품이 되어가는 이유"
+   "u": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o"
   },
   {
    "s": "BBC",
    "t": "ChatGPT spots man is having stroke in chat about tech support",
-   "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-   "k": "ChatGPT, 기술 지원에 대한 채팅에서 뇌졸중을 겪고 있는 남성을 발견"
+   "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o"
   },
   {
    "s": "CNBC",
    "t": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
-   "u": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
-   "k": "코스트코는 부활을 이어가고 있으며, 우리는 탄탄한 분기 실적에 힘입어 목표 주가를 상향 조정합니다."
+   "u": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html"
   },
   {
    "s": "CNBC",
    "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "k": "다리오 아모데이(Dario Amodei)가 수상자로 선정된 후 예측 시장에서 타임 '올해의 인물'에 대한 예측이 빗나감"
+   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
   },
   {
    "s": "Guardian",
-   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-   "k": "연준, 인플레이션 억제를 위해 올해 들어 두 번째로 금리 인상 결정"
+   "t": "Jensen Huang expresses regret in testimony before House intelligence committee",
+   "u": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
   },
   {
    "s": "MarketWatch",
    "t": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-   "u": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-   "k": "코스트코는 관세 환급금을 활용해 스테이크와 커피 가격을 인하하고 있지만, 이러한 혜택이 곧 사라질 수 있다고 밝혔습니다."
+   "u": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
-   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
   },
   {
    "s": "TASS",
    "t": "Grossi says Zaporozhye nuclear plant’s power supply still unstable",
-   "u": "https://tass.com/world/2233291",
-   "k": "그로시 사무총장, 자포리자 원자력 발전소의 전력 공급이 여전히 불안정하다고 밝혀"
+   "u": "https://tass.com/world/2233291"
   },
   {
    "s": "Al Jazeera",
    "t": "Iran war live: Tehran closes some schools to save energy as shortages hit",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
-   "k": "이란 전쟁 실시간: 에너지 부족으로 테헤란 일부 학교 휴교"
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
-   "u": "https://www.arabnews.com/world/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say-3016055",
-   "k": "트럼프 대통령이 틱톡 합의금으로 워싱턴 D.C. 프로젝트에 자금을 지원하려는 계획은 국립공원에 손해를 끼친다고 지지자들이 말합니다."
+   "u": "https://www.arabnews.com/world/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say-3016055"
   }
  ]
 }
