@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-11T13:37+09:00",
+ "updated": "2026-12-11T13:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Rep. Garcia: Trump can’t stop the Epstein files bill just by ignoring it",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTm9rNW91VjVNZU9BRGxqb3FCaFU5QmlZRUJteTJUR0pIWTE2bWE0ZUZERkNkZnd0R2RZTTNFZ2FLM3Y3VmNfMk0ycUVlc1NCUUViRkhHb2EyM0RnMnprQVlybGc1T25VM1QyWFBZZ0g2bkc4QjZGajk1a1ZrWnZhNUJTdFdaLXp1Zk1uOU81WE9tdXptWjF4Q1F6WjNaNFNQN1ByOFZNTkU0ZWIxSVA4?oc=5",
-   "k": "가르시아 하원의원: 트럼프 대통령은 에프스타인 사건 관련 서류 공개 법안을 무시한다고 해서 막을 수 없다"
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTm9rNW91VjVNZU9BRGxqb3FCaFU5QmlZRUJteTJUR0pIWTE2bWE0ZUZERkNkZnd0R2RZTTNFZ2FLM3Y3VmNfMk0ycUVlc1NCUUViRkhHb2EyM0RnMnprQVlybGc1T25VM1QyWFBZZ0g2bkc4QjZGajk1a1ZrWnZhNUJTdFdaLXp1Zk1uOU81WE9tdXptWjF4Q1F6WjNaNFNQN1ByOFZNTkU0ZWIxSVA4?oc=5"
   },
   {
    "s": "CNN",
    "t": "Business owners worry new hemp ban is ‘extinction level event’ for their industry",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTVzZ3dtN2JlSGtORGhmU01Wek5ndmZCaHg1d0c2MURuaWlDbWhLbHFPenZ2Rnl4YUJVT2lYd3IzUTZjdFNBc3JkOGVQNGNJb2lUWUd0aTJoYm95aWh4NlRDcEV5ZDBNdE1yOUFkZnhLQTlJT0N5SjZYTFlpa0I2Y2ttUE1YMHdfSmRWSEp6dllZZHg5RzhCWFpuc3dlcy1RTmlLdVRndF9qcFlmVmhsRTQzWHRsTlZmS29nOGxjWlpVVjc0X2RDQzd6anBYNDNGV3YzcnY3RQ?oc=5",
-   "k": "사업주들은 새로운 대마초 금지 조치가 업계에 '멸종 수준의 사건'이 될 것이라고 우려합니다."
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTVzZ3dtN2JlSGtORGhmU01Wek5ndmZCaHg1d0c2MURuaWlDbWhLbHFPenZ2Rnl4YUJVT2lYd3IzUTZjdFNBc3JkOGVQNGNJb2lUWUd0aTJoYm95aWh4NlRDcEV5ZDBNdE1yOUFkZnhLQTlJT0N5SjZYTFlpa0I2Y2ttUE1YMHdfSmRWSEp6dllZZHg5RzhCWFpuc3dlcy1RTmlLdVRndF9qcFlmVmhsRTQzWHRsTlZmS29nOGxjWlpVVjc0X2RDQzd6anBYNDNGV3YzcnY3RQ?oc=5"
   },
   {
    "s": "BBC",
    "t": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-   "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
+   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
   },
   {
    "s": "BBC",
    "t": "AI firms want Australia to change copyright laws - artists are crying foul",
-   "u": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
-   "k": "AI 기업들이 호주에 저작권법 개정을 요구하자 예술가들이 반발하고 있습니다."
+   "u": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko"
   },
   {
    "s": "CNBC",
    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
   },
   {
    "s": "Guardian",
-   "t": "US stocks tumble amid fears over AI overspending and higher interest rates",
-   "u": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-   "k": "소비자 물가가 상승하면서 미국의 인플레이션이 여전히 높은 수준을 유지하고 있습니다."
+   "t": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+   "u": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
   },
   {
    "s": "MarketWatch",
    "t": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
-   "u": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-   "k": "GameStop, 주식 수 2배 이상 증가 제안 후 주가 13% 하락"
+   "u": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
-   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
   },
   {
    "s": "TASS",
    "t": "Novak describes ability to mitigate impact of crises as primary value of OPEC+",
-   "u": "https://tass.com/economy/2233365",
-   "k": "노박 장관, 위기의 영향을 완화하는 능력을 OPEC+의 주요 가치로 설명"
+   "u": "https://tass.com/economy/2233365"
   },
   {
    "s": "Al Jazeera",
-   "t": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
-   "u": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
-   "k": "엔비디아의 황 CEO, 중국으로의 칩 이전 방지를 위한 새로운 보호 조치 발표"
+   "t": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+   "u": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Australia says cyber threats ‘accelerated’ by AI after major hacks",
-   "u": "https://www.arabnews.com/world/australia-says-cyber-threats-accelerated-by-ai-after-major-hacks-3016068",
-   "k": "호주, 대규모 해킹 이후 AI로 인해 사이버 위협이 '가속화'되었다고 밝혀"
+   "u": "https://www.arabnews.com/world/australia-says-cyber-threats-accelerated-by-ai-after-major-hacks-3016068"
   },
   {
    "s": "CNA",
    "t": "52 Singaporeans temporarily barred from leaving Vietnam over outstanding taxes: Reports",
-   "u": "https://www.channelnewsasia.com/singapore/singaporeans-vietnam-barred-leave-outstanding-tax-obligations-6709436",
-   "k": "미납 세금으로 인해 52명의 싱가포르인이 베트남 출국을 일시적으로 금지당함: 보도"
+   "u": "https://www.channelnewsasia.com/singapore/singaporeans-vietnam-barred-leave-outstanding-tax-obligations-6709436"
   },
   {
    "s": "Straits Times",
    "t": "Tech stocks lead fresh rout across Asian markets as AI fears grow",
-   "u": "https://www.straitstimes.com/business/companies-markets/tech-stocks-lead-fresh-rout-across-asian-markets-as-ai-fears-grow",
-   "k": "AI에 대한 우려가 커지면서 아시아 시장 전반에 걸쳐 기술주가 새로운 하락세를 주도하고 있습니다."
+   "u": "https://www.straitstimes.com/business/companies-markets/tech-stocks-lead-fresh-rout-across-asian-markets-as-ai-fears-grow"
   },
   {
    "s": "Bangkok Post",
    "t": "Board okays digital TV disaster early warning system",
-   "u": "https://www.bangkokpost.com/business/general/3370365/board-okays-digital-tv-disaster-early-warning-system",
-   "k": "이사회, 디지털 TV 재난 조기 경보 시스템 승인"
+   "u": "https://www.bangkokpost.com/business/general/3370365/board-okays-digital-tv-disaster-early-warning-system"
   },
   {
    "s": "Euronews",
    "t": "'1,000 friends are too few': In Bali, Prabowo pitches a new Indonesia to the world",
-   "u": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
-   "k": "'친구 1,000명은 너무 적다': 발리에서 프라보워가 세계에 새로운 인도네시아를 선보이다"
+   "u": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world"
   },
   {
    "s": "MercoPress",
    "t": "Milei signs Central Bank reform banning it from financing the state",
-   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
+   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Three years on, Milei's economic model under scrutiny",
-   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml",
-   "k": "3년 후, 밀레이 대통령의 경제 모델에 대한 면밀한 검토"
+   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml"
   },
   {
    "s": "SCMP",
    "t": "China’s gold appetite vital to buck geopolitical headwinds, support 2027 prices: report",
-   "u": "https://www.scmp.com/business/commodities/article/3377671/chinas-gold-appetite-vital-buck-geopolitical-headwinds-support-2027-prices-report",
-   "k": "중국의 금 수요가 지정학적 역풍을 극복하고 2027년 금 가격을 지지하는 데 필수적이라는 보고서 발표"
+   "u": "https://www.scmp.com/business/commodities/article/3377671/chinas-gold-appetite-vital-buck-geopolitical-headwinds-support-2027-prices-report"
   },
   {
    "s": "Economic Times",
    "t": "Centre mandates domestic sale of imported raw sugar",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/centre-mandates-domestic-sale-of-imported-raw-sugar-by-september-2027/articleshow/136640976.cms",
-   "k": "중앙 정부, 수입 원당의 국내 판매 의무화"
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/centre-mandates-domestic-sale-of-imported-raw-sugar-by-september-2027/articleshow/136640976.cms"
   },
   {
    "s": "CNN",
    "t": "‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONTBoUzV6Qk1OTkFMejJHYWM3T3R1dVZtbU1FYkxEbTJyUkxEWGRKa0R3VWs4YUlNbWtEd1ZJRXV6SnNGVEVuNUZQVENTY21EZG9rYkx0ZVRQbDR5SDV6VkozeUR0d1VWMXRqazJiX0dzNm5Oek5GTWNkTUR0UEtZeFNB?oc=5",
-   "k": "‘하루아침에 중범죄자가 되는 겁니다.’ 연방 정부의 헴프 THC 금지 조치로 인해 소규모 기업이 큰 타격을 입고 있습니다."
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONTBoUzV6Qk1OTkFMejJHYWM3T3R1dVZtbU1FYkxEbTJyUkxEWGRKa0R3VWs4YUlNbWtEd1ZJRXV6SnNGVEVuNUZQVENTY21EZG9rYkx0ZVRQbDR5SDV6VkozeUR0d1VWMXRqazJiX0dzNm5Oek5GTWNkTUR0UEtZeFNB?oc=5"
   },
   {
    "s": "BBC",
    "t": "Why packaging is becoming collectable",
-   "u": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
-   "k": "패키지가 수집품이 되어가는 이유"
+   "u": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o"
   },
   {
    "s": "BBC",
    "t": "ChatGPT spots man is having stroke in chat about tech support",
-   "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-   "k": "ChatGPT, 기술 지원에 대한 채팅에서 뇌졸중을 겪고 있는 남성을 발견"
+   "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o"
   },
   {
    "s": "CNBC",
    "t": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
-   "u": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
-   "k": "코스트코는 부활을 이어가고 있으며, 우리는 탄탄한 분기 실적에 힘입어 목표 주가를 상향 조정합니다."
+   "u": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html"
   },
   {
    "s": "CNBC",
    "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "k": "다리오 아모데이(Dario Amodei)가 수상자로 선정된 후 예측 시장에서 타임 '올해의 인물'에 대한 예측이 빗나감"
+   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
   },
   {
    "s": "Guardian",
-   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-   "k": "연준, 인플레이션 억제를 위해 올해 들어 두 번째로 금리 인상 결정"
+   "t": "Jensen Huang expresses regret in testimony before House intelligence committee",
+   "u": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
   },
   {
    "s": "MarketWatch",
    "t": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-   "u": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-   "k": "코스트코는 관세 환급금을 활용해 스테이크와 커피 가격을 인하하고 있지만, 이러한 혜택이 곧 사라질 수 있다고 밝혔습니다."
+   "u": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Weighs Converting Fuel Export Terminals for Imports – Kommersant",
-   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484",
-   "k": "러시아, 연료 수출 터미널을 수입 터미널로 전환하는 방안 검토 – 코메르산트"
+   "u": "https://www.themoscowtimes.com/2026/12/09/russia-weighs-converting-fuel-export-terminals-for-imports-kommersant-a812484"
   },
   {
    "s": "TASS",
    "t": "This year has shown how quickly oil market can shift into deficit — Novak",
-   "u": "https://tass.com/politics/2233321",
-   "k": "올해는 석유 시장이 얼마나 빠르게 공급 부족으로 전환될 수 있는지를 보여주었습니다 — 노박 장관"
+   "u": "https://tass.com/politics/2233321"
   },
   {
    "s": "Al Jazeera",
-   "t": "Kenya’s femicide crisis: When home is no longer safe",
-   "u": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
-   "k": "케냐의 여성 살해 위기: 더 이상 안전하지 않은 가정"
+   "t": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+   "u": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Anthropic CEO Amodei says tech leaders misunderstand AI risks",
-   "u": "https://www.arabnews.com/world/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-3016060",
-   "k": "앤트로픽의 CEO 아모데이는 기술 리더들이 AI의 위험을 오해하고 있다고 말합니다."
+   "u": "https://www.arabnews.com/world/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-3016060"
   }
  ]
 }
