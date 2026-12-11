@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:38+09:00",
+ "updated": "2026-12-12T04:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-   "u": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-   "k": "트럼프, 푸틴이 우크라이나 전쟁에서 '연말연시 휴전'에 동의했다고 밝혀"
+   "t": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+   "u": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+   "k": "OpenAI, 이전 모델에 대한 미지근한 반응 이후 GPT-6.3 Astra 발표"
   },
   {
    "s": "CNBC",
@@ -40,8 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-   "u": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories"
+   "t": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+   "u": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+   "k": "의회는 정부 셧다운을 막을 준비가 되어 있는 것으로 보이지만, 내년에는 더 많은 예산 논쟁이 있을 것으로 예상됩니다."
   },
   {
    "s": "Moscow Times",
@@ -52,23 +53,32 @@
   {
    "s": "TASS",
    "t": "IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
-   "u": "https://tass.com/sports/2233925"
+   "u": "https://tass.com/sports/2233925",
+   "k": "IOC 위원장 코번트리, EU 집행위원장 우르술라 폰 데어 라이엔에게 러시아 제재에 대한 설명 요청"
   },
   {
    "s": "Arab News",
    "t": "UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
-   "u": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147"
+   "u": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
+   "k": "러시아가 드론 공격에 대한 미국의 더 강력한 조치를 차단함에 따라 유엔이 수단 제재를 2개월 연장"
   },
   {
    "s": "CNA",
-   "t": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
-   "u": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226"
+   "t": "Japan's Nissan to invest $1.4 billion in three US auto plants",
+   "u": "https://www.channelnewsasia.com/business/japans-nissan-invest-14-billion-in-three-us-auto-plants-6711251",
+   "k": "일본 닛산, 미국 자동차 공장 3곳에 14억 달러 투자"
   },
   {
    "s": "Straits Times",
    "t": "Banks under pressure: Why are DBS, UOB and OCBC shares sliding?",
    "u": "https://www.straitstimes.com/business/banks-under-pressure-why-are-dbs-uob-and-ocbc-shares-sliding",
    "k": "압박을 받는 은행: DBS, UOB, OCBC 주가가 하락하는 이유는 무엇인가요?"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Stocks and oil slump on growing AI fears",
+   "u": "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears",
+   "k": "AI에 대한 우려가 커지면서 주식과 유가가 하락했습니다."
   },
   {
    "s": "Euronews",
@@ -96,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "CEA sees India's trend growth rising to 8%",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/cea-v-anantha-nageswaran-sees-indias-trend-growth-rising-to-8-with-reforms/articleshow/136658638.cms",
-   "k": "CEA, 인도 경제 성장률이 8%까지 상승할 것으로 전망"
+   "t": "Aluminium foil imports face fresh curbs",
+   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/aluminium-foil-imports-from-china-thailand-malaysia-indonesia-face-fresh-curbs-centre-extends-duties-for-5-years/articleshow/136664842.cms",
+   "k": "알루미늄 호일 수입에 새로운 규제 적용"
   },
   {
    "s": "CNN",
@@ -126,8 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-   "u": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+   "t": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+   "k": "이란의 석유 수입이 고갈되는 상황에서 미국 해군의 이란 봉쇄는 긴장 고조를 촉발할 수 있다"
   },
   {
    "s": "CNBC",
@@ -143,8 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
-   "u": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories"
+   "t": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+   "u": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+   "k": "TikTok의 Tyler Gardner가 포트폴리오 재조정의 비결을 공유합니다. 단 60초면 됩니다."
   },
   {
    "s": "Moscow Times",
@@ -155,7 +167,8 @@
   {
    "s": "TASS",
    "t": "BK-10, BK-16E boats most successful export projects in naval sector — Rosoboronexport",
-   "u": "https://tass.com/defense/2233371"
+   "u": "https://tass.com/defense/2233371",
+   "k": "BK-10, BK-16E 보트, 해군 분야에서 가장 성공적인 수출 프로젝트 — 로소보론엑스포트"
   },
   {
    "s": "Arab News",
@@ -165,15 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Dell shares slide as Nscale financing woes put AI data center project on hold",
-   "u": "https://www.channelnewsasia.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-6711061",
-   "k": "Nscale의 자금 조달 문제로 AI 데이터 센터 프로젝트가 중단되면서 Dell 주가 하락"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Lego owner to buy Blackstone and CPPIB out of Legoland Park firm",
-   "u": "https://www.straitstimes.com/business/lego-owner-to-buy-blackstone-and-cppib-out-of-legoland-park-firm",
-   "k": "레고 소유주, 블랙스톤과 CPPIB로부터 레고랜드 파크 기업 인수"
+   "t": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+   "u": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226",
+   "k": "이란, 가스 부족 및 독감 확산에 대응하기 위해 토요일에 두 번째 봉쇄 조치 발표"
   }
  ]
 }
