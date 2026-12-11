@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:37+09:00",
+ "updated": "2026-12-12T07:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Ryanair reports data breach, affecting half a million passengers",
-   "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-   "k": "라이언에어, 50만 명의 승객에게 영향을 미치는 데이터 유출 사고 보고"
+   "t": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+   "k": "젠슨 황은 자신이 보안 허가를 받았는지 확신하지 못했습니다. 어떻게 그런 일이 가능할까요?"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "u": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "k": "CNBC 설문조사 결과, 정부의 주식 거래 금지 조치에 대한 지지와 부패 우려가 선거 후 미국을 휩쓸고 있는 것으로 나타남"
+   "t": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+   "u": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "k": "미 대법원, 뉴욕·네바다주에서 트럼프가 임명한 검사들에 대한 논쟁 심리 예정"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-   "u": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-   "k": "새로운 '페리조브' 변이가 '더 많은 사람을 감염시킬 준비가 된 것'처럼 보임에 따라 코로나19 확진자가 급증하고 있습니다."
+   "t": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+   "u": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+   "k": "12월 들어 투자자들이 안도감과 공포 사이를 오가면서 10년 만기 국채 수익률이 빠르게 하락하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -70,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
-   "u": "https://www.channelnewsasia.com/business/in-potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-6711391",
-   "k": "AI 기업에 잠재적 호재가 될 수 있는 예산안이 트럼프에게 미국 저작권청에 대한 통제권을 부여할 전망입니다."
+   "t": "EU targets Russian athletes in new sanctions",
+   "u": "https://www.channelnewsasia.com/world/eu-targets-russian-athletes-in-new-sanctions-6711406",
+   "k": "EU, 새로운 제재로 러시아 선수들 겨냥"
   },
   {
    "s": "Straits Times",
-   "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
-   "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
-   "k": "미 연준의 월러 이사, 트럼프 전 대통령의 금리 요구 이메일을 읽고 '삭제했다'고 밝혀"
+   "t": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+   "u": "https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil",
+   "k": "나스닥, S&P 500 지수 상승 마감. 기술주 매도세 주춤, 유가 하락"
   },
   {
    "s": "Bangkok Post",
@@ -118,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Tech sell-off spreads worldwide as higher interest rates threaten AI boom",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
-   "k": "AI에 대한 우려가 커지면서 전 세계적으로 주식 시장 매도세가 확산"
+   "t": "‘We’ve about run out of hope’: Hemp company owner reacts to new ban",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTHRtdXdIbzdaUW9iVmNraUlaNjN0NXU1WXcyUHoxQXpjb1ExeFgwVXFsdjQ1blhHYWJDNEQwenV2Z19FdlhVRl9FYVVrQ1lsU0lnV2ZKcVQyMUJSYk94UVV0WURQeUpycW9aQl9uXzd3V2NkVEY5cmpUYnNnaWRzR3dyVEhNRHh2V2RMZTdwMzhLM1ROaHNhY04xNmQyMzN6dTJfakZ3?oc=5",
+   "k": "‘우리는 거의 희망을 잃었습니다’: 새로운 금지 조치에 대한 헴프 회사 소유주의 반응"
   },
   {
    "s": "CNN",
@@ -130,9 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "Oil price falls to lowest since August on US-Iran war peace hopes",
-   "u": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-   "k": "미-이란 전쟁 평화 기대감에 유가, 8월 이후 최저치로 하락"
+   "t": "Ryanair reports data breach, affecting half a million passengers",
+   "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+   "k": "라이언에어, 50만 명의 승객에게 영향을 미치는 데이터 유출 사고 보고"
   },
   {
    "s": "BBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-   "k": "이란의 석유 수입이 고갈되는 상황에서 미국 해군의 이란 봉쇄는 긴장 고조를 촉발할 수 있다"
+   "t": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "u": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "k": "주요 서비스 중단: American Express, McCormick이 401(k) 제공업체의 지속적인 서비스 중단을 경고"
   },
   {
    "s": "CNBC",
@@ -160,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
+   "t": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
+   "u": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+   "k": "새로운 '페리조브' 변이가 '더 많은 사람을 감염시킬 준비가 된 것'처럼 보임에 따라 코로나19 확진자가 급증하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -177,10 +177,10 @@
    "k": "BK-10, BK-16E 보트, 해군 분야에서 가장 성공적인 수출 프로젝트 — 로소보론엑스포트"
   },
   {
-   "s": "Arab News",
-   "t": "UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
-   "u": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
-   "k": "러시아가 드론 공격에 대한 미국의 더 강력한 조치를 차단함에 따라 유엔이 수단 제재를 2개월 연장"
+   "s": "CNA",
+   "t": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+   "u": "https://www.channelnewsasia.com/business/in-potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-6711391",
+   "k": "AI 기업에 잠재적 호재가 될 수 있는 예산안이 트럼프에게 미국 저작권청에 대한 통제권을 부여할 전망입니다."
   }
  ]
 }
