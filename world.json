@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:07+09:00",
+ "updated": "2026-12-11T15:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,15 +16,15 @@
   },
   {
    "s": "BBC",
-   "t": "Who is Time Person of The Year Dario Amodei?",
-   "u": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-   "k": "타임지 선정 올해의 인물인 다리오 아모데이(Dario Amodei)는 누구인가요?"
+   "t": "What GWR renationalisation means for passengers",
+   "u": "https://www.bbc.co.uk/news/articles/cm62pr935z04o",
+   "k": "GWR 재국유화가 승객에게 미치는 영향"
   },
   {
    "s": "BBC",
-   "t": "AI firms want Australia to change copyright laws - artists are crying foul",
-   "u": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
-   "k": "AI 기업들이 호주에 저작권법 개정을 요구하자 예술가들이 반발하고 있습니다."
+   "t": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
   },
   {
    "s": "CNBC",
@@ -99,12 +99,6 @@
    "k": "'친구 1,000명은 너무 적다': 발리에서 프라보워가 세계에 새로운 인도네시아를 선보이다"
   },
   {
-   "s": "MercoPress",
-   "t": "Milei signs Central Bank reform banning it from financing the state",
-   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "Three years on, Milei's economic model under scrutiny",
    "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml",
@@ -118,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Foreign stocks in demat accounts: What IID offers",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/want-to-invest-in-foreign-stocks-indian-investors-can-now-hold-overseas-securities-in-demat-accounts-through-iid/articleshow/136643723.cms",
-   "k": "Demat 계좌의 외국 주식: IID가 제공하는 사항"
+   "t": "Gold bond turns Rs 1L investment into Rs 4.10L",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/sovereign-gold-bond-delivers-310-return-rs-1-lakh-investment-grows-to-rs-4-10-lakh-on-premature-redemption/articleshow/136644271.cms",
+   "k": "금 채권, 10만 루피 투자액을 41만 루피로 불려"
   },
   {
    "s": "CNN",
@@ -130,15 +124,15 @@
   },
   {
    "s": "BBC",
-   "t": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-   "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
+   "t": "Who is Time Person of The Year Dario Amodei?",
+   "u": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
+   "k": "타임지 선정 올해의 인물인 다리오 아모데이(Dario Amodei)는 누구인가요?"
   },
   {
    "s": "BBC",
-   "t": "ChatGPT spots man is having stroke in chat about tech support",
-   "u": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-   "k": "ChatGPT, 기술 지원에 대한 채팅에서 뇌졸중을 겪고 있는 남성을 발견"
+   "t": "AI firms want Australia to change copyright laws - artists are crying foul",
+   "u": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
+   "k": "AI 기업들이 호주에 저작권법 개정을 요구하자 예술가들이 반발하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -181,6 +175,12 @@
    "t": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
    "u": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
    "k": "앤트로픽, ‘재앙적인’ AI 위험이 지난 평가 이후 증가했다고 밝힘"
+  },
+  {
+   "s": "Arab News",
+   "t": "Anthropic CEO Amodei says tech leaders misunderstand AI risks",
+   "u": "https://www.arabnews.com/world/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-3016060",
+   "k": "앤트로픽의 CEO 아모데이는 기술 리더들이 AI의 위험을 오해하고 있다고 말합니다."
   }
  ]
 }
