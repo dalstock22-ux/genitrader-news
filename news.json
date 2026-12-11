@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:07:59+09:00",
+  "updated": "2026-12-11T14:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "마약조직 '고문 센터'서 나온 악어 10마리…\"유해 처리 의심\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121143287",
+      "published": "2026-12-11T13:46:08+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "선원노련 \"외국인 선원 고용때 노조 의견청취 유지 해야\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211091500051",
+      "published": "2026-12-11T13:37:32+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "한화모멘텀, 700억원 주주배정 유상증자 결정",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211090900008",
+      "published": "2026-12-11T13:29:22+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프·시진핑 다음주 G20 정상회의서 대면…북미대화 물꼬 트일까",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121142387",
+      "published": "2026-12-11T12:05:03+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "재건축·재개발 속도 붙을까…신탁사 발목 잡던 제도 손질",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612114197i",
+      "published": "2026-12-11T11:35:48+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서대문구 연희동에 모아타운 550가구 공급 추진",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612113898i",
+      "published": "2026-12-11T11:16:02+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "[경제스냅] 토스뱅크, 유학생 송금 프로모션…1만원 지급·환율우대 70%",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612102213i",
       "published": "2026-12-10T15:30:24+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"한국인 가족 쫓아가 위협\"…뉴욕 지하철 묻지마 몽둥이 난동",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121021367",
-      "published": "2026-12-10T15:16:54+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'이제 한국 비켜?'…中 HBM 뚜껑 열자 삼전닉스 개미들 '깜짝' [차이나 워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612101831i",
-      "published": "2026-12-10T14:07:10+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 집값 꺾였다는데…'전셋값은 한두 푼이냐' 쏟아진 한숨",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121013026",
-      "published": "2026-12-10T14:00:12+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'대전도안 라온프라이빗' 264가구 이달 분양…도안신도시·관저지구 '더블 생활권'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612101688i",
-      "published": "2026-12-10T12:12:44+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "군 경력증명서도 11일부터 정부24서 발급…전군 8종 통합",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210042800530",
-      "published": "2026-12-10T12:00:11+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "채용플랫폼, 재택알바·해외취업 허위광고 검증 의무화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210061500530",
-      "published": "2026-12-10T12:00:09+09:00"
     }
   ]
 }
