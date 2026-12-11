@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:07+09:00",
+ "updated": "2026-12-12T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "k": "미국과 이스라엘의 정치적 변화로 이란 전쟁 긴장 완화에 대한 기대가 높아지면서 유가 하락"
+   "t": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+   "k": "이란의 석유 수입이 고갈되는 상황에서 미국 해군의 이란 봉쇄는 긴장 고조를 촉발할 수 있다"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-   "u": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-   "k": "의회는 정부 셧다운을 막을 준비가 되어 있는 것으로 보이지만, 내년에는 더 많은 예산 논쟁이 있을 것으로 예상됩니다."
+   "t": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+   "u": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+   "k": "Nvidia의 젠슨 황이 다시 의회를 좌절시켰다. 워싱턴이 그를 축출할 수 있는 방법이 있을까?"
   },
   {
    "s": "Moscow Times",
@@ -76,9 +76,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Banks under pressure: Why are DBS, UOB and OCBC shares sliding?",
-   "u": "https://www.straitstimes.com/business/banks-under-pressure-why-are-dbs-uob-and-ocbc-shares-sliding",
-   "k": "압박을 받는 은행: DBS, UOB, OCBC 주가가 하락하는 이유는 무엇인가요?"
+   "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
+   "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
+   "k": "미 연준의 월러 이사, 트럼프 전 대통령의 금리 요구 이메일을 읽고 '삭제했다'고 밝혀"
   },
   {
    "s": "Bangkok Post",
@@ -123,12 +123,6 @@
    "k": "AI에 대한 우려가 커지면서 전 세계적으로 주식 시장 매도세가 확산"
   },
   {
-   "s": "CNN",
-   "t": "Senate takes key step toward averting a midnight government shutdown",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IVjFMMnVQR01STGhiWk1PVHYyZHlIcU5BOGV5VXg4THlYN0FTVGJXZ0UwQlVHeTd6SEtVeWE5TFZ4RkNyVmpzWHhxUFNVUFotLUVnVzBsd3YzR2tUcXotWFgwZS1JeV9CS3ZpZnQ5UGtETmhId0tOanM5TQ?oc=5",
-   "k": "상원, 자정 정부 업무 중단을 막기 위한 핵심 조치에 착수"
-  },
-  {
    "s": "BBC",
    "t": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
    "u": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
@@ -139,6 +133,12 @@
    "t": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
    "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
    "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
+  },
+  {
+   "s": "CNBC",
+   "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "k": "미국과 이스라엘의 정치적 변화로 이란 전쟁 긴장 완화에 대한 기대가 높아지면서 유가 하락"
   },
   {
    "s": "CNBC",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-   "u": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-   "k": "TikTok의 Tyler Gardner가 포트폴리오 재조정의 비결을 공유합니다. 단 60초면 됩니다."
+   "t": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+   "u": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+   "k": "의회는 정부 셧다운을 막을 준비가 되어 있는 것으로 보이지만, 내년에는 더 많은 예산 논쟁이 있을 것으로 예상됩니다."
   },
   {
    "s": "Moscow Times",
