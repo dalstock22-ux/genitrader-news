@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:08+09:00",
+ "updated": "2026-12-12T04:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "u": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-   "k": "OpenAI, 이전 모델에 대한 미지근한 반응 이후 GPT-6.3 Astra 발표"
+   "t": "Congress gets closer to averting government shutdown after Senate vote",
+   "u": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+   "k": "상원 표결 후 정부 업무 중단 위험 완화"
   },
   {
    "s": "CNBC",
@@ -64,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Japan's Nissan to invest $1.4 billion in three US auto plants",
-   "u": "https://www.channelnewsasia.com/business/japans-nissan-invest-14-billion-in-three-us-auto-plants-6711251",
-   "k": "일본 닛산, 미국 자동차 공장 3곳에 14억 달러 투자"
+   "t": "US to impose export licensing requirement on some quantum, semiconductor technology",
+   "u": "https://www.channelnewsasia.com/business/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-6711296",
+   "k": "미국, 일부 양자 및 반도체 기술에 대해 수출 허가 요건 부과 예정"
   },
   {
    "s": "Straits Times",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-   "k": "이란의 석유 수입이 고갈되는 상황에서 미국 해군의 이란 봉쇄는 긴장 고조를 촉발할 수 있다"
+   "t": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+   "u": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+   "k": "미국 소비자들이 재고를 비축하기 위해 서두른 후, 미국의 헴프 THC 규제가 발효됩니다."
   },
   {
    "s": "CNBC",
@@ -154,7 +154,7 @@
   },
   {
    "s": "MarketWatch",
-   "t": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+   "t": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
    "u": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
    "k": "TikTok의 Tyler Gardner가 포트폴리오 재조정의 비결을 공유합니다. 단 60초면 됩니다."
   },
@@ -178,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
-   "u": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226",
-   "k": "이란, 가스 부족 및 독감 확산에 대응하기 위해 토요일에 두 번째 봉쇄 조치 발표"
+   "t": "Japan's Nissan to invest $1.4 billion in three US auto plants",
+   "u": "https://www.channelnewsasia.com/business/japans-nissan-invest-14-billion-in-three-us-auto-plants-6711251",
+   "k": "일본 닛산, 미국 자동차 공장 3곳에 14억 달러 투자"
   }
  ]
 }
