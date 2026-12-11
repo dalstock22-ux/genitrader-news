@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:08+09:00",
+ "updated": "2026-12-12T07:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "Netflix beats out Fox to US World Cup TV rights in 2030 and 2034",
    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hZmJJQTlLUWpJUi02ZWlKdUUxYVA0Z2RacUNZWkdvTEUxOFZmU004QzVUTVNsSWZka0xUV3pSMFpiVVdpYlF5a0pqQ3VJeFBOWUFVUHdrWnV3S1pEclh1RS01bG96VGVqLXA1d1N5V3BmbkxVdnNVZWVfQQ?oc=5",
    "k": "넷플릭스, 2030년과 2034년 미국 월드컵 TV 중계권에서 폭스를 제치고 승리"
+  },
+  {
+   "s": "CNN",
+   "t": "60-second economy: Angola",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUy1PalhkdzdIQUZFSF9Jai1tUmtKRW5lQ05YUmxfa1BVTzJlZmJoMkYyQk4tenNqZ2hsamF0bHdHX1hMc2I1TjE2YzZfMVU5Z3lYNzNmdndNTC0xT2tYUFg3N3M1OEEycEstU09JcjZqcDVDRUNqR1B4UjJaVkJXbW9XU1VxUGkyUkRFcHoxTkR1OFl4RWJDUDV0VDJXc1FlZXhpYTlsWnR5Q0tz?oc=5",
+   "k": "60초 경제: 앙골라"
   },
   {
    "s": "BBC",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "u": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "k": "미 대법원, 뉴욕·네바다주에서 트럼프가 임명한 검사들에 대한 논쟁 심리 예정"
+   "t": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "u": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "k": "엔비디아 위기가 심화됨에 따라 황 회장의 복귀에 대한 트럼프의 역할이 더욱 주목받고 있습니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "u": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-   "k": "12월 들어 투자자들이 안도감과 공포 사이를 오가면서 10년 만기 국채 수익률이 빠르게 하락하고 있습니다."
+   "t": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+   "u": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+   "k": "S&P 500 지수가 이번 주 하락한 가운데 5% 이상 상승한 19개 종목"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
-   "u": "https://tass.com/sports/2233925",
-   "k": "IOC 위원장 코번트리, EU 집행위원장 우르술라 폰 데어 라이엔에게 러시아 제재에 대한 설명 요청"
+   "t": "Presidential envoy stresses importance of continued Russia-US dialogue for global security",
+   "u": "https://tass.com/politics/2233969",
+   "k": "러시아 대통령 특사, 세계 안보를 위한 한미 대화 지속의 중요성 강조"
   },
   {
    "s": "Al Jazeera",
@@ -118,15 +124,9 @@
   },
   {
    "s": "CNN",
-   "t": "‘We’ve about run out of hope’: Hemp company owner reacts to new ban",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTHRtdXdIbzdaUW9iVmNraUlaNjN0NXU1WXcyUHoxQXpjb1ExeFgwVXFsdjQ1blhHYWJDNEQwenV2Z19FdlhVRl9FYVVrQ1lsU0lnV2ZKcVQyMUJSYk94UVV0WURQeUpycW9aQl9uXzd3V2NkVEY5cmpUYnNnaWRzR3dyVEhNRHh2V2RMZTdwMzhLM1ROaHNhY04xNmQyMzN6dTJfakZ3?oc=5",
-   "k": "‘우리는 거의 희망을 잃었습니다’: 새로운 금지 조치에 대한 헴프 회사 소유주의 반응"
-  },
-  {
-   "s": "CNN",
-   "t": "Senate takes key step toward averting a midnight government shutdown",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IVjFMMnVQR01STGhiWk1PVHYyZHlIcU5BOGV5VXg4THlYN0FTVGJXZ0UwQlVHeTd6SEtVeWE5TFZ4RkNyVmpzWHhxUFNVUFotLUVnVzBsd3YzR2tUcXotWFgwZS1JeV9CS3ZpZnQ5UGtETmhId0tOanM5TQ?oc=5",
-   "k": "상원, 자정 정부 업무 중단을 막기 위한 핵심 조치에 착수"
+   "t": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
+   "k": "AI에 대한 우려가 커지면서 전 세계적으로 주식 시장 매도세가 확산"
   },
   {
    "s": "BBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-   "u": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-   "k": "주요 서비스 중단: American Express, McCormick이 401(k) 제공업체의 지속적인 서비스 중단을 경고"
+   "t": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+   "u": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "k": "미 대법원, 뉴욕·네바다주에서 트럼프가 임명한 검사들에 대한 논쟁 심리 예정"
   },
   {
    "s": "CNBC",
@@ -160,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-   "u": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-   "k": "새로운 '페리조브' 변이가 '더 많은 사람을 감염시킬 준비가 된 것'처럼 보임에 따라 코로나19 확진자가 급증하고 있습니다."
+   "t": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+   "u": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+   "k": "Nvidia가 새로운 칩 공급 방식을 변경하고 있습니다. 이것이 매출에 어떤 영향을 미칠 수 있는지 알아보겠습니다."
   },
   {
    "s": "Moscow Times",
@@ -172,9 +172,9 @@
   },
   {
    "s": "TASS",
-   "t": "BK-10, BK-16E boats most successful export projects in naval sector — Rosoboronexport",
-   "u": "https://tass.com/defense/2233371",
-   "k": "BK-10, BK-16E 보트, 해군 분야에서 가장 성공적인 수출 프로젝트 — 로소보론엑스포트"
+   "t": "IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
+   "u": "https://tass.com/sports/2233925",
+   "k": "IOC 위원장 코번트리, EU 집행위원장 우르술라 폰 데어 라이엔에게 러시아 제재에 대한 설명 요청"
   },
   {
    "s": "CNA",
