@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:38+09:00",
+ "updated": "2026-12-12T05:46+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-   "k": "이란의 석유 수입이 고갈되는 상황에서 미국 해군의 이란 봉쇄는 긴장 고조를 촉발할 수 있다"
+   "t": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "u": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "k": "CNBC 설문조사 결과, 정부의 주식 거래 금지 조치에 대한 지지와 부패 우려가 선거 후 미국을 휩쓸고 있는 것으로 나타남"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
-   "u": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
-   "k": "Nvidia의 젠슨 황이 다시 의회를 좌절시켰다. 워싱턴이 그를 축출할 수 있는 방법이 있을까?"
+   "t": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+   "u": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+   "k": "5월 23일 거래 시작 이후 야간 시간에 가장 많이 거래된 S&P 500 주식 5종목"
   },
   {
    "s": "Moscow Times",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "k": "미국과 이스라엘의 정치적 변화로 이란 전쟁 긴장 완화에 대한 기대가 높아지면서 유가 하락"
+   "t": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+   "k": "이란의 석유 수입이 고갈되는 상황에서 미국 해군의 이란 봉쇄는 긴장 고조를 촉발할 수 있다"
   },
   {
    "s": "CNBC",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-   "u": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-   "k": "의회는 정부 셧다운을 막을 준비가 되어 있는 것으로 보이지만, 내년에는 더 많은 예산 논쟁이 있을 것으로 예상됩니다."
+   "t": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+   "u": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+   "k": "Nvidia의 젠슨 황이 다시 의회를 좌절시켰다. 워싱턴이 그를 축출할 수 있는 방법이 있을까?"
   },
   {
    "s": "Moscow Times",
