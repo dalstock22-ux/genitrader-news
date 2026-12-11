@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T18:08+09:00",
+ "updated": "2026-12-11T18:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Smoking cannabis probably causes cancer, WHO says",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GWUZJaUZwb3VLWWxYelNXblVkLVdZbkpmUlA5X01zemdnZUMwUVpsYmFUdFBXY2lEREllMVZqNGhJNVZVcFFmZlNwUUtEMVhfMVhnbHpGMUI0NDNmcFlObldjZkQ4b1lXazZQb1Jiam1kVy05T1psX1dNQVI0UGM?oc=5",
-   "k": "WHO, \"대마초 흡연은 암을 유발할 가능성이 높다\"고 밝혀"
+   "t": "Travel documents of Harry and Meghan, Sam Altman and Bill Gates exposed in data breach",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpvcDNSamZYYURydi1yUWpudzRrdWVWUEhGaXpZV1RqYmdKX0RCTFV0Y0Y1UUw1NzRWNndZbGpxMkpCRENPc0lndXp6NE1pQTQ1TnpIbWJ3MmpyaGFnbnVSRkY4NmZtS0ZfdjF2djFyWHpmUEVzTUhjSDVrU25ZZEwwbjFBUTJfbmdn?oc=5",
+   "k": "해리 왕자와 메건 마클, 샘 알트먼, 빌 게이츠의 여행 서류가 데이터 유출로 노출됨"
   },
   {
    "s": "CNN",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
-   "u": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-   "k": "GameStop, 주식 수 2배 이상 증가 제안 후 주가 13% 하락"
+   "t": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+   "u": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+   "k": "뱅크오브아메리카, 월마트, 애플, 코스트코에 투자하는 투자자들이 경기 침체 함정에 빠질 수 있다고 경고"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Real effective exchange rate of ruble rises by 2% in November — Central Bank",
-   "u": "https://tass.com/economy/2233477",
-   "k": "11월 루블화 실질 실효 환율 2% 상승 — 중앙은행"
+   "t": "EU budget summit cancellation heralds chaos in Europe — media",
+   "u": "https://tass.com/world/2233515",
+   "k": "EU 예산 정상회의 취소, 유럽에 혼란을 예고 — 언론"
   },
   {
    "s": "Al Jazeera",
@@ -88,15 +88,15 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Board okays digital TV disaster early warning system",
-   "u": "https://www.bangkokpost.com/business/general/3370365/board-okays-digital-tv-disaster-early-warning-system",
-   "k": "이사회, 디지털 TV 재난 조기 경보 시스템 승인"
+   "t": "Myanmar tourism at rock bottom as foreign visitors shun Bagan",
+   "u": "https://www.bangkokpost.com/business/general/3370659/myanmar-tourism-at-rock-bottom-as-foreign-visitors-shun-bagan",
+   "k": "바간을 외면하는 외국인 관광객으로 인해 최악의 상황에 처한 미얀마 관광업"
   },
   {
    "s": "Euronews",
-   "t": "'1,000 friends are too few': In Bali, Prabowo pitches a new Indonesia to the world",
-   "u": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
-   "k": "'친구 1,000명은 너무 적다': 발리에서 프라보워가 세계에 새로운 인도네시아를 선보이다"
+   "t": "Stellantis scraps sale of Canadian car factory as government steps in with cash",
+   "u": "https://www.euronews.com/2026/12/11/stellantis-scraps-sale-of-canadian-car-factory-as-government-steps-in-with-cash",
+   "k": "스텔란티스, 캐나다 정부의 자금 지원으로 캐나다 자동차 공장 매각 중단"
   },
   {
    "s": "MercoPress",
@@ -121,6 +121,12 @@
    "t": "25% gold crash isn't doom's call for shadow banks",
    "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/25-gold-price-crash-isnt-dooms-call-for-indian-shadow-lenders-but-thats-for-just-now/articleshow/136644884.cms",
    "k": "금값 25% 폭락은 그림자 은행에 대한 종말의 신호가 아닙니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Smoking cannabis probably causes cancer, WHO says",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GWUZJaUZwb3VLWWxYelNXblVkLVdZbkpmUlA5X01zemdnZUMwUVpsYmFUdFBXY2lEREllMVZqNGhJNVZVcFFmZlNwUUtEMVhfMVhnbHpGMUI0NDNmcFlObldjZkQ4b1lXazZQb1Jiam1kVy05T1psX1dNQVI0UGM?oc=5",
+   "k": "WHO, \"대마초 흡연은 암을 유발할 가능성이 높다\"고 밝혀"
   },
   {
    "s": "CNN",
@@ -160,9 +166,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-   "u": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-   "k": "코스트코는 관세 환급금을 활용해 스테이크와 커피 가격을 인하하고 있지만, 이러한 혜택이 곧 사라질 수 있다고 밝혔습니다."
+   "t": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+   "u": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+   "k": "GameStop, 주식 수 2배 이상 증가 제안 후 주가 13% 하락"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +178,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s foreign trade surplus rises by 12.77% to $131.6 bln in 10 months",
-   "u": "https://tass.com/economy/2233465",
-   "k": "러시아의 대외 무역 흑자, 10개월 만에 12.77% 증가하여 1,316억 달러 기록"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
-   "u": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
-   "k": "‘마비까지 7분’: 영국 국방 기술 책임자의 AI 공격 경고"
+   "t": "Real effective exchange rate of ruble rises by 2% in November — Central Bank",
+   "u": "https://tass.com/economy/2233477",
+   "k": "11월 루블화 실질 실효 환율 2% 상승 — 중앙은행"
   }
  ]
 }
