@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:08+09:00",
+ "updated": "2026-12-12T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-   "u": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-   "k": "연준이 인플레이션에 대한 입장을 바꾸고 금리 인상에 대해 강경한 발언을 하기 시작한 이유는 무엇일까요?"
+   "t": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+   "u": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -52,39 +51,24 @@
   },
   {
    "s": "TASS",
-   "t": "Maximal interest rate on ruble deposits down to 13.18% in early December",
-   "u": "https://tass.com/economy/2233837",
-   "k": "12월 초 루블화 예금 최고 금리 13.18%로 하락"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-   "u": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
-   "k": "아이젠코트가 집권하자 이스라엘이 가자지구와 서안지구에서 치명적인 공격을 개시하다"
+   "t": "IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
+   "u": "https://tass.com/sports/2233925"
   },
   {
    "s": "Arab News",
-   "t": "China institute accused of spy links funds research across US, Europe",
-   "u": "https://www.arabnews.com/world/china-institute-accused-of-spy-links-funds-research-across-us-europe-3016139",
-   "k": "중국 연구소가 미국, 유럽 전역의 연구 자금을 지원하며 스파이와 연계되어 있다는 혐의를 받고 있습니다."
+   "t": "UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
+   "u": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147"
   },
   {
    "s": "CNA",
-   "t": "Dell shares slide as Nscale financing woes put AI data center project on hold",
-   "u": "https://www.channelnewsasia.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-6711061",
-   "k": "Nscale의 자금 조달 문제로 AI 데이터 센터 프로젝트가 중단되면서 Dell 주가 하락"
+   "t": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+   "u": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226"
   },
   {
    "s": "Straits Times",
    "t": "Banks under pressure: Why are DBS, UOB and OCBC shares sliding?",
    "u": "https://www.straitstimes.com/business/banks-under-pressure-why-are-dbs-uob-and-ocbc-shares-sliding",
    "k": "압박을 받는 은행: DBS, UOB, OCBC 주가가 하락하는 이유는 무엇인가요?"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Stocks and oil slump on growing AI fears",
-   "u": "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears",
-   "k": "AI에 대한 우려가 커지면서 주식과 유가가 하락했습니다."
   },
   {
    "s": "Euronews",
@@ -142,9 +126,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Congress gets closer to averting government shutdown after Senate vote",
-   "u": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "k": "상원 표결 후 정부 업무 중단 위험 완화"
+   "t": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+   "u": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
   },
   {
    "s": "CNBC",
@@ -160,9 +143,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
+   "t": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
+   "u": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +154,26 @@
   },
   {
    "s": "TASS",
-   "t": "Russia keeps plans to boost gas supplies to Uzbekistan to 11 bcm by 2028 — Deputy PM Novak",
-   "u": "https://tass.com/economy/2233823",
-   "k": "러시아, 2028년까지 우즈베키스탄에 대한 가스 공급량을 110억㎥로 늘릴 계획 유지 — 노박 부총리"
+   "t": "BK-10, BK-16E boats most successful export projects in naval sector — Rosoboronexport",
+   "u": "https://tass.com/defense/2233371"
   },
   {
    "s": "Arab News",
-   "t": "French PM survives no-confidence votes over budget, as standoff with Le Pen drags on",
-   "u": "https://www.arabnews.com/world/french-pm-survives-no-confidence-votes-over-budget-as-standoff-with-le-pen-drags-on-3016128",
-   "k": "르펜과의 대치 국면이 지속되는 가운데, 프랑스 총리가 예산안에 대한 불신임 투표를 넘겼습니다."
+   "t": "China institute accused of spy links funds research across US, Europe",
+   "u": "https://www.arabnews.com/world/china-institute-accused-of-spy-links-funds-research-across-us-europe-3016139",
+   "k": "중국 연구소가 미국, 유럽 전역의 연구 자금을 지원하며 스파이와 연계되어 있다는 혐의를 받고 있습니다."
+  },
+  {
+   "s": "CNA",
+   "t": "Dell shares slide as Nscale financing woes put AI data center project on hold",
+   "u": "https://www.channelnewsasia.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-6711061",
+   "k": "Nscale의 자금 조달 문제로 AI 데이터 센터 프로젝트가 중단되면서 Dell 주가 하락"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Lego owner to buy Blackstone and CPPIB out of Legoland Park firm",
+   "u": "https://www.straitstimes.com/business/lego-owner-to-buy-blackstone-and-cppib-out-of-legoland-park-firm",
+   "k": "레고 소유주, 블랙스톤과 CPPIB로부터 레고랜드 파크 기업 인수"
   }
  ]
 }
