@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:07+09:00",
+ "updated": "2026-12-12T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-   "u": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-   "k": "주요 서비스 중단: American Express, McCormick이 401(k) 제공업체의 지속적인 서비스 중단을 경고"
+   "t": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+   "u": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+   "k": "Anthropic의 공동 창업자 톰 브라운, 트럼프 계정을 통해 약 2천만 명의 어린이에게 주식 기부 예정"
   },
   {
    "s": "CNBC",
@@ -40,15 +40,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-   "u": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-   "k": "의회는 정부 셧다운을 막을 준비가 되어 있는 것으로 보이지만, 내년에는 더 많은 예산 논쟁이 있을 것으로 예상됩니다."
+   "t": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+   "u": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+   "k": "Nvidia가 새로운 칩 공급 방식을 변경하고 있습니다. 이것이 매출에 어떤 영향을 미칠 수 있는지 알아보겠습니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Lukoil Sells Stake in Giant Iraqi Oil Field to Chevron",
-   "u": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506",
-   "k": "루크오일, 이라크 대형 유전 지분 쉐브론에 매각"
+   "t": "Russian Central Bank Fines Raiffeisen for Violating Foreign Payment Rules",
+   "u": "https://www.themoscowtimes.com/2026/12/11/russian-central-bank-fines-raiffeisen-for-violating-foreign-payment-rules-a812509",
+   "k": "러시아 중앙은행, 해외 결제 규정 위반으로 라이파이젠에 과징금 부과"
   },
   {
    "s": "TASS",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Intellexa founder says Greek intelligence service purchased his company's spyware",
-   "u": "https://www.channelnewsasia.com/business/intellexa-founder-says-greek-intelligence-service-purchased-his-companys-spyware-6711011",
-   "k": "Intellexa 설립자, 그리스 정보기관이 자사 스파이웨어를 구매했다고 밝혀"
+   "t": "Dell shares slide as Nscale financing woes put AI data center project on hold",
+   "u": "https://www.channelnewsasia.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-6711061",
+   "k": "Nscale의 자금 조달 문제로 AI 데이터 센터 프로젝트가 중단되면서 Dell 주가 하락"
   },
   {
    "s": "Straits Times",
@@ -142,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-   "u": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-   "k": "지금은 케이블 TV 가입이 늘어나는 시기입니다. 왜 일부 TV 시청자들이 지금 다시 케이블 TV에 가입하고 있을까요?"
+   "t": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+   "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "k": "시카고 연방준비은행 총재 굴스비, 인플레이션이 '악화'되고 있다고 우려"
   },
   {
    "s": "CNBC",
@@ -160,15 +160,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-   "u": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-   "k": "저는 5년 전에 아버지의 로스 IRA를 상속받았습니다. 제가 이 계좌를 인출할 수 있는 기간이 언제부터 시작되었나요?"
+   "t": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+   "u": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+   "k": "의회는 정부 셧다운을 막을 준비가 되어 있는 것으로 보이지만, 내년에는 더 많은 예산 논쟁이 있을 것으로 예상됩니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
-   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
+   "t": "Lukoil Sells Stake in Giant Iraqi Oil Field to Chevron",
+   "u": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506",
+   "k": "루크오일, 이라크 대형 유전 지분 쉐브론에 매각"
   },
   {
    "s": "TASS",
