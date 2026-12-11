@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:38:01+09:00",
+  "updated": "2026-12-12T05:38:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,13 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612125454i",
+      "published": "2026-12-12T05:02:36+09:00"
+    },
     {
       "category": "해외시장",
       "title": "유가가 진정시킨 AI 매도세…엔비디아·마이크론, 반등 위해 전력[박신영의 개장전 요것만]",
@@ -117,6 +124,20 @@
       "published": "2026-12-11T21:13:30+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "\"펀치야, 잘 가\"…전 세계 울린 日 아기 원숭이, 세상 떠났다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121153597",
+      "published": "2026-12-11T20:51:22+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"30년새 5배 불어난 사슴\"…농작물 피해만 600억 달해",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121153117",
+      "published": "2026-12-11T20:39:34+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "\"삼성이 선택한 이유는…\" 마케팅 전문가가 본 '갤럭시 이어폰'",
       "source": "한국경제",
@@ -129,6 +150,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261211174500003",
       "published": "2026-12-11T19:53:07+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "태광그룹, 케이조선 인수 철회",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121153101",
+      "published": "2026-12-11T19:47:47+09:00"
     },
     {
       "category": "경제·증시",
@@ -215,6 +243,20 @@
       "published": "2026-12-11T14:43:16+09:00"
     },
     {
+      "category": "부동산",
+      "title": "현대건설, 고덕 신도시서 '힐스테이트 고덕엘리스트' 이달 분양",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121144876",
+      "published": "2026-12-11T14:33:17+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "대우건설, 공장서 만드는 'AI 데이터센터' 사업 시동",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612114023i",
+      "published": "2026-12-11T14:32:54+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "마약조직 '고문 센터'서 나온 악어 10마리…\"유해 처리 의심\"",
       "source": "한국경제",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261210161900504",
       "published": "2026-12-11T06:00:06+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "값싼 중국AI반격 끝나나…美AI,성능에 가격도 앞서기 시작",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612113141i",
-      "published": "2026-12-11T01:21:43+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "브로드컴에 기대 거는 월가...2028년 AI 매출은 여전히 불안[박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612113128i",
-      "published": "2026-12-11T00:24:18+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "연봉 1달러로 돌아온 젠슨황…엔비디아는 그래도 건재했다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612113123i",
-      "published": "2026-12-11T00:22:22+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "美 물가 3.7%에도 기술주 반등…나스닥 상승 전환",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612113125i",
-      "published": "2026-12-11T00:10:40+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프, '내년 1월 만료' 미중 무역휴전에 \"연장할 것\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121031157",
-      "published": "2026-12-10T23:41:54+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "휘발유값이 끌어내린 美 소비자물가…시장은 '덤덤'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612103092i",
-      "published": "2026-12-10T23:30:55+09:00"
     }
   ]
 }
