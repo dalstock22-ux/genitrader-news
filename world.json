@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:37+09:00",
+ "updated": "2026-12-12T05:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,13 +22,13 @@
   },
   {
    "s": "CNBC",
-   "t": "Congress gets closer to averting government shutdown after Senate vote",
-   "u": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "k": "상원 표결 후 정부 업무 중단 위험 완화"
+   "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "k": "미국과 이스라엘의 정치적 변화로 이란 전쟁 긴장 완화에 대한 기대가 높아지면서 유가 하락"
   },
   {
    "s": "CNBC",
-   "t": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+   "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
    "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
    "k": "시카고 연방준비은행 총재 굴스비, 인플레이션이 '악화'되고 있다고 우려"
   },
@@ -57,10 +57,16 @@
    "k": "IOC 위원장 코번트리, EU 집행위원장 우르술라 폰 데어 라이엔에게 러시아 제재에 대한 설명 요청"
   },
   {
+   "s": "Al Jazeera",
+   "t": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
+   "u": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
+   "k": "미국 의원들, 트럼프의 워싱턴 D.C. 프로젝트 자금 조달에 사용된 3억 달러 규모의 틱톡 합의금 조사"
+  },
+  {
    "s": "Arab News",
-   "t": "UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
-   "u": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
-   "k": "러시아가 드론 공격에 대한 미국의 더 강력한 조치를 차단함에 따라 유엔이 수단 제재를 2개월 연장"
+   "t": "Spain sends more gas to France in first eight days of December than in previous two months",
+   "u": "https://www.arabnews.com/world/spain-sends-more-gas-to-france-in-first-eight-days-of-december-than-in-previous-two-months-3016155",
+   "k": "스페인은 12월 첫 8일 동안 지난 2개월 동안보다 더 많은 가스를 프랑스에 공급했습니다."
   },
   {
    "s": "CNA",
@@ -94,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Three years on, Milei's economic model under scrutiny",
-   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml",
-   "k": "3년 후, 밀레이 대통령의 경제 모델에 대한 면밀한 검토"
+   "t": "Argentina’s beaten-down stocks get second look from investors",
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-beaten-down-stocks-get-second-look-from-investors.phtml",
+   "k": "아르헨티나의 하락세를 보이는 주식, 투자자들의 재평가 대상이 되다"
   },
   {
    "s": "SCMP",
@@ -106,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Aluminium foil imports face fresh curbs",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/aluminium-foil-imports-from-china-thailand-malaysia-indonesia-face-fresh-curbs-centre-extends-duties-for-5-years/articleshow/136664842.cms",
-   "k": "알루미늄 호일 수입에 새로운 규제 적용"
+   "t": "Rs 92 LPA to delivering pizzas: H'bad techie",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/hyderabad-techie-earning-rs-92-lakh-a-year-now-delivers-pizzas-wifes-rs-1-11-crore-job-also-gone-after-layoffs-family-considers-going-back-home/articleshow/136665989.cms",
+   "k": "연봉 920만 루피에서 피자 배달까지: 하이데라바드 IT 전문가"
   },
   {
    "s": "CNN",
@@ -133,12 +139,6 @@
    "t": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
    "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
    "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
-  },
-  {
-   "s": "CNBC",
-   "t": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-   "u": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-   "k": "미국 소비자들이 재고를 비축하기 위해 서두른 후, 미국의 헴프 THC 규제가 발효됩니다."
   },
   {
    "s": "CNBC",
@@ -172,9 +172,9 @@
   },
   {
    "s": "Arab News",
-   "t": "China institute accused of spy links funds research across US, Europe",
-   "u": "https://www.arabnews.com/world/china-institute-accused-of-spy-links-funds-research-across-us-europe-3016139",
-   "k": "중국 연구소가 미국, 유럽 전역의 연구 자금을 지원하며 스파이와 연계되어 있다는 혐의를 받고 있습니다."
+   "t": "UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
+   "u": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
+   "k": "러시아가 드론 공격에 대한 미국의 더 강력한 조치를 차단함에 따라 유엔이 수단 제재를 2개월 연장"
   },
   {
    "s": "CNA",
