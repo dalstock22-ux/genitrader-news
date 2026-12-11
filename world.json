@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:08+09:00",
+ "updated": "2026-12-12T08:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-   "u": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-   "k": "엔비디아 위기가 심화됨에 따라 황 회장의 복귀에 대한 트럼프의 역할이 더욱 주목받고 있습니다."
+   "t": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+   "u": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "k": "넷플릭스가 아마존, 폭스-유니비전을 제치고 2030년 및 2034년 월드컵 미국 내 중계권을 확보했습니다."
   },
   {
    "s": "CNBC",
@@ -123,12 +123,6 @@
    "k": "AI에 대한 우려가 커지면서 전 세계적으로 주식 시장 매도세가 확산"
   },
   {
-   "s": "CNN",
-   "t": "Senate takes key step toward averting a midnight government shutdown",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IVjFMMnVQR01STGhiWk1PVHYyZHlIcU5BOGV5VXg4THlYN0FTVGJXZ0UwQlVHeTd6SEtVeWE5TFZ4RkNyVmpzWHhxUFNVUFotLUVnVzBsd3YzR2tUcXotWFgwZS1JeV9CS3ZpZnQ5UGtETmhId0tOanM5TQ?oc=5",
-   "k": "상원, 자정 정부 업무 중단을 막기 위한 핵심 조치에 착수"
-  },
-  {
    "s": "BBC",
    "t": "Ryanair reports data breach, affecting half a million passengers",
    "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
@@ -142,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "u": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "k": "미 대법원, 뉴욕·네바다주에서 트럼프가 임명한 검사들에 대한 논쟁 심리 예정"
+   "t": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "u": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "k": "엔비디아 위기가 심화됨에 따라 황 회장의 복귀에 대한 트럼프의 역할이 더욱 주목받고 있습니다."
   },
   {
    "s": "CNBC",
@@ -181,6 +175,12 @@
    "t": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
    "u": "https://www.channelnewsasia.com/business/in-potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-6711391",
    "k": "AI 기업에 잠재적 호재가 될 수 있는 예산안이 트럼프에게 미국 저작권청에 대한 통제권을 부여할 전망입니다."
+  },
+  {
+   "s": "Straits Times",
+   "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
+   "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
+   "k": "미 연준의 월러 이사, 트럼프 전 대통령의 금리 요구 이메일을 읽고 '삭제했다'고 밝혀"
   }
  ]
 }
