@@ -1,186 +1,156 @@
 {
- "updated": "2026-12-12T00:37+09:00",
+ "updated": "2026-12-12T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Tech sell-off spreads worldwide as higher interest rates threaten AI boom",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
-   "k": "AI에 대한 우려가 커지면서 전 세계적으로 주식 시장 매도세가 확산"
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5"
   },
   {
    "s": "BBC",
    "t": "Oil price falls to lowest since August on US-Iran war peace hopes",
-   "u": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-   "k": "미-이란 전쟁 평화 기대감에 유가, 8월 이후 최저치로 하락"
+   "u": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
   },
   {
    "s": "BBC",
    "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
+   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go"
   },
   {
    "s": "CNBC",
    "t": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-   "u": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-   "k": "주요 서비스 중단: American Express, McCormick이 401(k) 제공업체의 지속적인 서비스 중단을 경고"
+   "u": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
   },
   {
    "s": "CNBC",
    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
   },
   {
    "s": "Guardian",
-   "t": "AI is about to bestow income inequality we’ve never seen before",
-   "u": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "k": "AI는 우리가 이전에 경험한 적 없는 소득 불평등을 초래할 것입니다."
+   "t": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
+   "u": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi"
   },
   {
    "s": "MarketWatch",
    "t": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-   "u": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-   "k": "저는 5년 전에 아버지의 로스 IRA를 상속받았습니다. 제가 이 계좌를 인출할 수 있는 기간이 언제부터 시작되었나요?"
+   "u": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Lukoil Sells Stake in Giant Iraqi Oil Field to Chevron",
-   "u": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506",
-   "k": "루크오일, 이라크 대형 유전 지분 쉐브론에 매각"
+   "u": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506"
   },
   {
    "s": "TASS",
    "t": "Russian foreign trade surplus fell to $10.4 bln in October — Central Bank",
-   "u": "https://tass.com/economy/2233765",
-   "k": "러시아의 대외 무역 흑자, 10월 104억 달러로 감소 — 러시아 중앙은행"
+   "u": "https://tass.com/economy/2233765"
   },
   {
    "s": "Al Jazeera",
    "t": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-   "u": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
-   "k": "아이젠코트가 집권하자 이스라엘이 가자지구와 서안지구에서 치명적인 공격을 개시하다"
+   "u": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "French PM survives no-confidence votes over budget, as standoff with Le Pen drags on",
-   "u": "https://www.arabnews.com/world/french-pm-survives-no-confidence-votes-over-budget-as-standoff-with-le-pen-drags-on-3016128",
-   "k": "르펜과의 대치 국면이 지속되는 가운데, 프랑스 총리가 예산안에 대한 불신임 투표를 넘겼습니다."
+   "u": "https://www.arabnews.com/world/french-pm-survives-no-confidence-votes-over-budget-as-standoff-with-le-pen-drags-on-3016128"
   },
   {
    "s": "CNA",
    "t": "US Senate Democrats probe Trump use of $300 million TikTok settlement for arch",
-   "u": "https://www.channelnewsasia.com/business/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-6710921",
-   "k": "미 상원 민주당, 트럼프가 3억 달러의 틱톡 합의금을 국경 장벽 건설에 사용한 것에 대해 조사"
+   "u": "https://www.channelnewsasia.com/business/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-6710921"
   },
   {
    "s": "Straits Times",
    "t": "Banks under pressure: Why are DBS, UOB and OCBC shares sliding?",
-   "u": "https://www.straitstimes.com/business/banks-under-pressure-why-are-dbs-uob-and-ocbc-shares-sliding",
-   "k": "압박을 받는 은행: DBS, UOB, OCBC 주가가 하락하는 이유는 무엇인가요?"
+   "u": "https://www.straitstimes.com/business/banks-under-pressure-why-are-dbs-uob-and-ocbc-shares-sliding"
   },
   {
    "s": "Bangkok Post",
    "t": "Stocks and oil slump on growing AI fears",
-   "u": "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears",
-   "k": "AI에 대한 우려가 커지면서 주식과 유가가 하락했습니다."
+   "u": "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears"
   },
   {
    "s": "Euronews",
    "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
-   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
-   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
+   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers"
   },
   {
    "s": "MercoPress",
    "t": "Milei signs Central Bank reform banning it from financing the state",
-   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "밀레이 대통령, 중앙은행이 국가 재정을 지원하는 것을 금지하는 중앙은행 개혁안에 서명"
+   "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Three years on, Milei's economic model under scrutiny",
-   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml",
-   "k": "3년 후, 밀레이 대통령의 경제 모델에 대한 면밀한 검토"
+   "u": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml"
   },
   {
    "s": "SCMP",
    "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
+   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector"
   },
   {
    "s": "Economic Times",
    "t": "CEA sees India's trend growth rising to 8%",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/cea-v-anantha-nageswaran-sees-indias-trend-growth-rising-to-8-with-reforms/articleshow/136658638.cms",
-   "k": "CEA, 인도 경제 성장률이 8%까지 상승할 것으로 전망"
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/cea-v-anantha-nageswaran-sees-indias-trend-growth-rising-to-8-with-reforms/articleshow/136658638.cms"
   },
   {
    "s": "CNN",
    "t": "BA Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc2dScnU5N1REM1pqeUJYVE1SR29tR19PS0F2aDl1bnVNdUktVzJ0X2pRN2hBeU9CQVppaU5BZEdHZURGUkRQQlZqOE1fUQ?oc=5",
-   "k": "BA 주가 시세 및 전망"
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc2dScnU5N1REM1pqeUJYVE1SR29tR19PS0F2aDl1bnVNdUktVzJ0X2pRN2hBeU9CQVppaU5BZEdHZURGUkRQQlZqOE1fUQ?oc=5"
   },
   {
    "s": "CNN",
    "t": "The market is starting to separate the AI winners from the losers",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkF0TVNxVUUzdnNzY3p1UUFIRVpyV1RLMjhzTk96X0RzR2dKTlZvZ3B3SnZpejRYMWd5eUlnUlpxaFVVYWExeE0tVGszWHJuWGs1V1ZEUGdNLWo4dDdhMl9zSFllc2l6OFFGajY0WEo3NTE4WVpLZjh3VldKUnNiZFU3SG9fcEplakdpUER0eW5ESGVscGdPaWc3ZloyZ1BPYWxR?oc=5",
-   "k": "시장은 AI 분야의 승자와 패자를 구분하기 시작했습니다."
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkF0TVNxVUUzdnNzY3p1UUFIRVpyV1RLMjhzTk96X0RzR2dKTlZvZ3B3SnZpejRYMWd5eUlnUlpxaFVVYWExeE0tVGszWHJuWGs1V1ZEUGdNLWo4dDdhMl9zSFllc2l6OFFGajY0WEo3NTE4WVpLZjh3VldKUnNiZFU3SG9fcEplakdpUER0eW5ESGVscGdPaWc3ZloyZ1BPYWxR?oc=5"
   },
   {
    "s": "BBC",
    "t": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "u": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-   "k": "'블랙스팟'에서 휘발유 리터당 최대 12펜스 더 부과되는 운전자"
+   "u": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo"
   },
   {
    "s": "BBC",
    "t": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-   "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
+   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
   },
   {
    "s": "CNBC",
    "t": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-   "u": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-   "k": "지금은 케이블 TV 가입이 늘어나는 시기입니다. 왜 일부 TV 시청자들이 지금 다시 케이블 TV에 가입하고 있을까요?"
+   "u": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html"
   },
   {
    "s": "CNBC",
    "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "k": "다리오 아모데이(Dario Amodei)가 수상자로 선정된 후 예측 시장에서 타임 '올해의 인물'에 대한 예측이 빗나감"
+   "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
   },
   {
    "s": "Guardian",
-   "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-   "u": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-   "k": "이란 전쟁의 긴장 완화 기대감 속에 유가가 8월 이후 최저 수준으로 하락"
+   "t": "Burnham says those with ‘agenda’ are behind BBC funding attacks and all options still on table",
+   "u": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table"
   },
   {
    "s": "MarketWatch",
    "t": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-   "u": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
-   "k": "상사가 점심을 사겠다고 합니다. 54달러짜리 랍스터 샐러드를 주문하는 것이 무례한 행동인가요?"
+   "u": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
-   "k": "경찰, 헝가리 중앙은행 사건 용의자가 모스크바에서 체포되었다고 밝힘"
+   "u": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491"
   },
   {
    "s": "TASS",
    "t": "Bank of Russia raises dollar rate to 82.79 rubles for December 12-14",
-   "u": "https://tass.com/economy/2233761",
-   "k": "러시아 중앙은행, 12월 12~14일 달러 환율을 82.79루블로 인상"
+   "u": "https://tass.com/economy/2233761"
   },
   {
    "s": "Arab News",
    "t": "Why carbon data matters for Saudi industry",
-   "u": "https://www.arabnews.com/opinion/why-carbon-data-matters-for-saudi-industry-3015824",
-   "k": "탄소 데이터가 사우디아라비아 산업에 중요한 이유"
+   "u": "https://www.arabnews.com/opinion/why-carbon-data-matters-for-saudi-industry-3015824"
   }
  ]
 }
