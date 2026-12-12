@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-12T20:07+09:00",
+ "updated": "2026-12-12T20:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Microsoft executive issues alarm on possible cyberattack in 60 days",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5",
-   "k": "마이크로소프트 임원, 60일 이내 사이버 공격 가능성에 대한 경고 발표"
-  },
-  {
-   "s": "CNN",
-   "t": "Hundreds injured and others killed after massive blasts rip through Serbian explosives factory",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORC1NQ2Z6RGlXRU1LOW5mUGV3Q1JkQ0xiTjVYNDB2c083RUx5UXRnek9TM2dmTjlWQlJibzhkOURzTFA2YVowNHI2NHd6NzhJUGtOcDBTZFFqVEpWUFI2YkxjY0M2LXhoblQ5QVR6WUtCMTRTM0V2Z21QMG9fWXJrWUhyY2VZdWpxQ01QYzY0MXk?oc=5",
-   "k": "세르비아 폭발물 공장에서 대규모 폭발이 발생해 수백 명이 부상당하고 다수가 사망했습니다."
+   "t": "Can influencers make people love AI, or will AI make people hate influencers?",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOVnIyMFkwcTV6enQ2eFh4SDZxUlhmMHdpT1pVWUJyUTl6ZC1VRnZwOEtvWWpROFNuSUI1ZEswUkFVWTdEZzluRWdlb21VemhCbGFwVnc1YldMOU9Rc0wzOHZKVkFqWHdYcmFrRFp6TnJMYWUzbkE?oc=5",
+   "k": "인플루언서가 사람들에게 AI를 좋아하게 만들 수 있을까요? 아니면 AI가 사람들에게 인플루언서를 싫어하게 만들까요?"
   },
   {
    "s": "BBC",
@@ -22,15 +16,15 @@
   },
   {
    "s": "BBC",
-   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
+   "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+   "k": "'참사입니다': 세르비아 폭발물 공장에서 폭발이 발생한 순간"
   },
   {
    "s": "CNBC",
-   "t": "Europe is betting on homegrown energy startups to power its AI ambitions",
-   "u": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-   "k": "유럽, AI 야망을 실현하기 위해 자국 에너지 스타트업에 투자"
+   "t": "A pro-business mayor is shaking up France’s presidential race",
+   "u": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+   "k": "친기업 성향의 시장이 프랑스 대선 판도를 뒤흔들고 있습니다."
   },
   {
    "s": "CNBC",
@@ -76,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Once cancelled, Malaysia's US$18 billion East Coast Rail Link takes maiden trip",
-   "u": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
-   "k": "한때 취소되었던 말레이시아의 180억 달러 규모 동해안 철도 연결선이 첫 운행을 시작했습니다."
+   "t": "AI upends mathematics as machines tackle problems once reserved for humans",
+   "u": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951",
+   "k": "기계가 한때 인간의 영역이었던 문제를 해결하면서 AI가 수학의 판도를 뒤집다"
   },
   {
    "s": "Straits Times",
@@ -124,9 +118,15 @@
   },
   {
    "s": "CNN",
-   "t": "Attorney for family of NYC subway attack victim speaks out",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbDZabFNhVlU1OW5LenRxWFBtWWRfZnRDb25CcFAzN2dMSzZRNEozV25FMi1fc1dlREt1OFJ5X2FycXFMV3RtVEgwb2JRcmdKVVBNSDllbzdpLTd3eUU4OHRYU0owMmN6Sno4dGRpMTNpVTg4Q3g1d1pWMEZCaU1jNGMzQWUxZzlWalJubFVHS2pyWkVyUmh5djgybDhxUVMteVI3WGU1UQ?oc=5",
-   "k": "뉴욕 지하철 테러 피해자 가족의 변호사가 입을 열다"
+   "t": "Microsoft executive issues alarm on possible cyberattack in 60 days",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5",
+   "k": "마이크로소프트 임원, 60일 이내 사이버 공격 가능성에 대한 경고 발표"
+  },
+  {
+   "s": "CNN",
+   "t": "Hundreds injured and others killed after massive blasts rip through Serbian explosives factory",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORC1NQ2Z6RGlXRU1LOW5mUGV3Q1JkQ0xiTjVYNDB2c083RUx5UXRnek9TM2dmTjlWQlJibzhkOURzTFA2YVowNHI2NHd6NzhJUGtOcDBTZFFqVEpWUFI2YkxjY0M2LXhoblQ5QVR6WUtCMTRTM0V2Z21QMG9fWXJrWUhyY2VZdWpxQ01QYzY0MXk?oc=5",
+   "k": "세르비아 폭발물 공장에서 대규모 폭발이 발생해 수백 명이 부상당하고 다수가 사망했습니다."
   },
   {
    "s": "BBC",
@@ -135,10 +135,16 @@
    "k": "젠슨 황은 자신이 보안 허가를 받았는지 확신하지 못했습니다. 어떻게 그런 일이 가능할까요?"
   },
   {
+   "s": "BBC",
+   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
+   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
+  },
+  {
    "s": "CNBC",
-   "t": "A pro-business mayor is shaking up France’s presidential race",
-   "u": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
-   "k": "친기업 성향의 시장이 프랑스 대선 판도를 뒤흔들고 있습니다."
+   "t": "Europe is betting on homegrown energy startups to power its AI ambitions",
+   "u": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+   "k": "유럽, AI 야망을 실현하기 위해 자국 에너지 스타트업에 투자"
   },
   {
    "s": "CNBC",
@@ -175,12 +181,6 @@
    "t": "Serbia live: Blasts tear through explosives factory, several killed",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
    "k": "세르비아 실시간 소식: 폭발물 공장 폭발로 1명 사망, 수백 명 부상"
-  },
-  {
-   "s": "Arab News",
-   "t": "From banned cinemas to a billion-riyal box office: Saudi Arabia’s remarkable film revolution",
-   "u": "https://www.arabnews.com/saudi-arabia/from-banned-cinemas-to-a-billion-riyal-box-office-saudi-arabias-remarkable-film-revolution-3016118",
-   "k": "금지된 영화관에서 10억 리얄의 흥행 수익까지: 사우디아라비아의 놀라운 영화 혁명"
   }
  ]
 }
