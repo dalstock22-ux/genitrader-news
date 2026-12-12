@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:38:02+09:00",
+  "updated": "2026-12-13T04:07:55+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -229,6 +229,20 @@
       "published": "2026-12-12T10:30:00+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612114005i",
+      "published": "2026-12-12T10:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "정의선 '아틀라스' 숨은 주역…\"주가 2배 뛴다\" 파격 전망 [강경주의 테크X]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121144446",
+      "published": "2026-12-12T09:30:02+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "5채 가진 중국인 큰손 6채째는 못 샀다…아파트 가격 '뚝' [도쿄나우]",
       "source": "한국경제",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121153927",
       "published": "2026-12-11T21:58:17+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "빌 게이츠 여권 털렸다…700만건 정보 뚫린 '이곳'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121153607",
-      "published": "2026-12-11T21:44:08+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121153867",
-      "published": "2026-12-11T21:39:17+09:00"
     }
   ]
 }
