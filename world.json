@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T03:07+09:00",
+ "updated": "2026-12-13T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Airlines say data from over half a million customers has been compromised",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11YXRQM0NIbEtreXBEaXlKZGYzYkFMajE2eHNNR0lON3RCUDFEakpELTBjQ1BtaVFydmN0b1lRbzU1U0I4LXB4ZWh6MFpVTWNYV2g1QVA0UllmOWlKc1ROT0RDN2JaMWhxRG9xenFsbC1NUG9RM0FvamNaRHNMMm8?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlZ1SGVrOXpRT3NzX1ZhMjUtbkJkbFdJZ28tMVdQNU1tMVA3RDhJZFVBNlEyMUUyRjBXQTlLM0RBREQySUdVT05GbHZ5aUtGanJjdGluVG05Y2pmVFkzQURFZjZITlN4c2ZGWTdjbVFPd1d5Ymh2UzhFVG9KVU10aTRISWw?oc=5",
    "k": "항공사 측은 50만 명 이상의 고객 데이터가 유출되었다고 밝혔습니다."
   },
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
   },
   {
    "s": "Guardian",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-   "u": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-   "k": "저는 5년 전에 아버지의 로스 IRA를 상속받았습니다. 제가 이 계좌를 인출할 수 있는 기간이 언제부터 시작되었나요?"
+   "t": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+   "u": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+   "k": "메디케이드 취업 규칙 '유예 기간'으로 수백만 명이 당분간 건강보험을 유지할 수 있게 되었습니다."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran shuts down schools, offices as energy shortage bites",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-   "k": "이란, 에너지 부족으로 학교와 사무실 문 닫아"
+   "t": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+   "u": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+   "k": "영국 원자력청, '사이버 보안 사고'로 피해 입어"
   },
   {
    "s": "Arab News",
@@ -71,7 +71,8 @@
   {
    "s": "CNA",
    "t": "Belgian government resigns after budget talks fail",
-   "u": "https://www.channelnewsasia.com/world/belgian-prime-minister-resign-budget-talks-fail-6712281"
+   "u": "https://www.channelnewsasia.com/world/belgian-prime-minister-resign-budget-talks-fail-6712281",
+   "k": "벨기에 정부, 예산 협상 결렬 후 사임"
   },
   {
    "s": "Straits Times",
@@ -124,7 +125,8 @@
   {
    "s": "BBC",
    "t": "Lego owner set to take over UK theme park giant",
-   "u": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo"
+   "u": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo",
+   "k": "레고 소유주, 영국 테마파크 대기업 인수 예정"
   },
   {
    "s": "BBC",
@@ -134,15 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-   "u": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-   "k": "AI 자금 조달 우려와 매파적인 연준이 주식을 강타하고 있습니다. 당사가 매수 및 매도하는 종목은 다음과 같습니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-   "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "k": "시카고 연방준비은행 총재 굴스비, 인플레이션이 '악화'되고 있다고 우려"
+   "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
@@ -152,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-   "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
+   "t": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+   "u": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+   "k": "저는 5년 전에 아버지의 로스 IRA를 상속받았습니다. 제가 이 계좌를 인출할 수 있는 기간이 언제부터 시작되었나요?"
   },
   {
    "s": "Moscow Times",
@@ -170,15 +166,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
-   "u": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss",
-   "k": "벤 맥켄지: 수십억 달러 규모의 암호화폐 도박 속으로"
+   "t": "Iran shuts down schools, offices as energy shortage bites",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+   "k": "이란, 에너지 부족으로 학교와 사무실 문 닫아"
   },
   {
    "s": "Arab News",
    "t": "Startup wrap: Fintech leads regional funding as startups look to new markets",
    "u": "https://www.arabnews.com/startups/startup-wrap-fintech-leads-regional-funding-as-startups-look-to-new-markets-3016010",
    "k": "스타트업 동향 요약: 스타트업이 새로운 시장을 모색하는 가운데 핀테크가 지역 투자 유치에서 선두를 달리고 있습니다."
+  },
+  {
+   "s": "CNA",
+   "t": "Data breaches hit European budget airlines including Ryanair and Jet2",
+   "u": "https://www.channelnewsasia.com/world/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-6712216",
+   "k": "라이언에어(Ryanair)와 제트투(Jet2)를 포함한 유럽 저가 항공사에서 데이터 유출 사고 발생"
   }
  ]
 }
