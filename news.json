@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:38:04+09:00",
+  "updated": "2026-12-12T09:08:00+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,27 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[코인인사이트] 디지털자산법, '코인 다단계' 처벌 사각지대 메울까",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211174900002",
+      "published": "2026-12-12T09:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212017300002",
+      "published": "2026-12-12T08:27:47+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "마크롱·올트먼·안젤리나 졸리도 털렸다…\"여권정보 유출\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121255167",
+      "published": "2026-12-12T07:18:09+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑]",
@@ -174,6 +195,13 @@
     },
     {
       "category": "해외시장",
+      "title": "머스크 \"데이터센터 부채 위기 이미 왔다\"…AI 생태계 위축 경고",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121151071",
+      "published": "2026-12-11T17:49:28+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121151081",
@@ -257,6 +285,13 @@
       "published": "2026-12-11T14:32:54+09:00"
     },
     {
+      "category": "부동산",
+      "title": "\"송년 모임 비용 쏩니다\"…감사 메시지 쓰면 50만원 경품 기회",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121144206",
+      "published": "2026-12-11T14:17:14+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "마약조직 '고문 센터'서 나온 악어 10마리…\"유해 처리 의심\"",
       "source": "한국경제",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612114197i",
       "published": "2026-12-11T11:35:48+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서대문구 연희동에 모아타운 550가구 공급 추진",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612113898i",
-      "published": "2026-12-11T11:16:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[경제스냅] 토스뱅크, 유학생 송금 프로모션…1만원 지급·환율우대 70%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211049600002",
-      "published": "2026-12-11T09:46:39+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "동해시, 청년 창업 지원 나서…청년 가치 성장타운 입주자 모집",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211049100062",
-      "published": "2026-12-11T09:46:23+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한국경제硏·한중과기협력센터, 중국 과학기술 전망 서적 발간",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210154600003",
-      "published": "2026-12-11T06:00:07+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "北 과일가공품 '대동강' 국제상표 등록…中·러에 상표보호 요구",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210161900504",
-      "published": "2026-12-11T06:00:06+09:00"
     }
   ]
 }
