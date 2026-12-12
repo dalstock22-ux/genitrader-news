@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:37:57+09:00",
+  "updated": "2026-12-13T03:08:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -181,10 +181,24 @@
     },
     {
       "category": "경제·증시",
+      "title": "무역전쟁이 기업의 미래를 빼앗는 방식 [경제학 산책]﻿",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612099722i",
+      "published": "2026-12-12T13:00:03+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261211175700002",
       "published": "2026-12-12T13:00:01+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612125758i",
+      "published": "2026-12-12T12:57:34+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121153577",
       "published": "2026-12-11T21:13:30+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"펀치야, 잘 가\"…전 세계 울린 日 아기 원숭이, 세상 떠났다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121153597",
-      "published": "2026-12-11T20:51:22+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"30년새 5배 불어난 사슴\"…농작물 피해만 600억 달해",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121153117",
-      "published": "2026-12-11T20:39:34+09:00"
     }
   ]
 }
