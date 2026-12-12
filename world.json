@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:37+09:00",
+ "updated": "2026-12-13T07:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -19,6 +19,12 @@
    "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
    "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
    "k": "세르비아 폭발물 공장에서 폭발 사고로 11명 사망, 1,700명 이상 부상"
+  },
+  {
+   "s": "CNBC",
+   "t": "Trump signs funding bill to avoid government shutdown",
+   "u": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+   "k": "트럼프 대통령, 정부 업무 중단을 피하기 위한 예산안에 서명"
   },
   {
    "s": "CNBC",
@@ -52,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-   "u": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
-   "k": "영국 원자력청, '사이버 보안 사고'로 피해 입어"
+   "t": "Belgrade rallies to help victims of deadly factory explosions",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+   "k": "벨그라드, 치명적인 공장 폭발 사고 피해자 돕기 집회 열어"
   },
   {
    "s": "Arab News",
@@ -64,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "Fundraiser for family of Chinese chef killed on NYC subway tops US$12 million",
-   "u": "https://www.channelnewsasia.com/world/chinese-chef-fundraiser-subway-12-million-6712421",
-   "k": "뉴욕 지하철에서 살해된 중국인 셰프의 유가족을 위한 모금액이 1,200만 달러를 넘어섰습니다."
+   "t": "Commentary: Secret Santa - the best gifts to buy, according to economics",
+   "u": "https://www.channelnewsasia.com/commentary/christmas-gift-ideas-secret-santa-office-budget-economics-6710276",
+   "k": "해설: 시크릿 산타 - 경제학에 따르면 구매하기에 가장 좋은 선물"
   },
   {
    "s": "Straits Times",
-   "t": "Half-price pastries and mystery bags: Is rescuing surplus food actually worth it?",
-   "u": "https://www.straitstimes.com/business/half-price-pastries-and-mystery-bags-is-rescuing-surplus-food-actually-worth-it",
-   "k": "반값 페이스트리와 미스터리 백: 남은 음식을 구하는 것이 실제로 가치가 있을까요?"
+   "t": "Singapore bank stocks: Are they cheap now, or still expensive?",
+   "u": "https://www.straitstimes.com/business/singapore-bank-stocks-are-they-cheap-now-or-still-expensive",
+   "k": "싱가포르 은행주: 지금은 저렴한가요, 아니면 여전히 비싼가요?"
   },
   {
    "s": "Bangkok Post",
@@ -130,12 +136,6 @@
   },
   {
    "s": "CNBC",
-   "t": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-   "u": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "k": "스포츠 콤보부터 선거 계약까지, Kalshi의 대규모 블록 거래가 이루어지는 곳입니다."
-  },
-  {
-   "s": "CNBC",
    "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
    "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
@@ -166,15 +166,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran shuts down schools, offices as energy shortage bites",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-   "k": "이란, 에너지 부족으로 학교와 사무실 문 닫아"
+   "t": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+   "u": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+   "k": "영국 원자력청, '사이버 보안 사고'로 피해 입어"
   },
   {
    "s": "CNA",
-   "t": "Belgian government resigns after budget talks fail",
-   "u": "https://www.channelnewsasia.com/world/belgian-prime-minister-resign-budget-talks-fail-6712281",
-   "k": "벨기에 정부, 예산 협상 결렬 후 사임"
+   "t": "Fundraiser for family of Chinese chef killed on NYC subway tops US$12 million",
+   "u": "https://www.channelnewsasia.com/world/chinese-chef-fundraiser-subway-12-million-6712421",
+   "k": "뉴욕 지하철에서 살해된 중국인 셰프의 유가족을 위한 모금액이 1,200만 달러를 넘어섰습니다."
   },
   {
    "s": "Straits Times",
