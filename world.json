@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:08+09:00",
+ "updated": "2026-12-12T12:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -77,12 +77,6 @@
    "t": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
    "u": "https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil",
    "k": "나스닥, S&P 500 지수 상승 마감. 기술주 매도세 주춤, 유가 하락"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Tinder goes analogue with more dating events",
-   "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
-   "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
   },
   {
    "s": "Euronews",
@@ -176,6 +170,12 @@
    "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
    "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
    "k": "미 연준의 월러 이사, 트럼프 전 대통령의 금리 요구 이메일을 읽고 '삭제했다'고 밝혀"
+  },
+  {
+   "s": "Euronews",
+   "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
+   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
+   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
   }
  ]
 }
