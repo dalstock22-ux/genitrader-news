@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-13T04:37+09:00",
+ "updated": "2026-12-13T05:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVlMxZ29xWkd1cHFNRXowUk9pcllGZjhWOU0zMjVfOFRpbGtNNGlIY3ZVem02a0F2dDhtd3hveTZSd0Y5TWpxNnZkQ20tcy1iWkh6MEVVN3VWREdnaFU3alZxZnI3bEVV?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVlMxZ29xWkd1cHFNRXowUk9pcllGZjhWOU0zMjVfOFRpbGtNNGlIY3ZVem02a0F2dDhtd3hveTZSd0Y5TWpxNnZkQ20tcy1iWkh6MEVVN3VWREdnaFU3alZxZnI3bEVV?oc=5",
+   "k": "라이브 스트리밍이 Z세대에게 빈티지 샤넬과 다이아몬드를 팔 수 있을까요? 틱톡은 '그렇다'고 말합니다."
   },
   {
    "s": "BBC",
@@ -33,8 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories"
+   "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "k": "이란 전쟁으로 인해 미국 가정당 2,340달러의 비용이 소요되고 있습니다. 연준의 금리 인상은 상황을 악화시킬 수 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -57,7 +59,8 @@
   {
    "s": "Arab News",
    "t": "UK Atomic Energy Authority hit by cyber incident",
-   "u": "https://www.arabnews.com/world/uk-atomic-energy-authority-hit-by-cyber-incident-3016234"
+   "u": "https://www.arabnews.com/world/uk-atomic-energy-authority-hit-by-cyber-incident-3016234",
+   "k": "영국 원자력청, 사이버 사고로 피해 입어"
   },
   {
    "s": "CNA",
@@ -70,6 +73,12 @@
    "t": "Japanese online brokerage Rakuten Securities to pay 2.7 million clients US$12 each over data breach",
    "u": "https://www.straitstimes.com/business/japanese-online-brokerage-rakuten-securities-to-pay-2-7-million-clients-us12-each-over-data-breach",
    "k": "일본 온라인 증권사 라쿠텐증권, 데이터 유출로 고객 270만 명에게 각각 12달러 지급"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Tinder goes analogue with more dating events",
+   "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
+   "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
   },
   {
    "s": "Euronews",
@@ -116,7 +125,8 @@
   {
    "s": "BBC",
    "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-   "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+   "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+   "k": "세르비아 폭발물 공장에서 폭발 사고로 11명 사망, 1,700명 이상 부상"
   },
   {
    "s": "CNBC",
@@ -138,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-   "u": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-   "k": "메디케이드 취업 규칙 '유예 기간'으로 수백만 명이 당분간 건강보험을 유지할 수 있게 되었습니다."
+   "t": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+   "k": "만 65세 이상이신가요? 이 세금 감면 혜택을 받아 로스 IRA로 전환할 수 있는 기간이 2년 남았습니다."
   },
   {
    "s": "Moscow Times",
@@ -171,12 +181,6 @@
    "t": "Anthropic to join ​tech heavyweights in Nasdaq 100 on Dec 21",
    "u": "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21",
    "k": "Anthropic, 12월 21일 나스닥 100에 기술 대기업과 함께 합류 예정"
-  },
-  {
-   "s": "Euronews",
-   "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
-   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
-   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
   }
  ]
 }
