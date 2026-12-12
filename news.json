@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:37:58+09:00",
+  "updated": "2026-12-13T01:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -66,6 +66,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612115395i",
       "published": "2026-12-12T20:00:05+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "너도나도 심더니 '헐값' 됐는데 대반전…'이 과일' 무슨 일이 [프라이스&]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612125740i",
+      "published": "2026-12-12T20:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "불황에 더 잘 팔렸다…코스트코 '깜짝 실적'에도 웃지 못하는 이유",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121259397",
+      "published": "2026-12-12T19:55:46+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121151071",
       "published": "2026-12-11T17:49:28+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121151081",
-      "published": "2026-12-11T17:40:53+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "이스라엘, 아이젠코트號 출범…중동분쟁 변곡점 맞나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121150661",
-      "published": "2026-12-11T17:36:53+09:00"
     }
   ]
 }
