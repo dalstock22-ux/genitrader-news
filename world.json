@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:38+09:00",
+ "updated": "2026-12-12T12:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -52,9 +52,8 @@
   },
   {
    "s": "TASS",
-   "t": "Kherson Region boosts energy facility security with federal support — governor",
-   "u": "https://tass.com/politics/2233981",
-   "k": "헤르손주, 연방 정부의 지원을 받아 에너지 시설 보안 강화 — 주지사"
+   "t": "IMF deems Ukraine effectively insolvent without donor support — Reuters",
+   "u": "https://tass.com/world/2233989"
   },
   {
    "s": "Al Jazeera",
@@ -105,15 +104,13 @@
   },
   {
    "s": "SCMP",
-   "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
+   "t": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
+   "u": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy"
   },
   {
    "s": "Economic Times",
-   "t": "Rs 92 LPA to delivering pizzas: H'bad techie",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/hyderabad-techie-earning-rs-92-lakh-a-year-now-delivers-pizzas-wifes-rs-1-11-crore-job-also-gone-after-layoffs-family-considers-going-back-home/articleshow/136665989.cms",
-   "k": "연봉 920만 루피에서 피자 배달까지: 하이데라바드 IT 전문가"
+   "t": "PM cites UPI, smartphone growth in Toronto address",
+   "u": "https://economictimes.indiatimes.com/news/india/pm-modi-cites-upi-smartphone-growth-as-examples-of-indias-we-dream-we-deliver-vision-during-toronto-address/articleshow/136670859.cms"
   },
   {
    "s": "CNN",
@@ -164,9 +161,9 @@
   },
   {
    "s": "TASS",
-   "t": "Presidential envoy stresses importance of continued Russia-US dialogue for global security",
-   "u": "https://tass.com/politics/2233969",
-   "k": "러시아 대통령 특사, 세계 안보를 위한 한미 대화 지속의 중요성 강조"
+   "t": "Kherson Region boosts energy facility security with federal support — governor",
+   "u": "https://tass.com/politics/2233981",
+   "k": "헤르손주, 연방 정부의 지원을 받아 에너지 시설 보안 강화 — 주지사"
   },
   {
    "s": "CNA",
