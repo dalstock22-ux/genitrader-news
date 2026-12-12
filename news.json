@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:38:02+09:00",
+  "updated": "2026-12-13T02:07:58+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -143,6 +143,20 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261212036100055",
       "published": "2026-12-12T15:22:59+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121258247",
+      "published": "2026-12-12T15:15:23+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121148396",
+      "published": "2026-12-12T15:00:04+09:00"
     },
     {
       "category": "해외시장",
@@ -311,20 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261211174500003",
       "published": "2026-12-11T19:53:07+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "태광그룹, 케이조선 인수 철회",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121153101",
-      "published": "2026-12-11T19:47:47+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211137100003",
-      "published": "2026-12-11T18:00:02+09:00"
     }
   ]
 }
