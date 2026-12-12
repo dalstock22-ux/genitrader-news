@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:07:58+09:00",
+  "updated": "2026-12-13T02:37:57+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -159,11 +159,25 @@
       "published": "2026-12-12T15:00:04+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "주담대 한도로 좁아진 상급지 선택지, 이주비 승계로 넓힌다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612099656i",
+      "published": "2026-12-12T15:00:02+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "\"내가 지금 뭘 본 거지?\"…美 하늘에 집 한 채가 날아다녔다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121257927",
       "published": "2026-12-12T14:20:45+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"이게 된다고?\" 열일 영상 찍었을 뿐인데…4년차 알바의 '기적' [김소연의 얼굴전략]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612114294g",
+      "published": "2026-12-12T13:00:04+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121153117",
       "published": "2026-12-11T20:39:34+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"삼성이 선택한 이유는…\" 마케팅 전문가가 본 '갤럭시 이어폰'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121153097",
-      "published": "2026-12-11T20:04:04+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"회장에 밉보인 임원 지하주차장 근무\"…DL이앤씨노조 공개",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211174500003",
-      "published": "2026-12-11T19:53:07+09:00"
     }
   ]
 }
