@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:08+09:00",
+ "updated": "2026-12-13T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,21 +16,21 @@
   },
   {
    "s": "BBC",
-   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
+   "t": "Belgium's prime minister resigns after failed budget negotiations",
+   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+   "k": "벨기에 총리, 예산 협상 결렬 후 사임"
   },
   {
    "s": "CNBC",
-   "t": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-   "u": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-   "k": "AI 자금 조달 우려와 매파적인 연준이 주식을 강타하고 있습니다. 당사가 매수 및 매도하는 종목은 다음과 같습니다."
+   "t": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+   "u": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "k": "스포츠 콤보부터 선거 계약까지, Kalshi의 대규모 블록 거래가 이루어지는 곳입니다."
   },
   {
    "s": "CNBC",
-   "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-   "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "k": "시카고 연방준비은행 총재 굴스비, 인플레이션이 '악화'되고 있다고 우려"
+   "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
@@ -58,15 +58,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss",
-   "k": "독일 극우파, 테슬라가 작센-안할트주에 투자하려 한다고 밝혀"
+   "t": "Serbia factory blast: What we know about the disaster and its implications",
+   "u": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
+   "k": "세르비아 공장 폭발: 이번 재난과 그 여파에 대해 알려진 사실"
   },
   {
    "s": "Arab News",
-   "t": "Startup wrap: Fintech leads regional funding as startups look to new markets",
-   "u": "https://www.arabnews.com/startups/startup-wrap-fintech-leads-regional-funding-as-startups-look-to-new-markets-3016010",
-   "k": "스타트업 동향 요약: 스타트업이 새로운 시장을 모색하는 가운데 핀테크가 지역 투자 유치에서 선두를 달리고 있습니다."
+   "t": "Belgian PM to resubmit resignation over budget impasse",
+   "u": "https://www.arabnews.com/world/belgian-pm-to-resubmit-resignation-over-budget-impasse-3016220",
+   "k": "벨기에 총리, 예산안 교착 상태로 사임 의사 재표명"
   },
   {
    "s": "CNA",
@@ -129,16 +129,22 @@
    "k": "젠슨 황은 자신이 보안 허가를 받았는지 확신하지 못했습니다. 어떻게 그런 일이 가능할까요?"
   },
   {
-   "s": "CNBC",
-   "t": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
-   "u": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
-   "k": "2027년에 새로운 메디케이드 취업 규칙이 시행됩니다. 이에 영향을 받는 사람과 면제 대상이 될 수 있는 사람은 다음과 같습니다."
+   "s": "BBC",
+   "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+   "k": "'참사입니다': 세르비아 폭발물 공장에서 폭발이 발생한 순간"
   },
   {
    "s": "CNBC",
-   "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
+   "t": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+   "u": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+   "k": "AI 자금 조달 우려와 매파적인 연준이 주식을 강타하고 있습니다. 당사가 매수 및 매도하는 종목은 다음과 같습니다."
+  },
+  {
+   "s": "CNBC",
+   "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "k": "시카고 연방준비은행 총재 굴스비, 인플레이션이 '악화'되고 있다고 우려"
   },
   {
    "s": "Guardian",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
-   "u": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss",
-   "k": "미국이 이란의 에너지 부족과 정전을 비난하자 이란이 반격에 나섰다."
+   "t": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss",
+   "k": "독일 극우파, 테슬라가 작센-안할트주에 투자하려 한다고 밝혀"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia sends aid to crisis-hit communities",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-sends-aid-to-crisis-hit-communities-3016205",
-   "k": "사우디아라비아, 위기에 처한 지역사회에 구호품 지원"
-  },
-  {
-   "s": "CNA",
-   "t": "AI upends mathematics as machines tackle problems once reserved for humans",
-   "u": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951",
-   "k": "기계가 한때 인간의 영역이었던 문제를 해결하면서 AI가 수학의 판도를 뒤집다"
+   "t": "Startup wrap: Fintech leads regional funding as startups look to new markets",
+   "u": "https://www.arabnews.com/startups/startup-wrap-fintech-leads-regional-funding-as-startups-look-to-new-markets-3016010",
+   "k": "스타트업 동향 요약: 스타트업이 새로운 시장을 모색하는 가운데 핀테크가 지역 투자 유치에서 선두를 달리고 있습니다."
   }
  ]
 }
