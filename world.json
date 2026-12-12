@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:37+09:00",
+ "updated": "2026-12-12T14:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -51,12 +51,6 @@
    "k": "러시아 중앙은행, 해외 결제 규정 위반으로 라이파이젠에 과징금 부과"
   },
   {
-   "s": "TASS",
-   "t": "IMF deems Ukraine effectively insolvent without donor support — Reuters",
-   "u": "https://tass.com/world/2233989",
-   "k": "IMF, 우크라이나가 기부자 지원 없이는 사실상 파산 상태라고 판단 — 로이터 통신"
-  },
-  {
    "s": "Arab News",
    "t": "New technology targets heat-related limits on Saudi power lines https://arab.news/wfzva",
    "u": "https://www.arabnews.com/saudi-arabia/new-technology-targets-heat-related-limits-on-saudi-power-lines-httpsarabnewswfzva-3016173",
@@ -64,15 +58,15 @@
   },
   {
    "s": "CNA",
-   "t": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
-   "u": "https://www.channelnewsasia.com/business/anthropic-join-tech-heavyweights-in-nasdaq-100-december-21-6711696",
-   "k": "Anthropic, 12월 21일 나스닥 100에 기술 대기업과 함께 상장 예정"
+   "t": "Japan sets US$410 billion defence plan as US presses allies for more",
+   "u": "https://www.channelnewsasia.com/east-asia/japan-410-billion-defence-plan-military-6710676",
+   "k": "미국이 동맹국에 더 많은 방위비를 요구하는 가운데 일본이 4,100억 달러 규모의 방위 계획을 수립하다"
   },
   {
    "s": "Straits Times",
-   "t": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-   "u": "https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil",
-   "k": "나스닥, S&P 500 지수 상승 마감. 기술주 매도세 주춤, 유가 하락"
+   "t": "Anthropic to join ​tech heavyweights in Nasdaq 100 on Dec 21",
+   "u": "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21",
+   "k": "Anthropic, 12월 21일 나스닥 100에 기술 대기업과 함께 합류 예정"
   },
   {
    "s": "Bangkok Post",
@@ -159,28 +153,34 @@
    "k": "루크오일, 이라크 대형 유전 지분 쉐브론에 매각"
   },
   {
-   "s": "TASS",
-   "t": "Kherson Region boosts energy facility security with federal support — governor",
-   "u": "https://tass.com/politics/2233981",
-   "k": "헤르손주, 연방 정부의 지원을 받아 에너지 시설 보안 강화 — 주지사"
-  },
-  {
-   "s": "CNA",
-   "t": "US stocks end mostly higher and bonds gain as oil drops",
-   "u": "https://www.channelnewsasia.com/business/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops-6709266",
-   "k": "미국 주식은 대부분 상승 마감하고, 유가가 하락하면서 채권은 상승"
-  },
-  {
    "s": "Straits Times",
-   "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
-   "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
-   "k": "미 연준의 월러 이사, 트럼프 전 대통령의 금리 요구 이메일을 읽고 '삭제했다'고 밝혀"
+   "t": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+   "u": "https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil",
+   "k": "나스닥, S&P 500 지수 상승 마감. 기술주 매도세 주춤, 유가 하락"
   },
   {
    "s": "Bangkok Post",
    "t": "KTB targets regional trade for growth",
    "u": "https://www.bangkokpost.com/business/general/3371015/ktb-targets-regional-trade-for-growth",
    "k": "KTB, 성장을 위해 지역 무역에 초점"
+  },
+  {
+   "s": "Euronews",
+   "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
+   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
+   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Argentina’s beaten-down stocks get second look from investors",
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-beaten-down-stocks-get-second-look-from-investors.phtml",
+   "k": "아르헨티나의 하락세를 보이는 주식, 투자자들의 재평가 대상이 되다"
+  },
+  {
+   "s": "SCMP",
+   "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
   }
  ]
 }
