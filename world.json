@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:08+09:00",
+ "updated": "2026-12-12T14:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -51,6 +51,12 @@
    "k": "러시아 중앙은행, 해외 결제 규정 위반으로 라이파이젠에 과징금 부과"
   },
   {
+   "s": "TASS",
+   "t": "IMF deems Ukraine effectively insolvent without donor support — Reuters",
+   "u": "https://tass.com/world/2233989",
+   "k": "IMF, 우크라이나가 기부자 지원 없이는 사실상 파산 상태라고 판단 — 로이터 통신"
+  },
+  {
    "s": "Arab News",
    "t": "New technology targets heat-related limits on Saudi power lines https://arab.news/wfzva",
    "u": "https://www.arabnews.com/saudi-arabia/new-technology-targets-heat-related-limits-on-saudi-power-lines-httpsarabnewswfzva-3016173",
@@ -100,15 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "PM cites UPI, smartphone growth in Toronto address",
-   "u": "https://economictimes.indiatimes.com/news/india/pm-modi-cites-upi-smartphone-growth-as-examples-of-indias-we-dream-we-deliver-vision-during-toronto-address/articleshow/136670859.cms",
-   "k": "총리, 토론토 연설에서 UPI, 스마트폰 보급률 증가 언급"
-  },
-  {
-   "s": "CNN",
-   "t": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiNkJkZDZGalQ3TExPVW9HcUg2NUpXX3R3cHR3QThWcW5lS0EybUdTdFBVVTZmLUJiX05kUC15SnZldG1nelEtYmZ2WGRTZk9OQjVodkpmeTV1RTVTNjhEOFFSeWtMQW1CVThjZEh3Zm5rdDN2OE9fTEQ5cUhYZw?oc=5",
-   "k": "럿닉, 칩이 중국으로 유출된 데 대한 비난을 피하기 위해 베센트 지목"
+   "t": "SCSS vs 5-year FD: Interest from Rs 30L investment",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/scss-vs-senior-citizen-fd-what-rs-30-investment-gives-you-in-5-years-see-quarterly-income-comparisons/articleshow/136653513.cms",
+   "k": "SCSS vs 5년 만기 정기예금: 300만 루피 투자 시 이자"
   },
   {
    "s": "CNN",
@@ -153,6 +153,12 @@
    "k": "루크오일, 이라크 대형 유전 지분 쉐브론에 매각"
   },
   {
+   "s": "TASS",
+   "t": "Kherson Region boosts energy facility security with federal support — governor",
+   "u": "https://tass.com/politics/2233981",
+   "k": "헤르손주, 연방 정부의 지원을 받아 에너지 시설 보안 강화 — 주지사"
+  },
+  {
    "s": "Straits Times",
    "t": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
    "u": "https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil",
@@ -175,12 +181,6 @@
    "t": "Argentina’s beaten-down stocks get second look from investors",
    "u": "https://www.batimes.com.ar/news/economy/argentinas-beaten-down-stocks-get-second-look-from-investors.phtml",
    "k": "아르헨티나의 하락세를 보이는 주식, 투자자들의 재평가 대상이 되다"
-  },
-  {
-   "s": "SCMP",
-   "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
   }
  ]
 }
