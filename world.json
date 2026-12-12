@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:08+09:00",
+ "updated": "2026-12-12T22:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -39,9 +39,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Congress avoided a government shutdown — but get ready for more budget battles next year",
-   "u": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-   "k": "의회는 정부 셧다운을 막을 준비가 되어 있는 것으로 보이지만, 내년에는 더 많은 예산 논쟁이 있을 것으로 예상됩니다."
+   "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
+   "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -57,9 +57,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Large blasts in explosives factory near Belgrade",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
-   "k": "베오그라드 인근 폭발물 공장에서 대규모 폭발 발생"
+   "t": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
+   "u": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -76,12 +75,6 @@
    "t": "Japanese online brokerage Rakuten Securities to pay 2.7 million clients US$12 each over data breach",
    "u": "https://www.straitstimes.com/business/japanese-online-brokerage-rakuten-securities-to-pay-2-7-million-clients-us12-each-over-data-breach",
    "k": "일본 온라인 증권사 라쿠텐증권, 데이터 유출로 고객 270만 명에게 각각 12달러 지급"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Tinder goes analogue with more dating events",
-   "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
-   "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
   },
   {
    "s": "Euronews",
@@ -149,9 +142,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
+   "t": "The next stock-market winners are already revealing themselves. Here’s where to look.",
+   "u": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -167,15 +159,20 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Serbia live: Blasts tear through explosives factory, several killed",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-   "k": "세르비아 실시간 소식: 폭발물 공장 폭발로 1명 사망, 수백 명 부상"
+   "t": "Tunisians rally in four regions for jobs, freedom and dialogue",
+   "u": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "Saudi banks poised to lead Kingdom’s global brand expansion: Brand Finance official",
    "u": "https://www.arabnews.com/business/saudi-banks-poised-to-lead-kingdoms-global-brand-expansion-brand-finance-official-3014623",
    "k": "사우디아라비아 은행들이 왕국의 글로벌 브랜드 확장을 주도할 준비를 마쳤다 - Brand Finance 관계자"
+  },
+  {
+   "s": "CNA",
+   "t": "AI upends mathematics as machines tackle problems once reserved for humans",
+   "u": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951",
+   "k": "기계가 한때 인간의 영역이었던 문제를 해결하면서 AI가 수학의 판도를 뒤집다"
   }
  ]
 }
