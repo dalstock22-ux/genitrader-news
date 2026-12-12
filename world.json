@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:37+09:00",
+ "updated": "2026-12-12T22:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-   "u": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-   "k": "미국 연구원이 밝힌 바에 따르면, 국경 사이버 보안 결함으로 인해 샘 알트먼, 빌 게이츠, 영국 왕실의 여권 데이터가 유출되었습니다."
+   "t": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+   "u": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html"
   },
   {
    "s": "CNBC",
@@ -64,15 +63,13 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi banks poised to lead Kingdom’s global brand expansion: Brand Finance official",
-   "u": "https://www.arabnews.com/business/saudi-banks-poised-to-lead-kingdoms-global-brand-expansion-brand-finance-official-3014623",
-   "k": "사우디아라비아 은행들이 왕국의 글로벌 브랜드 확장을 주도할 준비를 마쳤다 - Brand Finance 관계자"
+   "t": "Saudi Arabia sends aid to crisis-hit communities",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-sends-aid-to-crisis-hit-communities-3016205"
   },
   {
    "s": "CNA",
-   "t": "AI upends mathematics as machines tackle problems once reserved for humans",
-   "u": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951",
-   "k": "기계가 한때 인간의 영역이었던 문제를 해결하면서 AI가 수학의 판도를 뒤집다"
+   "t": "UK Atomic Energy Authority hit by cyber incident, FT reports",
+   "u": "https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-ft-reports-6712016"
   },
   {
    "s": "Straits Times",
@@ -112,9 +109,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Banks offer up to 7.7% FD rate after Dec revision",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/fd-interest-rates-revised-in-december-2026-icici-bank-canara-bank-federal-bank-and-more-these-6-banks-now-offer-up-to-7-70-interest-to-senior-citizens/articleshow/136656661.cms",
-   "k": "은행, 12월 금리 조정 후 최대 7.7%의 정기예금 금리 제공"
+   "t": "ES 26-27 guide: GDP is rising. are jobs catching up?",
+   "u": "https://economictimes.indiatimes.com/budget-2026/budget-faqs/economic-survey-2026-27-gdp-is-growing-but-are-enough-jobs-being-created-how-to-read-unemployment-inflation-and-other-key-numbers-in-the-annual-report-before-union-budget-2027-28/articleshow/136680300.cms"
   },
   {
    "s": "CNN",
@@ -136,9 +132,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-   "u": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-   "k": "미국 최대 중고차 경매 업체가 Carvana를 걱정하지 않는 이유"
+   "t": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+   "u": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
   },
   {
    "s": "CNBC",
@@ -178,9 +173,9 @@
   },
   {
    "s": "Arab News",
-   "t": "From banned cinemas to a billion-riyal box office: Saudi Arabia’s remarkable film revolution",
-   "u": "https://www.arabnews.com/saudi-arabia/from-banned-cinemas-to-a-billion-riyal-box-office-saudi-arabias-remarkable-film-revolution-3016118",
-   "k": "금지된 영화관에서 10억 리얄의 흥행 수익까지: 사우디아라비아의 놀라운 영화 혁명"
+   "t": "Saudi banks poised to lead Kingdom’s global brand expansion: Brand Finance official",
+   "u": "https://www.arabnews.com/business/saudi-banks-poised-to-lead-kingdoms-global-brand-expansion-brand-finance-official-3014623",
+   "k": "사우디아라비아 은행들이 왕국의 글로벌 브랜드 확장을 주도할 준비를 마쳤다 - Brand Finance 관계자"
   }
  ]
 }
