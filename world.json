@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-12T11:08+09:00",
+ "updated": "2026-12-12T11:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "NBC’s 100th anniversary special omits ‘The Apprentice,’ the hit that made Trump a TV star",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ1hvalZsY0dIRWV4bnd3cVpMZUFNY25lMEs2Z2k4akVlN1N5STU0MEVWcFkzQmpTd3oyOG9fd3hkR09IZTFTdDNUcmRYdzljQ2dfTnA4QkdSM0I0VTQyQlgtSEN3UXRua01lVlR2N2RsdUtja2s0S3lmNGdVTEs3NURPVC1Fdw?oc=5",
+   "k": "NBC의 100주년 특집에서 트럼프를 TV 스타로 만든 히트작 '어프렌티스'가 빠졌습니다."
+  },
   {
    "s": "BBC",
    "t": "Ryanair reports data breach, affecting half a million passengers",
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +64,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Spain sends more gas to France in first eight days of December than in previous two months",
-   "u": "https://www.arabnews.com/world/spain-sends-more-gas-to-france-in-first-eight-days-of-december-than-in-previous-two-months-3016155",
-   "k": "스페인은 12월 첫 8일 동안 지난 2개월 동안보다 더 많은 가스를 프랑스에 공급했습니다."
+   "t": "New technology targets heat-related limits on Saudi power lines https://arab.news/wfzva",
+   "u": "https://www.arabnews.com/saudi-arabia/new-technology-targets-heat-related-limits-on-saudi-power-lines-httpsarabnewswfzva-3016173"
   },
   {
    "s": "CNA",
@@ -111,6 +116,17 @@
    "k": "연봉 920만 루피에서 피자 배달까지: 하이데라바드 IT 전문가"
   },
   {
+   "s": "CNN",
+   "t": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiNkJkZDZGalQ3TExPVW9HcUg2NUpXX3R3cHR3QThWcW5lS0EybUdTdFBVVTZmLUJiX05kUC15SnZldG1nelEtYmZ2WGRTZk9OQjVodkpmeTV1RTVTNjhEOFFSeWtMQW1CVThjZEh3Zm5rdDN2OE9fTEQ5cUhYZw?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "Netflix beats out Fox to US World Cup TV rights in 2030 and 2034",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0cxczgtMXNGc3VFZTNRYlc4M0dreFc0cUR3UE1KTUVPOWJXanRhYzk1clBBUFRyRjFJZWJKNTB0U08xTVlEZ21BTFJpVk5mUEJsMnVMOUFFQ2lZUGY2UFlXWllreW9mOFlLVExrM1V5bEVjRkFqTU9RNzJVWEJWOQ?oc=5",
+   "k": "넷플릭스가 2030년과 2034년 미국 월드컵 TV 중계권을 놓고 폭스(Fox)를 제쳤습니다."
+  },
+  {
    "s": "BBC",
    "t": "Jensen Huang was unsure if he had security clearance. How is that possible?",
    "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
@@ -136,9 +152,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "u": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-   "k": "S&P 500 지수가 이번 주 하락한 가운데 5% 이상 상승한 19개 종목"
+   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -163,24 +179,6 @@
    "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
    "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
    "k": "미 연준의 월러 이사, 트럼프 전 대통령의 금리 요구 이메일을 읽고 '삭제했다'고 밝혀"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "KTB targets regional trade for growth",
-   "u": "https://www.bangkokpost.com/business/general/3371015/ktb-targets-regional-trade-for-growth",
-   "k": "KTB, 성장을 위해 지역 무역에 초점"
-  },
-  {
-   "s": "Euronews",
-   "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
-   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
-   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
-  },
-  {
-   "s": "MercoPress",
-   "t": "Why Brand Strategy Matters When Entering New Markets",
-   "u": "https://en.mercopress.com/2026/12/11/why-brand-strategy-matters-when-entering-new-markets?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "신규 시장 진출 시 브랜드 전략이 중요한 이유"
   }
  ]
 }
