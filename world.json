@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:37+09:00",
+ "updated": "2026-12-12T10:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-   "u": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-   "k": "넷플릭스가 아마존, 폭스-유니비전을 제치고 2030년 및 2034년 월드컵 미국 내 중계권을 확보했습니다."
+   "t": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+   "u": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "k": "미 대법원, 뉴욕·네바다주에서 트럼프가 임명한 검사들에 대한 논쟁 심리 예정"
   },
   {
    "s": "CNBC",
@@ -135,16 +135,10 @@
    "k": "젠슨 황은 자신이 보안 허가를 받았는지 확신하지 못했습니다. 어떻게 그런 일이 가능할까요?"
   },
   {
-   "s": "BBC",
-   "t": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-   "k": "황 대표, 밀수 우려 속 칩 판매 모델 전면 개편 예고"
-  },
-  {
    "s": "CNBC",
-   "t": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-   "u": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-   "k": "엔비디아 위기가 심화됨에 따라 황 회장의 복귀에 대한 트럼프의 역할이 더욱 주목받고 있습니다."
+   "t": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+   "u": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "k": "넷플릭스가 아마존, 폭스-유니비전을 제치고 2030년 및 2034년 월드컵 미국 내 중계권을 확보했습니다."
   },
   {
    "s": "CNBC",
@@ -181,6 +175,12 @@
    "t": "EU targets Russian athletes in new sanctions",
    "u": "https://www.channelnewsasia.com/world/eu-targets-russian-athletes-in-new-sanctions-6711406",
    "k": "EU, 새로운 제재로 러시아 선수들 겨냥"
+  },
+  {
+   "s": "Straits Times",
+   "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
+   "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
+   "k": "미 연준의 월러 이사, 트럼프 전 대통령의 금리 요구 이메일을 읽고 '삭제했다'고 밝혀"
   }
  ]
 }
