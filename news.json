@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:08:04+09:00",
+  "updated": "2026-12-12T20:07:58+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,41 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121259157",
+      "published": "2026-12-12T19:20:59+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "개발협력학회 동계학술대회…\"지역 주체성·현장 중심 연대로\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212043500371",
+      "published": "2026-12-12T18:32:04+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"남편이 성적으로 집착한다\"…상사 아내가 보낸 사진 100여장 보니 [김대영의 노무스쿨]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612114929g",
+      "published": "2026-12-12T18:00:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "소음 소송 당한 머스크…만리장성보다 높은 방음벽 짓는다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121258857",
+      "published": "2026-12-12T17:39:57+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "240억 주고 산 이병헌 빌딩…\"330억 간다\"더니 지금은 [집코노미-핫!부동산]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121258547",
+      "published": "2026-12-12T16:35:31+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "'매도의 신' 조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121149591",
       "published": "2026-12-11T17:15:52+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "연희동에 모아타운 550가구 짓는다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121149641",
-      "published": "2026-12-11T17:15:03+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "장기 공실이었는데…'244억' 손예진 역삼동 빌딩 반전 근황 [집코노미-핫!부동산]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612114372H",
-      "published": "2026-12-11T15:29:55+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "건설기업노조 DL이앤씨 지부 \"건설 현장 안전감시단을 퇴사 압박 도구로 악용\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612114367i",
-      "published": "2026-12-11T15:06:36+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121145536",
-      "published": "2026-12-11T14:52:41+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "박상신 DL이앤씨 대표, '심야 소집' 논란 사과…\"책임 있게 변화\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121145166",
-      "published": "2026-12-11T14:43:16+09:00"
     }
   ]
 }
