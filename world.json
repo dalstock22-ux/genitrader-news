@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:07+09:00",
+ "updated": "2026-12-13T07:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-   "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "k": "이란 전쟁으로 인해 미국 가정당 2,340달러의 비용이 소요되고 있습니다. 연준의 금리 인상은 상황을 악화시킬 수 있습니다."
+   "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+   "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "UK Atomic Energy Authority hit by cyber incident",
-   "u": "https://www.arabnews.com/world/uk-atomic-energy-authority-hit-by-cyber-incident-3016234",
-   "k": "영국 원자력청, 사이버 사고로 피해 입어"
+   "t": "Syria moving from crisis to recovery and reconstruction, UN envoy tells Security Council",
+   "u": "https://www.arabnews.com/middle-east/syria-moving-from-crisis-to-recovery-and-reconstruction-un-envoy-tells-security-council-3016255",
+   "k": "유엔 특사가 안전보장이사회에 시리아가 위기에서 회복과 재건으로 나아가고 있다고 전했습니다."
   },
   {
    "s": "CNA",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-   "k": "만 65세 이상이신가요? 이 세금 감면 혜택을 받아 로스 IRA로 전환할 수 있는 기간이 2년 남았습니다."
+   "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "k": "이란 전쟁으로 인해 미국 가정당 2,340달러의 비용이 소요되고 있습니다. 연준의 금리 인상은 상황을 악화시킬 수 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -171,16 +171,16 @@
    "k": "영국 원자력청, '사이버 보안 사고'로 피해 입어"
   },
   {
+   "s": "Arab News",
+   "t": "UK Atomic Energy Authority hit by cyber incident",
+   "u": "https://www.arabnews.com/world/uk-atomic-energy-authority-hit-by-cyber-incident-3016234",
+   "k": "영국 원자력청, 사이버 사고로 피해 입어"
+  },
+  {
    "s": "CNA",
    "t": "Fundraiser for family of Chinese chef killed on NYC subway tops US$12 million",
    "u": "https://www.channelnewsasia.com/world/chinese-chef-fundraiser-subway-12-million-6712421",
    "k": "뉴욕 지하철에서 살해된 중국인 셰프의 유가족을 위한 모금액이 1,200만 달러를 넘어섰습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "19-year-old turns Pokemon passion into trading card business",
-   "u": "https://www.straitstimes.com/business/invest/from-saving-888-for-hongbao-for-her-grandmother-to-running-a-pokemon-card-business",
-   "k": "19세 청년, 포켓몬에 대한 열정을 트레이딩 카드 사업으로 전환"
   }
  ]
 }
