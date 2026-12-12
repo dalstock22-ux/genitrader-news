@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:37+09:00",
+ "updated": "2026-12-13T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,9 +46,8 @@
   },
   {
    "s": "TASS",
-   "t": "Serbian military counterintelligence joins investigation into explosion at munitions plant",
-   "u": "https://tass.com/emergencies/2234125",
-   "k": "세르비아 군사 방첩부, 탄약 공장 폭발 사건 조사에 참여"
+   "t": "Russian Film Festival in Paris is important diplomatic event, says Russian embassy",
+   "u": "https://tass.com/society/2234149"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +69,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "Japanese online brokerage Rakuten Securities to pay 2.7 million clients US$12 each over data breach",
-   "u": "https://www.straitstimes.com/business/japanese-online-brokerage-rakuten-securities-to-pay-2-7-million-clients-us12-each-over-data-breach",
-   "k": "일본 온라인 증권사 라쿠텐증권, 데이터 유출로 고객 270만 명에게 각각 12달러 지급"
+   "t": "19-year-old turns Pokemon passion into trading card business",
+   "u": "https://www.straitstimes.com/business/invest/from-saving-888-for-hongbao-for-her-grandmother-to-running-a-pokemon-card-business"
   },
   {
    "s": "Bangkok Post",
@@ -159,6 +157,12 @@
    "k": "루크오일, 이라크 대형 유전 지분 쉐브론에 매각"
   },
   {
+   "s": "TASS",
+   "t": "Serbian military counterintelligence joins investigation into explosion at munitions plant",
+   "u": "https://tass.com/emergencies/2234125",
+   "k": "세르비아 군사 방첩부, 탄약 공장 폭발 사건 조사에 참여"
+  },
+  {
    "s": "Al Jazeera",
    "t": "Iran shuts down schools, offices as energy shortage bites",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
@@ -172,15 +176,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "Anthropic to join ​tech heavyweights in Nasdaq 100 on Dec 21",
-   "u": "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21",
-   "k": "Anthropic, 12월 21일 나스닥 100에 기술 대기업과 함께 합류 예정"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "KTB targets regional trade for growth",
-   "u": "https://www.bangkokpost.com/business/general/3371015/ktb-targets-regional-trade-for-growth",
-   "k": "KTB, 성장을 위해 지역 무역에 초점"
+   "t": "Half-price pastries and mystery bags: Is rescuing surplus food actually worth it?",
+   "u": "https://www.straitstimes.com/business/half-price-pastries-and-mystery-bags-is-rescuing-surplus-food-actually-worth-it"
   }
  ]
 }
