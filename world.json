@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:08+09:00",
+ "updated": "2026-12-13T06:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "Belgium's prime minister resigns after failed budget negotiations",
-   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-   "k": "벨기에 총리, 예산 협상 결렬 후 사임"
+   "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+   "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+   "k": "세르비아 폭발물 공장에서 폭발 사고로 11명 사망, 1,700명 이상 부상"
   },
   {
    "s": "CNBC",
@@ -47,7 +47,8 @@
   {
    "s": "TASS",
    "t": "Russian Film Festival in Paris is important diplomatic event, says Russian embassy",
-   "u": "https://tass.com/society/2234149"
+   "u": "https://tass.com/society/2234149",
+   "k": "러시아 대사관, 파리 러시아 영화제는 중요한 외교 행사라고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -69,8 +70,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "19-year-old turns Pokemon passion into trading card business",
-   "u": "https://www.straitstimes.com/business/invest/from-saving-888-for-hongbao-for-her-grandmother-to-running-a-pokemon-card-business"
+   "t": "Half-price pastries and mystery bags: Is rescuing surplus food actually worth it?",
+   "u": "https://www.straitstimes.com/business/half-price-pastries-and-mystery-bags-is-rescuing-surplus-food-actually-worth-it",
+   "k": "반값 페이스트리와 미스터리 백: 남은 음식을 구하는 것이 실제로 가치가 있을까요?"
   },
   {
    "s": "Bangkok Post",
@@ -122,9 +124,9 @@
   },
   {
    "s": "BBC",
-   "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-   "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
-   "k": "세르비아 폭발물 공장에서 폭발 사고로 11명 사망, 1,700명 이상 부상"
+   "t": "Belgium's prime minister resigns after failed budget negotiations",
+   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+   "k": "벨기에 총리, 예산 협상 결렬 후 사임"
   },
   {
    "s": "CNBC",
@@ -176,8 +178,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Half-price pastries and mystery bags: Is rescuing surplus food actually worth it?",
-   "u": "https://www.straitstimes.com/business/half-price-pastries-and-mystery-bags-is-rescuing-surplus-food-actually-worth-it"
+   "t": "19-year-old turns Pokemon passion into trading card business",
+   "u": "https://www.straitstimes.com/business/invest/from-saving-888-for-hongbao-for-her-grandmother-to-running-a-pokemon-card-business",
+   "k": "19세 청년, 포켓몬에 대한 열정을 트레이딩 카드 사업으로 전환"
   }
  ]
 }
