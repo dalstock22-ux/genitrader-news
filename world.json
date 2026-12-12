@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-13T00:07+09:00",
+ "updated": "2026-12-13T00:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "His reality TV antics were mocked. Now, they power his real estate empire",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmZJQlRlTlp1MlB1c2RuZWJ6WFFTRnM1Y1ZDQ3M5bWl3TThzelkydzlsTV9mUHJ4ckF3cnEwNU5tZlJjeHZVZjhQUnNPWGxPX00wV1AwRTJqdTk4dFUzRTdMYkpFdVMybGJqUlRMMVVjZ3pMMGw0MEpxS0NfVllxTi1R?oc=5",
-   "k": "그의 리얼리티 TV 쇼에서의 기행은 조롱을 받았습니다. 이제는 그의 부동산 제국을 이끄는 원동력이 되었습니다."
+   "t": "Airlines say data from over half a million customers has been compromised",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11YXRQM0NIbEtreXBEaXlKZGYzYkFMajE2eHNNR0lON3RCUDFEakpELTBjQ1BtaVFydmN0b1lRbzU1U0I4LXB4ZWh6MFpVTWNYV2g1QVA0UllmOWlKc1ROT0RDN2JaMWhxRG9xenFsbC1NUG9RM0FvamNaRHNMMm8?oc=5"
   },
   {
    "s": "BBC",
@@ -40,9 +39,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "t": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+   "u": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+   "k": "상사가 점심을 사겠다고 합니다. 54달러짜리 랍스터 샐러드를 주문하는 것이 무례한 행동인가요?"
   },
   {
    "s": "Moscow Times",
@@ -64,9 +63,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia sends aid to crisis-hit communities",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-sends-aid-to-crisis-hit-communities-3016205",
-   "k": "사우디아라비아, 위기에 처한 지역사회에 구호품 지원"
+   "t": "Startup wrap: Fintech leads regional funding as startups look to new markets",
+   "u": "https://www.arabnews.com/startups/startup-wrap-fintech-leads-regional-funding-as-startups-look-to-new-markets-3016010"
   },
   {
    "s": "CNA",
@@ -118,9 +116,9 @@
   },
   {
    "s": "CNN",
-   "t": "Can influencers make people love AI, or will AI make people hate influencers?",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOVnIyMFkwcTV6enQ2eFh4SDZxUlhmMHdpT1pVWUJyUTl6ZC1VRnZwOEtvWWpROFNuSUI1ZEswUkFVWTdEZzluRWdlb21VemhCbGFwVnc1YldMOU9Rc0wzOHZKVkFqWHdYcmFrRFp6TnJMYWUzbkE?oc=5",
-   "k": "인플루언서가 사람들에게 AI를 좋아하게 만들 수 있을까요? 아니면 AI가 사람들에게 인플루언서를 싫어하게 만들까요?"
+   "t": "His reality TV antics were mocked. Now, they power his real estate empire",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmZJQlRlTlp1MlB1c2RuZWJ6WFFTRnM1Y1ZDQ3M5bWl3TThzelkydzlsTV9mUHJ4ckF3cnEwNU5tZlJjeHZVZjhQUnNPWGxPX00wV1AwRTJqdTk4dFUzRTdMYkpFdVMybGJqUlRMMVVjZ3pMMGw0MEpxS0NfVllxTi1R?oc=5",
+   "k": "그의 리얼리티 TV 쇼에서의 기행은 조롱을 받았습니다. 이제는 그의 부동산 제국을 이끄는 원동력이 되었습니다."
   },
   {
    "s": "BBC",
@@ -154,9 +152,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
+   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -178,9 +176,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi banks poised to lead Kingdom’s global brand expansion: Brand Finance official",
-   "u": "https://www.arabnews.com/business/saudi-banks-poised-to-lead-kingdoms-global-brand-expansion-brand-finance-official-3014623",
-   "k": "사우디아라비아 은행들이 왕국의 글로벌 브랜드 확장을 주도할 준비를 마쳤다 - Brand Finance 관계자"
+   "t": "Saudi Arabia sends aid to crisis-hit communities",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-sends-aid-to-crisis-hit-communities-3016205",
+   "k": "사우디아라비아, 위기에 처한 지역사회에 구호품 지원"
   }
  ]
 }
