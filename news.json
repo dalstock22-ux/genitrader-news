@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:37:57+09:00",
+  "updated": "2026-12-13T05:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -244,10 +244,24 @@
     },
     {
       "category": "경제·증시",
+      "title": "글로벌 방산 전문가들 서울 집결…\"유럽 재무장에 K방산 역할 커질 것\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612125628i",
+      "published": "2026-12-12T09:14:31+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261211175600003",
       "published": "2026-12-12T09:05:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612125609i",
+      "published": "2026-12-12T09:02:03+09:00"
     },
     {
       "category": "해외시장",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612125431i",
       "published": "2026-12-12T00:29:39+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "웰스파고 “S&P500 7400선 돌파 전까지 매도세 지속”",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612125429i",
-      "published": "2026-12-12T00:03:49+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "엔비디아, 지금 살 때?…테슬라 로보택시 2030년 긍정 전망 [월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612125426i",
-      "published": "2026-12-12T00:02:45+09:00"
     }
   ]
 }
