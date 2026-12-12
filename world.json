@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-13T04:07+09:00",
+ "updated": "2026-12-13T04:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Airlines say data from over half a million customers has been compromised",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlZ1SGVrOXpRT3NzX1ZhMjUtbkJkbFdJZ28tMVdQNU1tMVA3RDhJZFVBNlEyMUUyRjBXQTlLM0RBREQySUdVT05GbHZ5aUtGanJjdGluVG05Y2pmVFkzQURFZjZITlN4c2ZGWTdjbVFPd1d5Ymh2UzhFVG9KVU10aTRISWw?oc=5",
-   "k": "항공사 측은 50만 명 이상의 고객 데이터가 유출되었다고 밝혔습니다."
+   "t": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVlMxZ29xWkd1cHFNRXowUk9pcllGZjhWOU0zMjVfOFRpbGtNNGlIY3ZVem02a0F2dDhtd3hveTZSd0Y5TWpxNnZkQ20tcy1iWkh6MEVVN3VWREdnaFU3alZxZnI3bEVV?oc=5"
   },
   {
    "s": "BBC",
@@ -22,12 +21,6 @@
   },
   {
    "s": "CNBC",
-   "t": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-   "u": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "k": "스포츠 콤보부터 선거 계약까지, Kalshi의 대규모 블록 거래가 이루어지는 곳입니다."
-  },
-  {
-   "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
    "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
@@ -40,9 +33,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-   "u": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-   "k": "메디케이드 취업 규칙 '유예 기간'으로 수백만 명이 당분간 건강보험을 유지할 수 있게 되었습니다."
+   "t": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -64,9 +56,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Belgian PM to resubmit resignation over budget impasse",
-   "u": "https://www.arabnews.com/world/belgian-pm-to-resubmit-resignation-over-budget-impasse-3016220",
-   "k": "벨기에 총리, 예산안 교착 상태로 사임 의사 재표명"
+   "t": "UK Atomic Energy Authority hit by cyber incident",
+   "u": "https://www.arabnews.com/world/uk-atomic-energy-authority-hit-by-cyber-incident-3016234"
   },
   {
    "s": "CNA",
@@ -79,12 +70,6 @@
    "t": "Japanese online brokerage Rakuten Securities to pay 2.7 million clients US$12 each over data breach",
    "u": "https://www.straitstimes.com/business/japanese-online-brokerage-rakuten-securities-to-pay-2-7-million-clients-us12-each-over-data-breach",
    "k": "일본 온라인 증권사 라쿠텐증권, 데이터 유출로 고객 270만 명에게 각각 12달러 지급"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Tinder goes analogue with more dating events",
-   "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
-   "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
   },
   {
    "s": "Euronews",
@@ -118,9 +103,9 @@
   },
   {
    "s": "CNN",
-   "t": "His reality TV antics were mocked. Now, they power his real estate empire",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmZJQlRlTlp1MlB1c2RuZWJ6WFFTRnM1Y1ZDQ3M5bWl3TThzelkydzlsTV9mUHJ4ckF3cnEwNU5tZlJjeHZVZjhQUnNPWGxPX00wV1AwRTJqdTk4dFUzRTdMYkpFdVMybGJqUlRMMVVjZ3pMMGw0MEpxS0NfVllxTi1R?oc=5",
-   "k": "그의 리얼리티 TV 쇼에서의 기행은 조롱을 받았습니다. 이제는 그의 부동산 제국을 이끄는 원동력이 되었습니다."
+   "t": "Airlines say data from over half a million customers has been compromised",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlZ1SGVrOXpRT3NzX1ZhMjUtbkJkbFdJZ28tMVdQNU1tMVA3RDhJZFVBNlEyMUUyRjBXQTlLM0RBREQySUdVT05GbHZ5aUtGanJjdGluVG05Y2pmVFkzQURFZjZITlN4c2ZGWTdjbVFPd1d5Ymh2UzhFVG9KVU10aTRISWw?oc=5",
+   "k": "항공사 측은 50만 명 이상의 고객 데이터가 유출되었다고 밝혔습니다."
   },
   {
    "s": "BBC",
@@ -130,9 +115,14 @@
   },
   {
    "s": "BBC",
-   "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
-   "k": "'참사입니다': 세르비아 폭발물 공장에서 폭발이 발생한 순간"
+   "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+   "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+  },
+  {
+   "s": "CNBC",
+   "t": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+   "u": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "k": "스포츠 콤보부터 선거 계약까지, Kalshi의 대규모 블록 거래가 이루어지는 곳입니다."
   },
   {
    "s": "CNBC",
@@ -148,21 +138,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-   "u": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-   "k": "저는 5년 전에 아버지의 로스 IRA를 상속받았습니다. 제가 이 계좌를 인출할 수 있는 기간이 언제부터 시작되었나요?"
+   "t": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+   "u": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+   "k": "메디케이드 취업 규칙 '유예 기간'으로 수백만 명이 당분간 건강보험을 유지할 수 있게 되었습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Lukoil Sells Stake in Giant Iraqi Oil Field to Chevron",
    "u": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506",
    "k": "루크오일, 이라크 대형 유전 지분 쉐브론에 매각"
-  },
-  {
-   "s": "TASS",
-   "t": "Russian forces strike energy facilities behind Ukrainian lines",
-   "u": "https://tass.com/defense/2234051",
-   "k": "러시아군, 우크라이나 전선 후방의 에너지 시설 공격"
   },
   {
    "s": "Al Jazeera",
@@ -172,15 +156,27 @@
   },
   {
    "s": "Arab News",
-   "t": "Startup wrap: Fintech leads regional funding as startups look to new markets",
-   "u": "https://www.arabnews.com/startups/startup-wrap-fintech-leads-regional-funding-as-startups-look-to-new-markets-3016010",
-   "k": "스타트업 동향 요약: 스타트업이 새로운 시장을 모색하는 가운데 핀테크가 지역 투자 유치에서 선두를 달리고 있습니다."
+   "t": "Belgian PM to resubmit resignation over budget impasse",
+   "u": "https://www.arabnews.com/world/belgian-pm-to-resubmit-resignation-over-budget-impasse-3016220",
+   "k": "벨기에 총리, 예산안 교착 상태로 사임 의사 재표명"
   },
   {
    "s": "CNA",
    "t": "Data breaches hit European budget airlines including Ryanair and Jet2",
    "u": "https://www.channelnewsasia.com/world/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-6712216",
    "k": "라이언에어(Ryanair)와 제트투(Jet2)를 포함한 유럽 저가 항공사에서 데이터 유출 사고 발생"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Anthropic to join ​tech heavyweights in Nasdaq 100 on Dec 21",
+   "u": "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21",
+   "k": "Anthropic, 12월 21일 나스닥 100에 기술 대기업과 함께 합류 예정"
+  },
+  {
+   "s": "Euronews",
+   "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
+   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
+   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
   }
  ]
 }
