@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-13T00:37+09:00",
+ "updated": "2026-12-13T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Airlines say data from over half a million customers has been compromised",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11YXRQM0NIbEtreXBEaXlKZGYzYkFMajE2eHNNR0lON3RCUDFEakpELTBjQ1BtaVFydmN0b1lRbzU1U0I4LXB4ZWh6MFpVTWNYV2g1QVA0UllmOWlKc1ROT0RDN2JaMWhxRG9xenFsbC1NUG9RM0FvamNaRHNMMm8?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11YXRQM0NIbEtreXBEaXlKZGYzYkFMajE2eHNNR0lON3RCUDFEakpELTBjQ1BtaVFydmN0b1lRbzU1U0I4LXB4ZWh6MFpVTWNYV2g1QVA0UllmOWlKc1ROT0RDN2JaMWhxRG9xenFsbC1NUG9RM0FvamNaRHNMMm8?oc=5",
+   "k": "항공사 측은 50만 명 이상의 고객 데이터가 유출되었다고 밝혔습니다."
   },
   {
    "s": "BBC",
@@ -15,15 +16,15 @@
   },
   {
    "s": "BBC",
-   "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
-   "k": "'참사입니다': 세르비아 폭발물 공장에서 폭발이 발생한 순간"
+   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
+   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
   },
   {
    "s": "CNBC",
-   "t": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-   "u": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
-   "k": "WSJ, 버핏의 사망으로 버크셔 해서웨이가 행동주의 투자자에게 더 취약해질 수 있다고 보도"
+   "t": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+   "u": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+   "k": "AI 자금 조달 우려와 매파적인 연준이 주식을 강타하고 있습니다. 당사가 매수 및 매도하는 종목은 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -33,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "AI is about to bestow income inequality we’ve never seen before",
-   "u": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "k": "AI는 우리가 이전에 경험한 적 없는 소득 불평등을 초래할 것입니다."
+   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
   },
   {
    "s": "MarketWatch",
@@ -57,14 +58,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
-   "u": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss",
-   "k": "미국이 이란의 에너지 부족과 정전을 비난하자 이란이 반격에 나섰다."
+   "t": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss",
+   "k": "독일 극우파, 테슬라가 작센-안할트주에 투자하려 한다고 밝혀"
   },
   {
    "s": "Arab News",
    "t": "Startup wrap: Fintech leads regional funding as startups look to new markets",
-   "u": "https://www.arabnews.com/startups/startup-wrap-fintech-leads-regional-funding-as-startups-look-to-new-markets-3016010"
+   "u": "https://www.arabnews.com/startups/startup-wrap-fintech-leads-regional-funding-as-startups-look-to-new-markets-3016010",
+   "k": "스타트업 동향 요약: 스타트업이 새로운 시장을 모색하는 가운데 핀테크가 지역 투자 유치에서 선두를 달리고 있습니다."
   },
   {
    "s": "CNA",
@@ -127,16 +129,10 @@
    "k": "젠슨 황은 자신이 보안 허가를 받았는지 확신하지 못했습니다. 어떻게 그런 일이 가능할까요?"
   },
   {
-   "s": "BBC",
-   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
-  },
-  {
    "s": "CNBC",
-   "t": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-   "u": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-   "k": "CNBC 설문조사에 따르면 트럼프 대통령의 인플레이션 관련 지지율이 사상 최저치를 기록했습니다."
+   "t": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+   "u": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
+   "k": "2027년에 새로운 메디케이드 취업 규칙이 시행됩니다. 이에 영향을 받는 사람과 면제 대상이 될 수 있는 사람은 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -146,9 +142,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-   "u": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-   "k": "이란 전쟁의 긴장 완화 기대감 속에 유가가 8월 이후 최저 수준으로 하락"
+   "t": "AI is about to bestow income inequality we’ve never seen before",
+   "u": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+   "k": "AI는 우리가 이전에 경험한 적 없는 소득 불평등을 초래할 것입니다."
   },
   {
    "s": "MarketWatch",
@@ -170,15 +166,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Tunisians rally in four regions for jobs, freedom and dialogue",
-   "u": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue?traffic_source=rss",
-   "k": "튀니지인들이 일자리, 자유, 대화를 요구하며 4개 지역에서 시위를 벌이다"
+   "t": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
+   "u": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss",
+   "k": "미국이 이란의 에너지 부족과 정전을 비난하자 이란이 반격에 나섰다."
   },
   {
    "s": "Arab News",
    "t": "Saudi Arabia sends aid to crisis-hit communities",
    "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-sends-aid-to-crisis-hit-communities-3016205",
    "k": "사우디아라비아, 위기에 처한 지역사회에 구호품 지원"
+  },
+  {
+   "s": "CNA",
+   "t": "AI upends mathematics as machines tackle problems once reserved for humans",
+   "u": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951",
+   "k": "기계가 한때 인간의 영역이었던 문제를 해결하면서 AI가 수학의 판도를 뒤집다"
   }
  ]
 }
