@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:08+09:00",
+ "updated": "2026-12-12T17:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-   "u": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
-   "k": "나이지리아의 '오비디언트' 운동이 온라인 에너지를 다시 정치적 힘으로 전환할 수 있을까요?"
+   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
+   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
   },
   {
    "s": "CNBC",
@@ -58,27 +58,27 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Huge blasts at Serbian explosives factory force evacuation of residents",
+   "t": "Hundreds injured in explosions at Serbian explosives factory",
    "u": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
    "k": "세르비아 폭발물 공장에서 대규모 폭발이 발생해 주민들이 대피했습니다."
   },
   {
    "s": "Arab News",
-   "t": "Riyadh-Miami chamber eyes new investment corridor linking Saudi Arabia and the Americas",
-   "u": "https://www.arabnews.com/business/riyadh-miami-chamber-eyes-new-investment-corridor-linking-saudi-arabia-and-the-americas-3016063",
-   "k": "리야드-마이애미 상공회의소, 사우디아라비아와 미주를 연결하는 새로운 투자 통로 모색"
+   "t": "Serbian authorities confirm fatalities in explosives factory blast, including 1 firefighter, and at least 600 injured",
+   "u": "https://www.arabnews.com/world/serbian-authorities-confirm-fatalities-in-explosives-factory-blast-including-1-firefighter-and-at-least-600-injured-3016181",
+   "k": "세르비아 당국, 폭발물 공장 폭발로 소방관 1명을 포함한 사망자가 발생하고 최소 600명이 부상을 입었다고 확인"
   },
   {
    "s": "CNA",
-   "t": "Hundreds injured as powerful explosion rips through industrial area in Serbia",
+   "t": "700 people injured, deaths reported as powerful explosion rips through industrial area in Serbia",
    "u": "https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
    "k": "세르비아 산업 지역에서 강력한 폭발이 발생해 수백 명이 부상당했습니다."
   },
   {
    "s": "Straits Times",
-   "t": "Anthropic to join ​tech heavyweights in Nasdaq 100 on Dec 21",
-   "u": "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21",
-   "k": "Anthropic, 12월 21일 나스닥 100에 기술 대기업과 함께 합류 예정"
+   "t": "Japanese online brokerage Rakuten Securities to pay 2.7 million clients US$12 each over data breach",
+   "u": "https://www.straitstimes.com/business/japanese-online-brokerage-rakuten-securities-to-pay-2-7-million-clients-us12-each-over-data-breach",
+   "k": "일본 온라인 증권사 라쿠텐증권, 데이터 유출로 고객 270만 명에게 각각 12달러 지급"
   },
   {
    "s": "Bangkok Post",
@@ -135,12 +135,6 @@
    "k": "젠슨 황은 자신이 보안 허가를 받았는지 확신하지 못했습니다. 어떻게 그런 일이 가능할까요?"
   },
   {
-   "s": "BBC",
-   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
-  },
-  {
    "s": "CNBC",
    "t": "A pro-business mayor is shaking up France’s presidential race",
    "u": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Several blasts in Serbian explosives factory, residents evacuated",
-   "u": "https://www.arabnews.com/world/several-blasts-in-serbian-explosives-factory-residents-evacuated-3016181",
-   "k": "세르비아 폭발물 공장에서 여러 차례 폭발이 발생해 주민들이 대피했습니다."
+   "t": "Riyadh-Miami chamber eyes new investment corridor linking Saudi Arabia and the Americas",
+   "u": "https://www.arabnews.com/business/riyadh-miami-chamber-eyes-new-investment-corridor-linking-saudi-arabia-and-the-americas-3016063",
+   "k": "리야드-마이애미 상공회의소, 사우디아라비아와 미주를 연결하는 새로운 투자 통로 모색"
+  },
+  {
+   "s": "CNA",
+   "t": "Japan sets US$410 billion defence plan as US presses allies for more",
+   "u": "https://www.channelnewsasia.com/east-asia/japan-410-billion-defence-plan-military-6710676",
+   "k": "미국이 동맹국에 더 많은 방위비를 요구하는 가운데 일본이 4,100억 달러 규모의 방위 계획을 수립하다"
   }
  ]
 }
