@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:37+09:00",
+ "updated": "2026-12-12T13:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -53,18 +53,14 @@
   {
    "s": "TASS",
    "t": "IMF deems Ukraine effectively insolvent without donor support — Reuters",
-   "u": "https://tass.com/world/2233989"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
-   "u": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
-   "k": "미국 의원들, 트럼프의 워싱턴 D.C. 프로젝트 자금 조달에 사용된 3억 달러 규모의 틱톡 합의금 조사"
+   "u": "https://tass.com/world/2233989",
+   "k": "IMF, 우크라이나가 기부자 지원 없이는 사실상 파산 상태라고 판단 — 로이터 통신"
   },
   {
    "s": "Arab News",
    "t": "New technology targets heat-related limits on Saudi power lines https://arab.news/wfzva",
-   "u": "https://www.arabnews.com/saudi-arabia/new-technology-targets-heat-related-limits-on-saudi-power-lines-httpsarabnewswfzva-3016173"
+   "u": "https://www.arabnews.com/saudi-arabia/new-technology-targets-heat-related-limits-on-saudi-power-lines-httpsarabnewswfzva-3016173",
+   "k": "새로운 기술이 사우디아라비아 송전선에 적용되는 열 관련 제한을 목표로 삼다 https://arab.news/wfzva"
   },
   {
    "s": "CNA",
@@ -77,6 +73,12 @@
    "t": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
    "u": "https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil",
    "k": "나스닥, S&P 500 지수 상승 마감. 기술주 매도세 주춤, 유가 하락"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Tinder goes analogue with more dating events",
+   "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
+   "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
   },
   {
    "s": "Euronews",
@@ -92,24 +94,27 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Argentina’s beaten-down stocks get second look from investors",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-beaten-down-stocks-get-second-look-from-investors.phtml",
-   "k": "아르헨티나의 하락세를 보이는 주식, 투자자들의 재평가 대상이 되다"
+   "t": "Argentina's Vaca Muerta oil boom: the companies, the owners and billions at stake",
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-vaca-muerta-oil-boom-the-companies-the-owners-and-billions-at-stake.phtml",
+   "k": "아르헨티나 바카 무에르타 유전 붐: 기업, 소유주, 그리고 걸린 수십억 달러"
   },
   {
    "s": "SCMP",
    "t": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
-   "u": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy"
+   "u": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy",
+   "k": "기술 기업, 구룡반도 지역의 높은 공실률 속에서 할인된 가격에 홍콩 사무실 매입"
   },
   {
    "s": "Economic Times",
    "t": "PM cites UPI, smartphone growth in Toronto address",
-   "u": "https://economictimes.indiatimes.com/news/india/pm-modi-cites-upi-smartphone-growth-as-examples-of-indias-we-dream-we-deliver-vision-during-toronto-address/articleshow/136670859.cms"
+   "u": "https://economictimes.indiatimes.com/news/india/pm-modi-cites-upi-smartphone-growth-as-examples-of-indias-we-dream-we-deliver-vision-during-toronto-address/articleshow/136670859.cms",
+   "k": "총리, 토론토 연설에서 UPI, 스마트폰 보급률 증가 언급"
   },
   {
    "s": "CNN",
    "t": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiNkJkZDZGalQ3TExPVW9HcUg2NUpXX3R3cHR3QThWcW5lS0EybUdTdFBVVTZmLUJiX05kUC15SnZldG1nelEtYmZ2WGRTZk9OQjVodkpmeTV1RTVTNjhEOFFSeWtMQW1CVThjZEh3Zm5rdDN2OE9fTEQ5cUhYZw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiNkJkZDZGalQ3TExPVW9HcUg2NUpXX3R3cHR3QThWcW5lS0EybUdTdFBVVTZmLUJiX05kUC15SnZldG1nelEtYmZ2WGRTZk9OQjVodkpmeTV1RTVTNjhEOFFSeWtMQW1CVThjZEh3Zm5rdDN2OE9fTEQ5cUhYZw?oc=5",
+   "k": "럿닉, 칩이 중국으로 유출된 데 대한 비난을 피하기 위해 베센트 지목"
   },
   {
    "s": "CNN",
@@ -172,10 +177,10 @@
    "k": "미 연준의 월러 이사, 트럼프 전 대통령의 금리 요구 이메일을 읽고 '삭제했다'고 밝혀"
   },
   {
-   "s": "Euronews",
-   "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
-   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
-   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
+   "s": "Bangkok Post",
+   "t": "KTB targets regional trade for growth",
+   "u": "https://www.bangkokpost.com/business/general/3371015/ktb-targets-regional-trade-for-growth",
+   "k": "KTB, 성장을 위해 지역 무역에 초점"
   }
  ]
 }
