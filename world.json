@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:37+09:00",
+ "updated": "2026-12-12T17:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
+   "t": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+   "u": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
+   "k": "나이지리아의 '오비디언트' 운동이 온라인 에너지를 다시 정치적 힘으로 전환할 수 있을까요?"
   },
   {
    "s": "CNBC",
@@ -59,7 +59,8 @@
   {
    "s": "Al Jazeera",
    "t": "Huge blasts at Serbian explosives factory force evacuation of residents",
-   "u": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+   "k": "세르비아 폭발물 공장에서 대규모 폭발이 발생해 주민들이 대피했습니다."
   },
   {
    "s": "Arab News",
@@ -70,13 +71,20 @@
   {
    "s": "CNA",
    "t": "Hundreds injured as powerful explosion rips through industrial area in Serbia",
-   "u": "https://www.channelnewsasia.com/world/serbia-belgrade-explosion-industrial-6711821"
+   "u": "https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
+   "k": "세르비아 산업 지역에서 강력한 폭발이 발생해 수백 명이 부상당했습니다."
   },
   {
    "s": "Straits Times",
    "t": "Anthropic to join ​tech heavyweights in Nasdaq 100 on Dec 21",
    "u": "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21",
    "k": "Anthropic, 12월 21일 나스닥 100에 기술 대기업과 함께 합류 예정"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Tinder goes analogue with more dating events",
+   "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
+   "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
   },
   {
    "s": "Euronews",
@@ -98,15 +106,21 @@
   },
   {
    "s": "SCMP",
-   "t": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
-   "u": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy",
-   "k": "기술 기업, 구룡반도 지역의 높은 공실률 속에서 할인된 가격에 홍콩 사무실 매입"
+   "t": "New York mayor’s tax-the-rich rally gives tailwind to Hong Kong’s wealth ambitions",
+   "u": "https://www.scmp.com/business/money/wealth/article/3377711/new-york-mayors-tax-rich-rally-gives-tailwind-hong-kongs-wealth-ambitions",
+   "k": "뉴욕 시장의 '부유층 과세' 집회가 홍콩의 부유층 과세 추진에 힘을 실어주다"
   },
   {
    "s": "Economic Times",
-   "t": "Maharashtra: 5 killed in Sambhajinagar gas leak",
-   "u": "https://economictimes.indiatimes.com/news/india/maharashtra-5-workers-killed-in-suspected-nitric-acid-gas-leak-at-chemical-plant-in-sambhajinagar/articleshow/136673142.cms",
-   "k": "마하라슈트라: 삼바지나가르 가스 누출로 5명 사망"
+   "t": "A $564 billion opportunity awaits India's exporters",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-has-1-1-share-of-canadas-564-billion-import-market-cepa-could-unlock-potential-ficci/articleshow/136675037.cms",
+   "k": "인도 수출업체에 5,640억 달러 규모의 기회가 기다리고 있습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Police: Gunman in deadly mosque shooting was wearing a swastika",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObFNzZG5rQXRuUFNYYkRzTDhmaWlsZlFydDRFVzA0dXQ5OVlWQkhramFBbzlOLW5RRDBRUHl3TWNhNUpwTWMtUGtmaUczaWNRRmkxYTZZbFlJVVFiNy1mUUVic3BiX3V2V2xZcUJodV8tdTdCdWJ5bWczbU5tc09KYnF4ZzJGMHdscnNqTXZfRmpQSzNGc1E?oc=5",
+   "k": "경찰: 이슬람 사원 총격 사건의 총격범은 하켄크로이츠를 착용하고 있었습니다."
   },
   {
    "s": "CNN",
@@ -119,6 +133,12 @@
    "t": "Jensen Huang was unsure if he had security clearance. How is that possible?",
    "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
    "k": "젠슨 황은 자신이 보안 허가를 받았는지 확신하지 못했습니다. 어떻게 그런 일이 가능할까요?"
+  },
+  {
+   "s": "BBC",
+   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
+   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
   },
   {
    "s": "CNBC",
@@ -161,24 +181,6 @@
    "t": "Several blasts in Serbian explosives factory, residents evacuated",
    "u": "https://www.arabnews.com/world/several-blasts-in-serbian-explosives-factory-residents-evacuated-3016181",
    "k": "세르비아 폭발물 공장에서 여러 차례 폭발이 발생해 주민들이 대피했습니다."
-  },
-  {
-   "s": "CNA",
-   "t": "Japan sets US$410 billion defence plan as US presses allies for more",
-   "u": "https://www.channelnewsasia.com/east-asia/japan-410-billion-defence-plan-military-6710676",
-   "k": "미국이 동맹국에 더 많은 방위비를 요구하는 가운데 일본이 4,100억 달러 규모의 방위 계획을 수립하다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-   "u": "https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil",
-   "k": "나스닥, S&P 500 지수 상승 마감. 기술주 매도세 주춤, 유가 하락"
-  },
-  {
-   "s": "Euronews",
-   "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
-   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
-   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
   }
  ]
 }
