@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:08:04+09:00",
+  "updated": "2026-12-13T05:37:58+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[일문일답] 국토장관 \"중국산 테슬라 FSD, 자료 받아야 안전성 검토\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212045000003",
+      "published": "2026-12-13T05:31:30+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "국토장관 \"내년 예산 44%가 공적주택…정책은 결국 예산\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212045100003",
+      "published": "2026-12-13T05:31:20+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "'손님이 눈치채면 안 돼요'…비즈니스석 커튼 뒤 승무원들의 비밀",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612125454i",
       "published": "2026-12-12T05:02:36+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "유가가 진정시킨 AI 매도세…엔비디아·마이크론, 반등 위해 전력[박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612125445i",
-      "published": "2026-12-12T01:35:24+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612125431i",
-      "published": "2026-12-12T00:29:39+09:00"
     }
   ]
 }
