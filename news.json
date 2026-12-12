@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:08:02+09:00",
+  "updated": "2026-12-13T03:38:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -208,11 +208,25 @@
       "published": "2026-12-12T12:22:24+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121257037",
+      "published": "2026-12-12T10:58:13+09:00"
+    },
+    {
       "category": "부동산",
       "title": "웃돈만 13억 찍었다…'기생충' 반지하 계단 동네의 반전 [이슬기의 새집다오]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121016236",
       "published": "2026-12-12T10:30:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212025000011",
+      "published": "2026-12-12T10:30:00+09:00"
     },
     {
       "category": "해외시장",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121153867",
       "published": "2026-12-11T21:39:17+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"잠깐 쉬었다 맞을게요\"…아동 성폭행범에 공개 태형 200대",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121153827",
-      "published": "2026-12-11T21:35:07+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"푸틴 기자회견 끝나자마자…\" 우크라 전역에 대규모 공습",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121153577",
-      "published": "2026-12-11T21:13:30+09:00"
     }
   ]
 }
