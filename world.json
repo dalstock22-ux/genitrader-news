@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-12T17:37+09:00",
+ "updated": "2026-12-12T18:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Microsoft executive issues alarm on possible cyberattack in 60 days",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5",
+   "k": "마이크로소프트 임원, 60일 이내 사이버 공격 가능성에 대한 경고 발표"
+  },
   {
    "s": "CNN",
    "t": "Attorney for family of NYC subway attack victim speaks out",
@@ -52,27 +58,27 @@
   },
   {
    "s": "TASS",
-   "t": "IMF deems Ukraine effectively insolvent without donor support — Reuters",
-   "u": "https://tass.com/world/2233989",
-   "k": "IMF, 우크라이나가 기부자 지원 없이는 사실상 파산 상태라고 판단 — 로이터 통신"
+   "t": "Russian forces strike transport, energy facilities used by Ukrainian army overnight",
+   "u": "https://tass.com/defense/2234013",
+   "k": "러시아군, 밤새 우크라이나군이 사용하는 교통 및 에너지 시설 공격"
   },
   {
    "s": "Al Jazeera",
-   "t": "Hundreds injured in explosions at Serbian explosives factory",
-   "u": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-   "k": "세르비아 폭발물 공장에서 대규모 폭발이 발생해 주민들이 대피했습니다."
+   "t": "Large blasts in explosives factory near Belgrade",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
+   "k": "베오그라드 인근 폭발물 공장에서 대규모 폭발 발생"
   },
   {
    "s": "Arab News",
-   "t": "Serbian authorities confirm fatalities in explosives factory blast, including 1 firefighter, and at least 600 injured",
-   "u": "https://www.arabnews.com/world/serbian-authorities-confirm-fatalities-in-explosives-factory-blast-including-1-firefighter-and-at-least-600-injured-3016181",
-   "k": "세르비아 당국, 폭발물 공장 폭발로 소방관 1명을 포함한 사망자가 발생하고 최소 600명이 부상을 입었다고 확인"
+   "t": "From banned cinemas to a billion-riyal box office: Saudi Arabia’s remarkable film revolution",
+   "u": "https://www.arabnews.com/saudi-arabia/from-banned-cinemas-to-a-billion-riyal-box-office-saudi-arabias-remarkable-film-revolution-3016118",
+   "k": "금지된 영화관에서 10억 리얄의 흥행 수익까지: 사우디아라비아의 놀라운 영화 혁명"
   },
   {
    "s": "CNA",
-   "t": "700 people injured, deaths reported as powerful explosion rips through industrial area in Serbia",
-   "u": "https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
-   "k": "세르비아 산업 지역에서 강력한 폭발이 발생해 수백 명이 부상당했습니다."
+   "t": "Once cancelled, Malaysia's US$18 billion East Coast Rail Link takes maiden trip",
+   "u": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
+   "k": "한때 취소되었던 말레이시아의 180억 달러 규모 동해안 철도 연결선이 첫 운행을 시작했습니다."
   },
   {
    "s": "Straits Times",
@@ -118,12 +124,6 @@
   },
   {
    "s": "CNN",
-   "t": "Police: Gunman in deadly mosque shooting was wearing a swastika",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObFNzZG5rQXRuUFNYYkRzTDhmaWlsZlFydDRFVzA0dXQ5OVlWQkhramFBbzlOLW5RRDBRUHl3TWNhNUpwTWMtUGtmaUczaWNRRmkxYTZZbFlJVVFiNy1mUUVic3BiX3V2V2xZcUJodV8tdTdCdWJ5bWczbU5tc09KYnF4ZzJGMHdscnNqTXZfRmpQSzNGc1E?oc=5",
-   "k": "경찰: 이슬람 사원 총격 사건의 총격범은 하켄크로이츠를 착용하고 있었습니다."
-  },
-  {
-   "s": "CNN",
    "t": "NBC’s 100th anniversary special omits ‘The Apprentice,’ the hit that made Trump a TV star",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ1hvalZsY0dIRWV4bnd3cVpMZUFNY25lMEs2Z2k4akVlN1N5STU0MEVWcFkzQmpTd3oyOG9fd3hkR09IZTFTdDNUcmRYdzljQ2dfTnA4QkdSM0I0VTQyQlgtSEN3UXRua01lVlR2N2RsdUtja2s0S3lmNGdVTEs3NURPVC1Fdw?oc=5",
    "k": "NBC의 100주년 특집에서 트럼프를 TV 스타로 만든 히트작 '어프렌티스'가 빠졌습니다."
@@ -166,21 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Kherson Region boosts energy facility security with federal support — governor",
-   "u": "https://tass.com/politics/2233981",
-   "k": "헤르손주, 연방 정부의 지원을 받아 에너지 시설 보안 강화 — 주지사"
+   "t": "Russian forces strike two gas distribution stations in Sumy Region",
+   "u": "https://tass.com/defense/2234015",
+   "k": "러시아군, 수미주 가스 분배소 2곳 공격"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Hundreds injured in explosions at Serbian explosives factory",
+   "u": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+   "k": "세르비아 폭발물 공장에서 대규모 폭발이 발생해 주민들이 대피했습니다."
   },
   {
    "s": "Arab News",
-   "t": "Riyadh-Miami chamber eyes new investment corridor linking Saudi Arabia and the Americas",
-   "u": "https://www.arabnews.com/business/riyadh-miami-chamber-eyes-new-investment-corridor-linking-saudi-arabia-and-the-americas-3016063",
-   "k": "리야드-마이애미 상공회의소, 사우디아라비아와 미주를 연결하는 새로운 투자 통로 모색"
-  },
-  {
-   "s": "CNA",
-   "t": "Japan sets US$410 billion defence plan as US presses allies for more",
-   "u": "https://www.channelnewsasia.com/east-asia/japan-410-billion-defence-plan-military-6710676",
-   "k": "미국이 동맹국에 더 많은 방위비를 요구하는 가운데 일본이 4,100억 달러 규모의 방위 계획을 수립하다"
+   "t": "Serbian authorities confirm fatalities in explosives factory blast, including 1 firefighter, and at least 600 injured",
+   "u": "https://www.arabnews.com/world/serbian-authorities-confirm-fatalities-in-explosives-factory-blast-including-1-firefighter-and-at-least-600-injured-3016181",
+   "k": "세르비아 당국, 폭발물 공장 폭발로 소방관 1명을 포함한 사망자가 발생하고 최소 600명이 부상을 입었다고 확인"
   }
  ]
 }
