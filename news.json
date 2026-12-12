@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:08:03+09:00",
+  "updated": "2026-12-12T17:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,27 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "'매도의 신' 조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612087347i",
+      "published": "2026-12-12T16:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121258297",
+      "published": "2026-12-12T15:35:47+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"내가 지금 뭘 본 거지?\"…美 하늘에 집 한 채가 날아다녔다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121257927",
+      "published": "2026-12-12T14:20:45+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
@@ -304,27 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121145166",
       "published": "2026-12-11T14:43:16+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "현대건설, 고덕 신도시서 '힐스테이트 고덕엘리스트' 이달 분양",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121144876",
-      "published": "2026-12-11T14:33:17+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "대우건설, 공장서 만드는 'AI 데이터센터' 사업 시동",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612114023i",
-      "published": "2026-12-11T14:32:54+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"송년 모임 비용 쏩니다\"…감사 메시지 쓰면 50만원 경품 기회",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121144206",
-      "published": "2026-12-11T14:17:14+09:00"
     }
   ]
 }
