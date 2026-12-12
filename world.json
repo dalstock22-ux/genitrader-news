@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:37+09:00",
+ "updated": "2026-12-12T09:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Presidential envoy stresses importance of continued Russia-US dialogue for global security",
-   "u": "https://tass.com/politics/2233969",
-   "k": "러시아 대통령 특사, 세계 안보를 위한 한미 대화 지속의 중요성 강조"
+   "t": "Kherson Region boosts energy facility security with federal support — governor",
+   "u": "https://tass.com/politics/2233981",
+   "k": "헤르손주, 연방 정부의 지원을 받아 에너지 시설 보안 강화 — 주지사"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "EU targets Russian athletes in new sanctions",
-   "u": "https://www.channelnewsasia.com/world/eu-targets-russian-athletes-in-new-sanctions-6711406",
-   "k": "EU, 새로운 제재로 러시아 선수들 겨냥"
+   "t": "US stocks end mostly higher and bonds gain as oil drops",
+   "u": "https://www.channelnewsasia.com/business/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops-6709266",
+   "k": "미국 주식은 대부분 상승 마감하고, 유가가 하락하면서 채권은 상승"
   },
   {
    "s": "Straits Times",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Stocks and oil slump on growing AI fears",
-   "u": "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears",
-   "k": "AI에 대한 우려가 커지면서 주식과 유가가 하락했습니다."
+   "t": "KTB targets regional trade for growth",
+   "u": "https://www.bangkokpost.com/business/general/3371015/ktb-targets-regional-trade-for-growth",
+   "k": "KTB, 성장을 위해 지역 무역에 초점"
   },
   {
    "s": "Euronews",
@@ -121,6 +121,12 @@
    "t": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
    "k": "AI에 대한 우려가 커지면서 전 세계적으로 주식 시장 매도세가 확산"
+  },
+  {
+   "s": "CNN",
+   "t": "Senate takes key step toward averting a midnight government shutdown",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IVjFMMnVQR01STGhiWk1PVHYyZHlIcU5BOGV5VXg4THlYN0FTVGJXZ0UwQlVHeTd6SEtVeWE5TFZ4RkNyVmpzWHhxUFNVUFotLUVnVzBsd3YzR2tUcXotWFgwZS1JeV9CS3ZpZnQ5UGtETmhId0tOanM5TQ?oc=5",
+   "k": "상원, 자정 정부 업무 중단을 막기 위한 핵심 조치에 착수"
   },
   {
    "s": "BBC",
@@ -166,21 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
-   "u": "https://tass.com/sports/2233925",
-   "k": "IOC 위원장 코번트리, EU 집행위원장 우르술라 폰 데어 라이엔에게 러시아 제재에 대한 설명 요청"
+   "t": "Presidential envoy stresses importance of continued Russia-US dialogue for global security",
+   "u": "https://tass.com/politics/2233969",
+   "k": "러시아 대통령 특사, 세계 안보를 위한 한미 대화 지속의 중요성 강조"
   },
   {
    "s": "CNA",
-   "t": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
-   "u": "https://www.channelnewsasia.com/business/in-potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-6711391",
-   "k": "AI 기업에 잠재적 호재가 될 수 있는 예산안이 트럼프에게 미국 저작권청에 대한 통제권을 부여할 전망입니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
-   "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
-   "k": "미 연준의 월러 이사, 트럼프 전 대통령의 금리 요구 이메일을 읽고 '삭제했다'고 밝혀"
+   "t": "EU targets Russian athletes in new sanctions",
+   "u": "https://www.channelnewsasia.com/world/eu-targets-russian-athletes-in-new-sanctions-6711406",
+   "k": "EU, 새로운 제재로 러시아 선수들 겨냥"
   }
  ]
 }
