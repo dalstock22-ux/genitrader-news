@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:07:55+09:00",
+  "updated": "2026-12-13T04:37:57+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -243,6 +243,13 @@
       "published": "2026-12-12T09:30:02+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211175600003",
+      "published": "2026-12-12T09:05:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "5채 가진 중국인 큰손 6채째는 못 샀다…아파트 가격 '뚝' [도쿄나우]",
       "source": "한국경제",
@@ -269,6 +276,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261212017300002",
       "published": "2026-12-12T08:27:47+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212019100009",
+      "published": "2026-12-12T08:16:45+09:00"
     },
     {
       "category": "해외시장",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612125426i",
       "published": "2026-12-12T00:02:45+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121145866",
-      "published": "2026-12-11T22:00:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "13세 연하 남친인데 \"아들인가요?\"…매장 직원 말에 '발끈'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121153927",
-      "published": "2026-12-11T21:58:17+09:00"
     }
   ]
 }
