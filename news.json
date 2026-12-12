@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:07:58+09:00",
+  "updated": "2026-12-12T23:37:58+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,27 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "'손님이 눈치채면 안 돼요'…비즈니스석 커튼 뒤 승무원들의 비밀",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612113730g",
+      "published": "2026-12-12T21:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "폭발 충격에 '규모 2.8' 흔들림…세르비아서 700여명 사상 [종합]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121259607",
+      "published": "2026-12-12T20:48:01+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'이거 방송사고야' 했는데 일부러?…20일 만에 1300만뷰 '대박' [류은혁의 유통기한]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612115395i",
+      "published": "2026-12-12T20:00:05+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
@@ -304,27 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121150661",
       "published": "2026-12-11T17:36:53+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "하안주공 시공사 속속 확정…新 주거벨트로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121149651",
-      "published": "2026-12-11T17:17:55+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "부산 'e편한세상 센텀 리버루체'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121149631",
-      "published": "2026-12-11T17:16:42+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "직업체험·키움센터까지…'양육친화형 주거공간' 나온다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121149591",
-      "published": "2026-12-11T17:15:52+09:00"
     }
   ]
 }
