@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:07+09:00",
+ "updated": "2026-12-13T15:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,15 +22,15 @@
   },
   {
    "s": "BBC",
-   "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-   "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
-   "k": "세르비아 폭발물 공장에서 폭발 사고로 11명 사망, 1,700명 이상 부상"
+   "t": "Belgium's prime minister resigns after failed budget negotiations",
+   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+   "k": "벨기에 총리, 예산 협상 결렬 후 사임"
   },
   {
    "s": "CNBC",
-   "t": "Trump signs funding bill to avoid government shutdown",
-   "u": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-   "k": "트럼프 대통령, 정부 업무 중단을 피하기 위한 예산안에 서명"
+   "t": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "u": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+   "k": "BP는 인수합병설을 이겨냈다. 이제 투자자들은 BP가 이란 전쟁으로 인한 예상치 못한 이익을 어떻게 할지 알고 싶어 합니다."
   },
   {
    "s": "CNBC",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Belgrade rallies to help victims of deadly factory explosions",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
-   "k": "벨그라드, 치명적인 공장 폭발 사고 피해자 돕기 집회 열어"
+   "t": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
+   "k": "허커비: 요르단강 서안지구에서 이스라엘인보다 팔레스타인인이 더 많은 폭력을 일으킨다"
   },
   {
    "s": "Arab News",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Europe's deforestation rule will raise grocery bills, not protect forests",
-   "u": "https://www.euronews.com/2026/12/11/europes-deforestation-rule-will-raise-grocery-bills-not-protect-forests",
-   "k": "유럽의 산림 파괴 규제는 산림을 보호하는 것이 아니라 식료품 비용을 인상할 것입니다."
+   "t": "Gold price outlook for 2027: can prices recover after a 16% fall through November?",
+   "u": "https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction",
+   "k": "2027년 금 가격 전망: 11월까지 16% 하락한 가격이 회복될 수 있을까요?"
   },
   {
    "s": "MercoPress",
@@ -136,9 +136,15 @@
   },
   {
    "s": "BBC",
-   "t": "Belgium's prime minister resigns after failed budget negotiations",
-   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-   "k": "벨기에 총리, 예산 협상 결렬 후 사임"
+   "t": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "u": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
+   "k": "독일 숲에서 발견된 28,000유로 상당의 금 보석을 아이들이 소유할 수 있게 되었습니다."
+  },
+  {
+   "s": "CNBC",
+   "t": "Auto industry slump gives booming defense sector a hiring boost",
+   "u": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+   "k": "자동차 산업의 침체로 인해 호황을 누리는 방위 산업의 채용이 증가하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -171,16 +177,10 @@
    "k": "세르비아 군사 방첩부, 탄약 공장 폭발 사건 조사에 참여"
   },
   {
-   "s": "Arab News",
-   "t": "Israel faces economic hit unless new PM Eisenkot tackles settler violence",
-   "u": "https://www.arabnews.com/middle-east/israel-faces-economic-hit-unless-new-pm-eisenkot-tackles-settler-violence-3016258",
-   "k": "새로운 총리 아이젠코트가 정착민 폭력에 대처하지 않으면 이스라엘은 경제적 타격을 입을 것"
-  },
-  {
-   "s": "CNA",
-   "t": "Commentary: Secret Santa - the best gifts to buy, according to economics",
-   "u": "https://www.channelnewsasia.com/commentary/christmas-gift-ideas-secret-santa-office-budget-economics-6710276",
-   "k": "해설: 시크릿 산타 - 경제학에 따르면 구매하기에 가장 좋은 선물"
+   "s": "Al Jazeera",
+   "t": "Belgrade rallies to help victims of deadly factory explosions",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+   "k": "벨그라드, 치명적인 공장 폭발 사고 피해자 돕기 집회 열어"
   }
  ]
 }
