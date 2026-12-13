@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:38:01+09:00",
+  "updated": "2026-12-14T02:38:00+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,20 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "SI 웃고 제약 울었다…지주사는 '희비 교차' [한경우의 돈 되는 데이터]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121257376",
+      "published": "2026-12-14T01:30:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "레오 14세, 교황 즉위 후 첫 추기경 임명…7명에 한국은 미포함",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121369717",
+      "published": "2026-12-13T22:58:05+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "음악 축제서 무슨 일이…2명 죽고, 3명 중태·마약 혐의 14명 체포",
       "source": "한국경제",
@@ -61,6 +75,13 @@
       "published": "2026-12-13T20:52:20+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121369117",
+      "published": "2026-12-13T20:39:34+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "택배 재배송비 4000원 결제하려다…270만원 털린 이유",
       "source": "한국경제",
@@ -73,6 +94,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121368947",
       "published": "2026-12-13T20:22:26+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121151996",
+      "published": "2026-12-13T20:00:01+09:00"
     },
     {
       "category": "해외시장",
@@ -124,11 +152,25 @@
       "published": "2026-12-13T18:00:57+09:00"
     },
     {
+      "category": "부동산",
+      "title": "현대건설, 불가리아 원전 추가 설계 계약",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367941",
+      "published": "2026-12-13T17:58:42+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "日 정부는 데이터센터 건설에 수천억 지원",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367781",
       "published": "2026-12-13T17:55:33+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'전·월세 안전판' 민간임대 착공 40% 급감",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367691",
+      "published": "2026-12-13T17:50:09+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612125740i",
       "published": "2026-12-12T20:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "불황에 더 잘 팔렸다…코스트코 '깜짝 실적'에도 웃지 못하는 이유",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121259397",
-      "published": "2026-12-12T19:55:46+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121259157",
-      "published": "2026-12-12T19:20:59+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "개발협력학회 동계학술대회…\"지역 주체성·현장 중심 연대로\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261212043500371",
-      "published": "2026-12-12T18:32:04+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"남편이 성적으로 집착한다\"…상사 아내가 보낸 사진 100여장 보니 [김대영의 노무스쿨]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612114929g",
-      "published": "2026-12-12T18:00:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "소음 소송 당한 머스크…만리장성보다 높은 방음벽 짓는다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121258857",
-      "published": "2026-12-12T17:39:57+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "240억 주고 산 이병헌 빌딩…\"330억 간다\"더니 지금은 [집코노미-핫!부동산]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121258547",
-      "published": "2026-12-12T16:35:31+09:00"
     }
   ]
 }
