@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:07+09:00",
+ "updated": "2026-12-13T20:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Huawei Cloud rolls out enterprise AI products at GITEX Global 2026",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/huawei-cloud-rolls-out-enterprise-ai-products-at-gitex-global-2026-3016302",
-   "k": "Huawei Cloud, GITEX Global 2026에서 엔터프라이즈 AI 제품 출시"
+   "t": "Israeli FM vows new approach, deplores West Bank attacks",
+   "u": "https://www.arabnews.com/middle-east/israeli-fm-vows-new-approach-deplores-west-bank-attacks-3016308",
+   "k": "이스라엘 외무장관, 새로운 접근 방식 약속 및 요르단강 서안 공격 규탄"
   },
   {
    "s": "CNA",
@@ -123,12 +123,6 @@
    "k": "밴스 상원의원, G20 정상회의를 앞두고 '세계화의 시대는 끝났다'고 선언"
   },
   {
-   "s": "CNN",
-   "t": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVlMxZ29xWkd1cHFNRXowUk9pcllGZjhWOU0zMjVfOFRpbGtNNGlIY3ZVem02a0F2dDhtd3hveTZSd0Y5TWpxNnZkQ20tcy1iWkh6MEVVN3VWREdnaFU3alZxZnI3bEVV?oc=5",
-   "k": "라이브 스트리밍이 Z세대에게 빈티지 샤넬과 다이아몬드를 팔 수 있을까요? 틱톡은 '그렇다'고 말합니다."
-  },
-  {
    "s": "BBC",
    "t": "How to keep your parcels safe from thieves ahead of Christmas",
    "u": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
@@ -136,9 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "Belgium's prime minister resigns after failed budget negotiations",
-   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-   "k": "벨기에 총리, 예산 협상 결렬 후 사임"
+   "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
   },
   {
    "s": "CNBC",
@@ -172,15 +166,21 @@
   },
   {
    "s": "Arab News",
-   "t": "Britain’s Burnham heads to G20 with ambitious AI aims",
-   "u": "https://www.arabnews.com/world/britains-burnham-heads-to-g20-with-ambitious-ai-aims-3016297",
-   "k": "영국의 버넘 시장, 야심찬 AI 목표를 안고 G20에 참석"
+   "t": "Huawei Cloud rolls out enterprise AI products at GITEX Global 2026",
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/huawei-cloud-rolls-out-enterprise-ai-products-at-gitex-global-2026-3016302",
+   "k": "Huawei Cloud, GITEX Global 2026에서 엔터프라이즈 AI 제품 출시"
   },
   {
    "s": "CNA",
    "t": "Trump plans Vietnam trade agreement at G20 as India talks make progress",
    "u": "https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621",
    "k": "트럼프 대통령, G20에서 베트남과의 무역 협정 체결 계획... 인도와의 협상도 진전"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Half-price pastries and mystery bags: Is rescuing surplus food actually worth it?",
+   "u": "https://www.straitstimes.com/business/half-price-pastries-and-mystery-bags-is-rescuing-surplus-food-actually-worth-it",
+   "k": "반값 페이스트리와 미스터리 백: 남은 음식을 구하는 것이 실제로 가치가 있을까요?"
   }
  ]
 }
