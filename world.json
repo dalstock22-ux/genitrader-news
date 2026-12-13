@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:08+09:00",
+ "updated": "2026-12-14T02:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,8 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "Israel’s new foreign minister promises dramatic changes in first remarks",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnJkNlF0T3JRV3E4RDBUMUJRS2NkUlRIZzhualA5SVVhTEV1N2FtcFY3RkdWNGlsVlJmejdLX18zYWU0RjY2QXRVZWFPNXlRamRsMUFWUkh2TDIyRXhsVzNFeHkzVWJ1bkpLcVhuMDJ4S3EwcVE3MW05c3YtZFhjNg?oc=5"
+   "t": "Cyberattacks are ravaging the world. And AI is just getting started",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5",
+   "k": "사이버 공격이 전 세계를 강타하고 있습니다. 그리고 AI는 이제 막 시작되었습니다."
   },
   {
    "s": "BBC",
@@ -27,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "u": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-   "k": "앤트로픽의 아모데이 CEO는 AI 기술이 '예측 불가능'하며 업계 리더들이 심각한 우려를 가질 필요가 있다고 말합니다."
+   "t": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+   "u": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+   "k": "워시가 연준의 풋옵션을 폐지했습니다. 이로 인해 주식에 대한 우리의 접근 방식이 어떻게 달라지는지 알아보겠습니다."
   },
   {
    "s": "CNBC",
@@ -45,14 +46,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
+   "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+   "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "Al Jazeera",
    "t": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-   "u": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+   "k": "이스라엘 라피드 외무장관, 폭력적인 요르단강 서안 정착민을 '테러리스트'라고 규정"
   },
   {
    "s": "Arab News",
@@ -62,8 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
-   "u": "https://www.channelnewsasia.com/business/feds-kashkari-says-he-not-seeing-signs-ai-industry-bubble-6713481"
+   "t": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+   "u": "https://www.channelnewsasia.com/world/vietnam-cut-tariffs-us-industrial-goods-zero-6713496",
+   "k": "미국 통상 대표, 베트남이 미국산 공산품에 대한 관세를 0%로 인하할 것이라고 밝힘"
   },
   {
    "s": "Straits Times",
@@ -109,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "Cyberattacks are ravaging the world. And AI is just getting started",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5",
-   "k": "사이버 공격이 전 세계를 강타하고 있습니다. 그리고 AI는 이제 막 시작되었습니다."
+   "t": "Thousands evacuated from a city near Haiti’s capital as international forces battle local gangs",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTJUaVBZUUptRzFkaHViMEdKQ29YWmlmLUl4RUgzcmZZa1ZzM2VOazZjcGRSYktVSG5GNGxOeE41RUdoOHVweExnM3FMbUtuSUliejZQdUlhaXgybzczV2JCVXpnT21WUmhjM3VFS2RyUlY0QlMtakRpQWI1S3VtRjczMHNLVnRyQ1VxcENXbDV1S1Ey?oc=5",
+   "k": "국제군이 현지 갱단과 전투를 벌이는 가운데 아이티 수도 인근 도시에서 수천 명이 대피했습니다."
   },
   {
    "s": "BBC",
@@ -127,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "4 big things we're watching in the stock market this week",
-   "u": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
-   "k": "이번 주 주식 시장에서 주목하고 있는 4가지 주요 사항"
+   "t": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "u": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+   "k": "앤트로픽의 아모데이 CEO는 AI 기술이 '예측 불가능'하며 업계 리더들이 심각한 우려를 가질 필요가 있다고 말합니다."
   },
   {
    "s": "CNBC",
@@ -145,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-   "u": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-   "k": "연준이 인플레이션에 대한 입장을 바꾸고 금리 인상에 대해 강경한 발언을 하기 시작한 이유는 무엇일까요?"
+   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
   },
   {
    "s": "Al Jazeera",
@@ -162,22 +165,22 @@
    "k": "사우디아라비아에 새로운 투자 환경이 조성되고 있습니다."
   },
   {
+   "s": "CNA",
+   "t": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+   "u": "https://www.channelnewsasia.com/business/feds-kashkari-says-he-not-seeing-signs-ai-industry-bubble-6713481",
+   "k": "연준의 카슈카리 총재, AI 산업이 거품이라는 징후를 보지 못했다고 밝힘"
+  },
+  {
    "s": "Straits Times",
-   "t": "19-year-old turns Pokemon passion into trading card business",
-   "u": "https://www.straitstimes.com/business/invest/from-saving-888-for-hongbao-for-her-grandmother-to-running-a-pokemon-card-business",
-   "k": "19세 청년, 포켓몬에 대한 열정을 트레이딩 카드 사업으로 전환"
+   "t": "Half-price pastries and mystery bags: Is rescuing surplus food actually worth it?",
+   "u": "https://www.straitstimes.com/business/half-price-pastries-and-mystery-bags-is-rescuing-surplus-food-actually-worth-it",
+   "k": "반값 페이스트리와 미스터리 백: 남은 음식을 구하는 것이 실제로 가치가 있을까요?"
   },
   {
    "s": "Bangkok Post",
    "t": "Tinder goes analogue with more dating events",
    "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
    "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
-  },
-  {
-   "s": "Euronews",
-   "t": "Gold price outlook for 2027: can prices recover after a 16% fall through November?",
-   "u": "https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction",
-   "k": "2027년 금 가격 전망: 11월까지 16% 하락한 가격이 회복될 수 있을까요?"
   }
  ]
 }
