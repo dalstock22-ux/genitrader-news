@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:07+09:00",
+ "updated": "2026-12-14T08:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "u": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "k": "연준의 워시는 더 이상 쿡 사건을 피할 수 없을지도 모른다."
+   "t": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+   "u": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html"
   },
   {
    "s": "CNBC",
@@ -52,9 +51,8 @@
   },
   {
    "s": "TASS",
-   "t": "Putin to address G20 summit online on economic issues on December 14",
-   "u": "https://tass.com/politics/2234339",
-   "k": "푸틴 대통령, 12월 14일 G20 정상회의에서 경제 문제에 대해 온라인으로 연설 예정"
+   "t": "Moscow Exchange trading volume reaches $26.52 trillion since start of 2026",
+   "u": "https://tass.com/economy/2234343"
   },
   {
    "s": "Al Jazeera",
@@ -76,9 +74,8 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Two years after Assad, Syrian entrepreneurs coming home",
-   "u": "https://www.bangkokpost.com/business/general/3372035/two-years-after-assad-syrian-entrepreneurs-coming-home",
-   "k": "아사드 정권 붕괴 2년 후, 시리아 기업가들이 고향으로 돌아오다"
+   "t": "US investors pine for seasonal cheer",
+   "u": "https://www.bangkokpost.com/business/general/3371985/us-investors-pine-for-seasonal-cheer"
   },
   {
    "s": "Euronews",
@@ -130,9 +127,8 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "u": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-   "k": "이란, 호르무즈 해협에서 유조선 3척이 기뢰에 맞아 화재 발생했다고 주장"
+   "t": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+   "u": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html"
   },
   {
    "s": "CNBC",
@@ -154,9 +150,9 @@
   },
   {
    "s": "TASS",
-   "t": "Fire breaks out at industrial enterprise in Voronezh after Ukrainian drone attack",
-   "u": "https://tass.com/emergencies/2234333",
-   "k": "우크라이나 드론 공격 후 보로네시 산업 기업에서 화재 발생"
+   "t": "Putin to address G20 summit online on economic issues on December 14",
+   "u": "https://tass.com/politics/2234339",
+   "k": "푸틴 대통령, 12월 14일 G20 정상회의에서 경제 문제에 대해 온라인으로 연설 예정"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +174,8 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Modena turns to colour strategy for sales",
-   "u": "https://www.bangkokpost.com/business/general/3372030/modena-turns-to-colour-strategy-for-sales",
-   "k": "모데나는 판매를 위해 색상 전략을 채택합니다"
+   "t": "Declining risk premium hits oil",
+   "u": "https://www.bangkokpost.com/business/general/3372000/declining-risk-premium-hits-oil"
   }
  ]
 }
