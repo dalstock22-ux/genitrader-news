@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:38+09:00",
+ "updated": "2026-12-14T04:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -43,6 +43,12 @@
    "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
    "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+  },
+  {
+   "s": "TASS",
+   "t": "Eisenkot, von der Leyen discuss removing anti-Israeli sanctions from EU agenda",
+   "u": "https://tass.com/world/2234315",
+   "k": "아이젠코트 장관과 폰 데어 라이엔 위원장, EU 의제에서 반이스라엘 제재 철회 논의"
   },
   {
    "s": "Al Jazeera",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Half-price pastries and mystery bags: Is rescuing surplus food actually worth it?",
-   "u": "https://www.straitstimes.com/business/half-price-pastries-and-mystery-bags-is-rescuing-surplus-food-actually-worth-it",
-   "k": "반값 페이스트리와 미스터리 백: 남은 음식을 구하는 것이 실제로 가치가 있을까요?"
+   "t": "19-year-old turns Pokemon passion into trading card business",
+   "u": "https://www.straitstimes.com/business/invest/from-saving-888-for-hongbao-for-her-grandmother-to-running-a-pokemon-card-business",
+   "k": "19세 청년, 포켓몬에 대한 열정을 트레이딩 카드 사업으로 전환"
   },
   {
    "s": "Bangkok Post",
    "t": "Tinder goes analogue with more dating events",
    "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
    "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
-  },
-  {
-   "s": "Euronews",
-   "t": "Gold price outlook for 2027: can prices recover after a 16% fall through November?",
-   "u": "https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction",
-   "k": "2027년 금 가격 전망: 11월까지 16% 하락한 가격이 회복될 수 있을까요?"
   }
  ]
 }
