@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:37+09:00",
+ "updated": "2026-12-14T03:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-   "u": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
-   "k": "워시가 연준의 풋옵션을 폐지했습니다. 이로 인해 주식에 대한 우리의 접근 방식이 어떻게 달라지는지 알아보겠습니다."
+   "t": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+   "u": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+   "k": "밴스, 포춘 100대 기업 CEO 전원에게 트럼프 계정 지지 요청"
   },
   {
    "s": "CNBC",
@@ -112,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "Thousands evacuated from a city near Haiti’s capital as international forces battle local gangs",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTJUaVBZUUptRzFkaHViMEdKQ29YWmlmLUl4RUgzcmZZa1ZzM2VOazZjcGRSYktVSG5GNGxOeE41RUdoOHVweExnM3FMbUtuSUliejZQdUlhaXgybzczV2JCVXpnT21WUmhjM3VFS2RyUlY0QlMtakRpQWI1S3VtRjczMHNLVnRyQ1VxcENXbDV1S1Ey?oc=5",
-   "k": "국제군이 현지 갱단과 전투를 벌이는 가운데 아이티 수도 인근 도시에서 수천 명이 대피했습니다."
+   "t": "Vance declares ‘era of globalism is over’ ahead of G20 summit",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWV0cG9pRjBDZzBkdExydWJJYk9iWUF5azBmeXdFZWx1TUlVMlR4dzV4d3ZFU040bllSV1dSaVNwRDJMa0l5YkNhVm94Z1I3bWhodHE0YnZsNEh4bkdtYndhMlMwcmdDS1ZOR0ROYVFjR1FpemQxQURVZTFtakhLNzBCNzF3ZWFuNmswLWJ0NnZhc1ZObm13M2Qxam5VN21Yd21hYXRB?oc=5",
+   "k": "밴스 상원의원, G20 정상회의를 앞두고 '글로벌리즘의 시대는 끝났다'고 선언"
   },
   {
    "s": "BBC",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "u": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-   "k": "앤트로픽의 아모데이 CEO는 AI 기술이 '예측 불가능'하며 업계 리더들이 심각한 우려를 가질 필요가 있다고 말합니다."
+   "t": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+   "u": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+   "k": "CNBC 설문조사에 따르면 유권자들은 다른 어느 곳보다 트럼프 행정부의 부패에 더 큰 우려를 표명"
   },
   {
    "s": "CNBC",
@@ -159,12 +159,6 @@
    "k": "미국이 중국의 석유 수출을 압박하는 가운데 이란 당국의 반발"
   },
   {
-   "s": "Arab News",
-   "t": "A new investment landscape emerges in Saudi Arabia",
-   "u": "https://www.arabnews.com/opinion/a-new-investment-landscape-emerges-in-saudi-arabia-3016320",
-   "k": "사우디아라비아에 새로운 투자 환경이 조성되고 있습니다."
-  },
-  {
    "s": "CNA",
    "t": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
    "u": "https://www.channelnewsasia.com/business/feds-kashkari-says-he-not-seeing-signs-ai-industry-bubble-6713481",
@@ -181,6 +175,12 @@
    "t": "Tinder goes analogue with more dating events",
    "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
    "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
+  },
+  {
+   "s": "Euronews",
+   "t": "Gold price outlook for 2027: can prices recover after a 16% fall through November?",
+   "u": "https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction",
+   "k": "2027년 금 가격 전망: 11월까지 16% 하락한 가격이 회복될 수 있을까요?"
   }
  ]
 }
