@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T02:38:00+09:00",
+  "updated": "2026-12-14T05:38:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -96,11 +96,25 @@
       "published": "2026-12-13T20:22:26+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "'식인 호랑이' 동물원 탈출하자…특공대에 코끼리까지 나섰다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121368657",
+      "published": "2026-12-13T20:03:41+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121151996",
       "published": "2026-12-13T20:00:01+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "1년 만에 판이 달라졌다…삼성전자 무서운 추격에 '술렁'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121368677",
+      "published": "2026-12-13T19:52:19+09:00"
     },
     {
       "category": "해외시장",
@@ -122,6 +136,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367211",
       "published": "2026-12-13T18:26:31+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"韓 중동 건설 신화 잘 알아…AI·로봇·방산으로 협력 이어가자\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367221",
+      "published": "2026-12-13T18:25:43+09:00"
     },
     {
       "category": "부동산",
@@ -166,11 +187,32 @@
       "published": "2026-12-13T17:55:33+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "\"포퓰리즘에 글로벌 재정위기 올 수도…내년 佛대선이 시험대\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367431",
+      "published": "2026-12-13T17:52:40+09:00"
+    },
+    {
       "category": "부동산",
       "title": "'전·월세 안전판' 민간임대 착공 40% 급감",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367691",
       "published": "2026-12-13T17:50:09+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울 올 민간임대 착공 142가구뿐…주거 불안 커진다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367011",
+      "published": "2026-12-13T17:24:49+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "기업형 임대주택 속도 못내는 까닭",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367021",
+      "published": "2026-12-13T17:23:58+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612113761i",
       "published": "2026-12-13T07:00:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[일문일답] 국토장관 \"중국산 테슬라 FSD, 자료 받아야 안전성 검토\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261212045000003",
-      "published": "2026-12-13T05:31:30+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국토장관 \"내년 예산 44%가 공적주택…정책은 결국 예산\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261212045100003",
-      "published": "2026-12-13T05:31:20+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'손님이 눈치채면 안 돼요'…비즈니스석 커튼 뒤 승무원들의 비밀",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612113730g",
-      "published": "2026-12-12T21:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "폭발 충격에 '규모 2.8' 흔들림…세르비아서 700여명 사상 [종합]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121259607",
-      "published": "2026-12-12T20:48:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'이거 방송사고야' 했는데 일부러?…20일 만에 1300만뷰 '대박' [류은혁의 유통기한]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612115395i",
-      "published": "2026-12-12T20:00:05+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "너도나도 심더니 '헐값' 됐는데 대반전…'이 과일' 무슨 일이 [프라이스&]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612125740i",
-      "published": "2026-12-12T20:00:02+09:00"
     }
   ]
 }
