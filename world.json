@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-13T11:26+09:00",
+ "updated": "2026-12-13T11:37+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Vance declares ‘era of globalism is over’ ahead of G20 summit",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS01CY1IxeVp6Z1pIc0Z6d1BBcHRnU1ZBUFZZamotQlhnSWUzX3RkTVNCRlJoWGR2TjBYZ2tyUnczSktKckw0MEtpcV9seDcwalhSZTh2UkpkcUQ1Q3R1b2NRcEVuY0RrcU93TW9qRE5FWXd5bXVCOW9ienp1Q0JTREtCWUd2bVRXMkQwaFlXOEg3a3FoZWhVNVVPMmI0eUFo?oc=5",
+   "k": "밴스 상원의원, G20 정상회의를 앞두고 '세계화의 시대는 끝났다'고 선언"
+  },
+  {
+   "s": "CNN",
+   "t": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVlMxZ29xWkd1cHFNRXowUk9pcllGZjhWOU0zMjVfOFRpbGtNNGlIY3ZVem02a0F2dDhtd3hveTZSd0Y5TWpxNnZkQ20tcy1iWkh6MEVVN3VWREdnaFU3alZxZnI3bEVV?oc=5",
+   "k": "라이브 스트리밍이 Z세대에게 빈티지 샤넬과 다이아몬드를 팔 수 있을까요? 틱톡은 '그렇다'고 말합니다."
+  },
   {
    "s": "BBC",
    "t": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -89,7 +101,8 @@
   {
    "s": "MercoPress",
    "t": "UK draws up retaliation plans against Argentina over Falklands oil sanctions",
-   "u": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "영국, 포클랜드 석유 제재에 대한 아르헨티나 보복 계획 수립"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,6 +121,12 @@
    "t": "Amit Shah calls Sharad Pawar amid merger buzz",
    "u": "https://economictimes.indiatimes.com/news/politics-and-nation/amit-shah-calls-sharad-pawar-on-birthday-amid-merger-buzz-mumbai-meeting-likely/articleshow/136688575.cms",
    "k": "아밋 샤, 합당설 속 샤라드 파와르에게 전화"
+  },
+  {
+   "s": "CNN",
+   "t": "The economy left this family behind. They’re one of thousands turning to seasonal work",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEhOb2t2Y29QdE5Ya1pHUWstRDZzRDRoQVRFZU9MMDFaX2FMb2VoYW5oRDkzTFBsZHYtY3d1RExoTExTLVNBMS1ZWF96Q1JhWVVtVnJVMkFTNnBmazRiT25xVnN3b0NZNlc4ZWRFNFg3bllkOTUwbVo0dkZ5NDRtN0V2SW1ZdTB5Y3VQZkVBZ1VTdw?oc=5",
+   "k": "경제가 이 가족을 뒤처지게 했습니다. 이 가족은 계절 노동에 의존하는 수천 명의 사람들 중 하나입니다."
   },
   {
    "s": "BBC",
@@ -162,24 +181,6 @@
    "t": "Commentary: Secret Santa - the best gifts to buy, according to economics",
    "u": "https://www.channelnewsasia.com/commentary/christmas-gift-ideas-secret-santa-office-budget-economics-6710276",
    "k": "해설: 시크릿 산타 - 경제학에 따르면 구매하기에 가장 좋은 선물"
-  },
-  {
-   "s": "Straits Times",
-   "t": "19-year-old turns Pokemon passion into trading card business",
-   "u": "https://www.straitstimes.com/business/invest/from-saving-888-for-hongbao-for-her-grandmother-to-running-a-pokemon-card-business",
-   "k": "19세 청년, 포켓몬에 대한 열정을 트레이딩 카드 사업으로 전환"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "KTB targets regional trade for growth",
-   "u": "https://www.bangkokpost.com/business/general/3371015/ktb-targets-regional-trade-for-growth",
-   "k": "KTB, 성장을 위해 지역 무역에 초점"
-  },
-  {
-   "s": "Euronews",
-   "t": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
-   "u": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
-   "k": "JP모건의 유리 피라미드는 카나리 워프의 고층 건물들을 작아 보이게 할 것입니다."
   }
  ]
 }
