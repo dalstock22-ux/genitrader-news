@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T01:37+09:00",
+ "updated": "2026-12-14T01:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41b0hPU2FpX3dVb0lpYmd6ZkR1Z0F4WHN0WEZ5ZGRpYndTTVEzaHNqU0pGRFN5ZWpTb3VaYnlKTVhHVUxVbmNQT05OV0VaYUlnVU5RNkp6OEpRbVpyNDdYeGRyU2toMmF5ZUVHVDFqdU9qZnI4Qm9nbWRLRmc?oc=5",
-   "k": "그는 밀워키에 있는 자신의 모스크 외부에서 무장한 공격자를 맞서다 사망했습니다. 그는 이제 자신이 되고자 노력했던 영웅으로 추앙받고 있습니다."
+   "k": "그는 밀워키에 있는 자신의 모스크 밖에서 무장한 공격자를 맞서다 사망했습니다. 그는 이제 자신이 되고자 노력했던 영웅으로 추앙받고 있습니다."
   },
   {
    "s": "CNN",
@@ -18,7 +18,7 @@
    "s": "BBC",
    "t": "Palace warning over Andrew bankers' North Korea links",
    "u": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-   "k": "앤드루 왕자의 은행가들이 북한과 연관되어 있다는 궁전의 경고"
+   "k": "앤드루 왕자의 은행가들이 북한과 연관되어 있다는 궁궐의 경고"
   },
   {
    "s": "BBC",
@@ -36,19 +36,19 @@
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
+   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
   },
   {
    "s": "Guardian",
-   "t": "Is the US economy struggling or booming? Depends on your subway stop",
-   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
-   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
+   "t": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+   "u": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+   "k": "전문가들은 트럼프 대통령이 환경 검토 없이 우주에 데이터 센터 100만 개를 승인한 것이 '무모한' 일이라고 말합니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
    "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
+   "k": "‘바가지를 쓰는 데 지쳤어요’: SUV를 사면 ‘보험료 동결’이 깨지고 1,700달러짜리 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
   },
   {
    "s": "Al Jazeera",
@@ -60,19 +60,19 @@
    "s": "Arab News",
    "t": "Saudi Arabia’s water localization investments reach $800m with new factory",
    "u": "https://www.arabnews.com/business/saudi-arabias-water-localization-investments-reach-800m-with-new-factory-3016318",
-   "k": "사우디아라비아, 신규 공장 건설로 수자원 국산화 투자액 8억 달러에 달해"
+   "k": "사우디아라비아의 수자원 현지화 투자액, 신규 공장 건설로 8억 달러에 달해"
   },
   {
    "s": "CNA",
    "t": "Serbia holds national mourning for victims of factory blasts",
    "u": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836",
-   "k": "세르비아, 공장 폭발 사고 희생자들을 위한 국가 애도 기간 선포"
+   "k": "세르비아, 공장 폭발 사고 희생자들을 위한 국가적 애도 기간 선포"
   },
   {
    "s": "Straits Times",
    "t": "Singapore bank stocks: Are they cheap now or still expensive?",
    "u": "https://www.straitstimes.com/business/singapore-bank-stocks-are-they-cheap-now-or-still-expensive",
-   "k": "싱가포르 은행주: 지금은 저렴한가요, 아니면 여전히 비싼가요?"
+   "k": "싱가포르 은행주: 지금 저렴한가요, 아니면 여전히 비싼가요?"
   },
   {
    "s": "Bangkok Post",
@@ -102,7 +102,7 @@
    "s": "SCMP",
    "t": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
    "u": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-   "k": "중국 정부, 중국산 자동차·기술 금지 법안 지지하는 미국 자동차 제조업체 소환"
+   "k": "중국, 중국산 자동차·기술 금지 법안 지지하는 미국 자동차 제조업체 소환"
   },
   {
    "s": "Economic Times",
@@ -120,13 +120,13 @@
    "s": "BBC",
    "t": "How to keep your parcels safe from thieves ahead of Christmas",
    "u": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
-   "k": "크리스마스 전에 도둑으로부터 소포를 안전하게 지키는 방법"
+   "k": "크리스마스를 앞두고 소포를 도둑으로부터 안전하게 지키는 방법"
   },
   {
    "s": "BBC",
    "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
    "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
+   "k": "카니 총재, \"캐나다와 인도가 대부분의 양자 관세를 인하하거나 철폐할 것\"이라고 밝혀"
   },
   {
    "s": "CNBC",
@@ -142,15 +142,15 @@
   },
   {
    "s": "Guardian",
-   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
+   "t": "Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham",
+   "u": "https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill",
+   "k": "NGO, 번햄에게 \"영국 민주주의가 '억만장자 간의 군비 경쟁'이 되는 것을 막으라\"고 촉구"
   },
   {
    "s": "MarketWatch",
    "t": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
    "u": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-   "k": "연준이 인플레이션에 대한 입장을 바꾸고 금리 인상에 대해 강경한 발언을 하기 시작한 이유는 무엇일까요?"
+   "k": "연준이 인플레이션에 대한 입장을 바꾸고 금리 인상에 대해 강경한 입장을 취하기 시작한 이유는 무엇인가요?"
   },
   {
    "s": "Al Jazeera",
