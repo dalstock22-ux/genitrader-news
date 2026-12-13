@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T13:37:57+09:00",
+  "updated": "2026-12-13T16:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612136369i",
+      "published": "2026-12-13T15:38:09+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"죗값 18개월\" 트럼프도 분노…불붙은 미국 촉법소년 처벌법",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121365967",
+      "published": "2026-12-13T15:37:06+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612136507i",
+      "published": "2026-12-13T15:02:34+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"아들·딸에 집 6채씩 줬다\"…윤문식, 재혼 전 재산 나눈 이유",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121365397",
+      "published": "2026-12-13T14:40:23+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'보모가 7만원짜리 샐러드를?'…힐튼 상속녀도 당황했다는데 [한명현의 오피스로그]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612102939i",
+      "published": "2026-12-13T14:00:02+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "李 \"나라 망치는 불법 투기 행위, 투기이익 이상 환수하겠다\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121364827",
+      "published": "2026-12-13T13:31:30+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "임광현 \"내년 예산 상반기 중 조기 집행…내수 활성화 마중물\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612125758i",
       "published": "2026-12-12T12:57:34+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261212030700051",
-      "published": "2026-12-12T12:22:24+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121257037",
-      "published": "2026-12-12T10:58:13+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "웃돈만 13억 찍었다…'기생충' 반지하 계단 동네의 반전 [이슬기의 새집다오]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121016236",
-      "published": "2026-12-12T10:30:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261212025000011",
-      "published": "2026-12-12T10:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612114005i",
-      "published": "2026-12-12T10:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "정의선 '아틀라스' 숨은 주역…\"주가 2배 뛴다\" 파격 전망 [강경주의 테크X]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121144446",
-      "published": "2026-12-12T09:30:02+09:00"
     }
   ]
 }
