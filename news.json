@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:37:58+09:00",
+  "updated": "2026-12-13T09:37:55+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "현대건설, 불가리아 코즐로두이 신규원전 추가 설계계약",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261213014300003",
+      "published": "2026-12-13T09:31:39+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "국가유산청 \"유네스코, 태릉CC 개발 영향평가에 긍정 검토 의견\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261213013400005",
+      "published": "2026-12-13T09:30:07+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "100억에 압구정 아파트 입성한 김동현…석 달 만에 무슨 일? [집코노미-핫!부동산]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121361127",
+      "published": "2026-12-13T07:55:23+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "정부 말만 믿고 임대주택 했는데…양도세 폭탄이라고요? [김용우의 각개전투]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612113761i",
+      "published": "2026-12-13T07:00:03+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "[일문일답] 국토장관 \"중국산 테슬라 FSD, 자료 받아야 안전성 검토\"",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261211174900002",
       "published": "2026-12-12T09:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261212017300002",
-      "published": "2026-12-12T08:27:47+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261212019100009",
-      "published": "2026-12-12T08:16:45+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "마크롱·올트먼·안젤리나 졸리도 털렸다…\"여권정보 유출\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121255167",
-      "published": "2026-12-12T07:18:09+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612125454i",
-      "published": "2026-12-12T05:02:36+09:00"
     }
   ]
 }
