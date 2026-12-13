@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:08:05+09:00",
+  "updated": "2026-12-13T20:08:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "\"아이에게 사주지 마세요\"…전문가들 경고한 성탄 선물 정체",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121368397",
+      "published": "2026-12-13T18:33:56+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"韓 데이터센터 건설 환경 꼴찌…큰손 MS 떠나면 산업계 피해\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367791",
+      "published": "2026-12-13T18:27:26+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367211",
+      "published": "2026-12-13T18:26:31+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'30억 로또'…강남서 39년 만에 최대 일반분양 나온다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121368001",
+      "published": "2026-12-13T18:21:13+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "매년 치솟는 아파트 분양가…올해 3.3㎡당 평균 5455만원",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121368011",
+      "published": "2026-12-13T18:19:20+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日 정부는 데이터센터 건설에 수천억 지원",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367781",
+      "published": "2026-12-13T17:55:33+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121148396",
       "published": "2026-12-12T15:00:04+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "주담대 한도로 좁아진 상급지 선택지, 이주비 승계로 넓힌다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612099656i",
-      "published": "2026-12-12T15:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"내가 지금 뭘 본 거지?\"…美 하늘에 집 한 채가 날아다녔다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121257927",
-      "published": "2026-12-12T14:20:45+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"이게 된다고?\" 열일 영상 찍었을 뿐인데…4년차 알바의 '기적' [김소연의 얼굴전략]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612114294g",
-      "published": "2026-12-12T13:00:04+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "무역전쟁이 기업의 미래를 빼앗는 방식 [경제학 산책]﻿",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612099722i",
-      "published": "2026-12-12T13:00:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211175700002",
-      "published": "2026-12-12T13:00:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612125758i",
-      "published": "2026-12-12T12:57:34+09:00"
     }
   ]
 }
