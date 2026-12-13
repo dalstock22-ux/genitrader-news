@@ -1,18 +1,24 @@
 {
- "updated": "2026-12-14T00:40+09:00",
+ "updated": "2026-12-14T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Pope Leo names his first batch of cardinals, including Archbishop of New York",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ubXg5LTZhX2hjTmZqNE1WdGg0Q3FFOV95ejY3UldMZWY4a1NqWFJLYUxDRERpNzB5a3czZ3lCQWhrbWJyakVDdGkwdndxcWFfb0RXb2Y2QlhvbjNlUHU0RFQ1dXNLUnRTUzBFOG5sWlBqdEUz?oc=5",
-   "k": "레오 교황, 뉴욕 대주교를 포함한 첫 번째 추기경 명단 발표"
+   "t": "He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41b0hPU2FpX3dVb0lpYmd6ZkR1Z0F4WHN0WEZ5ZGRpYndTTVEzaHNqU0pGRFN5ZWpTb3VaYnlKTVhHVUxVbmNQT05OV0VaYUlnVU5RNkp6OEpRbVpyNDdYeGRyU2toMmF5ZUVHVDFqdU9qZnI4Qm9nbWRLRmc?oc=5",
+   "k": "그는 밀워키에 있는 자신의 모스크 외부에서 무장한 공격자를 맞서다 사망했습니다. 그는 이제 자신이 되고자 노력했던 영웅으로 추앙받고 있습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Cyberattacks are ravaging the world. And AI is just getting started",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5",
+   "k": "사이버 공격이 전 세계를 강타하고 있습니다. 그리고 AI는 이제 막 시작되었습니다."
   },
   {
    "s": "BBC",
    "t": "Palace warning over Andrew bankers' North Korea links",
    "u": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-   "k": "앤드루 왕자의 은행가들이 북한과 연관되어 있다는 궁궐의 경고"
+   "k": "앤드루 왕자의 은행가들이 북한과 연관되어 있다는 궁전의 경고"
   },
   {
    "s": "BBC",
@@ -22,33 +28,33 @@
   },
   {
    "s": "CNBC",
-   "t": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-   "u": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-   "k": "뉴럴리스란 무엇인가요? Microsoft가 AI 에이전트의 소통 방식에 대해 우려하는 이유는 무엇인가요?"
+   "t": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "u": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+   "k": "앤트로픽의 아모데이 CEO는 AI 기술이 '예측 불가능'하며 업계 리더들이 심각한 우려를 가질 필요가 있다고 말합니다."
   },
   {
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
+   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
   },
   {
    "s": "Guardian",
-   "t": "BBC chief signals he does not support household levy through council tax",
-   "u": "https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy",
-   "k": "BBC 사장, 지방자치단체 세금을 통한 가구 부담금 부과에 반대 의사 시사"
+   "t": "Is the US economy struggling or booming? Depends on your subway stop",
+   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-   "u": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-   "k": "Micron은 올해 S&P 500 지수에서 가장 높은 이익 성장률을 기록한 Nvidia를 제칠 수 있습니다. 다음 큰 시험은 이번 주입니다."
+   "t": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+   "u": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+   "k": "연준이 인플레이션에 대한 입장을 바꾸고 금리 인상에 대해 강경한 발언을 하기 시작한 이유는 무엇일까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Central Bank Fines Raiffeisen for Violating Foreign Payment Rules",
    "u": "https://www.themoscowtimes.com/2026/12/11/russian-central-bank-fines-raiffeisen-for-violating-foreign-payment-rules-a812509",
-   "k": "러시아 중앙은행, 해외 결제 규정 위반으로 라이파이젠에 벌금 부과"
+   "k": "러시아 중앙은행, 해외 결제 규정 위반으로 라이파이젠에 과징금 부과"
   },
   {
    "s": "Al Jazeera",
@@ -60,19 +66,19 @@
    "s": "Arab News",
    "t": "Saudi Arabia’s water localization investments reach $800m with new factory",
    "u": "https://www.arabnews.com/business/saudi-arabias-water-localization-investments-reach-800m-with-new-factory-3016318",
-   "k": "사우디아라비아의 수자원 현지화 투자액, 신규 공장 건설로 8억 달러에 달해"
+   "k": "사우디아라비아, 신규 공장 건설로 수자원 국산화 투자액 8억 달러에 달해"
   },
   {
    "s": "CNA",
    "t": "Serbia holds national mourning for victims of factory blasts",
    "u": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836",
-   "k": "세르비아, 공장 폭발 사고 희생자들을 위한 국가적 애도 기간 선포"
+   "k": "세르비아, 공장 폭발 사고 희생자들을 위한 국가 애도 기간 선포"
   },
   {
    "s": "Straits Times",
    "t": "Singapore bank stocks: Are they cheap now or still expensive?",
    "u": "https://www.straitstimes.com/business/singapore-bank-stocks-are-they-cheap-now-or-still-expensive",
-   "k": "싱가포르 은행주: 지금 저렴한가요, 아니면 여전히 비싼가요?"
+   "k": "싱가포르 은행주: 지금은 저렴한가요, 아니면 여전히 비싼가요?"
   },
   {
    "s": "Bangkok Post",
@@ -102,7 +108,7 @@
    "s": "SCMP",
    "t": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
    "u": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-   "k": "중국, 중국산 자동차·기술 금지 법안 지지하는 미국 자동차 제조업체 소환"
+   "k": "중국 정부, 중국산 자동차·기술 금지 법안 지지하는 미국 자동차 제조업체 소환"
   },
   {
    "s": "Economic Times",
@@ -112,33 +118,27 @@
   },
   {
    "s": "CNN",
-   "t": "He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41b0hPU2FpX3dVb0lpYmd6ZkR1Z0F4WHN0WEZ5ZGRpYndTTVEzaHNqU0pGRFN5ZWpTb3VaYnlKTVhHVUxVbmNQT05OV0VaYUlnVU5RNkp6OEpRbVpyNDdYeGRyU2toMmF5ZUVHVDFqdU9qZnI4Qm9nbWRLRmc?oc=5",
-   "k": "그는 밀워키에 있는 자신의 모스크 밖에서 무장한 공격자를 맞서다 사망했습니다. 그는 이제 자신이 되고자 노력했던 영웅으로 추앙받고 있습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Cyberattacks are ravaging the world. And AI is just getting started",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5",
-   "k": "사이버 공격이 전 세계를 강타하고 있습니다. 그리고 AI는 이제 막 시작되었습니다."
+   "t": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVlMxZ29xWkd1cHFNRXowUk9pcllGZjhWOU0zMjVfOFRpbGtNNGlIY3ZVem02a0F2dDhtd3hveTZSd0Y5TWpxNnZkQ20tcy1iWkh6MEVVN3VWREdnaFU3alZxZnI3bEVV?oc=5",
+   "k": "라이브 스트리밍이 Z세대에게 빈티지 샤넬과 다이아몬드를 팔 수 있을까요? 틱톡은 '그렇다'고 말합니다."
   },
   {
    "s": "BBC",
    "t": "How to keep your parcels safe from thieves ahead of Christmas",
    "u": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
-   "k": "크리스마스를 앞두고 소포를 도둑으로부터 안전하게 지키는 방법"
+   "k": "크리스마스 전에 도둑으로부터 소포를 안전하게 지키는 방법"
   },
   {
    "s": "BBC",
    "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
    "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-   "k": "카니 총재, \"캐나다와 인도가 대부분의 양자 관세를 인하하거나 철폐할 것\"이라고 밝혀"
+   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
   },
   {
    "s": "CNBC",
-   "t": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "u": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-   "k": "이란, 호르무즈 해협에서 유조선 3척이 기뢰에 맞아 화재 발생했다고 주장"
+   "t": "4 big things we're watching in the stock market this week",
+   "u": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+   "k": "이번 주 주식 시장에서 주목하고 있는 4가지 주요 사항"
   },
   {
    "s": "CNBC",
@@ -148,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Bank of England expected to raise interest rates for second month in row",
-   "u": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
-   "k": "영국은행, 2개월 연속 금리 인상 전망"
+   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-   "u": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-   "k": "시장은 연준의 긴축 정책이 경제 성장을 저해할 것이라고 우려하고 있습니다. 이러한 지표들은 이미 그러한 일이 일어나고 있음을 보여줍니다."
+   "t": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+   "u": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+   "k": "Micron은 올해 S&P 500 지수에서 가장 높은 이익 성장률을 기록한 Nvidia를 제칠 수 있습니다. 다음 큰 시험은 이번 주입니다."
   },
   {
    "s": "Al Jazeera",
