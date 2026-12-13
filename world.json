@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-13T23:40+09:00",
+ "updated": "2026-12-14T00:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41b0hPU2FpX3dVb0lpYmd6ZkR1Z0F4WHN0WEZ5ZGRpYndTTVEzaHNqU0pGRFN5ZWpTb3VaYnlKTVhHVUxVbmNQT05OV0VaYUlnVU5RNkp6OEpRbVpyNDdYeGRyU2toMmF5ZUVHVDFqdU9qZnI4Qm9nbWRLRmc?oc=5",
-   "k": "그는 밀워키에 있는 자신의 모스크 밖에서 무장한 공격자를 맞서다 사망했습니다. 그는 이제 자신이 되고자 노력했던 영웅으로 추앙받고 있습니다."
+   "k": "그는 밀워키에 있는 자신의 모스크 외부에서 무장한 공격자를 맞서다 사망했습니다. 그는 이제 자신이 되고자 노력했던 영웅으로 추앙받고 있습니다."
   },
   {
    "s": "CNN",
-   "t": "Pope Leo names his first batch of cardinals, including Archbishop of New York",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ubXg5LTZhX2hjTmZqNE1WdGg0Q3FFOV95ejY3UldMZWY4a1NqWFJLYUxDRERpNzB5a3czZ3lCQWhrbWJyakVDdGkwdndxcWFfb0RXb2Y2QlhvbjNlUHU0RFQ1dXNLUnRTUzBFOG5sWlBqdEUz?oc=5",
-   "k": "레오 교황, 뉴욕 대주교를 포함한 첫 번째 추기경 명단 발표"
+   "t": "Cyberattacks are ravaging the world. And AI is just getting started",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5",
+   "k": "사이버 공격이 전 세계를 강타하고 있습니다. 그리고 AI는 이제 막 시작되었습니다."
   },
   {
    "s": "BBC",
    "t": "Palace warning over Andrew bankers' North Korea links",
    "u": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-   "k": "앤드루 왕자의 은행가들이 북한과 연관되어 있다는 궁궐의 경고"
+   "k": "앤드루 왕자의 은행가들이 북한과 연관되어 있다는 궁전의 경고"
   },
   {
    "s": "BBC",
@@ -36,25 +36,25 @@
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
+   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
   },
   {
    "s": "Guardian",
-   "t": "‘Vitamin Valley’: the European firm taking a stand against Chinese dominance",
-   "u": "https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports",
-   "k": "'비타민 밸리': 중국의 지배력에 맞서는 유럽 기업"
+   "t": "Is the US economy struggling or booming? Depends on your subway stop",
+   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-   "u": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-   "k": "시장은 연준의 긴축 정책이 경제 성장을 저해할 것이라고 우려하고 있습니다. 이러한 지표들은 이미 그러한 일이 일어나고 있음을 보여줍니다."
+   "t": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+   "u": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+   "k": "Micron은 올해 S&P 500 지수에서 가장 높은 이익 성장률을 기록한 Nvidia를 제칠 수 있습니다. 다음 큰 시험은 이번 주입니다."
   },
   {
    "s": "Moscow Times",
    "t": "Russian Central Bank Fines Raiffeisen for Violating Foreign Payment Rules",
    "u": "https://www.themoscowtimes.com/2026/12/11/russian-central-bank-fines-raiffeisen-for-violating-foreign-payment-rules-a812509",
-   "k": "러시아 중앙은행, 해외 결제 규정 위반으로 라이파이젠에 벌금 부과"
+   "k": "러시아 중앙은행, 해외 결제 규정 위반으로 라이파이젠에 과징금 부과"
   },
   {
    "s": "Al Jazeera",
@@ -66,19 +66,19 @@
    "s": "Arab News",
    "t": "Saudi Arabia’s water localization investments reach $800m with new factory",
    "u": "https://www.arabnews.com/business/saudi-arabias-water-localization-investments-reach-800m-with-new-factory-3016318",
-   "k": "사우디아라비아의 수자원 현지화 투자액, 신규 공장 건설로 8억 달러에 달해"
+   "k": "사우디아라비아, 신규 공장 건설로 수자원 국산화 투자액 8억 달러에 달해"
   },
   {
    "s": "CNA",
    "t": "Serbia holds national mourning for victims of factory blasts",
    "u": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836",
-   "k": "세르비아, 공장 폭발 사고 희생자들을 위한 국가적 애도 기간 선포"
+   "k": "세르비아, 공장 폭발 사고 희생자들을 위한 국가 애도 기간 선포"
   },
   {
    "s": "Straits Times",
    "t": "Singapore bank stocks: Are they cheap now or still expensive?",
    "u": "https://www.straitstimes.com/business/singapore-bank-stocks-are-they-cheap-now-or-still-expensive",
-   "k": "싱가포르 은행주: 지금 저렴한가요, 아니면 여전히 비싼가요?"
+   "k": "싱가포르 은행주: 지금은 저렴한가요, 아니면 여전히 비싼가요?"
   },
   {
    "s": "Bangkok Post",
@@ -102,7 +102,7 @@
    "s": "SCMP",
    "t": "Beijing summons US carmakers on support for bill to ban Chinese cars, tech",
    "u": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-   "k": "중국, 중국산 자동차·기술 금지 법안 지지하는 미국 자동차 제조업체 소환"
+   "k": "중국 정부, 중국산 자동차·기술 금지 법안 지지하는 미국 자동차 제조업체 소환"
   },
   {
    "s": "Economic Times",
@@ -112,27 +112,27 @@
   },
   {
    "s": "CNN",
-   "t": "Cyberattacks are ravaging the world. And AI is just getting started",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5",
-   "k": "사이버 공격이 전 세계를 강타하고 있습니다. 그리고 AI는 이제 막 시작되었습니다."
+   "t": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVlMxZ29xWkd1cHFNRXowUk9pcllGZjhWOU0zMjVfOFRpbGtNNGlIY3ZVem02a0F2dDhtd3hveTZSd0Y5TWpxNnZkQ20tcy1iWkh6MEVVN3VWREdnaFU3alZxZnI3bEVV?oc=5",
+   "k": "라이브 스트리밍이 Z세대에게 빈티지 샤넬과 다이아몬드를 팔 수 있을까요? 틱톡은 '그렇다'고 말합니다."
   },
   {
    "s": "BBC",
    "t": "How to keep your parcels safe from thieves ahead of Christmas",
    "u": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
-   "k": "크리스마스를 앞두고 소포를 도둑으로부터 안전하게 지키는 방법"
+   "k": "크리스마스 전에 도둑으로부터 소포를 안전하게 지키는 방법"
   },
   {
    "s": "BBC",
    "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
    "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-   "k": "카니 총재, \"캐나다와 인도가 대부분의 양자 관세를 인하하거나 철폐할 것\"이라고 밝혀"
+   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
   },
   {
    "s": "CNBC",
    "t": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
    "u": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-   "k": "헤지펀드는 2026년 주식 시장에서 위험에 대한 빠른 가격 재조정을 시사했습니다."
+   "k": "헤지펀드는 2026년 주식 시장에서 위험에 대한 빠른 가격 재조정을 시사하는 초기 징후를 보였습니다."
   },
   {
    "s": "CNBC",
@@ -142,15 +142,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump’s approval of 1m datacenters in space without environmental review is ‘reckless’, experts say",
-   "u": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-   "k": "전문가들은 트럼프 대통령이 환경 검토 없이 우주에 데이터 센터 100만 개를 승인한 것이 '무모한' 일이라고 말합니다."
+   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "‘저는 풀타임으로 일합니다’: 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
+   "t": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+   "u": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+   "k": "시장은 연준의 긴축 정책이 경제 성장을 저해할 것이라고 우려하고 있습니다. 이러한 지표들은 이미 그러한 일이 일어나고 있음을 보여줍니다."
   },
   {
    "s": "Al Jazeera",
