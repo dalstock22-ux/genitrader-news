@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:37:55+09:00",
+  "updated": "2026-12-13T13:37:57+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "임광현 \"내년 예산 상반기 중 조기 집행…내수 활성화 마중물\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261213026200001",
+      "published": "2026-12-13T12:02:09+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211161900530",
+      "published": "2026-12-13T12:00:10+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"보증금 1000만원에 월세 30만원\"…강남 아파트에 무슨 일이 [이송렬의 부동산한입]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121135536",
+      "published": "2026-12-13T12:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] \"시진핑, G20 정상회의 참석차 베이징서 美 마이애미로 출발\" [신화통신]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121364147",
+      "published": "2026-12-13T11:47:14+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "유재석, 현금 198억에 강남 땅 두 곳 사더니…이유 있었다 [집코노미-핫!부동산]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121363157",
+      "published": "2026-12-13T10:49:41+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121363377",
+      "published": "2026-12-13T10:48:18+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "현대건설, 불가리아 코즐로두이 신규원전 추가 설계계약",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121144446",
       "published": "2026-12-12T09:30:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "글로벌 방산 전문가들 서울 집결…\"유럽 재무장에 K방산 역할 커질 것\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612125628i",
-      "published": "2026-12-12T09:14:31+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211175600003",
-      "published": "2026-12-12T09:05:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612125609i",
-      "published": "2026-12-12T09:02:03+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "5채 가진 중국인 큰손 6채째는 못 샀다…아파트 가격 '뚝' [도쿄나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612114782i",
-      "published": "2026-12-12T09:00:07+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "익숙한 곳서 노후를…'에이징 인 플레이스' 시대 집 고치기",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612101057i",
-      "published": "2026-12-12T09:00:05+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[코인인사이트] 디지털자산법, '코인 다단계' 처벌 사각지대 메울까",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211174900002",
-      "published": "2026-12-12T09:00:02+09:00"
     }
   ]
 }
