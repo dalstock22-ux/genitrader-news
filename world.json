@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:37+09:00",
+ "updated": "2026-12-13T11:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -76,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "Commentary: Secret Santa - the best gifts to buy, according to economics",
-   "u": "https://www.channelnewsasia.com/commentary/christmas-gift-ideas-secret-santa-office-budget-economics-6710276",
-   "k": "해설: 시크릿 산타 - 경제학에 따르면 구매하기에 가장 좋은 선물"
+   "t": "Trump plans Vietnam trade agreement at G20 as India talks make progress",
+   "u": "https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621",
+   "k": "트럼프 대통령, G20에서 베트남과의 무역 협정 체결 계획... 인도와의 협상도 진전"
   },
   {
    "s": "Straits Times",
@@ -171,16 +171,16 @@
    "k": "세르비아 군사 방첩부, 탄약 공장 폭발 사건 조사에 참여"
   },
   {
-   "s": "Al Jazeera",
-   "t": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-   "u": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
-   "k": "영국 원자력청, '사이버 보안 사고'로 피해 입어"
-  },
-  {
    "s": "Arab News",
    "t": "Syria moving from crisis to recovery and reconstruction, UN envoy tells Security Council",
    "u": "https://www.arabnews.com/middle-east/syria-moving-from-crisis-to-recovery-and-reconstruction-un-envoy-tells-security-council-3016255",
    "k": "유엔 특사가 안전보장이사회에 시리아가 위기에서 회복과 재건으로 나아가고 있다고 전했습니다."
+  },
+  {
+   "s": "CNA",
+   "t": "Commentary: Secret Santa - the best gifts to buy, according to economics",
+   "u": "https://www.channelnewsasia.com/commentary/christmas-gift-ideas-secret-santa-office-budget-economics-6710276",
+   "k": "해설: 시크릿 산타 - 경제학에 따르면 구매하기에 가장 좋은 선물"
   }
  ]
 }
