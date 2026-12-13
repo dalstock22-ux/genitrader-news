@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:08+09:00",
+ "updated": "2026-12-13T18:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -93,6 +93,12 @@
    "k": "2027년 금 가격 전망: 11월까지 16% 하락한 가격이 회복될 수 있을까요?"
   },
   {
+   "s": "MercoPress",
+   "t": "UK draws up retaliation plans against Argentina over Falklands oil sanctions",
+   "u": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "영국, 포클랜드 석유 제재에 대한 아르헨티나 보복 계획 수립"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "How to ‘trade’ Milei",
    "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-to-trade-milei.phtml",
@@ -175,12 +181,6 @@
    "t": "Egypt gets access to $2.3bn as IMF completes final program reviews",
    "u": "https://www.arabnews.com/business/egypt-gets-access-to-23bn-as-imf-completes-final-program-reviews-3016277",
    "k": "IMF가 최종 프로그램 검토를 완료함에 따라 이집트가 23억 달러를 지원받게 되다"
-  },
-  {
-   "s": "CNA",
-   "t": "Trump plans Vietnam trade agreement at G20 as India talks make progress",
-   "u": "https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621",
-   "k": "트럼프 대통령, G20에서 베트남과의 무역 협정 체결 계획... 인도와의 협상도 진전"
   }
  ]
 }
