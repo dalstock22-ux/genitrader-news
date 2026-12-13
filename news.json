@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:08:01+09:00",
+  "updated": "2026-12-13T22:38:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,34 @@
   "items": [
     {
       "category": "해외시장",
+      "title": "음악 축제서 무슨 일이…2명 죽고, 3명 중태·마약 혐의 14명 체포",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121369527",
+      "published": "2026-12-13T22:26:36+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"2600억짜리 경기였는데\"…지루했던 심판도 \"제발 싸워라\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121369157",
+      "published": "2026-12-13T20:52:20+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "택배 재배송비 4000원 결제하려다…270만원 털린 이유",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121369097",
+      "published": "2026-12-13T20:28:38+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121368947",
+      "published": "2026-12-13T20:22:26+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "\"아이에게 사주지 마세요\"…전문가들 경고한 성탄 선물 정체",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121368397",
@@ -80,6 +108,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121368011",
       "published": "2026-12-13T18:19:20+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "불안 증폭 vs 시장 척도…'주간 집값 통계' 수술대 오르나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367581",
+      "published": "2026-12-13T18:03:47+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "한국부동산원-KB부동산, 엇갈리는 통계 왜",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367571",
+      "published": "2026-12-13T18:00:57+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121258547",
       "published": "2026-12-12T16:35:31+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "일본 사진 올렸다가 뭇매 맞은 김유정…'48만원 점퍼' 알고 보니 [트렌드+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121258477",
-      "published": "2026-12-12T16:20:20+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'매도의 신' 조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612087347i",
-      "published": "2026-12-12T16:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121258297",
-      "published": "2026-12-12T15:35:47+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261212036100055",
-      "published": "2026-12-12T15:22:59+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121258247",
-      "published": "2026-12-12T15:15:23+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121148396",
-      "published": "2026-12-12T15:00:04+09:00"
     }
   ]
 }
