@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:37+09:00",
+ "updated": "2026-12-13T13:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -18,7 +18,7 @@
    "s": "BBC",
    "t": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-   "k": "라이언에어, 50만 명의 승객에게 영향을 미치는 데이터 유출 사고 보고"
+   "k": "라이언에어와 제트2, 57만 5,000명 승객의 데이터 유출 피해"
   },
   {
    "s": "BBC",
@@ -30,31 +30,31 @@
    "s": "CNBC",
    "t": "Trump signs funding bill to avoid government shutdown",
    "u": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-   "k": "트럼프 대통령, 정부 업무 중단을 피하기 위한 예산안에 서명"
+   "k": "트럼프 대통령, 정부 셧다운을 피하기 위해 예산안에 서명"
   },
   {
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
+   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
   },
   {
    "s": "Guardian",
-   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
+   "t": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+   "u": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+   "k": "맨체스터 시티가 최대 5,800만 파운드의 세금을 내지 않았을 수 있다는 분석 결과가 나왔습니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "k": "‘저는 풀타임으로 일합니다’: 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Central Bank Fines Raiffeisen for Violating Foreign Payment Rules",
    "u": "https://www.themoscowtimes.com/2026/12/11/russian-central-bank-fines-raiffeisen-for-violating-foreign-payment-rules-a812509",
-   "k": "러시아 중앙은행, 해외 결제 규정 위반으로 라이파이젠에 과징금 부과"
+   "k": "러시아 중앙은행, 해외 결제 규정 위반으로 라이파이젠에 벌금 부과"
   },
   {
    "s": "TASS",
@@ -84,7 +84,7 @@
    "s": "Straits Times",
    "t": "Singapore bank stocks: Are they cheap now, or still expensive?",
    "u": "https://www.straitstimes.com/business/singapore-bank-stocks-are-they-cheap-now-or-still-expensive",
-   "k": "싱가포르 은행주: 지금은 저렴한가요, 아니면 여전히 비싼가요?"
+   "k": "싱가포르 은행주: 지금 저렴한가요, 아니면 여전히 비싼가요?"
   },
   {
    "s": "Bangkok Post",
@@ -96,7 +96,7 @@
    "s": "Euronews",
    "t": "Europe's deforestation rule will raise grocery bills, not protect forests",
    "u": "https://www.euronews.com/2026/12/11/europes-deforestation-rule-will-raise-grocery-bills-not-protect-forests",
-   "k": "유럽의 산림 파괴 규제는 산림을 보호하는 것이 아니라 식료품 비용을 인상할 것입니다."
+   "k": "유럽의 산림 벌채 규제는 식료품 비용을 인상시킬 뿐 산림을 보호하지 못할 것입니다."
   },
   {
    "s": "MercoPress",
@@ -114,19 +114,19 @@
    "s": "SCMP",
    "t": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
    "u": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
-   "k": "판매 부진 속에서 중국 자동차 제조업체들이 공격적인 혜택을 제공하며 가격 경쟁에 대한 감시를 피해가고 있습니다."
+   "k": "판매 부진 속에서 중국 자동차 제조업체들이 공격적인 혜택을 제공하며 가격 경쟁에 대한 감시를 피하고 있습니다."
   },
   {
    "s": "Economic Times",
    "t": "'India-Canada trade pact to boost potash imports'",
    "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms",
-   "k": "인도-캐나다 무역 협정으로 염화칼륨 수입 확대: 고얄 장관"
+   "k": "'염화칼륨 수입을 늘리기 위한 인도-캐나다 무역 협정'"
   },
   {
    "s": "CNN",
    "t": "Should politicians be allowed to trade stocks? House takes first step toward a ban",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMEtTNTJRaFhvTXFicE1FbE1rS1NwWEZUY09KaE84LWUxTEtVbmRFMXhUQkFYM1VrenVpRzk0c1NqQWU2clQ2M0VWZl9NVTlLMmIyNE1oekVSRW5Xd0E0aHlUOEwxd0dlTl9QTDFnVVRyLURXaEpvYlVMaWxzWl9UMVI5OTFod19PYWRhUGlUR2lhTmYxbDFlTTRWYjRiMm91Uzl3UFdGNFNmbGt6YXdvVFdwTm9rUTJXTXZKRHRn?oc=5",
-   "k": "정치인들이 주식 거래를 할 수 있어야 할까요? 하원이 금지 조치를 향한 첫걸음을 내딛다"
+   "k": "정치인들이 주식 거래를 할 수 있어야 할까요? 하원이 금지 조치에 대한 첫 번째 조치를 취하다"
   },
   {
    "s": "BBC",
@@ -148,21 +148,21 @@
   },
   {
    "s": "Guardian",
-   "t": "AI is about to bestow income inequality we’ve never seen before",
-   "u": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "k": "AI는 우리가 이전에 경험한 적 없는 소득 불평등을 초래할 것입니다."
+   "t": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+   "u": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+   "k": "영국인들은 계속해서 주택담보대출을 걸고 도박을 하고 있습니다. 더 나은 승률을 얻기 위해 도움이 필요합니다 | 필립 인맨"
   },
   {
    "s": "MarketWatch",
    "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
    "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
+   "k": "저는 손주들이 25살이 되면 돈을 주고, 나머지는 제가 죽을 때 주려고 합니다. 이게 좋은 계획일까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Lukoil Sells Stake in Giant Iraqi Oil Field to Chevron",
    "u": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506",
-   "k": "루크오일, 이라크 대형 유전 지분 쉐브론에 매각"
+   "k": "루크오일, 이라크 대형 유전 지분을 셰브론에 매각"
   },
   {
    "s": "TASS",
