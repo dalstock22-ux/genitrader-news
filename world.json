@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:07+09:00",
+ "updated": "2026-12-14T04:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -57,16 +57,10 @@
    "k": "세르비아의 치명적인 공장 폭발 사고 생존자들에게 쏟아지는 지원"
   },
   {
-   "s": "Arab News",
-   "t": "Saudi Arabia’s water localization investments reach $800m with new factory",
-   "u": "https://www.arabnews.com/business/saudi-arabias-water-localization-investments-reach-800m-with-new-factory-3016318",
-   "k": "사우디아라비아, 신규 공장 건설로 수자원 국산화 투자액 8억 달러에 달해"
-  },
-  {
    "s": "CNA",
-   "t": "'Six Million Dollar Man' star Lee Majors dies at 87",
-   "u": "https://www.channelnewsasia.com/world/lee-majors-dies-87-fall-guy-actor-6713541",
-   "k": "'식스 밀리언 달러 맨'의 스타 리 메이저스, 87세의 나이로 별세"
+   "t": "Bayern crisis deepens with 3-1 loss at Hoffenheim",
+   "u": "https://www.channelnewsasia.com/sport/bayern-crisis-deepens-3-1-loss-hoffenheim-6713586",
+   "k": "호펜하임에 3-1로 패한 바이에른, 위기 심화"
   },
   {
    "s": "Straits Times",
@@ -106,9 +100,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Rajnath Singh pushes homegrown drone tech at IIT-K",
-   "u": "https://economictimes.indiatimes.com/news/defence/defence-minister-rajnath-singh-calls-for-indigenous-drone-and-counter-drone-ecosystem-at-iit-kanpur/articleshow/136698610.cms",
-   "k": "라즈나트 싱, IIT-K에서 국산 드론 기술 홍보"
+   "t": "Leadership churn at BSE-200 companies",
+   "u": "https://economictimes.indiatimes.com/jobs/c-suite/leadrship-churn-at-bse-200-companies-short-innings-for-psu-chiefs-longer-for-private-bosses/articleshow/136708894.cms",
+   "k": "BSE-200 기업의 경영진 이탈률"
   },
   {
    "s": "CNN",
@@ -166,9 +160,9 @@
   },
   {
    "s": "CNA",
-   "t": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
-   "u": "https://www.channelnewsasia.com/world/vietnam-cut-tariffs-us-industrial-goods-zero-6713496",
-   "k": "미국 통상 대표, 베트남이 미국산 공산품에 대한 관세를 0%로 인하할 것이라고 밝힘"
+   "t": "'Six Million Dollar Man' star Lee Majors dies at 87",
+   "u": "https://www.channelnewsasia.com/world/lee-majors-dies-87-fall-guy-actor-6713541",
+   "k": "'식스 밀리언 달러 맨'의 스타 리 메이저스, 87세의 나이로 별세"
   },
   {
    "s": "Straits Times",
@@ -181,6 +175,12 @@
    "t": "Tinder goes analogue with more dating events",
    "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
    "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
+  },
+  {
+   "s": "Euronews",
+   "t": "Gold price outlook for 2027: can prices recover after a 16% fall through November?",
+   "u": "https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction",
+   "k": "2027년 금 가격 전망: 11월까지 16% 하락한 가격이 회복될 수 있을까요?"
   }
  ]
 }
