@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-14T03:07+09:00",
+ "updated": "2026-12-14T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41b0hPU2FpX3dVb0lpYmd6ZkR1Z0F4WHN0WEZ5ZGRpYndTTVEzaHNqU0pGRFN5ZWpTb3VaYnlKTVhHVUxVbmNQT05OV0VaYUlnVU5RNkp6OEpRbVpyNDdYeGRyU2toMmF5ZUVHVDFqdU9qZnI4Qm9nbWRLRmc?oc=5",
-   "k": "그는 밀워키에 있는 자신의 모스크 외부에서 무장한 공격자를 맞서다 사망했습니다. 그는 이제 자신이 되고자 노력했던 영웅으로 추앙받고 있습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Cyberattacks are ravaging the world. And AI is just getting started",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5",
-   "k": "사이버 공격이 전 세계를 강타하고 있습니다. 그리고 AI는 이제 막 시작되었습니다."
+   "t": "Pelosi: ‘The time has come to say goodbye’ to Congress",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NTHBtNEtVdjE0OFU1TTZuODhCbXZKb3hDLV9tWF9YWnV2V3pOZGFyejlDU2lQd0tJdFJZZU56Tm1WcGNhNTF0T2dIS1E5cUVJblV2WG80RFp2SVI4cjhnVVIyYzdFSDlDVFJCcXpoMDBvSGlEdjI1dWRxcmI?oc=5",
+   "k": "펠로시: '의회와 작별할 때가 왔다'"
   },
   {
    "s": "BBC",
@@ -46,15 +40,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-   "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
+   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "Al Jazeera",
-   "t": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-   "u": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
-   "k": "이스라엘 라피드 외무장관, 폭력적인 요르단강 서안 정착민을 '테러리스트'라고 규정"
+   "t": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+   "k": "세르비아의 치명적인 공장 폭발 사고 생존자들에게 쏟아지는 지원"
   },
   {
    "s": "Arab News",
@@ -64,9 +58,9 @@
   },
   {
    "s": "CNA",
-   "t": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
-   "u": "https://www.channelnewsasia.com/world/vietnam-cut-tariffs-us-industrial-goods-zero-6713496",
-   "k": "미국 통상 대표, 베트남이 미국산 공산품에 대한 관세를 0%로 인하할 것이라고 밝힘"
+   "t": "'Six Million Dollar Man' star Lee Majors dies at 87",
+   "u": "https://www.channelnewsasia.com/world/lee-majors-dies-87-fall-guy-actor-6713541",
+   "k": "'식스 밀리언 달러 맨'의 스타 리 메이저스, 87세의 나이로 별세"
   },
   {
    "s": "Straits Times",
@@ -112,9 +106,15 @@
   },
   {
    "s": "CNN",
-   "t": "Vance declares ‘era of globalism is over’ ahead of G20 summit",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWV0cG9pRjBDZzBkdExydWJJYk9iWUF5azBmeXdFZWx1TUlVMlR4dzV4d3ZFU040bllSV1dSaVNwRDJMa0l5YkNhVm94Z1I3bWhodHE0YnZsNEh4bkdtYndhMlMwcmdDS1ZOR0ROYVFjR1FpemQxQURVZTFtakhLNzBCNzF3ZWFuNmswLWJ0NnZhc1ZObm13M2Qxam5VN21Yd21hYXRB?oc=5",
-   "k": "밴스 상원의원, G20 정상회의를 앞두고 '글로벌리즘의 시대는 끝났다'고 선언"
+   "t": "Christmas means splurging for some families. For this one, it means hanging lights to make ends meet",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDJmVHhlWHg1bEljRU9memdvdkttcUpMWGVmbEcwVGZuemxIUXFETzJsS3pUSzd5SGc1eXRfNUdNcTZrVHdhYUE3ZURnV0ZSaGE0TmY3d1R1MFpQYW9GRkQ2QlZKRF9XY05xbllmMDdsTUN3VjhZMktuQVZxZk1VaDJyVUJQMHhkZ0VJdw?oc=5",
+   "k": "크리스마스는 일부 가족에게는 호사를 누리는 시기입니다. 이 가족에게는 생계를 위해 조명을 다는 것을 의미합니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Israel’s new foreign minister promises dramatic changes in first remarks",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnJkNlF0T3JRV3E4RDBUMUJRS2NkUlRIZzhualA5SVVhTEV1N2FtcFY3RkdWNGlsVlJmejdLX18zYWU0RjY2QXRVZWFPNXlRamRsMUFWUkh2TDIyRXhsVzNFeHkzVWJ1bkpLcVhuMDJ4S3EwcVE3MW05c3YtZFhjNg?oc=5",
+   "k": "이스라엘의 신임 외무장관, 첫 발언에서 획기적인 변화를 약속하다"
   },
   {
    "s": "BBC",
@@ -148,21 +148,21 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "k": "‘바가지 요금에 지쳤어요’: SUV를 구매하면 ‘보험료 동결’이 해제되어 1,700달러의 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
+   "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+   "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
-   "u": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
-   "k": "미국이 중국의 석유 수출을 압박하는 가운데 이란 당국의 반발"
+   "t": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+   "u": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+   "k": "이스라엘 라피드 외무장관, 폭력적인 요르단강 서안 정착민을 '테러리스트'라고 규정"
   },
   {
    "s": "CNA",
-   "t": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
-   "u": "https://www.channelnewsasia.com/business/feds-kashkari-says-he-not-seeing-signs-ai-industry-bubble-6713481",
-   "k": "연준의 카슈카리 총재, AI 산업이 거품이라는 징후를 보지 못했다고 밝힘"
+   "t": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+   "u": "https://www.channelnewsasia.com/world/vietnam-cut-tariffs-us-industrial-goods-zero-6713496",
+   "k": "미국 통상 대표, 베트남이 미국산 공산품에 대한 관세를 0%로 인하할 것이라고 밝힘"
   },
   {
    "s": "Straits Times",
