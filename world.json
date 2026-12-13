@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-14T05:07+09:00",
+ "updated": "2026-12-14T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VLWxESVVJOW9XLWNyUzhESFlJQ0xHZ25jTFVwMm54Y054Y3VreWdCd0FMVnhMLURRRlRhQnpzeUhSallZRUhhd2g3Y2swRnFlcktCdC1XNjZKbWROeFRaN0RYRDRFeTM3V3NZTko2VEY4amc?oc=5",
+   "k": "이스라엘 총리 아이젠코트, 다음 주 마러라고에서 트럼프 대통령과 회담 예정"
+  },
   {
    "s": "CNN",
    "t": "Pelosi: ‘The time has come to say goodbye’ to Congress",
@@ -46,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Eisenkot, von der Leyen discuss removing anti-Israeli sanctions from EU agenda",
-   "u": "https://tass.com/world/2234315",
-   "k": "아이젠코트 장관과 폰 데어 라이엔 위원장, EU 의제에서 반이스라엘 제재 철회 논의"
+   "t": "Five oil tankers strike mines in Strait of Hormuz during day — IRGC",
+   "u": "https://tass.com/world/2234329",
+   "k": "하루 동안 호르무즈 해협에서 기뢰에 맞아 침몰한 유조선 5척 — 이란혁명수비대(IRGC)"
   },
   {
    "s": "Al Jazeera",
-   "t": "Aid pours in for survivors of Serbia’s deadly factory blasts",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
-   "k": "세르비아의 치명적인 공장 폭발 사고 생존자들에게 쏟아지는 지원"
+   "t": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+   "u": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
+   "k": "프르바 이스크라 폭발물 공장 폭발: 세르비아의 무기 거래를 이끄는 원동력은 무엇인가?"
   },
   {
    "s": "CNA",
@@ -106,11 +112,6 @@
   },
   {
    "s": "CNN",
-   "t": "Family of backcountry skier killed in California avalanche files lawsuit against guides",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95bDUzVThvVXBfRHVIRXBpdlVpVXB3VXBFT2hpdnpybTYtNkdITEYzOXZQWVF3MzYxdGNjUFZRVXUyekZCOTlzU3JpakFIZTUzX3MtZHVOaWVBaVdLc1RwLXFiVXF3VW9GMkhQLVc0MFZyZk1Gd2haQWdPSnNZaG8?oc=5"
-  },
-  {
-   "s": "CNN",
    "t": "Israel’s new foreign minister promises dramatic changes in first remarks",
    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnJkNlF0T3JRV3E4RDBUMUJRS2NkUlRIZzhualA5SVVhTEV1N2FtcFY3RkdWNGlsVlJmejdLX18zYWU0RjY2QXRVZWFPNXlRamRsMUFWUkh2TDIyRXhsVzNFeHkzVWJ1bkpLcVhuMDJ4S3EwcVE3MW05c3YtZFhjNg?oc=5",
    "k": "이스라엘의 신임 외무장관, 첫 발언에서 획기적인 변화를 약속하다"
@@ -152,10 +153,16 @@
    "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
   },
   {
+   "s": "TASS",
+   "t": "Eisenkot, von der Leyen discuss removing anti-Israeli sanctions from EU agenda",
+   "u": "https://tass.com/world/2234315",
+   "k": "아이젠코트 장관과 폰 데어 라이엔 위원장, EU 의제에서 반이스라엘 제재 철회 논의"
+  },
+  {
    "s": "Al Jazeera",
-   "t": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-   "u": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
-   "k": "이스라엘 라피드 외무장관, 폭력적인 요르단강 서안 정착민을 '테러리스트'라고 규정"
+   "t": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+   "k": "세르비아의 치명적인 공장 폭발 사고 생존자들에게 쏟아지는 지원"
   },
   {
    "s": "CNA",
@@ -174,12 +181,6 @@
    "t": "Tinder goes analogue with more dating events",
    "u": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
    "k": "Tinder, 더 많은 데이트 이벤트를 통해 아날로그 방식으로 전환"
-  },
-  {
-   "s": "Euronews",
-   "t": "Gold price outlook for 2027: can prices recover after a 16% fall through November?",
-   "u": "https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction",
-   "k": "2027년 금 가격 전망: 11월까지 16% 하락한 가격이 회복될 수 있을까요?"
   }
  ]
 }
