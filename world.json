@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:08+09:00",
+ "updated": "2026-12-15T06:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Judge dismisses criminal leak case against James Comey",
-   "u": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-   "k": "판사, 제임스 코미에 대한 기밀 유출 혐의 기각"
+   "t": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+   "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "k": "오라클 주가, 실적 호조와 클라우드 매출 80% 급증에 힘입어 급등"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "t": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+   "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+   "k": "한 분석가는 네오클라우드가 자금 조달에 어려움을 겪고 있어 엔비디아가 '더 높은 위험'에 처할 수 있다고 말합니다."
   },
   {
    "s": "Moscow Times",
@@ -64,21 +64,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Former politicians to be investigated over Beirut port explosion",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-   "k": "베이루트 항구 폭발 사건과 관련해 전직 정치인들에 대한 수사 예정"
+   "t": "Finnish president warns of ‘AI catastrophe’ at G20",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+   "k": "핀란드 대통령, G20에서 'AI 재앙'에 대해 경고"
   },
   {
    "s": "Arab News",
-   "t": "Amsa Hospitality partners with Ekram Food BankCOMMITMENT TO SUSTAINABILITY",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/amsa-hospitality-partners-with-ekram-food-bankcommitment-to-sustainability-3016470",
-   "k": "Amsa Hospitality, Ekram 푸드 뱅크와 파트너십 체결지속 가능성에 대한 약속"
+   "t": "Brazil’s Lula warns against weaponizing trade through discriminatory tariffs",
+   "u": "https://www.arabnews.com/world/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs-3016485",
+   "k": "브라질의 룰라 대통령, 차별적 관세를 통한 무역 무기화에 대해 경고"
   },
   {
    "s": "CNA",
-   "t": "Italy's Euro 2020 winner Acerbi retires at 38",
-   "u": "https://www.channelnewsasia.com/sport/italys-euro-2020-winner-acerbi-retires-38-6715956",
-   "k": "이탈리아의 유로 2020 우승자 아체르비, 38세에 은퇴"
+   "t": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
+   "u": "https://www.channelnewsasia.com/business/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-news-reports-6716076",
+   "k": "블룸버그 뉴스가 보도한 바에 따르면, 애플이 일부 AI 기반 스마트워치 기능의 출시를 무기한 연기했다고 합니다."
   },
   {
    "s": "Straits Times",
@@ -118,6 +118,12 @@
   },
   {
    "s": "CNN",
+   "t": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHBKb0g1WTc0QzBOTGFjT1NkOUVRTVRWVDNmMUlfWDFXQVQ1UTd0S1FDVE9OT2d0UE9PVFNIbWE0UlVrUk5hdUxMeEtQOE51dDZWX0dicFpoNGh2NVlyMS1UYWRQdzJMSDlxaGdiU0RGNXhHTkJRM2I0UlVHNGcxdTJGZ0V0QTZkclJNUjFicw?oc=5",
+   "k": "FBI, 미국 학교, 병원, 은행에 사이버 공격을 가한 것으로 의심되는 범죄 조직 검거"
+  },
+  {
+   "s": "CNN",
    "t": "17-year-old pleads not guilty, will be tried as adult in death of Chinese chef",
    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkI1OHRsVUlBVUJ6NU50LXBWTi1mMllpYjEtcVRWM1dPYTJzaUJjOGlxQ2hqSG5IZk9CcHI3eVNXemllMFZlaUpVdmRkMTdqZGx3WlB1cGR6TTFKS0tMVXFrQUtTQWJubE96UVVtMllIVzg1dG9hR2k2eFRvSnNIMG8yZVhfM3k2NFhtV0RNTUpyNU1jdjlz?oc=5",
    "k": "17세 소년, 중국인 셰프 사망 사건에서 무죄를 주장하며 성인으로 재판받을 예정"
@@ -130,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-   "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "k": "오라클 주가, 실적 호조와 클라우드 매출 80% 급증에 힘입어 급등"
+   "t": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+   "u": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+   "k": "텍사스 데이터 센터는 주 전력망 수요를 3배로 늘리고 오스틴 면적에 맞먹는 토지를 차지할 수 있습니다."
   },
   {
    "s": "CNBC",
@@ -148,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Here’s how we will know if U.S. inflation is starting to slow",
-   "u": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
-   "k": "미국 인플레이션이 둔화되기 시작했는지 알 수 있는 방법은 다음과 같습니다."
+   "t": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+   "u": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+   "k": "상원 의원들이 중국과 동남아시아에 대한 엔비디아 AI 칩 판매 즉각 중단을 촉구하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "EU imposes new sanctions on Iran citing supermarket hacks",
-   "u": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
-   "k": "EU, 슈퍼마켓 해킹을 이유로 이란에 새로운 제재 부과"
+   "t": "Former politicians to be investigated over Beirut port explosion",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
+   "k": "베이루트 항구 폭발 사건과 관련해 전직 정치인들에 대한 수사 예정"
   },
   {
    "s": "Arab News",
-   "t": "UK PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
-   "u": "https://www.arabnews.com/world/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027-3016463",
-   "k": "영국 버넘 총리, 2027년 G20에서 AI 안전을 '긴급 우선순위'로 삼겠다고 약속"
-  },
-  {
-   "s": "CNA",
-   "t": "Trump Media shareholders approve fusion energy merger, sources say",
-   "u": "https://www.channelnewsasia.com/business/trump-media-shareholders-approve-fusion-energy-merger-sources-say-6715866",
-   "k": "트럼프 미디어 주주들이 퓨전 에너지와의 합병을 승인했다고 소식통이 전했습니다."
+   "t": "Amsa Hospitality partners with Ekram Food BankCOMMITMENT TO SUSTAINABILITY",
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/amsa-hospitality-partners-with-ekram-food-bankcommitment-to-sustainability-3016470",
+   "k": "Amsa Hospitality, Ekram 푸드 뱅크와 파트너십 체결지속 가능성에 대한 약속"
   }
  ]
 }
