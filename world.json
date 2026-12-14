@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:40+09:00",
+ "updated": "2026-12-14T21:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
    "u": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-   "k": "Meta, Instagram, Facebook, WhatsApp 서비스 중단 사태 해결"
+   "k": "Meta, Instagram, Facebook, WhatsApp 서비스 중단 후 문제 해결"
   },
   {
    "s": "BBC",
@@ -22,27 +22,27 @@
   },
   {
    "s": "CNBC",
-   "t": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-   "u": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
-   "k": "'빅쇼트 2'? 이 헤지펀드가 생명보험사의 사모 신용 투자에서 닷컴 버블 붕괴와 2008년 금융 위기의 전조를 읽는 이유"
+   "t": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+   "u": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+   "k": "리오 틴토, AI에 대한 우려에도 불구하고 구리 수요 증가에 40억 달러 베팅"
   },
   {
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
+   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
   },
   {
    "s": "Guardian",
-   "t": "Meta resolves problems after Facebook, Instagram and WhatsApp outages reported – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-   "k": "페이스북, 인스타그램, 왓츠앱 서비스 중단 신고; BP, 60년 만에 북해에서 철수 – 비즈니스 라이브"
+   "t": "Is the US economy struggling or booming? Depends on your subway stop",
+   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-   "u": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
-   "k": "대규모 펀드들이 사상 최대 규모인 7조 7천억 달러의 옵션 만기일을 앞두고 미국 주식에서 발을 빼고 있습니다."
+   "t": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+   "u": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+   "k": "채권의 트리플A 트란시는 월스트리트에서 가장 안전한 투자로 여겨집니다. 하지만 어려움을 겪고 있는 시러큐스 쇼핑몰의 사례는 그렇지 않음을 보여줍니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Issue of re-exporting S-400 system from Turkey to Indonesia virtually resolved — TV",
-   "u": "https://tass.com/world/2234585",
-   "k": "터키에서 인도네시아로 S-400 시스템 재수출 문제 사실상 해결 — TV"
+   "t": "RDIF to establish fund for reconstruction of regions affected by conflict in Ukraine",
+   "u": "https://tass.com/economy/2234609",
+   "k": "RDIF, 우크라이나 분쟁으로 피해를 입은 지역의 재건을 위한 기금 설립 예정"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Iraq rules out OPEC exit as it seeks higher oil production quota",
-   "u": "https://www.arabnews.com/energy/iraq-rules-out-opec-exit-as-it-seeks-higher-oil-production-quota-3016407",
-   "k": "이라크, 석유 생산 할당량 증대를 모색하며 OPEC 탈퇴 가능성 배제"
+   "t": "Saudi companies sign oil and gas service contracts in Syria",
+   "u": "https://www.arabnews.com/energy/saudi-companies-sign-oil-and-gas-service-contracts-in-syria-3016403",
+   "k": "사우디아라비아 기업들이 시리아에서 석유 및 가스 서비스 계약 체결"
   },
   {
    "s": "CNA",
@@ -90,7 +90,7 @@
    "s": "Euronews",
    "t": "Japan plans to more than double oil storage for Gulf producers to 52 million barrels",
    "u": "https://www.euronews.com/2026/12/14/japan-plans-to-more-than-double-oil-storage-for-gulf-producers-to-52-million-barrels",
-   "k": "일본, 걸프만 산유국을 위한 석유 비축량을 5,200만 배럴로 2배 이상 늘릴 계획"
+   "k": "일본, 걸프 지역 산유국을 위한 석유 비축량을 5,200만 배럴로 2배 이상 늘릴 계획"
   },
   {
    "s": "MercoPress",
@@ -102,31 +102,31 @@
    "s": "SCMP",
    "t": "New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears",
    "u": "https://www.scmp.com/business/markets/article/3377998/new-world-shareholders-face-bitter-pill-vote-us32b-debt-rescue-plan-nears",
-   "k": "뉴월드 주주들, 32억 달러 규모의 채무 구조조정안 표결이 다가오면서 뼈아픈 결정을 앞둬"
+   "k": "뉴월드 주주들, 32억 달러 규모의 채무 구조조정 계획 투표가 다가오면서 뼈아픈 결정을 앞둬"
   },
   {
    "s": "Economic Times",
-   "t": "Shriram Finance, Bajaj Finance increase FD rates",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/up-to-8-50-interest-rate-for-senior-citizens-shriram-finance-and-bajaj-finance-increase-fd-rates-on-select-tenures-check-list/articleshow/136725075.cms",
-   "k": "Shriram Finance, Bajaj Finance의 정기예금 금리 인상"
+   "t": "Indian Oil, Akasa Air team up for cleaner skies",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/india-oil-akasa-air-team-up-for-cleaner-skies-with-sustainable-aviation-fuel/articleshow/136726400.cms",
+   "k": "인디언 오일, 아카사 항공과 협력하여 더 깨끗한 하늘을 만들기 위해 노력"
   },
   {
    "s": "CNN",
    "t": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5",
-   "k": "트럼프 대통령, 시진핑 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
+   "k": "트럼프 대통령, 시 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
   },
   {
    "s": "BBC",
    "t": "Anthropic boss says 'we don't know how' AI models work",
    "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-   "k": "Anthropic의 CEO는 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말합니다."
+   "k": "Anthropic의 CEO가 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말했습니다."
   },
   {
    "s": "CNBC",
-   "t": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "u": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "k": "리사 쿡 청문회에서 막판에 밝혀진 사실: 그녀에 대한 법무부 소송이 없다"
+   "t": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+   "u": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+   "k": "'빅쇼트 2'? 이 헤지펀드가 생명보험사의 사모 신용 투자에서 닷컴 버블 붕괴와 2008년 금융 위기의 전조를 감지하는 이유"
   },
   {
    "s": "CNBC",
@@ -135,34 +135,28 @@
    "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
-   "s": "Guardian",
-   "t": "Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA",
-   "u": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-   "k": "CMA, 초고속 인터넷 기업 Netomnia에 대한 Virgin Media O2 소유주의 20억 파운드 인수 제안 차단"
-  },
-  {
    "s": "MarketWatch",
-   "t": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
-   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
+   "t": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+   "u": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+   "k": "대형 펀드들이 사상 최대 규모인 7조 7천억 달러의 옵션 만기일을 앞두고 미국 주식에서 발을 빼고 있습니다."
   },
   {
    "s": "TASS",
-   "t": "Russian stocks up by over 1.5%",
-   "u": "https://tass.com/economy/2234577",
-   "k": "러시아 주식 1.5% 이상 상승"
+   "t": "Norilsk Nickel expects surplus on copper market in 2026-2027",
+   "u": "https://tass.com/economy/2234607",
+   "k": "노릴스크 니켈, 2026~2027년 구리 시장의 공급 과잉 전망"
   },
   {
    "s": "Al Jazeera",
    "t": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
    "u": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
-   "k": "이스라엘 방위산업체, 보이콧과 제재를 피하기 위해 해외 공장 확장"
+   "k": "이스라엘 방위 산업체, 보이콧과 제재를 피하기 위해 해외 공장 확장"
   },
   {
    "s": "Arab News",
-   "t": "Saudi banks lending growth rises 2% in Q3: A&M",
-   "u": "https://www.arabnews.com/finance/saudi-banks-lending-growth-rises-2-in-q3-am-3016413",
-   "k": "사우디아라비아 은행의 대출 증가율, 3분기에 2% 상승: A&M"
+   "t": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis",
+   "u": "https://www.arabnews.com/middle-east/how-saudi-arabias-red-sea-pipeline-kept-oil-flowing-through-the-hormuz-crisis-3016421",
+   "k": "사우디아라비아의 홍해 송유관이 호르무즈 위기 속에서도 석유 유통을 유지한 방법"
   },
   {
    "s": "Straits Times",
@@ -174,13 +168,19 @@
    "s": "Bangkok Post",
    "t": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
    "u": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
-   "k": "툼랜드 태국 개최 기간 동안 촌부리 호텔의 객실 점유율이 90%를 초과했다고 합니다."
+   "k": "초른부리 호텔, 투모로우랜드 태국 개최 기간 동안 객실 점유율 90% 이상 기록"
   },
   {
    "s": "Euronews",
    "t": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
    "u": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
    "k": "BP, 북해 사업을 세리카 에너지에 최대 33억 4천만 유로에 매각하기로 합의"
+  },
+  {
+   "s": "MercoPress",
+   "t": "UK draws up retaliation plans against Argentina over Falklands oil sanctions",
+   "u": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "영국, 포클랜드 석유 제재에 대한 아르헨티나 보복 계획 수립"
   }
  ]
 }
