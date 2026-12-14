@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:08:04+09:00",
+  "updated": "2026-12-14T10:07:59+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "중기중앙회, 내년 중소·벤처기업 정책 방향 논의",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214033000030",
+      "published": "2026-12-14T10:00:03+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "LG전자 피지컬 AI 기술, 글로벌 안전인증 획득",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214035000003",
+      "published": "2026-12-14T10:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "AI 사용량 80% 장악한 개방형 모델…中 저가 공세에 오픈AI·앤스로픽 위기",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612147471i",
+      "published": "2026-12-14T09:55:41+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "20억 넘는 아파트 잘나가나 했는데…몸값 뛴 집 따로 있었다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121474166",
+      "published": "2026-12-14T08:52:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 \"이재명 대통령 만날 것\"…핵잠·전작권 등 논의 가능성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121471587",
+      "published": "2026-12-14T06:55:29+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "60억 하던 아파트가 40억…마음 상한 집주인들 급기야 [현장+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121141226",
+      "published": "2026-12-14T06:00:10+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "호르몬제 수입 2년 새 3.3배 급증…비만약 광풍 여파",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261211161900530",
       "published": "2026-12-13T12:00:10+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"보증금 1000만원에 월세 30만원\"…강남 아파트에 무슨 일이 [이송렬의 부동산한입]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121135536",
-      "published": "2026-12-13T12:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] \"시진핑, G20 정상회의 참석차 베이징서 美 마이애미로 출발\" [신화통신]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121364147",
-      "published": "2026-12-13T11:47:14+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "유재석, 현금 198억에 강남 땅 두 곳 사더니…이유 있었다 [집코노미-핫!부동산]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121363157",
-      "published": "2026-12-13T10:49:41+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] 트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121363377",
-      "published": "2026-12-13T10:48:18+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "현대건설, 불가리아 코즐로두이 신규원전 추가 설계계약",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261213014300003",
-      "published": "2026-12-13T09:31:39+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국가유산청 \"유네스코, 태릉CC 개발 영향평가에 긍정 검토 의견\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261213013400005",
-      "published": "2026-12-13T09:30:07+09:00"
     }
   ]
 }
