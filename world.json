@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-14T09:08+09:00",
+ "updated": "2026-12-14T09:37+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VLWxESVVJOW9XLWNyUzhESFlJQ0xHZ25jTFVwMm54Y054Y3VreWdCd0FMVnhMLURRRlRhQnpzeUhSallZRUhhd2g3Y2swRnFlcktCdC1XNjZKbWROeFRaN0RYRDRFeTM3V3NZTko2VEY4amc?oc=5",
-   "k": "이스라엘 총리 아이젠코트, 다음 주 마러라고에서 트럼프 대통령과 회담 예정"
-  },
   {
    "s": "CNN",
    "t": "DNC chooses Philadelphia for 2028 convention",
@@ -58,15 +52,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-   "u": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
-   "k": "프르바 이스크라 폭발물 공장 폭발: 세르비아의 무기 거래를 이끄는 원동력은 무엇인가?"
+   "t": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
+   "u": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
+   "k": "2027년이 다가오면서 AI 버블에 대한 우려가 줄어들었지만 사라지지는 않았습니다."
   },
   {
    "s": "Arab News",
-   "t": "Man Utd misery mounts after Palace loss, rampant Arsenal end winless run",
-   "u": "https://www.arabnews.com/football/man-utd-misery-mounts-after-palace-loss-rampant-arsenal-end-winless-run-3016369",
-   "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진 마침표"
+   "t": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+   "u": "https://www.arabnews.com/world/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-3016375",
+   "k": "호주 총리, 사이버 공격이 잇따르는 가운데 AI에 대한 인간의 통제를 촉구하다"
   },
   {
    "s": "CNA",
@@ -118,9 +112,15 @@
   },
   {
    "s": "CNN",
-   "t": "Eisenkot expected to meet with Trump at Mar-a-Lago",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcm9Nd2lWVC1TNFJkWEJCRVloQ1ZnamtKaXhNVDBZU0FVUUhOTWtRZFFHQS1zanU1R3RKTjIxUmVvcERILXhpSW04bGxmNTFFZWZ1QWk4RVhENXFyMVZOTzh6VVV2U2g2TEVxeldqVUh3MV9sRTZ3dkc0V1NEX1dVR21NRF9aNUJo?oc=5",
-   "k": "아이젠코트 장군, 마러라고에서 트럼프 대통령과 회담 예정"
+   "t": "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VLWxESVVJOW9XLWNyUzhESFlJQ0xHZ25jTFVwMm54Y054Y3VreWdCd0FMVnhMLURRRlRhQnpzeUhSallZRUhhd2g3Y2swRnFlcktCdC1XNjZKbWROeFRaN0RYRDRFeTM3V3NZTko2VEY4amc?oc=5",
+   "k": "이스라엘 총리 아이젠코트, 다음 주 마러라고에서 트럼프 대통령과 회담 예정"
+  },
+  {
+   "s": "CNN",
+   "t": "Pelosi says her successor Hakeem Jeffries is ‘destined for greatness’",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFNlZGgxMzNnVk5GaFlzTnJXdTh5UXFBajJYWmxqTW1JNjRoVWhjT1k0aTNHdmJZT3NPRFI2VmQ1eVA0VmxkTWNfa0ptZnltUERLN3hJdzhPUUpuTTJDS3dwRHdjcHhEYkY0SVBzdWpmZHIwYU16T1lJU0dpTVZDLUJFY1RKQlE?oc=5",
+   "k": "펠로시 의장, 후임 하킴 제프리스 의원이 '위대한 업적을 이룰 운명'이라고 말해"
   },
   {
    "s": "BBC",
@@ -160,9 +160,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Aid pours in for survivors of Serbia’s deadly factory blasts",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
-   "k": "세르비아의 치명적인 공장 폭발 사고 생존자들에게 쏟아지는 지원"
+   "t": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+   "u": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
+   "k": "프르바 이스크라 폭발물 공장 폭발: 세르비아의 무기 거래를 이끄는 원동력은 무엇인가?"
+  },
+  {
+   "s": "Arab News",
+   "t": "Man Utd misery mounts after Palace loss, rampant Arsenal end winless run",
+   "u": "https://www.arabnews.com/football/man-utd-misery-mounts-after-palace-loss-rampant-arsenal-end-winless-run-3016369",
+   "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진 마침표"
   },
   {
    "s": "CNA",
@@ -175,12 +181,6 @@
    "t": "No need to juggle multiple apps while shopping at the mall: ShopBack CEO",
    "u": "https://www.straitstimes.com/business/companies-markets/no-need-to-juggle-multiple-apps-while-shopping-at-the-mall-shopback-ceo",
    "k": "쇼핑몰에서 쇼핑할 때 여러 앱을 번갈아 사용할 필요가 없습니다. - ShopBack CEO"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Declining risk premium hits oil",
-   "u": "https://www.bangkokpost.com/business/general/3372000/declining-risk-premium-hits-oil",
-   "k": "위험 프리미엄 하락이 유가에 타격"
   }
  ]
 }
