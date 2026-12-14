@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-14T18:08+09:00",
+ "updated": "2026-12-14T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "WhatsApp, Instagram and other Meta products reporting outages, says internet watchdog",
+   "t": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5",
+   "k": "트럼프 대통령, 시 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
+  },
+  {
+   "s": "CNN",
+   "t": "Instagram, WhatsApp and other Meta products report outages, says internet watchdog",
    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU?oc=5",
    "k": "인터넷 감시 기관, WhatsApp, Instagram 및 기타 Meta 제품의 서비스 중단 신고 확인"
   },
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-   "u": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-   "k": "인도 최대 항공사, 전 세계적인 마이크로소프트 서비스 중단 사태 속 수백 편의 항공편 취소"
+   "t": "US Treasurys edge higher as investors weigh further rates hikes",
+   "u": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+   "k": "투자자들이 추가 금리 인상을 저울질하면서 미 국채 수익률이 상승"
   },
   {
    "s": "CNBC",
@@ -46,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU foreign ministers approve 22nd package of sanctions against Russia — Reuters",
-   "u": "https://tass.com/world/2234469",
-   "k": "EU 외무장관들, 러시아에 대한 22차 제재 패키지 승인 — 로이터 통신"
+   "t": "Inflation in Russia expected at 7% in 2026 — Deputy Prime Minister Novak",
+   "u": "https://tass.com/economy/2234479",
+   "k": "노박 부총리, 2026년 러시아 인플레이션율 7% 예상"
   },
   {
    "s": "Al Jazeera",
@@ -58,15 +64,15 @@
   },
   {
    "s": "Arab News",
-   "t": "UK accuses Russia of cyberattack on energy sector",
-   "u": "https://www.arabnews.com/world/uk-accuses-russia-of-cyberattack-on-energy-sector-3016400",
-   "k": "영국, 러시아를 에너지 부문 사이버 공격의 배후로 지목"
+   "t": "Arab Invest and Standard Chartered sign partnership for $1.4bn investment mandate",
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/arab-invest-and-standard-chartered-sign-partnership-for-14bn-investment-mandate-3016410",
+   "k": "Arab Invest와 스탠다드차타드, 14억 달러 규모의 투자 위임 계약 체결"
   },
   {
    "s": "CNA",
-   "t": "Explainer-Why is Fukushima Daiichi operator TEPCO seeking external investment?",
-   "u": "https://www.channelnewsasia.com/business/explainer-why-fukushima-daiichi-operator-tepco-seeking-external-investment-6714606",
-   "k": "설명 - 후쿠시마 다이이치 원전 운영사인 TEPCO가 외부 투자를 유치하려는 이유는 무엇인가요?"
+   "t": "UK accuses Russia of cyberattack on energy sector",
+   "u": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761",
+   "k": "영국, 러시아를 에너지 부문 사이버 공격의 배후로 지목"
   },
   {
    "s": "Straits Times",
@@ -93,12 +99,6 @@
    "k": "영국, 포클랜드 석유 제재에 대한 아르헨티나 보복 계획 수립"
   },
   {
-   "s": "Buenos Aires Times",
-   "t": "How to ‘trade’ Milei",
-   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-to-trade-milei.phtml",
-   "k": "밀레이를 '거래'하는 방법"
-  },
-  {
    "s": "SCMP",
    "t": "From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area",
    "u": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377985/apec-action-business-leaders-explore-closer-economic-ties-between-thailand-and-greater-bay-area",
@@ -112,21 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5",
-   "k": "트럼프 대통령, 시 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
-  },
-  {
-   "s": "CNN",
-   "t": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR?oc=5",
-   "k": "중국 지진으로 수십 명 사망, 수십 명 혹한 속 매몰"
-  },
-  {
-   "s": "BBC",
-   "t": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-   "u": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
-   "k": "'물어보는 것이 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
+   "t": "A critical week opens for Trump as Lutnick faces Nvidia firestorm",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ?oc=5",
+   "k": "럿닉이 엔비디아의 거센 비난에 직면하면서 트럼프에게 중대한 한 주가 시작됩니다."
   },
   {
    "s": "BBC",
@@ -136,7 +124,7 @@
   },
   {
    "s": "CNBC",
-   "t": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
+   "t": "UK says Russia ‘almost certainly’ behind energy cyberattack",
    "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
    "k": "영국, 러시아가 에너지 사이버 공격 배후일 가능성 '거의 확실'하다고 밝혀"
   },
@@ -160,9 +148,9 @@
   },
   {
    "s": "TASS",
-   "t": "OPEC Secretary General says cartel generates around $200 bln per year for global economy",
-   "u": "https://tass.com/economy/2234463",
-   "k": "OPEC 사무총장은 석유수출국기구가 매년 세계 경제에 약 2,000억 달러를 창출한다고 밝혔습니다."
+   "t": "EU foreign ministers approve 22nd package of sanctions against Russia — Reuters",
+   "u": "https://tass.com/world/2234469",
+   "k": "EU 외무장관들, 러시아에 대한 22차 제재 패키지 승인 — 로이터 통신"
   },
   {
    "s": "Al Jazeera",
@@ -171,16 +159,28 @@
    "k": "호주의 앨버니지 총리, AI 사이버 공격이 증가함에 따라 인간의 감독을 촉구"
   },
   {
-   "s": "Arab News",
-   "t": "GCC denounces Houthi assaults in Taiz amid escalating humanitarian crisis",
-   "u": "https://www.arabnews.com/middle-east/gcc-denounces-houthi-assaults-in-taiz-amid-escalating-humanitarian-crisis-3016363",
-   "k": "GCC, 인도주의적 위기가 심화되는 가운데 타이즈에서 발생한 후티족의 공격을 규탄"
+   "s": "CNA",
+   "t": "Explainer-Why is Fukushima Daiichi operator TEPCO seeking external investment?",
+   "u": "https://www.channelnewsasia.com/business/explainer-why-fukushima-daiichi-operator-tepco-seeking-external-investment-6714606",
+   "k": "설명 - 후쿠시마 다이이치 원전 운영사인 TEPCO가 외부 투자를 유치하려는 이유는 무엇인가요?"
   },
   {
-   "s": "CNA",
-   "t": "Global watchdog calls for more oversight of hedge funds",
-   "u": "https://www.channelnewsasia.com/business/global-watchdog-calls-more-oversight-hedge-funds-6714501",
-   "k": "글로벌 감시 기관, 헤지펀드에 대한 감독 강화 촉구"
+   "s": "Straits Times",
+   "t": "MAS introduces simplified advisory framework to facilitate purchase of basic insurance protection",
+   "u": "https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+   "k": "MAS, 기본 보험 보호 구매를 용이하게 하기 위한 간소화된 자문 프레임워크 도입"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+   "u": "https://www.bangkokpost.com/business/general/3372224/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says",
+   "k": "미국 통상 대표, 베트남이 미국산 공업 제품에 대한 관세를 0%로 인하할 것이라고 밝힘"
+  },
+  {
+   "s": "Euronews",
+   "t": "Banks scramble to block credit card rate cap as Washington eyes crackdown",
+   "u": "https://www.euronews.com/2026/12/14/banks-scramble-to-block-credit-card-rate-cap-as-washington-eyes-crackdown",
+   "k": "워싱턴이 단속을 검토하는 가운데 은행들이 신용카드 금리 상한선을 막기 위해 안간힘을 쓰고 있습니다."
   }
  ]
 }
