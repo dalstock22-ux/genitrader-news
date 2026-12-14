@@ -1,16 +1,18 @@
 {
- "updated": "2026-12-14T15:07+09:00",
+ "updated": "2026-12-14T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "A critical week opens for Trump as Lutnick faces Nvidia firestorm",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ?oc=5",
+   "k": "럿닉이 엔비디아의 거센 비난에 직면하면서 트럼프에게 중대한 한 주가 시작됩니다."
   },
   {
    "s": "BBC",
    "t": "Anthropic boss says 'we don't know how' AI models work",
-   "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+   "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+   "k": "Anthropic의 CEO가 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말했습니다."
   },
   {
    "s": "BBC",
@@ -21,7 +23,8 @@
   {
    "s": "CNBC",
    "t": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
-   "u": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+   "u": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "k": "Nvidia는 칩 부문에 도움을 주고 가이던스를 낮춰야 한다고 Klay의 아딜 이브라힘이 말합니다."
   },
   {
    "s": "CNBC",
@@ -61,8 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-   "u": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296"
+   "t": "Japan data centre demand set to double by 2030 amid AI boom, JLL says",
+   "u": "https://www.channelnewsasia.com/business/japan-data-centre-demand-set-double-2030-amid-ai-boom-jll-says-6714426",
+   "k": "JLL, AI 붐 속에서 2030년까지 일본 데이터 센터 수요가 2배로 증가할 것이라고 전망"
   },
   {
    "s": "Straits Times",
@@ -96,13 +100,15 @@
   },
   {
    "s": "SCMP",
-   "t": "Buy Chinese gold miners’ shares, as metal will return to record levels, Goldman Sachs says",
-   "u": "https://www.scmp.com/business/markets/article/3377958/buy-chinese-gold-miners-shares-metal-will-return-record-levels-goldman-sachs-says"
+   "t": "Great Wall Motor’s US$624 million rebate sends shares in Chinese carmakers higher",
+   "u": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher",
+   "k": "그레이트월 모터의 6억 2,400만 달러 규모의 리베이트로 중국 자동차 제조업체들의 주가가 상승했습니다."
   },
   {
    "s": "Economic Times",
    "t": "Kotak Mahindra Bank reports technical glitch",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-digital-services-outage-net-banking-upi/articleshow/136716838.cms"
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-digital-services-outage-net-banking-upi/articleshow/136716838.cms",
+   "k": "코탁 마힌드라 은행, 기술적 오류 보고"
   },
   {
    "s": "CNN",
@@ -130,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-   "u": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-   "k": "'모든 것을 끝내라': 트럼프 대통령, 미국이 이란에 대해 '공격'에 나설 수 있다고 말해"
+   "t": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+   "u": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+   "k": "Meta 서비스 중단으로 인해 Instagram, Facebook 및 WhatsApp에 장애 발생"
   },
   {
    "s": "CNBC",
@@ -160,7 +166,7 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
+   "t": "As 2027 nears, fears of an AI bubble burst have waned but not gone",
    "u": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
    "k": "2027년이 다가오면서 AI 버블에 대한 우려가 줄어들었지만 사라지지는 않았습니다."
   },
@@ -172,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve the goods from HSA",
-   "u": "https://www.channelnewsasia.com/singapore/mastermind-12-million-vape-hsa-retrieve-6714111",
-   "k": "HSA에서 상품 절반을 회수하려 한 1,200만 싱가포르 달러 규모의 전자담배 밀수 조직의 주모자, 징역형 선고"
+   "t": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+   "u": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296",
+   "k": "한국, 외국 경쟁사에 맞서 자체 개발한 무료 AI 서비스 출시 예정"
   }
  ]
 }
