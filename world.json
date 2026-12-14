@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-15T05:08+09:00",
+ "updated": "2026-12-15T05:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "17-year-old pleads not guilty, will be tried as adult in death of Chinese chef",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkI1OHRsVUlBVUJ6NU50LXBWTi1mMllpYjEtcVRWM1dPYTJzaUJjOGlxQ2hqSG5IZk9CcHI3eVNXemllMFZlaUpVdmRkMTdqZGx3WlB1cGR6TTFKS0tMVXFrQUtTQWJubE96UVVtMllIVzg1dG9hR2k2eFRvSnNIMG8yZVhfM3k2NFhtV0RNTUpyNU1jdjlz?oc=5",
-   "k": "17세 소년, 중국인 셰프 사망 사건에서 무죄를 주장하며 성인으로 재판받을 예정"
+   "t": "Ivanka Trump, firmly out of her father’s political orbit, declines UN post",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QRlRsYXgyV0pSemJxbUZsSkVZN3RWV3ljcmRCamV6Mzl0WGc0RzFka3plUk1rWXpfWWU5VDRQTm5oYmF0WThMTzN5LWhWc1hJWWRDeV9fMTdzaHE3N2o2ZGRoLTRER1FvWkJlVXBlYWh0b1hW?oc=5",
+   "k": "이방카 트럼프, 아버지의 유엔 대사 후보 지명에 \"관심 없다\"고 밝혀"
+  },
+  {
+   "s": "CNN",
+   "t": "The issues where Democrats could try to get Republicans on board for veto-proof majorities",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FNGNzd0J2OGVuaVVaMjRQVWpxY3JxT185M1haNUplSVNwbVdHaTM2c0pDVzB4TVZITHIwd2FxNFV2MEtmV2hkLVVIVlloOF9mMFpET2RSdEN3SWdweERKR2xfLVp2STZrYld1VHFIX1Y4Snd6ck5DMw?oc=5",
+   "k": "민주당이 공화당의 동의를 얻어 거부권 행사 방지 다수결을 확보할 수 있는 사안"
   },
   {
    "s": "BBC",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
+   "t": "Here’s how we will know if know U.S. inflation is starting to slow",
+   "u": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
+   "k": "미국 인플레이션이 둔화되기 시작했는지 알 수 있는 방법은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -112,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHBKb0g1WTc0QzBOTGFjT1NkOUVRTVRWVDNmMUlfWDFXQVQ1UTd0S1FDVE9OT2d0UE9PVFNIbWE0UlVrUk5hdUxMeEtQOE51dDZWX0dicFpoNGh2NVlyMS1UYWRQdzJMSDlxaGdiU0RGNXhHTkJRM2I0UlVHNGcxdTJGZ0V0QTZkclJNUjFicw?oc=5",
-   "k": "FBI, 미국 학교, 병원, 은행에 사이버 공격을 가한 것으로 의심되는 범죄 조직 검거"
+   "t": "17-year-old pleads not guilty, will be tried as adult in death of Chinese chef",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkI1OHRsVUlBVUJ6NU50LXBWTi1mMllpYjEtcVRWM1dPYTJzaUJjOGlxQ2hqSG5IZk9CcHI3eVNXemllMFZlaUpVdmRkMTdqZGx3WlB1cGR6TTFKS0tMVXFrQUtTQWJubE96UVVtMllIVzg1dG9hR2k2eFRvSnNIMG8yZVhfM3k2NFhtV0RNTUpyNU1jdjlz?oc=5",
+   "k": "17세 소년, 중국인 셰프 사망 사건에서 무죄를 주장하며 성인으로 재판받을 예정"
   },
   {
    "s": "BBC",
@@ -124,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-   "u": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-   "k": "AI 변동성이 포트폴리오에 타격을 주고 있다면, 이 잠잠한 산업 거인을 살펴보라고 Mike Khouw가 조언합니다."
+   "t": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "u": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+   "k": "OpenAI, 사용자가 컴퓨터와 대화하며 컴퓨터를 제어할 수 있는 AI 출시"
   },
   {
    "s": "CNBC",
@@ -142,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-   "u": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
-   "k": "상원 의원들이 중국과 동남아시아에 대한 엔비디아 AI 칩 판매 즉각 중단을 촉구하고 있습니다."
+   "t": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -175,12 +181,6 @@
    "t": "Trump Media shareholders approve fusion energy merger, sources say",
    "u": "https://www.channelnewsasia.com/business/trump-media-shareholders-approve-fusion-energy-merger-sources-say-6715866",
    "k": "트럼프 미디어 주주들이 퓨전 에너지와의 합병을 승인했다고 소식통이 전했습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
-   "u": "https://www.straitstimes.com/business/micron-apple-and-visa-record-nearly-us12-billion-in-singapore-top-up-tax-charges",
-   "k": "마이크론, 애플, 비자, 싱가포르에서 거의 120억 달러의 추가 세금 부과 기록"
   }
  ]
 }
