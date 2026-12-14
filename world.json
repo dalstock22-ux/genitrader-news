@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-14T23:40+09:00",
+ "updated": "2026-12-15T00:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "‘White gold of the desert’: Why camel milk could be going global",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbGNjbklNQ0xjdWNIclRpUm1hWXNaRFZpMXZ1MzdEYTMwaE91Z3h3MXBtTlNYbGgzOURQZUVfQUFDWW4xZTZESTBRY05YT054TUJLOE9HSnJjekowa3hseENMSzV3TDF4dDUtemh2T0xSY0RabnEtZWw2NmRxUQ?oc=5",
-   "k": "'사막의 하얀 황금': 낙타 우유가 전 세계적으로 인기를 끌 수 있는 이유"
+   "t": "Trump, facing backlash, once scrapped plans to host world leaders at his resort. Not this year.",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01WVhKZWdYdnRkd0NPejktRjZyRlBwOHBmY1FsajgyOHFsQlNHVEViTl80a0I0QTFIYUpBN2dwNHVNOTlwTm4xV3ZfUlVkcnJBMWRianVVNUtyX3l6WFRrcW5IcjFTb2Qwck81cDdYZGNyV04tMV9n?oc=5",
+   "k": "트럼프 대통령은 한때 반발에 직면하여 세계 정상들을 자신의 리조트에 초대하려는 계획을 폐기한 적이 있습니다. 하지만 올해는 그렇지 않습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Serbian plant explosion leaves Europe scrambling for TNT",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbEZNdEJNUmItc1plUEFPTl85R1U1Q2RwYjNqNGpKWDFncm9ka1BsQWQtQkNZUjlGYTZDWHVXcUhBTG84b1FBb2I1Z1FkZlNTRzVnYjNoQmROMTVkRThseW00MzlzZHNEa0Z6WVlDNmU3cFh1Y1VIalhGTDU5R2t1bER5WQ?oc=5",
+   "k": "세르비아 공장 폭발로 유럽이 TNT 확보에 비상이 걸리다"
   },
   {
    "s": "BBC",
-   "t": "AJ Bell latest firm hit by suspected cyber attack",
+   "t": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
    "u": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
    "k": "AJ Bell, 사이버 공격 의심을 받는 최신 기업"
   },
@@ -22,21 +28,27 @@
   },
   {
    "s": "CNBC",
+   "t": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+   "k": "영국, 러시아가 에너지 사이버 공격 배후일 가능성 '거의 확실'하다고 밝혀"
+  },
+  {
+   "s": "CNBC",
    "t": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
    "u": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
    "k": "JP모건 체이스 M&A 책임자, 내년 AI 인프라 지출이 한계에 도달할 수 있다고 밝혀"
   },
   {
    "s": "Guardian",
-   "t": "Investment platform AJ Bell hit by cyber-attack – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-   "k": "페이스북, 인스타그램, 왓츠앱 서비스 중단 신고; BP, 60년 만에 북해에서 철수 – 비즈니스 라이브"
+   "t": "Kristen Welker on prepping for ‘Meet the Press’, exhilarating interviews – and grilling Trump",
+   "u": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
+   "k": "크리스틴 웰커가 전하는 '밋 더 프레스' 준비 과정, 흥미진진한 인터뷰, 그리고 트럼프에 대한 날카로운 질문"
   },
   {
    "s": "MarketWatch",
-   "t": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-   "u": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
-   "k": "1990년 이후 4번의 약세장에서만 나타났던 희귀한 나스닥 100 지수 패턴이 나타났으며, 이제 애플조차도 하락 신호를 보이고 있습니다."
+   "t": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
+   "u": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+   "k": "이들은 수년 만에 신규 졸업생에게 가장 열악한 시장에서 취업에 성공했습니다. 그들이 성공한 비결을 알아보겠습니다."
   },
   {
    "s": "Moscow Times",
@@ -46,33 +58,33 @@
   },
   {
    "s": "TASS",
-   "t": "Iraq restored oil export through Hormuz Strait — foreign minister",
-   "u": "https://tass.com/economy/2234735",
-   "k": "이라크, 호르무즈 해협을 통한 석유 수출 재개 — 외무장관"
+   "t": "Hezbollah supporters block Central Bank building in Beirut",
+   "u": "https://tass.com/world/2234761",
+   "k": "헤즈볼라 지지자들, 베이루트 중앙은행 건물 봉쇄"
   },
   {
    "s": "Al Jazeera",
    "t": "Serbia blast is latest at a European arms factory: What’s going on?",
    "u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
-   "k": "유럽 무기 공장에서 발생한 세르비아 폭발 사고는 최근 사건입니다. 무슨 일이 일어나고 있는 걸까요?"
+   "k": "유럽 무기 공장에서 발생한 최근의 세르비아 폭발 사고: 무슨 일이 일어나고 있는 걸까요?"
   },
   {
    "s": "Arab News",
-   "t": "Analysis: From Washington to Miami: Saudi Arabia’s expanding role in global economy",
-   "u": "https://www.arabnews.com/world/analysis-from-washington-to-miami-saudi-arabias-expanding-role-in-global-economy-3016437",
-   "k": "분석: 워싱턴에서 마이애미까지: 세계 경제에서 사우디아라비아의 역할 확대"
+   "t": "Saudi oil supply recovers to 94% of pre-war levels: OPEC",
+   "u": "https://www.arabnews.com/energy/saudi-oil-supply-recovers-to-94-of-pre-war-levels-opec-3016441",
+   "k": "사우디아라비아의 석유 공급, 전쟁 이전 수준의 94%로 회복: OPEC"
   },
   {
    "s": "CNA",
-   "t": "Galliani wins FIGC presidency as Italy seeks way out of crisis",
-   "u": "https://www.channelnewsasia.com/sport/galliani-wins-figc-presidency-italy-seeks-way-out-crisis-6715411",
-   "k": "이탈리아가 위기 탈출구를 모색하는 가운데, 갈리아니가 이탈리아축구연맹(FIGC) 회장직을 차지하다"
+   "t": "US Supreme Court turns down Apple Watch import ban case",
+   "u": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451",
+   "k": "미국 대법원, 애플 워치 수입 금지 소송 기각"
   },
   {
    "s": "Straits Times",
    "t": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
    "u": "https://www.straitstimes.com/business/micron-apple-and-visa-record-nearly-us12-billion-in-singapore-top-up-tax-charges",
-   "k": "마이크론, 애플, 비자가 싱가포르에서 거의 120억 달러의 추가 세금을 부담"
+   "k": "마이크론, 애플, 비자, 싱가포르에서 거의 120억 달러의 추가 세금 부과 기록"
   },
   {
    "s": "Bangkok Post",
@@ -84,7 +96,7 @@
    "s": "Euronews",
    "t": "Japan plans to more than double oil storage for Gulf producers to 52 million barrels",
    "u": "https://www.euronews.com/2026/12/14/japan-plans-to-more-than-double-oil-storage-for-gulf-producers-to-52-million-barrels",
-   "k": "일본, 걸프만 산유국을 위한 석유 비축량을 5,200만 배럴로 2배 이상 늘릴 계획"
+   "k": "일본, 걸프 지역 산유국을 위한 석유 비축량을 5,200만 배럴로 2배 이상 늘릴 계획"
   },
   {
    "s": "MercoPress",
@@ -99,52 +111,46 @@
    "k": "중국, 매수자 '국가대표팀'을 통해 주식 시장에 대한 강력한 지원 의사 시사"
   },
   {
-   "s": "Economic Times",
-   "t": "India-US trade pact hits the final stretch",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-very-close-to-first-phase-of-trade-deal-but-signing-to-take-time-says-commerce-secretary-rajesh-agarwal/articleshow/136729917.cms",
-   "k": "인도-미국 무역 협정, 막바지 단계에 접어들다"
+   "s": "CNN",
+   "t": "Could hydrogen-electric aviation take off in the luxury market first?",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd29XVm1zb0Zod0pXaFpUMkZfMTdrSkpuTWY4dkc1RWhVMVhEY2owaVh2dm95Q3ZHU09ibnJsckRlb0pSaDgzQ2tXcnVRaVQ2anR6c0w4ZVFrcmR6dXRscERGLUxzSmd4SUFiaFROU3Q4SjBWT3Ytc3hkWWF6a3ZwSkFGajl3Rm5JYjY0RE1yWEQtN3M?oc=5",
+   "k": "수소-전기 항공기가 먼저 럭셔리 시장에서 성공을 거둘 수 있을까요?"
   },
   {
    "s": "CNN",
-   "t": "Trump, facing backlash, once scrapped plans to host world leaders at his resort. Not this year.",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01WVhKZWdYdnRkd0NPejktRjZyRlBwOHBmY1FsajgyOHFsQlNHVEViTl80a0I0QTFIYUpBN2dwNHVNOTlwTm4xV3ZfUlVkcnJBMWRianVVNUtyX3l6WFRrcW5IcjFTb2Qwck81cDdYZGNyV04tMV9n?oc=5",
-   "k": "트럼프 대통령은 반발에 직면하자 한때 세계 정상들을 자신의 리조트에 초대하려는 계획을 폐기한 적이 있습니다. 하지만 올해는 그렇지 않습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Israel’s new government establishes inquiry into October 7 failures after three years of Netanyahu refusal",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlFiSlZ0eW00bzhGMThzRkRfU1ZZRzhsNzlNTno3NC1TV0dOZ3FjTzI0U3BGREhVR1F3VWRnSW80UDYtOUZESUxrNmJOamIwMVY2VXYta3pWS2U4WkNhZlE0eXdWNGwtV3IwSnJ0LUpPZ2VjQlh3WmpDamp2X1BnRUdnWU9yTjNkM1E0S2VLbUdPUQ?oc=5",
-   "k": "이스라엘 새 정부, 네타냐후 총리가 3년간 거부한 10월 7일 실패에 대한 조사 개시"
+   "t": "‘White gold of the desert’: Why camel milk could be going global",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbGNjbklNQ0xjdWNIclRpUm1hWXNaRFZpMXZ1MzdEYTMwaE91Z3h3MXBtTlNYbGgzOURQZUVfQUFDWW4xZTZESTBRY05YT054TUJLOE9HSnJjekowa3hseENMSzV3TDF4dDUtemh2T0xSY0RabnEtZWw2NmRxUQ?oc=5",
+   "k": "'사막의 하얀 황금': 낙타 우유가 전 세계적으로 인기를 끌 수 있는 이유"
   },
   {
    "s": "BBC",
    "t": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
    "u": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-   "k": "Meta, Instagram, Facebook, WhatsApp 서비스 중단 사태 해결"
+   "k": "Meta, Instagram, Facebook, WhatsApp 서비스 중단 후 문제 해결"
   },
   {
    "s": "CNBC",
-   "t": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "u": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "k": "리사 쿡 청문회에서 막판에 밝혀진 사실: 그녀에 대한 법무부 소송이 없다"
+   "t": "Should you add gold to your portfolio in 2027?",
+   "u": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "k": "2027년에 포트폴리오에 금을 추가해야 할까요?"
   },
   {
    "s": "CNBC",
    "t": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
    "u": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "k": "세인트루이스 연방준비은행의 무살렘 총재, 인플레이션 통제를 위한 '몇 차례 더' 금리 인상 전망"
+   "k": "세인트루이스 연방준비은행 총재 무살렘, 인플레이션 통제를 위한 '몇 차례 더' 금리 인상 전망"
   },
   {
    "s": "Guardian",
-   "t": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
-   "u": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
-   "k": "영국 레스토랑 및 펍의 절반이 고객 유치를 위해 크리스마스 메뉴 가격을 인하하거나 동결"
+   "t": "Is the US economy struggling or booming? Depends on your subway stop",
+   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
   },
   {
    "s": "MarketWatch",
    "t": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
    "u": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
-   "k": "뇌졸중 예방 약물의 '충격적인' 실패가 여러 바이오제약 주식에 영향을 미치고 있습니다."
+   "k": "뇌졸중 예방 약물의 '충격적인' 실패가 여러 바이오제약주에 영향을 미치고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -154,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia cuts oil production by 218,000 bpd in November — OPEC",
-   "u": "https://tass.com/economy/2234733",
-   "k": "러시아, 11월 석유 생산량 21만 8,000배럴 감축 — OPEC"
+   "t": "Ukraine’s farmers face 'perfect storm' as Black Sea export disruptions deepen — Reuters",
+   "u": "https://tass.com/economy/2234759",
+   "k": "우크라이나 농민들, 흑해 수출 차질 심화로 '최악의 상황' 직면 — 로이터 통신"
   },
   {
    "s": "Al Jazeera",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Closing Bell: Saudi stocks close below 10k points as Nomu gains 0.44%",
-   "u": "https://www.arabnews.com/business/closing-bell-saudi-stocks-close-below-10k-points-as-nomu-gains-044-3016438",
-   "k": "장 마감: 노무(Nomu)가 0.44% 상승하며 사우디 주식은 10,000포인트 아래에서 마감"
+   "t": "Analysis: From Washington to Miami: Saudi Arabia’s expanding role in global economy",
+   "u": "https://www.arabnews.com/world/analysis-from-washington-to-miami-saudi-arabias-expanding-role-in-global-economy-3016437",
+   "k": "분석: 워싱턴에서 마이애미까지: 세계 경제에서 사우디아라비아의 역할 확대"
   },
   {
    "s": "CNA",
-   "t": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
-   "u": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366",
-   "k": "Apollo의 Athene, AI 기반 해킹 급증에 따른 데이터 유출 공개"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Relief for business costs, rents top Singapore manufacturers’ wish list for Budget 2027",
-   "u": "https://www.straitstimes.com/business/business-cost-rental-reliefs-top-singapore-manufacturers-wish-list-for-budget-2027",
-   "k": "싱가포르 제조업체들이 2027년 예산안에 바라는 사항 중 가장 중요한 것은 사업 비용 및 임대료에 대한 감면 혜택"
+   "t": "Galliani wins FIGC presidency as Italy seeks way out of crisis",
+   "u": "https://www.channelnewsasia.com/sport/galliani-wins-figc-presidency-italy-seeks-way-out-crisis-6715411",
+   "k": "이탈리아가 위기 탈출구를 모색하는 가운데, 갈리아니가 이탈리아축구연맹(FIGC) 회장직을 차지하다"
   }
  ]
 }
