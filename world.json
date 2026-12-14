@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:08+09:00",
+ "updated": "2026-12-15T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-   "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-   "k": "영국, 러시아가 에너지 사이버 공격 배후일 가능성 '거의 확실'하다고 밝혀"
+   "t": "Invest in gold?: How the market, U.S. dollar and rates will influence 2027 pricing outlook",
+   "u": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "k": "2027년에 포트폴리오에 금을 추가해야 할까요?"
   },
   {
    "s": "CNBC",
@@ -58,15 +58,15 @@
   },
   {
    "s": "TASS",
-   "t": "Hezbollah supporters block Central Bank building in Beirut",
-   "u": "https://tass.com/world/2234761",
-   "k": "헤즈볼라 지지자들, 베이루트 중앙은행 건물 봉쇄"
+   "t": "EU’s mooted 22nd package of sanctions unlikely to close doors to Russian athletes",
+   "u": "https://tass.com/sports/2234777",
+   "k": "EU의 22차 제재 패키지, 러시아 선수들에게 문을 닫을 가능성 낮음"
   },
   {
    "s": "Al Jazeera",
-   "t": "Serbia blast is latest at a European arms factory: What’s going on?",
-   "u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
-   "k": "유럽 무기 공장에서 발생한 최근의 세르비아 폭발 사고: 무슨 일이 일어나고 있는 걸까요?"
+   "t": "Galliani elected president of crisis-hit Italian Football Federation",
+   "u": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
+   "k": "갈리아니, 위기에 처한 이탈리아 축구 연맹 회장으로 선출"
   },
   {
    "s": "Arab News",
@@ -76,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "US Supreme Court turns down Apple Watch import ban case",
-   "u": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451",
-   "k": "미국 대법원, 애플 워치 수입 금지 소송 기각"
+   "t": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
+   "u": "https://www.channelnewsasia.com/sport/top-massachusetts-court-bars-kalshi-allowing-sports-bets-prediction-market-6715481",
+   "k": "매사추세츠주 최고 법원, 칼시(Kalshi)의 예측 시장에서 스포츠 베팅 허용 금지"
   },
   {
    "s": "Straits Times",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Japan plans to more than double oil storage for Gulf producers to 52 million barrels",
-   "u": "https://www.euronews.com/2026/12/14/japan-plans-to-more-than-double-oil-storage-for-gulf-producers-to-52-million-barrels",
-   "k": "일본, 걸프 지역 산유국을 위한 석유 비축량을 5,200만 배럴로 2배 이상 늘릴 계획"
+   "t": "Eurostar loses Amsterdam-Paris monopoly as €19 rival launches",
+   "u": "https://www.euronews.com/2026/12/14/eurostar-loses-amsterdam-paris-monopoly-as-19-rival-launches",
+   "k": "19유로짜리 경쟁사가 출범하면서 유로스타의 암스테르담-파리 독점 지위 상실"
   },
   {
    "s": "MercoPress",
@@ -109,6 +109,12 @@
    "t": "China signals stronger support for stock market through ‘national team’ of buyers",
    "u": "https://www.scmp.com/business/china-business/article/3378041/china-signals-stronger-support-stock-market-through-national-team-buyers",
    "k": "중국, 매수자 '국가대표팀'을 통해 주식 시장에 대한 강력한 지원 의사 시사"
+  },
+  {
+   "s": "Economic Times",
+   "t": "India-US trade pact hits the final stretch",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-very-close-to-first-phase-of-trade-deal-but-signing-to-take-time-says-commerce-secretary-rajesh-agarwal/articleshow/136729917.cms",
+   "k": "인도-미국 무역 협정, 최종 단계에 접어들다"
   },
   {
    "s": "CNN",
@@ -130,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Should you add gold to your portfolio in 2027?",
-   "u": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-   "k": "2027년에 포트폴리오에 금을 추가해야 할까요?"
+   "t": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "u": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "k": "스텔란티스, 재고 및 비용 절감을 위해 북미 공장 9곳 가동 중단 계획"
   },
   {
    "s": "CNBC",
@@ -160,27 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s farmers face 'perfect storm' as Black Sea export disruptions deepen — Reuters",
-   "u": "https://tass.com/economy/2234759",
-   "k": "우크라이나 농민들, 흑해 수출 차질 심화로 '최악의 상황' 직면 — 로이터 통신"
+   "t": "Gas reserves in Baltics' only storage facility drop to six-year low — Gazprom",
+   "u": "https://tass.com/economy/2234783",
+   "k": "발트해 유일의 가스 저장 시설의 가스 매장량이 6년 만에 최저 수준으로 하락 — 가즈프롬"
   },
   {
    "s": "Al Jazeera",
-   "t": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
-   "k": "예루살렘 데일리: 이스라엘 새 정부, 10월 7일 공격 사건 조사 예정"
+   "t": "Serbia blast is latest at a European arms factory: What’s going on?",
+   "u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+   "k": "유럽 무기 공장에서 발생한 최근의 세르비아 폭발 사고: 무슨 일이 일어나고 있는 걸까요?"
   },
   {
    "s": "Arab News",
    "t": "Analysis: From Washington to Miami: Saudi Arabia’s expanding role in global economy",
    "u": "https://www.arabnews.com/world/analysis-from-washington-to-miami-saudi-arabias-expanding-role-in-global-economy-3016437",
    "k": "분석: 워싱턴에서 마이애미까지: 세계 경제에서 사우디아라비아의 역할 확대"
-  },
-  {
-   "s": "CNA",
-   "t": "Galliani wins FIGC presidency as Italy seeks way out of crisis",
-   "u": "https://www.channelnewsasia.com/sport/galliani-wins-figc-presidency-italy-seeks-way-out-crisis-6715411",
-   "k": "이탈리아가 위기 탈출구를 모색하는 가운데, 갈리아니가 이탈리아축구연맹(FIGC) 회장직을 차지하다"
   }
  ]
 }
