@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-14T16:07+09:00",
+ "updated": "2026-12-14T16:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "A critical week opens for Trump as Lutnick faces Nvidia firestorm",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ?oc=5",
-   "k": "럿닉이 엔비디아의 거센 비난에 직면하면서 트럼프에게 중대한 한 주가 시작됩니다."
+   "t": "WhatsApp, Instagram and other Meta products reporting widespread outages, says internet watchdog",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU?oc=5"
   },
   {
    "s": "BBC",
@@ -22,9 +21,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-   "u": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-   "k": "Nvidia는 칩 부문에 도움을 주고 가이던스를 낮춰야 한다고 Klay의 아딜 이브라힘이 말합니다."
+   "t": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "u": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "k": "마이크로소프트 사장, 대중의 신뢰 부족이 AI 혁신을 저해할 수 있다고 경고"
   },
   {
    "s": "CNBC",
@@ -46,9 +45,8 @@
   },
   {
    "s": "TASS",
-   "t": "AI oversight to be priority of Britain’s G20 presidency in 2027 — PM",
-   "u": "https://tass.com/economy/2234389",
-   "k": "2027년 영국 G20 의장국, AI 감독을 우선 과제로 삼을 것 — 총리"
+   "t": "Russian stocks up as main trading session opens",
+   "u": "https://tass.com/economy/2234423"
   },
   {
    "s": "Al Jazeera",
@@ -58,27 +56,23 @@
   },
   {
    "s": "Arab News",
-   "t": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-   "u": "https://www.arabnews.com/energy/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks-3016393",
-   "k": "후티 반군의 추가 공격 우려로 4개월 만에 최저치를 기록했던 유가가 반등했습니다."
+   "t": "Pro-Hezbollah protesters block roads near Lebanon’s Central Bank as rallies expand",
+   "u": "https://www.arabnews.com/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-as-rallies-expand-3016396"
   },
   {
    "s": "CNA",
-   "t": "Global watchdog calls for more oversight of hedge funds",
-   "u": "https://www.channelnewsasia.com/business/global-watchdog-calls-more-oversight-hedge-funds-6714501",
-   "k": "글로벌 감시 기관, 헤지펀드에 대한 감독 강화 촉구"
+   "t": "Explainer-Why is Fukushima Daiichi operator TEPCO seeking external investment?",
+   "u": "https://www.channelnewsasia.com/business/explainer-why-fukushima-daiichi-operator-tepco-seeking-external-investment-6714606"
   },
   {
-   "s": "Bangkok Post",
-   "t": "Australia's Woolworths says cyberattack costs millions in sales",
-   "u": "https://www.bangkokpost.com/business/general/3372106/australias-woolworths-says-cyberattack-costs-millions-in-sales",
-   "k": "호주의 울워스, 사이버 공격으로 수백만 달러의 매출 손실 발생했다고 밝혀"
+   "s": "Straits Times",
+   "t": "Sembcorp to acquire minority stake in Thai energy company B Grimm Power for $441 million",
+   "u": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million"
   },
   {
    "s": "Euronews",
-   "t": "Banks scramble to block credit card rate cap as Washington eyes crackdown",
-   "u": "https://www.euronews.com/2026/12/14/banks-scramble-to-block-credit-card-rate-cap-as-washington-eyes-crackdown",
-   "k": "워싱턴이 단속을 검토하는 가운데 은행들이 신용카드 금리 상한선을 막기 위해 안간힘을 쓰고 있습니다."
+   "t": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
+   "u": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn"
   },
   {
    "s": "MercoPress",
@@ -94,9 +88,8 @@
   },
   {
    "s": "SCMP",
-   "t": "Great Wall Motor’s US$624 million rebate sends shares in Chinese carmakers higher",
-   "u": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher",
-   "k": "그레이트월 모터의 6억 2,400만 달러 규모의 리베이트로 중국 자동차 제조업체들의 주가가 상승했습니다."
+   "t": "HKMA explores extending interbank settlement hours, paving way for longer stock trading",
+   "u": "https://www.scmp.com/business/banking-finance/article/3377975/hkma-explores-extending-interbank-settlement-hours-paving-way-longer-stock-trading"
   },
   {
    "s": "Economic Times",
@@ -106,15 +99,14 @@
   },
   {
    "s": "CNN",
-   "t": "'No idea how we're going to survive:' hemp brand owner reacts to federal crackdown on hemp THC",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUZTT1hSVGMxVGd0ODZzUk1FMGJ6bElKQWhVRlFZWjRiaXh3UDh6WFJ1QzNJY1FqVGpmcFc0WjVSaVkyTDlDTmZtM1h1SnJCSEZ5clFtYjF3THNjZllsSkdieVQtb08xZEsxNzVHRnItMGxTZ3RmTXEyV25JdkVxaV9MZ0dIZkhqSHhPRDZnQ3VSbDR2S3hBNlllbkNHNUpxRF9MdVJvcDIwMTlBdG9sZFNFcV9GZmI5T2p6cC1XZHhmR2d5VjhWTjlR?oc=5",
-   "k": "'어떻게 살아남을지 모르겠습니다.' 헴프 브랜드 소유주가 헴프 THC에 대한 연방 정부의 단속에 반응하다"
+   "t": "A critical week opens for Trump as Lutnick faces Nvidia firestorm",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ?oc=5",
+   "k": "럿닉이 엔비디아의 거센 비난에 직면하면서 트럼프에게 중대한 한 주가 시작됩니다."
   },
   {
    "s": "CNN",
-   "t": "Former Canadian Prime Minister Paul Martin dies at 88",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SVjNBczE5TTFtQm9WTWtWYmVTdXdyUlhZWWZlYTBOTWNyNFlTWWhoQUM4TllfcV92SzZ2cEtMNm02WDUzVEpTR0ZfenppdG5nZG5PNTJ5Z0RUcFJZVTF1VTJfMVFDUGU0RjlLbkc3Rll1Slc5ZjZRLS1mRDY?oc=5",
-   "k": "전 캐나다 총리 폴 마틴, 88세로 별세"
+   "t": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR?oc=5"
   },
   {
    "s": "BBC",
@@ -130,9 +122,9 @@
   },
   {
    "s": "CNBC",
-   "t": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-   "u": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-   "k": "인도 최대 항공사, 전 세계적인 마이크로소프트 서비스 중단 사태 속 수백 편의 항공편 취소"
+   "t": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+   "u": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "k": "Nvidia는 칩 부문에 도움을 주고 가이던스를 낮춰야 한다고 Klay의 아딜 이브라힘이 말합니다."
   },
   {
    "s": "CNBC",
@@ -154,9 +146,9 @@
   },
   {
    "s": "TASS",
-   "t": "Retail investors put nearly $24 bln into bonds on MOEX in 11 months",
-   "u": "https://tass.com/economy/2234379",
-   "k": "개인 투자자, 11개월 동안 MOEX 채권에 약 240억 달러 투자"
+   "t": "AI oversight to be priority of Britain’s G20 presidency in 2027 — PM",
+   "u": "https://tass.com/economy/2234389",
+   "k": "2027년 영국 G20 의장국, AI 감독을 우선 과제로 삼을 것 — 총리"
   },
   {
    "s": "Al Jazeera",
@@ -166,21 +158,20 @@
   },
   {
    "s": "Arab News",
-   "t": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-   "u": "https://www.arabnews.com/world/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-3016375",
-   "k": "호주 총리, 사이버 공격이 잇따르는 가운데 AI에 대한 인간의 통제를 촉구하다"
+   "t": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+   "u": "https://www.arabnews.com/energy/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks-3016393",
+   "k": "후티 반군의 추가 공격 우려로 4개월 만에 최저치를 기록했던 유가가 반등했습니다."
   },
   {
    "s": "CNA",
-   "t": "Japan data centre demand set to double by 2030 amid AI boom, JLL says",
-   "u": "https://www.channelnewsasia.com/business/japan-data-centre-demand-set-double-2030-amid-ai-boom-jll-says-6714426",
-   "k": "JLL, AI 붐 속에서 2030년까지 일본 데이터 센터 수요가 2배로 증가할 것이라고 전망"
+   "t": "Global watchdog calls for more oversight of hedge funds",
+   "u": "https://www.channelnewsasia.com/business/global-watchdog-calls-more-oversight-hedge-funds-6714501",
+   "k": "글로벌 감시 기관, 헤지펀드에 대한 감독 강화 촉구"
   },
   {
    "s": "Straits Times",
-   "t": "Micro-working on holiday: Responsible or unhealthy?",
-   "u": "https://www.straitstimes.com/business/micro-working-on-holiday-responsible-or-unhealthy",
-   "k": "휴가 중 마이크로 워킹: 책임감 있는 행동일까요, 아니면 건강에 해로운 행동일까요?"
+   "t": "Doubt abounds in Asia’s once-hot AI trade as governments step in",
+   "u": "https://www.straitstimes.com/business/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in"
   }
  ]
 }
