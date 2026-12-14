@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-14T11:08+09:00",
+ "updated": "2026-12-14T11:37+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "DNC chooses Philadelphia for 2028 convention",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UW1ITF9od1lqLXQ5SzRWSUNtenVERFJhNWdFVjZjMDFGRng3S1ZqaWFSbEw0c2NISkEybDJpQkdZSEhpcnBXM3g4LVQ4RDQ2dHczTFlabFI0Q2xJVGo0SjVVZ2tsaGhTdVNvYU84VUtoYkJjc0JCSEVxU0s?oc=5",
+   "k": "DNC, 2028년 전당대회 개최지로 필라델피아 선정"
+  },
+  {
+   "s": "CNN",
+   "t": "Former Canadian Prime Minister Paul Martin dies at 88",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SVjNBczE5TTFtQm9WTWtWYmVTdXdyUlhZWWZlYTBOTWNyNFlTWWhoQUM4TllfcV92SzZ2cEtMNm02WDUzVEpTR0ZfenppdG5nZG5PNTJ5Z0RUcFJZVTF1VTJfMVFDUGU0RjlLbkc3Rll1Slc5ZjZRLS1mRDY?oc=5",
+   "k": "전 캐나다 총리 폴 마틴, 88세로 별세"
+  },
   {
    "s": "BBC",
    "t": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
@@ -10,9 +22,9 @@
   },
   {
    "s": "BBC",
-   "t": "Should India's bank customers be worried about their money?",
-   "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
-   "k": "인도의 은행 고객들은 자신의 돈에 대해 걱정해야 할까요?"
+   "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
   },
   {
    "s": "CNBC",
@@ -59,12 +71,14 @@
   {
    "s": "CNA",
    "t": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-   "u": "https://www.channelnewsasia.com/business/oil-rebounds-four-month-lows-fear-more-houthi-attacks-6713991"
+   "u": "https://www.channelnewsasia.com/business/oil-rebounds-four-month-lows-fear-more-houthi-attacks-6713991",
+   "k": "후티 반군 공격이 더 늘어날 것이라는 우려로 인해 4개월 만에 최저치를 기록했던 유가가 반등했습니다."
   },
   {
    "s": "Straits Times",
    "t": "Micro-working on holiday: Responsible or unhealthy?",
-   "u": "https://www.straitstimes.com/business/micro-working-on-holiday-responsible-or-unhealthy"
+   "u": "https://www.straitstimes.com/business/micro-working-on-holiday-responsible-or-unhealthy",
+   "k": "휴가 중 마이크로 워킹: 책임감 있는 행동일까요, 아니면 건강에 해로운 행동일까요?"
   },
   {
    "s": "Bangkok Post",
@@ -103,10 +117,22 @@
    "k": "BSE-200 기업의 경영진 이탈률"
   },
   {
+   "s": "CNN",
+   "t": "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VLWxESVVJOW9XLWNyUzhESFlJQ0xHZ25jTFVwMm54Y054Y3VreWdCd0FMVnhMLURRRlRhQnpzeUhSallZRUhhd2g3Y2swRnFlcktCdC1XNjZKbWROeFRaN0RYRDRFeTM3V3NZTko2VEY4amc?oc=5",
+   "k": "이스라엘 총리 아이젠코트, 다음 주 마러라고에서 트럼프 대통령과 회담 예정"
+  },
+  {
    "s": "BBC",
-   "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-   "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
+   "t": "Should India's bank customers be worried about their money?",
+   "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+   "k": "인도의 은행 고객들은 자신의 돈에 대해 걱정해야 할까요?"
+  },
+  {
+   "s": "BBC",
+   "t": "Belgium's prime minister resigns after failed budget negotiations",
+   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+   "k": "벨기에 총리, 예산 협상 결렬 후 사임"
   },
   {
    "s": "CNBC",
@@ -153,31 +179,8 @@
   {
    "s": "CNA",
    "t": "Australia's Woolworths says took US$117 million sales hit since cyberattack",
-   "u": "https://www.channelnewsasia.com/world/australia-woolworths-cyberattack-sales-hit-6713981"
-  },
-  {
-   "s": "Straits Times",
-   "t": "DBS, OCBC and UOB shares to face test with Fed rate hike, deposit competition",
-   "u": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition",
-   "k": "DBS, OCBC, UOB 주식, 연준 금리 인상 및 예금 경쟁에 따른 시험대에 직면"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Declining risk premium hits oil",
-   "u": "https://www.bangkokpost.com/business/general/3372000/declining-risk-premium-hits-oil",
-   "k": "위험 프리미엄 하락이 유가에 타격"
-  },
-  {
-   "s": "Euronews",
-   "t": "Gold price outlook for 2027: can prices recover after a 16% fall through November?",
-   "u": "https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction",
-   "k": "2027년 금 가격 전망: 11월까지 16% 하락한 가격이 회복될 수 있을까요?"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Argentina's Vaca Muerta oil boom: the companies, the owners and billions at stake",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-vaca-muerta-oil-boom-the-companies-the-owners-and-billions-at-stake.phtml",
-   "k": "아르헨티나 바카 무에르타 유전 붐: 기업, 소유주, 그리고 걸린 수십억 달러"
+   "u": "https://www.channelnewsasia.com/world/australia-woolworths-cyberattack-sales-hit-6713981",
+   "k": "호주의 울워스, 사이버 공격으로 인해 1억 1,700만 달러의 매출 타격을 입었다고 밝힘"
   }
  ]
 }
