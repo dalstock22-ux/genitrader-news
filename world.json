@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:08+09:00",
+ "updated": "2026-12-14T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,15 +16,14 @@
   },
   {
    "s": "BBC",
-   "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-   "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
+   "t": "Should India's bank customers be worried about their money?",
+   "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+   "k": "인도의 은행 고객들은 자신의 돈에 대해 걱정해야 할까요?"
   },
   {
    "s": "CNBC",
-   "t": "Microsoft president warns lack of public trust could hold back AI innovation",
-   "u": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
-   "k": "마이크로소프트 사장, 대중의 신뢰 부족이 AI 혁신을 저해할 수 있다고 경고"
+   "t": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
+   "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
   },
   {
    "s": "CNBC",
@@ -46,9 +45,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s pipeline gas supplies to Turkey down 16% in 10 months",
-   "u": "https://tass.com/economy/2234445",
-   "k": "러시아의 터키향 파이프라인 가스 공급량, 10개월 동안 16% 감소"
+   "t": "Europe withdraws 37% of gas volumes injected into UGS facilities in summer",
+   "u": "https://tass.com/economy/2234449"
   },
   {
    "s": "Al Jazeera",
@@ -58,9 +56,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Pro-Hezbollah protesters block roads near Lebanon’s Central Bank as rallies expand",
-   "u": "https://www.arabnews.com/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-as-rallies-expand-3016396",
-   "k": "헤즈볼라 지지 시위대가 레바논 중앙은행 인근 도로를 봉쇄하며 시위가 확산되고 있습니다."
+   "t": "GCC denounces Houthi assaults in Taiz amid escalating humanitarian crisis",
+   "u": "https://www.arabnews.com/middle-east/gcc-denounces-houthi-assaults-in-taiz-amid-escalating-humanitarian-crisis-3016363"
   },
   {
    "s": "CNA",
@@ -70,9 +67,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "Sembcorp to acquire minority stake in Thai energy company B Grimm Power for $441 million",
-   "u": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
-   "k": "셈코프, 태국 에너지 기업 B 그림 파워(B Grimm Power)의 지분 4억 4,100만 달러에 인수"
+   "t": "MAS introduces simplified advisory framework to facilitate purchase of basic insurance protection",
+   "u": "https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection"
   },
   {
    "s": "Bangkok Post",
@@ -112,15 +108,8 @@
   },
   {
    "s": "CNN",
-   "t": "A critical week opens for Trump as Lutnick faces Nvidia firestorm",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ?oc=5",
-   "k": "럿닉이 엔비디아의 거센 비난에 직면하면서 트럼프에게 중대한 한 주가 시작됩니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR?oc=5",
-   "k": "중국 지진으로 수십 명 사망, 수십 명 혹한 속 매몰"
+   "t": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5"
   },
   {
    "s": "BBC",
@@ -130,15 +119,15 @@
   },
   {
    "s": "BBC",
-   "t": "Belgium's prime minister resigns after failed budget negotiations",
-   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-   "k": "벨기에 총리, 예산 협상 결렬 후 사임"
+   "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+   "k": "'참사입니다': 세르비아 폭발물 공장에서 폭발이 발생한 순간"
   },
   {
    "s": "CNBC",
-   "t": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-   "u": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-   "k": "Nvidia는 칩 부문에 도움을 주고 가이던스를 낮춰야 한다고 Klay의 아딜 이브라힘이 말합니다."
+   "t": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "u": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "k": "마이크로소프트 사장, 대중의 신뢰 부족이 AI 혁신을 저해할 수 있다고 경고"
   },
   {
    "s": "CNBC",
@@ -160,27 +149,33 @@
   },
   {
    "s": "TASS",
-   "t": "EU ministers to pass anti-Russia 22nd sanctions package that includes visa ban — Kallas",
-   "u": "https://tass.com/world/2234435",
-   "k": "EU 장관들, 비자 발급 금지를 포함한 대러시아 제22차 제재 패키지 통과 예정 — 칼라스"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "As 2027 nears, fears of an AI bubble burst have waned but not gone",
-   "u": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
-   "k": "2027년이 다가오면서 AI 버블에 대한 우려가 줄어들었지만 사라지지는 않았습니다."
+   "t": "Russia’s pipeline gas supplies to Turkey down 16% in 10 months",
+   "u": "https://tass.com/economy/2234445",
+   "k": "러시아의 터키향 파이프라인 가스 공급량, 10개월 동안 16% 감소"
   },
   {
    "s": "Arab News",
-   "t": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-   "u": "https://www.arabnews.com/energy/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks-3016393",
-   "k": "후티 반군의 추가 공격 우려로 4개월 만에 최저치를 기록했던 유가가 반등했습니다."
+   "t": "Pro-Hezbollah protesters block roads near Lebanon’s Central Bank as rallies expand",
+   "u": "https://www.arabnews.com/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-as-rallies-expand-3016396",
+   "k": "헤즈볼라 지지 시위대가 레바논 중앙은행 인근 도로를 봉쇄하며 시위가 확산되고 있습니다."
   },
   {
    "s": "CNA",
    "t": "Global watchdog calls for more oversight of hedge funds",
    "u": "https://www.channelnewsasia.com/business/global-watchdog-calls-more-oversight-hedge-funds-6714501",
    "k": "글로벌 감시 기관, 헤지펀드에 대한 감독 강화 촉구"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Sembcorp to acquire minority stake in Thai energy company B Grimm Power for $441 million",
+   "u": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
+   "k": "셈코프, 태국 에너지 기업 B 그림 파워(B Grimm Power)의 지분 4억 4,100만 달러에 인수"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Australia's Woolworths says cyberattack costs millions in sales",
+   "u": "https://www.bangkokpost.com/business/general/3372106/australias-woolworths-says-cyberattack-costs-millions-in-sales",
+   "k": "호주의 울워스, 사이버 공격으로 수백만 달러의 매출 손실 발생했다고 밝혀"
   }
  ]
 }
