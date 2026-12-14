@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:08+09:00",
+ "updated": "2026-12-14T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "Trump, facing backlash, once scrapped plans to host world leaders at his resort. Not this year",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hUXduUTNVUmpySllsa2ZaeUhwNlBVVlNFS1pVTmw3RjB6Z3NmdHNJdm1OdGFXZzdTYjE0SGdmMkMxSWJWVjRXLXFueWttVW5Ecy1JVnZiLTNraUlvcFAyTGpVaExJbjFGRTBkcDhMSjNZZw?oc=5",
    "k": "트럼프 대통령은 반발에 직면하자 한때 세계 정상들을 자신의 리조트에 초대하려는 계획을 폐기한 적이 있습니다. 하지만 올해는 다릅니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Could hydrogen-electric aviation take off in the luxury market first?",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd29XVm1zb0Zod0pXaFpUMkZfMTdrSkpuTWY4dkc1RWhVMVhEY2owaVh2dm95Q3ZHU09ibnJsckRlb0pSaDgzQ2tXcnVRaVQ2anR6c0w4ZVFrcmR6dXRscERGLUxzSmd4SUFiaFROU3Q4SjBWT3Ytc3hkWWF6a3ZwSkFGajl3Rm5JYjY0RE1yWEQtN3M?oc=5",
+   "k": "수소-전기 항공기가 먼저 럭셔리 시장에서 성공을 거둘 수 있을까요?"
   },
   {
    "s": "BBC",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-   "u": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
-   "k": "CNBC의 제15회 연례 디스럽터 50(Disruptor 50) 목록에 기업을 추천하세요"
+   "t": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+   "u": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+   "k": "골드만삭스, AI가 헤지펀드를 더 나은 투자자로 만들지는 않지만 백오피스 인력을 감축할 수 있게 해준다는 사실을 발견"
   },
   {
    "s": "CNBC",
@@ -40,21 +46,21 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
-   "u": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
-   "k": "주가는 2018년 이후 최악의 12월 출발을 보이고 있습니다. 이제 오라클의 차례입니다."
+   "t": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
+   "u": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
+   "k": "이들 전략가에 따르면 내년에 S&P 500 지수가 21% 상승할 것이라고 합니다. 투자자들이 기술주에 대해 오해하고 있는 점은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Britain Blames Russia’s FSB for June Cyberattack on Energy Sector",
-   "u": "https://www.themoscowtimes.com/2026/12/14/britain-blames-russias-fsb-for-june-cyberattack-on-energy-sector-a812517",
-   "k": "영국, 6월 에너지 부문 사이버 공격에 대해 러시아 연방보안국(FSB)을 비난"
+   "t": "Kremlin Awaits U.S. Response to Proposal for Joint Ukraine Reconstruction Fund",
+   "u": "https://www.themoscowtimes.com/2026/12/14/kremlin-awaits-us-response-to-proposal-for-joint-ukraine-reconstruction-fund-a812520",
+   "k": "크렘린, 우크라이나 공동 재건 기금 제안에 대한 미국의 답변을 기다려"
   },
   {
    "s": "TASS",
-   "t": "Over 80 US government agencies targeted in AI hacks after Microsoft disruptions — Reuters",
-   "u": "https://tass.com/world/2234645",
-   "k": "마이크로소프트 서비스 중단 사태 이후 80개 이상의 미국 정부 기관이 AI 해킹의 표적이 되다 — 로이터 통신"
+   "t": "Energy crisis of 2026 opens up new opportunities for Russia in Asia-Pacific — expert",
+   "u": "https://tass.com/economy/2234669",
+   "k": "2026년 에너지 위기가 러시아에 아시아·태평양 지역에서의 새로운 기회를 열어줄 것이라고 전문가가 전망했습니다."
   },
   {
    "s": "Al Jazeera",
@@ -64,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Kingdom abuzz as bee imports drop from 698,000 to zero",
-   "u": "https://www.arabnews.com/green-blue/kingdom-abuzz-as-bee-imports-drop-from-698000-to-zero-3016422",
-   "k": "벌 수입이 698,000마리에서 0마리로 급감하며 영국이 들썩이고 있습니다."
+   "t": "Focus on latest power-generation technologies at Riyadh conference",
+   "u": "https://www.arabnews.com/saudi-arabia/focus-on-latest-power-generation-technologies-at-riyadh-conference-3016431",
+   "k": "리야드 컨퍼런스에서 최신 발전 기술에 초점"
   },
   {
    "s": "CNA",
-   "t": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
-   "u": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991",
-   "k": "[단독] 미국 우주, 에너지 및 특허 기관이 새로운 AI 해킹 물결에 휩쓸렸다는 데이터가 보여줍니다."
+   "t": "EU sanctions on Russian athletes deepens crisis in international sport",
+   "u": "https://www.channelnewsasia.com/sport/eu-sanctions-russian-athletes-deepens-crisis-in-international-sport-6715231",
+   "k": "러시아 선수들에 대한 EU 제재로 국제 스포츠계 위기 심화"
   },
   {
    "s": "Straits Times",
@@ -100,9 +106,9 @@
   },
   {
    "s": "SCMP",
-   "t": "New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears",
-   "u": "https://www.scmp.com/business/markets/article/3377998/new-world-shareholders-face-bitter-pill-vote-us32b-debt-rescue-plan-nears",
-   "k": "뉴월드 주주들, 32억 달러 규모의 채무 구조조정 계획 투표가 다가오면서 뼈아픈 결정을 앞둬"
+   "t": "China signals stronger support for stock market through ‘national team’ of buyers",
+   "u": "https://www.scmp.com/business/china-business/article/3378041/china-signals-stronger-support-stock-market-through-national-team-buyers",
+   "k": "중국, 매수자 '국가대표팀'을 통해 주식 시장에 대한 강력한 지원 의사 시사"
   },
   {
    "s": "Economic Times",
@@ -112,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Could hydrogen-electric aviation take off in the luxury market first?",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd29XVm1zb0Zod0pXaFpUMkZfMTdrSkpuTWY4dkc1RWhVMVhEY2owaVh2dm95Q3ZHU09ibnJsckRlb0pSaDgzQ2tXcnVRaVQ2anR6c0w4ZVFrcmR6dXRscERGLUxzSmd4SUFiaFROU3Q4SjBWT3Ytc3hkWWF6a3ZwSkFGajl3Rm5JYjY0RE1yWEQtN3M?oc=5",
-   "k": "수소-전기 항공기가 먼저 럭셔리 시장에서 성공을 거둘 수 있을까요?"
+   "t": "‘2027 is going to be worse than 2026’: America’s housing market shows few signs of relief",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSkJ4ZG9Ud2RlOXZEYWJFYWJaNXF6SlRIMjNmeE1Halo4a2wxYnl6ZzZiTDVvNGI0eXNjSnNnVnpHcWpBN3gzLXZ0LVhFQmYwcXRxaVNIQkhnUF9veVFCNlpmdk5Cb0U2dXc?oc=5",
+   "k": "‘2027년은 2026년보다 더 나빠질 것’: 미국 주택 시장, 회복 조짐 거의 없어"
   },
   {
    "s": "BBC",
@@ -136,15 +142,21 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
-   "u": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
-   "k": "앤트로픽에 대한 침묵의 기간이 끝났습니다. 월스트리트 은행들이 AI 거인을 어떻게 평가하고 있는지 알아보세요."
+   "t": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+   "u": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+   "k": "주가는 2018년 이후 최악의 12월 출발을 보이고 있습니다. 이제 오라클의 차례입니다."
+  },
+  {
+   "s": "Moscow Times",
+   "t": "Britain Blames Russia’s FSB for June Cyberattack on Energy Sector",
+   "u": "https://www.themoscowtimes.com/2026/12/14/britain-blames-russias-fsb-for-june-cyberattack-on-energy-sector-a812517",
+   "k": "영국, 6월 에너지 부문 사이버 공격에 대해 러시아 연방보안국(FSB)을 비난"
   },
   {
    "s": "TASS",
-   "t": "USAID funds media literacy textbooks for Kazakh schools, GFCN says",
-   "u": "https://tass.com/world/2234641",
-   "k": "GFCN, USAID가 카자흐스탄 학교에 미디어 리터러시 교과서 제작 자금 지원했다고 밝혀"
+   "t": "Over 80 US government agencies targeted in AI hacks after Microsoft disruptions — Reuters",
+   "u": "https://tass.com/world/2234645",
+   "k": "마이크로소프트 서비스 중단 사태 이후 80개 이상의 미국 정부 기관이 AI 해킹의 표적이 되다 — 로이터 통신"
   },
   {
    "s": "Al Jazeera",
@@ -154,33 +166,21 @@
   },
   {
    "s": "Arab News",
-   "t": "PIF partners with 18 fund managers to facilitate investment in Saudi real estate",
-   "u": "https://www.arabnews.com/business/pif-partners-with-18-fund-managers-to-facilitate-investment-in-saudi-real-estate-3016428",
-   "k": "PIF, 사우디 부동산 투자 촉진을 위해 18개 펀드 운용사와 파트너십 체결"
+   "t": "Kingdom abuzz as bee imports drop from 698,000 to zero",
+   "u": "https://www.arabnews.com/green-blue/kingdom-abuzz-as-bee-imports-drop-from-698000-to-zero-3016422",
+   "k": "벌 수입이 698,000마리에서 0마리로 급감하며 영국이 들썩이고 있습니다."
+  },
+  {
+   "s": "CNA",
+   "t": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "u": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991",
+   "k": "[단독] 미국 우주, 에너지 및 특허 기관이 새로운 AI 해킹 물결에 휩쓸렸다는 데이터가 보여줍니다."
   },
   {
    "s": "Straits Times",
    "t": "Samsung Electro-Mechanics faces new competition in AI chip glass substrates",
    "u": "https://www.straitstimes.com/business/samsung-electro-mechanics-faces-new-competition-in-ai-chip-glass-substrates",
    "k": "삼성전기, AI 칩 유리 기판 분야에서 새로운 경쟁에 직면"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
-   "u": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
-   "k": "초른부리 호텔, 투모로우랜드 태국 개최 기간 동안 객실 점유율 90% 이상 기록"
-  },
-  {
-   "s": "Euronews",
-   "t": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
-   "u": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
-   "k": "BP, 북해 사업을 세리카 에너지에 최대 33억 4천만 유로에 매각하기로 합의"
-  },
-  {
-   "s": "MercoPress",
-   "t": "UK draws up retaliation plans against Argentina over Falklands oil sanctions",
-   "u": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "영국, 포클랜드 석유 제재에 대한 아르헨티나 보복 계획 수립"
   }
  ]
 }
