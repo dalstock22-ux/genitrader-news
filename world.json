@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T21:08+09:00",
+ "updated": "2026-12-14T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Instagram, WhatsApp and other Meta products report outages, says internet watchdog",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU?oc=5",
-   "k": "인터넷 감시 기관, WhatsApp, Instagram 및 기타 Meta 제품의 서비스 중단 신고 확인"
+   "t": "Could hydrogen-electric aviation take off in the luxury market first?",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd29XVm1zb0Zod0pXaFpUMkZfMTdrSkpuTWY4dkc1RWhVMVhEY2owaVh2dm95Q3ZHU09ibnJsckRlb0pSaDgzQ2tXcnVRaVQ2anR6c0w4ZVFrcmR6dXRscERGLUxzSmd4SUFiaFROU3Q4SjBWT3Ytc3hkWWF6a3ZwSkFGajl3Rm5JYjY0RE1yWEQtN3M?oc=5",
+   "k": "수소-전기 항공기가 먼저 럭셔리 시장에서 성공을 거둘 수 있을까요?"
   },
   {
    "s": "BBC",
@@ -40,21 +40,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-   "u": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
-   "k": "채권의 트리플A 트란시는 월스트리트에서 가장 안전한 투자로 여겨집니다. 하지만 어려움을 겪고 있는 시러큐스 쇼핑몰의 사례는 그렇지 않음을 보여줍니다."
+   "t": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+   "u": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+   "k": "주가는 2018년 이후 최악의 12월 출발을 보이고 있습니다. 이제 오라클의 차례입니다."
   },
   {
    "s": "Moscow Times",
    "t": "Britain Blames Russia’s FSB for June Cyberattack on Energy Sector",
    "u": "https://www.themoscowtimes.com/2026/12/14/britain-blames-russias-fsb-for-june-cyberattack-on-energy-sector-a812517",
    "k": "영국, 6월 에너지 부문 사이버 공격에 대해 러시아 연방보안국(FSB)을 비난"
-  },
-  {
-   "s": "TASS",
-   "t": "RDIF to establish fund for reconstruction of regions affected by conflict in Ukraine",
-   "u": "https://tass.com/economy/2234609",
-   "k": "RDIF, 우크라이나 분쟁으로 피해를 입은 지역의 재건을 위한 기금 설립 예정"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi companies sign oil and gas service contracts in Syria",
-   "u": "https://www.arabnews.com/energy/saudi-companies-sign-oil-and-gas-service-contracts-in-syria-3016403",
-   "k": "사우디아라비아 기업들이 시리아에서 석유 및 가스 서비스 계약 체결"
+   "t": "PIF partners with 18 fund managers to facilitate investment in Saudi real estate",
+   "u": "https://www.arabnews.com/business/pif-partners-with-18-fund-managers-to-facilitate-investment-in-saudi-real-estate-3016428",
+   "k": "PIF, 사우디 부동산 투자 촉진을 위해 18개 펀드 운용사와 파트너십 체결"
   },
   {
    "s": "CNA",
@@ -112,9 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5",
-   "k": "트럼프 대통령, 시 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
+   "t": "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU?oc=5",
+   "k": "인터넷 감시 기관, WhatsApp, Instagram 및 기타 Meta 제품의 서비스 중단 신고 확인"
   },
   {
    "s": "BBC",
@@ -136,15 +130,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-   "u": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
-   "k": "대형 펀드들이 사상 최대 규모인 7조 7천억 달러의 옵션 만기일을 앞두고 미국 주식에서 발을 빼고 있습니다."
-  },
-  {
-   "s": "TASS",
-   "t": "Norilsk Nickel expects surplus on copper market in 2026-2027",
-   "u": "https://tass.com/economy/2234607",
-   "k": "노릴스크 니켈, 2026~2027년 구리 시장의 공급 과잉 전망"
+   "t": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
+   "u": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+   "k": "앤트로픽에 대한 침묵의 기간이 끝났습니다. 월스트리트 은행들이 AI 거인을 어떻게 평가하고 있는지 알아보세요."
   },
   {
    "s": "Al Jazeera",
@@ -154,9 +142,9 @@
   },
   {
    "s": "Arab News",
-   "t": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis",
-   "u": "https://www.arabnews.com/middle-east/how-saudi-arabias-red-sea-pipeline-kept-oil-flowing-through-the-hormuz-crisis-3016421",
-   "k": "사우디아라비아의 홍해 송유관이 호르무즈 위기 속에서도 석유 유통을 유지한 방법"
+   "t": "Saudi companies sign oil and gas service contracts in Syria",
+   "u": "https://www.arabnews.com/energy/saudi-companies-sign-oil-and-gas-service-contracts-in-syria-3016403",
+   "k": "사우디아라비아 기업들이 시리아에서 석유 및 가스 서비스 계약 체결"
   },
   {
    "s": "Straits Times",
@@ -181,6 +169,18 @@
    "t": "UK draws up retaliation plans against Argentina over Falklands oil sanctions",
    "u": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "k": "영국, 포클랜드 석유 제재에 대한 아르헨티나 보복 계획 수립"
+  },
+  {
+   "s": "SCMP",
+   "t": "From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area",
+   "u": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377985/apec-action-business-leaders-explore-closer-economic-ties-between-thailand-and-greater-bay-area",
+   "k": "APEC에서 실천으로: 태국과 광둥-홍콩-마카오 대만구 간의 더욱 긴밀한 경제 관계를 모색하는 비즈니스 리더들"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Shriram Finance, Bajaj Finance increase FD rates",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/up-to-8-50-interest-rate-for-senior-citizens-shriram-finance-and-bajaj-finance-increase-fd-rates-on-select-tenures-check-list/articleshow/136725075.cms",
+   "k": "Shriram Finance, Bajaj Finance의 정기예금 금리 인상"
   }
  ]
 }
