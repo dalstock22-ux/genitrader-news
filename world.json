@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-14T09:37+09:00",
+ "updated": "2026-12-14T10:07+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VLWxESVVJOW9XLWNyUzhESFlJQ0xHZ25jTFVwMm54Y054Y3VreWdCd0FMVnhMLURRRlRhQnpzeUhSallZRUhhd2g3Y2swRnFlcktCdC1XNjZKbWROeFRaN0RYRDRFeTM3V3NZTko2VEY4amc?oc=5",
+   "k": "이스라엘 총리 아이젠코트, 다음 주 마러라고에서 트럼프 대통령과 회담 예정"
+  },
   {
    "s": "CNN",
    "t": "DNC chooses Philadelphia for 2028 convention",
@@ -64,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Green energy requirement for new Singapore data centres helps, but does not make them sustainable: Experts",
-   "u": "https://www.channelnewsasia.com/singapore/data-centre-sustainable-green-electricity-low-carbon-6604601",
-   "k": "싱가포르 신규 데이터 센터에 대한 친환경 에너지 요건은 도움이 되지만, 이를 지속 가능하게 만들지는 못합니다. - 전문가 의견"
+   "t": "Asia stocks bounce, eyes on central banks and Nvidia",
+   "u": "https://www.channelnewsasia.com/business/asia-stocks-bounce-eyes-central-banks-and-nvidia-6713896",
+   "k": "아시아 증시 반등, 중앙은행과 엔비디아에 이목 집중"
   },
   {
    "s": "Straits Times",
@@ -100,9 +106,9 @@
   },
   {
    "s": "SCMP",
-   "t": "China’s Li Auto doubles down on in-house chip R&D as US curbs exports",
-   "u": "https://www.scmp.com/business/china-evs/article/3377815/chinas-li-auto-doubles-down-house-chip-rd-us-curbs-exports",
-   "k": "미국이 수출을 제한하자 중국의 리오토가 자체 칩 R&D에 더욱 집중"
+   "t": "Fall of the ‘aristocrats’: how surging supply sank China’s luxury fruit prices",
+   "u": "https://www.scmp.com/economy/china-economy/article/3377035/fall-aristocrats-how-surging-supply-sank-chinas-luxury-fruit-prices",
+   "k": "'귀족'의 몰락: 공급 급증으로 중국의 고급 과일 가격이 하락한 이유"
   },
   {
    "s": "Economic Times",
@@ -112,15 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VLWxESVVJOW9XLWNyUzhESFlJQ0xHZ25jTFVwMm54Y054Y3VreWdCd0FMVnhMLURRRlRhQnpzeUhSallZRUhhd2g3Y2swRnFlcktCdC1XNjZKbWROeFRaN0RYRDRFeTM3V3NZTko2VEY4amc?oc=5",
-   "k": "이스라엘 총리 아이젠코트, 다음 주 마러라고에서 트럼프 대통령과 회담 예정"
-  },
-  {
-   "s": "CNN",
-   "t": "Pelosi says her successor Hakeem Jeffries is ‘destined for greatness’",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFNlZGgxMzNnVk5GaFlzTnJXdTh5UXFBajJYWmxqTW1JNjRoVWhjT1k0aTNHdmJZT3NPRFI2VmQ1eVA0VmxkTWNfa0ptZnltUERLN3hJdzhPUUpuTTJDS3dwRHdjcHhEYkY0SVBzdWpmZHIwYU16T1lJU0dpTVZDLUJFY1RKQlE?oc=5",
-   "k": "펠로시 의장, 후임 하킴 제프리스 의원이 '위대한 업적을 이룰 운명'이라고 말해"
+   "t": "Eisenkot expected to meet with Trump at Mar-a-Lago",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcm9Nd2lWVC1TNFJkWEJCRVloQ1ZnamtKaXhNVDBZU0FVUUhOTWtRZFFHQS1zanU1R3RKTjIxUmVvcERILXhpSW04bGxmNTFFZWZ1QWk4RVhENXFyMVZOTzh6VVV2U2g2TEVxeldqVUh3MV9sRTZ3dkc0V1NEX1dVR21NRF9aNUJo?oc=5",
+   "k": "아이젠코트 장군, 마러라고에서 트럼프 대통령과 회담 예정"
   },
   {
    "s": "BBC",
@@ -172,9 +172,9 @@
   },
   {
    "s": "CNA",
-   "t": "Bayern crisis deepens with 3-1 loss at Hoffenheim",
-   "u": "https://www.channelnewsasia.com/sport/bayern-crisis-deepens-3-1-loss-hoffenheim-6713586",
-   "k": "호펜하임에 3-1로 패한 바이에른, 위기 심화"
+   "t": "Japan business mood improves, BOJ tankan shows",
+   "u": "https://www.channelnewsasia.com/business/japan-business-mood-improves-boj-tankan-shows-6713901",
+   "k": "일본은행 단칸 조사 결과, 일본 기업 심리 개선"
   },
   {
    "s": "Straits Times",
