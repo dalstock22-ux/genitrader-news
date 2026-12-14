@@ -1,12 +1,7 @@
 {
- "updated": "2026-12-15T03:08+09:00",
+ "updated": "2026-12-15T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHBKb0g1WTc0QzBOTGFjT1NkOUVRTVRWVDNmMUlfWDFXQVQ1UTd0S1FDVE9OT2d0UE9PVFNIbWE0UlVrUk5hdUxMeEtQOE51dDZWX0dicFpoNGh2NVlyMS1UYWRQdzJMSDlxaGdiU0RGNXhHTkJRM2I0UlVHNGcxdTJGZ0V0QTZkclJNUjFicw?oc=5"
-  },
   {
    "s": "CNN",
    "t": "Town's entire police force resigns after officer repeatedly tases 70-year-old woman during traffic stop",
@@ -27,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-   "u": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-   "k": "스텔란티스, 재고 및 비용 절감을 위해 북미 공장 9곳 가동 중단 계획"
+   "t": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+   "u": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+   "k": "P-256이란 무엇이며, 은행, 정부 및 빅테크 기업이 경계 태세를 강화하는 이유는 무엇인가요?"
   },
   {
    "s": "CNBC",
@@ -40,7 +35,8 @@
   {
    "s": "Guardian",
    "t": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+   "k": "백악관, 연준 이사 해임 시도 계속되는 가운데 리사 쿡에 대한 청문회 개최"
   },
   {
    "s": "MarketWatch",
@@ -56,8 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "US refinery utilization rises to 96.75% in November — OPEC report",
-   "u": "https://tass.com/economy/2234955"
+   "t": "China’s President urges G20 to give up trade restrictions",
+   "u": "https://tass.com/world/2234983",
+   "k": "중국 국가주석, G20에 무역 제한 철회를 촉구"
   },
   {
    "s": "Al Jazeera",
@@ -67,23 +64,33 @@
   },
   {
    "s": "Arab News",
-   "t": "UK PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
-   "u": "https://www.arabnews.com/world/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027-3016463"
+   "t": "Amsa Hospitality partners with Ekram Food BankCOMMITMENT TO SUSTAINABILITY",
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/amsa-hospitality-partners-with-ekram-food-bankcommitment-to-sustainability-3016470",
+   "k": "Amsa Hospitality, Ekram 푸드 뱅크와 파트너십 체결지속 가능성에 대한 약속"
   },
   {
    "s": "CNA",
-   "t": "Saudi Arabia cuts oil production sharply in November",
-   "u": "https://www.channelnewsasia.com/world/saudi-arabia-oil-production-cuts-november-russia-6715661"
+   "t": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+   "u": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861",
+   "k": "영국 경쟁 당국, Meta에 경쟁사 AI 에이전트의 WhatsApp 운영 허용 명령"
   },
   {
    "s": "Straits Times",
    "t": "Billionaire Warren Buffett’s will sets aside money for all the longtime employees at his HQ",
-   "u": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq"
+   "u": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
+   "k": "억만장자 워런 버핏의 유언장에는 본사에서 오랫동안 근무한 모든 직원들을 위한 자금이 마련되어 있습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Bangkok ranks 40th among 48 global charming cities",
+   "u": "https://www.bangkokpost.com/business/general/3372279/bangkok-ranks-40th-among-48-global-charming-cities",
+   "k": "방콕은 전 세계 매력적인 도시 48곳 중 40위에 랭크되었습니다."
   },
   {
    "s": "Euronews",
-   "t": "ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows",
-   "u": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
+   "t": "MEPs back ‘Made in Europe’ car rules despite Chinese retaliation threats",
+   "u": "https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats",
+   "k": "유럽연합(EU) 의원들, 중국의 보복 위협에도 불구하고 '메이드 인 유럽' 자동차 규정 지지"
   },
   {
    "s": "MercoPress",
@@ -105,8 +112,15 @@
   },
   {
    "s": "CNN",
+   "t": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHBKb0g1WTc0QzBOTGFjT1NkOUVRTVRWVDNmMUlfWDFXQVQ1UTd0S1FDVE9OT2d0UE9PVFNIbWE0UlVrUk5hdUxMeEtQOE51dDZWX0dicFpoNGh2NVlyMS1UYWRQdzJMSDlxaGdiU0RGNXhHTkJRM2I0UlVHNGcxdTJGZ0V0QTZkclJNUjFicw?oc=5",
+   "k": "FBI, 미국 학교, 병원, 은행에 사이버 공격을 가한 것으로 의심되는 범죄 조직 검거"
+  },
+  {
+   "s": "CNN",
    "t": "San Diego Mayor Todd Gloria on the affordability crisis Americans face today.",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeUlJaGY0TVVFTDRpdktXS3JVNERLZkZyZS16YXNSU3d4VVluUVhMWi1rZFQwSUN1WWxDV1JEWlhOMUtGRDAyOFRKTUxmUld6WTdaVTl0T3oxYndvQ1M2dmloMjFQX2ZSZlE0dDh3dTVzLXk2T2d6SnJJVG9RLXZpUGlQbEtiRUZVWUxSMHZpblpITEJtdzFRT3NSM2NYNHBQU0FObzFYNlNsTm1POHZwWWZNeS1OcFk?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeUlJaGY0TVVFTDRpdktXS3JVNERLZkZyZS16YXNSU3d4VVluUVhMWi1rZFQwSUN1WWxDV1JEWlhOMUtGRDAyOFRKTUxmUld6WTdaVTl0T3oxYndvQ1M2dmloMjFQX2ZSZlE0dDh3dTVzLXk2T2d6SnJJVG9RLXZpUGlQbEtiRUZVWUxSMHZpblpITEJtdzFRT3NSM2NYNHBQU0FObzFYNlNsTm1POHZwWWZNeS1OcFk?oc=5",
+   "k": "샌디에고 시장 토드 글로리아가 오늘날 미국인들이 직면한 경제적 부담 위기에 대해 이야기합니다."
   },
   {
    "s": "BBC",
@@ -116,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "u": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "k": "Google, Muse 및 Dots와 더 나은 경쟁을 위해 Gemini AI 에이전트 개편"
+   "t": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+   "u": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "k": "스텔란티스, 재고 및 비용 절감을 위해 북미 공장 9곳 가동 중단 계획"
   },
   {
    "s": "CNBC",
@@ -129,11 +143,12 @@
   {
    "s": "Guardian",
    "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer"
+   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+   "k": "러시아가 실제로 영국 에너지망을 해킹하려고 했나요? 어떻게 알 수 있나요?"
   },
   {
    "s": "MarketWatch",
-   "t": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
+   "t": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
    "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
    "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
@@ -145,8 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Global economic architecture changing — Putin",
-   "u": "https://tass.com/politics/2234953"
+   "t": "Putin urges to prevent speculative bubbles amid AI development",
+   "u": "https://tass.com/politics/2234951",
+   "k": "푸틴 대통령, AI 개발 속 버블 방지 촉구"
   },
   {
    "s": "Al Jazeera",
@@ -156,21 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Trump kicks off G20 summit with trade and wars in focus",
-   "u": "https://www.arabnews.com/world/trump-kicks-off-g20-summit-with-trade-and-wars-in-focus-3016458",
-   "k": "트럼프 대통령, 무역과 전쟁에 초점을 맞춘 G20 정상회의 개막"
+   "t": "UK PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
+   "u": "https://www.arabnews.com/world/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027-3016463",
+   "k": "영국 버넘 총리, 2027년 G20에서 AI 안전을 '긴급 우선순위'로 삼겠다고 약속"
   },
   {
    "s": "CNA",
-   "t": "Dollar edges higher as traders await slew of key central bank decisions",
-   "u": "https://www.channelnewsasia.com/business/dollar-edges-higher-traders-await-slew-key-central-bank-decisions-6713941",
-   "k": "중앙은행의 주요 결정 사항을 기다리는 투자자들로 인해 달러화가 상승세"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
-   "u": "https://www.straitstimes.com/business/micron-apple-and-visa-record-nearly-us12-billion-in-singapore-top-up-tax-charges",
-   "k": "마이크론, 애플, 비자, 싱가포르에서 거의 120억 달러의 추가 세금 부과 기록"
+   "t": "Google launches Gemini AI assistant to handle emails and errands",
+   "u": "https://www.channelnewsasia.com/business/google-launches-gemini-ai-assistant-handle-emails-and-errands-6715816",
+   "k": "Google, 이메일 및 기타 업무 처리를 위한 Gemini AI 어시스턴트 출시"
   }
  ]
 }
