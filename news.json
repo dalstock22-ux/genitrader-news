@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:02:26+09:00",
+  "updated": "2026-12-14T15:49:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[특징주] 항공주, 국제 유가 하락에 강세(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214031451008",
+      "published": "2026-12-14T15:40:29+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "월 임대료 '최저 3만7천원'…홍천에 청년 채움 주택 80호",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214128400062",
+      "published": "2026-12-14T15:39:47+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "국고채 금리 대체로 상승 …3년물 장중 연 3.562%",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367011",
       "published": "2026-12-13T17:24:49+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "기업형 임대주택 속도 못내는 까닭",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367021",
-      "published": "2026-12-13T17:23:58+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "홍지선 \"서울 집값, 안정세 정착됐단 판단 일러…이달 전·월세 대책 발표\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367031",
-      "published": "2026-12-13T17:23:00+09:00"
     }
   ]
 }
