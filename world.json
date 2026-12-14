@@ -1,7 +1,12 @@
 {
- "updated": "2026-12-15T02:08+09:00",
+ "updated": "2026-12-15T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHBKb0g1WTc0QzBOTGFjT1NkOUVRTVRWVDNmMUlfWDFXQVQ1UTd0S1FDVE9OT2d0UE9PVFNIbWE0UlVrUk5hdUxMeEtQOE51dDZWX0dicFpoNGh2NVlyMS1UYWRQdzJMSDlxaGdiU0RGNXhHTkJRM2I0UlVHNGcxdTJGZ0V0QTZkclJNUjFicw?oc=5"
+  },
   {
    "s": "CNN",
    "t": "Town's entire police force resigns after officer repeatedly tases 70-year-old woman during traffic stop",
@@ -22,9 +27,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "u": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "k": "Google, Muse 및 Dots와 더 나은 경쟁을 위해 Gemini AI 에이전트 개편"
+   "t": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "u": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "k": "스텔란티스, 재고 및 비용 절감을 위해 북미 공장 9곳 가동 중단 계획"
   },
   {
    "s": "CNBC",
@@ -52,9 +57,8 @@
   },
   {
    "s": "TASS",
-   "t": "Serbia declares state of natural disaster after explosion at factory",
-   "u": "https://tass.com/world/2234859",
-   "k": "세르비아, 공장 폭발 사고 후 자연재해 비상사태 선포"
+   "t": "Sanctions against Russia lead to deindustrialization in Europe — Putin",
+   "u": "https://tass.com/politics/2234915"
   },
   {
    "s": "Al Jazeera",
@@ -70,15 +74,13 @@
   },
   {
    "s": "CNA",
-   "t": "Dollar edges higher as traders await slew of key central bank decisions",
-   "u": "https://www.channelnewsasia.com/business/dollar-edges-higher-traders-await-slew-key-central-bank-decisions-6713941",
-   "k": "중앙은행의 주요 결정 사항을 기다리는 투자자들로 인해 달러화가 상승세"
+   "t": "Saudi Arabia cuts oil production sharply in November",
+   "u": "https://www.channelnewsasia.com/world/saudi-arabia-oil-production-cuts-november-russia-6715661"
   },
   {
    "s": "Straits Times",
-   "t": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
-   "u": "https://www.straitstimes.com/business/micron-apple-and-visa-record-nearly-us12-billion-in-singapore-top-up-tax-charges",
-   "k": "마이크론, 애플, 비자, 싱가포르에서 거의 120억 달러의 추가 세금 부과 기록"
+   "t": "Billionaire Warren Buffett’s will sets aside money for all the longtime employees at his HQ",
+   "u": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq"
   },
   {
    "s": "Bangkok Post",
@@ -88,9 +90,8 @@
   },
   {
    "s": "Euronews",
-   "t": "Eurostar loses Amsterdam-Paris monopoly as €19 rival launches",
-   "u": "https://www.euronews.com/2026/12/14/eurostar-loses-amsterdam-paris-monopoly-as-19-rival-launches",
-   "k": "19유로짜리 경쟁사가 출범하면서 유로스타의 암스테르담-파리 독점 지위 상실"
+   "t": "ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows",
+   "u": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
   },
   {
    "s": "MercoPress",
@@ -112,12 +113,6 @@
   },
   {
    "s": "CNN",
-   "t": "Lindsey Vonn says she had cancerous mole removed from eyelid",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ3Q1QkJKUlZqaGh5d3dnWldhWWxGR0ZVMy1LTWM0NEZuaGdyVEFTOWQ1SlJiYzU3WFgwNnU3X3I5Y0xTdGc3UEk1ZE45WGxkOWV6cnl6aW5ubXdnbnhvZHl2OTdFamhwWnRsT25DeFM3c190ZDlDU1FFdFY0SnFPcGl0eTlrSDR5?oc=5",
-   "k": "린지 본, 눈꺼풀에서 암성 반점을 제거했다고 밝혀"
-  },
-  {
-   "s": "CNN",
    "t": "Serbian plant explosion leaves Europe scrambling for TNT",
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbEZNdEJNUmItc1plUEFPTl85R1U1Q2RwYjNqNGpKWDFncm9ka1BsQWQtQkNZUjlGYTZDWHVXcUhBTG84b1FBb2I1Z1FkZlNTRzVnYjNoQmROMTVkRThseW00MzlzZHNEa0Z6WVlDNmU3cFh1Y1VIalhGTDU5R2t1bER5WQ?oc=5",
    "k": "세르비아 공장 폭발로 유럽이 TNT 확보에 비상이 걸리다"
@@ -130,9 +125,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer says these are two stocks to buy for your kids",
-   "u": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-   "k": "짐 크레이머, 자녀를 위해 매수할 주식 두 종목을 꼽다"
+   "t": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "u": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "k": "Google, Muse 및 Dots와 더 나은 경쟁을 위해 Gemini AI 에이전트 개편"
   },
   {
    "s": "CNBC",
@@ -160,9 +155,8 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia set dollar rate at 83.48 rubles for December 15",
-   "u": "https://tass.com/economy/2234855",
-   "k": "러시아 중앙은행, 12월 15일 달러 환율을 83.48루블로 고시"
+   "t": "World is on the verge of new investment cycle — Putin",
+   "u": "https://tass.com/politics/2234899"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +172,9 @@
   },
   {
    "s": "CNA",
-   "t": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
-   "u": "https://www.channelnewsasia.com/world/serbia-blast-investigation-factory-killed-14-6715626",
-   "k": "고의적인가, 우발적인가? 세르비아 당국, 대규모 탄약 공장 폭발 사고 조사"
+   "t": "Dollar edges higher as traders await slew of key central bank decisions",
+   "u": "https://www.channelnewsasia.com/business/dollar-edges-higher-traders-await-slew-key-central-bank-decisions-6713941",
+   "k": "중앙은행의 주요 결정 사항을 기다리는 투자자들로 인해 달러화가 상승세"
   }
  ]
 }
