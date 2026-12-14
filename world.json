@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-14T21:40+09:00",
+ "updated": "2026-12-14T22:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Could hydrogen-electric aviation take off in the luxury market first?",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd29XVm1zb0Zod0pXaFpUMkZfMTdrSkpuTWY4dkc1RWhVMVhEY2owaVh2dm95Q3ZHU09ibnJsckRlb0pSaDgzQ2tXcnVRaVQ2anR6c0w4ZVFrcmR6dXRscERGLUxzSmd4SUFiaFROU3Q4SjBWT3Ytc3hkWWF6a3ZwSkFGajl3Rm5JYjY0RE1yWEQtN3M?oc=5",
-   "k": "수소-전기 항공이 먼저 럭셔리 시장에서 성공을 거둘 수 있을까요?"
+   "t": "Trump, facing backlash, once scrapped plans to host world leaders at his resort. Not this year",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hUXduUTNVUmpySllsa2ZaeUhwNlBVVlNFS1pVTmw3RjB6Z3NmdHNJdm1OdGFXZzdTYjE0SGdmMkMxSWJWVjRXLXFueWttVW5Ecy1JVnZiLTNraUlvcFAyTGpVaExJbjFGRTBkcDhMSjNZZw?oc=5",
+   "k": "트럼프 대통령은 반발에 직면하자 한때 세계 정상들을 자신의 리조트에 초대하려는 계획을 폐기한 적이 있습니다. 하지만 올해는 다릅니다."
   },
   {
    "s": "BBC",
-   "t": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-   "u": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-   "k": "Meta, Instagram, Facebook, WhatsApp 서비스 중단 사태 해결"
+   "t": "AJ Bell latest firm hit by suspected cyber attack",
+   "u": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
+   "k": "AJ Bell, 사이버 공격 의심을 받는 최신 기업"
   },
   {
    "s": "BBC",
@@ -22,21 +22,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
-   "u": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
-   "k": "리오 틴토, AI에 대한 우려에도 불구하고 구리 수요 증가에 40억 달러 베팅"
+   "t": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+   "u": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+   "k": "CNBC의 제15회 연례 디스럽터 50(Disruptor 50) 목록에 기업을 추천하세요"
   },
   {
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
+   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
   },
   {
    "s": "Guardian",
-   "t": "Investment platform AJ Bell hit by cyber-attack – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-   "k": "페이스북, 인스타그램, 왓츠앱 서비스 중단 신고; BP, 60년 만에 북해에서 철수 – 비즈니스 라이브"
+   "t": "Is the US economy struggling or booming? Depends on your subway stop",
+   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
   },
   {
    "s": "MarketWatch",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "OPEC+ becomes example of efficient energy diplomacy — OPEC Secretary General",
-   "u": "https://tass.com/economy/2234627",
-   "k": "OPEC+, 효율적인 에너지 외교의 모범이 되다 — OPEC 사무총장"
+   "t": "Over 80 US government agencies targeted in AI hacks after Microsoft disruptions — Reuters",
+   "u": "https://tass.com/world/2234645",
+   "k": "마이크로소프트 서비스 중단 사태 이후 80개 이상의 미국 정부 기관이 AI 해킹의 표적이 되다 — 로이터 통신"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "PIF partners with 18 fund managers to facilitate investment in Saudi real estate",
-   "u": "https://www.arabnews.com/business/pif-partners-with-18-fund-managers-to-facilitate-investment-in-saudi-real-estate-3016428",
-   "k": "공공투자펀드(PIF), 사우디 부동산 투자 촉진을 위해 18개 펀드 운용사와 파트너십 체결"
+   "t": "Kingdom abuzz as bee imports drop from 698,000 to zero",
+   "u": "https://www.arabnews.com/green-blue/kingdom-abuzz-as-bee-imports-drop-from-698000-to-zero-3016422",
+   "k": "벌 수입이 698,000마리에서 0마리로 급감하며 영국이 들썩이고 있습니다."
   },
   {
    "s": "CNA",
@@ -90,7 +90,7 @@
    "s": "Euronews",
    "t": "Japan plans to more than double oil storage for Gulf producers to 52 million barrels",
    "u": "https://www.euronews.com/2026/12/14/japan-plans-to-more-than-double-oil-storage-for-gulf-producers-to-52-million-barrels",
-   "k": "일본, 걸프만 산유국을 위한 석유 비축량을 5,200만 배럴로 2배 이상 늘릴 계획"
+   "k": "일본, 걸프 지역 산유국을 위한 석유 비축량을 5,200만 배럴로 2배 이상 늘릴 계획"
   },
   {
    "s": "MercoPress",
@@ -102,43 +102,37 @@
    "s": "SCMP",
    "t": "New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears",
    "u": "https://www.scmp.com/business/markets/article/3377998/new-world-shareholders-face-bitter-pill-vote-us32b-debt-rescue-plan-nears",
-   "k": "뉴월드 주주들, 32억 달러 규모의 채무 구조조정안 표결이 다가오면서 뼈아픈 결정을 앞둬"
+   "k": "뉴월드 주주들, 32억 달러 규모의 채무 구조조정 계획 투표가 다가오면서 뼈아픈 결정을 앞둬"
   },
   {
    "s": "Economic Times",
    "t": "Indian Oil, Akasa Air team up for cleaner skies",
    "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/india-oil-akasa-air-team-up-for-cleaner-skies-with-sustainable-aviation-fuel/articleshow/136726400.cms",
-   "k": "인디언 오일(Indian Oil), 아카사 항공(Akasa Air)과 협력하여 친환경 항공 실현에 나서다"
+   "k": "인디언 오일, 아카사 항공과 협력하여 더 깨끗한 하늘을 만들기 위해 노력"
   },
   {
    "s": "CNN",
-   "t": "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU?oc=5",
-   "k": "인터넷 감시 기관, WhatsApp, Instagram 및 기타 Meta 제품의 서비스 중단 신고 확인"
+   "t": "Could hydrogen-electric aviation take off in the luxury market first?",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd29XVm1zb0Zod0pXaFpUMkZfMTdrSkpuTWY4dkc1RWhVMVhEY2owaVh2dm95Q3ZHU09ibnJsckRlb0pSaDgzQ2tXcnVRaVQ2anR6c0w4ZVFrcmR6dXRscERGLUxzSmd4SUFiaFROU3Q4SjBWT3Ytc3hkWWF6a3ZwSkFGajl3Rm5JYjY0RE1yWEQtN3M?oc=5",
+   "k": "수소-전기 항공기가 먼저 럭셔리 시장에서 성공을 거둘 수 있을까요?"
   },
   {
    "s": "BBC",
-   "t": "Anthropic boss says 'we don't know how' AI models work",
-   "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-   "k": "Anthropic의 CEO는 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말합니다."
+   "t": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "u": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+   "k": "Meta, Instagram, Facebook, WhatsApp 서비스 중단 후 문제 해결"
   },
   {
    "s": "CNBC",
-   "t": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-   "u": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
-   "k": "'빅쇼트 2'? 이 헤지펀드가 생명보험사의 사모 신용 투자에서 닷컴 버블 붕괴와 2008년 금융 위기의 전조를 읽는 이유"
+   "t": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "u": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "k": "리사 쿡 청문회에서 막판에 밝혀진 사실: 그녀에 대한 법무부의 소송은 없다"
   },
   {
    "s": "CNBC",
    "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
    "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
-  },
-  {
-   "s": "Guardian",
-   "t": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
-   "u": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-   "k": "CMA, 초고속 인터넷 기업 Netomnia에 대한 Virgin Media O2 소유주의 20억 파운드 인수 제안 차단"
   },
   {
    "s": "MarketWatch",
@@ -148,21 +142,21 @@
   },
   {
    "s": "TASS",
-   "t": "Global nickel market close to balance in 2026 — report",
-   "u": "https://tass.com/economy/2234619",
-   "k": "2026년 세계 니켈 시장, 수급 균형에 근접 — 보고서"
+   "t": "USAID funds media literacy textbooks for Kazakh schools, GFCN says",
+   "u": "https://tass.com/world/2234641",
+   "k": "GFCN, USAID가 카자흐스탄 학교에 미디어 리터러시 교과서 제작 자금 지원했다고 밝혀"
   },
   {
    "s": "Al Jazeera",
    "t": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
    "u": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
-   "k": "이스라엘 방위산업체, 보이콧과 제재를 피하기 위해 해외 공장 확장"
+   "k": "이스라엘 방위 산업체, 보이콧과 제재를 피하기 위해 해외 공장 확장"
   },
   {
    "s": "Arab News",
-   "t": "Saudi companies sign oil and gas service contracts in Syria",
-   "u": "https://www.arabnews.com/energy/saudi-companies-sign-oil-and-gas-service-contracts-in-syria-3016403",
-   "k": "사우디아라비아 기업들이 시리아에서 석유 및 가스 서비스 계약 체결"
+   "t": "PIF partners with 18 fund managers to facilitate investment in Saudi real estate",
+   "u": "https://www.arabnews.com/business/pif-partners-with-18-fund-managers-to-facilitate-investment-in-saudi-real-estate-3016428",
+   "k": "PIF, 사우디 부동산 투자 촉진을 위해 18개 펀드 운용사와 파트너십 체결"
   },
   {
    "s": "Straits Times",
@@ -174,13 +168,19 @@
    "s": "Bangkok Post",
    "t": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
    "u": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
-   "k": "툼랜드 태국 개최 기간 동안 촌부리 호텔의 객실 점유율이 90%를 초과했다고 합니다."
+   "k": "초른부리 호텔, 투모로우랜드 태국 개최 기간 동안 객실 점유율 90% 이상 기록"
   },
   {
    "s": "Euronews",
    "t": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
    "u": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
    "k": "BP, 북해 사업을 세리카 에너지에 최대 33억 4천만 유로에 매각하기로 합의"
+  },
+  {
+   "s": "MercoPress",
+   "t": "UK draws up retaliation plans against Argentina over Falklands oil sanctions",
+   "u": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "영국, 포클랜드 석유 제재에 대한 아르헨티나 보복 계획 수립"
   }
  ]
 }
