@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:37+09:00",
+ "updated": "2026-12-15T07:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-   "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-   "k": "한 분석가는 네오클라우드가 자금 조달에 어려움을 겪고 있어 엔비디아가 '더 높은 위험'에 처할 수 있다고 말합니다."
+   "t": "Why this stock-market correction still hasn’t hit bottom",
+   "u": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+   "k": "이 주식 시장 조정이 아직 바닥을 치지 않은 이유"
   },
   {
    "s": "Moscow Times",
@@ -70,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Brazil’s Lula warns against weaponizing trade through discriminatory tariffs",
-   "u": "https://www.arabnews.com/world/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs-3016485",
-   "k": "브라질의 룰라 대통령, 차별적 관세를 통한 무역 무기화에 대해 경고"
+   "t": "EU parliament sanctions French lawmaker over Israeli flag incident",
+   "u": "https://www.arabnews.com/world/eu-parliament-sanctions-french-lawmaker-over-israeli-flag-incident-3016491",
+   "k": "유럽의회, 이스라엘 국기 사건으로 프랑스 의원 제재"
   },
   {
    "s": "CNA",
-   "t": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
-   "u": "https://www.channelnewsasia.com/business/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-news-reports-6716076",
-   "k": "블룸버그 뉴스가 보도한 바에 따르면, 애플이 일부 AI 기반 스마트워치 기능의 출시를 무기한 연기했다고 합니다."
+   "t": "Garuda Indonesia eyes investment opportunities in bid to reclaim profitability",
+   "u": "https://www.channelnewsasia.com/asia/indonesia-garuda-airline-profitability-thomas-oentoro-6681586",
+   "k": "가루다 인도네시아, 수익성 회복을 위해 투자 기회 모색"
   },
   {
    "s": "Straits Times",
@@ -118,12 +118,6 @@
   },
   {
    "s": "CNN",
-   "t": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHBKb0g1WTc0QzBOTGFjT1NkOUVRTVRWVDNmMUlfWDFXQVQ1UTd0S1FDVE9OT2d0UE9PVFNIbWE0UlVrUk5hdUxMeEtQOE51dDZWX0dicFpoNGh2NVlyMS1UYWRQdzJMSDlxaGdiU0RGNXhHTkJRM2I0UlVHNGcxdTJGZ0V0QTZkclJNUjFicw?oc=5",
-   "k": "FBI, 미국 학교, 병원, 은행에 사이버 공격을 가한 것으로 의심되는 범죄 조직 검거"
-  },
-  {
-   "s": "CNN",
    "t": "17-year-old pleads not guilty, will be tried as adult in death of Chinese chef",
    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkI1OHRsVUlBVUJ6NU50LXBWTi1mMllpYjEtcVRWM1dPYTJzaUJjOGlxQ2hqSG5IZk9CcHI3eVNXemllMFZlaUpVdmRkMTdqZGx3WlB1cGR6TTFKS0tMVXFrQUtTQWJubE96UVVtMllIVzg1dG9hR2k2eFRvSnNIMG8yZVhfM3k2NFhtV0RNTUpyNU1jdjlz?oc=5",
    "k": "17세 소년, 중국인 셰프 사망 사건에서 무죄를 주장하며 성인으로 재판받을 예정"
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-   "u": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
-   "k": "텍사스 데이터 센터는 주 전력망 수요를 3배로 늘리고 오스틴 면적에 맞먹는 토지를 차지할 수 있습니다."
+   "t": "Judge dismisses criminal leak case against James Comey",
+   "u": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+   "k": "판사, 제임스 코미에 대한 기밀 유출 혐의 기각"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-   "u": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
-   "k": "상원 의원들이 중국과 동남아시아에 대한 엔비디아 AI 칩 판매 즉각 중단을 촉구하고 있습니다."
+   "t": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+   "u": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+   "k": "분석가들이 향후 임박한 반등의 징후를 거의 포착하지 못하고 있는 가운데, 주식 시장의 매도세가 중대한 분기점에 다가서고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Amsa Hospitality partners with Ekram Food BankCOMMITMENT TO SUSTAINABILITY",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/amsa-hospitality-partners-with-ekram-food-bankcommitment-to-sustainability-3016470",
-   "k": "Amsa Hospitality, Ekram 푸드 뱅크와 파트너십 체결지속 가능성에 대한 약속"
+   "t": "Melania Trump and IAEA unite to teach students worldwide about peaceful uses for nuclear technology",
+   "u": "https://www.arabnews.com/world/melania-trump-and-iaea-unite-to-teach-students-worldwide-about-peaceful-uses-for-nuclear-technology-3016488",
+   "k": "멜라니아 트럼프 여사와 IAEA가 전 세계 학생들에게 핵기술의 평화적 이용에 대해 교육하기 위해 협력"
+  },
+  {
+   "s": "CNA",
+   "t": "Commentary: From smart glasses to wireless earphones, AI cheating forces South Korea to redesign national exams",
+   "u": "https://www.channelnewsasia.com/commentary/ai-cheating-south-korea-national-exam-suneung-smart-glasses-6714736",
+   "k": "해설: 스마트 안경부터 무선 이어폰까지, AI 부정행위로 인해 한국이 국가시험 방식을 전면 개편하다"
   }
  ]
 }
