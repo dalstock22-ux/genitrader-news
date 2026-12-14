@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-14T10:37+09:00",
+ "updated": "2026-12-14T10:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Former Canadian Prime Minister Paul Martin dies at 88",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SVjNBczE5TTFtQm9WTWtWYmVTdXdyUlhZWWZlYTBOTWNyNFlTWWhoQUM4TllfcV92SzZ2cEtMNm02WDUzVEpTR0ZfenppdG5nZG5PNTJ5Z0RUcFJZVTF1VTJfMVFDUGU0RjlLbkc3Rll1Slc5ZjZRLS1mRDY?oc=5",
-   "k": "전 캐나다 총리 폴 마틴, 88세로 별세"
+   "k": "전 캐나다 총리 폴 마틴, 향년 88세로 별세"
   },
   {
    "s": "BBC",
    "t": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
    "u": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
-   "k": "'물어보는 것이 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
+   "k": "'물어보는 것 자체가 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
   },
   {
    "s": "BBC",
@@ -24,25 +24,25 @@
    "s": "CNBC",
    "t": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
    "u": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-   "k": "한국 대통령, CNBC에 \"지금이 한국 주식 매수하기에 가장 저렴한 시기일 수 있다\"고 밝혀"
+   "k": "한국 대통령, CNBC에 \"지금이 국내 주식 매수하기에 가장 저렴한 시기일 수 있다\"고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
+   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
   },
   {
    "s": "Guardian",
-   "t": "Is the US economy struggling or booming? Depends on your subway stop",
-   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
-   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
+   "t": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+   "u": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
+   "k": "힐리 의원, 영국이 나토 목표 달성을 위해 국방비 지출 재정의를 모색할 수 있다고 시사"
   },
   {
    "s": "MarketWatch",
    "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "k": "‘저는 풀타임으로 일합니다’: 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -72,13 +72,13 @@
    "s": "Straits Times",
    "t": "DBS, OCBC and UOB shares to face test with Fed rate hike, deposit competition",
    "u": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition",
-   "k": "DBS, OCBC, UOB 주식, 연준 금리 인상 및 예금 경쟁에 따른 시험대에 직면"
+   "k": "DBS, OCBC, UOB 주식, 연준 금리 인상 및 예금 경쟁으로 인해 시험대에 오를 전망"
   },
   {
    "s": "Bangkok Post",
    "t": "US investors pine for seasonal cheer",
    "u": "https://www.bangkokpost.com/business/general/3371985/us-investors-pine-for-seasonal-cheer",
-   "k": "미국 투자자들, 연말연시 분위기를 갈망하다"
+   "k": "미국 투자자들은 연말연시의 활기를 갈망하고 있습니다."
   },
   {
    "s": "Euronews",
@@ -108,7 +108,7 @@
    "s": "Economic Times",
    "t": "Banks may hike deposit rates as credit flow rises",
    "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/shrinking-liquidity-mounts-pressure-banks-may-hike-deposit-rates-as-credit-flow-rises/articleshow/136708563.cms",
-   "k": "신용 공급이 증가함에 따라 은행이 예금 금리를 인상할 수 있음"
+   "k": "신용 공급이 증가함에 따라 은행들이 예금 금리를 인상할 수 있음"
   },
   {
    "s": "CNN",
@@ -120,13 +120,13 @@
    "s": "BBC",
    "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
    "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
+   "k": "카니 총재, \"캐나다와 인도가 대부분의 양자 관세를 인하하거나 철폐할 것\"이라고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
    "u": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-   "k": "한국 대통령, CNBC에 북한과의 핵 협상 지지 의사 밝히고 비핵화 목표 재확인"
+   "k": "한국 대통령, CNBC에 북한과의 핵 협상 지지 및 비핵화 목표 재확인 밝혀"
   },
   {
    "s": "CNBC",
@@ -136,15 +136,15 @@
   },
   {
    "s": "Guardian",
-   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
+   "t": "How to mitigate the impact of datacentres | Letters",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
+   "k": "데이터센터의 영향 완화 방법 | 서한"
   },
   {
    "s": "MarketWatch",
    "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
    "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
+   "k": "저는 손주들이 25살이 되면 돈을 주고, 나머지는 제가 죽을 때 주려고 합니다. 이게 좋은 계획일까요?"
   },
   {
    "s": "TASS",
@@ -162,7 +162,7 @@
    "s": "Arab News",
    "t": "Man Utd misery mounts after Palace loss, rampant Arsenal end winless run",
    "u": "https://www.arabnews.com/football/man-utd-misery-mounts-after-palace-loss-rampant-arsenal-end-winless-run-3016369",
-   "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진 마침표"
+   "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진을 끝내고 대승"
   },
   {
    "s": "CNA",
@@ -174,7 +174,7 @@
    "s": "Straits Times",
    "t": "No need to juggle multiple apps while shopping at the mall: ShopBack CEO",
    "u": "https://www.straitstimes.com/business/companies-markets/no-need-to-juggle-multiple-apps-while-shopping-at-the-mall-shopback-ceo",
-   "k": "쇼핑몰에서 쇼핑할 때 여러 앱을 번갈아 사용할 필요가 없습니다. - ShopBack CEO"
+   "k": "쇼핑몰에서 쇼핑할 때 여러 앱을 번갈아 가며 사용할 필요가 없습니다. - ShopBack CEO"
   },
   {
    "s": "Bangkok Post",
