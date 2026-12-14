@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:38:22+09:00",
+  "updated": "2026-12-14T12:02:26+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,27 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "국고채 금리 대체로 상승 …3년물 장중 연 3.562%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214083500008",
+      "published": "2026-12-14T11:42:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "코스피, 1%대 상승하며 5,100선에서 등락…코스닥 3%대↑",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214073700008",
+      "published": "2026-12-14T11:09:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 시진핑 \"중국·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121480467",
+      "published": "2026-12-14T10:55:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "중기중앙회, 내년 중소·벤처기업 정책 방향 논의",
@@ -230,10 +251,10 @@
     },
     {
       "category": "부동산",
-      "title": "불안 증폭 vs 시장 척도…'주간 집값 통계' 수술대 오르나",
+      "title": "불안 증폭 vs 실시간 정보…'주간 집값 통계' 수술대 오르나",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367581",
-      "published": "2026-12-13T18:03:47+09:00"
+      "published": "2026-12-13T18:03:00+09:00"
     },
     {
       "category": "부동산",
@@ -261,14 +282,14 @@
       "title": "\"포퓰리즘에 글로벌 재정위기 올 수도…내년 佛대선이 시험대\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367431",
-      "published": "2026-12-13T17:52:40+09:00"
+      "published": "2026-12-13T17:52:00+09:00"
     },
     {
       "category": "부동산",
       "title": "'전·월세 안전판' 민간임대 착공 40% 급감",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367691",
-      "published": "2026-12-13T17:50:09+09:00"
+      "published": "2026-12-13T17:50:00+09:00"
     },
     {
       "category": "해외시장",
@@ -304,27 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367031",
       "published": "2026-12-13T17:23:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612136369i",
-      "published": "2026-12-13T15:38:09+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"죗값 18개월\" 트럼프도 분노…불붙은 미국 촉법소년 처벌법",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121365967",
-      "published": "2026-12-13T15:37:06+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612136507i",
-      "published": "2026-12-13T15:02:34+09:00"
     }
   ]
 }
