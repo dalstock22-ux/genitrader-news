@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:07+09:00",
+ "updated": "2026-12-14T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,10 +9,16 @@
    "k": "인터넷 감시 기관, WhatsApp, Instagram 및 기타 Meta 제품의 서비스 중단 신고 확인"
   },
   {
+   "s": "CNN",
+   "t": "Israel’s new government establishes inquiry into October 7 failures after three years of Netanyahu refusal",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlFiSlZ0eW00bzhGMThzRkRfU1ZZRzhsNzlNTno3NC1TV0dOZ3FjTzI0U3BGREhVR1F3VWRnSW80UDYtOUZESUxrNmJOamIwMVY2VXYta3pWS2U4WkNhZlE0eXdWNGwtV3IwSnJ0LUpPZ2VjQlh3WmpDamp2X1BnRUdnWU9yTjNkM1E0S2VLbUdPUQ?oc=5",
+   "k": "이스라엘 새 정부, 네타냐후 총리가 3년간 거부한 10월 7일 실패에 대한 조사 개시"
+  },
+  {
    "s": "BBC",
-   "t": "Anthropic boss says 'we don't know how' AI models work",
-   "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-   "k": "Anthropic의 CEO가 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말했습니다."
+   "t": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "u": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+   "k": "Meta, Instagram, Facebook, WhatsApp 서비스 중단 후 문제 해결"
   },
   {
    "s": "BBC",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-   "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-   "k": "영국, 러시아가 에너지 사이버 공격 배후일 가능성 '거의 확실'하다고 밝혀"
+   "t": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "u": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "k": "리사 쿡 청문회에서 막판에 밝혀진 사실: 그녀에 대한 법무부의 소송은 없다"
   },
   {
    "s": "CNBC",
@@ -41,44 +47,50 @@
   {
    "s": "MarketWatch",
    "t": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-   "u": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+   "k": "1990년 이후 4번의 약세장에서만 나타났던 희귀한 나스닥 100 지수 패턴이 이번에도 나타났으며, 이제 애플마저도 하락 신호를 보이고 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Britain Blames Russia’s FSB for June Cyberattack on Energy Sector",
-   "u": "https://www.themoscowtimes.com/2026/12/14/britain-blames-russias-fsb-for-june-cyberattack-on-energy-sector-a812517"
+   "u": "https://www.themoscowtimes.com/2026/12/14/britain-blames-russias-fsb-for-june-cyberattack-on-energy-sector-a812517",
+   "k": "영국, 6월 에너지 부문 사이버 공격에 대해 러시아 연방보안국(FSB)을 비난"
   },
   {
    "s": "TASS",
    "t": "Nearly 40% of Armenians see Russia as important political partner — poll",
-   "u": "https://tass.com/society/2234533"
+   "u": "https://tass.com/society/2234533",
+   "k": "아르메니아인 거의 40%가 러시아를 중요한 정치적 파트너로 봄 — 여론조사"
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
-   "u": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss"
-  },
-  {
-   "s": "Arab News",
-   "t": "Arab Invest and Standard Chartered sign partnership for $1.4bn investment mandate",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/arab-invest-and-standard-chartered-sign-partnership-for-14bn-investment-mandate-3016410",
-   "k": "Arab Invest와 스탠다드차타드, 14억 달러 규모의 투자 위임 계약 체결"
-  },
-  {
-   "s": "CNA",
    "t": "UK accuses Russia of cyberattack on energy sector",
-   "u": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761",
+   "u": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
    "k": "영국, 러시아를 에너지 부문 사이버 공격의 배후로 지목"
   },
   {
+   "s": "Arab News",
+   "t": "Saudi banks lending growth rises 2% in Q3: A&M",
+   "u": "https://www.arabnews.com/finance/saudi-banks-lending-growth-rises-2-in-q3-am-3016413",
+   "k": "사우디아라비아 은행의 대출 증가율, 3분기에 2% 상승: A&M"
+  },
+  {
    "s": "Straits Times",
-   "t": "Asian stocks start week on front foot as tech leads gains",
-   "u": "https://www.straitstimes.com/business/asian-stocks-start-week-on-front-foot-as-tech-leads-gains"
+   "t": "Reliefs for business costs, rents top Singapore manufacturers’ wish list for Budget 2027",
+   "u": "https://www.straitstimes.com/business/business-cost-rental-reliefs-top-singapore-manufacturers-wish-list-for-budget-2027",
+   "k": "싱가포르 제조업체들이 2027년 예산안에 바라는 사항 중 가장 중요한 것은 사업 비용 및 임대료에 대한 감면 혜택"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
+   "u": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
+   "k": "초른부리 호텔, 투모로우랜드 태국 개최 기간 동안 객실 점유율 90% 이상 기록"
   },
   {
    "s": "Euronews",
    "t": "Japan plans to more than double oil storage for Gulf producers to 52 million barrels",
-   "u": "https://www.euronews.com/2026/12/14/japan-plans-to-more-than-double-oil-storage-for-gulf-producers-to-52-million-barrels"
+   "u": "https://www.euronews.com/2026/12/14/japan-plans-to-more-than-double-oil-storage-for-gulf-producers-to-52-million-barrels",
+   "k": "일본, 걸프 지역 산유국을 위한 석유 비축량을 5,200만 배럴로 2배 이상 늘릴 계획"
   },
   {
    "s": "MercoPress",
@@ -89,7 +101,8 @@
   {
    "s": "SCMP",
    "t": "New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears",
-   "u": "https://www.scmp.com/business/markets/article/3377998/new-world-shareholders-face-bitter-pill-vote-us32b-debt-rescue-plan-nears"
+   "u": "https://www.scmp.com/business/markets/article/3377998/new-world-shareholders-face-bitter-pill-vote-us32b-debt-rescue-plan-nears",
+   "k": "뉴월드 주주들, 32억 달러 규모의 채무 구조조정 계획 투표가 다가오면서 뼈아픈 결정을 앞둬"
   },
   {
    "s": "Economic Times",
@@ -104,14 +117,14 @@
    "k": "트럼프 대통령, 시 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
   },
   {
-   "s": "CNN",
-   "t": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR?oc=5",
-   "k": "중국 지진으로 수십 명 사망, 수십 명 혹한 속 매몰"
+   "s": "BBC",
+   "t": "Anthropic boss says 'we don't know how' AI models work",
+   "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+   "k": "Anthropic의 CEO가 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말했습니다."
   },
   {
    "s": "CNBC",
-   "t": "US Treasurys edge higher as investors weigh further rates hikes",
+   "t": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
    "u": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
    "k": "투자자들이 추가 금리 인상을 저울질하면서 미 국채 수익률이 상승"
   },
@@ -130,17 +143,26 @@
   {
    "s": "MarketWatch",
    "t": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-   "u": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+   "k": "채권의 트리플A 트란시는 월스트리트에서 가장 안전한 투자로 여겨집니다. 하지만 어려움을 겪고 있는 시러큐스 쇼핑몰의 사례는 그렇지 않음을 보여줍니다."
   },
   {
    "s": "TASS",
    "t": "Adoption of 22nd sanctions package against Russia to be delayed again — Reuters",
-   "u": "https://tass.com/world/2234491"
+   "u": "https://tass.com/world/2234491",
+   "k": "러시아에 대한 22차 제재 패키지 채택이 다시 연기될 예정 — 로이터 통신"
   },
   {
    "s": "Al Jazeera",
-   "t": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
-   "u": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
+   "t": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+   "u": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+   "k": "이스라엘 방위 산업체, 보이콧과 제재를 피하기 위해 해외 공장 확장"
+  },
+  {
+   "s": "Arab News",
+   "t": "Dubai approves record $109.9bn budget for 2027–2029",
+   "u": "https://www.arabnews.com/business/dubai-approves-record-1099bn-budget-for-20272029-3016408",
+   "k": "두바이, 2027~2029년 사상 최대 규모의 1,099억 달러 예산 승인"
   },
   {
    "s": "CNA",
@@ -150,26 +172,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Thai Airways set to appoint its first female CEO, local media report",
-   "u": "https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
-   "k": "태국항공, 첫 여성 CEO 임명 예정 - 현지 언론 보도"
+   "t": "Samsung Electro-Mechanics faces new competition in AI chip glass substrates",
+   "u": "https://www.straitstimes.com/business/samsung-electro-mechanics-faces-new-competition-in-ai-chip-glass-substrates",
+   "k": "삼성전기, AI 칩 유리 기판 분야에서 새로운 경쟁에 직면"
   },
   {
-   "s": "Euronews",
-   "t": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
-   "u": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
-   "k": "BP, 북해 사업을 세리카 에너지에 최대 33억 4천만 유로에 매각하기로 합의"
-  },
-  {
-   "s": "SCMP",
-   "t": "From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area",
-   "u": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377985/apec-action-business-leaders-explore-closer-economic-ties-between-thailand-and-greater-bay-area",
-   "k": "APEC에서 실천으로: 태국과 광둥-홍콩-마카오 대만구 간의 더욱 긴밀한 경제 관계를 모색하는 비즈니스 리더들"
-  },
-  {
-   "s": "Economic Times",
-   "t": "FD rate hike: BoB, DCB & IDFC First Bank revise rates",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/good-news-for-fd-investors-bank-of-baroda-dcb-bank-idfc-first-bank-and-other-banks-revise-fixed-deposit-rates/articleshow/136720612.cms"
+   "s": "Bangkok Post",
+   "t": "THAI to name Varangkana Luerojvong as first female CEO",
+   "u": "https://www.bangkokpost.com/business/general/3372254/thai-to-name-varangkana-luerojvong-as-first-female-ceo",
+   "k": "THAI, 최초의 여성 CEO로 바랑카나 루에로브옹(Varangkana Luerojvong) 임명 예정"
   }
  ]
 }
