@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:08:04+09:00",
+  "updated": "2026-12-15T06:37:59+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "모태펀드도 초기기업 투자 위축…청산 지연에 2조원 넘게 묶여",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214153900030",
+      "published": "2026-12-15T06:31:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214120800002",
+      "published": "2026-12-15T06:13:01+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "저축은행 4.3%·지방은행 4.2%…다시 늘어난 연 4%대 예금",
@@ -215,6 +229,13 @@
       "published": "2026-12-14T17:59:33+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "\"도리토스 봉지를 총으로 오인\"…수갑 차고 무릎 꿇은 美 학생들",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121493927",
+      "published": "2026-12-14T17:54:16+09:00"
+    },
+    {
       "category": "부동산",
       "title": "\"지방 내려가기 싫다\" 버티던 사람들…60년 뒤 벌어진 '반전'",
       "source": "한국경제",
@@ -222,11 +243,32 @@
       "published": "2026-12-14T17:48:56+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "\"에이즈 걸려 남성 43명과 성관계\" 여성 글 잡고보니 20대 남성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121488777",
+      "published": "2026-12-14T17:46:21+09:00"
+    },
+    {
       "category": "부동산",
       "title": "대학·연구소 통째로 이전…에어버스 도시 된 佛 툴루즈",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121493291",
       "published": "2026-12-14T17:41:55+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'일자리 넘쳐도 안 살래요'…잘나가던 동네가 몰락한 사연",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121492531",
+      "published": "2026-12-14T17:38:43+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"지방 이전 성공하려면 '가족의 삶'까지 챙겨야\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121492541",
+      "published": "2026-12-14T17:37:41+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261214083500008",
       "published": "2026-12-14T11:42:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 1%대 상승하며 5,100선에서 등락…코스닥 3%대↑",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214073700008",
-      "published": "2026-12-14T11:09:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] 시진핑 \"중국·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121480467",
-      "published": "2026-12-14T10:55:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "중기중앙회, 내년 중소·벤처기업 정책 방향 논의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214033000030",
-      "published": "2026-12-14T10:00:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "LG전자 피지컬 AI 기술, 글로벌 안전인증 획득",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214035000003",
-      "published": "2026-12-14T10:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "하나증권 \"美장단기 금리차 '제로' 근접…역전 대비 전략 필요\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214030800008",
-      "published": "2026-12-14T09:59:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "AI 사용량 80% 장악한 개방형 모델…中 저가 공세에 오픈AI·앤스로픽 위기",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612147471i",
-      "published": "2026-12-14T09:55:00+09:00"
     }
   ]
 }
