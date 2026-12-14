@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:38+09:00",
+ "updated": "2026-12-14T17:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "Anthropic boss says 'we don't know how' AI models work",
    "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-   "k": "Anthropic의 CEO가 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말했습니다."
+   "k": "Anthropic의 CEO는 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말합니다."
   },
   {
    "s": "BBC",
@@ -23,30 +23,32 @@
   {
    "s": "CNBC",
    "t": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
-   "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
+   "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+   "k": "영국, 러시아가 에너지 사이버 공격 배후에 있었을 가능성이 '거의 확실하다'고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
+   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
   },
   {
    "s": "Guardian",
-   "t": "Is the US economy struggling or booming? Depends on your subway stop",
-   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
-   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
+   "t": "Facebook, Instagram and WhatsApp outages reported; BP exits North Sea after 60 years – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+   "k": "페이스북, 인스타그램, 왓츠앱 서비스 중단 신고; BP, 60년 만에 북해에서 철수 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
    "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "k": "‘저는 풀타임으로 일합니다’: 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
   },
   {
    "s": "TASS",
    "t": "Europe withdraws 37% of gas volumes injected into UGS facilities in summer",
-   "u": "https://tass.com/economy/2234449"
+   "u": "https://tass.com/economy/2234449",
+   "k": "유럽, 여름에 UGS 시설에 주입한 가스 물량의 37% 회수"
   },
   {
    "s": "Al Jazeera",
@@ -57,7 +59,8 @@
   {
    "s": "Arab News",
    "t": "GCC denounces Houthi assaults in Taiz amid escalating humanitarian crisis",
-   "u": "https://www.arabnews.com/middle-east/gcc-denounces-houthi-assaults-in-taiz-amid-escalating-humanitarian-crisis-3016363"
+   "u": "https://www.arabnews.com/middle-east/gcc-denounces-houthi-assaults-in-taiz-amid-escalating-humanitarian-crisis-3016363",
+   "k": "GCC, 인도주의적 위기가 심화되는 가운데 타이즈에서 발생한 후티족의 공격을 규탄"
   },
   {
    "s": "CNA",
@@ -68,13 +71,14 @@
   {
    "s": "Straits Times",
    "t": "MAS introduces simplified advisory framework to facilitate purchase of basic insurance protection",
-   "u": "https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection"
+   "u": "https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+   "k": "MAS, 기본 보험 보호 구매를 용이하게 하기 위한 간소화된 자문 프레임워크 도입"
   },
   {
    "s": "Bangkok Post",
    "t": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
    "u": "https://www.bangkokpost.com/business/general/3372224/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says",
-   "k": "미국 통상 대표, 베트남이 미국산 공업 제품에 대한 관세를 0%로 인하할 것이라고 밝힘"
+   "k": "미국 통상 대표, 베트남이 미국산 공산품에 대한 관세를 0%로 인하할 것이라고 밝혀"
   },
   {
    "s": "Euronews",
@@ -109,13 +113,14 @@
   {
    "s": "CNN",
    "t": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5",
+   "k": "트럼프 대통령, 시진핑 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
   },
   {
    "s": "BBC",
    "t": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
    "u": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
-   "k": "'물어보는 것이 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
+   "k": "'물어보는 것 자체가 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
   },
   {
    "s": "BBC",
@@ -137,27 +142,27 @@
   },
   {
    "s": "Guardian",
-   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
+   "t": "UK accuses Russia of launching major cyber-attack on energy sector",
+   "u": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+   "k": "영국, 러시아가 에너지 부문에 대한 대규모 사이버 공격을 개시했다고 비난"
   },
   {
    "s": "MarketWatch",
    "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
    "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
+   "k": "저는 손주들이 25살이 되면 돈을 주고, 나머지는 제가 죽을 때 주려고 합니다. 이게 좋은 계획일까요?"
   },
   {
    "s": "TASS",
    "t": "Russia’s pipeline gas supplies to Turkey down 16% in 10 months",
    "u": "https://tass.com/economy/2234445",
-   "k": "러시아의 터키향 파이프라인 가스 공급량, 10개월 동안 16% 감소"
+   "k": "러시아의 터키향 파이프라인 가스 공급량, 10개월 만에 16% 감소"
   },
   {
    "s": "Arab News",
    "t": "Pro-Hezbollah protesters block roads near Lebanon’s Central Bank as rallies expand",
    "u": "https://www.arabnews.com/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-as-rallies-expand-3016396",
-   "k": "헤즈볼라 지지 시위대가 레바논 중앙은행 인근 도로를 봉쇄하며 시위가 확산되고 있습니다."
+   "k": "헤즈볼라 지지 시위대가 레바논 중앙은행 인근 도로를 봉쇄하고 시위가 확산되고 있습니다."
   },
   {
    "s": "CNA",
@@ -169,7 +174,7 @@
    "s": "Straits Times",
    "t": "Sembcorp to acquire minority stake in Thai energy company B Grimm Power for $441 million",
    "u": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
-   "k": "셈코프, 태국 에너지 기업 B 그림 파워(B Grimm Power)의 지분 4억 4,100만 달러에 인수"
+   "k": "셈코프, 4억 4,100만 달러에 태국 에너지 기업 B 그림 파워(B Grimm Power)의 소수 지분 인수"
   },
   {
    "s": "Bangkok Post",
