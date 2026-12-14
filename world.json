@@ -1,66 +1,60 @@
 {
- "updated": "2026-12-14T12:40+09:00",
+ "updated": "2026-12-14T13:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "DNC chooses Philadelphia for 2028 convention",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UW1ITF9od1lqLXQ5SzRWSUNtenVERFJhNWdFVjZjMDFGRng3S1ZqaWFSbEw0c2NISkEybDJpQkdZSEhpcnBXM3g4LVQ4RDQ2dHczTFlabFI0Q2xJVGo0SjVVZ2tsaGhTdVNvYU84VUtoYkJjc0JCSEVxU0s?oc=5",
-   "k": "DNC, 2028년 전당대회 개최지로 필라델피아 선정"
-  },
-  {
-   "s": "CNN",
    "t": "Former Canadian Prime Minister Paul Martin dies at 88",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SVjNBczE5TTFtQm9WTWtWYmVTdXdyUlhZWWZlYTBOTWNyNFlTWWhoQUM4TllfcV92SzZ2cEtMNm02WDUzVEpTR0ZfenppdG5nZG5PNTJ5Z0RUcFJZVTF1VTJfMVFDUGU0RjlLbkc3Rll1Slc5ZjZRLS1mRDY?oc=5",
-   "k": "전 캐나다 총리 폴 마틴, 향년 88세로 별세"
+   "k": "전 캐나다 총리 폴 마틴, 88세로 별세"
   },
   {
    "s": "BBC",
    "t": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
    "u": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
-   "k": "'물어보는 것 자체가 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
+   "k": "'물어보는 것이 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
   },
   {
    "s": "BBC",
    "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
    "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-   "k": "카니 총재, \"캐나다와 인도가 대부분의 양자 관세를 인하하거나 철폐할 것\"이라고 밝혀"
+   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
   },
   {
    "s": "CNBC",
-   "t": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-   "u": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-   "k": "인도 최대 항공사, 전 세계적인 마이크로소프트 서비스 중단 사태 속 수백 편의 항공편 취소"
+   "t": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+   "u": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "k": "'모든 것을 끝내라': 트럼프 대통령, 미국이 이란에 대해 '공격'에 나설 수 있다고 말해"
   },
   {
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
+   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
   },
   {
    "s": "Guardian",
-   "t": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
-   "u": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
-   "k": "힐리 의원, 영국이 나토 목표 달성을 위해 국방비 지출 재정의를 모색할 수 있다고 시사"
+   "t": "Is the US economy struggling or booming? Depends on your subway stop",
+   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "‘저는 풀타임으로 일합니다’: 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "TASS",
-   "t": "Xi Jinping, Merz discuss Ukraine crisis during meeting in Miami",
-   "u": "https://tass.com/world/2234373",
-   "k": "시진핑 주석, 마이애미 회담에서 메르츠 의원과 우크라이나 위기 논의"
+   "t": "Retail investors put nearly $24 bln into bonds on MOEX in 11 months",
+   "u": "https://tass.com/economy/2234379",
+   "k": "개인 투자자, 11개월 동안 MOEX 채권에 약 240억 달러 투자"
   },
   {
    "s": "Al Jazeera",
-   "t": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
-   "u": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
-   "k": "2027년이 다가오면서 AI 버블에 대한 우려가 줄어들었지만 사라지지는 않았습니다."
+   "t": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+   "u": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+   "k": "호주의 앨버니지 총리, AI 사이버 공격이 증가함에 따라 인간의 감독을 촉구"
   },
   {
    "s": "Arab News",
@@ -72,7 +66,7 @@
    "s": "CNA",
    "t": "Shields sets sights on winning third Olympic gold at LA Games",
    "u": "https://www.channelnewsasia.com/sport/shields-sets-sights-winning-third-olympic-gold-la-games-6714126",
-   "k": "쉴즈, LA 올림픽에서 세 번째 올림픽 금메달 획득 목표로 눈독 들여"
+   "k": "쉴즈, LA 올림픽에서 세 번째 올림픽 금메달 획득 목표로"
   },
   {
    "s": "Straits Times",
@@ -118,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VLWxESVVJOW9XLWNyUzhESFlJQ0xHZ25jTFVwMm54Y054Y3VreWdCd0FMVnhMLURRRlRhQnpzeUhSallZRUhhd2g3Y2swRnFlcktCdC1XNjZKbWROeFRaN0RYRDRFeTM3V3NZTko2VEY4amc?oc=5",
-   "k": "이스라엘 총리 아이젠코트, 다음 주 마러라고에서 트럼프 대통령과 회담 예정"
+   "t": "DNC chooses Philadelphia for 2028 convention",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UW1ITF9od1lqLXQ5SzRWSUNtenVERFJhNWdFVjZjMDFGRng3S1ZqaWFSbEw0c2NISkEybDJpQkdZSEhpcnBXM3g4LVQ4RDQ2dHczTFlabFI0Q2xJVGo0SjVVZ2tsaGhTdVNvYU84VUtoYkJjc0JCSEVxU0s?oc=5",
+   "k": "DNC, 2028년 전당대회 개최지로 필라델피아 선정"
   },
   {
    "s": "BBC",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-   "u": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-   "k": "보잉, 미-베트남 무역 협정 체결을 앞두고 최대 20대의 항공기 주문 발표"
+   "t": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "u": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "k": "마이크로소프트 사장, 대중의 신뢰 부족이 AI 혁신을 저해할 수 있다고 경고"
   },
   {
    "s": "CNBC",
@@ -148,39 +142,45 @@
   },
   {
    "s": "Guardian",
-   "t": "How to mitigate the impact of datacentres | Letters",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
-   "k": "데이터센터의 영향 완화 방법 | 서한"
+   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
   },
   {
    "s": "MarketWatch",
    "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
    "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "k": "저는 손주들이 25살이 되면 돈을 주고, 나머지는 제가 죽을 때 주려고 합니다. 이게 좋은 계획일까요?"
+   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "TASS",
-   "t": "Moscow Exchange trading volume reaches $26.52 trillion since start of 2026",
-   "u": "https://tass.com/economy/2234343",
-   "k": "모스크바 거래소 거래액, 2026년 초부터 26조 5,200억 달러에 달함"
+   "t": "Xi Jinping, Merz discuss Ukraine crisis during meeting in Miami",
+   "u": "https://tass.com/world/2234373",
+   "k": "시진핑 주석, 마이애미 회담에서 메르츠 의원과 우크라이나 위기 논의"
   },
   {
    "s": "Al Jazeera",
-   "t": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-   "u": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
-   "k": "프르바 이스크라 폭발물 공장 폭발: 세르비아의 무기 거래를 이끄는 원동력은 무엇인가?"
+   "t": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
+   "u": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
+   "k": "2027년이 다가오면서 AI 버블에 대한 우려가 줄어들었지만 사라지지는 않았습니다."
   },
   {
    "s": "Arab News",
    "t": "Man Utd misery mounts after Palace loss, rampant Arsenal end winless run",
    "u": "https://www.arabnews.com/football/man-utd-misery-mounts-after-palace-loss-rampant-arsenal-end-winless-run-3016369",
-   "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진을 끝내고 대승"
+   "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진 마침표"
   },
   {
    "s": "Straits Times",
    "t": "Micro-working on holiday: Responsible or unhealthy?",
    "u": "https://www.straitstimes.com/business/micro-working-on-holiday-responsible-or-unhealthy",
    "k": "휴가 중 마이크로 워킹: 책임감 있는 행동일까요, 아니면 건강에 해로운 행동일까요?"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "US investors pine for seasonal cheer",
+   "u": "https://www.bangkokpost.com/business/general/3371985/us-investors-pine-for-seasonal-cheer",
+   "k": "미국 투자자들, 연말연시 분위기를 갈망하다"
   }
  ]
 }
