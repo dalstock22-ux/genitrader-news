@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:07+09:00",
+ "updated": "2026-12-14T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-   "u": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-   "k": "한국 대통령, CNBC에 \"지금이 한국 주식 매수하기에 가장 저렴한 시기일 수 있다\"고 밝혀"
+   "t": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "u": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+   "k": "인도 최대 항공사, 전 세계적인 마이크로소프트 서비스 중단 사태 속 수백 편의 항공편 취소"
   },
   {
    "s": "CNBC",
@@ -70,21 +70,33 @@
   },
   {
    "s": "CNA",
+   "t": "Shields sets sights on winning third Olympic gold at LA Games",
+   "u": "https://www.channelnewsasia.com/sport/shields-sets-sights-winning-third-olympic-gold-la-games-6714126",
+   "k": "쉴즈, LA 올림픽에서 세 번째 올림픽 금메달 획득 목표로"
+  },
+  {
+   "s": "Straits Times",
    "t": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-   "u": "https://www.channelnewsasia.com/business/oil-rebounds-four-month-lows-fear-more-houthi-attacks-6713991",
+   "u": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
    "k": "후티 반군 공격이 더 늘어날 것이라는 우려로 인해 4개월 만에 최저치를 기록했던 유가가 반등했습니다."
   },
   {
    "s": "Bangkok Post",
-   "t": "US investors pine for seasonal cheer",
-   "u": "https://www.bangkokpost.com/business/general/3371985/us-investors-pine-for-seasonal-cheer",
-   "k": "미국 투자자들, 연말연시 분위기를 갈망하다"
+   "t": "Australia's Woolworths says cyberattack costs millions in sales",
+   "u": "https://www.bangkokpost.com/business/general/3372106/australias-woolworths-says-cyberattack-costs-millions-in-sales",
+   "k": "호주의 울워스, 사이버 공격으로 수백만 달러의 매출 손실 발생했다고 밝혀"
   },
   {
    "s": "Euronews",
    "t": "Uzbekistan upgrades heating and widens access to early education with World Bank support",
    "u": "https://www.euronews.com/2026/12/13/uzbekistan-upgrades-heating-and-widens-access-to-early-education-with-world-bank-support",
    "k": "우즈베키스탄, 세계은행의 지원을 받아 난방 시설을 개선하고 유아 교육 기회를 확대"
+  },
+  {
+   "s": "MercoPress",
+   "t": "UK draws up retaliation plans against Argentina over Falklands oil sanctions",
+   "u": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "영국, 포클랜드 석유 제재에 대한 아르헨티나 보복 계획 수립"
   },
   {
    "s": "Buenos Aires Times",
@@ -124,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-   "u": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-   "k": "한국 대통령, CNBC에 북한과의 핵 협상 지지 의사 밝히고 비핵화 목표 재확인"
+   "t": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+   "u": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+   "k": "보잉, 미-베트남 무역 협정 체결을 앞두고 최대 20대의 항공기 주문 발표"
   },
   {
    "s": "CNBC",
@@ -165,22 +177,10 @@
    "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진 마침표"
   },
   {
-   "s": "CNA",
-   "t": "Australia's Woolworths says took US$117 million sales hit since cyberattack",
-   "u": "https://www.channelnewsasia.com/world/australia-woolworths-cyberattack-sales-hit-6713981",
-   "k": "호주의 울워스, 사이버 공격으로 인해 1억 1,700만 달러의 매출 타격을 입었다고 밝힘"
-  },
-  {
    "s": "Straits Times",
    "t": "Micro-working on holiday: Responsible or unhealthy?",
    "u": "https://www.straitstimes.com/business/micro-working-on-holiday-responsible-or-unhealthy",
    "k": "휴가 중 마이크로 워킹: 책임감 있는 행동일까요, 아니면 건강에 해로운 행동일까요?"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Declining risk premium hits oil",
-   "u": "https://www.bangkokpost.com/business/general/3372000/declining-risk-premium-hits-oil",
-   "k": "위험 프리미엄 하락이 유가에 타격"
   }
  ]
 }
