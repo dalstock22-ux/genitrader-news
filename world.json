@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:40+09:00",
+ "updated": "2026-12-14T19:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "Anthropic boss says 'we don't know how' AI models work",
    "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-   "k": "Anthropic의 CEO는 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말합니다."
+   "k": "Anthropic의 CEO가 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말했습니다."
   },
   {
    "s": "BBC",
@@ -22,39 +22,41 @@
   },
   {
    "s": "CNBC",
-   "t": "US Treasurys edge higher as investors weigh further rates hikes",
-   "u": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
-   "k": "투자자들이 추가 금리 인상을 저울질하면서 미 국채 수익률이 상승세"
+   "t": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+   "k": "영국, 러시아가 에너지 사이버 공격 배후일 가능성 '거의 확실'하다고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
+   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
   },
   {
    "s": "Guardian",
-   "t": "Meta resolving problems after Facebook, Instagram and WhatsApp outages reported – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-   "k": "페이스북, 인스타그램, 왓츠앱 서비스 중단 신고; BP, 60년 만에 북해에서 철수 – 비즈니스 라이브"
+   "t": "Is the US economy struggling or booming? Depends on your subway stop",
+   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "‘저는 풀타임으로 일합니다’: 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
+   "t": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+   "u": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories"
+  },
+  {
+   "s": "Moscow Times",
+   "t": "Britain Blames Russia’s FSB for June Cyberattack on Energy Sector",
+   "u": "https://www.themoscowtimes.com/2026/12/14/britain-blames-russias-fsb-for-june-cyberattack-on-energy-sector-a812517"
   },
   {
    "s": "TASS",
-   "t": "Inflation in Russia expected at 7% in 2026 — Deputy Prime Minister Novak",
-   "u": "https://tass.com/economy/2234479",
-   "k": "2026년 러시아 인플레이션율 7% 예상 — 노박 부총리"
+   "t": "Nearly 40% of Armenians see Russia as important political partner — poll",
+   "u": "https://tass.com/society/2234533"
   },
   {
    "s": "Al Jazeera",
-   "t": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
-   "u": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-   "k": "헤즈볼라 지지 시위대가 레바논 중앙은행 인근 도로를 봉쇄하다"
+   "t": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+   "u": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -70,21 +72,13 @@
   },
   {
    "s": "Straits Times",
-   "t": "Thai Airways set to appoint its first female CEO, local media report",
-   "u": "https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
-   "k": "태국항공, 첫 여성 CEO 임명 예정 - 현지 언론 보도"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Pattaya hails B6bn Tomorrowland boost, seeks motorbike taxi checks",
-   "u": "https://www.bangkokpost.com/business/general/3372236/pattaya-hails-b6bn-tomorrowland-boost-seeks-motorbike-taxi-checks",
-   "k": "파타야, 투모로우랜드 개최로 60억 바트의 경제적 효과 기대, 오토바이 택시 단속 요청"
+   "t": "Asian stocks start week on front foot as tech leads gains",
+   "u": "https://www.straitstimes.com/business/asian-stocks-start-week-on-front-foot-as-tech-leads-gains"
   },
   {
    "s": "Euronews",
-   "t": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
-   "u": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
-   "k": "BP, 북해 사업을 세리카 에너지에 최대 33억 4천만 유로에 매각하기로 합의"
+   "t": "Japan plans to more than double oil storage for Gulf producers to 52 million barrels",
+   "u": "https://www.euronews.com/2026/12/14/japan-plans-to-more-than-double-oil-storage-for-gulf-producers-to-52-million-barrels"
   },
   {
    "s": "MercoPress",
@@ -94,9 +88,8 @@
   },
   {
    "s": "SCMP",
-   "t": "From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area",
-   "u": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377985/apec-action-business-leaders-explore-closer-economic-ties-between-thailand-and-greater-bay-area",
-   "k": "APEC에서 실천으로: 태국과 광둥-홍콩-마카오 대만구 간의 더욱 긴밀한 경제 관계를 모색하는 비즈니스 리더들"
+   "t": "New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears",
+   "u": "https://www.scmp.com/business/markets/article/3377998/new-world-shareholders-face-bitter-pill-vote-us32b-debt-rescue-plan-nears"
   },
   {
    "s": "Economic Times",
@@ -108,25 +101,19 @@
    "s": "CNN",
    "t": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5",
-   "k": "트럼프 대통령, 시진핑 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
+   "k": "트럼프 대통령, 시 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
   },
   {
    "s": "CNN",
    "t": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR?oc=5",
-   "k": "중국 지진으로 수십 명 사망, 수십 명 혹한 속에서 매몰"
-  },
-  {
-   "s": "BBC",
-   "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
-   "k": "'참사입니다': 세르비아 폭발물 공장에서 폭발이 발생한 순간"
+   "k": "중국 지진으로 수십 명 사망, 수십 명 혹한 속 매몰"
   },
   {
    "s": "CNBC",
-   "t": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-   "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-   "k": "영국, 러시아가 에너지 사이버 공격 배후에 있었을 가능성이 '거의 확실하다'고 밝혀"
+   "t": "US Treasurys edge higher as investors weigh further rates hikes",
+   "u": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+   "k": "투자자들이 추가 금리 인상을 저울질하면서 미 국채 수익률이 상승"
   },
   {
    "s": "CNBC",
@@ -136,27 +123,24 @@
   },
   {
    "s": "Guardian",
-   "t": "UK accuses Russia of launching major cyber-attack on energy sector",
-   "u": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-   "k": "영국, 러시아가 에너지 부문에 대한 대규모 사이버 공격을 개시했다고 비난"
+   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
   },
   {
    "s": "MarketWatch",
-   "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-   "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "k": "저는 손주들이 25살이 되면 돈을 주고, 나머지는 제가 죽을 때 주려고 합니다. 이게 좋은 계획일까요?"
+   "t": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+   "u": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories"
   },
   {
    "s": "TASS",
-   "t": "EU foreign ministers approve 22nd package of sanctions against Russia — Reuters",
-   "u": "https://tass.com/world/2234469",
-   "k": "EU 외무장관들, 러시아에 대한 22차 제재 패키지 승인 — 로이터 통신"
+   "t": "Adoption of 22nd sanctions package against Russia to be delayed again — Reuters",
+   "u": "https://tass.com/world/2234491"
   },
   {
    "s": "Al Jazeera",
-   "t": "Can you guess how oil, gold and the dollar moved in 2026?",
-   "u": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
-   "k": "2026년에 유가, 금값, 달러 환율이 어떻게 변동할지 예측할 수 있나요?"
+   "t": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+   "u": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
   },
   {
    "s": "CNA",
@@ -166,21 +150,26 @@
   },
   {
    "s": "Straits Times",
-   "t": "MAS introduces simplified advisory framework to facilitate purchase of basic insurance protection",
-   "u": "https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
-   "k": "MAS, 기본 보험 보호 구매를 용이하게 하기 위한 간소화된 자문 프레임워크 도입"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
-   "u": "https://www.bangkokpost.com/business/general/3372224/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says",
-   "k": "미국 통상 대표, 베트남이 미국산 공산품에 대한 관세를 0%로 인하할 것이라고 밝혀"
+   "t": "Thai Airways set to appoint its first female CEO, local media report",
+   "u": "https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
+   "k": "태국항공, 첫 여성 CEO 임명 예정 - 현지 언론 보도"
   },
   {
    "s": "Euronews",
-   "t": "Banks scramble to block credit card rate cap as Washington eyes crackdown",
-   "u": "https://www.euronews.com/2026/12/14/banks-scramble-to-block-credit-card-rate-cap-as-washington-eyes-crackdown",
-   "k": "워싱턴이 단속을 검토하는 가운데 은행들이 신용카드 금리 상한선을 막기 위해 안간힘을 쓰고 있습니다."
+   "t": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
+   "u": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
+   "k": "BP, 북해 사업을 세리카 에너지에 최대 33억 4천만 유로에 매각하기로 합의"
+  },
+  {
+   "s": "SCMP",
+   "t": "From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area",
+   "u": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377985/apec-action-business-leaders-explore-closer-economic-ties-between-thailand-and-greater-bay-area",
+   "k": "APEC에서 실천으로: 태국과 광둥-홍콩-마카오 대만구 간의 더욱 긴밀한 경제 관계를 모색하는 비즈니스 리더들"
+  },
+  {
+   "s": "Economic Times",
+   "t": "FD rate hike: BoB, DCB & IDFC First Bank revise rates",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/good-news-for-fd-investors-bank-of-baroda-dcb-bank-idfc-first-bank-and-other-banks-revise-fixed-deposit-rates/articleshow/136720612.cms"
   }
  ]
 }
