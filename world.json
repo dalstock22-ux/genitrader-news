@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:37+09:00",
+ "updated": "2026-12-14T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,26 +10,27 @@
   },
   {
    "s": "CNN",
-   "t": "Eisenkot expected to meet with Trump at Mar-a-Lago",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcm9Nd2lWVC1TNFJkWEJCRVloQ1ZnamtKaXhNVDBZU0FVUUhOTWtRZFFHQS1zanU1R3RKTjIxUmVvcERILXhpSW04bGxmNTFFZWZ1QWk4RVhENXFyMVZOTzh6VVV2U2g2TEVxeldqVUh3MV9sRTZ3dkc0V1NEX1dVR21NRF9aNUJo?oc=5",
-   "k": "아이젠코트 장군, 마러라고에서 트럼프 대통령과 회담 예정"
+   "t": "DNC chooses Philadelphia for 2028 convention",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UW1ITF9od1lqLXQ5SzRWSUNtenVERFJhNWdFVjZjMDFGRng3S1ZqaWFSbEw0c2NISkEybDJpQkdZSEhpcnBXM3g4LVQ4RDQ2dHczTFlabFI0Q2xJVGo0SjVVZ2tsaGhTdVNvYU84VUtoYkJjc0JCSEVxU0s?oc=5",
+   "k": "DNC, 2028년 전당대회 개최지로 필라델피아 선정"
   },
   {
    "s": "BBC",
-   "t": "Palace warning over Andrew bankers' North Korea links",
-   "u": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-   "k": "앤드루 왕자의 은행가들이 북한과 연관되어 있다는 궁전의 경고"
+   "t": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+   "u": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
+   "k": "'물어보는 것이 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
   },
   {
    "s": "BBC",
-   "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-   "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
+   "t": "Should India's bank customers be worried about their money?",
+   "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+   "k": "인도의 은행 고객들은 자신의 돈에 대해 걱정해야 할까요?"
   },
   {
    "s": "CNBC",
    "t": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-   "u": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html"
+   "u": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+   "k": "한국 대통령, CNBC에 \"지금이 한국 주식 매수하기에 가장 저렴한 시기일 수 있다\"고 밝혀"
   },
   {
    "s": "CNBC",
@@ -52,13 +53,20 @@
   {
    "s": "TASS",
    "t": "Moscow Exchange trading volume reaches $26.52 trillion since start of 2026",
-   "u": "https://tass.com/economy/2234343"
+   "u": "https://tass.com/economy/2234343",
+   "k": "모스크바 거래소 거래액, 2026년 초부터 26조 5,200억 달러에 달함"
   },
   {
    "s": "Al Jazeera",
    "t": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
    "u": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
    "k": "프르바 이스크라 폭발물 공장 폭발: 세르비아의 무기 거래를 이끄는 원동력은 무엇인가?"
+  },
+  {
+   "s": "Arab News",
+   "t": "Man Utd misery mounts after Palace loss, rampant Arsenal end winless run",
+   "u": "https://www.arabnews.com/football/man-utd-misery-mounts-after-palace-loss-rampant-arsenal-end-winless-run-3016369",
+   "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진 마침표"
   },
   {
    "s": "CNA",
@@ -75,7 +83,8 @@
   {
    "s": "Bangkok Post",
    "t": "US investors pine for seasonal cheer",
-   "u": "https://www.bangkokpost.com/business/general/3371985/us-investors-pine-for-seasonal-cheer"
+   "u": "https://www.bangkokpost.com/business/general/3371985/us-investors-pine-for-seasonal-cheer",
+   "k": "미국 투자자들, 연말연시 분위기를 갈망하다"
   },
   {
    "s": "Euronews",
@@ -97,38 +106,33 @@
   },
   {
    "s": "SCMP",
-   "t": "With high interest rates likely to persist, how will Asia-Pacific Reits fare next year?",
-   "u": "https://www.scmp.com/business/article/3377751/high-interest-rates-likely-persist-how-will-asia-pacific-reits-fare-next-year",
-   "k": "높은 금리가 지속될 것으로 예상되는 가운데, 내년 아시아·태평양 지역의 리츠(REIT)는 어떤 성과를 거둘까요?"
+   "t": "China’s Li Auto doubles down on in-house chip R&D as US curbs exports",
+   "u": "https://www.scmp.com/business/china-evs/article/3377815/chinas-li-auto-doubles-down-house-chip-rd-us-curbs-exports",
+   "k": "미국이 수출을 제한하자 중국의 리오토가 자체 칩 R&D에 더욱 집중"
   },
   {
    "s": "Economic Times",
-   "t": "Leadership churn at BSE-200 companies",
-   "u": "https://economictimes.indiatimes.com/jobs/c-suite/leadrship-churn-at-bse-200-companies-short-innings-for-psu-chiefs-longer-for-private-bosses/articleshow/136708894.cms",
-   "k": "BSE-200 기업의 경영진 이탈률"
+   "t": "Banks may hike deposit rates as credit flow rises",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/shrinking-liquidity-mounts-pressure-banks-may-hike-deposit-rates-as-credit-flow-rises/articleshow/136708563.cms",
+   "k": "신용 공급이 증가함에 따라 은행이 예금 금리를 인상할 수 있음"
   },
   {
    "s": "CNN",
-   "t": "Pelosi says her successor Hakeem Jeffries is ‘destined for greatness’",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFNlZGgxMzNnVk5GaFlzTnJXdTh5UXFBajJYWmxqTW1JNjRoVWhjT1k0aTNHdmJZT3NPRFI2VmQ1eVA0VmxkTWNfa0ptZnltUERLN3hJdzhPUUpuTTJDS3dwRHdjcHhEYkY0SVBzdWpmZHIwYU16T1lJU0dpTVZDLUJFY1RKQlE?oc=5",
-   "k": "펠로시 의장, 후임 하킴 제프리스 의원이 '위대한 업적을 이룰 운명'이라고 말해"
+   "t": "Eisenkot expected to meet with Trump at Mar-a-Lago",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcm9Nd2lWVC1TNFJkWEJCRVloQ1ZnamtKaXhNVDBZU0FVUUhOTWtRZFFHQS1zanU1R3RKTjIxUmVvcERILXhpSW04bGxmNTFFZWZ1QWk4RVhENXFyMVZOTzh6VVV2U2g2TEVxeldqVUh3MV9sRTZ3dkc0V1NEX1dVR21NRF9aNUJo?oc=5",
+   "k": "아이젠코트 장군, 마러라고에서 트럼프 대통령과 회담 예정"
   },
   {
    "s": "BBC",
-   "t": "How to keep your parcels safe from thieves ahead of Christmas",
-   "u": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
-   "k": "크리스마스 전에 도둑으로부터 소포를 안전하게 지키는 방법"
-  },
-  {
-   "s": "BBC",
-   "t": "Belgium's prime minister resigns after failed budget negotiations",
-   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-   "k": "벨기에 총리, 예산 협상 결렬 후 사임"
+   "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
   },
   {
    "s": "CNBC",
    "t": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-   "u": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html"
+   "u": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+   "k": "한국 대통령, CNBC에 북한과의 핵 협상 지지 의사 밝히고 비핵화 목표 재확인"
   },
   {
    "s": "CNBC",
@@ -175,7 +179,8 @@
   {
    "s": "Bangkok Post",
    "t": "Declining risk premium hits oil",
-   "u": "https://www.bangkokpost.com/business/general/3372000/declining-risk-premium-hits-oil"
+   "u": "https://www.bangkokpost.com/business/general/3372000/declining-risk-premium-hits-oil",
+   "k": "위험 프리미엄 하락이 유가에 타격"
   }
  ]
 }
