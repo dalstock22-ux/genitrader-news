@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-15T01:08+09:00",
+ "updated": "2026-12-15T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Lindsey Vonn says she had cancerous mole removed from eyelid",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ3Q1QkJKUlZqaGh5d3dnWldhWWxGR0ZVMy1LTWM0NEZuaGdyVEFTOWQ1SlJiYzU3WFgwNnU3X3I5Y0xTdGc3UEk1ZE45WGxkOWV6cnl6aW5ubXdnbnhvZHl2OTdFamhwWnRsT25DeFM3c190ZDlDU1FFdFY0SnFPcGl0eTlrSDR5?oc=5",
-   "k": "린지 본, 눈꺼풀에서 암성 반점을 제거했다고 밝혀"
-  },
-  {
-   "s": "CNN",
-   "t": "Serbian plant explosion leaves Europe scrambling for TNT",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbEZNdEJNUmItc1plUEFPTl85R1U1Q2RwYjNqNGpKWDFncm9ka1BsQWQtQkNZUjlGYTZDWHVXcUhBTG84b1FBb2I1Z1FkZlNTRzVnYjNoQmROMTVkRThseW00MzlzZHNEa0Z6WVlDNmU3cFh1Y1VIalhGTDU5R2t1bER5WQ?oc=5",
-   "k": "세르비아 공장 폭발로 유럽이 TNT 확보에 비상이 걸리다"
+   "t": "Town's entire police force resigns after officer repeatedly tases 70-year-old woman during traffic stop",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdEhoSVhMNnFYcHdvV1FaWnE4dGpqWWVKZTByNWxhNjkxQlBKWGFLOERaMVJOTEFHRlBPSEZ0MkFwUUpPckxJMnoyN2ZyYlNlVHhsemVmVjJvR2lXS2VLXzBYMmc2OWRuZE5zR2FjcHZGOHB5bXBVYmFET0hwd3ZCNTZQTVhMMDh5ZkVJOHBpWVdfYUlPVGU4NHhNOVZ0UExvOXdlN3JSc0JxdnEyTldpUDFHTlY0TW1veFUyaXB2czBCSEpsUHVWbVRSd0xwZ1BBdWxKWHB1QkF2bWpGbS1r?oc=5",
+   "k": "경찰관이 차량 단속 중 70세 여성에게 여러 차례 테이저건을 발사한 후 마을의 모든 경찰이 사직"
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-   "u": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-   "k": "주요 서비스 중단: Darden, Stanley Black & Decker가 401(k) 서비스 중단을 신고"
+   "t": "Jim Cramer says these are two stocks to buy for your kids",
+   "u": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+   "k": "짐 크레이머, 자녀를 위해 매수할 주식 두 종목을 꼽다"
   },
   {
    "s": "CNBC",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-   "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-   "k": "한 분석가는 네오클라우드가 자금 조달에 어려움을 겪고 있어 엔비디아가 '더 높은 위험'에 처할 수 있다고 말합니다."
+   "t": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
+   "u": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+   "k": "앤트로픽에 대한 침묵의 기간이 끝났습니다. 월스트리트 은행들이 AI 거인을 어떻게 평가하고 있는지 알아보세요."
   },
   {
    "s": "Moscow Times",
@@ -58,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "EU introduced repeated sanctions against Russian officials, journalists",
-   "u": "https://tass.com/world/2234797",
-   "k": "EU, 러시아 공무원 및 언론인에 대한 제재 반복 시행"
+   "t": "Russia remained top oil supplier to China, India in October — OPEC",
+   "u": "https://tass.com/economy/2234823",
+   "k": "러시아, 10월에도 중국·인도 최대 석유 공급국 지위 유지 — OPEC"
   },
   {
    "s": "Al Jazeera",
-   "t": "Galliani elected president of crisis-hit Italian Football Federation",
-   "u": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
-   "k": "갈리아니, 위기에 처한 이탈리아 축구 연맹 회장으로 선출"
+   "t": "Israel’s new prime minister announces October 7 investigation",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+   "k": "이스라엘 신임 총리, 10월 7일 사건 조사 발표"
   },
   {
    "s": "Arab News",
@@ -76,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Chipotle's new AI-powered tool predicts how much food to cook at restaurants",
-   "u": "https://www.channelnewsasia.com/business/chipotles-new-ai-powered-tool-predicts-how-much-food-cook-restaurants-6715561",
-   "k": "Chipotle의 새로운 AI 기반 도구가 레스토랑에서 조리할 음식의 양을 예측합니다."
+   "t": "Dollar edges higher as traders await slew of key central bank decisions",
+   "u": "https://www.channelnewsasia.com/business/dollar-edges-higher-traders-await-slew-key-central-bank-decisions-6713941",
+   "k": "중앙은행의 주요 결정 사항을 기다리는 투자자들로 인해 달러화가 상승세"
   },
   {
    "s": "Straits Times",
@@ -118,15 +112,15 @@
   },
   {
    "s": "CNN",
-   "t": "Trump, facing backlash, once scrapped plans to host world leaders at his resort. Not this year.",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01WVhKZWdYdnRkd0NPejktRjZyRlBwOHBmY1FsajgyOHFsQlNHVEViTl80a0I0QTFIYUpBN2dwNHVNOTlwTm4xV3ZfUlVkcnJBMWRianVVNUtyX3l6WFRrcW5IcjFTb2Qwck81cDdYZGNyV04tMV9n?oc=5",
-   "k": "트럼프 대통령은 한때 반발에 직면하여 세계 정상들을 자신의 리조트에 초대하려는 계획을 폐기한 적이 있습니다. 하지만 올해는 그렇지 않습니다."
+   "t": "Lindsey Vonn says she had cancerous mole removed from eyelid",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ3Q1QkJKUlZqaGh5d3dnWldhWWxGR0ZVMy1LTWM0NEZuaGdyVEFTOWQ1SlJiYzU3WFgwNnU3X3I5Y0xTdGc3UEk1ZE45WGxkOWV6cnl6aW5ubXdnbnhvZHl2OTdFamhwWnRsT25DeFM3c190ZDlDU1FFdFY0SnFPcGl0eTlrSDR5?oc=5",
+   "k": "린지 본, 눈꺼풀에서 암성 반점을 제거했다고 밝혀"
   },
   {
    "s": "CNN",
-   "t": "‘White gold of the desert’: Why camel milk could be going global",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbGNjbklNQ0xjdWNIclRpUm1hWXNaRFZpMXZ1MzdEYTMwaE91Z3h3MXBtTlNYbGgzOURQZUVfQUFDWW4xZTZESTBRY05YT054TUJLOE9HSnJjekowa3hseENMSzV3TDF4dDUtemh2T0xSY0RabnEtZWw2NmRxUQ?oc=5",
-   "k": "'사막의 하얀 황금': 낙타 우유가 전 세계적으로 인기를 끌 수 있는 이유"
+   "t": "Serbian plant explosion leaves Europe scrambling for TNT",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbEZNdEJNUmItc1plUEFPTl85R1U1Q2RwYjNqNGpKWDFncm9ka1BsQWQtQkNZUjlGYTZDWHVXcUhBTG84b1FBb2I1Z1FkZlNTRzVnYjNoQmROMTVkRThseW00MzlzZHNEa0Z6WVlDNmU3cFh1Y1VIalhGTDU5R2t1bER5WQ?oc=5",
+   "k": "세르비아 공장 폭발로 유럽이 TNT 확보에 비상이 걸리다"
   },
   {
    "s": "BBC",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Surging demand for office space gives new life to the Chrysler Building",
-   "u": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
-   "k": "사무실 공간에 대한 수요 급증으로 크라이슬러 빌딩에 새로운 활력 불어넣어"
+   "t": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+   "u": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+   "k": "주요 서비스 중단: Darden, Stanley Black & Decker가 401(k) 서비스 중단을 신고"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
-   "u": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
-   "k": "이들은 수년 만에 신규 졸업생에게 가장 열악한 시장에서 취업에 성공했습니다. 그들이 성공한 비결을 알아보겠습니다."
+   "t": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+   "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+   "k": "한 분석가는 네오클라우드가 자금 조달에 어려움을 겪고 있어 엔비디아가 '더 높은 위험'에 처할 수 있다고 말합니다."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +160,27 @@
   },
   {
    "s": "TASS",
-   "t": "EU’s mooted 22nd package of sanctions unlikely to close doors to Russian athletes",
-   "u": "https://tass.com/sports/2234777",
-   "k": "EU의 22차 제재 패키지, 러시아 선수들에게 문을 닫을 가능성 낮음"
+   "t": "Bulgaria opposes extending anti-Russian sanctions for 36 months — Prime Minister",
+   "u": "https://tass.com/world/2234801",
+   "k": "불가리아, 러시아 제재 36개월 연장에 반대 — 총리"
   },
   {
    "s": "Al Jazeera",
-   "t": "Serbia blast is latest at a European arms factory: What’s going on?",
-   "u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
-   "k": "유럽 무기 공장에서 발생한 최근의 세르비아 폭발 사고: 무슨 일이 일어나고 있는 걸까요?"
+   "t": "Galliani elected president of crisis-hit Italian Football Federation",
+   "u": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
+   "k": "갈리아니, 위기에 처한 이탈리아 축구 연맹 회장으로 선출"
   },
   {
    "s": "Arab News",
    "t": "Saudi oil supply recovers to 94% of pre-war levels: OPEC",
    "u": "https://www.arabnews.com/energy/saudi-oil-supply-recovers-to-94-of-pre-war-levels-opec-3016441",
    "k": "사우디아라비아의 석유 공급, 전쟁 이전 수준의 94%로 회복: OPEC"
+  },
+  {
+   "s": "CNA",
+   "t": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
+   "u": "https://www.channelnewsasia.com/world/serbia-blast-investigation-factory-killed-14-6715626",
+   "k": "고의적인가, 우발적인가? 세르비아 당국, 대규모 탄약 공장 폭발 사고 조사"
   }
  ]
 }
