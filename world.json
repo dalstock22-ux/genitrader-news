@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-14T23:08+09:00",
+ "updated": "2026-12-14T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Rooms for $400-$900 at Trump’s luxury resort? That’s what some world leaders are getting at the G20",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hUXduUTNVUmpySllsa2ZaeUhwNlBVVlNFS1pVTmw3RjB6Z3NmdHNJdm1OdGFXZzdTYjE0SGdmMkMxSWJWVjRXLXFueWttVW5Ecy1JVnZiLTNraUlvcFAyTGpVaExJbjFGRTBkcDhMSjNZZw?oc=5",
-   "k": "트럼프 대통령은 반발에 직면하자 한때 세계 정상들을 자신의 리조트에 초대하려는 계획을 폐기한 적이 있습니다. 하지만 올해는 다릅니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Israel’s new government establishes inquiry into October 7 failures after three years of Netanyahu refusal",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlFiSlZ0eW00bzhGMThzRkRfU1ZZRzhsNzlNTno3NC1TV0dOZ3FjTzI0U3BGREhVR1F3VWRnSW80UDYtOUZESUxrNmJOamIwMVY2VXYta3pWS2U4WkNhZlE0eXdWNGwtV3IwSnJ0LUpPZ2VjQlh3WmpDamp2X1BnRUdnWU9yTjNkM1E0S2VLbUdPUQ?oc=5",
-   "k": "이스라엘 새 정부, 네타냐후 총리가 3년간 거부한 10월 7일 실패에 대한 조사 개시"
+   "t": "‘White gold of the desert’: Why camel milk could be going global",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbGNjbklNQ0xjdWNIclRpUm1hWXNaRFZpMXZ1MzdEYTMwaE91Z3h3MXBtTlNYbGgzOURQZUVfQUFDWW4xZTZESTBRY05YT054TUJLOE9HSnJjekowa3hseENMSzV3TDF4dDUtemh2T0xSY0RabnEtZWw2NmRxUQ?oc=5"
   },
   {
    "s": "BBC",
@@ -28,15 +21,8 @@
   },
   {
    "s": "CNBC",
-   "t": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "u": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "k": "세인트루이스 연방준비은행 총재 무살렘, 인플레이션 통제를 위한 '몇 차례 더' 금리 인상 전망"
-  },
-  {
-   "s": "CNBC",
-   "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-   "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
+   "t": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "u": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
   },
   {
    "s": "Guardian",
@@ -58,33 +44,28 @@
   },
   {
    "s": "TASS",
-   "t": "More than 15.4 mln Russians tune in for Putin’s year-end Q&A event — research company",
-   "u": "https://tass.com/society/2234695",
-   "k": "1,540만 명 이상의 러시아인이 푸틴 대통령의 연말 기자회견을 시청했다고 밝힌 여론조사 기관"
+   "t": "Russia cuts oil production by 218,000 bpd in November — OPEC",
+   "u": "https://tass.com/economy/2234733"
   },
   {
    "s": "Al Jazeera",
-   "t": "UK accuses Russia of cyberattack on energy sector this summer",
-   "u": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-   "k": "영국, 러시아를 에너지 부문 사이버 공격의 배후로 지목"
+   "t": "Serbia blast is latest at a European arms factory: What’s going on?",
+   "u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Closing Bell: Saudi stocks close below 10k points as Nomu gains 0.44%",
-   "u": "https://www.arabnews.com/business/closing-bell-saudi-stocks-close-below-10k-points-as-nomu-gains-044-3016438",
-   "k": "장 마감: 노무(Nomu)가 0.44% 상승하며 사우디 증시가 10,000포인트 아래에서 마감"
+   "t": "Analysis: From Washington to Miami: Saudi Arabia’s expanding role in global economy",
+   "u": "https://www.arabnews.com/world/analysis-from-washington-to-miami-saudi-arabias-expanding-role-in-global-economy-3016437"
   },
   {
    "s": "CNA",
-   "t": "EU sanctions on Russian athletes deepens crisis in international sport",
-   "u": "https://www.channelnewsasia.com/sport/eu-sanctions-russian-athletes-deepens-crisis-in-international-sport-6715231",
-   "k": "러시아 선수들에 대한 EU 제재로 국제 스포츠계 위기 심화"
+   "t": "Galliani wins FIGC presidency as Italy seeks way out of crisis",
+   "u": "https://www.channelnewsasia.com/sport/galliani-wins-figc-presidency-italy-seeks-way-out-crisis-6715411"
   },
   {
    "s": "Straits Times",
-   "t": "Relief for business costs, rents top Singapore manufacturers’ wish list for Budget 2027",
-   "u": "https://www.straitstimes.com/business/business-cost-rental-reliefs-top-singapore-manufacturers-wish-list-for-budget-2027",
-   "k": "싱가포르 제조업체들이 2027년 예산안에 바라는 사항 중 가장 중요한 것은 사업 비용 및 임대료에 대한 감면 혜택"
+   "t": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
+   "u": "https://www.straitstimes.com/business/micron-apple-and-visa-record-nearly-us12-billion-in-singapore-top-up-tax-charges"
   },
   {
    "s": "Bangkok Post",
@@ -118,9 +99,14 @@
   },
   {
    "s": "CNN",
-   "t": "Could hydrogen-electric aviation take off in the luxury market first?",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd29XVm1zb0Zod0pXaFpUMkZfMTdrSkpuTWY4dkc1RWhVMVhEY2owaVh2dm95Q3ZHU09ibnJsckRlb0pSaDgzQ2tXcnVRaVQ2anR6c0w4ZVFrcmR6dXRscERGLUxzSmd4SUFiaFROU3Q4SjBWT3Ytc3hkWWF6a3ZwSkFGajl3Rm5JYjY0RE1yWEQtN3M?oc=5",
-   "k": "수소-전기 항공기가 먼저 럭셔리 시장에서 성공을 거둘 수 있을까요?"
+   "t": "Trump, facing backlash, once scrapped plans to host world leaders at his resort. Not this year.",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01WVhKZWdYdnRkd0NPejktRjZyRlBwOHBmY1FsajgyOHFsQlNHVEViTl80a0I0QTFIYUpBN2dwNHVNOTlwTm4xV3ZfUlVkcnJBMWRianVVNUtyX3l6WFRrcW5IcjFTb2Qwck81cDdYZGNyV04tMV9n?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "Israel’s new government establishes inquiry into October 7 failures after three years of Netanyahu refusal",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlFiSlZ0eW00bzhGMThzRkRfU1ZZRzhsNzlNTno3NC1TV0dOZ3FjTzI0U3BGREhVR1F3VWRnSW80UDYtOUZESUxrNmJOamIwMVY2VXYta3pWS2U4WkNhZlE0eXdWNGwtV3IwSnJ0LUpPZ2VjQlh3WmpDamp2X1BnRUdnWU9yTjNkM1E0S2VLbUdPUQ?oc=5",
+   "k": "이스라엘 새 정부, 네타냐후 총리가 3년간 거부한 10월 7일 실패에 대한 조사 개시"
   },
   {
    "s": "BBC",
@@ -130,15 +116,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-   "u": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
-   "k": "CNBC의 제15회 연례 디스럽터 50(Disruptor 50) 목록에 기업을 추천하세요"
+   "t": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "u": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "k": "리사 쿡 청문회에서 막판에 밝혀진 사실: 그녀에 대한 법무부의 소송은 없다"
   },
   {
    "s": "CNBC",
-   "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "t": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "u": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "k": "세인트루이스 연방준비은행 총재 무살렘, 인플레이션 통제를 위한 '몇 차례 더' 금리 인상 전망"
   },
   {
    "s": "Guardian",
@@ -160,27 +146,30 @@
   },
   {
    "s": "TASS",
-   "t": "Energy crisis of 2026 opens up new opportunities for Russia in Asia-Pacific — expert",
-   "u": "https://tass.com/economy/2234669",
-   "k": "2026년 에너지 위기가 러시아에 아시아·태평양 지역에서의 새로운 기회를 열어줄 것이라고 전문가가 전망했습니다."
+   "t": "OPEC+ countries scaled up oil production by 171,000 bpd in November",
+   "u": "https://tass.com/economy/2234719"
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
-   "u": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
-   "k": "이스라엘 방위 산업체, 보이콧과 제재를 피하기 위해 해외 공장 확장"
+   "t": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Focus on latest power-generation technologies at Riyadh conference",
-   "u": "https://www.arabnews.com/saudi-arabia/focus-on-latest-power-generation-technologies-at-riyadh-conference-3016431",
-   "k": "리야드 컨퍼런스에서 최신 발전 기술에 초점"
+   "t": "Closing Bell: Saudi stocks close below 10k points as Nomu gains 0.44%",
+   "u": "https://www.arabnews.com/business/closing-bell-saudi-stocks-close-below-10k-points-as-nomu-gains-044-3016438",
+   "k": "장 마감: 노무(Nomu)가 0.44% 상승하며 사우디 증시가 10,000포인트 아래에서 마감"
   },
   {
    "s": "CNA",
-   "t": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
-   "u": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991",
-   "k": "[단독] 미국 우주, 에너지 및 특허 기관이 새로운 AI 해킹 물결에 휩쓸렸다는 데이터가 보여줍니다."
+   "t": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+   "u": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Relief for business costs, rents top Singapore manufacturers’ wish list for Budget 2027",
+   "u": "https://www.straitstimes.com/business/business-cost-rental-reliefs-top-singapore-manufacturers-wish-list-for-budget-2027",
+   "k": "싱가포르 제조업체들이 2027년 예산안에 바라는 사항 중 가장 중요한 것은 사업 비용 및 임대료에 대한 감면 혜택"
   }
  ]
 }
