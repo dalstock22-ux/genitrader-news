@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T14:07+09:00",
+ "updated": "2026-12-14T14:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "DNC chooses Philadelphia for 2028 convention",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UW1ITF9od1lqLXQ5SzRWSUNtenVERFJhNWdFVjZjMDFGRng3S1ZqaWFSbEw0c2NISkEybDJpQkdZSEhpcnBXM3g4LVQ4RDQ2dHczTFlabFI0Q2xJVGo0SjVVZ2tsaGhTdVNvYU84VUtoYkJjc0JCSEVxU0s?oc=5",
-   "k": "DNC, 2028년 전당대회 개최지로 필라델피아 선정"
+   "t": "'No idea how we're going to survive:' hemp brand owner reacts to federal crackdown on hemp THC",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUZTT1hSVGMxVGd0ODZzUk1FMGJ6bElKQWhVRlFZWjRiaXh3UDh6WFJ1QzNJY1FqVGpmcFc0WjVSaVkyTDlDTmZtM1h1SnJCSEZ5clFtYjF3THNjZllsSkdieVQtb08xZEsxNzVHRnItMGxTZ3RmTXEyV25JdkVxaV9MZ0dIZkhqSHhPRDZnQ3VSbDR2S3hBNlllbkNHNUpxRF9MdVJvcDIwMTlBdG9sZFNFcV9GZmI5T2p6cC1XZHhmR2d5VjhWTjlR?oc=5",
+   "k": "'어떻게 살아남을지 모르겠습니다.' 헴프 브랜드 소유주가 헴프 THC에 대한 연방 정부의 단속에 반응하다"
   },
   {
    "s": "CNN",
@@ -16,9 +16,8 @@
   },
   {
    "s": "BBC",
-   "t": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-   "u": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
-   "k": "'물어보는 것이 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
+   "t": "Anthropic boss says 'we don't know how' AI models work",
+   "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
   },
   {
    "s": "BBC",
@@ -70,21 +69,14 @@
   },
   {
    "s": "CNA",
-   "t": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve the goods from HSA",
-   "u": "https://www.channelnewsasia.com/singapore/mastermind-12-million-vape-hsa-retrieve-6714111",
-   "k": "HSA에서 상품 절반을 회수하려 한 1,200만 싱가포르 달러 규모의 전자담배 밀수 조직의 주모자, 징역형 선고"
+   "t": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+   "u": "https://www.channelnewsasia.com/business/south-korea-launch-free-homegrown-ai-service-in-challenge-foreign-rivals-6714296"
   },
   {
    "s": "Straits Times",
    "t": "Oil rebounds from four-month lows on fear of more Houthi attacks",
    "u": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
    "k": "후티 반군 공격이 더 늘어날 것이라는 우려로 인해 4개월 만에 최저치를 기록했던 유가가 반등했습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Australia's Woolworths says cyberattack costs millions in sales",
-   "u": "https://www.bangkokpost.com/business/general/3372106/australias-woolworths-says-cyberattack-costs-millions-in-sales",
-   "k": "호주의 울워스, 사이버 공격으로 수백만 달러의 매출 손실 발생했다고 밝혀"
   },
   {
    "s": "Euronews",
@@ -118,15 +110,21 @@
   },
   {
    "s": "CNN",
-   "t": "'No idea how we're going to survive:' hemp brand owner reacts to federal crackdown on hemp THC",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUZTT1hSVGMxVGd0ODZzUk1FMGJ6bElKQWhVRlFZWjRiaXh3UDh6WFJ1QzNJY1FqVGpmcFc0WjVSaVkyTDlDTmZtM1h1SnJCSEZ5clFtYjF3THNjZllsSkdieVQtb08xZEsxNzVHRnItMGxTZ3RmTXEyV25JdkVxaV9MZ0dIZkhqSHhPRDZnQ3VSbDR2S3hBNlllbkNHNUpxRF9MdVJvcDIwMTlBdG9sZFNFcV9GZmI5T2p6cC1XZHhmR2d5VjhWTjlR?oc=5",
-   "k": "'어떻게 살아남을지 모르겠습니다.' 헴프 브랜드 소유주가 헴프 THC에 대한 연방 정부의 단속에 반응하다"
+   "t": "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VLWxESVVJOW9XLWNyUzhESFlJQ0xHZ25jTFVwMm54Y054Y3VreWdCd0FMVnhMLURRRlRhQnpzeUhSallZRUhhd2g3Y2swRnFlcktCdC1XNjZKbWROeFRaN0RYRDRFeTM3V3NZTko2VEY4amc?oc=5",
+   "k": "이스라엘 총리 아이젠코트, 다음 주 마러라고에서 트럼프 대통령과 회담 예정"
+  },
+  {
+   "s": "CNN",
+   "t": "DNC chooses Philadelphia for 2028 convention",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UW1ITF9od1lqLXQ5SzRWSUNtenVERFJhNWdFVjZjMDFGRng3S1ZqaWFSbEw0c2NISkEybDJpQkdZSEhpcnBXM3g4LVQ4RDQ2dHczTFlabFI0Q2xJVGo0SjVVZ2tsaGhTdVNvYU84VUtoYkJjc0JCSEVxU0s?oc=5",
+   "k": "DNC, 2028년 전당대회 개최지로 필라델피아 선정"
   },
   {
    "s": "BBC",
-   "t": "Should India's bank customers be worried about their money?",
-   "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
-   "k": "인도의 은행 고객들은 자신의 돈에 대해 걱정해야 할까요?"
+   "t": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+   "u": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
+   "k": "'물어보는 것이 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
   },
   {
    "s": "BBC",
@@ -178,9 +176,9 @@
   },
   {
    "s": "CNA",
-   "t": "Shields sets sights on winning third Olympic gold at LA Games",
-   "u": "https://www.channelnewsasia.com/sport/shields-sets-sights-winning-third-olympic-gold-la-games-6714126",
-   "k": "쉴즈, LA 올림픽에서 세 번째 올림픽 금메달 획득 목표로"
+   "t": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve the goods from HSA",
+   "u": "https://www.channelnewsasia.com/singapore/mastermind-12-million-vape-hsa-retrieve-6714111",
+   "k": "HSA에서 상품 절반을 회수하려 한 1,200만 싱가포르 달러 규모의 전자담배 밀수 조직의 주모자, 징역형 선고"
   }
  ]
 }
