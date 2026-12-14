@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T04:38+09:00",
+ "updated": "2026-12-15T05:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Town's entire police force resigns after officer repeatedly tases 70-year-old woman during traffic stop",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdEhoSVhMNnFYcHdvV1FaWnE4dGpqWWVKZTByNWxhNjkxQlBKWGFLOERaMVJOTEFHRlBPSEZ0MkFwUUpPckxJMnoyN2ZyYlNlVHhsemVmVjJvR2lXS2VLXzBYMmc2OWRuZE5zR2FjcHZGOHB5bXBVYmFET0hwd3ZCNTZQTVhMMDh5ZkVJOHBpWVdfYUlPVGU4NHhNOVZ0UExvOXdlN3JSc0JxdnEyTldpUDFHTlY0TW1veFUyaXB2czBCSEpsUHVWbVRSd0xwZ1BBdWxKWHB1QkF2bWpGbS1r?oc=5",
-   "k": "경찰관이 차량 단속 중 70세 여성에게 여러 차례 테이저건을 발사한 후 마을의 모든 경찰이 사직"
+   "t": "17-year-old pleads not guilty, will be tried as adult in death of Chinese chef",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkI1OHRsVUlBVUJ6NU50LXBWTi1mMllpYjEtcVRWM1dPYTJzaUJjOGlxQ2hqSG5IZk9CcHI3eVNXemllMFZlaUpVdmRkMTdqZGx3WlB1cGR6TTFKS0tMVXFrQUtTQWJubE96UVVtMllIVzg1dG9hR2k2eFRvSnNIMG8yZVhfM3k2NFhtV0RNTUpyNU1jdjlz?oc=5",
+   "k": "17세 소년, 중국인 셰프 사망 사건에서 무죄를 주장하며 성인으로 재판받을 예정"
   },
   {
    "s": "BBC",
@@ -22,7 +22,7 @@
   },
   {
    "s": "CNBC",
-   "t": "Principal Financial says customers can log in and view their accounts after outage",
+   "t": "Principal says customers can view accounts after outage, but full functionality not yet restored",
    "u": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
    "k": "Principal Financial, 고객이 로그인하여 계정 확인 가능하다고 밝혀"
   },
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Feeling checked out at work? Here’s how to get your spark back.",
-   "u": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-   "k": "직장에서 의욕이 떨어졌나요? 다시 열정을 되찾는 방법을 알려드립니다."
+   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "k": "제 동생이 병원에서 임종을 앞둔 저희 어머니에게서 55만 달러를 훔쳤습니다. 바로 제 눈앞에서요. 여러분에게 이런 일이 일어나지 않도록 하세요."
   },
   {
    "s": "Moscow Times",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Trump Media shareholders approve fusion energy merger, sources say",
-   "u": "https://www.channelnewsasia.com/business/trump-media-shareholders-approve-fusion-energy-merger-sources-say-6715866",
-   "k": "트럼프 미디어 주주들이 퓨전 에너지와의 합병을 승인했다고 소식통이 전했습니다."
+   "t": "Italy's Euro 2020 winner Acerbi retires at 38",
+   "u": "https://www.channelnewsasia.com/sport/italys-euro-2020-winner-acerbi-retires-38-6715956",
+   "k": "이탈리아의 유로 2020 우승자 아체르비, 38세에 은퇴"
   },
   {
    "s": "Straits Times",
@@ -112,15 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "Ivanka Trump says she’s not interested in UN ambassador role after her father floats her",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QRlRsYXgyV0pSemJxbUZsSkVZN3RWV3ljcmRCamV6Mzl0WGc0RzFka3plUk1rWXpfWWU5VDRQTm5oYmF0WThMTzN5LWhWc1hJWWRDeV9fMTdzaHE3N2o2ZGRoLTRER1FvWkJlVXBlYWh0b1hW?oc=5",
-   "k": "이방카 트럼프, 아버지의 유엔 대사 후보 지명에 \"관심 없다\"고 밝혀"
-  },
-  {
-   "s": "CNN",
-   "t": "San Diego Mayor Todd Gloria on the affordability crisis Americans face today.",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeUlJaGY0TVVFTDRpdktXS3JVNERLZkZyZS16YXNSU3d4VVluUVhMWi1rZFQwSUN1WWxDV1JEWlhOMUtGRDAyOFRKTUxmUld6WTdaVTl0T3oxYndvQ1M2dmloMjFQX2ZSZlE0dDh3dTVzLXk2T2d6SnJJVG9RLXZpUGlQbEtiRUZVWUxSMHZpblpITEJtdzFRT3NSM2NYNHBQU0FObzFYNlNsTm1POHZwWWZNeS1OcFk?oc=5",
-   "k": "샌디에고 시장 토드 글로리아가 오늘날 미국인들이 직면한 경제적 부담 위기에 대해 이야기합니다."
+   "t": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHBKb0g1WTc0QzBOTGFjT1NkOUVRTVRWVDNmMUlfWDFXQVQ1UTd0S1FDVE9OT2d0UE9PVFNIbWE0UlVrUk5hdUxMeEtQOE51dDZWX0dicFpoNGh2NVlyMS1UYWRQdzJMSDlxaGdiU0RGNXhHTkJRM2I0UlVHNGcxdTJGZ0V0QTZkclJNUjFicw?oc=5",
+   "k": "FBI, 미국 학교, 병원, 은행에 사이버 공격을 가한 것으로 의심되는 범죄 조직 검거"
   },
   {
    "s": "BBC",
@@ -130,9 +124,9 @@
   },
   {
    "s": "CNBC",
-   "t": "OpenAI rolls out AI that lets users control a computer by talking to it",
-   "u": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-   "k": "OpenAI, 사용자가 컴퓨터와 대화하며 컴퓨터를 제어할 수 있는 AI 출시"
+   "t": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+   "u": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+   "k": "AI 변동성이 포트폴리오에 타격을 주고 있다면, 이 잠잠한 산업 거인을 살펴보라고 Mike Khouw가 조언합니다."
   },
   {
    "s": "CNBC",
@@ -148,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
-   "u": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
-   "k": "서브프라임 모기지 사태의 데자뷔? BofA, AI 붐 속에서 2008년과 유사한 위험이 고조되고 있다고 전망"
+   "t": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+   "u": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+   "k": "상원 의원들이 중국과 동남아시아에 대한 엔비디아 AI 칩 판매 즉각 중단을 촉구하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -178,9 +172,15 @@
   },
   {
    "s": "CNA",
-   "t": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-   "u": "https://www.channelnewsasia.com/business/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-6715861",
-   "k": "영국 경쟁 당국, Meta에 경쟁사 AI 에이전트의 WhatsApp 운영 허용 명령"
+   "t": "Trump Media shareholders approve fusion energy merger, sources say",
+   "u": "https://www.channelnewsasia.com/business/trump-media-shareholders-approve-fusion-energy-merger-sources-say-6715866",
+   "k": "트럼프 미디어 주주들이 퓨전 에너지와의 합병을 승인했다고 소식통이 전했습니다."
+  },
+  {
+   "s": "Straits Times",
+   "t": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
+   "u": "https://www.straitstimes.com/business/micron-apple-and-visa-record-nearly-us12-billion-in-singapore-top-up-tax-charges",
+   "k": "마이크론, 애플, 비자, 싱가포르에서 거의 120억 달러의 추가 세금 부과 기록"
   }
  ]
 }
