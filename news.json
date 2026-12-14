@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:11:59+09:00",
+  "updated": "2026-12-14T21:38:13+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "65세 이상 10명 중 3명, 나이 때문에 집 못 구해…고독사 때문?",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121495647",
+      "published": "2026-12-14T21:32:18+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "GC녹십자, '임직원에 폭언' 계열사 대표 직무정지…공식 사과(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214163051017",
+      "published": "2026-12-14T21:09:16+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"전세계서 2300조 날아갈 수도\"…한국이 유독 위험한 이유",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612149510i",
+      "published": "2026-12-14T20:02:43+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "빅뱅 노래에 칼군무 추는 로봇…도쿄 객석서 터진 탄성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121492961",
+      "published": "2026-12-14T18:38:09+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "내년 4만5000가구 재건축 가능해진다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121493421",
+      "published": "2026-12-14T18:29:07+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "20억 넘는 아파트는 주춤한데…서울서 불티나게 팔린 집",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121493391",
+      "published": "2026-12-14T18:28:17+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "우리은행, 신규 신용대출 한도 1천만원으로…연말까지 총량 관리",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367221",
       "published": "2026-12-13T18:25:43+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'30억 로또'…강남서 39년 만에 최대 일반분양 나온다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121368001",
-      "published": "2026-12-13T18:21:13+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "매년 치솟는 아파트 분양가…올해 3.3㎡당 평균 5455만원",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121368011",
-      "published": "2026-12-13T18:19:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "불안 증폭 vs 실시간 정보…'주간 집값 통계' 수술대 오르나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367581",
-      "published": "2026-12-13T18:03:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "한국부동산원-KB부동산, 엇갈리는 통계 왜",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367571",
-      "published": "2026-12-13T18:00:57+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "현대건설, 불가리아 원전 추가 설계 계약",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367941",
-      "published": "2026-12-13T17:58:42+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日 정부는 데이터센터 건설에 수천억 지원",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367781",
-      "published": "2026-12-13T17:55:33+09:00"
     }
   ]
 }
