@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:08+09:00",
+ "updated": "2026-12-14T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
-   "u": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
-   "k": "모건 스탠리 전략가는 매파적 성향이 정점에 달하면서 주식에 두 번째 '기회'를 제공하고 있다고 말합니다."
+   "t": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+   "u": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+   "k": "대형 펀드들이 사상 최대 규모인 7조 7천억 달러의 옵션 만기일을 앞두고 미국 주식에서 발을 빼고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU imposes sanctions on Iran over alleged cyberattack on refrigerators in Europe",
-   "u": "https://tass.com/world/2234569",
-   "k": "EU, 유럽 내 냉장고에 대한 사이버 공격 혐의로 이란에 제재 가함"
+   "t": "Issue of re-exporting S-400 system from Turkey to Indonesia virtually resolved — TV",
+   "u": "https://tass.com/world/2234585",
+   "k": "터키에서 인도네시아로의 S-400 시스템 재수출 문제, 사실상 해결 — TV"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi banks lending growth rises 2% in Q3: A&M",
-   "u": "https://www.arabnews.com/finance/saudi-banks-lending-growth-rises-2-in-q3-am-3016413",
-   "k": "사우디아라비아 은행의 대출 증가율, 3분기에 2% 상승: A&M"
+   "t": "Iraq rules out OPEC exit as it seeks higher oil production quota",
+   "u": "https://www.arabnews.com/energy/iraq-rules-out-opec-exit-as-it-seeks-higher-oil-production-quota-3016407",
+   "k": "이라크, 석유 생산 할당량 증대를 모색하며 OPEC 탈퇴 가능성 배제"
+  },
+  {
+   "s": "CNA",
+   "t": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "u": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991",
+   "k": "[단독] 미국 우주, 에너지 및 특허 기관이 새로운 AI 해킹 물결에 휩쓸렸다는 데이터가 보여줍니다."
   },
   {
    "s": "Straits Times",
@@ -76,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
-   "u": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
-   "k": "초른부리 호텔, 투모로우랜드 태국 개최 기간 동안 객실 점유율 90% 이상 기록"
+   "t": "Bangkok ranks 40th among 48 global charming cities",
+   "u": "https://www.bangkokpost.com/business/general/3372279/bangkok-ranks-40th-among-48-global-charming-cities",
+   "k": "방콕은 전 세계 매력적인 도시 48곳 중 40위에 랭크되었습니다."
   },
   {
    "s": "Euronews",
@@ -100,21 +106,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Rs 8 cr penalty on Dubai gold smuggler quashed: HC",
-   "u": "https://economictimes.indiatimes.com/wealth/legal/will/husband-wife-duo-charged-with-750-gold-biscuits-smuggling-by-customs-rs-8-crore-penalty-imposed-the-duo-fights-back-and-wins-the-case-in-bombay-hc-for-this-reason/articleshow/136720857.cms",
-   "k": "두바이 금 밀수업자에게 부과된 8천만 루피의 벌금 취소: 고등법원"
+   "t": "Shriram Finance, Bajaj Finance increase FD rates",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/up-to-8-50-interest-rate-for-senior-citizens-shriram-finance-and-bajaj-finance-increase-fd-rates-on-select-tenures-check-list/articleshow/136725075.cms",
+   "k": "Shriram Finance, Bajaj Finance의 정기예금 금리 인상"
   },
   {
    "s": "CNN",
    "t": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5",
    "k": "트럼프 대통령, 시 주석과의 회담을 앞두고 G20 개최 준비... 엔비디아 사태 여파 우려"
-  },
-  {
-   "s": "CNN",
-   "t": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR?oc=5",
-   "k": "중국 지진으로 수십 명 사망, 수십 명 혹한 속 매몰"
   },
   {
    "s": "BBC",
@@ -142,15 +142,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-   "u": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
-   "k": "1990년 이후 4번의 약세장에서만 나타났던 희귀한 나스닥 100 지수 패턴이 이번에도 나타났으며, 이제 애플마저도 하락 신호를 보이고 있습니다."
+   "t": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "TASS",
-   "t": "Nearly 40% of Armenians see Russia as important political partner — poll",
-   "u": "https://tass.com/society/2234533",
-   "k": "아르메니아인 거의 40%가 러시아를 중요한 정치적 파트너로 봄 — 여론조사"
+   "t": "Russian stocks up by over 1.5%",
+   "u": "https://tass.com/economy/2234577",
+   "k": "러시아 주식 1.5% 이상 상승"
   },
   {
    "s": "Al Jazeera",
@@ -160,9 +160,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Dubai approves record $109.9bn budget for 2027–2029",
-   "u": "https://www.arabnews.com/business/dubai-approves-record-1099bn-budget-for-20272029-3016408",
-   "k": "두바이, 2027~2029년 사상 최대 규모의 1,099억 달러 예산 승인"
+   "t": "Saudi banks lending growth rises 2% in Q3: A&M",
+   "u": "https://www.arabnews.com/finance/saudi-banks-lending-growth-rises-2-in-q3-am-3016413",
+   "k": "사우디아라비아 은행의 대출 증가율, 3분기에 2% 상승: A&M"
   },
   {
    "s": "Straits Times",
@@ -172,9 +172,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "THAI to name Varangkana Luerojvong as first female CEO",
-   "u": "https://www.bangkokpost.com/business/general/3372254/thai-to-name-varangkana-luerojvong-as-first-female-ceo",
-   "k": "THAI, 최초의 여성 CEO로 바랑카나 루에로브옹(Varangkana Luerojvong) 임명 예정"
+   "t": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
+   "u": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
+   "k": "초른부리 호텔, 투모로우랜드 태국 개최 기간 동안 객실 점유율 90% 이상 기록"
   },
   {
    "s": "Euronews",
