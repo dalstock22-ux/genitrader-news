@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:49:04+09:00",
+  "updated": "2026-12-14T18:11:59+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "우리은행, 신규 신용대출 한도 1천만원으로…연말까지 총량 관리",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214151600002",
+      "published": "2026-12-14T17:17:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "코스피 상승폭 축소에 국고채 금리 장기물은 하락(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214144851008",
+      "published": "2026-12-14T17:02:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "이성훈 LH 사장 \"더 빚내 집 사라 할 때 아냐…5년간 100만 가구 공급\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612148643i",
+      "published": "2026-12-14T16:00:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "[특징주] 항공주, 국제 유가 하락에 강세(종합)",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261214031451008",
@@ -59,6 +80,20 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261214128400062",
       "published": "2026-12-14T15:39:47+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 USTR 대표 \"바이든, 韓 반도체 기업의 中 내 증설 방치\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612148556i",
+      "published": "2026-12-14T15:16:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "고분양가에 깐깐해진 청약…입지·브랜드 단지엔 1000 대 1 넘게 몰려",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612148289i",
+      "published": "2026-12-14T12:04:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -107,7 +142,7 @@
       "title": "AI 사용량 80% 장악한 개방형 모델…中 저가 공세에 오픈AI·앤스로픽 위기",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612147471i",
-      "published": "2026-12-14T09:55:41+09:00"
+      "published": "2026-12-14T09:55:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367781",
       "published": "2026-12-13T17:55:33+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"포퓰리즘에 글로벌 재정위기 올 수도…내년 佛대선이 시험대\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367431",
-      "published": "2026-12-13T17:52:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'전·월세 안전판' 민간임대 착공 40% 급감",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367691",
-      "published": "2026-12-13T17:50:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "내년 황·비료·농산물 대란…원자재 충격 더 세게 온다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367441",
-      "published": "2026-12-13T17:49:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "네타냐후 퇴진에 확전 우려 완화, 브렌트유 6% '뚝'…넉달새 최저",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367541",
-      "published": "2026-12-13T17:41:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 올 민간임대 착공 142가구뿐…주거 불안 커진다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367011",
-      "published": "2026-12-13T17:24:49+09:00"
     }
   ]
 }
