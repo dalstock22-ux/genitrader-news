@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:38+09:00",
+ "updated": "2026-12-15T02:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer says these are two stocks to buy for your kids",
-   "u": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-   "k": "짐 크레이머, 자녀를 위해 매수할 주식 두 종목을 꼽다"
+   "t": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "u": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "k": "Google, Muse 및 Dots와 더 나은 경쟁을 위해 Gemini AI 에이전트 개편"
   },
   {
    "s": "CNBC",
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Kristen Welker on prepping for ‘Meet the Press’, exhilarating interviews – and grilling Trump",
+   "t": "Kristen Welker on prepping for Meet the Press, exhilarating interviews – and grilling Trump",
    "u": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
    "k": "크리스틴 웰커가 전하는 '밋 더 프레스' 준비 과정, 흥미진진한 인터뷰, 그리고 트럼프에 대한 날카로운 질문"
   },
   {
    "s": "MarketWatch",
-   "t": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
-   "u": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
-   "k": "앤트로픽에 대한 침묵의 기간이 끝났습니다. 월스트리트 은행들이 AI 거인을 어떻게 평가하고 있는지 알아보세요."
+   "t": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia remained top oil supplier to China, India in October — OPEC",
-   "u": "https://tass.com/economy/2234823",
-   "k": "러시아, 10월에도 중국·인도 최대 석유 공급국 지위 유지 — OPEC"
+   "t": "Serbia declares state of natural disaster after explosion at factory",
+   "u": "https://tass.com/world/2234859",
+   "k": "세르비아, 공장 폭발 사고 후 자연재해 비상사태 선포"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi minister of sports reveals European, American and Gulf to invest in Saudi Pro League clubs",
-   "u": "https://www.arabnews.com/sport/saudi-minister-of-sports-reveals-european-american-and-gulf-to-invest-in-saudi-pro-league-clubs-3016446",
-   "k": "사우디아라비아 스포츠부 장관, 유럽, 미국, 걸프 지역의 사우디 프로 리그 구단 투자 계획 밝혀"
+   "t": "Trump kicks off G20 summit with trade and wars in focus",
+   "u": "https://www.arabnews.com/world/trump-kicks-off-g20-summit-with-trade-and-wars-in-focus-3016458",
+   "k": "트럼프 대통령, 무역과 전쟁에 초점을 맞춘 G20 정상회의 개막"
   },
   {
    "s": "CNA",
@@ -106,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Bitcoin's market cap falls below $1 trillion",
-   "u": "https://economictimes.indiatimes.com/world/business/bitcoin-market-cap-crashes-below-1-trillion-why-peter-schiff-warns-btc-usd-holders-of-record-losses-in-2026/articleshow/136731975.cms",
-   "k": "비트코인 시가총액이 1조 달러 아래로 하락했습니다."
+   "t": "Wall Street's margin debt plunges $88 billion",
+   "u": "https://economictimes.indiatimes.com/world/business/us-margin-debt-falls-a-record-88-billion-in-november-to-1-36-trillion-still-124-above-its-2022-low-is-wall-street-shedding-leverage-or-simply-preparing-for-its-next-market-rally/articleshow/136733341.cms",
+   "k": "월스트리트의 마진 부채가 880억 달러 급감했습니다."
   },
   {
    "s": "CNN",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-   "u": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-   "k": "주요 서비스 중단: Darden, Stanley Black & Decker가 401(k) 서비스 중단을 신고"
+   "t": "Jim Cramer says these are two stocks to buy for your kids",
+   "u": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+   "k": "짐 크레이머, 자녀를 위해 매수할 주식 두 종목을 꼽다"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-   "u": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-   "k": "한 분석가는 네오클라우드가 자금 조달에 어려움을 겪고 있어 엔비디아가 '더 높은 위험'에 처할 수 있다고 말합니다."
+   "t": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
+   "u": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+   "k": "앤트로픽에 대한 침묵의 기간이 끝났습니다. 월스트리트 은행들이 AI 거인을 어떻게 평가하고 있는지 알아보세요."
   },
   {
    "s": "Moscow Times",
@@ -160,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bulgaria opposes extending anti-Russian sanctions for 36 months — Prime Minister",
-   "u": "https://tass.com/world/2234801",
-   "k": "불가리아, 러시아 제재 36개월 연장에 반대 — 총리"
+   "t": "Bank of Russia set dollar rate at 83.48 rubles for December 15",
+   "u": "https://tass.com/economy/2234855",
+   "k": "러시아 중앙은행, 12월 15일 달러 환율을 83.48루블로 고시"
   },
   {
    "s": "Al Jazeera",
@@ -172,9 +172,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi oil supply recovers to 94% of pre-war levels: OPEC",
-   "u": "https://www.arabnews.com/energy/saudi-oil-supply-recovers-to-94-of-pre-war-levels-opec-3016441",
-   "k": "사우디아라비아의 석유 공급, 전쟁 이전 수준의 94%로 회복: OPEC"
+   "t": "Saudi minister of sports reveals European, American and Gulf to invest in Saudi Pro League clubs",
+   "u": "https://www.arabnews.com/sport/saudi-minister-of-sports-reveals-european-american-and-gulf-to-invest-in-saudi-pro-league-clubs-3016446",
+   "k": "사우디아라비아 스포츠부 장관, 유럽, 미국, 걸프 지역의 사우디 프로 리그 구단 투자 계획 밝혀"
   },
   {
    "s": "CNA",
