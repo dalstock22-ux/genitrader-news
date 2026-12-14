@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T00:38+09:00",
+ "updated": "2026-12-15T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Trump, facing backlash, once scrapped plans to host world leaders at his resort. Not this year.",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01WVhKZWdYdnRkd0NPejktRjZyRlBwOHBmY1FsajgyOHFsQlNHVEViTl80a0I0QTFIYUpBN2dwNHVNOTlwTm4xV3ZfUlVkcnJBMWRianVVNUtyX3l6WFRrcW5IcjFTb2Qwck81cDdYZGNyV04tMV9n?oc=5",
-   "k": "트럼프 대통령은 한때 반발에 직면하여 세계 정상들을 자신의 리조트에 초대하려는 계획을 폐기한 적이 있습니다. 하지만 올해는 그렇지 않습니다."
+   "k": "트럼프 대통령은 반발에 직면하자 한때 세계 정상들을 자신의 리조트에 초대하려는 계획을 폐기한 적이 있습니다. 하지만 올해는 그렇지 않습니다."
   },
   {
    "s": "CNN",
@@ -30,7 +30,7 @@
    "s": "CNBC",
    "t": "Invest in gold?: How the market, U.S. dollar and rates will influence 2027 pricing outlook",
    "u": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-   "k": "2027년에 포트폴리오에 금을 추가해야 할까요?"
+   "k": "금에 투자하시겠습니까?: 시장, 미국 달러 및 금리가 2027년 가격 전망에 미치는 영향"
   },
   {
    "s": "CNBC",
@@ -40,15 +40,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Kristen Welker on prepping for ‘Meet the Press’, exhilarating interviews – and grilling Trump",
-   "u": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
-   "k": "크리스틴 웰커가 전하는 '밋 더 프레스' 준비 과정, 흥미진진한 인터뷰, 그리고 트럼프에 대한 날카로운 질문"
+   "t": "Investment platform AJ Bell hit by cyber-attack – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+   "k": "페이스북, 인스타그램, 왓츠앱 서비스 중단 신고; BP, 60년 만에 북해에서 철수 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
    "t": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
    "u": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
-   "k": "이들은 수년 만에 신규 졸업생에게 가장 열악한 시장에서 취업에 성공했습니다. 그들이 성공한 비결을 알아보겠습니다."
+   "k": "이들은 수년 만에 신입 졸업생에게 가장 열악한 시장 중 하나에서 일자리를 얻었습니다. 그들이 어떻게 성공했는지 알아보겠습니다."
   },
   {
    "s": "Moscow Times",
@@ -60,13 +60,13 @@
    "s": "TASS",
    "t": "EU’s mooted 22nd package of sanctions unlikely to close doors to Russian athletes",
    "u": "https://tass.com/sports/2234777",
-   "k": "EU의 22차 제재 패키지, 러시아 선수들에게 문을 닫을 가능성 낮음"
+   "k": "EU의 22차 제재 패키지 논의, 러시아 선수들에게 문을 닫을 가능성은 낮음"
   },
   {
    "s": "Al Jazeera",
    "t": "Galliani elected president of crisis-hit Italian Football Federation",
    "u": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
-   "k": "갈리아니, 위기에 처한 이탈리아 축구 연맹 회장으로 선출"
+   "k": "갈리아니, 위기에 처한 이탈리아 축구협회 회장으로 선출"
   },
   {
    "s": "Arab News",
@@ -76,15 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
-   "u": "https://www.channelnewsasia.com/sport/top-massachusetts-court-bars-kalshi-allowing-sports-bets-prediction-market-6715481",
-   "k": "매사추세츠주 최고 법원, 칼시(Kalshi)의 예측 시장에서 스포츠 베팅 허용 금지"
+   "t": "Chipotle's new AI-powered tool predicts how much food to cook at restaurants",
+   "u": "https://www.channelnewsasia.com/business/chipotles-new-ai-powered-tool-predicts-how-much-food-cook-restaurants-6715561",
+   "k": "Chipotle의 새로운 AI 기반 도구가 레스토랑에서 조리할 음식의 양을 예측합니다."
   },
   {
    "s": "Straits Times",
    "t": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
    "u": "https://www.straitstimes.com/business/micron-apple-and-visa-record-nearly-us12-billion-in-singapore-top-up-tax-charges",
-   "k": "마이크론, 애플, 비자, 싱가포르에서 거의 120억 달러의 추가 세금 부과 기록"
+   "k": "마이크론, 애플, 비자가 싱가포르에서 거의 120억 달러의 추가 세금을 부담"
   },
   {
    "s": "Bangkok Post",
@@ -96,7 +96,7 @@
    "s": "Euronews",
    "t": "Eurostar loses Amsterdam-Paris monopoly as €19 rival launches",
    "u": "https://www.euronews.com/2026/12/14/eurostar-loses-amsterdam-paris-monopoly-as-19-rival-launches",
-   "k": "19유로짜리 경쟁사가 출범하면서 유로스타의 암스테르담-파리 독점 지위 상실"
+   "k": "19유로짜리 경쟁사가 출범하면서 유로스타의 암스테르담-파리 노선 독점 지위 상실"
   },
   {
    "s": "MercoPress",
@@ -112,15 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "India-US trade pact hits the final stretch",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-very-close-to-first-phase-of-trade-deal-but-signing-to-take-time-says-commerce-secretary-rajesh-agarwal/articleshow/136729917.cms",
-   "k": "인도-미국 무역 협정, 최종 단계에 접어들다"
+   "t": "Bitcoin's market cap falls below $1 trillion",
+   "u": "https://economictimes.indiatimes.com/world/business/bitcoin-market-cap-crashes-below-1-trillion-why-peter-schiff-warns-btc-usd-holders-of-record-losses-in-2026/articleshow/136731975.cms",
+   "k": "비트코인 시가총액이 1조 달러 아래로 하락했습니다."
   },
   {
    "s": "CNN",
    "t": "Could hydrogen-electric aviation take off in the luxury market first?",
    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd29XVm1zb0Zod0pXaFpUMkZfMTdrSkpuTWY4dkc1RWhVMVhEY2owaVh2dm95Q3ZHU09ibnJsckRlb0pSaDgzQ2tXcnVRaVQ2anR6c0w4ZVFrcmR6dXRscERGLUxzSmd4SUFiaFROU3Q4SjBWT3Ytc3hkWWF6a3ZwSkFGajl3Rm5JYjY0RE1yWEQtN3M?oc=5",
-   "k": "수소-전기 항공기가 먼저 럭셔리 시장에서 성공을 거둘 수 있을까요?"
+   "k": "수소-전기 항공이 먼저 럭셔리 시장에서 성공을 거둘 수 있을까요?"
   },
   {
    "s": "CNN",
@@ -132,7 +132,7 @@
    "s": "BBC",
    "t": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
    "u": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-   "k": "Meta, Instagram, Facebook, WhatsApp 서비스 중단 후 문제 해결"
+   "k": "Meta, Instagram, Facebook, WhatsApp 서비스 중단 사태 해결"
   },
   {
    "s": "CNBC",
@@ -144,19 +144,19 @@
    "s": "CNBC",
    "t": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
    "u": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "k": "세인트루이스 연방준비은행 총재 무살렘, 인플레이션 통제를 위한 '몇 차례 더' 금리 인상 전망"
+   "k": "세인트루이스 연방준비은행의 무살렘 총재, 인플레이션 통제를 위한 '몇 차례 더' 금리 인상 전망"
   },
   {
    "s": "Guardian",
-   "t": "Is the US economy struggling or booming? Depends on your subway stop",
-   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
-   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
+   "t": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+   "u": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+   "k": "영국 레스토랑 및 펍의 절반이 고객 유치를 위해 크리스마스 메뉴 가격을 인하하거나 동결"
   },
   {
    "s": "MarketWatch",
    "t": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
    "u": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
-   "k": "뇌졸중 예방 약물의 '충격적인' 실패가 여러 바이오제약주에 영향을 미치고 있습니다."
+   "k": "뇌졸중 예방 약물의 '충격적인' 실패가 여러 바이오제약 주식에 영향을 미치고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -174,7 +174,7 @@
    "s": "Al Jazeera",
    "t": "Serbia blast is latest at a European arms factory: What’s going on?",
    "u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
-   "k": "유럽 무기 공장에서 발생한 최근의 세르비아 폭발 사고: 무슨 일이 일어나고 있는 걸까요?"
+   "k": "유럽 무기 공장에서 발생한 세르비아 폭발 사고는 최근 사건입니다. 무슨 일이 일어나고 있는 걸까요?"
   },
   {
    "s": "Arab News",
