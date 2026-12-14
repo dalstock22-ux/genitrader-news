@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:07:59+09:00",
+  "updated": "2026-12-14T10:36:20+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -61,11 +61,25 @@
       "published": "2026-12-14T10:00:02+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "하나증권 \"美장단기 금리차 '제로' 근접…역전 대비 전략 필요\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214030800008",
+      "published": "2026-12-14T09:59:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "AI 사용량 80% 장악한 개방형 모델…中 저가 공세에 오픈AI·앤스로픽 위기",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612147471i",
       "published": "2026-12-14T09:55:41+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[특징주] 삼성전자 '리벨리온 투자' 검토 소식에 관련주 급등",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214049100008",
+      "published": "2026-12-14T09:54:00+09:00"
     },
     {
       "category": "부동산",
@@ -212,7 +226,7 @@
       "title": "매년 치솟는 아파트 분양가…올해 3.3㎡당 평균 5455만원",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121368011",
-      "published": "2026-12-13T18:19:20+09:00"
+      "published": "2026-12-13T18:19:00+09:00"
     },
     {
       "category": "부동산",
@@ -257,6 +271,20 @@
       "published": "2026-12-13T17:50:09+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "내년 황·비료·농산물 대란…원자재 충격 더 세게 온다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367441",
+      "published": "2026-12-13T17:49:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "네타냐후 퇴진에 확전 우려 완화, 브렌트유 6% '뚝'…넉달새 최저",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367541",
+      "published": "2026-12-13T17:41:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "서울 올 민간임대 착공 142가구뿐…주거 불안 커진다",
       "source": "한국경제",
@@ -269,6 +297,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367021",
       "published": "2026-12-13T17:23:58+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "홍지선 \"서울 집값, 안정세 정착됐단 판단 일러…이달 전·월세 대책 발표\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121367031",
+      "published": "2026-12-13T17:23:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612136507i",
       "published": "2026-12-13T15:02:34+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"아들·딸에 집 6채씩 줬다\"…윤문식, 재혼 전 재산 나눈 이유",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121365397",
-      "published": "2026-12-13T14:40:23+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'보모가 7만원짜리 샐러드를?'…힐튼 상속녀도 당황했다는데 [한명현의 오피스로그]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612102939i",
-      "published": "2026-12-13T14:00:02+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "李 \"나라 망치는 불법 투기 행위, 투기이익 이상 환수하겠다\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121364827",
-      "published": "2026-12-13T13:31:30+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "임광현 \"내년 예산 상반기 중 조기 집행…내수 활성화 마중물\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261213026200001",
-      "published": "2026-12-13T12:02:09+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261211161900530",
-      "published": "2026-12-13T12:00:10+09:00"
     }
   ]
 }
