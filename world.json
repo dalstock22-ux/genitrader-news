@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:40+09:00",
+ "updated": "2026-12-14T15:49+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,20 +9,25 @@
    "k": "럿닉이 엔비디아의 거센 비난에 직면하면서 트럼프에게 중대한 한 주가 시작됩니다."
   },
   {
+   "s": "CNN",
+   "t": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR?oc=5"
+  },
+  {
    "s": "BBC",
    "t": "Anthropic boss says 'we don't know how' AI models work",
    "u": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-   "k": "Anthropic의 CEO는 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말합니다."
+   "k": "Anthropic의 CEO가 '우리는 AI 모델이 어떻게 작동하는지 모른다'고 말했습니다."
   },
   {
    "s": "BBC",
    "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
    "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-   "k": "카니 총재, \"캐나다와 인도가 대부분의 양자 관세를 인하하거나 철폐할 것\"이라고 밝혀"
+   "k": "카니 총재, 캐나다와 인도가 대부분의 양국 간 관세를 인하하거나 철폐할 것이라고 밝힘"
   },
   {
    "s": "CNBC",
-   "t": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
+   "t": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
    "u": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
    "k": "Nvidia는 칩 부문에 도움을 주고 가이던스를 낮춰야 한다고 Klay의 아딜 이브라힘이 말합니다."
   },
@@ -30,25 +35,25 @@
    "s": "CNBC",
    "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "k": "'책상 아래로 기어들어가 숨을 필요는 없지만' 야누스 헨더슨 인베스터스(Janus Henderson Investors)가 성장 둔화 우려가 커짐에 따라 강세장 경고를 발령합니다."
+   "k": "'책상 밑으로 기어들어가 숨을 필요는 없지만' 자누스 헨더슨 인베스터스(Janus Henderson Investors), 성장 둔화 우려가 커짐에 따라 강세장 경고 발령"
   },
   {
    "s": "Guardian",
-   "t": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
-   "u": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
-   "k": "힐리 의원, 영국이 나토 목표 달성을 위해 국방비 지출 재정의를 모색할 수 있다고 시사"
+   "t": "Is the US economy struggling or booming? Depends on your subway stop",
+   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+   "k": "미국 경제는 침체되어 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "‘저는 풀타임으로 일합니다’: 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "TASS",
    "t": "AI oversight to be priority of Britain’s G20 presidency in 2027 — PM",
    "u": "https://tass.com/economy/2234389",
-   "k": "2027년 영국 G20 의장국, AI 감독을 우선 과제로 삼을 것 — 영국 총리"
+   "k": "2027년 영국 G20 의장국, AI 감독을 우선 과제로 삼을 것 — 총리"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +69,8 @@
   },
   {
    "s": "CNA",
-   "t": "Japan data centre demand set to double by 2030 amid AI boom, JLL says",
-   "u": "https://www.channelnewsasia.com/business/japan-data-centre-demand-set-double-2030-amid-ai-boom-jll-says-6714426",
-   "k": "JLL, AI 붐 속에서 2030년까지 일본 데이터 센터 수요가 두 배로 증가할 것이라고 밝혀"
+   "t": "Global watchdog calls for more oversight of hedge funds",
+   "u": "https://www.channelnewsasia.com/business/global-watchdog-calls-more-oversight-hedge-funds-6714501"
   },
   {
    "s": "Straits Times",
@@ -102,7 +106,7 @@
    "s": "SCMP",
    "t": "Great Wall Motor’s US$624 million rebate sends shares in Chinese carmakers higher",
    "u": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher",
-   "k": "그레이트 월 모터의 6억 2,400만 달러 규모의 리베이트로 중국 자동차 제조업체들의 주가가 상승했습니다."
+   "k": "그레이트월 모터의 6억 2,400만 달러 규모의 리베이트로 중국 자동차 제조업체들의 주가가 상승했습니다."
   },
   {
    "s": "Economic Times",
@@ -112,21 +116,15 @@
   },
   {
    "s": "CNN",
-   "t": "DNC chooses Philadelphia for 2028 convention",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UW1ITF9od1lqLXQ5SzRWSUNtenVERFJhNWdFVjZjMDFGRng3S1ZqaWFSbEw0c2NISkEybDJpQkdZSEhpcnBXM3g4LVQ4RDQ2dHczTFlabFI0Q2xJVGo0SjVVZ2tsaGhTdVNvYU84VUtoYkJjc0JCSEVxU0s?oc=5",
-   "k": "DNC, 2028년 전당대회 개최지로 필라델피아 선정"
-  },
-  {
-   "s": "CNN",
-   "t": "Former Canadian Prime Minister Paul Martin dies at 88",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SVjNBczE5TTFtQm9WTWtWYmVTdXdyUlhZWWZlYTBOTWNyNFlTWWhoQUM4TllfcV92SzZ2cEtMNm02WDUzVEpTR0ZfenppdG5nZG5PNTJ5Z0RUcFJZVTF1VTJfMVFDUGU0RjlLbkc3Rll1Slc5ZjZRLS1mRDY?oc=5",
-   "k": "전 캐나다 총리 폴 마틴, 향년 88세로 별세"
+   "t": "'No idea how we're going to survive:' hemp brand owner reacts to federal crackdown on hemp THC",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUZTT1hSVGMxVGd0ODZzUk1FMGJ6bElKQWhVRlFZWjRiaXh3UDh6WFJ1QzNJY1FqVGpmcFc0WjVSaVkyTDlDTmZtM1h1SnJCSEZ5clFtYjF3THNjZllsSkdieVQtb08xZEsxNzVHRnItMGxTZ3RmTXEyV25JdkVxaV9MZ0dIZkhqSHhPRDZnQ3VSbDR2S3hBNlllbkNHNUpxRF9MdVJvcDIwMTlBdG9sZFNFcV9GZmI5T2p6cC1XZHhmR2d5VjhWTjlR?oc=5",
+   "k": "'어떻게 살아남을지 모르겠습니다.' 헴프 브랜드 소유주가 헴프 THC에 대한 연방 정부의 단속에 반응하다"
   },
   {
    "s": "BBC",
    "t": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
    "u": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
-   "k": "'물어보는 것 자체가 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
+   "k": "'물어보는 것이 부끄러운 일이 아닙니다': 다투지 않고 크리스마스 저녁 식사 비용을 분담하는 방법"
   },
   {
    "s": "BBC",
@@ -136,9 +134,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-   "u": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-   "k": "Meta 서비스 중단으로 인해 Instagram, Facebook 및 WhatsApp에 장애 발생"
+   "t": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "u": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+   "k": "인도 최대 항공사, 전 세계적인 마이크로소프트 서비스 중단 사태 속 수백 편의 항공편 취소"
   },
   {
    "s": "CNBC",
@@ -148,21 +146,21 @@
   },
   {
    "s": "Guardian",
-   "t": "How to mitigate the impact of datacentres | Letters",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
-   "k": "데이터센터의 영향 완화 방법 | 서한"
+   "t": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+   "u": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+   "k": "할머니의 레시피를 망치는 것은 무엇일까요? 아마도 월스트리트일 것입니다."
   },
   {
    "s": "MarketWatch",
    "t": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
    "u": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "k": "저는 손주들이 25살이 되면 돈을 주고, 나머지는 제가 죽을 때 주려고 합니다. 이게 좋은 계획일까요?"
+   "k": "저는 68세이며 손주들이 25세가 되면 용돈을 주고, 나머지는 제가 죽을 때 줄 겁니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "TASS",
    "t": "Retail investors put nearly $24 bln into bonds on MOEX in 11 months",
    "u": "https://tass.com/economy/2234379",
-   "k": "개인 투자자들이 11개월 동안 MOEX 채권에 약 240억 달러를 투자했습니다."
+   "k": "개인 투자자, 11개월 동안 MOEX 채권에 약 240억 달러 투자"
   },
   {
    "s": "Al Jazeera",
@@ -174,13 +172,13 @@
    "s": "Arab News",
    "t": "Man Utd misery mounts after Palace loss, rampant Arsenal end winless run",
    "u": "https://www.arabnews.com/football/man-utd-misery-mounts-after-palace-loss-rampant-arsenal-end-winless-run-3016369",
-   "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진을 끝내고 대승"
+   "k": "맨유, 팰리스에 패배하며 고통 가중... 아스널, 무승 행진 마침표"
   },
   {
    "s": "CNA",
-   "t": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-   "u": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296",
-   "k": "한국, 외국 경쟁사에 맞서 자체 개발한 무료 AI 서비스 출시 예정"
+   "t": "Japan data centre demand set to double by 2030 amid AI boom, JLL says",
+   "u": "https://www.channelnewsasia.com/business/japan-data-centre-demand-set-double-2030-amid-ai-boom-jll-says-6714426",
+   "k": "JLL, AI 붐 속에서 2030년까지 일본 데이터 센터 수요가 2배로 증가할 것이라고 전망"
   }
  ]
 }
