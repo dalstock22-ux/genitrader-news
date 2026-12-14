@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-15T07:38+09:00",
+ "updated": "2026-12-15T08:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Ivanka Trump, firmly out of her father’s political orbit, declines UN post",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QRlRsYXgyV0pSemJxbUZsSkVZN3RWV3ljcmRCamV6Mzl0WGc0RzFka3plUk1rWXpfWWU5VDRQTm5oYmF0WThMTzN5LWhWc1hJWWRDeV9fMTdzaHE3N2o2ZGRoLTRER1FvWkJlVXBlYWh0b1hW?oc=5",
-   "k": "이방카 트럼프, 아버지의 유엔 대사 후보 지명에 \"관심 없다\"고 밝혀"
-  },
-  {
-   "s": "CNN",
-   "t": "The issues where Democrats could try to get Republicans on board for veto-proof majorities",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FNGNzd0J2OGVuaVVaMjRQVWpxY3JxT185M1haNUplSVNwbVdHaTM2c0pDVzB4TVZITHIwd2FxNFV2MEtmV2hkLVVIVlloOF9mMFpET2RSdEN3SWdweERKR2xfLVp2STZrYld1VHFIX1Y4Snd6ck5DMw?oc=5",
-   "k": "민주당이 공화당의 동의를 얻어 거부권 행사 방지 다수결을 확보할 수 있는 사안"
+   "t": "12 Republican states join Trump critics to sue administration over prediction markets",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlJleHZEeC1aSmo0TjB4TG9yemtNVEdhRGVZeWwyRlh6WWxXeDE0VE5vaWtGNW9hZFFCb3o5X2FCcWpBbFhOU0dIdDhPX21oOUYyejRLcGw4YTYwSWZYYlZPVjVYdDZlYkppZV9XLWUtY1NPTFNZd0ZvbVVsY2cxV253?oc=5",
+   "k": "12개 공화당 주가 트럼프 비판자들과 함께 행정부를 상대로 예측 시장 소송을 제기하다"
   },
   {
    "s": "BBC",
@@ -25,18 +19,6 @@
    "t": "Should India's bank customers be worried about their money?",
    "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
    "k": "인도의 은행 고객들은 자신의 돈에 대해 걱정해야 할까요?"
-  },
-  {
-   "s": "CNBC",
-   "t": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-   "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "k": "오라클 주가, 실적 호조와 클라우드 매출 80% 급증에 힘입어 급등"
-  },
-  {
-   "s": "CNBC",
-   "t": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-   "u": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-   "k": "JP모건 체이스 M&A 책임자, 내년 AI 인프라 지출이 한계에 도달할 수 있다고 밝혀"
   },
   {
    "s": "Guardian",
@@ -64,14 +46,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Finnish president warns of ‘AI catastrophe’ at G20",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
-   "k": "핀란드 대통령, G20에서 'AI 재앙'에 대해 경고"
+   "t": "Qatar’s PM says country is committed to being an investor and mediator",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss",
+   "k": "카타르 총리, 카타르가 투자국이자 중재국이 될 것을 약속한다고 밝혀"
   },
   {
    "s": "Arab News",
    "t": "Google launches Gemini AI assistant to handle emails and errands",
-   "u": "https://www.arabnews.com/world/google-launches-gemini-ai-assistant-to-handle-emails-and-errands-3016492"
+   "u": "https://www.arabnews.com/world/google-launches-gemini-ai-assistant-to-handle-emails-and-errands-3016492",
+   "k": "Google, 이메일 및 기타 업무를 처리하는 Gemini AI 어시스턴트 출시"
   },
   {
    "s": "CNA",
@@ -82,7 +65,8 @@
   {
    "s": "Straits Times",
    "t": "Wall Street indexes fall 1% as AI concerns persist",
-   "u": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+   "u": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+   "k": "AI 우려가 지속되면서 월스트리트 지수가 1% 하락했습니다."
   },
   {
    "s": "Bangkok Post",
@@ -99,7 +83,8 @@
   {
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
-   "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
   },
   {
    "s": "SCMP",
@@ -115,26 +100,21 @@
   },
   {
    "s": "CNN",
-   "t": "17-year-old pleads not guilty, will be tried as adult in death of Chinese chef",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkI1OHRsVUlBVUJ6NU50LXBWTi1mMllpYjEtcVRWM1dPYTJzaUJjOGlxQ2hqSG5IZk9CcHI3eVNXemllMFZlaUpVdmRkMTdqZGx3WlB1cGR6TTFKS0tMVXFrQUtTQWJubE96UVVtMllIVzg1dG9hR2k2eFRvSnNIMG8yZVhfM3k2NFhtV0RNTUpyNU1jdjlz?oc=5",
-   "k": "17세 소년, 중국인 셰프 사망 사건에서 무죄를 주장하며 성인으로 재판받을 예정"
+   "t": "Ivanka Trump, firmly out of her father’s political orbit, declines UN post",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QRlRsYXgyV0pSemJxbUZsSkVZN3RWV3ljcmRCamV6Mzl0WGc0RzFka3plUk1rWXpfWWU5VDRQTm5oYmF0WThMTzN5LWhWc1hJWWRDeV9fMTdzaHE3N2o2ZGRoLTRER1FvWkJlVXBlYWh0b1hW?oc=5",
+   "k": "이방카 트럼프, 아버지의 유엔 대사 후보 지명에 \"관심 없다\"고 밝혀"
+  },
+  {
+   "s": "CNN",
+   "t": "The issues where Democrats could try to get Republicans on board for veto-proof majorities",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FNGNzd0J2OGVuaVVaMjRQVWpxY3JxT185M1haNUplSVNwbVdHaTM2c0pDVzB4TVZITHIwd2FxNFV2MEtmV2hkLVVIVlloOF9mMFpET2RSdEN3SWdweERKR2xfLVp2STZrYld1VHFIX1Y4Snd6ck5DMw?oc=5",
+   "k": "민주당이 공화당의 동의를 얻어 거부권 행사 방지 다수결을 확보할 수 있는 사안"
   },
   {
    "s": "BBC",
    "t": "Trade wars, real wars and the economics of the G20",
    "u": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o",
    "k": "무역 전쟁, 실제 전쟁, 그리고 G20의 경제"
-  },
-  {
-   "s": "CNBC",
-   "t": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-   "u": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
-  },
-  {
-   "s": "CNBC",
-   "t": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "u": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "k": "세인트루이스 연방준비은행 총재 무살렘, 인플레이션 통제를 위한 '몇 차례 더' 금리 인상 전망"
   },
   {
    "s": "Guardian",
@@ -162,9 +142,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Former politicians to be investigated over Beirut port explosion",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-   "k": "베이루트 항구 폭발 사건과 관련해 전직 정치인들에 대한 수사 예정"
+   "t": "Finnish president warns of ‘AI catastrophe’ at G20",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+   "k": "핀란드 대통령, G20에서 'AI 재앙'에 대해 경고"
   },
   {
    "s": "Arab News",
@@ -177,6 +157,30 @@
    "t": "Commentary: From smart glasses to wireless earphones, AI cheating forces South Korea to redesign national exams",
    "u": "https://www.channelnewsasia.com/commentary/ai-cheating-south-korea-national-exam-suneung-smart-glasses-6714736",
    "k": "해설: 스마트 안경부터 무선 이어폰까지, AI 부정행위로 인해 한국이 국가시험 방식을 전면 개편하다"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Billionaire Warren Buffett’s will sets aside money for all the longtime employees at his HQ",
+   "u": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
+   "k": "억만장자 워런 버핏의 유언장에는 본사에서 오랫동안 근무한 모든 직원들을 위한 자금이 마련되어 있습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
+   "u": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
+   "k": "초른부리 호텔, 투모로우랜드 태국 개최 기간 동안 객실 점유율 90% 이상 기록"
+  },
+  {
+   "s": "Euronews",
+   "t": "ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows",
+   "u": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows",
+   "k": "ECB, 다리와 창문 대신 강과 새가 그려진 새로운 유로 지폐 공개"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Palace warned Luxembourg over Andrew's bankers' North Korea links, BBC reports",
+   "u": "https://en.mercopress.com/2026/12/14/palace-warned-luxembourg-over-andrew-s-bankers-north-korea-links-bbc-reports?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "BBC 보도에 따르면, 왕실이 앤드루 왕자의 은행가들이 북한과 연관되어 있다는 사실에 대해 룩셈부르크에 경고했다고 합니다."
   }
  ]
 }
