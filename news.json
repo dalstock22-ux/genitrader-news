@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:38:13+09:00",
+  "updated": "2026-12-15T01:38:29+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,13 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "고팍스, 입출금 재개 위해 가상자산 지갑 교체 작업 착수",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214175300002",
+      "published": "2026-12-14T21:43:06+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "65세 이상 10명 중 3명, 나이 때문에 집 못 구해…고독사 때문?",
       "source": "한국경제",
@@ -87,6 +94,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121493391",
       "published": "2026-12-14T18:28:17+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "GC녹십자 계열사 대표, 직원들에 폭언 논란…\"사실관계 확인중\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214163000017",
+      "published": "2026-12-14T18:11:05+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121367791",
       "published": "2026-12-13T18:27:26+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367211",
-      "published": "2026-12-13T18:26:31+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"韓 중동 건설 신화 잘 알아…AI·로봇·방산으로 협력 이어가자\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121367221",
-      "published": "2026-12-13T18:25:43+09:00"
     }
   ]
 }
