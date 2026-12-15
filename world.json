@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:08+09:00",
+ "updated": "2026-12-16T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,8 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
-   "u": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html"
+   "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "k": "머스크의 전기차 제조업체 테슬라가 운전자 보조 시스템에 대한 EU 승인을 받으면서 테슬라 주가가 상승했습니다."
   },
   {
    "s": "CNBC",
@@ -39,8 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-   "u": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories"
+   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
   },
   {
    "s": "Moscow Times",
@@ -50,8 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "AI, healthcare are promising areas of Russia-India cooperation — Sber",
-   "u": "https://tass.com/economy/2235537"
+   "t": "Putin highlights importance of continuity in all spheres, from sports to politics",
+   "u": "https://tass.com/politics/2235551",
+   "k": "푸틴 대통령, 스포츠부터 정치까지 모든 분야에서 연속성의 중요성 강조"
   },
   {
    "s": "Al Jazeera",
@@ -67,15 +70,21 @@
   },
   {
    "s": "CNA",
-   "t": "Swiss-based Terra Quantum pushes $3.5 billion listing into 2027",
-   "u": "https://www.channelnewsasia.com/business/swiss-based-terra-quantum-pushes-35-billion-listing-2027-6718111",
-   "k": "스위스에 본사를 둔 Terra Quantum, 35억 달러 규모의 상장을 2027년으로 연기"
+   "t": "Coinbase launches US stock 'perps' as it takes on exchange operators",
+   "u": "https://www.channelnewsasia.com/business/coinbase-launches-us-stock-perps-it-takes-exchange-operators-6718231",
+   "k": "코인베이스, 거래소 운영사에 맞서 미국 주식 '무기한 선물' 출시"
   },
   {
    "s": "Straits Times",
    "t": "Armani close to stake sale to L’Oreal, Essilux, valuing group at $7.4 billion, sources say",
    "u": "https://www.straitstimes.com/business/armani-close-to-stake-sale-to-loreal-essilux-valuing-group-at-7-4-billion-sources-say",
    "k": "소식통에 따르면, 아르마니가 L'Oreal, Essilux에 지분 매각을 앞두고 있으며, 그룹 가치는 74억 달러에 달한다고 합니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Thailand expects smaller budget deficit in 2028",
+   "u": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
+   "k": "태국, 2028년 예산 적자 감소 전망"
   },
   {
    "s": "Euronews",
@@ -103,8 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "US producer price inflation eases to 0.1% in Nov",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-producer-prices-inflation-eases-to-0-1-in-november-as-energy-costs-fall/articleshow/136764080.cms"
+   "t": "Is the US heading towards a 2008-like housing crisis?",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-housing-market-vs-2008-financial-crisis-are-rising-mortgage-defaults-and-falling-home-sales-warning-signs-of-another-crash/articleshow/136765234.cms",
+   "k": "미국은 2008년과 같은 주택 위기를 향해 가고 있는 걸까요?"
   },
   {
    "s": "CNN",
@@ -114,9 +124,9 @@
   },
   {
    "s": "CNN",
-   "t": "How Akunna Cook is shaping Africa’s next narrative",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
-   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
+   "t": "Tech outages could freeze the US economy, Fed official warns",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUW41cjM4eklDUjNha2ZnTTJnWWN6RDRHNUdCOS05WTJQN01SdWhfQ0FtU19HUXZqUGE3YXFCMzlJc01TRGxKWE9SMzZoZV8xUm02SmZzN1lwQjd1MEEzNDJ1emxGRFFMX29hcllJc1U?oc=5",
+   "k": "연준 관계자, 기술 중단이 미국 경제를 동결시킬 수 있다고 경고"
   },
   {
    "s": "BBC",
@@ -126,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "u": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "k": "화이자, 특허 만료로 인한 50억 달러 손실을 예상하며 2027년 전망치를 낮게 제시"
+   "t": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+   "u": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+   "k": "부동산 전략: 스타트업이 기존 사무실 건물, 호텔, 창고 내부에 미니 데이터 센터를 설치하기 위해 4,100만 달러를 조달했습니다."
   },
   {
    "s": "CNBC",
@@ -144,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-   "u": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
-   "k": "앤트로픽과 OpenAI가 막대한 금액을 지출함에 따라, 브로드컴의 주식이 이 애널리스트의 최고 칩 선택이 되었습니다."
+   "t": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
   },
   {
    "s": "Moscow Times",
@@ -156,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia sets dollar rate at 83.36 rubles for December 16",
-   "u": "https://tass.com/economy/2235499",
-   "k": "러시아 중앙은행, 12월 16일 달러 환율을 83.36루블로 설정"
+   "t": "Trade turnover between Russia, Uzbekistan reaches $9.7 bln in 9M — first deputy PM",
+   "u": "https://tass.com/economy/2235553",
+   "k": "러시아와 우즈베키스탄 간 교역액, 9개월 만에 97억 달러에 달해 — 부총리 1인자"
   },
   {
    "s": "Al Jazeera",
@@ -171,11 +181,6 @@
    "t": "Saudi Arabia advances localization to boost power sector exports",
    "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-advances-localization-to-boost-power-sector-exports-3016561",
    "k": "사우디아라비아, 전력 부문 수출을 늘리기 위해 현지화 추진"
-  },
-  {
-   "s": "CNA",
-   "t": "Oracle jumps as cloud growth, funding ease AI worries",
-   "u": "https://www.channelnewsasia.com/business/oracle-jumps-cloud-growth-funding-ease-ai-worries-6718011"
   }
  ]
 }
