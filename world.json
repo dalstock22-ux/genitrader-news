@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:08+09:00",
+ "updated": "2026-12-15T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,21 +46,14 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why Oracle’s earnings beat could bring good news for the AI trade",
-   "u": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-   "k": "오라클의 실적 호조가 AI 관련주에 호재가 될 수 있는 이유"
+   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Russia Bans LPG Exports for Non-Producers",
-   "u": "https://www.themoscowtimes.com/2026/12/15/russia-bans-lpg-exports-for-non-producers-a812525",
-   "k": "러시아, 비생산자 LPG 수출 금지"
-  },
-  {
-   "s": "TASS",
-   "t": "Russian Cabinet temporarily bans LPG exports for nonproducers",
-   "u": "https://tass.com/economy/2235253",
-   "k": "러시아 내각, 비생산자에 대한 LPG 수출 일시 금지"
+   "t": "Deadly Gas Explosion Partially Collapses Apartment Building in Sverdlovsk Region",
+   "u": "https://www.themoscowtimes.com/2026/12/15/deadly-gas-explosion-partially-collapses-apartment-building-in-sverdlovsk-region-a812526"
   },
   {
    "s": "Al Jazeera",
@@ -76,15 +69,13 @@
   },
   {
    "s": "CNA",
-   "t": "Global investors stay bullish in December despite AI fears, BofA survey shows",
-   "u": "https://www.channelnewsasia.com/business/global-investors-stay-bullish-in-december-despite-ai-fears-bofa-survey-shows-6717356",
-   "k": "BofA 설문조사에 따르면, AI에 대한 우려에도 불구하고 12월 글로벌 투자자들은 강세장을 유지하고 있습니다."
+   "t": "French competition watchdog fines Meta €275 million for abusing position in online ad market",
+   "u": "https://www.channelnewsasia.com/business/french-competition-watchdog-fines-meta-eu275-million-abusing-position-in-online-ad-market-6717456"
   },
   {
    "s": "Straits Times",
-   "t": "Singapore REITs are down nearly 20% amid higher interest rates in 2026. Should investors still buy?",
-   "u": "https://www.straitstimes.com/business/singapore-reits-are-down-nearly-20-amid-higher-interest-rates-in-2026-should-investors-still-buy",
-   "k": "2026년 금리 인상에 따라 싱가포르 부동산 투자 신탁(REIT)이 거의 20% 하락했습니다. 투자자들은 여전히 매수해야 할까요?"
+   "t": "Chinese executive Shuwei Shao resigns after US accusations of chip smuggling",
+   "u": "https://www.straitstimes.com/business/chinese-executive-shuwei-shao-resigns-after-us-accusations-of-chip-smuggling"
   },
   {
    "s": "Bangkok Post",
@@ -112,15 +103,13 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong Gold Exchange enlists Ant Bank Macau chairman ahead of digital platform roll-out",
-   "u": "https://www.scmp.com/business/commodities/article/3378155/hong-kong-gold-exchange-enlists-ant-bank-macau-chairman-ahead-digital-platform-roll-out",
-   "k": "홍콩 금 거래소, 디지털 플랫폼 출시를 앞두고 앤트뱅크 마카오(Ant Bank Macau) 회장 영입"
+   "t": "ICC partners with HKMA to set up trade finance hub in Hong Kong",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378180/icc-partners-hkma-set-trade-finance-hub-hong-kong"
   },
   {
    "s": "Economic Times",
-   "t": "India bargains its way into mega markets",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-narendra-modi-donald-trump-sign-bilateral-trade-agreement-india-bargains-its-way-into-mega-markets-now-comes-the-harder-part/articleshow/136752268.cms",
-   "k": "인도, 메가 마켓 진출을 위한 협상"
+   "t": "Gadkari has a plan to generate 10 cr jobs by 2031",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkari-has-a-plan-to-generate-10-crore-jobs-by-2031-but-says-states-uts-must-get-on-board-with-these-rules-to-make-it-happen/articleshow/136753185.cms"
   },
   {
    "s": "CNN",
@@ -142,9 +131,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "u": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-   "k": "젠슨 황이 CEO로 복귀한 이후 엔비디아 주가는 모든 상승분을 상쇄했습니다."
+   "t": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "u": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html"
   },
   {
    "s": "CNBC",
@@ -160,27 +148,32 @@
   },
   {
    "s": "MarketWatch",
-   "t": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-   "u": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
-   "k": "유럽의 성공적인 헤지펀드가 선정한 상위 5개 주식과 이 펀드가 공매도하고 있는 고공행진 중인 제약주"
+   "t": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+   "u": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
-   "t": "Kremlin Awaits U.S. Response to Proposal for Joint Ukraine Reconstruction Fund",
-   "u": "https://www.themoscowtimes.com/2026/12/14/kremlin-awaits-us-response-to-proposal-for-joint-ukraine-reconstruction-fund-a812520",
-   "k": "크렘린, 우크라이나 공동 재건 기금 제안에 대한 미국의 답변을 기다려"
-  },
-  {
-   "s": "TASS",
-   "t": "Death toll from Serbian explosives factory blast rises to 15 — newspaper",
-   "u": "https://tass.com/society/2235257",
-   "k": "세르비아 폭발물 공장 폭발로 인한 사망자 수가 15명으로 증가 — 신문 보도"
+   "t": "Russia Bans LPG Exports for Non-Producers",
+   "u": "https://www.themoscowtimes.com/2026/12/15/russia-bans-lpg-exports-for-non-producers-a812525",
+   "k": "러시아, 비생산자 LPG 수출 금지"
   },
   {
    "s": "Al Jazeera",
    "t": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
    "u": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
    "k": "G20 정상회의 개막, 우크라이나 전쟁과 국제 무역 문제로 정상들 간 의견 분열"
+  },
+  {
+   "s": "Arab News",
+   "t": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+   "u": "https://www.arabnews.com/energy/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-3016507",
+   "k": "사우디아라비아의 감산에도 불구하고 공급 과잉 우려로 유가 하락"
+  },
+  {
+   "s": "CNA",
+   "t": "Global investors stay bullish in December despite AI fears, BofA survey shows",
+   "u": "https://www.channelnewsasia.com/business/global-investors-stay-bullish-in-december-despite-ai-fears-bofa-survey-shows-6717356",
+   "k": "BofA 설문조사에 따르면, AI에 대한 우려에도 불구하고 12월 글로벌 투자자들은 강세장을 유지하고 있습니다."
   }
  ]
 }
