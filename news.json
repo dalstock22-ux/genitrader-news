@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:37:59+09:00",
+  "updated": "2026-12-15T09:43:45+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "세인트루이스 연은 총재 \"내년 봄까지 금리 추가 인상\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215049000009",
+      "published": "2026-12-15T09:35:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "코스피, 장초반 1%대 하락 5,100선 하회…코스닥 보합(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215038851008",
+      "published": "2026-12-15T09:31:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "골드만삭스 \"미국 침체 확률 20%\"…성장률 전망도 하향",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121502347",
+      "published": "2026-12-15T09:30:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "모태펀드도 초기기업 투자 위축…청산 지연에 2조원 넘게 묶여",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261214153900030",
@@ -59,6 +80,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261214120800002",
       "published": "2026-12-15T06:13:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 \"美 공장 없으면 불이익\" vs 시진핑 \"보호주의 안 돼\"…G20 정면충돌",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121596747",
+      "published": "2026-12-15T06:08:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -163,7 +191,7 @@
       "title": "내년 4만5000가구 재건축 가능해진다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121493421",
-      "published": "2026-12-14T18:29:07+09:00"
+      "published": "2026-12-14T18:29:00+09:00"
     },
     {
       "category": "부동산",
@@ -191,7 +219,7 @@
       "title": "\"빚내 집 사라할 때 아냐…5년간 100만 가구 공급\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121493451",
-      "published": "2026-12-14T18:26:22+09:00"
+      "published": "2026-12-14T18:26:00+09:00"
     },
     {
       "category": "부동산",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261214031451008",
       "published": "2026-12-14T15:40:29+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "월 임대료 '최저 3만7천원'…홍천에 청년 채움 주택 80호",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214128400062",
-      "published": "2026-12-14T15:39:47+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 USTR 대표 \"바이든, 韓 반도체 기업의 中 내 증설 방치\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612148556i",
-      "published": "2026-12-14T15:16:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "고분양가에 깐깐해진 청약…입지·브랜드 단지엔 1000 대 1 넘게 몰려",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612148289i",
-      "published": "2026-12-14T12:04:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 대체로 상승 …3년물 장중 연 3.562%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214083500008",
-      "published": "2026-12-14T11:42:00+09:00"
     }
   ]
 }
