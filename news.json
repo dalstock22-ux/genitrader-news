@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:38:05+09:00",
+  "updated": "2026-12-16T06:08:10+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,27 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "서울시, 청년 일하기 좋은 중소기업 42곳 신규 인증",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215165800004",
+      "published": "2026-12-16T06:00:10+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "서울시복지재단, 3년간 금융취약 청년 2천398명에 교육 지원",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215173300004",
+      "published": "2026-12-16T06:00:05+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "한층 과감해진 시진핑, 힘 빠진 트럼프...中 과잉생산·환율조작 지적 못할 듯[이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612152090i",
+      "published": "2026-12-16T05:00:03+09:00"
+    },
     {
       "category": "해외시장",
       "title": "'자율주행' 테슬라, 유럽 전역 달린다",
@@ -146,6 +167,13 @@
     },
     {
       "category": "해외시장",
+      "title": "韓 어뢰발사관 밀반출 의혹에 대만 \"노코멘트\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121519601",
+      "published": "2026-12-15T18:04:44+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "재고 쌓인 스텔란티스, 북미 공장 올스톱",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121519021",
@@ -222,6 +250,20 @@
       "published": "2026-12-15T17:24:19+09:00"
     },
     {
+      "category": "부동산",
+      "title": "판커진 도시정비 시장…64조원 중 '빅3'가 절반 차지",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121517921",
+      "published": "2026-12-15T17:23:34+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "지난달 서울 토지거래허가 신청 '최저'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121517901",
+      "published": "2026-12-15T17:22:52+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "\"현 집행부 선거 개입 중단하라\"…중기중앙회장 선거 앞두고 공정성 논란",
       "source": "한국경제",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261215038851008",
       "published": "2026-12-15T09:31:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "골드만삭스 \"미국 침체 확률 20%\"…성장률 전망도 하향",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121502347",
-      "published": "2026-12-15T09:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "모태펀드도 초기기업 투자 위축…청산 지연에 2조원 넘게 묶여",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214153900030",
-      "published": "2026-12-15T06:31:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214120800002",
-      "published": "2026-12-15T06:13:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 \"美 공장 없으면 불이익\" vs 시진핑 \"보호주의 안 돼\"…G20 정면충돌",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121596747",
-      "published": "2026-12-15T06:08:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "저축은행 4.3%·지방은행 4.2%…다시 늘어난 연 4%대 예금",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612149614i",
-      "published": "2026-12-15T01:36:08+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "트럼프에 줄섰던 美CEO들…변신하거나 변호사 찾거나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612159633i",
-      "published": "2026-12-15T01:30:43+09:00"
     }
   ]
 }
