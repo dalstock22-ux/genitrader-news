@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:38:06+09:00",
+  "updated": "2026-12-16T04:38:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,13 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "'자율주행' 테슬라, 유럽 전역 달린다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121522141",
+      "published": "2026-12-16T01:23:24+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의 개장전 요것만]",
       "source": "한국경제",
@@ -68,11 +75,25 @@
       "published": "2026-12-15T23:02:41+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "[속보] 美 11월 생산자물가 전년대비 5.7%↑…시장 예상치 하회",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121522257",
+      "published": "2026-12-15T22:53:15+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "샤워실에 펜이 왜?…소름 돋는 70대 청소부에 명문대 뒤집혔다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121522107",
       "published": "2026-12-15T22:50:50+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "테슬라, EU서 자율주행 돌파구…27개 회원국서 핸즈프리 승인",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612152207i",
+      "published": "2026-12-15T22:21:54+09:00"
     },
     {
       "category": "해외시장",
@@ -101,6 +122,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261215181400030",
       "published": "2026-12-15T20:48:36+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "한국인 대마도 '스시자로' 싹쓸이에 결국 日정부 나섰다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121521037",
+      "published": "2026-12-15T19:20:51+09:00"
     },
     {
       "category": "해외시장",
@@ -164,6 +192,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121518201",
       "published": "2026-12-15T17:29:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'3억이면 구했던 전셋집이 4.4억'…세종시에 무슨 일이",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121517881",
+      "published": "2026-12-15T17:25:27+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "수도권 중위 전셋값 3억 돌파",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121517891",
+      "published": "2026-12-15T17:24:19+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612159621i",
       "published": "2026-12-15T00:17:25+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "스마트폰 불황에도 \"아이폰은 달라\"…씨티 애플 목표가 상향",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612149605i",
-      "published": "2026-12-14T23:44:20+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "선로 추락한 남성 구했다…한국인 청년 용기에 독일 '감동'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121496047",
-      "published": "2026-12-14T23:28:18+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "AI 무장한 해커 2명에 美 정부기관 80곳 뚫렸다…NASA·핵연구시설까지",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612149599i",
-      "published": "2026-12-14T23:16:19+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "문 닫은 英 이케아 매장서 마라톤…대기표만 1000장 뽑아",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121496007",
-      "published": "2026-12-14T23:13:42+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"큰 차 준비하세요\"…G20 정상들에 트럼프가 준비한 선물",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121495947",
-      "published": "2026-12-14T23:04:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "고팍스, 입출금 재개 위해 가상자산 지갑 교체 작업 착수",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214175300002",
-      "published": "2026-12-14T21:43:06+09:00"
     }
   ]
 }
