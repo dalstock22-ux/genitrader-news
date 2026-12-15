@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T11:40+09:00",
+ "updated": "2026-12-15T12:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXBoaXQ2TzVkR2FxdHdEM2dIa3I0R1dnYWRleHZPdkoxRTBfUTh0SC05ajRza3BvaVd5bFFDNnppUllESm41Ymt1UUxoV3paN3NDZFJKbjcza3RCaXMwRlU3MHdKYWFySGQ2N3NqZGtyaVZvQjFZd0hmSjI3UTBpV2JiNA?oc=5",
-   "k": "억만장자 워런 버핏, 가족과 본사에서 오랫동안 근무한 모든 직원에게 유산을 남기다"
+   "k": "억만장자 워런 버핏, 가족과 본사에서 오래 근무한 모든 직원에게 유산을 남기다"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "Guardian",
-   "t": "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley",
-   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
-   "k": "BP의 철수 후 버넘에게 남은 질문: 북해에서 얼마나 많은 배럴을 원하십니까? | 닐스 프랫리(Nils Pratley)"
+   "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+   "k": "백악관, 연준 이사 해임 시도 계속되는 가운데 리사 쿡에 대한 청문회 개최"
   },
   {
    "s": "MarketWatch",
@@ -42,13 +42,13 @@
    "s": "TASS",
    "t": "Dual US-Russian citizen indicted for conspiring to violate sanctions",
    "u": "https://tass.com/society/2235053",
-   "k": "미국-러시아 이중 국적자가 제재 위반 음모 혐의로 기소됨"
+   "k": "미국-러시아 이중 국적자가 제재 위반 공모 혐의로 기소됨"
   },
   {
    "s": "Al Jazeera",
-   "t": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-   "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
-   "k": "세네갈의 파예 대통령, IMF 구제금융을 위해 의회를 거치지 않고 2027년 예산안을 제정하다"
+   "t": "Going days without food: Inside South Sudan’s hunger crisis",
+   "u": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+   "k": "며칠 동안 굶주림에 시달리는 사람들: 남수단의 기아 위기 현장"
   },
   {
    "s": "Arab News",
@@ -58,15 +58,15 @@
   },
   {
    "s": "CNA",
-   "t": "Macquarie Technology signs Anthropic lease for $709.5 million data centre; shares jump",
-   "u": "https://www.channelnewsasia.com/business/macquarie-technology-signs-anthropic-lease-7095-million-data-centre-shares-jump-6716441",
-   "k": "맥쿼리 테크놀로지, 7억 950만 달러 규모의 데이터 센터에 대한 앤트로픽 임대 계약 체결, 주가 급등"
+   "t": "Bank of Japan set to hike rates to 31-year high, signal more to come",
+   "u": "https://www.channelnewsasia.com/business/bank-japan-set-hike-rates-31-year-high-signal-more-come-6716546",
+   "k": "일본은행, 31년 만에 최고 수준으로 금리 인상 예정, 추가 인상 신호"
   },
   {
    "s": "Straits Times",
    "t": "SK Hynix to build semiconductor facility in Japan: Report",
    "u": "https://www.straitstimes.com/business/sk-hynix-to-build-semiconductor-facility-in-japan-report",
-   "k": "SK하이닉스, 일본에 반도체 공장 건설 예정: 보도"
+   "k": "SK하이닉스, 일본에 반도체 공장 건설: 보도"
   },
   {
    "s": "Bangkok Post",
@@ -78,13 +78,13 @@
    "s": "Euronews",
    "t": "MEPs back ‘Made in Europe’ car rules despite Chinese retaliation threats",
    "u": "https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats",
-   "k": "유럽의회 의원들, 중국의 보복 위협에도 불구하고 '메이드 인 유럽' 자동차 규정 지지"
+   "k": "유럽연합(EU) 의원들, 중국의 보복 위협에도 불구하고 '메이드 인 유럽' 자동차 규정 지지"
   },
   {
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
+   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
   },
   {
    "s": "Buenos Aires Times",
@@ -94,9 +94,9 @@
   },
   {
    "s": "SCMP",
-   "t": "China’s clothing line Tanboer opened flat at trading debut, raised US$78.3 million in IPO",
-   "u": "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo",
-   "k": "중국 의류 브랜드 탄보얼, 상장 첫날 보합세로 출발하며 IPO를 통해 7,830만 달러 조달"
+   "t": "Hong Kong banks resume retail shop mortgages after 2-year freeze as valuations bottom out",
+   "u": "https://www.scmp.com/business/article/3377967/hong-kong-banks-resume-retail-shop-mortgages-after-two-year-freeze-valuations-bottom-out",
+   "k": "홍콩 은행들이 부동산 가격이 바닥을 친 가운데 2년 만에 소매점 모기지 대출을 재개했습니다."
   },
   {
    "s": "Economic Times",
@@ -106,27 +106,21 @@
   },
   {
    "s": "CNN",
-   "t": "Video from May shows youngest suspect in subway death punching a girl at school",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUXBURzlXOGRWdENRODZGNjlvN3gxQWZCTUl3REFMamszWmRPUl9WYjlHSVlkeGY5c1pfUTZVM3N3bzl3UEQ1QkJmejlpb3hSbmFlRmcxdG81cU44WnFhYzlERFh2WEhSVFhVb1FVSndsVWROeUJuTWtSMmNpNTVEazlLMU1vX2pXdDk4VHNzRlZrbGZwZ3M2LTBSM2VQQUR6eE1jYm85ekNqUmRZRDBQOW5sem9TM0h2SzdqaktjeVl3Sk5XUTBYRkJEbHNHYk1XWXpLUl9FMA?oc=5",
-   "k": "5월에 촬영된 동영상에서 지하철 사망 사건의 최연소 용의자가 학교에서 한 소녀를 때리는 모습이 보입니다."
-  },
-  {
-   "s": "CNN",
-   "t": "12 Republican states join Trump critics to sue administration over prediction markets",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlJleHZEeC1aSmo0TjB4TG9yemtNVEdhRGVZeWwyRlh6WWxXeDE0VE5vaWtGNW9hZFFCb3o5X2FCcWpBbFhOU0dIdDhPX21oOUYyejRLcGw4YTYwSWZYYlZPVjVYdDZlYkppZV9XLWUtY1NPTFNZd0ZvbVVsY2cxV253?oc=5",
-   "k": "12개 공화당 주가 트럼프 비판자들과 함께 행정부를 상대로 예측 시장 소송 제기"
+   "t": "Putin on Ukraine invasion: “it’s not an invasion”; Finland President Stubb reacts on Erin Burnett OutFront.",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkNyZi1YelM4dG13ZGRxQ0l5VWxNclFmQll1dkpENDQwM2pnM1FsdDdwZF9vOTZyNFE0N3lfUXl2S2xSdDZScTBySUtmSFRLbzFibU9Yd29DY05Pc28xaE5zcHpvMXpRQld0b1BKTFJEaU9DWUJHQkhBenk1QnF4Y18xZEw2V25TcUViYTNhcHJ0QWFxNmMtQmpSTUFnd056RGpUcW1LdnhGTXBGaGowTk9pS1BwV3o0?oc=5",
+   "k": "푸틴 대통령의 우크라이나 침공 발언: \"침공이 아닙니다.\" 핀란드 대통령 스투브가 에린 버넷 아웃프론트에서 이에 대해 반응을 보였습니다."
   },
   {
    "s": "BBC",
    "t": "Billionaire Warren Buffett leaves millions for longtime employees",
    "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남겨"
+   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남기다"
   },
   {
    "s": "CNBC",
    "t": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
    "u": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-   "k": "Cloudflare CEO: AI는 인터넷을 더 안전하게 만들겠지만, 먼저 일부 혼란이 예상됩니다."
+   "k": "Cloudflare CEO: AI가 인터넷을 더 안전하게 만들겠지만, 먼저 일부 혼란이 예상됩니다"
   },
   {
    "s": "CNBC",
@@ -136,9 +130,9 @@
   },
   {
    "s": "Guardian",
-   "t": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
-   "u": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
-   "k": "투자자들이 규제 불확실성을 우려하여 주저하는 가운데, 사우스이스트 워터(South East Water)가 현금 계획을 보류하다"
+   "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+   "k": "러시아가 실제로 영국 에너지망을 해킹하려고 했나요? 어떻게 알 수 있나요?"
   },
   {
    "s": "MarketWatch",
@@ -160,9 +154,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims",
-   "u": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
-   "k": "키프로스 당국, 4,800만 유로 규모의 암호화폐 사기 사건 적발 및 2,600명의 피해자 구제"
+   "t": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+   "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
+   "k": "세네갈의 파예 대통령, IMF 구제금융을 위해 의회를 거치지 않고 2027년 예산안을 제정하다"
   },
   {
    "s": "Arab News",
@@ -172,15 +166,21 @@
   },
   {
    "s": "CNA",
-   "t": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
-   "u": "https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901",
-   "k": "시 주석과 트럼프 대통령, G20 정상회의 무역 협상에 앞서 관세 문제로 의견 차이 보여"
+   "t": "Australia's Macquarie Technology soars on $710 million Anthropic data centre lease",
+   "u": "https://www.channelnewsasia.com/business/australias-macquarie-technology-soars-710-million-anthropic-data-centre-lease-6716441",
+   "k": "호주의 맥쿼리 테크놀로지, 앤트로픽 데이터 센터 임대 계약으로 7억 1,000만 달러의 매출을 올리다"
   },
   {
    "s": "Straits Times",
    "t": "In rare move, Australia’s central bank sells 36 metric tons of gold reserves",
    "u": "https://www.straitstimes.com/business/in-rare-move-australias-central-bank-sells-36-metric-tons-of-gold-reserves",
-   "k": "호주 중앙은행, 이례적으로 금 보유고 36톤 매각"
+   "k": "호주 중앙은행이 이례적으로 금 보유고 36톤을 매각했습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Attractive stocks set to lure foreign funds",
+   "u": "https://www.bangkokpost.com/business/general/3372450/attractive-stocks-set-to-lure-foreign-funds",
+   "k": "외국인 자금을 유치할 매력적인 주식"
   }
  ]
 }
