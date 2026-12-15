@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-16T06:38+09:00",
+ "updated": "2026-12-16T07:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRWxCdjNKQkc0cTJtd3ZBMTZYcDRDYndWcy1aY2ZnWnBnUVB3dElFVjBZRXJmYnB0RnNONzFEMEd3bHB1a21DNVVWbGdrbGlJMXFMRzJJdzc0a0JMZEQyZXZpWU9lWmNXUzVaT1dlT05IY3U4SU9uVGZOYXFLR2VXTXpPNEFZUQ?oc=5"
+   "t": "The Dow just wiped out its 2026 gains",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5",
+   "k": "다우 지수가 2026년 상승분을 모두 상쇄했습니다."
   },
   {
    "s": "BBC",
@@ -21,8 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-   "u": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"
+   "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "u": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+   "k": "SEC, WisdomTree에 주요 미국 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
   },
   {
    "s": "CNBC",
@@ -68,19 +70,21 @@
   },
   {
    "s": "CNA",
-   "t": "Michigan sues Meta over allegedly profiting from scam advertisements",
-   "u": "https://www.channelnewsasia.com/business/michigan-sues-meta-over-allegedly-profiting-scam-advertisements-6718716"
+   "t": "Commentary: Look beyond prices when assessing StarHub-M1’s proposed merger",
+   "u": "https://www.channelnewsasia.com/commentary/starhub-m1-merger-prices-plans-5g-coverage-security-6717291",
+   "k": "해설: StarHub-M1의 합병 제안을 평가할 때 가격 이외의 사항도 고려하십시오"
   },
   {
    "s": "Straits Times",
-   "t": "Oracle jumps but US stocks close down as energy shares weigh",
-   "u": "https://www.straitstimes.com/business/companies-markets/oracle-jumps-but-us-stocks-close-down-as-energy-shares-weigh"
+   "t": "Bold moves help Castlery stay profitable amid US trade tariffs",
+   "u": "https://www.straitstimes.com/business/companies-markets/how-spore-furniture-brand-castlery-navigates-tariffs-to-expand-in-us-its-largest-market",
+   "k": "대담한 조치로 미국 무역 관세 속에서도 수익성을 유지하는 Castlery"
   },
   {
    "s": "Bangkok Post",
-   "t": "Thailand expects smaller budget deficit in 2028",
-   "u": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
-   "k": "태국, 2028년 예산 적자 감소 전망"
+   "t": "Warning over tough new e-commerce regulations",
+   "u": "https://www.bangkokpost.com/business/general/3373125/warning-over-tough-new-ecommerce-regulations",
+   "k": "새로운 엄격한 전자상거래 규제에 대한 경고"
   },
   {
    "s": "Euronews",
@@ -114,15 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Two aircraft collide on JFK tarmac",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmZKQzBGMklYWTBLd1N2TC1NZ1hxaTBZOUo3YTJsUTFsRUdNdThxcWhSTTRJLXpGak4wbVloWElOb1lhMzdHSXJUWXJobnlydEFRejZDaFNIdTZVYU9SRDhBeE1LZkdWYzZqUGw0bU1zVUFVV0g2WVhZSUlSbllwWE92LXE?oc=5",
-   "k": "JFK 공항 활주로에서 항공기 두 대가 충돌했습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "What Trump’s post-tariff playbook should look like with China",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTWRoM2FhTVIxUjF1N2VteWVoV2szbHhkY01WRzV6WG95NGFmM0VaejQxRDV0b1YyMWpIUmtqYXdURUVncTQ5SV8xaVliOENYbDRJUzNhQXJDT0dpT01lMXpUclVjeHJvOEVGYzFldWY4VG1V?oc=5",
-   "k": "관세 부과 이후 트럼프 행정부의 중국 대응 전략은 어떻게 되어야 할까?"
+   "t": "Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRWxCdjNKQkc0cTJtd3ZBMTZYcDRDYndWcy1aY2ZnWnBnUVB3dElFVjBZRXJmYnB0RnNONzFEMEd3bHB1a21DNVVWbGdrbGlJMXFMRzJJdzc0a0JMZEQyZXZpWU9lWmNXUzVaT1dlT05IY3U4SU9uVGZOYXFLR2VXTXpPNEFZUQ?oc=5",
+   "k": "CNBC의 베키 퀵이 워런 버핏의 매우 이례적인 선물을 거절해야 했던 이유"
   },
   {
    "s": "BBC",
@@ -175,7 +173,14 @@
   {
    "s": "Arab News",
    "t": "Iran gas shortage hits industrial users as winter demand rises",
-   "u": "https://www.arabnews.com/middle-east/iran-gas-shortage-hits-industrial-users-as-winter-demand-rises-3016613"
+   "u": "https://www.arabnews.com/middle-east/iran-gas-shortage-hits-industrial-users-as-winter-demand-rises-3016613",
+   "k": "겨울철 수요 증가로 산업용 가스 부족 사태 겪는 이란"
+  },
+  {
+   "s": "CNA",
+   "t": "'Never placed a bet': Indonesian wives are paying the price of husbands’ online gambling",
+   "u": "https://www.channelnewsasia.com/asia/indonesian-wives-husbands-online-gambling-divorce-6651581",
+   "k": "'베팅한 적이 없다': 인도네시아 아내들이 남편의 온라인 도박으로 대가를 치르고 있다"
   }
  ]
 }
