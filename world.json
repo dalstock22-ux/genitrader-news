@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:08+09:00",
+ "updated": "2026-12-15T17:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,8 @@
   },
   {
    "s": "BBC",
-   "t": "Pay growth fails to outstrip price rises for first time in more than three years",
-   "u": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
-   "k": "3년여 만에 처음으로 임금 상승률이 물가 상승률을 상회하지 못함"
+   "t": "Car finance compensation scheme abandoned after watchdog errors",
+   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
   },
   {
    "s": "BBC",
@@ -58,9 +57,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russia expects growth of pipeline infrastructure significance — Novak",
-   "u": "https://tass.com/economy/2235139",
-   "k": "러시아, 파이프라인 인프라 중요성 증대 예상 — 노박 장관"
+   "t": "South Korean LNG imports from Russia record high in November 2026",
+   "u": "https://tass.com/economy/2235167"
   },
   {
    "s": "Al Jazeera",
@@ -76,21 +74,13 @@
   },
   {
    "s": "CNA",
-   "t": "Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show",
-   "u": "https://www.channelnewsasia.com/business/bank-korea-sees-lingering-inflation-risks-despite-split-rate-hike-pace-minutes-show-6717171",
-   "k": "한국은행, 금리 인상 속도에 대한 의견 차이에도 불구하고 지속적인 인플레이션 위험을 인식"
+   "t": "Japan seeks nearly US$100 billion in new funds for defence buildup",
+   "u": "https://www.channelnewsasia.com/east-asia/japan-seeks-nearly-us100-billion-in-new-funds-defence-buildup-6717071"
   },
   {
    "s": "Straits Times",
-   "t": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
-   "u": "https://www.straitstimes.com/business/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports",
-   "k": "FT 보도에 따르면, Nvidia가 Amazon에 AI 칩 대금 결제 기한을 최대 1년까지 연장해 준다고 합니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Cabinet approves increase in rooftop solar subsidies",
-   "u": "https://www.bangkokpost.com/business/general/3372901/thailands-cabinet-approves-increase-in-rooftop-solar-subsidies",
-   "k": "내각, 옥상 태양광 발전 보조금 인상 승인"
+   "t": "Bitcoin falls below US$44,000 as rate and growth fears deepen crypto sell-off",
+   "u": "https://www.straitstimes.com/business/bitcoin-falls-below-us44000-as-rate-and-growth-fears-deepen-crypto-sell-off"
   },
   {
    "s": "Euronews",
@@ -118,7 +108,7 @@
   },
   {
    "s": "Economic Times",
-   "t": "Higher EMIs on SBI loan: Bank hikes EBLR, MCLR rates",
+   "t": "Higher EMIs on SBI loan: Bank hikes MCLR rates",
    "u": "https://economictimes.indiatimes.com/wealth/borrow/higher-emis-ahead-on-sbi-loans-state-bank-of-india-hikes-eblr-rllr-and-mclr-rates-check-latest-lending-interest-rates/articleshow/136749324.cms",
    "k": "SBI 대출에 대한 EMI 인상: 은행이 EBLR, MCLR 금리 인상"
   },
@@ -130,9 +120,9 @@
   },
   {
    "s": "BBC",
-   "t": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
-   "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
-   "k": "'25파운드짜리 디저트를 2.87파운드에 구매했어요' - 할인 스티커가 붙은 상품으로 크리스마스 저녁 식사 비용을 절약하는 방법"
+   "t": "Pay growth fails to outstrip price rises for first time in more than three years",
+   "u": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
+   "k": "3년여 만에 처음으로 임금 상승률이 물가 상승률을 상회하지 못함"
   },
   {
    "s": "BBC",
@@ -172,15 +162,21 @@
   },
   {
    "s": "TASS",
-   "t": "Gas withdrawal rate from European underground storage slows sharply amid mild weather",
-   "u": "https://tass.com/economy/2235135",
-   "k": "온화한 날씨로 인해 유럽 지하 저장소의 가스 인출 속도가 급격히 둔화"
+   "t": "Russia expects growth of pipeline infrastructure significance — Novak",
+   "u": "https://tass.com/economy/2235139",
+   "k": "러시아, 파이프라인 인프라 중요성 증대 예상 — 노박 장관"
   },
   {
    "s": "Al Jazeera",
    "t": "G20 summit opens with leaders divided on Ukraine war, international trade",
    "u": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
    "k": "G20 정상회의 개막, 우크라이나 전쟁과 국제 무역 문제로 정상들 간 의견 분열"
+  },
+  {
+   "s": "Arab News",
+   "t": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+   "u": "https://www.arabnews.com/energy/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-3016507",
+   "k": "사우디아라비아의 감산에도 불구하고 공급 과잉 우려로 유가 하락"
   }
  ]
 }
