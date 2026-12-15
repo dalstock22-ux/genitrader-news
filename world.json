@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-16T06:08+09:00",
+ "updated": "2026-12-16T06:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Is The Garment knitting pattern a sweater or a joke?",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0M0RtSVNqbkpua0V3M0tHRzhhTlI0YlJqaThqNzZzTjFuZ1VsSkprdnlHaXNGSEppTk1CNS1kVnJUUGZJaEJCN29FejR2ZGNOa3M3SzZ1UHhFd1Y4QkViZlM4dkpHcHJOM081Z3ZBcW9CZVpsaEJuYw?oc=5",
-   "k": "The Garment 니트 패턴은 스웨터인가요, 아니면 농담인가요?"
-  },
-  {
-   "s": "CNN",
-   "t": "What Trump’s post-tariff playbook should look like with China",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTWRoM2FhTVIxUjF1N2VteWVoV2szbHhkY01WRzV6WG95NGFmM0VaejQxRDV0b1YyMWpIUmtqYXdURUVncTQ5SV8xaVliOENYbDRJUzNhQXJDT0dpT01lMXpUclVjeHJvOEVGYzFldWY4VG1V?oc=5",
-   "k": "관세 부과 이후 트럼프 행정부의 중국 대응 전략은 어떻게 되어야 할까?"
+   "t": "Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRWxCdjNKQkc0cTJtd3ZBMTZYcDRDYndWcy1aY2ZnWnBnUVB3dElFVjBZRXJmYnB0RnNONzFEMEd3bHB1a21DNVVWbGdrbGlJMXFMRzJJdzc0a0JMZEQyZXZpWU9lWmNXUzVaT1dlT05IY3U4SU9uVGZOYXFLR2VXTXpPNEFZUQ?oc=5"
   },
   {
    "s": "BBC",
@@ -28,9 +21,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Oracle pops 10% as analysts applaud earnings momentum",
-   "u": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-   "k": "애널리스트들이 실적 모멘텀에 박수를 보내면서 오라클 주가가 10% 급등했습니다."
+   "t": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+   "u": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"
   },
   {
    "s": "CNBC",
@@ -46,9 +38,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
-   "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
-   "k": "매도세가 주식 시장을 장악하면서 다우지수와 나스닥지수가 2026년 들어 하락세로 전환"
+   "t": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+   "u": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+   "k": "트럼프 미디어 주주들이 핵융합 회사와의 합병에 동의한 지 하루 만에 트럼프 전 대통령이 핵융합의 '엄청난 잠재력'을 언급했습니다."
   },
   {
    "s": "Moscow Times",
@@ -76,15 +68,13 @@
   },
   {
    "s": "CNA",
-   "t": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
-   "u": "https://www.channelnewsasia.com/business/vulnerabilities-in-ai-financing-could-amplify-market-correction-says-bank-canada-6718571",
-   "k": "캐나다 은행, AI 자금 조달의 취약점이 시장 조정폭을 확대할 수 있다고 밝혀"
+   "t": "Michigan sues Meta over allegedly profiting from scam advertisements",
+   "u": "https://www.channelnewsasia.com/business/michigan-sues-meta-over-allegedly-profiting-scam-advertisements-6718716"
   },
   {
    "s": "Straits Times",
-   "t": "Armani close to stake sale to L’Oreal, Essilux, valuing group at $7.4 billion, sources say",
-   "u": "https://www.straitstimes.com/business/armani-close-to-stake-sale-to-loreal-essilux-valuing-group-at-7-4-billion-sources-say",
-   "k": "소식통에 따르면, 아르마니가 L'Oreal, Essilux에 지분 매각을 앞두고 있으며, 그룹 가치는 74억 달러에 달한다고 합니다."
+   "t": "Oracle jumps but US stocks close down as energy shares weigh",
+   "u": "https://www.straitstimes.com/business/companies-markets/oracle-jumps-but-us-stocks-close-down-as-energy-shares-weigh"
   },
   {
    "s": "Bangkok Post",
@@ -130,9 +120,9 @@
   },
   {
    "s": "CNN",
-   "t": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qRktZYWdTOUl2eUtSOTFhTGVJOGJqazVnMTNXUkgzZjZ6ZzVuQm9jNjRKcUJfdlhZajVGSm1Na2FoTFd3X05YOE1wQ0pkSGxPNDVZVDlYalV6Tl9UMDZEUnpocm9OalE4SGRmRUFzQkJtQVltMmtGRFlKODA?oc=5",
-   "k": "비트코인 폭락: 원조 암호화폐가 1년 만에 가치의 절반을 잃은 이유"
+   "t": "What Trump’s post-tariff playbook should look like with China",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTWRoM2FhTVIxUjF1N2VteWVoV2szbHhkY01WRzV6WG95NGFmM0VaejQxRDV0b1YyMWpIUmtqYXdURUVncTQ5SV8xaVliOENYbDRJUzNhQXJDT0dpT01lMXpUclVjeHJvOEVGYzFldWY4VG1V?oc=5",
+   "k": "관세 부과 이후 트럼프 행정부의 중국 대응 전략은 어떻게 되어야 할까?"
   },
   {
    "s": "BBC",
@@ -160,9 +150,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me.",
-   "u": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
-   "k": "퇴직금을 더 달라고 요구하는 현명한 방법은 무엇인가요? 제가 두려워하는 것은 그들이 제안을 철회하고 그냥 저를 해고하는 것입니다."
+   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "k": "화이자는 차세대 블록버스터 의약품을 찾기 위해 800억 달러를 투자했습니다. 2027년 전망을 보면 그 이유를 알 수 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -181,6 +171,11 @@
    "t": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
    "k": "이스라엘군, 점령지 서안지구 급습 중 팔레스타인 남성 살해"
+  },
+  {
+   "s": "Arab News",
+   "t": "Iran gas shortage hits industrial users as winter demand rises",
+   "u": "https://www.arabnews.com/middle-east/iran-gas-shortage-hits-industrial-users-as-winter-demand-rises-3016613"
   }
  ]
 }
