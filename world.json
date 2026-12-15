@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:40+09:00",
+ "updated": "2026-12-16T02:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-   "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
-   "k": "'25파운드짜리 디저트를 2.87파운드에 구매했어요' - 노란색 스티커가 붙은 상품으로 크리스마스 저녁 식사 비용을 절약하는 방법"
+   "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "k": "머스크의 전기차 제조업체 테슬라가 운전자 보조 시스템에 대한 EU 승인을 받으면서 테슬라 주가가 상승했습니다."
+   "t": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "u": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "k": "GM, 바라 CEO 후임자 추측 속 앤더슨 제품 책임자 및 로이스 사장 승진"
   },
   {
    "s": "CNBC",
@@ -34,21 +34,21 @@
   },
   {
    "s": "Guardian",
-   "t": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-   "u": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-   "k": "해커들이 사이버 공격 후 세인즈버리 고객의 개인정보에 접근"
+   "t": "Three people injured in plane collision on the ground at New York’s JFK airport",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
+   "k": "뉴욕 JFK 공항에서 지상에서 발생한 항공기 충돌 사고로 3명 부상"
   },
   {
    "s": "MarketWatch",
-   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
+   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "k": "화이자는 차세대 블록버스터 의약품을 찾기 위해 800억 달러를 투자했습니다. 2027년 전망을 보면 그 이유를 알 수 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
@@ -60,7 +60,7 @@
    "s": "Al Jazeera",
    "t": "UN report warns of AI safety risk to children’s safety",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
-   "k": "UN 보고서, 아동 안전에 대한 AI 안전 위험 경고"
+   "k": "UN 보고서, AI 안전성이 아동 안전에 미치는 위험에 대해 경고"
   },
   {
    "s": "Arab News",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Coinbase launches US stock 'perps' as it takes on exchange operators",
-   "u": "https://www.channelnewsasia.com/business/coinbase-launches-us-stock-perps-it-takes-exchange-operators-6718231",
-   "k": "코인베이스, 거래소 운영사에 맞서 미국 주식 '무기한 선물' 출시"
+   "t": "Three injured in plane collision on JFK airport taxiway",
+   "u": "https://www.channelnewsasia.com/world/plane-collision-jfk-airport-faa-investigation-6718346",
+   "k": "JFK 공항 활주로에서 항공기 충돌로 3명 부상"
   },
   {
    "s": "Straits Times",
@@ -84,19 +84,13 @@
    "s": "Bangkok Post",
    "t": "Thailand expects smaller budget deficit in 2028",
    "u": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
-   "k": "태국, 2028년 예산 적자 규모 축소 전망"
+   "k": "태국, 2028년 예산 적자 감소 전망"
   },
   {
    "s": "Euronews",
    "t": "Tesla gets green light for assisted driving in all 27 EU countries",
    "u": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
-   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 사용 승인"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
-   "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
+   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 승인받아"
   },
   {
    "s": "Buenos Aires Times",
@@ -118,27 +112,21 @@
   },
   {
    "s": "CNN",
-   "t": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZTT29xMGZNYVNFSHAzakxNdktvdWVpcWlBVjNaNEd0Y3c5ay14NklWWEVScElrcmNlcDBaOWxaX0haMlV2WGlJT1loWE9XMTkxUUlrT1BiY05LY1BUVnRxZUo1dXhjbFk2TEhLd1JBY2xScVV6SVEzZEx4SjNHSVd1bWpUNXNTOHNWTndUdEZUeEZEUWRicWk4am9TdjFsZmtoRERDa1FRdExfVlc5akZsckhDdw?oc=5",
-   "k": "'전혀' 존경하지 않는 몇몇 사람들: G20 정상들에 대한 트럼프의 발언"
-  },
-  {
-   "s": "CNN",
-   "t": "Tech outages could freeze the US economy, Fed official warns",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUW41cjM4eklDUjNha2ZnTTJnWWN6RDRHNUdCOS05WTJQN01SdWhfQ0FtU19HUXZqUGE3YXFCMzlJc01TRGxKWE9SMzZoZV8xUm02SmZzN1lwQjd1MEEzNDJ1emxGRFFMX29hcllJc1U?oc=5",
-   "k": "연준 관계자, 기술 중단이 미국 경제를 동결시킬 수 있다고 경고"
+   "t": "US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYlk1c0xuVjc0cFlVck5vbTgzRWw5WDBwbi1vaXBoS2N3MGVIcncwNWxOY2VpdnE0TmNCX2pDNVJGa05HY0pyQWFkaGlUYWc1bnBKc08yc19kWnk0MklQOU5LcVJtMk9PcFV2WFVjZXRDUVVUbjlpVW53RQ?oc=5",
+   "k": "미 연준 관계자, 사이버 위험이 증가함에 따라 미국 경제가 '새로운 유형의 취약성'에 직면했다고 경고"
   },
   {
    "s": "BBC",
-   "t": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남겨"
+   "t": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+   "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
+   "k": "'25파운드짜리 디저트를 2.87파운드에 구매했어요' - 할인 스티커가 붙은 상품으로 크리스마스 저녁 식사 비용을 절약하는 방법"
   },
   {
    "s": "CNBC",
-   "t": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-   "u": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
-   "k": "부동산 전략: 스타트업이 기존 오피스 건물, 호텔, 창고 내부에 미니 데이터 센터를 설치하기 위해 4,100만 달러를 조달했습니다."
+   "t": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+   "u": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
+   "k": "주가가 1년 최저치를 기록한 후 Nvidia가 해야 할 일에 대한 Jim Cramer의 의견은 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -148,27 +136,27 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
-   "u": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
-   "k": "‘완전한 망신’: FCA, 91억 파운드 규모의 자동차 금융 보상 제도 폐지"
+   "t": "Warren Buffett’s will sets aside millions for his longtime employees",
+   "u": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+   "k": "워런 버핏의 유언장에는 오랜 기간 근무한 직원들을 위해 수백만 달러가 할당되어 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
+   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
   },
   {
    "s": "Moscow Times",
    "t": "Deadly Gas Explosion Partially Collapses Apartment Building in Sverdlovsk Region",
    "u": "https://www.themoscowtimes.com/2026/12/15/deadly-gas-explosion-partially-collapses-apartment-building-in-sverdlovsk-region-a812526",
-   "k": "스베르들로프스크 지역에서 치명적인 가스 폭발로 아파트 건물 일부가 붕괴됨"
+   "k": "스베르들로프스크 지역에서 가스 폭발로 아파트 건물이 부분 붕괴되어 사망자가 발생했습니다."
   },
   {
    "s": "TASS",
    "t": "Trade turnover between Russia, Uzbekistan reaches $9.7 bln in 9M — first deputy PM",
    "u": "https://tass.com/economy/2235553",
-   "k": "러시아와 우즈베키스탄 간 무역액, 9개월간 97억 달러에 달해 — 부총리 1인자"
+   "k": "러시아와 우즈베키스탄 간 교역액, 9개월 만에 97억 달러에 달해 — 부총리 1인자"
   },
   {
    "s": "Al Jazeera",
@@ -177,10 +165,22 @@
    "k": "OPEC은 석유 생산국과 구매국에 안정성을 보장하기 위해 노력하고 있다고 밝혔다."
   },
   {
-   "s": "Arab News",
-   "t": "Saudi Arabia advances localization to boost power sector exports",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-advances-localization-to-boost-power-sector-exports-3016561",
-   "k": "사우디아라비아, 전력 부문 수출을 늘리기 위해 현지화 추진"
+   "s": "CNA",
+   "t": "Coinbase launches US stock 'perps' as it takes on exchange operators",
+   "u": "https://www.channelnewsasia.com/business/coinbase-launches-us-stock-perps-it-takes-exchange-operators-6718231",
+   "k": "코인베이스, 거래소 운영사에 맞서 미국 주식 '무기한 선물' 출시"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Radiant World founder blames Glencore for ‘unusual’ document trail",
+   "u": "https://www.straitstimes.com/business/radiant-world-founder-blames-glencore-for-unusual-document-trail",
+   "k": "Radiant World 설립자, Glencore에 '이례적인' 서류 증거 조작 혐의 제기"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Tesla gets EU approval for assisted driving",
+   "u": "https://www.bangkokpost.com/business/motoring/3372975/tesla-gets-eu-approval-for-assisted-driving",
+   "k": "테슬라, EU로부터 운전 보조 기술 승인 획득"
   }
  ]
 }
