@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:38+09:00",
+ "updated": "2026-12-16T05:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,8 @@
   },
   {
    "s": "CNBC",
-   "t": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-   "u": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-   "k": "CNBC 설문조사에 따르면, 모든 계층의 사람들이 그 어느 때보다 AI를 많이 사용하고 있는 것으로 나타났습니다."
+   "t": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+   "u": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html"
   },
   {
    "s": "CNBC",
@@ -64,9 +63,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
-   "k": "인도 탄광에 갇힌 광부 50명의 구조 작업, 유독 가스로 중단"
+   "t": "US House Democrats lay out plan to renew Epstein investigation next year",
+   "u": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -85,12 +83,6 @@
    "t": "Armani close to stake sale to L’Oreal, Essilux, valuing group at $7.4 billion, sources say",
    "u": "https://www.straitstimes.com/business/armani-close-to-stake-sale-to-loreal-essilux-valuing-group-at-7-4-billion-sources-say",
    "k": "소식통에 따르면, 아르마니가 L'Oreal, Essilux에 지분 매각을 앞두고 있으며, 그룹 가치는 74억 달러에 달한다고 합니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Thailand expects smaller budget deficit in 2028",
-   "u": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
-   "k": "태국, 2028년 예산 적자 감소 전망"
   },
   {
    "s": "Euronews",
@@ -118,9 +110,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Modi gives GDP a people-centric meaning at G20",
-   "u": "https://economictimes.indiatimes.com/news/india/g20-summit-in-miami-pm-modi-recasts-gdp-as-growth-that-delivers-for-people/articleshow/136768911.cms",
-   "k": "모디 총리, G20에서 GDP에 '사람 중심'의 의미 부여"
+   "t": "Banks seek faster settlement in guarantee schemes",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-move-ministry-for-faster-settlement-in-guarantee-schemes/articleshow/136769882.cms"
   },
   {
    "s": "CNN",
@@ -136,15 +127,13 @@
   },
   {
    "s": "CNBC",
-   "t": "Apple starts shipping first U.S.-made Mac minis from Houston",
-   "u": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-   "k": "Apple, 휴스턴에서 미국산 Mac mini 최초 출하 시작"
+   "t": "Investors can pick up extra yield in these 'quintessential' tax-free bonds",
+   "u": "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html"
   },
   {
    "s": "CNBC",
-   "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "u": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "k": "중국 경제, 주요 경제 지표 부진으로 11월에도 지속적인 부진세 보여"
+   "t": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "u": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html"
   },
   {
    "s": "Guardian",
@@ -172,15 +161,20 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "UN report warns of AI safety risk to children’s safety",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
-   "k": "UN 보고서, AI 안전성이 아동 안전에 미치는 위험에 대해 경고"
+   "t": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss"
   },
   {
    "s": "Arab News",
    "t": "With hundreds of thousands of immigrant detainees, federal officials look to private prison industry",
    "u": "https://www.arabnews.com/world/with-hundreds-of-thousands-of-immigrant-detainees-federal-officials-look-to-private-prison-industry-3016600",
    "k": "수십만 명의 이민자 수감자를 두고 연방 정부 관계자들이 민간 교도소 산업에 주목하고 있습니다."
+  },
+  {
+   "s": "CNA",
+   "t": "Three injured in plane collision on JFK airport taxiway",
+   "u": "https://www.channelnewsasia.com/world/plane-collision-jfk-airport-faa-investigation-6718346",
+   "k": "JFK 공항 활주로에서 항공기 충돌로 3명 부상"
   }
  ]
 }
