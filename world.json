@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:08+09:00",
+ "updated": "2026-12-16T04:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-   "u": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-   "k": "OpenAI의 알트만, 브록먼, 워싱턴 D.C.의 AI 규제 추진에 영향력 행사 시도"
+   "t": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+   "u": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+   "k": "CNBC 설문조사에 따르면, 모든 계층의 사람들이 그 어느 때보다 AI를 많이 사용하고 있는 것으로 나타났습니다."
   },
   {
    "s": "CNBC",
@@ -40,15 +40,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
-   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
+   "t": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
   },
   {
    "s": "Moscow Times",
@@ -70,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Cabinet highlights non-oil growth, backs Crown Prince’s G20 economic vision",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-cabinet-highlights-non-oil-growth-backs-crown-princes-g20-economic-vision-3016598",
-   "k": "사우디아라비아 내각, 비석유 부문 성장 강조 및 왕세자의 G20 경제 비전 지지"
+   "t": "UN chief makes emotional farewell plea for fund that provides aid in first hours after a disaster",
+   "u": "https://www.arabnews.com/world/un-chief-makes-emotional-farewell-plea-for-fund-that-provides-aid-in-first-hours-after-a-disaster-3016601",
+   "k": "유엔 사무총장, 재난 발생 후 첫 몇 시간 동안 구호 활동을 펼치는 기금에 대한 감동적인 작별 호소"
   },
   {
    "s": "CNA",
-   "t": "Three injured in plane collision on JFK airport taxiway",
-   "u": "https://www.channelnewsasia.com/world/plane-collision-jfk-airport-faa-investigation-6718346",
-   "k": "JFK 공항 활주로에서 항공기 충돌로 3명 부상"
+   "t": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
+   "u": "https://www.channelnewsasia.com/business/vulnerabilities-in-ai-financing-could-amplify-market-correction-says-bank-canada-6718571",
+   "k": "캐나다 은행, AI 자금 조달의 취약점이 시장 조정폭을 확대할 수 있다고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -106,9 +106,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "United States backs US$3.5-billion AI push in Argentina’s vast shale region",
-   "u": "https://www.batimes.com.ar/news/economy/united-states-backs-us35-billion-ai-push-in-argentinas-vast-shale-region.phtml",
-   "k": "미국, 아르헨티나의 광대한 셰일 지역에 35억 달러 규모의 AI 투자 지원"
+   "t": "November inflation slows to 1.5%, lowest monthly reading of year",
+   "u": "https://www.batimes.com.ar/news/economy/argentina-november-inflation-slows-to-15-lowest-monthly-reading-of-year.phtml",
+   "k": "11월 물가상승률 1.5%로 둔화, 올해 월간 수치 중 최저치 기록"
   },
   {
    "s": "SCMP",
@@ -118,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Rs 3.42cr gold gains in 30 days, end in Rs 12cr loss",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/gold-investor-sees-rs-3-42-crore-profit-within-30-days-asked-to-pay-income-tax-when-he-tried-to-withdraw-money-from-his-account-loses-rs-6-09-crore-more-than-investment/articleshow/136766246.cms",
-   "k": "30일 동안 3.42억 루피의 금값 상승, 12억 루피의 손실로 마무리"
+   "t": "Modi gives GDP a people-centric meaning at G20",
+   "u": "https://economictimes.indiatimes.com/news/india/g20-summit-in-miami-pm-modi-recasts-gdp-as-growth-that-delivers-for-people/articleshow/136768911.cms",
+   "k": "모디 총리, G20에서 GDP에 '사람 중심'의 의미 부여"
   },
   {
    "s": "CNN",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-   "u": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-   "k": "트레이더들이 도매 인플레이션 지표 발표를 앞두고 대비하면서 국채 수익률은 안정세를 보임"
+   "t": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "u": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+   "k": "Apple, 휴스턴에서 미국산 Mac mini 최초 출하 시작"
   },
   {
    "s": "CNBC",
@@ -148,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will rise into 2030s as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
+   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
   },
   {
    "s": "MarketWatch",
-   "t": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-   "u": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-   "k": "트럼프 미디어 주주들이 핵융합 회사와의 합병에 동의한 지 하루 만에 트럼프 전 대통령이 핵융합의 '엄청난 잠재력'을 언급했습니다."
+   "t": "Tesla’s stock gains as investors cheer a big milestone in Europe",
+   "u": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+   "k": "유럽, 테슬라의 보조 주행 소프트웨어 승인… 몇 가지 주목할 만한 단서 포함"
   },
   {
    "s": "Moscow Times",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Energy security requires protecting critical infrastructure and securing maritime routes: Saudi FM",
-   "u": "https://www.arabnews.com/saudi-arabia/energy-security-requires-protecting-critical-infrastructure-and-securing-maritime-routes-saudi-fm-3016597",
-   "k": "에너지 안보를 위해서는 핵심 인프라를 보호하고 해상 항로를 안전하게 지켜야 한다: 사우디 외무장관"
+   "t": "With hundreds of thousands of immigrant detainees, federal officials look to private prison industry",
+   "u": "https://www.arabnews.com/world/with-hundreds-of-thousands-of-immigrant-detainees-federal-officials-look-to-private-prison-industry-3016600",
+   "k": "수십만 명의 이민자 수감자를 두고 연방 정부 관계자들이 민간 교도소 산업에 주목하고 있습니다."
   }
  ]
 }
