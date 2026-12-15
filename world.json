@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-15T12:08+09:00",
+ "updated": "2026-12-15T12:31+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXBoaXQ2TzVkR2FxdHdEM2dIa3I0R1dnYWRleHZPdkoxRTBfUTh0SC05ajRza3BvaVd5bFFDNnppUllESm41Ymt1UUxoV3paN3NDZFJKbjcza3RCaXMwRlU3MHdKYWFySGQ2N3NqZGtyaVZvQjFZd0hmSjI3UTBpV2JiNA?oc=5",
-   "k": "억만장자 워런 버핏, 가족과 본사에서 오래 근무한 모든 직원에게 유산을 남기다"
-  },
   {
    "s": "BBC",
    "t": "Will the Nvidia scandal help rival chip makers?",
    "u": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
    "k": "Nvidia 스캔들이 경쟁 반도체 제조업체에 도움이 될까요?"
+  },
+  {
+   "s": "BBC",
+   "t": "First major redesign of Euro banknotes revealed",
+   "u": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o",
+   "k": "유로화 지폐의 첫 번째 대대적인 디자인 변경 공개"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Going days without food: Inside South Sudan’s hunger crisis",
-   "u": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
-   "k": "며칠 동안 굶주림에 시달리는 사람들: 남수단의 기아 위기 현장"
+   "t": "OpenAI launches AI interface for controlling computer by voice",
+   "u": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+   "k": "OpenAI, 음성으로 컴퓨터를 제어하는 AI 인터페이스 출시"
   },
   {
    "s": "Arab News",
@@ -58,21 +58,21 @@
   },
   {
    "s": "CNA",
-   "t": "Bank of Japan set to hike rates to 31-year high, signal more to come",
-   "u": "https://www.channelnewsasia.com/business/bank-japan-set-hike-rates-31-year-high-signal-more-come-6716546",
-   "k": "일본은행, 31년 만에 최고 수준으로 금리 인상 예정, 추가 인상 신호"
+   "t": "Europeans to allocate first funds for own space programme",
+   "u": "https://www.channelnewsasia.com/world/europeans-allocate-first-funds-own-space-programme-6716576",
+   "k": "유럽인들이 자체 우주 프로그램을 위한 첫 번째 자금을 할당하다"
   },
   {
    "s": "Straits Times",
-   "t": "SK Hynix to build semiconductor facility in Japan: Report",
-   "u": "https://www.straitstimes.com/business/sk-hynix-to-build-semiconductor-facility-in-japan-report",
-   "k": "SK하이닉스, 일본에 반도체 공장 건설: 보도"
+   "t": "UOB shares fall to lowest since Nov 2025; DBS opens at $60 amid Singapore bank sell-off",
+   "u": "https://www.straitstimes.com/business/uob-shares-fall-to-lowest-since-nov-2025-dbs-opens-at-60-amid-singapore-bank-sell-off",
+   "k": "UOB 주가가 2025년 11월 이후 최저치로 하락, DBS는 싱가포르 은행 매도세 속에서 60달러에 개장"
   },
   {
    "s": "Bangkok Post",
-   "t": "El Niño set to boost Thai air conditioner sales in 2027",
-   "u": "https://www.bangkokpost.com/business/general/3372445/el-niño-set-to-boost-thai-air-conditioner-sales-in-2027",
-   "k": "엘니뇨 현상으로 인해 2027년 태국 에어컨 판매량 증가 전망"
+   "t": "Jins, Central ink Thai eyewear joint venture",
+   "u": "https://www.bangkokpost.com/business/general/3372550/jins-central-ink-thai-eyewear-joint-venture",
+   "k": "Jins, Central Ink Thai 아이웨어 합작 투자"
   },
   {
    "s": "Euronews",
@@ -94,21 +94,15 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong banks resume retail shop mortgages after 2-year freeze as valuations bottom out",
-   "u": "https://www.scmp.com/business/article/3377967/hong-kong-banks-resume-retail-shop-mortgages-after-two-year-freeze-valuations-bottom-out",
-   "k": "홍콩 은행들이 부동산 가격이 바닥을 친 가운데 2년 만에 소매점 모기지 대출을 재개했습니다."
+   "t": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
+   "u": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
+   "k": "AI 투자 우려와 중국 경제 둔화로 홍콩 주식, 3주 만에 최저치 근접"
   },
   {
    "s": "Economic Times",
    "t": "Gold, golf and a grilling for Putin: G20 takeaways",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida/articleshow/136744315.cms",
    "k": "금, 골프, 그리고 푸틴 대통령에 대한 비판: G20 주요 내용"
-  },
-  {
-   "s": "CNN",
-   "t": "Putin on Ukraine invasion: “it’s not an invasion”; Finland President Stubb reacts on Erin Burnett OutFront.",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkNyZi1YelM4dG13ZGRxQ0l5VWxNclFmQll1dkpENDQwM2pnM1FsdDdwZF9vOTZyNFE0N3lfUXl2S2xSdDZScTBySUtmSFRLbzFibU9Yd29DY05Pc28xaE5zcHpvMXpRQld0b1BKTFJEaU9DWUJHQkhBenk1QnF4Y18xZEw2V25TcUViYTNhcHJ0QWFxNmMtQmpSTUFnd056RGpUcW1LdnhGTXBGaGowTk9pS1BwV3o0?oc=5",
-   "k": "푸틴 대통령의 우크라이나 침공 발언: \"침공이 아닙니다.\" 핀란드 대통령 스투브가 에린 버넷 아웃프론트에서 이에 대해 반응을 보였습니다."
   },
   {
    "s": "BBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-   "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
-   "k": "세네갈의 파예 대통령, IMF 구제금융을 위해 의회를 거치지 않고 2027년 예산안을 제정하다"
+   "t": "Going days without food: Inside South Sudan’s hunger crisis",
+   "u": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+   "k": "며칠 동안 굶주림에 시달리는 사람들: 남수단의 기아 위기 현장"
   },
   {
    "s": "Arab News",
@@ -166,21 +160,27 @@
   },
   {
    "s": "CNA",
-   "t": "Australia's Macquarie Technology soars on $710 million Anthropic data centre lease",
-   "u": "https://www.channelnewsasia.com/business/australias-macquarie-technology-soars-710-million-anthropic-data-centre-lease-6716441",
-   "k": "호주의 맥쿼리 테크놀로지, 앤트로픽 데이터 센터 임대 계약으로 7억 1,000만 달러의 매출을 올리다"
+   "t": "Bank of Japan set to hike rates to 31-year high, signal more to come",
+   "u": "https://www.channelnewsasia.com/business/bank-japan-set-hike-rates-31-year-high-signal-more-come-6716546",
+   "k": "일본은행, 31년 만에 최고 수준으로 금리 인상 예정, 추가 인상 신호"
   },
   {
    "s": "Straits Times",
-   "t": "In rare move, Australia’s central bank sells 36 metric tons of gold reserves",
-   "u": "https://www.straitstimes.com/business/in-rare-move-australias-central-bank-sells-36-metric-tons-of-gold-reserves",
-   "k": "호주 중앙은행이 이례적으로 금 보유고 36톤을 매각했습니다."
+   "t": "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
+   "u": "https://www.straitstimes.com/business/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+   "k": "오라클이 AI 우려를 다소 해소하면서 아시아 증시가 3주 만에 최저치에 근접"
   },
   {
    "s": "Bangkok Post",
-   "t": "Attractive stocks set to lure foreign funds",
-   "u": "https://www.bangkokpost.com/business/general/3372450/attractive-stocks-set-to-lure-foreign-funds",
-   "k": "외국인 자금을 유치할 매력적인 주식"
+   "t": "Retail and service sales rise 2.6% in third quarter",
+   "u": "https://www.bangkokpost.com/business/general/3372570/retail-and-service-sales-rise-26-in-third-quarter",
+   "k": "3분기 소매 및 서비스 판매 2.6% 증가"
+  },
+  {
+   "s": "Euronews",
+   "t": "ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows",
+   "u": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows",
+   "k": "ECB, 다리와 창문 대신 강과 새가 그려진 새로운 유로 지폐 공개"
   }
  ]
 }
