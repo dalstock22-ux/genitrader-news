@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-15T22:40+09:00",
+ "updated": "2026-12-15T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "How Akunna Cook is shaping Africa’s next narrative",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
-   "k": "아쿤나 쿡이 아프리카의 다음 서사를 만들어가는 방식"
+   "t": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qRktZYWdTOUl2eUtSOTFhTGVJOGJqazVnMTNXUkgzZjZ6ZzVuQm9jNjRKcUJfdlhZajVGSm1Na2FoTFd3X05YOE1wQ0pkSGxPNDVZVDlYalV6Tl9UMDZEUnpocm9OalE4SGRmRUFzQkJtQVltMmtGRFlKODA?oc=5",
+   "k": "비트코인 폭락: 원조 암호화폐가 1년 만에 가치의 절반을 잃은 이유"
   },
   {
    "s": "BBC",
-   "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "k": "감독 기관의 실수로 인해 자동차 금융 보상 제도가 폐지됨"
+   "t": "Tesla's self-driving features approved for whole of EU",
+   "u": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
+   "k": "테슬라의 자율주행 기능, EU 전역에서 승인"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "u": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "k": "11월 도매물가는 0.1% 하락했지만, 식료품 및 에너지를 제외한 근원물가는 0.4% 상승했습니다."
+   "t": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+   "u": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+   "k": "Principal 401(k) 고객은 거의 2주간의 서비스 중단 후 다시 거래할 수 있습니다."
   },
   {
    "s": "CNBC",
@@ -34,39 +34,45 @@
   },
   {
    "s": "Guardian",
-   "t": "UK motor finance compensation scheme abandoned in ‘absolute shambles’ after watchdog’s data errors – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates",
-   "k": "감독기관의 데이터 오류로 인해 영국 자동차 금융 보상 제도 폐지 – 비즈니스 라이브"
+   "t": "Warren Buffett’s will sets aside millions for his longtime employees",
+   "u": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+   "k": "워런 버핏의 유언장에는 오랜 기간 근무한 직원들을 위해 수백만 달러가 할당되어 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
-   "u": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
-   "k": "유가 하락으로 인해 11월 도매 가격이 하락했지만, 인플레이션은 개선되지 않고 있습니다."
+   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Deadly Gas Explosion Partially Collapses Apartment Building in Sverdlovsk Region",
    "u": "https://www.themoscowtimes.com/2026/12/15/deadly-gas-explosion-partially-collapses-apartment-building-in-sverdlovsk-region-a812526",
-   "k": "스베르들로프스크 지역에서 치명적인 가스 폭발로 아파트 건물 일부가 붕괴됨"
+   "k": "스베르들로프스크 지역에서 가스 폭발로 아파트 건물이 부분 붕괴되어 사망자가 발생했습니다."
   },
   {
    "s": "TASS",
-   "t": "Nissan regrets leaving Russian market, hence talk of possible return — senator",
-   "u": "https://tass.com/politics/2235407",
-   "k": "닛산, 러시아 시장 철수에 유감 표명... 향후 복귀 가능성 언급 — 상원의원"
+   "t": "Measures affecting Slovak economy not included in 22nd anti-Russian sanctions package",
+   "u": "https://tass.com/world/2235439",
+   "k": "슬로바키아 경제에 영향을 미치는 조치는 제22차 대러시아 제재 패키지에 포함되지 않음"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "OPEC says it is working to guarantee stability for oil producers and buyers",
+   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
+   "k": "OPEC은 석유 생산국과 구매국에 안정성을 보장하기 위해 노력하고 있다고 밝혔다."
   },
   {
    "s": "Arab News",
-   "t": "OPEC says meeting future oil demand will require $17.7tn investment by 2050",
-   "u": "https://www.arabnews.com/energy/opec-says-meeting-future-oil-demand-will-require-177tn-investment-by-2050-3016534",
-   "k": "OPEC, 향후 석유 수요 충족을 위해 2050년까지 17조 7천억 달러의 투자가 필요하다고 밝혀"
+   "t": "Pope warns against equipping nuclear weapons with AI",
+   "u": "https://www.arabnews.com/world/pope-warns-against-equipping-nuclear-weapons-with-ai-3016563",
+   "k": "교황, 인공지능을 탑재한 핵무기 개발에 대한 경고"
   },
   {
    "s": "CNA",
    "t": "Nearly 21 million people watched Fury v Joshua fight on Netflix",
    "u": "https://www.channelnewsasia.com/sport/nearly-21-million-people-watched-fury-v-joshua-fight-netflix-6717916",
-   "k": "약 2,100만 명이 넷플릭스에서 퓨리 대 조슈아의 경기를 시청했습니다."
+   "k": "약 2,100만 명이 넷플릭스에서 퓨리 대 조슈아 경기를 시청했습니다."
   },
   {
    "s": "Straits Times",
@@ -78,19 +84,19 @@
    "s": "Bangkok Post",
    "t": "Tesla gets EU approval for assisted driving",
    "u": "https://www.bangkokpost.com/business/motoring/3372975/tesla-gets-eu-approval-for-assisted-driving",
-   "k": "테슬라, EU의 자율주행 보조 기술 승인 획득"
+   "k": "테슬라, EU로부터 운전 보조 기술 승인 획득"
   },
   {
    "s": "Euronews",
    "t": "Tesla gets green light for assisted driving in all 27 EU countries",
    "u": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
-   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 사용 승인"
+   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 승인받아"
   },
   {
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
+   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
   },
   {
    "s": "Buenos Aires Times",
@@ -117,10 +123,16 @@
    "k": "연준 관계자, 기술 중단이 미국 경제를 동결시킬 수 있다고 경고"
   },
   {
+   "s": "CNN",
+   "t": "How Akunna Cook is shaping Africa’s next narrative",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
+   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
+  },
+  {
    "s": "BBC",
-   "t": "UK electric vehicle sales target to be cut by government",
-   "u": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
-   "k": "영국 정부, 전기차 판매 목표치 하향 조정 예정"
+   "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
   },
   {
    "s": "BBC",
@@ -130,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-   "u": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-   "k": "GM, 바라 CEO 승계설 속 앤더슨 제품 총괄 및 로이스 사장 승진"
+   "t": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "u": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "k": "11월 도매물가는 0.1% 하락했지만, 식료품 및 에너지를 제외한 핵심물가는 0.4% 상승했습니다."
   },
   {
    "s": "CNBC",
@@ -142,15 +154,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-   "u": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-   "k": "해커들이 사이버 공격 후 세인즈버리 고객의 개인정보에 접근"
+   "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+   "k": "백악관, 연준 이사 해임 시도 계속되는 가운데 리사 쿡에 대한 청문회 개최"
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
+   "t": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
+   "u": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+   "k": "유가 하락으로 인해 11월 도매 가격이 하락했지만, 인플레이션은 개선되지 않고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -160,27 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Trade turnover between Russia and India could reach $100 bln in 2030 — Sber",
-   "u": "https://tass.com/economy/2235399",
-   "k": "러시아와 인도의 무역액, 2030년 1,000억 달러에 이를 수 있어 — 스베르은행"
+   "t": "Russia’s current account surplus up to $42 bln in January-October — Central Bank",
+   "u": "https://tass.com/economy/2235415",
+   "k": "러시아의 경상수지 흑자, 1~10월에 420억 달러까지 증가 — 중앙은행"
   },
   {
-   "s": "Arab News",
-   "t": "CLN Energy plans $50m lithium-ion battery plant in Egypt",
-   "u": "https://www.arabnews.com/business/cln-energy-plans-50m-lithium-ion-battery-plant-in-egypt-3016525",
-   "k": "CLN Energy, 이집트에 5천만 달러 규모의 리튬이온 배터리 공장 건설 계획"
-  },
-  {
-   "s": "CNA",
-   "t": "Dyson wins S$159 million in damages over defective vacuum cleaner components",
-   "u": "https://www.channelnewsasia.com/singapore/dyson-vacuum-cleaner-damager-component-6717766",
-   "k": "다이슨, 결함이 있는 진공청소기 부품으로 인한 손해배상액 S$1억 5,900만 달러 획득"
-  },
-  {
-   "s": "Straits Times",
-   "t": "SGX’s Next 50 mid-cap index hits 12-month low; six stocks reshuffled",
-   "u": "https://www.straitstimes.com/business/companies-markets/sgxs-next-50-mid-cap-index-hits-12-month-low-six-stocks-reshuffled",
-   "k": "SGX의 Next 50 미드캡 지수, 12개월 최저치 기록. 6개 종목 교체"
+   "s": "Al Jazeera",
+   "t": "Women’s World Cup ticket sales cross one-million mark in second window",
+   "u": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
+   "k": "여자 월드컵 티켓 판매량, 두 번째 판매 기간에 100만 장 돌파"
   }
  ]
 }
