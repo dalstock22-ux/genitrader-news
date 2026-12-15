@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:08+09:00",
+ "updated": "2026-12-15T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,21 +10,21 @@
   },
   {
    "s": "BBC",
-   "t": "Tesla's self-driving features approved for whole of EU",
+   "t": "Tesla's self-driving system approved for whole of EU",
    "u": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
    "k": "테슬라의 자율주행 기능, EU 전역에서 승인"
   },
   {
    "s": "BBC",
-   "t": "First major redesign of euro banknotes revealed",
-   "u": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o",
-   "k": "유로화 지폐의 첫 번째 대대적인 디자인 변경 공개"
+   "t": "Will the Nvidia scandal help rival chip makers?",
+   "u": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+   "k": "Nvidia 스캔들이 경쟁 반도체 제조업체에 도움이 될까요?"
   },
   {
    "s": "CNBC",
-   "t": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-   "u": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-   "k": "Principal 401(k) 고객은 거의 2주간의 서비스 중단 후 다시 거래할 수 있습니다."
+   "t": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+   "u": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+   "k": "부동산 전략: 스타트업이 기존 사무실 건물, 호텔, 창고 내부에 미니 데이터 센터를 설치하기 위해 4,100만 달러를 조달했습니다."
   },
   {
    "s": "CNBC",
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Warren Buffett’s will sets aside millions for his longtime employees",
-   "u": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-   "k": "워런 버핏의 유언장에는 오랜 기간 근무한 직원들을 위해 수백만 달러가 할당되어 있습니다."
+   "t": "Three people injured in plane collision on the ground at New York’s JFK airport",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
+   "k": "뉴욕 JFK 공항에서 지상에서 발생한 항공기 충돌 사고로 3명 부상"
   },
   {
    "s": "MarketWatch",
-   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
+   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "k": "화이자는 차세대 블록버스터 의약품을 찾기 위해 800억 달러를 투자했습니다. 2027년 전망을 보면 그 이유를 알 수 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,33 +52,33 @@
   },
   {
    "s": "TASS",
-   "t": "Measures affecting Slovak economy not included in 22nd anti-Russian sanctions package",
-   "u": "https://tass.com/world/2235439",
-   "k": "슬로바키아 경제에 영향을 미치는 조치는 제22차 대러시아 제재 패키지에 포함되지 않음"
+   "t": "Four NATO countries place orders for Patriot missiles worth 2.42 billion euros",
+   "u": "https://tass.com/world/2235475",
+   "k": "NATO 회원국 4개국, 24억 2천만 유로 규모의 패트리어트 미사일 주문"
   },
   {
    "s": "Al Jazeera",
-   "t": "OPEC says it is working to guarantee stability for oil producers and buyers",
-   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
-   "k": "OPEC은 석유 생산국과 구매국에 안정성을 보장하기 위해 노력하고 있다고 밝혔다."
+   "t": "UN report warns of AI safety risk to children’s safety",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
+   "k": "UN 보고서, AI 안전성이 아동 안전에 미치는 위험에 대해 경고"
   },
   {
    "s": "Arab News",
-   "t": "Pope warns against equipping nuclear weapons with AI",
-   "u": "https://www.arabnews.com/world/pope-warns-against-equipping-nuclear-weapons-with-ai-3016563",
-   "k": "교황, 인공지능을 탑재한 핵무기 개발에 대한 경고"
+   "t": "Saudi Arabia advances localization to boost power sector exports",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-advances-localization-to-boost-power-sector-exports-3016561",
+   "k": "사우디아라비아, 전력 부문 수출을 늘리기 위해 현지화 추진"
   },
   {
    "s": "CNA",
-   "t": "Nearly 21 million people watched Fury v Joshua fight on Netflix",
-   "u": "https://www.channelnewsasia.com/sport/nearly-21-million-people-watched-fury-v-joshua-fight-netflix-6717916",
-   "k": "약 2,100만 명이 넷플릭스에서 퓨리 대 조슈아 경기를 시청했습니다."
+   "t": "Oracle rises as cloud growth eases funding worries, but AI fears linger",
+   "u": "https://www.channelnewsasia.com/business/oracle-rises-cloud-growth-eases-funding-worries-ai-fears-linger-6718011",
+   "k": "클라우드 성장이 자금 조달 우려를 완화하면서 오라클 주가 상승, 하지만 AI에 대한 우려는 지속"
   },
   {
    "s": "Straits Times",
-   "t": "SIA passenger traffic rises 0.5% in November but cargo loads decline",
-   "u": "https://www.straitstimes.com/business/sia-passenger-traffic-rises-0-5-in-november-but-cargo-loads-decline",
-   "k": "싱가포르항공(SIA)의 11월 여객 수송량은 0.5% 증가했지만 화물 수송량은 감소"
+   "t": "Armani close to stake sale to L’Oreal, Essilux, valuing group at $7.4 billion, sources say",
+   "u": "https://www.straitstimes.com/business/armani-close-to-stake-sale-to-loreal-essilux-valuing-group-at-7-4-billion-sources-say",
+   "k": "소식통에 따르면, 아르마니가 L'Oreal, Essilux에 지분 매각을 앞두고 있으며, 그룹 가치는 74억 달러에 달한다고 합니다."
   },
   {
    "s": "Bangkok Post",
@@ -112,15 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Crypto fear index hits 5: Is Bitcoin in trouble?",
-   "u": "https://economictimes.indiatimes.com/world/business/crypto-fear-greed-index-just-hit-5-out-of-100-what-extreme-readings-have-meant-for-bitcoin-btc-usd-and-why-it-is-not-a-buy-signal/articleshow/136758729.cms",
-   "k": "암호화폐 공포 지수가 5에 도달했습니다. 비트코인이 위험에 처한 걸까요?"
+   "t": "Ether crashes 72%: Investors face a brutal loss",
+   "u": "https://economictimes.indiatimes.com/world/business/ether-crashed-72-below-its-2025-peak-and-at-its-lowest-since-november-2022-what-it-means-for-eth-usd-investors-who-bought-at-the-top/articleshow/136759826.cms",
+   "k": "이더리움 72% 폭락: 투자자들, 큰 손실에 직면"
   },
   {
    "s": "CNN",
-   "t": "Tech outages could freeze the US economy, Fed official warns",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUW41cjM4eklDUjNha2ZnTTJnWWN6RDRHNUdCOS05WTJQN01SdWhfQ0FtU19HUXZqUGE3YXFCMzlJc01TRGxKWE9SMzZoZV8xUm02SmZzN1lwQjd1MEEzNDJ1emxGRFFMX29hcllJc1U?oc=5",
-   "k": "연준 관계자, 기술 중단이 미국 경제를 동결시킬 수 있다고 경고"
+   "t": "US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYlk1c0xuVjc0cFlVck5vbTgzRWw5WDBwbi1vaXBoS2N3MGVIcncwNWxOY2VpdnE0TmNCX2pDNVJGa05HY0pyQWFkaGlUYWc1bnBKc08yc19kWnk0MklQOU5LcVJtMk9PcFV2WFVjZXRDUVVUbjlpVW53RQ?oc=5",
+   "k": "미 연준 관계자, 사이버 위험이 증가함에 따라 미국 경제가 '새로운 유형의 취약성'에 직면했다고 경고"
   },
   {
    "s": "CNN",
@@ -135,16 +135,10 @@
    "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
   },
   {
-   "s": "BBC",
-   "t": "Will the Nvidia scandal help rival chip makers?",
-   "u": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
-   "k": "Nvidia 스캔들이 경쟁 반도체 제조업체에 도움이 될까요?"
-  },
-  {
    "s": "CNBC",
-   "t": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "u": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "k": "11월 도매물가는 0.1% 하락했지만, 식료품 및 에너지를 제외한 핵심물가는 0.4% 상승했습니다."
+   "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "k": "머스크의 전기차 제조업체 테슬라가 운전자 보조 시스템에 대한 EU 승인을 받으면서 테슬라 주가가 상승했습니다."
   },
   {
    "s": "CNBC",
@@ -154,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-   "k": "백악관, 연준 이사 해임 시도 계속되는 가운데 리사 쿡에 대한 청문회 개최"
+   "t": "Warren Buffett’s will sets aside millions for his longtime employees",
+   "u": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+   "k": "워런 버핏의 유언장에는 오랜 기간 근무한 직원들을 위해 수백만 달러가 할당되어 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
-   "u": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
-   "k": "유가 하락으로 인해 11월 도매 가격이 하락했지만, 인플레이션은 개선되지 않고 있습니다."
+   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s current account surplus up to $42 bln in January-October — Central Bank",
-   "u": "https://tass.com/economy/2235415",
-   "k": "러시아의 경상수지 흑자, 1~10월에 420억 달러까지 증가 — 중앙은행"
+   "t": "Russian companies interested in resuming operations in Libya — senator",
+   "u": "https://tass.com/politics/2235471",
+   "k": "러시아 기업들이 리비아에서의 사업 재개에 관심을 보이고 있다 — 상원의원"
   },
   {
    "s": "Al Jazeera",
-   "t": "Women’s World Cup ticket sales cross one-million mark in second window",
-   "u": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
-   "k": "여자 월드컵 티켓 판매량, 두 번째 판매 기간에 100만 장 돌파"
+   "t": "OPEC says it is working to guarantee stability for oil producers and buyers",
+   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
+   "k": "OPEC은 석유 생산국과 구매국에 안정성을 보장하기 위해 노력하고 있다고 밝혔다."
+  },
+  {
+   "s": "Arab News",
+   "t": "Saudi Energy taps smart meter data to forecast grid overloads",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-energy-taps-smart-meter-data-to-forecast-grid-overloads-3016554",
+   "k": "Saudi Energy, 스마트 미터 데이터를 활용하여 전력망 과부하를 예측하다"
   }
  ]
 }
