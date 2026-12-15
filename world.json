@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-15T20:08+09:00",
+ "updated": "2026-12-15T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZTT29xMGZNYVNFSHAzakxNdktvdWVpcWlBVjNaNEd0Y3c5ay14NklWWEVScElrcmNlcDBaOWxaX0haMlV2WGlJT1loWE9XMTkxUUlrT1BiY05LY1BUVnRxZUo1dXhjbFk2TEhLd1JBY2xScVV6SVEzZEx4SjNHSVd1bWpUNXNTOHNWTndUdEZUeEZEUWRicWk4am9TdjFsZmtoRERDa1FRdExfVlc5akZsckhDdw?oc=5",
-   "k": "'전혀' 존경하지 않는 몇몇 사람들: G20 정상들에 대한 트럼프의 발언"
-  },
-  {
-   "s": "CNN",
-   "t": "In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxGVXRYcGNtNThHTlpTODRvMk5MQVpNVWZvR1dEa0VBaHdwSG9BdlpQSjZjQVlqdUR2aktOdmpzTkFiRnlUQU8ybDhwM3ZYYUlEeUtkVXpUd3p6Y2Y5ZjdjbGZ1U1hscTFFa2Vkd2ZSeUZBOUV0MENWcTdXZlk3RVhodkJuNkxY?oc=5",
-   "k": "세계 반대편 사막에서, 핵심 광물에 대한 중국의 지배에서 벗어나고자 하는 트럼프의 꿈이 좌절되었습니다."
+   "t": "US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYlk1c0xuVjc0cFlVck5vbTgzRWw5WDBwbi1vaXBoS2N3MGVIcncwNWxOY2VpdnE0TmNCX2pDNVJGa05HY0pyQWFkaGlUYWc1bnBKc08yc19kWnk0MklQOU5LcVJtMk9PcFV2WFVjZXRDUVVUbjlpVW53RQ?oc=5",
+   "k": "미 연준 관계자, 사이버 위험이 증가함에 따라 미국 경제가 '새로운 유형의 취약성'에 직면했다고 경고"
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-   "u": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-   "k": "트럼프의 사이버 보안 책임자 후보, 펜타곤의 AI 대기업 블랙리스트 등재 지원 후 앤트로픽에 투자"
+   "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "k": "머스크의 전기차 제조업체 테슬라가 운전자 보조 시스템에 대한 EU 승인을 받으면서 테슬라 주가가 상승했습니다."
   },
   {
    "s": "CNBC",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
+   "t": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+   "u": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+   "k": "유럽, 테슬라의 보조 주행 소프트웨어 승인… 몇 가지 주목할 만한 단서 포함"
   },
   {
    "s": "Moscow Times",
@@ -76,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Spain's Redsys says cyberattack affected 500,000 bank cards",
-   "u": "https://www.channelnewsasia.com/business/spains-redsys-says-cyberattack-affected-500000-bank-cards-6717556",
-   "k": "스페인의 Redsys, 사이버 공격으로 50만 장의 은행 카드 피해 입었다고 밝혀"
+   "t": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material",
+   "u": "https://www.channelnewsasia.com/business/australia-says-big-tech-failing-tackle-ai-generated-child-sexual-abuse-material-6717586",
+   "k": "호주, 빅테크 기업들이 AI가 생성한 아동 성 학대물 문제 해결에 실패했다고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -124,9 +118,15 @@
   },
   {
    "s": "CNN",
-   "t": "New video shows moments before deadly NYC subway attack",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmNyRnZMTlZ6VHlzOFhrSk02eVh4djVtTmhQZ1Y2eGRKbDdIb3ZWU0JIRVFiUFJ1MVdCMWd4M1R1eWJveFZ6bVFuWFR5YVF4RVM2Tzk1X0YzUlJQbXI3RHU0ZlBKcVlFYUpqYnJGc1M0Uy1Wd1YzYkZuWjc5TjJSVGkxazRlMmtCME1tb1JId3I4bHhZTmJ3Nzg1N2RZRnpwQlRj?oc=5",
-   "k": "뉴욕 지하철 테러 직전의 순간을 담은 새로운 동영상 공개"
+   "t": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZTT29xMGZNYVNFSHAzakxNdktvdWVpcWlBVjNaNEd0Y3c5ay14NklWWEVScElrcmNlcDBaOWxaX0haMlV2WGlJT1loWE9XMTkxUUlrT1BiY05LY1BUVnRxZUo1dXhjbFk2TEhLd1JBY2xScVV6SVEzZEx4SjNHSVd1bWpUNXNTOHNWTndUdEZUeEZEUWRicWk4am9TdjFsZmtoRERDa1FRdExfVlc5akZsckhDdw?oc=5",
+   "k": "'전혀' 존경하지 않는 몇몇 사람들: G20 정상들에 대한 트럼프의 발언"
+  },
+  {
+   "s": "CNN",
+   "t": "In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxGVXRYcGNtNThHTlpTODRvMk5MQVpNVWZvR1dEa0VBaHdwSG9BdlpQSjZjQVlqdUR2aktOdmpzTkFiRnlUQU8ybDhwM3ZYYUlEeUtkVXpUd3p6Y2Y5ZjdjbGZ1U1hscTFFa2Vkd2ZSeUZBOUV0MENWcTdXZlk3RVhodkJuNkxY?oc=5",
+   "k": "세계 반대편 사막에서, 핵심 광물에 대한 중국의 지배에서 벗어나고자 하는 트럼프의 꿈이 좌절되었습니다."
   },
   {
    "s": "BBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-   "u": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-   "k": "트럼프 대통령의 G20 정상회의에서 서방 지도자들이 우크라이나 전쟁과 관련해 푸틴 대통령을 비판"
+   "t": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "u": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+   "k": "트럼프의 사이버 보안 책임자 후보, 펜타곤의 AI 대기업 블랙리스트 등재 지원 후 앤트로픽에 투자"
   },
   {
    "s": "CNBC",
@@ -160,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
-   "u": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
-   "k": "JP모건과 제프리스, 케빈 워시 연준 의장이 전망을 불투명하게 만들면서 2027년 S&P 500 지수 목표치를 대폭 하향 조정"
+   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
   },
   {
    "s": "Moscow Times",
