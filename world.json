@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:07+09:00",
+ "updated": "2026-12-15T14:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "u": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-   "k": "CNBC의 The China Connection 뉴스레터: 트럼프 대통령과 시 주석, 희토류 문제 해결하지 못해"
+   "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "u": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "k": "젠슨 황이 CEO로 복귀한 이후 엔비디아 주가는 모든 상승분을 상쇄했습니다."
   },
   {
    "s": "CNBC",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey",
-   "u": "https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571",
-   "k": "경제학자들은 2027년 싱가포르 경제가 3.8% 성장할 것으로 예상하며, 잠재적인 AI 거품 붕괴를 주요 위험 요소로 지적 - MAS 설문조사"
+   "t": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
+   "u": "https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876",
+   "k": "파이낸셜타임스, 엔비디아가 아마존에 AI 칩 대금 결제 기한을 최대 1년까지 연장해 준다고 보도"
   },
   {
    "s": "Straits Times",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "MEPs back ‘Made in Europe’ car rules despite Chinese retaliation threats",
-   "u": "https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats",
-   "k": "유럽연합(EU) 의원들, 중국의 보복 위협에도 불구하고 '메이드 인 유럽' 자동차 규정 지지"
+   "t": "Forecast-topping revenue from Oracle unable to ease AI concerns",
+   "u": "https://www.euronews.com/2026/12/15/forecast-topping-revenue-from-oracle-unable-to-ease-ai-concerns",
+   "k": "예상치를 상회하는 오라클의 매출에도 불구하고 AI 관련 우려 해소 실패"
   },
   {
    "s": "MercoPress",
@@ -112,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "G20 summit exposes global divisions on AI, trade",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/g20-summit-exposes-global-divisions-on-ai-trade-and-ukraine-as-trump-hosts-leaders-in-florida/articleshow/136746190.cms",
-   "k": "G20 정상회의, AI 및 무역 관련 글로벌 분열 노출"
+   "t": "SBI increases FD interest rates: Check list",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/sbi-hikes-fd-interest-rates-by-up-to-30-bps-from-today-december-15-2026-introduces-sapta-nidhi-777special-deposit-scheme/articleshow/136746952.cms",
+   "k": "SBI, 정기예금 금리 인상: 체크리스트"
   },
   {
    "s": "CNN",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "u": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-   "k": "젠슨 황이 CEO로 복귀한 이후 엔비디아 주가는 모든 상승분을 상쇄했습니다."
+   "t": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "u": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "k": "G20 회의, 더욱 악화될 것으로 보이는 미중 관계 시험대"
   },
   {
    "s": "CNBC",
@@ -166,7 +166,7 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "OpenAI launches AI interface for controlling computer by voice",
+   "t": "OpenAI launches AI tool allowing users to control their computer by voice",
    "u": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
    "k": "OpenAI, 음성으로 컴퓨터를 제어하는 AI 인터페이스 출시"
   },
@@ -178,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Trump hosts G20 leaders, tech moguls for Mar-a-Lago dinner",
-   "u": "https://www.channelnewsasia.com/world/donald-trump-hosts-g20-leaders-teach-moguls-dinner-6716676",
-   "k": "트럼프 대통령, 마라라고 리조트에서 G20 정상 및 IT 거물들과 만찬"
+   "t": "Bank of Korea sees inflation staying above target before easing next year",
+   "u": "https://www.channelnewsasia.com/business/bank-korea-sees-inflation-staying-above-target-easing-next-year-6716856",
+   "k": "한국은행, 내년 하락세에 접어들기 전까지 인플레이션이 목표치를 상회할 것으로 전망"
   }
  ]
 }
