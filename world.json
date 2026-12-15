@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:38+09:00",
+ "updated": "2026-12-16T04:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qRktZYWdTOUl2eUtSOTFhTGVJOGJqazVnMTNXUkgzZjZ6ZzVuQm9jNjRKcUJfdlhZajVGSm1Na2FoTFd3X05YOE1wQ0pkSGxPNDVZVDlYalV6Tl9UMDZEUnpocm9OalE4SGRmRUFzQkJtQVltMmtGRFlKODA?oc=5",
-   "k": "비트코인 폭락: 원조 암호화폐가 1년 만에 가치의 절반을 잃은 이유"
+   "t": "What Trump’s post-tariff playbook should look like with China",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTWRoM2FhTVIxUjF1N2VteWVoV2szbHhkY01WRzV6WG95NGFmM0VaejQxRDV0b1YyMWpIUmtqYXdURUVncTQ5SV8xaVliOENYbDRJUzNhQXJDT0dpT01lMXpUclVjeHJvOEVGYzFldWY4VG1V?oc=5",
+   "k": "관세 부과 이후 트럼프 행정부의 중국 대응 전략은 어떻게 되어야 할까?"
   },
   {
    "s": "BBC",
@@ -28,15 +28,15 @@
   },
   {
    "s": "CNBC",
-   "t": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-   "u": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-   "k": "트레이더들이 도매 인플레이션 지표 발표를 앞두고 대비하면서 국채 수익률은 안정세를 보임"
+   "t": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "u": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+   "k": "OpenAI의 알트만, 브록먼, 워싱턴 D.C.의 AI 규제 추진에 영향력 행사 시도"
   },
   {
    "s": "CNBC",
-   "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "u": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "k": "중국 경제, 주요 경제 지표 부진으로 11월에도 지속적인 부진세 보여"
+   "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-   "u": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-   "k": "트럼프 미디어 주주들이 핵융합 회사와의 합병에 동의한 지 하루 만에 트럼프 전 대통령이 핵융합의 '엄청난 잠재력'을 언급했습니다."
+   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU avoids disclosing data on cost of sanctions against Russia to Europe — Lavrov",
-   "u": "https://tass.com/politics/2235655",
-   "k": "러시아에 대한 제재로 유럽이 입은 피해에 대한 데이터를 EU가 공개하지 않고 있음 — 라브로프 장관"
+   "t": "Share of non-oil and gas budget revenues exceeds 80% in 2026 — PM Mishustin",
+   "u": "https://tass.com/economy/2235701",
+   "k": "2026년 석유 및 가스 비관련 예산 수입 비중이 80%를 초과 — 미슈스틴 총리"
   },
   {
    "s": "Al Jazeera",
@@ -124,9 +124,9 @@
   },
   {
    "s": "CNN",
-   "t": "US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYlk1c0xuVjc0cFlVck5vbTgzRWw5WDBwbi1vaXBoS2N3MGVIcncwNWxOY2VpdnE0TmNCX2pDNVJGa05HY0pyQWFkaGlUYWc1bnBKc08yc19kWnk0MklQOU5LcVJtMk9PcFV2WFVjZXRDUVVUbjlpVW53RQ?oc=5",
-   "k": "미 연준 관계자, 사이버 위험이 증가함에 따라 미국 경제가 '새로운 유형의 취약성'에 직면했다고 경고"
+   "t": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qRktZYWdTOUl2eUtSOTFhTGVJOGJqazVnMTNXUkgzZjZ6ZzVuQm9jNjRKcUJfdlhZajVGSm1Na2FoTFd3X05YOE1wQ0pkSGxPNDVZVDlYalV6Tl9UMDZEUnpocm9OalE4SGRmRUFzQkJtQVltMmtGRFlKODA?oc=5",
+   "k": "비트코인 폭락: 원조 암호화폐가 1년 만에 가치의 절반을 잃은 이유"
   },
   {
    "s": "BBC",
@@ -136,15 +136,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Oracle pops 10% as analysts applaud earnings momentum",
-   "u": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-   "k": "애널리스트들이 실적 모멘텀에 박수를 보내면서 오라클 주가가 10% 급등했습니다."
+   "t": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
+   "u": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+   "k": "트레이더들이 도매 인플레이션 지표 발표를 앞두고 대비하면서 국채 수익률은 안정세를 보임"
   },
   {
    "s": "CNBC",
-   "t": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-   "u": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-   "k": "24개 주 연합이 연방 규제 기관의 예측 시장 규제를 중단시키고자 노력하고 있습니다."
+   "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "u": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "k": "중국 경제, 주요 경제 지표 부진으로 11월에도 지속적인 부진세 보여"
   },
   {
    "s": "Guardian",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "t": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+   "u": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+   "k": "트럼프 미디어 주주들이 핵융합 회사와의 합병에 동의한 지 하루 만에 트럼프 전 대통령이 핵융합의 '엄청난 잠재력'을 언급했습니다."
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Every country should have right to determine its own energy mix — Lavrov",
-   "u": "https://tass.com/politics/2235647",
-   "k": "모든 국가는 자국의 에너지 믹스를 결정할 권리가 있어야 한다 — 라브로프 장관"
+   "t": "Russia’s year-end budget deficit expected at 2.7%, below forecast — PM Mishustin",
+   "u": "https://tass.com/economy/2235729",
+   "k": "러시아의 연말 예산 적자, 예상치인 2.7% 이하로 전망 — 미슈스틴 총리"
   },
   {
    "s": "Al Jazeera",
