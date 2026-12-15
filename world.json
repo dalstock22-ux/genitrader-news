@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:08+09:00",
+ "updated": "2026-12-16T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남기다"
+   "t": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+   "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
+   "k": "'25파운드짜리 디저트를 2.87파운드에 구매했어요' - 할인 스티커가 붙은 상품으로 크리스마스 저녁 식사 비용을 절약하는 방법"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "u": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "k": "화이자, 특허 만료로 인한 50억 달러 손실을 예상하며 2027년 전망치를 낮게 제시"
+   "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "k": "머스크의 전기차 제조업체 테슬라가 운전자 보조 시스템에 대한 EU 승인을 받으면서 테슬라 주가가 상승했습니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
-   "u": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
-   "k": "이들은 수년 만에 신규 졸업생에게 가장 열악한 시장에서 취업에 성공했습니다. 그들이 성공한 비결을 알아보겠습니다."
+   "t": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+   "u": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
+   "k": "앤트로픽과 OpenAI가 막대한 금액을 지출함에 따라, 브로드컴의 주식이 이 애널리스트의 최고 칩 선택이 되었습니다."
   },
   {
    "s": "Moscow Times",
@@ -112,27 +112,27 @@
   },
   {
    "s": "Economic Times",
-   "t": "Ether crashes 72%: Investors face a brutal loss",
-   "u": "https://economictimes.indiatimes.com/world/business/ether-crashed-72-below-its-2025-peak-and-at-its-lowest-since-november-2022-what-it-means-for-eth-usd-investors-who-bought-at-the-top/articleshow/136759826.cms",
-   "k": "이더리움 72% 폭락: 투자자들, 큰 손실에 직면"
+   "t": "RBI gives banks more freedom over BC services",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-gives-banks-flexibility-to-decide-business-correspondent-services-payments/articleshow/136763694.cms",
+   "k": "RBI, 은행에 BC 서비스에 대한 더 많은 자유 부여"
   },
   {
    "s": "CNN",
-   "t": "How Akunna Cook is shaping Africa’s next narrative",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
-   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
+   "t": "Tech outages could freeze the US economy, Fed official warns",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUW41cjM4eklDUjNha2ZnTTJnWWN6RDRHNUdCOS05WTJQN01SdWhfQ0FtU19HUXZqUGE3YXFCMzlJc01TRGxKWE9SMzZoZV8xUm02SmZzN1lwQjd1MEEzNDJ1emxGRFFMX29hcllJc1U?oc=5",
+   "k": "연준 관계자, 기술 중단이 미국 경제를 동결시킬 수 있다고 경고"
   },
   {
    "s": "BBC",
-   "t": "Tesla's self-driving system approved for whole of EU",
-   "u": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
-   "k": "테슬라의 자율주행 기능, EU 전역에서 승인"
+   "t": "Billionaire Warren Buffett leaves millions for longtime employees",
+   "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
+   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남기다"
   },
   {
    "s": "CNBC",
-   "t": "The economy isn't doing Main Street many favors",
-   "u": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "k": "경제가 서민층에 그다지 유리하게 작용하지 않고 있습니다."
+   "t": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "u": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "k": "화이자, 특허 만료로 인한 50억 달러 손실을 예상하며 2027년 전망치를 낮게 제시"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
-   "u": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
-   "k": "유가 하락으로 인해 11월 도매 가격이 하락했지만, 인플레이션은 개선되지 않고 있습니다."
+   "t": "Why Oracle’s earnings beat could bring good news for the AI trade",
+   "u": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+   "k": "오라클의 실적 호조가 AI 관련주에 호재가 될 수 있는 이유"
   },
   {
    "s": "Moscow Times",
