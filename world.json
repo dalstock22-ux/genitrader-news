@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:08+09:00",
+ "updated": "2026-12-16T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-   "u": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-   "k": "가스 가격이 3월 초 이후 최저 수준으로 하락했지만, 12월 중순 기준으로는 여전히 높은 수준을 유지하고 있습니다."
+   "t": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
+   "u": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+   "k": "트레이더들이 도매 인플레이션 지표 발표를 앞두고 대비하면서 국채 수익률은 안정세를 보임"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will rise into 2030s as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
+   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
   },
   {
    "s": "MarketWatch",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Lavrov urges to protect power infrastructure from sanctions, terror attacks",
-   "u": "https://tass.com/politics/2235629",
-   "k": "라브로프 장관, 전력 인프라를 제재와 테러 공격으로부터 보호할 것을 촉구"
+   "t": "EU avoids disclosing data on cost of sanctions against Russia to Europe — Lavrov",
+   "u": "https://tass.com/politics/2235655",
+   "k": "러시아에 대한 제재로 유럽이 입은 피해에 대한 데이터를 EU가 공개하지 않고 있음 — 라브로프 장관"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Nearly 21 million people watched Fury v Joshua fight on Netflix",
-   "u": "https://www.arabnews.com/sport/nearly-21-million-people-watched-fury-v-joshua-fight-on-netflix-3016588",
-   "k": "약 2,100만 명이 넷플릭스에서 퓨리 대 조슈아의 경기를 시청했습니다."
+   "t": "Saudi Cabinet highlights non-oil growth, backs Crown Prince’s G20 economic vision",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-cabinet-highlights-non-oil-growth-backs-crown-princes-g20-economic-vision-3016598",
+   "k": "사우디아라비아 내각, 비석유 부문 성장 강조 및 왕세자의 G20 경제 비전 지지"
   },
   {
    "s": "CNA",
@@ -118,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Railways runs 22 special trains amid IndiGo crisis",
-   "u": "https://economictimes.indiatimes.com/industry/transportation/railways/indian-railways-to-operate-22-special-train-trips-between-dec-14-18-amid-indigo-flight-cancellations/articleshow/136767100.cms",
-   "k": "인디고 사태 속 철도청, 특별 열차 22편 운행"
+   "t": "Rs 3.42cr gold gains in 30 days, end in Rs 12cr loss",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/gold-investor-sees-rs-3-42-crore-profit-within-30-days-asked-to-pay-income-tax-when-he-tried-to-withdraw-money-from-his-account-loses-rs-6-09-crore-more-than-investment/articleshow/136766246.cms",
+   "k": "30일 동안 3.42억 루피의 금값 상승, 12억 루피의 손실로 마무리"
   },
   {
    "s": "CNN",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-   "u": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-   "k": "Principal 401(k) 고객은 거의 2주간의 서비스 중단 후 다시 거래할 수 있습니다."
+   "t": "Oracle pops 10% as analysts applaud earnings momentum",
+   "u": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+   "k": "애널리스트들이 실적 모멘텀에 박수를 보내면서 오라클 주가가 10% 급등했습니다."
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Three people injured in plane collision on the ground at New York’s JFK airport",
-   "u": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
-   "k": "뉴욕 JFK 공항에서 지상에서 발생한 항공기 충돌 사고로 3명 부상"
+   "t": "BP predicts fossil fuel demand will rise into 2030s as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Wheat imports from Russia to Kazakhstan triple despite partial ban on such shipments",
-   "u": "https://tass.com/economy/2235585",
-   "k": "러시아산 밀 수입, 부분 금지 조치에도 불구하고 카자흐스탄으로 3배 증가"
+   "t": "Every country should have right to determine its own energy mix — Lavrov",
+   "u": "https://tass.com/politics/2235647",
+   "k": "모든 국가는 자국의 에너지 믹스를 결정할 권리가 있어야 한다 — 라브로프 장관"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Drone hits tanker near Iraq’s Basra oil port, officials say",
-   "u": "https://www.arabnews.com/middle-east/drone-hits-tanker-near-iraqs-basra-oil-port-officials-say-3016586",
-   "k": "관계자들에 따르면 드론이 이라크 바스라 석유 항구 근처의 유조선을 공격했다고 합니다."
+   "t": "Energy security requires protecting critical infrastructure and securing maritime routes: Saudi FM",
+   "u": "https://www.arabnews.com/saudi-arabia/energy-security-requires-protecting-critical-infrastructure-and-securing-maritime-routes-saudi-fm-3016597",
+   "k": "에너지 안보를 위해서는 핵심 인프라를 보호하고 해상 항로를 안전하게 지켜야 한다: 사우디 외무장관"
   }
  ]
 }
