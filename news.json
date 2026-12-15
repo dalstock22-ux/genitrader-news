@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:38:00+09:00",
+  "updated": "2026-12-15T18:11:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,20 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "재고 쌓인 스텔란티스, 북미 공장 올스톱",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121519021",
+      "published": "2026-12-15T18:00:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 바로 옆자리서 관세정책 때린 시진핑",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121518961",
+      "published": "2026-12-15T17:39:00+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "조선업 노사정 협의체, AI활용 등 첫 산업안전 공동선언 서명 연기",
       "source": "연합뉴스",
@@ -58,7 +72,14 @@
       "title": "산업은행, KDB생명 1조원 유증 추진…\"조기에 매각 여건 조성\"",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261215168100002",
-      "published": "2026-12-15T17:30:44+09:00"
+      "published": "2026-12-15T17:30:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "집 사려고 깬 퇴직연금, 처음으로 2조원 넘었다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121518201",
+      "published": "2026-12-15T17:29:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -100,7 +121,14 @@
       "title": "서울시, 5년간 정비구역 214곳 지정…31만 가구 착공 기반 마련",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612150666i",
-      "published": "2026-12-15T11:18:49+09:00"
+      "published": "2026-12-15T11:18:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "내년 단독주택 공시가 2.83% 오른다…5년 만에 최대폭",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612150520i",
+      "published": "2026-12-15T11:00:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121494117",
       "published": "2026-12-14T18:04:47+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "스페이스X가 '만리장벽' 쌓는 이유",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121492671",
-      "published": "2026-12-14T18:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "마두로 데자뷔…美 \"쿠바 지도부 망명하라\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121492711",
-      "published": "2026-12-14T17:59:33+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"도리토스 봉지를 총으로 오인\"…수갑 차고 무릎 꿇은 美 학생들",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121493927",
-      "published": "2026-12-14T17:54:16+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"지방 내려가기 싫다\" 버티던 사람들…60년 뒤 벌어진 '반전'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121492511",
-      "published": "2026-12-14T17:48:56+09:00"
     }
   ]
 }
