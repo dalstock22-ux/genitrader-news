@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:07+09:00",
+ "updated": "2026-12-15T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
-   "u": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
-   "k": "이스라엘군, 점령 중인 서안지구에서 알자지라 특파원 체포"
+   "t": "Legendary investor Warren Buffett’s will revealed",
+   "u": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
+   "k": "전설적인 투자자 워런 버핏의 유언 공개"
   },
   {
    "s": "Arab News",
@@ -106,15 +106,21 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
-   "u": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
-   "k": "AI 투자 우려와 중국 경제 둔화로 홍콩 주식, 3주 만에 최저치 근접"
+   "t": "State Street taps HSBC veteran Daisy Ho to lead Asia-Pacific business from Hong Kong",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378119/state-street-taps-hsbc-veteran-daisy-ho-lead-asia-pacific-business-hong-kong",
+   "k": "스테이트 스트리트, HSBC 베테랑 데이지 호를 홍콩에서 아시아·태평양 비즈니스 총괄로 영입"
   },
   {
    "s": "Economic Times",
-   "t": "SBI increases FD interest rates: Check list",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/sbi-hikes-fd-interest-rates-by-up-to-30-bps-from-today-december-15-2026-introduces-sapta-nidhi-777special-deposit-scheme/articleshow/136746952.cms",
-   "k": "SBI, 정기예금 금리 인상: 체크리스트"
+   "t": "Gold rates today: Check prices across cities",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-15-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136747450.cms",
+   "k": "오늘의 금 시세: 여러 도시의 가격 확인하기"
+  },
+  {
+   "s": "CNN",
+   "t": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXBoaXQ2TzVkR2FxdHdEM2dIa3I0R1dnYWRleHZPdkoxRTBfUTh0SC05ajRza3BvaVd5bFFDNnppUllESm41Ymt1UUxoV3paN3NDZFJKbjcza3RCaXMwRlU3MHdKYWFySGQ2N3NqZGtyaVZvQjFZd0hmSjI3UTBpV2JiNA?oc=5",
+   "k": "억만장자 워런 버핏, 가족과 본사에서 오래 근무한 모든 직원에게 유산을 남기다"
   },
   {
    "s": "CNN",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "OpenAI launches AI tool allowing users to control their computer by voice",
-   "u": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
-   "k": "OpenAI, 음성으로 컴퓨터를 제어하는 AI 인터페이스 출시"
+   "t": "G20 summit opens with leaders divided on Ukraine war, international trade",
+   "u": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+   "k": "G20 정상회의 개막, 우크라이나 전쟁과 국제 무역 문제로 정상들 간 의견 분열"
   },
   {
    "s": "Arab News",
    "t": "EU parliament sanctions French lawmaker over Israeli flag incident",
    "u": "https://www.arabnews.com/world/eu-parliament-sanctions-french-lawmaker-over-israeli-flag-incident-3016491",
    "k": "유럽의회, 이스라엘 국기 사건으로 프랑스 의원 제재"
-  },
-  {
-   "s": "CNA",
-   "t": "Bank of Korea sees inflation staying above target before easing next year",
-   "u": "https://www.channelnewsasia.com/business/bank-korea-sees-inflation-staying-above-target-easing-next-year-6716856",
-   "k": "한국은행, 내년 하락세에 접어들기 전까지 인플레이션이 목표치를 상회할 것으로 전망"
   }
  ]
 }
