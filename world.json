@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T09:38+09:00",
+ "updated": "2026-12-15T09:45+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "12 Republican states join Trump critics to sue administration over prediction markets",
    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlJleHZEeC1aSmo0TjB4TG9yemtNVEdhRGVZeWwyRlh6WWxXeDE0VE5vaWtGNW9hZFFCb3o5X2FCcWpBbFhOU0dIdDhPX21oOUYyejRLcGw4YTYwSWZYYlZPVjVYdDZlYkppZV9XLWUtY1NPTFNZd0ZvbVVsY2cxV253?oc=5",
-   "k": "12개 공화당 주가 트럼프 비판자들과 함께 행정부를 상대로 예측 시장 소송을 제기하다"
+   "k": "12개 공화당 주가 트럼프 비판자들과 함께 행정부를 상대로 예측 시장 소송 제기"
   },
   {
    "s": "BBC",
@@ -15,16 +15,10 @@
    "k": "Nvidia 스캔들이 경쟁 반도체 제조업체에 도움이 될까요?"
   },
   {
-   "s": "BBC",
-   "t": "Should India's bank customers be worried about their money?",
-   "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
-   "k": "인도의 은행 고객들은 자신의 돈에 대해 걱정해야 할까요?"
-  },
-  {
    "s": "CNBC",
    "t": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
    "u": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-   "k": "Cloudflare CEO: AI가 인터넷을 더 안전하게 만들겠지만, 먼저 일부 혼란이 예상됩니다"
+   "k": "Cloudflare CEO: AI는 인터넷을 더 안전하게 만들겠지만, 먼저 일부 혼란이 예상됩니다."
   },
   {
    "s": "CNBC",
@@ -34,15 +28,15 @@
   },
   {
    "s": "Guardian",
-   "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-   "k": "백악관, 연준 이사 해임 시도 계속되는 가운데 리사 쿡에 대한 청문회 개최"
+   "t": "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley",
+   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+   "k": "BP의 철수 후 버넘에게 남은 질문: 북해에서 얼마나 많은 배럴을 원하십니까? | 닐스 프랫리(Nils Pratley)"
   },
   {
    "s": "MarketWatch",
    "t": "Why Oracle’s earnings beat could bring good news for the AI trade",
    "u": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-   "k": "오라클의 실적 호조가 AI 관련주에 호재가 될 수 있는 이유"
+   "k": "오라클의 실적 호조가 AI 관련 투자에 호재가 될 수 있는 이유"
   },
   {
    "s": "Moscow Times",
@@ -54,13 +48,13 @@
    "s": "TASS",
    "t": "Putin calls for keeping AI technology under human control",
    "u": "https://tass.com/politics/2234933",
-   "k": "푸틴 대통령, AI 기술을 인간의 통제 하에 두어야 한다고 주장"
+   "k": "푸틴 대통령, AI 기술을 인간의 통제 하에 두어야 한다고 촉구"
   },
   {
    "s": "Al Jazeera",
    "t": "Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims",
    "u": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
-   "k": "키프로스 당국, 4,800만 유로 규모의 암호화폐 사기단 적발... 피해자 2,600명에 달해"
+   "k": "키프로스 당국, 4,800만 유로 규모의 암호화폐 사기 사건 적발 및 2,600명의 피해자 구제"
   },
   {
    "s": "Arab News",
@@ -72,7 +66,7 @@
    "s": "CNA",
    "t": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
    "u": "https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901",
-   "k": "시진핑 주석과 트럼프 대통령, G20 정상회의 무역 협상에 앞서 관세 문제로 의견 차이 보여"
+   "k": "시 주석과 트럼프 대통령, G20 정상회의 무역 협상에 앞서 관세 문제로 의견 차이 보여"
   },
   {
    "s": "Straits Times",
@@ -90,19 +84,19 @@
    "s": "Euronews",
    "t": "MEPs back ‘Made in Europe’ car rules despite Chinese retaliation threats",
    "u": "https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats",
-   "k": "유럽연합(EU) 의원들, 중국의 보복 위협에도 불구하고 '메이드 인 유럽' 자동차 규정 지지"
+   "k": "유럽의회 의원들, 중국의 보복 위협에도 불구하고 '메이드 인 유럽' 자동차 규정 지지"
   },
   {
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
+   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
   },
   {
    "s": "SCMP",
    "t": "Hard sell: Waldorf Astoria Beijing remains unsold after almost 2 years on market",
    "u": "https://www.scmp.com/business/article/3378039/hard-sell-waldorf-astoria-beijing-remains-unsold-after-almost-two-years-market",
-   "k": "판매 난항: 월도프 아스토리아 베이징, 시장에 나온 지 거의 2년이 지나도록 여전히 미판매 상태"
+   "k": "매각 난항: 월도프 아스토리아 베이징, 시장에 나온 지 거의 2년이 지나도록 매각되지 않아"
   },
   {
    "s": "Economic Times",
@@ -114,7 +108,7 @@
    "s": "CNN",
    "t": "Ivanka Trump, firmly out of her father’s political orbit, declines UN post",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QRlRsYXgyV0pSemJxbUZsSkVZN3RWV3ljcmRCamV6Mzl0WGc0RzFka3plUk1rWXpfWWU5VDRQTm5oYmF0WThMTzN5LWhWc1hJWWRDeV9fMTdzaHE3N2o2ZGRoLTRER1FvWkJlVXBlYWh0b1hW?oc=5",
-   "k": "이방카 트럼프, 아버지의 유엔 대사 후보 지명에 \"관심 없다\"고 밝혀"
+   "k": "이방카 트럼프, 아버지의 정치적 영향권에서 완전히 벗어나 UN 직책 거절"
   },
   {
    "s": "CNN",
@@ -126,13 +120,13 @@
    "s": "BBC",
    "t": "Billionaire Warren Buffett leaves millions for longtime employees",
    "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남기다"
+   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남겨"
   },
   {
    "s": "CNBC",
    "t": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
    "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "k": "오라클 주가, 실적 호조와 클라우드 매출 80% 급증에 힘입어 급등"
+   "k": "클라우드 매출이 80% 급증하며 오라클의 실적과 가이던스가 기대치를 상회하다"
   },
   {
    "s": "CNBC",
@@ -142,9 +136,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-   "k": "러시아가 실제로 영국 에너지망을 해킹하려고 했나요? 어떻게 알 수 있나요?"
+   "t": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
+   "u": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+   "k": "투자자들이 규제 불확실성을 우려하여 주저하는 가운데, 사우스이스트 워터(South East Water)가 현금 계획을 보류하다"
   },
   {
    "s": "MarketWatch",
@@ -162,13 +156,13 @@
    "s": "TASS",
    "t": "China’s President urges G20 to give up trade restrictions",
    "u": "https://tass.com/world/2234983",
-   "k": "중국 국가주석, G20에 무역 제한 철회를 촉구"
+   "k": "시진핑 중국 국가주석, G20에 무역 제한 철회 촉구"
   },
   {
    "s": "Al Jazeera",
    "t": "Qatar’s PM says country is committed to being an investor and mediator",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss",
-   "k": "카타르 총리, 카타르가 투자국이자 중재국이 될 것을 약속한다고 밝혀"
+   "k": "카타르 총리, 카타르가 투자국이자 중재국이 되겠다고 밝혀"
   },
   {
    "s": "Arab News",
@@ -180,7 +174,13 @@
    "s": "CNA",
    "t": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says",
    "u": "https://www.channelnewsasia.com/business/trump-invites-tech-ceos-g20-dinner-jensen-huang-will-not-attend-source-says-6716261",
-   "k": "트럼프 대통령, G20 만찬에 빅테크 CEO 초청... 엔비디아 젠슨 황 CEO는 불참 예정"
+   "k": "트럼프 대통령, G20 만찬에 빅테크 CEO 초청... 하지만 젠슨 황은 불참 예정(소식통 전언)"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Billionaire Warren Buffett leaves money for his family and all longtime employees at his HQ",
+   "u": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
+   "k": "억만장자 워런 버핏, 가족과 본사에서 오래 근무한 모든 직원에게 유산을 남기다"
   }
  ]
 }
