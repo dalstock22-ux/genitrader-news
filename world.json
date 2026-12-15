@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:08+09:00",
+ "updated": "2026-12-15T11:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -21,12 +21,6 @@
    "k": "중국 경제, 주요 경제 지표 부진으로 11월에도 지속적인 부진세 보여"
   },
   {
-   "s": "CNBC",
-   "t": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-   "u": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-   "k": "24개 주 연합이 연방 규제 기관의 예측 시장 규제를 중단시키고자 노력하고 있습니다."
-  },
-  {
    "s": "Guardian",
    "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
    "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
@@ -34,9 +28,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
+   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -64,9 +58,9 @@
   },
   {
    "s": "CNA",
-   "t": "Macquarie Technology signs Anthropic lease for $709.5 million data centre; shares jump",
-   "u": "https://www.channelnewsasia.com/business/macquarie-technology-signs-anthropic-lease-7095-million-data-centre-shares-jump-6716441",
-   "k": "맥쿼리 테크놀로지, 7억 950만 달러 규모의 데이터 센터에 대한 앤트로픽 임대 계약 체결, 주가 급등"
+   "t": "Bank of Japan set to hike rates to 31-year high, signal more to come",
+   "u": "https://www.channelnewsasia.com/business/bank-japan-set-hike-rates-31-year-high-signal-more-come-6716546",
+   "k": "일본은행, 31년 만에 최고 수준으로 금리 인상 예정, 추가 인상 신호"
   },
   {
    "s": "Straits Times",
@@ -100,15 +94,21 @@
   },
   {
    "s": "SCMP",
-   "t": "China’s CIC posts 23% profit rise amid strong returns on overseas investment",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378052/chinas-cic-posts-23-profit-rise-amid-strong-returns-overseas-investment",
-   "k": "중국 CIC, 해외 투자 수익률 호조에 힘입어 이익 23% 증가"
+   "t": "China’s clothing line Tanboer opened flat at trading debut, raised US$78.3 million in IPO",
+   "u": "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo",
+   "k": "중국 의류 브랜드 탠보어, 상장 첫날 보합세로 출발하며 IPO를 통해 7,830만 달러 조달"
   },
   {
    "s": "Economic Times",
-   "t": "Wall Street's margin debt plunges $88 billion",
-   "u": "https://economictimes.indiatimes.com/world/business/us-margin-debt-falls-a-record-88-billion-in-november-to-1-36-trillion-still-124-above-its-2022-low-is-wall-street-shedding-leverage-or-simply-preparing-for-its-next-market-rally/articleshow/136733341.cms",
-   "k": "월스트리트의 마진 부채가 880억 달러 급감했습니다."
+   "t": "Gold, golf and a grilling for Putin: G20 takeaways",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida/articleshow/136744315.cms",
+   "k": "금, 골프, 그리고 푸틴 대통령에 대한 비판: G20 주요 내용"
+  },
+  {
+   "s": "CNN",
+   "t": "Video from May shows youngest suspect in subway death punching a girl at school",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUXBURzlXOGRWdENRODZGNjlvN3gxQWZCTUl3REFMamszWmRPUl9WYjlHSVlkeGY5c1pfUTZVM3N3bzl3UEQ1QkJmejlpb3hSbmFlRmcxdG81cU44WnFhYzlERFh2WEhSVFhVb1FVSndsVWROeUJuTWtSMmNpNTVEazlLMU1vX2pXdDk4VHNzRlZrbGZwZ3M2LTBSM2VQQUR6eE1jYm85ekNqUmRZRDBQOW5sem9TM0h2SzdqaktjeVl3Sk5XUTBYRkJEbHNHYk1XWXpLUl9FMA?oc=5",
+   "k": "5월에 촬영된 동영상에서 지하철 사망 사건의 최연소 용의자가 학교에서 한 소녀를 때리는 모습이 나옵니다."
   },
   {
    "s": "CNN",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-   "u": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-   "k": "JP모건 체이스 M&A 책임자, 내년 AI 인프라 지출이 한계에 도달할 수 있다고 밝혀"
+   "t": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+   "u": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+   "k": "24개 주 연합이 연방 규제 기관의 예측 시장 규제를 중단시키고자 노력하고 있습니다."
   },
   {
    "s": "Guardian",
@@ -142,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why Oracle’s earnings beat could bring good news for the AI trade",
-   "u": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-   "k": "오라클의 실적 호조가 AI 관련주에 호재가 될 수 있는 이유"
+   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
   },
   {
    "s": "Moscow Times",
@@ -172,9 +172,9 @@
   },
   {
    "s": "CNA",
-   "t": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
-   "u": "https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901",
-   "k": "시진핑 주석과 트럼프 대통령, G20 정상회의 무역 협상에 앞서 관세 문제로 의견 차이 보여"
+   "t": "Macquarie Technology signs Anthropic lease for $709.5 million data centre; shares jump",
+   "u": "https://www.channelnewsasia.com/business/macquarie-technology-signs-anthropic-lease-7095-million-data-centre-shares-jump-6716441",
+   "k": "맥쿼리 테크놀로지, 7억 950만 달러 규모의 데이터 센터에 대한 앤트로픽 임대 계약 체결, 주가 급등"
   },
   {
    "s": "Straits Times",
