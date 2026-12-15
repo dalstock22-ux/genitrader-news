@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:08+09:00",
+ "updated": "2026-12-15T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-   "u": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
-   "k": "사이버 사건이 잇따라 발생하면서 세인스버리(Sainsbury's)가 데이터 유출 피해를 입었습니다."
+   "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
-   "u": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
-   "k": "CNBC 설문조사에 따르면, 연말연시 쇼핑 시즌을 맞아 선물 가격이 상승할 것으로 예상되지만 더 많은 금액을 지출할 계획인 쇼핑객은 거의 없는 것으로 나타났습니다."
+   "t": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "u": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "k": "화이자, 특허 만료로 인한 50억 달러 손실을 예상하며 2027년 전망치를 낮게 제시"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-   "k": "화이자는 차세대 블록버스터 의약품을 찾기 위해 800억 달러를 투자했습니다. 2027년 전망을 보면 그 이유를 알 수 있습니다."
+   "t": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
+   "u": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+   "k": "유가 하락으로 인해 11월 도매 가격이 하락했지만, 인플레이션은 개선되지 않고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,15 @@
   },
   {
    "s": "TASS",
-   "t": "Over 42% of Russian companies intend to increase investment — RSPP",
-   "u": "https://tass.com/economy/2235383",
-   "k": "러시아 기업의 42% 이상이 투자 확대 계획 — RSPP"
+   "t": "Nissan regrets leaving Russian market, hence talk of possible return — senator",
+   "u": "https://tass.com/politics/2235407",
+   "k": "닛산, 러시아 시장 철수 유감 표명... 향후 복귀 가능성 언급 — 상원의원"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Women’s World Cup ticket sales cross one-million mark in second window",
+   "u": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
+   "k": "여자 월드컵 티켓 판매량, 두 번째 판매 기간에 100만 장 돌파"
   },
   {
    "s": "Arab News",
@@ -70,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "ICC urges EU to act 'now' to protect it against US sanctions",
-   "u": "https://www.channelnewsasia.com/world/icc-urges-eu-act-now-protect-it-against-us-sanctions-6717656",
-   "k": "ICC, EU에 미국 제재로부터 자신을 보호하기 위해 '지금' 행동할 것을 촉구"
+   "t": "Nearly 21 million people watched Fury v Joshua fight on Netflix",
+   "u": "https://www.channelnewsasia.com/sport/nearly-21-million-people-watched-fury-v-joshua-fight-netflix-6717916",
+   "k": "약 2,100만 명이 넷플릭스에서 퓨리 대 조슈아 경기를 시청했습니다."
   },
   {
    "s": "Straits Times",
@@ -82,15 +88,15 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Visa-free entry for Japanese business travellers extended",
-   "u": "https://www.bangkokpost.com/business/general/3372929/visafree-entry-for-japanese-business-travellers-extended",
-   "k": "일본인 출장자의 무사증 입국 연장"
+   "t": "Tesla gets EU approval for assisted driving",
+   "u": "https://www.bangkokpost.com/business/motoring/3372975/tesla-gets-eu-approval-for-assisted-driving",
+   "k": "테슬라, EU로부터 운전 보조 기술 승인 획득"
   },
   {
    "s": "Euronews",
-   "t": "Qatar Financial Centre to build on key pillars of business strategy despite regional uncertainty",
-   "u": "https://www.euronews.com/2026/12/15/qatar-financial-centre-to-build-on-key-pillars-of-business-strategy-despite-regional-uncer",
-   "k": "카타르 금융 센터, 지역적 불확실성에도 불구하고 비즈니스 전략의 핵심 요소에 기반을 둔 성장 추구"
+   "t": "Tesla gets green light for assisted driving in all 27 EU countries",
+   "u": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
+   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 승인받아"
   },
   {
    "s": "MercoPress",
@@ -112,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Delhi circle rate hike: 277% jump in agri land cost",
-   "u": "https://economictimes.indiatimes.com/wealth/real-estate/delhi-circle-rate-hike-2026-277-jump-in-agricultural-land-prices-construction-costs-to-increase-by-50-in-major-revision-after-12-years/articleshow/136756977.cms",
-   "k": "델리 서클 요율 인상: 농지 가격 277% 급등"
+   "t": "Crypto fear index hits 5: Is Bitcoin in trouble?",
+   "u": "https://economictimes.indiatimes.com/world/business/crypto-fear-greed-index-just-hit-5-out-of-100-what-extreme-readings-have-meant-for-bitcoin-btc-usd-and-why-it-is-not-a-buy-signal/articleshow/136758729.cms",
+   "k": "암호화폐 공포 지수가 5에 도달했습니다. 비트코인이 위험에 처한 걸까요?"
   },
   {
    "s": "CNN",
@@ -124,9 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남기다"
+   "t": "UK electric vehicle sales target to be cut by government",
+   "u": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+   "k": "영국 정부, 전기차 판매 목표치 하향 조정 예정"
   },
   {
    "s": "BBC",
@@ -136,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
-   "u": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
-   "k": "미 달러화 강세로 인해 호주 중앙은행이 보유한 금 보유고의 거의 절반을 매각"
+   "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "k": "머스크의 전기차 제조업체 테슬라가 운전자 보조 시스템에 대한 EU 승인을 받으면서 테슬라 주가가 상승했습니다."
   },
   {
    "s": "CNBC",
@@ -154,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Stocks are in correction. A recession signal is close.",
-   "u": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
-   "k": "주식은 조정 국면에 있습니다. 경기 침체 신호가 임박했습니다."
+   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Protection of Russian, US companies from sanctions should be reciprocal — Shokhin",
-   "u": "https://tass.com/economy/2235379",
-   "k": "러시아, 미국 기업의 제재 보호는 상호적이어야 한다 — 쇼힌"
+   "t": "Trade turnover between Russia and India could reach $100 bln in 2030 — Sber",
+   "u": "https://tass.com/economy/2235399",
+   "k": "러시아와 인도의 무역액, 2030년 1,000억 달러에 이를 수 있어 — 스베르은행"
   },
   {
    "s": "Arab News",
    "t": "CLN Energy plans $50m lithium-ion battery plant in Egypt",
    "u": "https://www.arabnews.com/business/cln-energy-plans-50m-lithium-ion-battery-plant-in-egypt-3016525",
    "k": "CLN Energy, 이집트에 5천만 달러 규모의 리튬이온 배터리 공장 건설 계획"
-  },
-  {
-   "s": "CNA",
-   "t": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material",
-   "u": "https://www.channelnewsasia.com/business/australia-says-big-tech-failing-tackle-ai-generated-child-sexual-abuse-material-6717586",
-   "k": "호주, 빅테크 기업들이 AI가 생성한 아동 성 학대물 문제 해결에 실패했다고 밝혀"
   }
  ]
 }
