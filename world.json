@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-15T10:08+09:00",
+ "updated": "2026-12-15T10:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Ivanka Trump, firmly out of her father’s political orbit, declines UN post",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QRlRsYXgyV0pSemJxbUZsSkVZN3RWV3ljcmRCamV6Mzl0WGc0RzFka3plUk1rWXpfWWU5VDRQTm5oYmF0WThMTzN5LWhWc1hJWWRDeV9fMTdzaHE3N2o2ZGRoLTRER1FvWkJlVXBlYWh0b1hW?oc=5",
+   "k": "이방카 트럼프, 아버지의 유엔 대사 후보 지명에 \"관심 없다\"고 밝혀"
+  },
+  {
+   "s": "CNN",
+   "t": "12 Republican states join Trump critics to sue administration over prediction markets",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlJleHZEeC1aSmo0TjB4TG9yemtNVEdhRGVZeWwyRlh6WWxXeDE0VE5vaWtGNW9hZFFCb3o5X2FCcWpBbFhOU0dIdDhPX21oOUYyejRLcGw4YTYwSWZYYlZPVjVYdDZlYkppZV9XLWUtY1NPTFNZd0ZvbVVsY2cxV253?oc=5",
+   "k": "12개 공화당 주가 트럼프 비판자들과 함께 행정부를 상대로 예측 시장 소송을 제기하다"
+  },
   {
    "s": "BBC",
    "t": "Will the Nvidia scandal help rival chip makers?",
@@ -41,7 +53,8 @@
   {
    "s": "TASS",
    "t": "UK prime minister warns 'dangerous' AI incident could be weeks away",
-   "u": "https://tass.com/society/2235045"
+   "u": "https://tass.com/society/2235045",
+   "k": "영국 총리, '위험한' AI 사고가 몇 주 내에 발생할 수 있다고 경고"
   },
   {
    "s": "Al Jazeera",
@@ -64,7 +77,8 @@
   {
    "s": "Straits Times",
    "t": "SK Hynix to build semiconductor facility in Japan: Report",
-   "u": "https://www.straitstimes.com/business/sk-hynix-to-build-semiconductor-facility-in-japan-report"
+   "u": "https://www.straitstimes.com/business/sk-hynix-to-build-semiconductor-facility-in-japan-report",
+   "k": "SK하이닉스, 일본에 반도체 공장 건설: 보도"
   },
   {
    "s": "Bangkok Post",
@@ -85,15 +99,34 @@
    "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
   },
   {
+   "s": "Buenos Aires Times",
+   "t": "United States backs US$3.5-billion AI push in Argentina’s vast shale region",
+   "u": "https://www.batimes.com.ar/news/economy/united-states-backs-us35-billion-ai-push-in-argentinas-vast-shale-region.phtml",
+   "k": "미국, 아르헨티나의 광대한 셰일 지역에 35억 달러 규모의 AI 투자 지원"
+  },
+  {
    "s": "SCMP",
    "t": "China’s CIC posts 23% profit rise amid strong returns on overseas investment",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378052/chinas-cic-posts-23-profit-rise-amid-strong-returns-overseas-investment"
+   "u": "https://www.scmp.com/business/banking-finance/article/3378052/chinas-cic-posts-23-profit-rise-amid-strong-returns-overseas-investment",
+   "k": "중국 CIC, 해외 투자 수익률 호조에 힘입어 이익 23% 증가"
   },
   {
    "s": "Economic Times",
    "t": "Wall Street's margin debt plunges $88 billion",
    "u": "https://economictimes.indiatimes.com/world/business/us-margin-debt-falls-a-record-88-billion-in-november-to-1-36-trillion-still-124-above-its-2022-low-is-wall-street-shedding-leverage-or-simply-preparing-for-its-next-market-rally/articleshow/136733341.cms",
    "k": "월스트리트의 마진 부채가 880억 달러 급감했습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "17-year-old pleads not guilty, will be tried as adult in death of Chinese chef",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkI1OHRsVUlBVUJ6NU50LXBWTi1mMllpYjEtcVRWM1dPYTJzaUJjOGlxQ2hqSG5IZk9CcHI3eVNXemllMFZlaUpVdmRkMTdqZGx3WlB1cGR6TTFKS0tMVXFrQUtTQWJubE96UVVtMllIVzg1dG9hR2k2eFRvSnNIMG8yZVhfM3k2NFhtV0RNTUpyNU1jdjlz?oc=5",
+   "k": "17세 소년, 중국인 셰프 사망 사건에서 무죄를 주장하며 성인으로 재판받을 예정"
+  },
+  {
+   "s": "CNN",
+   "t": "The issues where Democrats could try to get Republicans on board for veto-proof majorities",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FNGNzd0J2OGVuaVVaMjRQVWpxY3JxT185M1haNUplSVNwbVdHaTM2c0pDVzB4TVZITHIwd2FxNFV2MEtmV2hkLVVIVlloOF9mMFpET2RSdEN3SWdweERKR2xfLVp2STZrYld1VHFIX1Y4Snd6ck5DMw?oc=5",
+   "k": "민주당이 공화당의 동의를 얻어 거부권 행사 방지 다수결을 확보할 수 있는 사안"
   },
   {
    "s": "BBC",
@@ -148,35 +181,6 @@
    "t": "EU parliament sanctions French lawmaker over Israeli flag incident",
    "u": "https://www.arabnews.com/world/eu-parliament-sanctions-french-lawmaker-over-israeli-flag-incident-3016491",
    "k": "유럽의회, 이스라엘 국기 사건으로 프랑스 의원 제재"
-  },
-  {
-   "s": "CNA",
-   "t": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says",
-   "u": "https://www.channelnewsasia.com/business/trump-invites-tech-ceos-g20-dinner-jensen-huang-will-not-attend-source-says-6716261",
-   "k": "트럼프 대통령, G20 만찬에 빅테크 CEO 초청... 엔비디아 젠슨 황 CEO는 불참 예정"
-  },
-  {
-   "s": "Straits Times",
-   "t": "In rare move, Australia’s central bank sells 36 metric tons of gold reserves",
-   "u": "https://www.straitstimes.com/business/in-rare-move-australias-central-bank-sells-36-metric-tons-of-gold-reserves"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
-   "u": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
-   "k": "초른부리 호텔, 투모로우랜드 태국 개최 기간 동안 객실 점유율 90% 이상 기록"
-  },
-  {
-   "s": "Euronews",
-   "t": "ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows",
-   "u": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows",
-   "k": "ECB, 다리와 창문 대신 강과 새가 그려진 새로운 유로 지폐 공개"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Palace warned Luxembourg over Andrew's bankers' North Korea links, BBC reports",
-   "u": "https://en.mercopress.com/2026/12/14/palace-warned-luxembourg-over-andrew-s-bankers-north-korea-links-bbc-reports?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "BBC 보도에 따르면, 왕실이 앤드루 왕자의 은행가들이 북한과 연관되어 있다는 사실에 대해 룩셈부르크에 경고했다고 합니다."
   }
  ]
 }
