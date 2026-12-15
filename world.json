@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:38+09:00",
+ "updated": "2026-12-16T08:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-   "u": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-   "k": "Principal Financial의 401(k) 플랜이 사이버 보안 중단 사태 이후 다시 온라인으로 전환되었습니다."
+   "t": "Warren Buffett’s will: Radical transparency or TMI?",
+   "u": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "k": "워런 버핏의 유언: 과감한 투명성 공개일까, 아니면 과도한 정보 공개일까?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Residents return to wrecked homes after deadly Serbia factory blast",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
-   "k": "세르비아 공장 폭발 사고로 사망자가 발생한 후 주민들이 파괴된 집으로 돌아왔습니다."
+   "t": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+   "u": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+   "k": "트럼프 대통령이 G20에서 확대한 아시아-유럽 무역 회랑인 TRIPP은 무엇인가요?"
   },
   {
    "s": "Arab News",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Commentary: Look beyond prices when assessing StarHub-M1’s proposed merger",
-   "u": "https://www.channelnewsasia.com/commentary/starhub-m1-merger-prices-plans-5g-coverage-security-6717291",
-   "k": "해설: StarHub-M1의 합병 제안을 평가할 때 가격 이외의 사항도 고려하십시오"
+   "t": "Harnessing AI deserves as much attention as managing its risks: PM Wong at G20 summit",
+   "u": "https://www.channelnewsasia.com/singapore/pm-lawrence-wong-ai-g20-summit-6718801",
+   "k": "웡 총리, G20 정상회의에서 \"AI 활용에 대한 관심만큼이나 AI 위험 관리에도 관심을 기울여야 한다\"고 강조"
   },
   {
    "s": "Straits Times",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Thai-US interest rate gap set to widen",
-   "u": "https://www.bangkokpost.com/business/general/3373315/thaius-interest-rate-gap-set-to-widen",
-   "k": "태국-미국 금리 차이 확대 전망"
+   "t": "Consumer confidence up in November amid cheaper energy",
+   "u": "https://www.bangkokpost.com/business/general/3373095/consumer-confidence-up-in-november-amid-cheaper-energy",
+   "k": "에너지 가격 하락에 힘입어 11월 소비자 신뢰지수 상승"
   },
   {
    "s": "Euronews",
@@ -106,9 +106,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Trump’s oil-for-fuels swap with China would be a win-win, analysts say",
-   "u": "https://www.scmp.com/economy/china-economy/article/3378163/trumps-oil-fuels-swap-china-would-be-win-win-analysts-say",
-   "k": "트럼프 대통령의 중국과의 석유-연료 스왑은 윈-윈이 될 것이라고 분석가들은 말합니다."
+   "t": "The Live Conversation: How culture, sports and design drive long-term growth",
+   "u": "https://www.scmp.com/presented/business/topics/remarketing/article/3377584/live-conversation-how-culture-sports-and-design-drive-long-term-growth",
+   "k": "라이브 대화: 문화, 스포츠, 디자인이 장기적인 성장을 이끄는 방식"
   },
   {
    "s": "Economic Times",
@@ -121,12 +121,6 @@
    "t": "Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRWxCdjNKQkc0cTJtd3ZBMTZYcDRDYndWcy1aY2ZnWnBnUVB3dElFVjBZRXJmYnB0RnNONzFEMEd3bHB1a21DNVVWbGdrbGlJMXFMRzJJdzc0a0JMZEQyZXZpWU9lWmNXUzVaT1dlT05IY3U4SU9uVGZOYXFLR2VXTXpPNEFZUQ?oc=5",
    "k": "CNBC의 베키 퀵이 워런 버핏의 매우 이례적인 선물을 거절해야 했던 이유"
-  },
-  {
-   "s": "CNN",
-   "t": "What Trump’s post-tariff playbook should look like with China",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTWRoM2FhTVIxUjF1N2VteWVoV2szbHhkY01WRzV6WG95NGFmM0VaejQxRDV0b1YyMWpIUmtqYXdURUVncTQ5SV8xaVliOENYbDRJUzNhQXJDT0dpT01lMXpUclVjeHJvOEVGYzFldWY4VG1V?oc=5",
-   "k": "관세 부과 이후 트럼프 행정부의 중국 대응 전략은 어떻게 되어야 할까?"
   },
   {
    "s": "BBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-   "u": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-   "k": "엔비디아 주가가 50거래일도 안 되어 공식적으로 50% 하락했습니다. '당분간은 어려울 것으로 생각합니다.'"
+   "t": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+   "u": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+   "k": "Principal Financial의 401(k) 플랜이 사이버 보안 중단 사태 이후 다시 온라인으로 전환되었습니다."
   },
   {
    "s": "Moscow Times",
@@ -172,15 +166,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US House Democrats lay out plan to renew Epstein investigation next year",
-   "u": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
-   "k": "미 하원 민주당, 내년 에프스타인 수사 재개 계획 발표"
+   "t": "Residents return to wrecked homes after deadly Serbia factory blast",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+   "k": "세르비아 공장 폭발 사고로 사망자가 발생한 후 주민들이 파괴된 집으로 돌아왔습니다."
   },
   {
    "s": "Arab News",
    "t": "Iran gas shortage hits industrial users as winter demand rises",
    "u": "https://www.arabnews.com/middle-east/iran-gas-shortage-hits-industrial-users-as-winter-demand-rises-3016613",
    "k": "겨울철 수요 증가로 산업용 가스 부족 사태 겪는 이란"
+  },
+  {
+   "s": "CNA",
+   "t": "Commentary: Look beyond prices when assessing StarHub-M1’s proposed merger",
+   "u": "https://www.channelnewsasia.com/commentary/starhub-m1-merger-prices-plans-5g-coverage-security-6717291",
+   "k": "해설: StarHub-M1의 합병 제안을 평가할 때 가격 이외의 사항도 고려하십시오"
   }
  ]
 }
