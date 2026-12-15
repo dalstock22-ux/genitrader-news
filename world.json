@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:07+09:00",
+ "updated": "2026-12-15T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "Pay growth fails to outstrip price rises for first time in more than three years",
-   "u": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
-   "k": "3년여 만에 처음으로 임금 상승률이 물가 상승률을 상회하지 못함"
+   "t": "Car finance compensation delay fears after key scheme is abandoned",
+   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-   "u": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-   "k": "G20 회의, 더욱 악화될 것으로 보이는 미중 관계 시험대"
+   "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "u": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "k": "젠슨 황이 CEO로 복귀한 이후 엔비디아 주가는 모든 상승분을 상쇄했습니다."
   },
   {
    "s": "CNBC",
@@ -46,19 +46,21 @@
   },
   {
    "s": "MarketWatch",
-   "t": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-   "u": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories"
+   "t": "Why Oracle’s earnings beat could bring good news for the AI trade",
+   "u": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+   "k": "오라클의 실적 호조가 AI 관련주에 호재가 될 수 있는 이유"
   },
   {
    "s": "Moscow Times",
-   "t": "Kremlin Awaits U.S. Response to Proposal for Joint Ukraine Reconstruction Fund",
-   "u": "https://www.themoscowtimes.com/2026/12/14/kremlin-awaits-us-response-to-proposal-for-joint-ukraine-reconstruction-fund-a812520",
-   "k": "크렘린, 우크라이나 공동 재건 기금 제안에 대한 미국의 답변을 기다려"
+   "t": "Russia Bans LPG Exports for Non-Producers",
+   "u": "https://www.themoscowtimes.com/2026/12/15/russia-bans-lpg-exports-for-non-producers-a812525",
+   "k": "러시아, 비생산자 LPG 수출 금지"
   },
   {
    "s": "TASS",
    "t": "South Korean LNG imports from Russia record high in November 2026",
-   "u": "https://tass.com/economy/2235167"
+   "u": "https://tass.com/economy/2235167",
+   "k": "2026년 11월, 한국의 러시아산 LNG 수입량 사상 최고치 기록"
   },
   {
    "s": "Al Jazeera",
@@ -74,13 +76,21 @@
   },
   {
    "s": "CNA",
-   "t": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-   "u": "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871"
+   "t": "Global investors stay bullish in December despite AI fears, BofA survey shows",
+   "u": "https://www.channelnewsasia.com/business/global-investors-stay-bullish-in-december-despite-ai-fears-bofa-survey-shows-6717356",
+   "k": "BofA 설문조사에 따르면, AI에 대한 우려에도 불구하고 12월 글로벌 투자자들은 강세장을 유지하고 있습니다."
   },
   {
    "s": "Straits Times",
-   "t": "Memory chip prices could fall from 2028 as supply overtakes demand",
-   "u": "https://www.straitstimes.com/business/memory-chip-prices-could-fall-from-2028-as-supply-overtakes-demand"
+   "t": "Singapore business sentiment for Q1 2027 improves moderately: Survey",
+   "u": "https://www.straitstimes.com/business/singapore-business-sentiment-for-q1-2027-improves-moderately-survey",
+   "k": "2027년 1분기 싱가포르 기업 심리, 소폭 개선: 설문조사"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "AIS Academy and Zhou & Eesley Foundation Partner to Advance “Think Ahead” Mission",
+   "u": "https://www.bangkokpost.com/business/general/3372884/ais-academy-and-zhou-eesley-foundation-partner-to-advance-think-ahead-mission",
+   "k": "AIS Academy와 Zhou & Eesley Foundation이 '미래를 내다보는 사고(Think Ahead)' 미션 달성을 위해 파트너십을 체결했습니다."
   },
   {
    "s": "Euronews",
@@ -103,13 +113,14 @@
   {
    "s": "SCMP",
    "t": "Hong Kong Gold Exchange enlists Ant Bank Macau chairman ahead of digital platform roll-out",
-   "u": "https://www.scmp.com/business/commodities/article/3378155/hong-kong-gold-exchange-enlists-ant-bank-macau-chairman-ahead-digital-platform-roll-out"
+   "u": "https://www.scmp.com/business/commodities/article/3378155/hong-kong-gold-exchange-enlists-ant-bank-macau-chairman-ahead-digital-platform-roll-out",
+   "k": "홍콩 금 거래소, 디지털 플랫폼 출시를 앞두고 앤트뱅크 마카오(Ant Bank Macau) 회장 영입"
   },
   {
    "s": "Economic Times",
-   "t": "Higher EMIs on SBI loan: Bank hikes MCLR rates",
-   "u": "https://economictimes.indiatimes.com/wealth/borrow/higher-emis-ahead-on-sbi-loans-state-bank-of-india-hikes-eblr-rllr-and-mclr-rates-check-latest-lending-interest-rates/articleshow/136749324.cms",
-   "k": "SBI 대출에 대한 EMI 인상: 은행이 EBLR, MCLR 금리 인상"
+   "t": "Up to 8.20% FD rates: 2 banks increase deposit rates",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/up-to-8-20-fd-interest-rate-city-union-bank-and-ujjivan-sfb-increase-fd-rates-changes-effective-from-december-11-check-revised-rates/articleshow/136751672.cms",
+   "k": "최대 8.20%의 정기예금 금리: 2개 은행이 예금 금리 인상"
   },
   {
    "s": "CNN",
@@ -119,8 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "Car finance compensation scheme abandoned after watchdog errors",
-   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
+   "t": "UK electric vehicle sales target to be cut by government",
+   "u": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+   "k": "영국 정부, 전기차 판매 목표치 하향 조정 예정"
   },
   {
    "s": "BBC",
@@ -130,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields steady as traders brace for wholesale inflation data",
-   "u": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-   "k": "트레이더들이 도매 인플레이션 지표 발표를 앞두고 대비하면서 국채 수익률은 안정세를 보임"
+   "t": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "u": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "k": "G20 회의, 더욱 악화될 것으로 보이는 미중 관계 시험대"
   },
   {
    "s": "CNBC",
@@ -148,15 +160,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
+   "t": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
+   "u": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
+   "k": "유럽의 성공적인 헤지펀드가 선정한 상위 5개 주식과 이 펀드가 공매도하고 있는 고공행진 중인 제약주"
   },
   {
    "s": "Moscow Times",
-   "t": "Britain Blames FSB for June Cyberattack on Energy Sector",
-   "u": "https://www.themoscowtimes.com/2026/12/14/britain-blames-fsb-for-june-cyberattack-on-energy-sector-a812517",
-   "k": "영국, 6월 에너지 부문 사이버 공격의 배후로 FSB 지목"
+   "t": "Kremlin Awaits U.S. Response to Proposal for Joint Ukraine Reconstruction Fund",
+   "u": "https://www.themoscowtimes.com/2026/12/14/kremlin-awaits-us-response-to-proposal-for-joint-ukraine-reconstruction-fund-a812520",
+   "k": "크렘린, 우크라이나 공동 재건 기금 제안에 대한 미국의 답변을 기다려"
   },
   {
    "s": "TASS",
@@ -169,12 +181,6 @@
    "t": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
    "u": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
    "k": "G20 정상회의 개막, 우크라이나 전쟁과 국제 무역 문제로 정상들 간 의견 분열"
-  },
-  {
-   "s": "Arab News",
-   "t": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
-   "u": "https://www.arabnews.com/energy/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-3016507",
-   "k": "사우디아라비아의 감산에도 불구하고 공급 과잉 우려로 유가 하락"
   }
  ]
 }
