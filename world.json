@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-15T22:38+09:00",
+ "updated": "2026-12-15T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Tech outages could freeze the US economy, Fed official warns",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUW41cjM4eklDUjNha2ZnTTJnWWN6RDRHNUdCOS05WTJQN01SdWhfQ0FtU19HUXZqUGE3YXFCMzlJc01TRGxKWE9SMzZoZV8xUm02SmZzN1lwQjd1MEEzNDJ1emxGRFFMX29hcllJc1U?oc=5",
-   "k": "연준 관계자, 기술 중단이 미국 경제를 동결시킬 수 있다고 경고"
-  },
-  {
-   "s": "CNN",
    "t": "How Akunna Cook is shaping Africa’s next narrative",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
-   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
+   "k": "아쿤나 쿡이 아프리카의 다음 서사를 만들어가는 방식"
   },
   {
    "s": "BBC",
    "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
    "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
+   "k": "감독 기관의 실수로 인해 자동차 금융 보상 제도가 폐지됨"
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "u": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "k": "화이자, 특허 만료로 인한 50억 달러 손실을 예상하며 2027년 전망치를 낮게 제시"
+   "t": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "u": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "k": "11월 도매물가는 0.1% 하락했지만, 식료품 및 에너지를 제외한 근원물가는 0.4% 상승했습니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-   "k": "백악관, 연준 이사 해임 시도 계속되는 가운데 리사 쿡에 대한 청문회 개최"
+   "t": "UK motor finance compensation scheme abandoned in ‘absolute shambles’ after watchdog’s data errors – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates",
+   "k": "감독기관의 데이터 오류로 인해 영국 자동차 금융 보상 제도 폐지 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -54,19 +48,13 @@
    "s": "Moscow Times",
    "t": "Deadly Gas Explosion Partially Collapses Apartment Building in Sverdlovsk Region",
    "u": "https://www.themoscowtimes.com/2026/12/15/deadly-gas-explosion-partially-collapses-apartment-building-in-sverdlovsk-region-a812526",
-   "k": "스베르들로프스크 지역에서 가스 폭발로 아파트 건물이 부분 붕괴되어 사망자가 발생했습니다."
+   "k": "스베르들로프스크 지역에서 치명적인 가스 폭발로 아파트 건물 일부가 붕괴됨"
   },
   {
    "s": "TASS",
    "t": "Nissan regrets leaving Russian market, hence talk of possible return — senator",
    "u": "https://tass.com/politics/2235407",
-   "k": "닛산, 러시아 시장 철수 유감 표명... 향후 복귀 가능성 언급 — 상원의원"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Women’s World Cup ticket sales cross one-million mark in second window",
-   "u": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
-   "k": "여자 월드컵 티켓 판매량, 두 번째 판매 기간에 100만 장 돌파"
+   "k": "닛산, 러시아 시장 철수에 유감 표명... 향후 복귀 가능성 언급 — 상원의원"
   },
   {
    "s": "Arab News",
@@ -78,7 +66,7 @@
    "s": "CNA",
    "t": "Nearly 21 million people watched Fury v Joshua fight on Netflix",
    "u": "https://www.channelnewsasia.com/sport/nearly-21-million-people-watched-fury-v-joshua-fight-netflix-6717916",
-   "k": "약 2,100만 명이 넷플릭스에서 퓨리 대 조슈아 경기를 시청했습니다."
+   "k": "약 2,100만 명이 넷플릭스에서 퓨리 대 조슈아의 경기를 시청했습니다."
   },
   {
    "s": "Straits Times",
@@ -90,19 +78,19 @@
    "s": "Bangkok Post",
    "t": "Tesla gets EU approval for assisted driving",
    "u": "https://www.bangkokpost.com/business/motoring/3372975/tesla-gets-eu-approval-for-assisted-driving",
-   "k": "테슬라, EU로부터 운전 보조 기술 승인 획득"
+   "k": "테슬라, EU의 자율주행 보조 기술 승인 획득"
   },
   {
    "s": "Euronews",
    "t": "Tesla gets green light for assisted driving in all 27 EU countries",
    "u": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
-   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 승인받아"
+   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 사용 승인"
   },
   {
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
+   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
   },
   {
    "s": "Buenos Aires Times",
@@ -124,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZTT29xMGZNYVNFSHAzakxNdktvdWVpcWlBVjNaNEd0Y3c5ay14NklWWEVScElrcmNlcDBaOWxaX0haMlV2WGlJT1loWE9XMTkxUUlrT1BiY05LY1BUVnRxZUo1dXhjbFk2TEhLd1JBY2xScVV6SVEzZEx4SjNHSVd1bWpUNXNTOHNWTndUdEZUeEZEUWRicWk4am9TdjFsZmtoRERDa1FRdExfVlc5akZsckhDdw?oc=5",
-   "k": "'전혀' 존경하지 않는 몇몇 사람들: G20 정상들에 대한 트럼프의 발언"
+   "t": "Tech outages could freeze the US economy, Fed official warns",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUW41cjM4eklDUjNha2ZnTTJnWWN6RDRHNUdCOS05WTJQN01SdWhfQ0FtU19HUXZqUGE3YXFCMzlJc01TRGxKWE9SMzZoZV8xUm02SmZzN1lwQjd1MEEzNDJ1emxGRFFMX29hcllJc1U?oc=5",
+   "k": "연준 관계자, 기술 중단이 미국 경제를 동결시킬 수 있다고 경고"
   },
   {
    "s": "BBC",
@@ -142,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "k": "머스크의 전기차 제조업체 테슬라가 운전자 보조 시스템에 대한 EU 승인을 받으면서 테슬라 주가가 상승했습니다."
+   "t": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "u": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "k": "GM, 바라 CEO 승계설 속 앤더슨 제품 총괄 및 로이스 사장 승진"
   },
   {
    "s": "CNBC",
@@ -154,9 +142,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-   "k": "러시아가 실제로 영국 에너지망을 해킹하려고 했나요? 어떻게 알 수 있나요?"
+   "t": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+   "u": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+   "k": "해커들이 사이버 공격 후 세인즈버리 고객의 개인정보에 접근"
   },
   {
    "s": "MarketWatch",
@@ -181,6 +169,18 @@
    "t": "CLN Energy plans $50m lithium-ion battery plant in Egypt",
    "u": "https://www.arabnews.com/business/cln-energy-plans-50m-lithium-ion-battery-plant-in-egypt-3016525",
    "k": "CLN Energy, 이집트에 5천만 달러 규모의 리튬이온 배터리 공장 건설 계획"
+  },
+  {
+   "s": "CNA",
+   "t": "Dyson wins S$159 million in damages over defective vacuum cleaner components",
+   "u": "https://www.channelnewsasia.com/singapore/dyson-vacuum-cleaner-damager-component-6717766",
+   "k": "다이슨, 결함이 있는 진공청소기 부품으로 인한 손해배상액 S$1억 5,900만 달러 획득"
+  },
+  {
+   "s": "Straits Times",
+   "t": "SGX’s Next 50 mid-cap index hits 12-month low; six stocks reshuffled",
+   "u": "https://www.straitstimes.com/business/companies-markets/sgxs-next-50-mid-cap-index-hits-12-month-low-six-stocks-reshuffled",
+   "k": "SGX의 Next 50 미드캡 지수, 12개월 최저치 기록. 6개 종목 교체"
   }
  ]
 }
