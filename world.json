@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T05:38+09:00",
+ "updated": "2026-12-16T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Two aircraft collide on JFK tarmac",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmZKQzBGMklYWTBLd1N2TC1NZ1hxaTBZOUo3YTJsUTFsRUdNdThxcWhSTTRJLXpGak4wbVloWElOb1lhMzdHSXJUWXJobnlydEFRejZDaFNIdTZVYU9SRDhBeE1LZkdWYzZqUGw0bU1zVUFVV0g2WVhZSUlSbllwWE92LXE?oc=5",
-   "k": "JFK 공항 활주로에서 항공기 두 대가 충돌했습니다."
+   "t": "Is The Garment knitting pattern a sweater or a joke?",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0M0RtSVNqbkpua0V3M0tHRzhhTlI0YlJqaThqNzZzTjFuZ1VsSkprdnlHaXNGSEppTk1CNS1kVnJUUGZJaEJCN29FejR2ZGNOa3M3SzZ1UHhFd1Y4QkViZlM4dkpHcHJOM081Z3ZBcW9CZVpsaEJuYw?oc=5",
+   "k": "The Garment 니트 패턴은 스웨터인가요, 아니면 농담인가요?"
   },
   {
    "s": "CNN",
@@ -28,6 +28,12 @@
   },
   {
    "s": "CNBC",
+   "t": "Oracle pops 10% as analysts applaud earnings momentum",
+   "u": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+   "k": "애널리스트들이 실적 모멘텀에 박수를 보내면서 오라클 주가가 10% 급등했습니다."
+  },
+  {
+   "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
    "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-   "k": "화이자는 차세대 블록버스터 의약품을 찾기 위해 800억 달러를 투자했습니다. 2027년 전망을 보면 그 이유를 알 수 있습니다."
+   "t": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+   "u": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
+   "k": "매도세가 주식 시장을 장악하면서 다우지수와 나스닥지수가 2026년 들어 하락세로 전환"
   },
   {
    "s": "Moscow Times",
@@ -52,18 +58,21 @@
   },
   {
    "s": "TASS",
-   "t": "G20 countries must ensure stability of global energy market — Xi Jinping",
-   "u": "https://tass.com/world/2235773"
+   "t": "G20 countries stress importance of oil reserves, free navigation",
+   "u": "https://tass.com/world/2235827",
+   "k": "G20 국가들, 석유 비축과 항행의 자유 중요성 강조"
   },
   {
    "s": "Al Jazeera",
    "t": "US House Democrats lay out plan to renew Epstein investigation next year",
-   "u": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
+   "k": "미 하원 민주당, 내년 에프스타인 수사 재개 계획 발표"
   },
   {
    "s": "Arab News",
-   "t": "Iran gas shortage hits industrial users as winter demand rises",
-   "u": "https://www.arabnews.com/middle-east/iran-gas-shortage-hits-industrial-users-as-winter-demand-rises-3016613"
+   "t": "Gaza baby rescued from dead mother’s womb taken off ventilator as hospital faces fuel crisis",
+   "u": "https://www.arabnews.com/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3016615",
+   "k": "가자지구에서 사망한 어머니의 자궁에서 구조된 아기, 병원의 연료 부족 사태로 인공호흡기에서 분리됨"
   },
   {
    "s": "CNA",
@@ -110,7 +119,14 @@
   {
    "s": "Economic Times",
    "t": "Banks seek faster settlement in guarantee schemes",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-move-ministry-for-faster-settlement-in-guarantee-schemes/articleshow/136769882.cms"
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-move-ministry-for-faster-settlement-in-guarantee-schemes/articleshow/136769882.cms",
+   "k": "은행들은 보증 제도에서 더 빠른 정산을 원합니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Two aircraft collide on JFK tarmac",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmZKQzBGMklYWTBLd1N2TC1NZ1hxaTBZOUo3YTJsUTFsRUdNdThxcWhSTTRJLXpGak4wbVloWElOb1lhMzdHSXJUWXJobnlydEFRejZDaFNIdTZVYU9SRDhBeE1LZkdWYzZqUGw0bU1zVUFVV0g2WVhZSUlSbllwWE92LXE?oc=5",
+   "k": "JFK 공항 활주로에서 항공기 두 대가 충돌했습니다."
   },
   {
    "s": "CNN",
@@ -127,12 +143,14 @@
   {
    "s": "CNBC",
    "t": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-   "u": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html"
+   "u": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+   "k": "미니애폴리스에서 알렉스 프레티(Alex Pretti) 살해 혐의로 기소된 국경순찰대 요원"
   },
   {
    "s": "CNBC",
    "t": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-   "u": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html"
+   "u": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "k": "예측 시장은 S&P 500 지수가 연말에 상승세를 보일 가능성이 낮다고 보고 있습니다."
   },
   {
    "s": "Guardian",
@@ -142,8 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
-   "u": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories"
+   "t": "What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me.",
+   "u": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
+   "k": "퇴직금을 더 달라고 요구하는 현명한 방법은 무엇인가요? 제가 두려워하는 것은 그들이 제안을 철회하고 그냥 저를 해고하는 것입니다."
   },
   {
    "s": "Moscow Times",
@@ -153,25 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Developed countries must assist developing nations in technology transfer — Xi Jinping",
-   "u": "https://tass.com/world/2235763"
+   "t": "G20 countries must ensure stability of global energy market — Xi Jinping",
+   "u": "https://tass.com/world/2235773",
+   "k": "G20 국가들은 글로벌 에너지 시장의 안정성을 보장해야 한다 — 시진핑 주석"
   },
   {
    "s": "Al Jazeera",
    "t": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss"
-  },
-  {
-   "s": "Arab News",
-   "t": "UN chief makes emotional farewell plea for fund that provides aid in first hours after a disaster",
-   "u": "https://www.arabnews.com/world/un-chief-makes-emotional-farewell-plea-for-fund-that-provides-aid-in-first-hours-after-a-disaster-3016601",
-   "k": "유엔 사무총장, 재난 발생 후 첫 몇 시간 동안 구호 활동을 펼치는 기금에 대한 감동적인 작별 호소"
-  },
-  {
-   "s": "CNA",
-   "t": "Three injured in plane collision on JFK airport taxiway",
-   "u": "https://www.channelnewsasia.com/world/plane-collision-jfk-airport-faa-investigation-6718346",
-   "k": "JFK 공항 활주로에서 항공기 충돌로 3명 부상"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
+   "k": "이스라엘군, 점령지 서안지구 급습 중 팔레스타인 남성 살해"
   }
  ]
 }
