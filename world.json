@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:37+09:00",
+ "updated": "2026-12-15T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-   "u": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
-   "k": "AJ Bell, 사이버 공격 의심을 받는 최신 기업"
+   "t": "Will the Nvidia scandal help rival chip makers?",
+   "u": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+   "k": "Nvidia 스캔들이 경쟁 반도체 제조업체에 도움이 될까요?"
   },
   {
    "s": "BBC",
@@ -22,8 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-   "u": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+   "t": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "k": "오라클 주가, 실적 호조와 클라우드 매출 80% 급증에 힘입어 급등"
   },
   {
    "s": "CNBC",
@@ -39,8 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
+   "t": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -57,7 +59,8 @@
   {
    "s": "Al Jazeera",
    "t": "Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims",
-   "u": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
+   "k": "키프로스 당국, 4,800만 유로 규모의 암호화폐 사기단 적발... 피해자 2,600명에 달해"
   },
   {
    "s": "Arab News",
@@ -67,14 +70,21 @@
   },
   {
    "s": "CNA",
-   "t": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says",
-   "u": "https://www.channelnewsasia.com/business/trump-invites-tech-ceos-g20-dinner-jensen-huang-will-not-attend-source-says-6716261"
+   "t": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+   "u": "https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901",
+   "k": "시진핑 주석과 트럼프 대통령, G20 정상회의 무역 협상에 앞서 관세 문제로 의견 차이 보여"
   },
   {
    "s": "Straits Times",
    "t": "Wall Street indexes fall 1% as AI concerns persist",
    "u": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
    "k": "AI 우려가 지속되면서 월스트리트 지수가 1% 하락했습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Bangkok ranks 40th among 48 global charming cities",
+   "u": "https://www.bangkokpost.com/business/general/3372279/bangkok-ranks-40th-among-48-global-charming-cities",
+   "k": "방콕은 전 세계 매력적인 도시 48곳 중 40위에 랭크되었습니다."
   },
   {
    "s": "Euronews",
@@ -90,9 +100,9 @@
   },
   {
    "s": "SCMP",
-   "t": "China signals stronger support for stock market through ‘national team’ of buyers",
-   "u": "https://www.scmp.com/business/china-business/article/3378041/china-signals-stronger-support-stock-market-through-national-team-buyers",
-   "k": "중국, 매수자 '국가대표팀'을 통해 주식 시장에 대한 강력한 지원 의사 시사"
+   "t": "Hard sell: Waldorf Astoria Beijing remains unsold after almost two years on market",
+   "u": "https://www.scmp.com/business/article/3378039/hard-sell-waldorf-astoria-beijing-remains-unsold-after-almost-two-years-market",
+   "k": "판매 난항: 월도프 아스토리아 베이징, 시장에 나온 지 거의 2년이 지나도록 여전히 미판매 상태"
   },
   {
    "s": "Economic Times",
@@ -114,15 +124,15 @@
   },
   {
    "s": "BBC",
-   "t": "Trade wars, real wars and the economics of the G20",
-   "u": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o",
-   "k": "무역 전쟁, 실제 전쟁, 그리고 G20의 경제"
+   "t": "Billionaire Warren Buffett leaves millions for longtime employees",
+   "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
+   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남기다"
   },
   {
    "s": "CNBC",
-   "t": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-   "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "k": "오라클 주가, 실적 호조와 클라우드 매출 80% 급증에 힘입어 급등"
+   "t": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+   "u": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+   "k": "CNBC의 The China Connection 뉴스레터: 트럼프 대통령과 시 주석, 희토류 문제 해결하지 못해"
   },
   {
    "s": "CNBC",
@@ -138,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why this stock-market correction still hasn’t hit bottom",
-   "u": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
-   "k": "이 주식 시장 조정이 아직 바닥을 치지 않은 이유"
+   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
   },
   {
    "s": "Moscow Times",
@@ -168,14 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "At G20 summit, PM Wong sets out 3 ways to achieve stronger, more sustained growth",
-   "u": "https://www.channelnewsasia.com/singapore/pm-wong-g20-summit-achieve-stronger-growth-6715431"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Billionaire Warren Buffett’s will sets aside money for all the longtime employees at his HQ",
-   "u": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
-   "k": "억만장자 워런 버핏의 유언장에는 본사에서 오랫동안 근무한 모든 직원들을 위한 자금이 마련되어 있습니다."
+   "t": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says",
+   "u": "https://www.channelnewsasia.com/business/trump-invites-tech-ceos-g20-dinner-jensen-huang-will-not-attend-source-says-6716261",
+   "k": "트럼프 대통령, G20 만찬에 빅테크 CEO 초청... 엔비디아 젠슨 황 CEO는 불참 예정"
   }
  ]
 }
