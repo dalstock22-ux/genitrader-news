@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-15T12:31+09:00",
+ "updated": "2026-12-15T12:37+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXBoaXQ2TzVkR2FxdHdEM2dIa3I0R1dnYWRleHZPdkoxRTBfUTh0SC05ajRza3BvaVd5bFFDNnppUllESm41Ymt1UUxoV3paN3NDZFJKbjcza3RCaXMwRlU3MHdKYWFySGQ2N3NqZGtyaVZvQjFZd0hmSjI3UTBpV2JiNA?oc=5",
+   "k": "억만장자 워런 버핏, 가족과 본사에서 오래 근무한 모든 직원에게 유산을 남기다"
+  },
   {
    "s": "BBC",
    "t": "Will the Nvidia scandal help rival chip makers?",
@@ -105,6 +111,12 @@
    "k": "금, 골프, 그리고 푸틴 대통령에 대한 비판: G20 주요 내용"
   },
   {
+   "s": "CNN",
+   "t": "Putin on Ukraine invasion: “it’s not an invasion”; Finland President Stubb reacts on Erin Burnett OutFront.",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkNyZi1YelM4dG13ZGRxQ0l5VWxNclFmQll1dkpENDQwM2pnM1FsdDdwZF9vOTZyNFE0N3lfUXl2S2xSdDZScTBySUtmSFRLbzFibU9Yd29DY05Pc28xaE5zcHpvMXpRQld0b1BKTFJEaU9DWUJHQkhBenk1QnF4Y18xZEw2V25TcUViYTNhcHJ0QWFxNmMtQmpSTUFnd056RGpUcW1LdnhGTXBGaGowTk9pS1BwV3o0?oc=5",
+   "k": "푸틴 대통령의 우크라이나 침공 발언: \"침공이 아닙니다.\" 핀란드 대통령 스투브가 에린 버넷 아웃프론트에서 이에 대해 반응을 보였습니다."
+  },
+  {
    "s": "BBC",
    "t": "Billionaire Warren Buffett leaves millions for longtime employees",
    "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
@@ -169,18 +181,6 @@
    "t": "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
    "u": "https://www.straitstimes.com/business/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
    "k": "오라클이 AI 우려를 다소 해소하면서 아시아 증시가 3주 만에 최저치에 근접"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Retail and service sales rise 2.6% in third quarter",
-   "u": "https://www.bangkokpost.com/business/general/3372570/retail-and-service-sales-rise-26-in-third-quarter",
-   "k": "3분기 소매 및 서비스 판매 2.6% 증가"
-  },
-  {
-   "s": "Euronews",
-   "t": "ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows",
-   "u": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows",
-   "k": "ECB, 다리와 창문 대신 강과 새가 그려진 새로운 유로 지폐 공개"
   }
  ]
 }
