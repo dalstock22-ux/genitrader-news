@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:38+09:00",
+ "updated": "2026-12-16T08:53+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-   "u": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-   "k": "엔비디아 주가가 50거래일도 안 되어 공식적으로 50% 하락했습니다. '당분간은 어려울 것으로 생각합니다.'"
+   "t": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
   },
   {
    "s": "Moscow Times",
@@ -58,15 +58,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-   "u": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-   "k": "트럼프 대통령이 G20에서 확대한 아시아-유럽 무역 회랑인 TRIPP은 무엇인가요?"
+   "t": "Protesters target British company with links to Israeli arms firm",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+   "k": "시위대가 이스라엘 무기 회사와 연관된 영국 회사를 겨냥하다"
   },
   {
    "s": "Arab News",
-   "t": "Gaza baby rescued from dead mother’s womb taken off ventilator as hospital faces fuel crisis",
-   "u": "https://www.arabnews.com/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3016615",
-   "k": "가자지구에서 사망한 어머니의 자궁에서 구조된 아기, 병원의 연료 부족 사태로 인공호흡기에서 분리됨"
+   "t": "Trump says had to back Nvidia CEO to avoid financial crisis",
+   "u": "https://www.arabnews.com/world/trump-says-had-to-back-nvidia-ceo-to-avoid-financial-crisis-3016633",
+   "k": "트럼프, 금융 위기 방지를 위해 엔비디아 CEO를 지지해야 했다고 밝혀"
   },
   {
    "s": "CNA",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett’s will: Radical transparency or TMI?",
-   "u": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-   "k": "워런 버핏의 유언: 과감한 투명성 공개일까, 아니면 과도한 정보 공개일까?"
+   "t": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "u": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "k": "엔비디아 주가가 50거래일도 안 되어 공식적으로 50% 하락했습니다. '당분간은 어려울 것으로 생각합니다.'"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Residents return to wrecked homes after deadly Serbia factory blast",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
-   "k": "세르비아 공장 폭발 사고로 사망자가 발생한 후 주민들이 파괴된 집으로 돌아왔습니다."
+   "t": "EU seeks ban on AI use to discipline, fire employees",
+   "u": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+   "k": "EU, 직원 징계 및 해고에 AI 사용 금지 추진"
   },
   {
    "s": "Arab News",
-   "t": "Iran gas shortage hits industrial users as winter demand rises",
-   "u": "https://www.arabnews.com/middle-east/iran-gas-shortage-hits-industrial-users-as-winter-demand-rises-3016613",
-   "k": "겨울철 수요 증가로 산업용 가스 부족 사태 겪는 이란"
+   "t": "Gaza baby rescued from dead mother’s womb taken off ventilator as hospital faces fuel crisis",
+   "u": "https://www.arabnews.com/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3016615",
+   "k": "가자지구에서 사망한 어머니의 자궁에서 구조된 아기, 병원의 연료 부족 사태로 인공호흡기에서 분리됨"
   }
  ]
 }
