@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:08+09:00",
+ "updated": "2026-12-16T07:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-   "u": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "k": "SEC, WisdomTree에 주요 미국 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
+   "t": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+   "u": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+   "k": "Kalshi, 대법원에 스포츠 계약 관련 판결을 항소법원으로 돌려보낼 것을 요청"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-   "u": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-   "k": "트럼프 미디어 주주들이 핵융합 회사와의 합병에 동의한 지 하루 만에 트럼프 전 대통령이 핵융합의 '엄청난 잠재력'을 언급했습니다."
+   "t": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+   "u": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+   "k": "Principal Financial의 401(k) 플랜이 사이버 보안 중단 사태 이후 다시 온라인으로 전환되었습니다."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US House Democrats lay out plan to renew Epstein investigation next year",
-   "u": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
-   "k": "미 하원 민주당, 내년 에프스타인 수사 재개 계획 발표"
+   "t": "Residents return to wrecked homes after deadly Serbia factory blast",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+   "k": "세르비아 공장 폭발 사고로 사망자가 발생한 후 주민들이 파괴된 집으로 돌아왔습니다."
   },
   {
    "s": "Arab News",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Warning over tough new e-commerce regulations",
-   "u": "https://www.bangkokpost.com/business/general/3373125/warning-over-tough-new-ecommerce-regulations",
-   "k": "새로운 엄격한 전자상거래 규제에 대한 경고"
+   "t": "Thai-US interest rate gap set to widen",
+   "u": "https://www.bangkokpost.com/business/general/3373315/thaius-interest-rate-gap-set-to-widen",
+   "k": "태국-미국 금리 차이 확대 전망"
   },
   {
    "s": "Euronews",
@@ -100,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "November inflation slows to 1.5%, lowest monthly reading of year",
-   "u": "https://www.batimes.com.ar/news/economy/argentina-november-inflation-slows-to-15-lowest-monthly-reading-of-year.phtml",
-   "k": "11월 물가상승률 1.5%로 둔화, 올해 월간 수치 중 최저치 기록"
+   "t": "Argentina monthly inflation hits lowest level of Milei era",
+   "u": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
+   "k": "아르헨티나 월간 인플레이션, 밀레이 정부 출범 이후 최저 수준 기록"
   },
   {
    "s": "SCMP",
@@ -123,6 +123,12 @@
    "k": "CNBC의 베키 퀵이 워런 버핏의 매우 이례적인 선물을 거절해야 했던 이유"
   },
   {
+   "s": "CNN",
+   "t": "What Trump’s post-tariff playbook should look like with China",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTWRoM2FhTVIxUjF1N2VteWVoV2szbHhkY01WRzV6WG95NGFmM0VaejQxRDV0b1YyMWpIUmtqYXdURUVncTQ5SV8xaVliOENYbDRJUzNhQXJDT0dpT01lMXpUclVjeHJvOEVGYzFldWY4VG1V?oc=5",
+   "k": "관세 부과 이후 트럼프 행정부의 중국 대응 전략은 어떻게 되어야 할까?"
+  },
+  {
    "s": "BBC",
    "t": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
    "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
@@ -130,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-   "u": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-   "k": "미니애폴리스에서 알렉스 프레티(Alex Pretti) 살해 혐의로 기소된 국경순찰대 요원"
+   "t": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+   "u": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "k": "유나이티드헬스, 턴어라운드 추진 속 2027년 전망은 엇갈려"
   },
   {
    "s": "CNBC",
@@ -148,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-   "k": "화이자는 차세대 블록버스터 의약품을 찾기 위해 800억 달러를 투자했습니다. 2027년 전망을 보면 그 이유를 알 수 있습니다."
+   "t": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "u": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "k": "엔비디아 주가가 50거래일도 안 되어 공식적으로 50% 하락했습니다. '당분간은 어려울 것으로 생각합니다.'"
   },
   {
    "s": "Moscow Times",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
-   "k": "이스라엘군, 점령지 서안지구 급습 중 팔레스타인 남성 살해"
+   "t": "US House Democrats lay out plan to renew Epstein investigation next year",
+   "u": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
+   "k": "미 하원 민주당, 내년 에프스타인 수사 재개 계획 발표"
   },
   {
    "s": "Arab News",
    "t": "Iran gas shortage hits industrial users as winter demand rises",
    "u": "https://www.arabnews.com/middle-east/iran-gas-shortage-hits-industrial-users-as-winter-demand-rises-3016613",
    "k": "겨울철 수요 증가로 산업용 가스 부족 사태 겪는 이란"
-  },
-  {
-   "s": "CNA",
-   "t": "'Never placed a bet': Indonesian wives are paying the price of husbands’ online gambling",
-   "u": "https://www.channelnewsasia.com/asia/indonesian-wives-husbands-online-gambling-divorce-6651581",
-   "k": "'베팅한 적이 없다': 인도네시아 아내들이 남편의 온라인 도박으로 대가를 치르고 있다"
   }
  ]
 }
