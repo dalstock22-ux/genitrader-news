@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:38+09:00",
+ "updated": "2026-12-16T03:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-   "u": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-   "k": "Principal 401(k) 고객은 거의 2주간의 서비스 중단 후 다시 거래할 수 있습니다."
+   "t": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+   "u": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+   "k": "가스 가격이 3월 초 이후 최저 수준으로 하락했지만, 12월 중순 기준으로는 여전히 높은 수준을 유지하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -46,21 +46,21 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
+   "t": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+   "u": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+   "k": "트럼프 미디어 주주들이 핵융합 회사와의 합병에 동의한 지 하루 만에 트럼프 전 대통령이 핵융합의 '엄청난 잠재력'을 언급했습니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
-   "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
+   "t": "Russian Firm Used AI to Lure Foreign Men to Fight in Ukraine, AI Companies Say",
+   "u": "https://www.themoscowtimes.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say-a812536",
+   "k": "AI 기업들에 따르면, 러시아 기업이 AI를 사용하여 외국인 남성을 유인해 우크라이나에서 싸우게 했다고 합니다."
   },
   {
    "s": "TASS",
-   "t": "Wheat imports from Russia to Kazakhstan triple despite partial ban on such shipments",
-   "u": "https://tass.com/economy/2235585",
-   "k": "러시아산 밀 수입, 부분 금지 조치에도 불구하고 카자흐스탄으로 3배 증가"
+   "t": "Lavrov urges to protect power infrastructure from sanctions, terror attacks",
+   "u": "https://tass.com/politics/2235629",
+   "k": "라브로프 장관, 전력 인프라를 제재와 테러 공격으로부터 보호할 것을 촉구"
   },
   {
    "s": "Al Jazeera",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Tesla gets green light for assisted driving in all 27 EU countries",
-   "u": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
-   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 승인받아"
+   "t": "Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
+   "u": "https://www.euronews.com/2026/12/15/leaders-sign-historic-trump-route-accords-declaration-to-reinforce-key-eurasian-transit-pr",
+   "k": "지도자들이 주요 유라시아 환승 프로젝트를 강화하기 위한 역사적인 트럼프 루트 협정 선언에 서명했습니다."
   },
   {
    "s": "MercoPress",
@@ -118,15 +118,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Is the US heading towards a 2008-like housing crisis?",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-housing-market-vs-2008-financial-crisis-are-rising-mortgage-defaults-and-falling-home-sales-warning-signs-of-another-crash/articleshow/136765234.cms",
-   "k": "미국은 2008년과 같은 주택 위기를 향해 가고 있는 걸까요?"
+   "t": "Railways runs 22 special trains amid IndiGo crisis",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/railways/indian-railways-to-operate-22-special-train-trips-between-dec-14-18-amid-indigo-flight-cancellations/articleshow/136767100.cms",
+   "k": "인디고 사태 속 철도청, 특별 열차 22편 운행"
   },
   {
    "s": "CNN",
-   "t": "How Akunna Cook is shaping Africa’s next narrative",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
-   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
+   "t": "US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYlk1c0xuVjc0cFlVck5vbTgzRWw5WDBwbi1vaXBoS2N3MGVIcncwNWxOY2VpdnE0TmNCX2pDNVJGa05HY0pyQWFkaGlUYWc1bnBKc08yc19kWnk0MklQOU5LcVJtMk9PcFV2WFVjZXRDUVVUbjlpVW53RQ?oc=5",
+   "k": "미 연준 관계자, 사이버 위험이 증가함에 따라 미국 경제가 '새로운 유형의 취약성'에 직면했다고 경고"
   },
   {
    "s": "BBC",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-   "u": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-   "k": "GM, 바라 CEO 후임자 추측 속 앤더슨 제품 책임자 및 로이스 사장 승진"
+   "t": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+   "u": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+   "k": "Principal 401(k) 고객은 거의 2주간의 서비스 중단 후 다시 거래할 수 있습니다."
   },
   {
    "s": "CNBC",
@@ -154,21 +154,21 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-   "k": "화이자는 차세대 블록버스터 의약품을 찾기 위해 800억 달러를 투자했습니다. 2027년 전망을 보면 그 이유를 알 수 있습니다."
+   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
-   "t": "Deadly Gas Explosion Partially Collapses Apartment Building in Sverdlovsk Region",
-   "u": "https://www.themoscowtimes.com/2026/12/15/deadly-gas-explosion-partially-collapses-apartment-building-in-sverdlovsk-region-a812526",
-   "k": "스베르들로프스크 지역에서 가스 폭발로 아파트 건물이 부분 붕괴되어 사망자가 발생했습니다."
+   "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
+   "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
-   "t": "Putin highlights importance of continuity in all spheres, from sports to politics",
-   "u": "https://tass.com/politics/2235551",
-   "k": "푸틴 대통령, 스포츠부터 정치까지 모든 분야에서 연속성의 중요성 강조"
+   "t": "Wheat imports from Russia to Kazakhstan triple despite partial ban on such shipments",
+   "u": "https://tass.com/economy/2235585",
+   "k": "러시아산 밀 수입, 부분 금지 조치에도 불구하고 카자흐스탄으로 3배 증가"
   },
   {
    "s": "Al Jazeera",
