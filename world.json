@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:40+09:00",
+ "updated": "2026-12-16T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
    "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
-   "k": "'25파운드짜리 디저트를 2.87파운드에 구매했어요' - 노란색 스티커가 붙은 상품으로 크리스마스 저녁 식사 비용을 절약하는 방법"
+   "k": "'25파운드짜리 디저트를 2.87파운드에 구매했어요' - 할인 스티커가 붙은 상품으로 크리스마스 저녁 식사 비용을 절약하는 방법"
   },
   {
    "s": "BBC",
@@ -22,9 +22,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "k": "머스크의 전기차 제조업체 테슬라가 운전자 보조 시스템에 대한 EU 승인을 받으면서 테슬라 주가가 상승했습니다."
+   "t": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+   "u": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html"
   },
   {
    "s": "CNBC",
@@ -34,33 +33,31 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
-   "u": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
-   "k": "‘완전한 망신’: FCA, 91억 파운드 규모의 자동차 금융 보상 제도 폐지"
+   "t": "Three people injured in plane collision on the ground at New York’s JFK airport",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
+   "k": "뉴욕 JFK 공항에서 지상에서 발생한 항공기 충돌 사고로 3명 부상"
   },
   {
    "s": "MarketWatch",
-   "t": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-   "u": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
-   "k": "Anthropic과 OpenAI가 막대한 금액을 지출함에 따라 Broadcom의 주식이 이 애널리스트의 최고 칩 선택이 되었습니다."
+   "t": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+   "u": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia sets dollar rate at 83.36 rubles for December 16",
-   "u": "https://tass.com/economy/2235499",
-   "k": "러시아 중앙은행, 12월 16일 달러 환율을 83.36루블로 고시"
+   "t": "AI, healthcare are promising areas of Russia-India cooperation — Sber",
+   "u": "https://tass.com/economy/2235537"
   },
   {
    "s": "Al Jazeera",
    "t": "UN report warns of AI safety risk to children’s safety",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
-   "k": "UN 보고서, 아동 안전에 대한 AI 안전 위험 경고"
+   "k": "UN 보고서, AI 안전성이 아동 안전에 미치는 위험에 대해 경고"
   },
   {
    "s": "Arab News",
@@ -72,7 +69,7 @@
    "s": "CNA",
    "t": "Swiss-based Terra Quantum pushes $3.5 billion listing into 2027",
    "u": "https://www.channelnewsasia.com/business/swiss-based-terra-quantum-pushes-35-billion-listing-2027-6718111",
-   "k": "스위스에 본사를 둔 Terra Quantum, 2027년까지 35억 달러 규모의 상장 추진"
+   "k": "스위스에 본사를 둔 Terra Quantum, 35억 달러 규모의 상장을 2027년으로 연기"
   },
   {
    "s": "Straits Times",
@@ -81,22 +78,16 @@
    "k": "소식통에 따르면, 아르마니가 L'Oreal, Essilux에 지분 매각을 앞두고 있으며, 그룹 가치는 74억 달러에 달한다고 합니다."
   },
   {
-   "s": "Bangkok Post",
-   "t": "Thailand expects smaller budget deficit in 2028",
-   "u": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
-   "k": "태국, 2028년 예산 적자 규모 축소 전망"
-  },
-  {
    "s": "Euronews",
    "t": "Tesla gets green light for assisted driving in all 27 EU countries",
    "u": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
-   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 사용 승인"
+   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 승인받아"
   },
   {
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
+   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
   },
   {
    "s": "Buenos Aires Times",
@@ -112,27 +103,26 @@
   },
   {
    "s": "Economic Times",
-   "t": "Ether crashes 72%: Investors face a brutal loss",
-   "u": "https://economictimes.indiatimes.com/world/business/ether-crashed-72-below-its-2025-peak-and-at-its-lowest-since-november-2022-what-it-means-for-eth-usd-investors-who-bought-at-the-top/articleshow/136759826.cms",
-   "k": "이더리움 72% 폭락: 투자자들, 큰 손실에 직면"
+   "t": "US producer price inflation eases to 0.1% in Nov",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-producer-prices-inflation-eases-to-0-1-in-november-as-energy-costs-fall/articleshow/136764080.cms"
   },
   {
    "s": "CNN",
-   "t": "Tech outages could freeze the US economy, Fed official warns",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUW41cjM4eklDUjNha2ZnTTJnWWN6RDRHNUdCOS05WTJQN01SdWhfQ0FtU19HUXZqUGE3YXFCMzlJc01TRGxKWE9SMzZoZV8xUm02SmZzN1lwQjd1MEEzNDJ1emxGRFFMX29hcllJc1U?oc=5",
-   "k": "연준 관계자, 기술 중단이 미국 경제를 동결시킬 수 있다고 경고"
+   "t": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZTT29xMGZNYVNFSHAzakxNdktvdWVpcWlBVjNaNEd0Y3c5ay14NklWWEVScElrcmNlcDBaOWxaX0haMlV2WGlJT1loWE9XMTkxUUlrT1BiY05LY1BUVnRxZUo1dXhjbFk2TEhLd1JBY2xScVV6SVEzZEx4SjNHSVd1bWpUNXNTOHNWTndUdEZUeEZEUWRicWk4am9TdjFsZmtoRERDa1FRdExfVlc5akZsckhDdw?oc=5",
+   "k": "'전혀' 존경하지 않는 몇몇 사람들: G20 정상들에 대한 트럼프의 발언"
   },
   {
    "s": "CNN",
    "t": "How Akunna Cook is shaping Africa’s next narrative",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
-   "k": "아쿤나 쿡이 아프리카의 다음 서사를 만들어가는 방식"
+   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
   },
   {
    "s": "BBC",
    "t": "Billionaire Warren Buffett leaves millions for longtime employees",
    "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남겨"
+   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남기다"
   },
   {
    "s": "CNBC",
@@ -148,27 +138,27 @@
   },
   {
    "s": "Guardian",
-   "t": "Scotland to oppose Burnham’s plans to cut UK electric vehicle targets",
-   "u": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-   "k": "스코틀랜드, 버넘 시장의 영국 전기차 목표 축소 계획에 반대"
+   "t": "Warren Buffett’s will sets aside millions for his longtime employees",
+   "u": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+   "k": "워런 버핏의 유언장에는 오랜 기간 근무한 직원들을 위해 수백만 달러가 할당되어 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Why Oracle’s earnings beat could bring good news for the AI trade",
-   "u": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-   "k": "오라클의 실적 호조가 AI 관련 투자에 호재가 될 수 있는 이유"
+   "t": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+   "u": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
+   "k": "앤트로픽과 OpenAI가 막대한 금액을 지출함에 따라, 브로드컴의 주식이 이 애널리스트의 최고 칩 선택이 되었습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Deadly Gas Explosion Partially Collapses Apartment Building in Sverdlovsk Region",
    "u": "https://www.themoscowtimes.com/2026/12/15/deadly-gas-explosion-partially-collapses-apartment-building-in-sverdlovsk-region-a812526",
-   "k": "스베르들로프스크 지역에서 치명적인 가스 폭발로 아파트 건물 일부가 붕괴됨"
+   "k": "스베르들로프스크 지역에서 가스 폭발로 아파트 건물이 부분 붕괴되어 사망자가 발생했습니다."
   },
   {
    "s": "TASS",
-   "t": "ATP to assess EU’s newly proposed sanctions against Russian athletes",
-   "u": "https://tass.com/sports/2235495",
-   "k": "ATP, 러시아 선수들에 대한 EU의 새로운 제재안 평가 예정"
+   "t": "Bank of Russia sets dollar rate at 83.36 rubles for December 16",
+   "u": "https://tass.com/economy/2235499",
+   "k": "러시아 중앙은행, 12월 16일 달러 환율을 83.36루블로 설정"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +171,11 @@
    "t": "Saudi Arabia advances localization to boost power sector exports",
    "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-advances-localization-to-boost-power-sector-exports-3016561",
    "k": "사우디아라비아, 전력 부문 수출을 늘리기 위해 현지화 추진"
+  },
+  {
+   "s": "CNA",
+   "t": "Oracle jumps as cloud growth, funding ease AI worries",
+   "u": "https://www.channelnewsasia.com/business/oracle-jumps-cloud-growth-funding-ease-ai-worries-6718011"
   }
  ]
 }
