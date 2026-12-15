@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-15T13:08+09:00",
+ "updated": "2026-12-15T13:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "New video shows moments before deadly NYC subway attack",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmNyRnZMTlZ6VHlzOFhrSk02eVh4djVtTmhQZ1Y2eGRKbDdIb3ZWU0JIRVFiUFJ1MVdCMWd4M1R1eWJveFZ6bVFuWFR5YVF4RVM2Tzk1X0YzUlJQbXI3RHU0ZlBKcVlFYUpqYnJGc1M0Uy1Wd1YzYkZuWjc5TjJSVGkxazRlMmtCME1tb1JId3I4bHhZTmJ3Nzg1N2RZRnpwQlRj?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmNyRnZMTlZ6VHlzOFhrSk02eVh4djVtTmhQZ1Y2eGRKbDdIb3ZWU0JIRVFiUFJ1MVdCMWd4M1R1eWJveFZ6bVFuWFR5YVF4RVM2Tzk1X0YzUlJQbXI3RHU0ZlBKcVlFYUpqYnJGc1M0Uy1Wd1YzYkZuWjc5TjJSVGkxazRlMmtCME1tb1JId3I4bHhZTmJ3Nzg1N2RZRnpwQlRj?oc=5",
+   "k": "뉴욕 지하철 테러 직전의 순간을 담은 새로운 동영상 공개"
   },
   {
    "s": "BBC",
@@ -18,6 +19,12 @@
    "t": "First major redesign of euro banknotes revealed",
    "u": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o",
    "k": "유로화 지폐의 첫 번째 대대적인 디자인 변경 공개"
+  },
+  {
+   "s": "CNBC",
+   "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "u": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "k": "젠슨 황이 CEO로 복귀한 이후 엔비디아 주가는 모든 상승분을 상쇄했습니다."
   },
   {
    "s": "CNBC",
@@ -51,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "OpenAI launches AI interface for controlling computer by voice",
-   "u": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
-   "k": "OpenAI, 음성으로 컴퓨터를 제어하는 AI 인터페이스 출시"
+   "t": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+   "u": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
+   "k": "이스라엘군, 점령 중인 서안지구에서 알자지라 특파원 체포"
   },
   {
    "s": "Arab News",
@@ -63,18 +70,21 @@
   },
   {
    "s": "CNA",
-   "t": "Trump hosts G20 leaders, tech moguls for Mar-a-Lago dinner",
-   "u": "https://www.channelnewsasia.com/world/donald-trump-hosts-g20-leaders-teach-moguls-dinner-6716676"
+   "t": "Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey",
+   "u": "https://www.channelnewsasia.com/singapore/economy-gdp-growth-q4-ai-bubble-burst-mas-6716571",
+   "k": "경제학자들은 2027년 싱가포르 경제가 3.8% 성장할 것으로 예상하며, 잠재적인 AI 버블 붕괴를 주요 위험 요소로 지적합니다. - MAS 설문조사"
   },
   {
    "s": "Straits Times",
    "t": "Economists lift Singapore’s 2027 GDP forecast to 3.8% as AI-driven growth holds: MAS survey",
-   "u": "https://www.straitstimes.com/business/economists-lift-singapores-2027-gdp-forecast-to-3-8-as-ai-driven-growth-holds-mas-survey"
+   "u": "https://www.straitstimes.com/business/economists-lift-singapores-2027-gdp-forecast-to-3-8-as-ai-driven-growth-holds-mas-survey",
+   "k": "경제학자들, AI 주도 성장세가 지속됨에 따라 싱가포르의 2027년 GDP 전망치를 3.8%로 상향 조정: MAS 설문조사"
   },
   {
    "s": "Bangkok Post",
    "t": "Banks shrug off tighter car title loan rules",
-   "u": "https://www.bangkokpost.com/business/general/3372645/banks-shrug-off-tighter-car-title-loan-rules"
+   "u": "https://www.bangkokpost.com/business/general/3372645/banks-shrug-off-tighter-car-title-loan-rules",
+   "k": "은행, 자동차 담보 대출 규제 강화에 무관심"
   },
   {
    "s": "Euronews",
@@ -102,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold, golf and a grilling for Putin: G20 takeaways",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida/articleshow/136744315.cms",
-   "k": "금, 골프, 그리고 푸틴 대통령에 대한 비판: G20 주요 내용"
+   "t": "A look into India-US interim trade pact's timeline",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/chronology-of-events-leading-to-substantial-conclusion-of-india-us-interim-trade-pact/articleshow/136745995.cms",
+   "k": "인도-미국 임시 무역 협정의 연대기 살펴보기"
   },
   {
    "s": "CNN",
@@ -113,16 +123,16 @@
    "k": "억만장자 워런 버핏, 가족과 본사에서 오래 근무한 모든 직원에게 유산을 남기다"
   },
   {
+   "s": "CNN",
+   "t": "Disturbing video shows officer repeatedly tasing 70-year-old woman",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXFxODRzMEk2UGRXN1BiQWN0aVYzNDR1bS1YTzRhc3E3c3hsYlhjYl9HYUxKampwM3dvREgyMXBaUkl6ZHFFMDBPZEoyNVZocEI2Zm82NjJnSFU4Sl84dE1vbjdCcy1mNG02aXlKQjFJc1E2Rml4SmljUmtaY3lkcw?oc=5",
+   "k": "경찰관이 70세 여성을 반복적으로 테이저건으로 제압하는 충격적인 동영상"
+  },
+  {
    "s": "BBC",
    "t": "Billionaire Warren Buffett leaves millions for longtime employees",
    "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
    "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남기다"
-  },
-  {
-   "s": "CNBC",
-   "t": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-   "u": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-   "k": "Cloudflare CEO: AI가 인터넷을 더 안전하게 만들겠지만, 먼저 일부 혼란이 예상됩니다"
   },
   {
    "s": "CNBC",
@@ -156,9 +166,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Going days without food: Inside South Sudan’s hunger crisis",
-   "u": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
-   "k": "며칠 동안 굶주림에 시달리는 사람들: 남수단의 기아 위기 현장"
+   "t": "OpenAI launches AI interface for controlling computer by voice",
+   "u": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+   "k": "OpenAI, 음성으로 컴퓨터를 제어하는 AI 인터페이스 출시"
   },
   {
    "s": "Arab News",
@@ -168,15 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Europeans to allocate first funds for own space programme",
-   "u": "https://www.channelnewsasia.com/world/europeans-allocate-first-funds-own-space-programme-6716576",
-   "k": "유럽인들이 자체 우주 프로그램을 위한 첫 번째 자금을 할당하다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "UOB shares fall to lowest since Nov 2025; DBS opens at $60 amid Singapore bank sell-off",
-   "u": "https://www.straitstimes.com/business/uob-shares-fall-to-lowest-since-nov-2025-dbs-opens-at-60-amid-singapore-bank-sell-off",
-   "k": "UOB 주가가 2025년 11월 이후 최저치로 하락, DBS는 싱가포르 은행 매도세 속에서 60달러에 개장"
+   "t": "Trump hosts G20 leaders, tech moguls for Mar-a-Lago dinner",
+   "u": "https://www.channelnewsasia.com/world/donald-trump-hosts-g20-leaders-teach-moguls-dinner-6716676",
+   "k": "트럼프 대통령, 마라라고 리조트에서 G20 정상 및 IT 거물들과 만찬"
   }
  ]
 }
