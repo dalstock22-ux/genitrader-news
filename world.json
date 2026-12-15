@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-16T02:08+09:00",
+ "updated": "2026-12-16T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Two aircraft collide on JFK tarmac",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmZKQzBGMklYWTBLd1N2TC1NZ1hxaTBZOUo3YTJsUTFsRUdNdThxcWhSTTRJLXpGak4wbVloWElOb1lhMzdHSXJUWXJobnlydEFRejZDaFNIdTZVYU9SRDhBeE1LZkdWYzZqUGw0bU1zVUFVV0g2WVhZSUlSbllwWE92LXE?oc=5",
+   "k": "JFK 공항 활주로에서 항공기 두 대가 충돌했습니다."
+  },
   {
    "s": "CNN",
    "t": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-   "u": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-   "k": "GM, 바라 CEO 후임자 추측 속 앤더슨 제품 책임자 및 로이스 사장 승진"
+   "t": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+   "u": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+   "k": "Principal 401(k) 고객은 거의 2주간의 서비스 중단 후 다시 거래할 수 있습니다."
   },
   {
    "s": "CNBC",
@@ -34,15 +40,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Three people injured in plane collision on the ground at New York’s JFK airport",
-   "u": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
-   "k": "뉴욕 JFK 공항에서 지상에서 발생한 항공기 충돌 사고로 3명 부상"
+   "t": "BP predicts fossil fuel demand will rise into 2030s as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
-   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-   "k": "화이자는 차세대 블록버스터 의약품을 찾기 위해 800억 달러를 투자했습니다. 2027년 전망을 보면 그 이유를 알 수 있습니다."
+   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "'저는 풀타임으로 일합니다': 저는 69세이며, 월 소득은 $4,000이고 $146,000의 빚이 있습니다. 어떻게 회복할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -52,21 +58,21 @@
   },
   {
    "s": "TASS",
-   "t": "Putin highlights importance of continuity in all spheres, from sports to politics",
-   "u": "https://tass.com/politics/2235551",
-   "k": "푸틴 대통령, 스포츠부터 정치까지 모든 분야에서 연속성의 중요성 강조"
+   "t": "Wheat imports from Russia to Kazakhstan triple despite partial ban on such shipments",
+   "u": "https://tass.com/economy/2235585",
+   "k": "러시아산 밀 수입, 부분 금지 조치에도 불구하고 카자흐스탄으로 3배 증가"
   },
   {
    "s": "Al Jazeera",
-   "t": "UN report warns of AI safety risk to children’s safety",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
-   "k": "UN 보고서, AI 안전성이 아동 안전에 미치는 위험에 대해 경고"
+   "t": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+   "k": "인도 탄광에 갇힌 광부 50명의 구조 작업, 유독 가스로 중단"
   },
   {
    "s": "Arab News",
-   "t": "Saudi electricity procurement embraces data and AI",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-electricity-procurement-embraces-data-and-ai-3016545",
-   "k": "사우디아라비아의 전력 조달에 데이터 및 AI 활용"
+   "t": "Nearly 21 million people watched Fury v Joshua fight on Netflix",
+   "u": "https://www.arabnews.com/sport/nearly-21-million-people-watched-fury-v-joshua-fight-on-netflix-3016588",
+   "k": "약 2,100만 명이 넷플릭스에서 퓨리 대 조슈아의 경기를 시청했습니다."
   },
   {
    "s": "CNA",
@@ -93,6 +99,12 @@
    "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 승인받아"
   },
   {
+   "s": "MercoPress",
+   "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
+   "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "United States backs US$3.5-billion AI push in Argentina’s vast shale region",
    "u": "https://www.batimes.com.ar/news/economy/united-states-backs-us35-billion-ai-push-in-argentinas-vast-shale-region.phtml",
@@ -112,9 +124,9 @@
   },
   {
    "s": "CNN",
-   "t": "US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYlk1c0xuVjc0cFlVck5vbTgzRWw5WDBwbi1vaXBoS2N3MGVIcncwNWxOY2VpdnE0TmNCX2pDNVJGa05HY0pyQWFkaGlUYWc1bnBKc08yc19kWnk0MklQOU5LcVJtMk9PcFV2WFVjZXRDUVVUbjlpVW53RQ?oc=5",
-   "k": "미 연준 관계자, 사이버 위험이 증가함에 따라 미국 경제가 '새로운 유형의 취약성'에 직면했다고 경고"
+   "t": "How Akunna Cook is shaping Africa’s next narrative",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
+   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
   },
   {
    "s": "BBC",
@@ -124,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
-   "u": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
-   "k": "주가가 1년 최저치를 기록한 후 Nvidia가 해야 할 일에 대한 Jim Cramer의 의견은 다음과 같습니다."
+   "t": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "u": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "k": "GM, 바라 CEO 후임자 추측 속 앤더슨 제품 책임자 및 로이스 사장 승진"
   },
   {
    "s": "CNBC",
@@ -136,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Warren Buffett’s will sets aside millions for his longtime employees",
-   "u": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-   "k": "워런 버핏의 유언장에는 오랜 기간 근무한 직원들을 위해 수백만 달러가 할당되어 있습니다."
+   "t": "Three people injured in plane collision on the ground at New York’s JFK airport",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
+   "k": "뉴욕 JFK 공항에서 지상에서 발생한 항공기 충돌 사고로 3명 부상"
   },
   {
    "s": "MarketWatch",
-   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
+   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "k": "화이자는 차세대 블록버스터 의약품을 찾기 위해 800억 달러를 투자했습니다. 2027년 전망을 보면 그 이유를 알 수 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -154,33 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Trade turnover between Russia, Uzbekistan reaches $9.7 bln in 9M — first deputy PM",
-   "u": "https://tass.com/economy/2235553",
-   "k": "러시아와 우즈베키스탄 간 교역액, 9개월 만에 97억 달러에 달해 — 부총리 1인자"
+   "t": "Putin highlights importance of continuity in all spheres, from sports to politics",
+   "u": "https://tass.com/politics/2235551",
+   "k": "푸틴 대통령, 스포츠부터 정치까지 모든 분야에서 연속성의 중요성 강조"
   },
   {
    "s": "Al Jazeera",
-   "t": "OPEC says it is working to guarantee stability for oil producers and buyers",
-   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
-   "k": "OPEC은 석유 생산국과 구매국에 안정성을 보장하기 위해 노력하고 있다고 밝혔다."
+   "t": "UN report warns of AI safety risk to children’s safety",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
+   "k": "UN 보고서, AI 안전성이 아동 안전에 미치는 위험에 대해 경고"
   },
   {
-   "s": "CNA",
-   "t": "Coinbase launches US stock 'perps' as it takes on exchange operators",
-   "u": "https://www.channelnewsasia.com/business/coinbase-launches-us-stock-perps-it-takes-exchange-operators-6718231",
-   "k": "코인베이스, 거래소 운영사에 맞서 미국 주식 '무기한 선물' 출시"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Radiant World founder blames Glencore for ‘unusual’ document trail",
-   "u": "https://www.straitstimes.com/business/radiant-world-founder-blames-glencore-for-unusual-document-trail",
-   "k": "Radiant World 설립자, Glencore에 '이례적인' 서류 증거 조작 혐의 제기"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Tesla gets EU approval for assisted driving",
-   "u": "https://www.bangkokpost.com/business/motoring/3372975/tesla-gets-eu-approval-for-assisted-driving",
-   "k": "테슬라, EU로부터 운전 보조 기술 승인 획득"
+   "s": "Arab News",
+   "t": "Drone hits tanker near Iraq’s Basra oil port, officials say",
+   "u": "https://www.arabnews.com/middle-east/drone-hits-tanker-near-iraqs-basra-oil-port-officials-say-3016586",
+   "k": "관계자들에 따르면 드론이 이라크 바스라 석유 항구 근처의 유조선을 공격했다고 합니다."
   }
  ]
 }
