@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-15T21:08+09:00",
+ "updated": "2026-12-15T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZTT29xMGZNYVNFSHAzakxNdktvdWVpcWlBVjNaNEd0Y3c5ay14NklWWEVScElrcmNlcDBaOWxaX0haMlV2WGlJT1loWE9XMTkxUUlrT1BiY05LY1BUVnRxZUo1dXhjbFk2TEhLd1JBY2xScVV6SVEzZEx4SjNHSVd1bWpUNXNTOHNWTndUdEZUeEZEUWRicWk4am9TdjFsZmtoRERDa1FRdExfVlc5akZsckhDdw?oc=5",
-   "k": "'전혀' 존경하지 않는 몇몇 사람들: G20 정상들에 대한 트럼프의 발언"
+   "t": "Tech outages could freeze the US economy, Fed official warns",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUW41cjM4eklDUjNha2ZnTTJnWWN6RDRHNUdCOS05WTJQN01SdWhfQ0FtU19HUXZqUGE3YXFCMzlJc01TRGxKWE9SMzZoZV8xUm02SmZzN1lwQjd1MEEzNDJ1emxGRFFMX29hcllJc1U?oc=5",
+   "k": "연준 관계자, 기술 중단이 미국 경제를 동결시킬 수 있다고 경고"
   },
   {
    "s": "CNN",
-   "t": "In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxGVXRYcGNtNThHTlpTODRvMk5MQVpNVWZvR1dEa0VBaHdwSG9BdlpQSjZjQVlqdUR2aktOdmpzTkFiRnlUQU8ybDhwM3ZYYUlEeUtkVXpUd3p6Y2Y5ZjdjbGZ1U1hscTFFa2Vkd2ZSeUZBOUV0MENWcTdXZlk3RVhodkJuNkxY?oc=5",
-   "k": "세계 반대편 사막에서, 핵심 광물에 대한 중국의 지배에서 벗어나고자 하는 트럼프의 꿈이 좌절되었습니다."
+   "t": "How Akunna Cook is shaping Africa’s next narrative",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
+   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Apple starts shipping first U.S.-made Mac minis from Houston",
-   "u": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-   "k": "Apple, 휴스턴에서 미국산 Mac mini 최초 출하 시작"
+   "t": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+   "u": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
+   "k": "CNBC 설문조사에 따르면, 연말연시 쇼핑 시즌을 맞아 선물 가격이 상승할 것으로 예상되지만 더 많은 금액을 지출할 계획인 쇼핑객은 거의 없는 것으로 나타났습니다."
   },
   {
    "s": "CNBC",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Novak hopes future OPEC+ meetings will be in person",
-   "u": "https://tass.com/economy/2235347",
-   "k": "노박 장관, 향후 OPEC+ 회의가 대면으로 개최되기를 희망"
+   "t": "Russian forces strike Ukrainian army’s transport, energy sites over past day — top brass",
+   "u": "https://tass.com/politics/2235357",
+   "k": "러시아군, 지난 하루 동안 우크라이나군의 수송 및 에너지 시설 공격 — 고위 장성"
   },
   {
    "s": "Arab News",
@@ -112,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump gets what he's wanted for more than a decade & hosts world leaders at his Florida clubs",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlRKN1p1TGRmenVac04zY21ScndWNUQzXzE1ZXRjX0lnZ3lZa1lwQXE0aGFibkpqREV1SVYtakdpVi1uUGJzbGxCb05CS1N2d3JrQ2xVMWRYS1VMUHJmWC14M3VLR3F1ejVpWUVTYklLWTJQUUVhOUs4dVE5TUg1bmIweGtxbENTSE1UYWQxYlo4N1VweVl2ZFh4T3pKeWh5c05MYWZtMzBDczQ?oc=5",
-   "k": "트럼프, 10년 넘게 원하던 것을 얻고 플로리다 클럽에서 세계 지도자들을 맞이하다"
+   "t": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZTT29xMGZNYVNFSHAzakxNdktvdWVpcWlBVjNaNEd0Y3c5ay14NklWWEVScElrcmNlcDBaOWxaX0haMlV2WGlJT1loWE9XMTkxUUlrT1BiY05LY1BUVnRxZUo1dXhjbFk2TEhLd1JBY2xScVV6SVEzZEx4SjNHSVd1bWpUNXNTOHNWTndUdEZUeEZEUWRicWk4am9TdjFsZmtoRERDa1FRdExfVlc5akZsckhDdw?oc=5",
+   "k": "'전혀' 존경하지 않는 몇몇 사람들: G20 정상들에 대한 트럼프의 발언"
   },
   {
    "s": "BBC",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "k": "머스크의 전기차 제조업체 테슬라가 운전자 보조 시스템에 대한 EU 승인을 받으면서 테슬라 주가가 상승했습니다."
+   "t": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+   "u": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+   "k": "산톨리: 주식시장이 연말에 보통 나타나는 매수세 대신 매력을 잃은 이유"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
-   "u": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
-   "k": "주식 시장의 매도세에도 불구하고 펀드 매니저들은 여전히 낙관적입니다. 바로 그 때문에 뱅크오브아메리카는 여전히 하락세를 전망하고 있습니다."
+   "t": "Stocks are in correction. A recession signal is close.",
+   "u": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
+   "k": "주식은 조정 국면에 있습니다. 경기 침체 신호가 임박했습니다."
   },
   {
    "s": "Moscow Times",
@@ -160,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia, Vietnam need separate tracks for retail and trade payments — expert",
-   "u": "https://tass.com/economy/2235343",
-   "k": "러시아와 베트남, 소매 및 무역 결제에 대한 별도의 경로 필요 — 전문가 의견"
+   "t": "Novak hopes future OPEC+ meetings will be in person",
+   "u": "https://tass.com/economy/2235347",
+   "k": "노박 장관, 향후 OPEC+ 회의가 대면으로 개최되기를 희망"
   },
   {
    "s": "Arab News",
