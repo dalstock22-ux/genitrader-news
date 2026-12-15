@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:40+09:00",
+ "updated": "2026-12-15T18:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,13 +12,13 @@
    "s": "CNN",
    "t": "In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxGVXRYcGNtNThHTlpTODRvMk5MQVpNVWZvR1dEa0VBaHdwSG9BdlpQSjZjQVlqdUR2aktOdmpzTkFiRnlUQU8ybDhwM3ZYYUlEeUtkVXpUd3p6Y2Y5ZjdjbGZ1U1hscTFFa2Vkd2ZSeUZBOUV0MENWcTdXZlk3RVhodkJuNkxY?oc=5",
-   "k": "지구 반대편 사막에서, 핵심 광물에 대한 중국의 지배에서 벗어나고자 하는 트럼프의 꿈이 좌절되었습니다."
+   "k": "세계 반대편 사막에서, 핵심 광물에 대한 중국의 지배에서 벗어나고자 하는 트럼프의 꿈이 좌절되었습니다."
   },
   {
    "s": "BBC",
-   "t": "Car finance compensation scheme abandoned after watchdog errors",
-   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "k": "감독 기관의 실수로 인해 자동차 금융 보상 제도가 폐지됨"
+   "t": "Pay growth fails to outstrip price rises for first time in more than three years",
+   "u": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
+   "k": "3년여 만에 처음으로 임금 상승률이 물가 상승률을 상회하지 못함"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields steady as traders brace for wholesale inflation data",
-   "u": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-   "k": "트레이더들이 도매 인플레이션 지표 발표를 앞두고 대비하는 가운데, 국채 수익률은 안정세를 보이고 있습니다."
+   "t": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "u": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "k": "G20 회의, 더욱 악화될 것으로 보이는 미중 관계 시험대"
   },
   {
    "s": "CNBC",
@@ -40,15 +40,14 @@
   },
   {
    "s": "Guardian",
-   "t": "UK motor finance compensation scheme abandoned after watchdog’s data errors – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates",
-   "k": "감독기관의 데이터 오류로 인해 영국 자동차 금융 보상 제도 폐지 – 비즈니스 라이브"
+   "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+   "k": "백악관, 연준 이사 해임 시도 계속되는 가운데 리사 쿡에 대한 청문회 개최"
   },
   {
    "s": "MarketWatch",
-   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
+   "t": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
+   "u": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -59,8 +58,7 @@
   {
    "s": "TASS",
    "t": "South Korean LNG imports from Russia record high in November 2026",
-   "u": "https://tass.com/economy/2235167",
-   "k": "2026년 11월, 한국의 러시아산 LNG 수입이 사상 최고치를 기록했습니다."
+   "u": "https://tass.com/economy/2235167"
   },
   {
    "s": "Al Jazeera",
@@ -76,33 +74,25 @@
   },
   {
    "s": "CNA",
-   "t": "Japan seeks nearly US$100 billion in new funds for defence buildup",
-   "u": "https://www.channelnewsasia.com/east-asia/japan-seeks-nearly-us100-billion-in-new-funds-defence-buildup-6717071",
-   "k": "일본, 국방력 증강을 위한 신규 자금으로 미화 약 1,000억 달러를 모색 중"
+   "t": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "u": "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871"
   },
   {
    "s": "Straits Times",
-   "t": "Bitcoin falls below US$44,000 as rate and growth fears deepen crypto sell-off",
-   "u": "https://www.straitstimes.com/business/bitcoin-falls-below-us44000-as-rate-and-growth-fears-deepen-crypto-sell-off",
-   "k": "금리와 성장률 둔화 우려로 암호화폐 매도세가 심화되면서 비트코인이 44,000달러 아래로 하락했습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "AIS Academy and Zhou & Eesley Foundation Partner to Advance “Think Ahead” Mission",
-   "u": "https://www.bangkokpost.com/business/general/3372884/ais-academy-and-zhou-eesley-foundation-partner-to-advance-think-ahead-mission",
-   "k": "AIS Academy와 Zhou & Eesley Foundation이 '미래를 내다보는 사고(Think Ahead)' 사명 달성을 위해 파트너십을 체결했습니다"
+   "t": "Memory chip prices could fall from 2028 as supply overtakes demand",
+   "u": "https://www.straitstimes.com/business/memory-chip-prices-could-fall-from-2028-as-supply-overtakes-demand"
   },
   {
    "s": "Euronews",
    "t": "Qatar Financial Centre to build on key pillars of business strategy despite regional uncertainty",
    "u": "https://www.euronews.com/2026/12/15/qatar-financial-centre-to-build-on-key-pillars-of-business-strategy-despite-regional-uncer",
-   "k": "카타르 금융 센터, 지역적 불확실성에도 불구하고 비즈니스 전략의 핵심 축을 기반으로 발전할 전망"
+   "k": "카타르 금융 센터, 지역적 불확실성에도 불구하고 비즈니스 전략의 핵심 요소에 기반을 둔 성장 추구"
   },
   {
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
+   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
   },
   {
    "s": "Buenos Aires Times",
@@ -112,27 +102,25 @@
   },
   {
    "s": "SCMP",
-   "t": "Ningbo joins trillion-yuan export club as China’s trade machine defies Western pushback",
-   "u": "https://www.scmp.com/economy/china-economy/article/3378108/ningbo-joins-trillion-yuan-export-club-chinas-trade-machine-defies-western-pushback",
-   "k": "닝보, 중국의 무역 기계가 서방의 반발에 맞서면서 1조 위안 수출 클럽에 가입"
+   "t": "Hong Kong Gold Exchange enlists Ant Bank Macau chairman ahead of digital platform roll-out",
+   "u": "https://www.scmp.com/business/commodities/article/3378155/hong-kong-gold-exchange-enlists-ant-bank-macau-chairman-ahead-digital-platform-roll-out"
   },
   {
    "s": "Economic Times",
    "t": "Higher EMIs on SBI loan: Bank hikes MCLR rates",
    "u": "https://economictimes.indiatimes.com/wealth/borrow/higher-emis-ahead-on-sbi-loans-state-bank-of-india-hikes-eblr-rllr-and-mclr-rates-check-latest-lending-interest-rates/articleshow/136749324.cms",
-   "k": "SBI 대출에 대한 EMI 인상: 은행의 MCLR 금리 인상"
+   "k": "SBI 대출에 대한 EMI 인상: 은행이 EBLR, MCLR 금리 인상"
   },
   {
    "s": "CNN",
    "t": "New video shows moments before deadly NYC subway attack",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmNyRnZMTlZ6VHlzOFhrSk02eVh4djVtTmhQZ1Y2eGRKbDdIb3ZWU0JIRVFiUFJ1MVdCMWd4M1R1eWJveFZ6bVFuWFR5YVF4RVM2Tzk1X0YzUlJQbXI3RHU0ZlBKcVlFYUpqYnJGc1M0Uy1Wd1YzYkZuWjc5TjJSVGkxazRlMmtCME1tb1JId3I4bHhZTmJ3Nzg1N2RZRnpwQlRj?oc=5",
-   "k": "뉴욕 지하철 총격 사건 발생 직전의 모습을 담은 새로운 동영상 공개"
+   "k": "뉴욕 지하철 테러 직전의 순간을 담은 새로운 동영상 공개"
   },
   {
    "s": "BBC",
-   "t": "Pay growth fails to outstrip price rises for first time in more than three years",
-   "u": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
-   "k": "3년여 만에 처음으로 임금 상승률이 물가 상승률을 앞지르지 못했습니다."
+   "t": "Car finance compensation scheme abandoned after watchdog errors",
+   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
   },
   {
    "s": "BBC",
@@ -142,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "u": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-   "k": "젠슨 황이 CEO로 복귀한 이후 엔비디아 주가는 모든 상승분을 상쇄했습니다."
+   "t": "Treasury yields steady as traders brace for wholesale inflation data",
+   "u": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+   "k": "트레이더들이 도매 인플레이션 지표 발표를 앞두고 대비하면서 국채 수익률은 안정세를 보임"
   },
   {
    "s": "CNBC",
@@ -154,15 +142,15 @@
   },
   {
    "s": "Guardian",
-   "t": "UK wage growth grinds to halt and unemployment rises",
-   "u": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-   "k": "영국 임금 상승률 정체 및 실업률 상승"
+   "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+   "k": "러시아가 실제로 영국 에너지망을 해킹하려고 했나요? 어떻게 알 수 있나요?"
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
+   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -178,9 +166,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "G20 summit opens with leaders divided on Ukraine war, international trade",
+   "t": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
    "u": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-   "k": "G20 정상회의 개막, 우크라이나 전쟁과 국제 무역 문제로 정상들 간 의견 분분"
+   "k": "G20 정상회의 개막, 우크라이나 전쟁과 국제 무역 문제로 정상들 간 의견 분열"
+  },
+  {
+   "s": "Arab News",
+   "t": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+   "u": "https://www.arabnews.com/energy/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-3016507",
+   "k": "사우디아라비아의 감산에도 불구하고 공급 과잉 우려로 유가 하락"
   }
  ]
 }
