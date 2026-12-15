@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:40+09:00",
+ "updated": "2026-12-15T22:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,13 +12,13 @@
    "s": "CNN",
    "t": "How Akunna Cook is shaping Africa’s next narrative",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
-   "k": "아쿤나 쿡이 아프리카의 다음 서사를 만들어가는 방식"
+   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
   },
   {
    "s": "BBC",
-   "t": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남겨"
+   "t": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+   "u": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
+   "k": "사이버 사건이 잇따라 발생하면서 세인스버리(Sainsbury's)가 데이터 유출 피해를 입었습니다."
   },
   {
    "s": "BBC",
@@ -30,7 +30,7 @@
    "s": "CNBC",
    "t": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
    "u": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
-   "k": "CNBC 설문조사에 따르면, 연말연시 쇼핑 시즌을 맞아 선물 가격이 오를 것으로 예상되지만 더 많은 금액을 지출할 계획인 쇼핑객은 거의 없는 것으로 나타났습니다."
+   "k": "CNBC 설문조사에 따르면, 연말연시 쇼핑 시즌을 맞아 선물 가격이 상승할 것으로 예상되지만 더 많은 금액을 지출할 계획인 쇼핑객은 거의 없는 것으로 나타났습니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "Guardian",
-   "t": "UK motor finance compensation scheme abandoned in ‘absolute shambles’ after watchdog’s data errors – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates",
-   "k": "감독기관의 데이터 오류로 인해 영국 자동차 금융 보상 제도 폐지 – 비즈니스 라이브"
+   "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+   "k": "백악관, 연준 이사 해임 시도 계속되는 가운데 리사 쿡에 대한 청문회 개최"
   },
   {
    "s": "MarketWatch",
@@ -54,18 +54,24 @@
    "s": "Moscow Times",
    "t": "Deadly Gas Explosion Partially Collapses Apartment Building in Sverdlovsk Region",
    "u": "https://www.themoscowtimes.com/2026/12/15/deadly-gas-explosion-partially-collapses-apartment-building-in-sverdlovsk-region-a812526",
-   "k": "스베르들로프스크 지역에서 치명적인 가스 폭발로 아파트 건물 일부가 붕괴됨"
+   "k": "스베르들로프스크 지역에서 가스 폭발로 아파트 건물이 부분 붕괴되어 사망자가 발생했습니다."
   },
   {
    "s": "TASS",
-   "t": "Russian forces strike Ukrainian army’s transport, energy sites over past day — top brass",
-   "u": "https://tass.com/politics/2235357",
-   "k": "러시아군, 지난 24시간 동안 우크라이나군의 수송 및 에너지 시설 공격 — 고위 장성"
+   "t": "Over 42% of Russian companies intend to increase investment — RSPP",
+   "u": "https://tass.com/economy/2235383",
+   "k": "러시아 기업의 42% 이상이 투자 확대 계획 — RSPP"
   },
   {
    "s": "Arab News",
-   "t": "ICC urges EU to act ‘now’ to protect it against US sanctions",
-   "u": "https://www.arabnews.com/world/icc-urges-eu-to-act-now-to-protect-it-against-us-sanctions-3016540",
+   "t": "OPEC says meeting future oil demand will require $17.7tn investment by 2050",
+   "u": "https://www.arabnews.com/energy/opec-says-meeting-future-oil-demand-will-require-177tn-investment-by-2050-3016534",
+   "k": "OPEC, 향후 석유 수요 충족을 위해 2050년까지 17조 7천억 달러의 투자가 필요하다고 밝혀"
+  },
+  {
+   "s": "CNA",
+   "t": "ICC urges EU to act 'now' to protect it against US sanctions",
+   "u": "https://www.channelnewsasia.com/world/icc-urges-eu-act-now-protect-it-against-us-sanctions-6717656",
    "k": "ICC, EU에 미국 제재로부터 자신을 보호하기 위해 '지금' 행동할 것을 촉구"
   },
   {
@@ -84,13 +90,13 @@
    "s": "Euronews",
    "t": "Qatar Financial Centre to build on key pillars of business strategy despite regional uncertainty",
    "u": "https://www.euronews.com/2026/12/15/qatar-financial-centre-to-build-on-key-pillars-of-business-strategy-despite-regional-uncer",
-   "k": "카타르 금융 센터, 지역적 불확실성에도 불구하고 비즈니스 전략의 핵심 축을 기반으로 발전할 전망"
+   "k": "카타르 금융 센터, 지역적 불확실성에도 불구하고 비즈니스 전략의 핵심 요소에 기반을 둔 성장 추구"
   },
   {
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
+   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
   },
   {
    "s": "Buenos Aires Times",
@@ -100,9 +106,9 @@
   },
   {
    "s": "SCMP",
-   "t": "ICC partners with HKMA to set up trade finance hub in Hong Kong",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378180/icc-partners-hkma-set-trade-finance-hub-hong-kong",
-   "k": "ICC, 홍콩에 무역 금융 허브를 설립하기 위해 홍콩금융관리국(HKMA)과 파트너십 체결"
+   "t": "Trump’s oil-for-fuels swap with China would be a win-win, analysts say",
+   "u": "https://www.scmp.com/economy/china-economy/article/3378163/trumps-oil-fuels-swap-china-would-be-win-win-analysts-say",
+   "k": "트럼프 대통령의 중국과의 석유-연료 스왑은 윈-윈이 될 것이라고 분석가들은 말합니다."
   },
   {
    "s": "Economic Times",
@@ -118,9 +124,9 @@
   },
   {
    "s": "BBC",
-   "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "k": "감독 기관의 실수로 인해 자동차 금융 보상 제도가 폐지됨"
+   "t": "Billionaire Warren Buffett leaves millions for longtime employees",
+   "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
+   "k": "억만장자 워런 버핏, 오랜 기간 근무한 직원들에게 수백만 달러를 남기다"
   },
   {
    "s": "BBC",
@@ -130,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-   "u": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
-   "k": "산톨리: 주식시장이 연말에 정상적인 매수세를 보이지 못하고 기세를 잃은 이유"
+   "t": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+   "u": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+   "k": "미 달러화 강세로 인해 호주 중앙은행이 보유한 금 보유고의 거의 절반을 매각"
   },
   {
    "s": "CNBC",
@@ -142,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "NHS England demands recovery plan from outsourcer Accenture after targets missed",
-   "u": "https://www.theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
-   "k": "NHS 잉글랜드, 목표 달성 실패 후 아웃소싱 업체 Accenture에 복구 계획 요구"
+   "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+   "k": "러시아가 실제로 영국 에너지망을 해킹하려고 했나요? 어떻게 알 수 있나요?"
   },
   {
    "s": "MarketWatch",
    "t": "Stocks are in correction. A recession signal is close.",
    "u": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
-   "k": "주식이 조정 국면에 있습니다. 경기 침체 신호가 임박했습니다."
+   "k": "주식은 조정 국면에 있습니다. 경기 침체 신호가 임박했습니다."
   },
   {
    "s": "Moscow Times",
@@ -160,27 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Novak hopes future OPEC+ meetings will be in person",
-   "u": "https://tass.com/economy/2235347",
-   "k": "노바크 장관, 향후 OPEC+ 회의가 대면으로 열리기를 기대"
+   "t": "Protection of Russian, US companies from sanctions should be reciprocal — Shokhin",
+   "u": "https://tass.com/economy/2235379",
+   "k": "러시아, 미국 기업의 제재 보호는 상호적이어야 한다 — 쇼힌"
   },
   {
    "s": "Arab News",
-   "t": "Saudi inflation holds at 1.7% in November as housing costs rise: GASTAT",
-   "u": "https://www.arabnews.com/business/saudi-inflation-and-wpi-story-3016508",
-   "k": "주택 비용 상승으로 11월 사우디아라비아 물가상승률 1.7% 유지: GASTAT"
+   "t": "CLN Energy plans $50m lithium-ion battery plant in Egypt",
+   "u": "https://www.arabnews.com/business/cln-energy-plans-50m-lithium-ion-battery-plant-in-egypt-3016525",
+   "k": "CLN Energy, 이집트에 5천만 달러 규모의 리튬이온 배터리 공장 건설 계획"
   },
   {
    "s": "CNA",
    "t": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material",
    "u": "https://www.channelnewsasia.com/business/australia-says-big-tech-failing-tackle-ai-generated-child-sexual-abuse-material-6717586",
-   "k": "호주, 빅테크 기업들이 AI가 생성한 아동 성학대 관련 자료 문제 해결에 실패했다고 밝혀"
-  },
-  {
-   "s": "Straits Times",
-   "t": "SGX’s Next 50 mid-cap index hits 12-month low; six stocks reshuffled",
-   "u": "https://www.straitstimes.com/business/companies-markets/sgxs-next-50-mid-cap-index-hits-12-month-low-six-stocks-reshuffled",
-   "k": "SGX의 Next 50 미드캡 지수, 12개월 최저치 기록. 6개 종목 교체"
+   "k": "호주, 빅테크 기업들이 AI가 생성한 아동 성 학대물 문제 해결에 실패했다고 밝혀"
   }
  ]
 }
