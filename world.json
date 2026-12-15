@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:38+09:00",
+ "updated": "2026-12-15T23:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "Tesla's self-driving system approved for whole of EU",
    "u": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
-   "k": "테슬라의 자율주행 기능, EU 전역에서 승인"
+   "k": "테슬라의 자율주행 시스템, EU 전역에서 승인"
   },
   {
    "s": "BBC",
@@ -24,7 +24,7 @@
    "s": "CNBC",
    "t": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
    "u": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
-   "k": "부동산 전략: 스타트업이 기존 사무실 건물, 호텔, 창고 내부에 미니 데이터 센터를 설치하기 위해 4,100만 달러를 조달했습니다."
+   "k": "부동산 전략: 스타트업이 기존 오피스 건물, 호텔, 창고 내부에 미니 데이터 센터를 설치하기 위해 4,100만 달러를 조달했습니다."
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Three people injured in plane collision on the ground at New York’s JFK airport",
-   "u": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
-   "k": "뉴욕 JFK 공항에서 지상에서 발생한 항공기 충돌 사고로 3명 부상"
+   "t": "UK motor finance compensation scheme abandoned in ‘absolute shambles’ after watchdog’s data errors – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates",
+   "k": "감독기관의 데이터 오류로 인해 영국 자동차 금융 보상 제도 폐지 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -48,7 +48,7 @@
    "s": "Moscow Times",
    "t": "Deadly Gas Explosion Partially Collapses Apartment Building in Sverdlovsk Region",
    "u": "https://www.themoscowtimes.com/2026/12/15/deadly-gas-explosion-partially-collapses-apartment-building-in-sverdlovsk-region-a812526",
-   "k": "스베르들로프스크 지역에서 가스 폭발로 아파트 건물이 부분 붕괴되어 사망자가 발생했습니다."
+   "k": "스베르들로프스크 지역에서 치명적인 가스 폭발로 아파트 건물 일부가 붕괴됨"
   },
   {
    "s": "TASS",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "UN report warns of AI safety risk to children’s safety",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
-   "k": "UN 보고서, AI 안전성이 아동 안전에 미치는 위험에 대해 경고"
+   "t": "OPEC says it is working to guarantee stability for oil producers and buyers",
+   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
+   "k": "OPEC은 석유 생산국과 구매국에 안정성을 보장하기 위해 노력하고 있다고 밝혔다."
   },
   {
    "s": "Arab News",
@@ -72,7 +72,7 @@
    "s": "CNA",
    "t": "Oracle rises as cloud growth eases funding worries, but AI fears linger",
    "u": "https://www.channelnewsasia.com/business/oracle-rises-cloud-growth-eases-funding-worries-ai-fears-linger-6718011",
-   "k": "클라우드 성장이 자금 조달 우려를 완화하면서 오라클 주가 상승, 하지만 AI에 대한 우려는 지속"
+   "k": "클라우드 성장이 자금 조달 우려를 완화하면서 오라클 주가 상승, 하지만 AI에 대한 우려는 여전"
   },
   {
    "s": "Straits Times",
@@ -84,19 +84,19 @@
    "s": "Bangkok Post",
    "t": "Tesla gets EU approval for assisted driving",
    "u": "https://www.bangkokpost.com/business/motoring/3372975/tesla-gets-eu-approval-for-assisted-driving",
-   "k": "테슬라, EU로부터 운전 보조 기술 승인 획득"
+   "k": "테슬라, EU의 자율주행 보조 기술 승인 획득"
   },
   {
    "s": "Euronews",
    "t": "Tesla gets green light for assisted driving in all 27 EU countries",
    "u": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
-   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 승인받아"
+   "k": "테슬라, 27개 EU 회원국 모두에서 운전 보조 기능 사용 승인"
   },
   {
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
+   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
   },
   {
    "s": "Buenos Aires Times",
@@ -126,13 +126,13 @@
    "s": "CNN",
    "t": "How Akunna Cook is shaping Africa’s next narrative",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ?oc=5",
-   "k": "아쿠나 쿡(Akunna Cook)이 아프리카의 다음 서사를 만들어가는 방식"
+   "k": "아쿤나 쿡이 아프리카의 다음 서사를 만들어가는 방식"
   },
   {
    "s": "BBC",
    "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
    "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
+   "k": "감독 기관의 실수로 인해 자동차 금융 보상 제도가 폐지됨"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Warren Buffett’s will sets aside millions for his longtime employees",
-   "u": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-   "k": "워런 버핏의 유언장에는 오랜 기간 근무한 직원들을 위해 수백만 달러가 할당되어 있습니다."
+   "t": "Scotland to oppose Burnham’s plans to cut UK electric vehicle targets",
+   "u": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+   "k": "스코틀랜드, 버넘 시장의 영국 전기차 목표 축소 계획에 반대"
   },
   {
    "s": "MarketWatch",
@@ -168,13 +168,13 @@
    "s": "TASS",
    "t": "Russian companies interested in resuming operations in Libya — senator",
    "u": "https://tass.com/politics/2235471",
-   "k": "러시아 기업들이 리비아에서의 사업 재개에 관심을 보이고 있다 — 상원의원"
+   "k": "러시아 기업들, 리비아에서의 사업 재개에 관심 — 상원의원"
   },
   {
    "s": "Al Jazeera",
-   "t": "OPEC says it is working to guarantee stability for oil producers and buyers",
-   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
-   "k": "OPEC은 석유 생산국과 구매국에 안정성을 보장하기 위해 노력하고 있다고 밝혔다."
+   "t": "Women’s World Cup ticket sales cross one-million mark in second window",
+   "u": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
+   "k": "여자 월드컵 티켓 판매량, 두 번째 판매 기간에 100만 장 돌파"
   },
   {
    "s": "Arab News",
