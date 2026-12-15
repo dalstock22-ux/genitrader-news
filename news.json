@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:45:45+09:00",
+  "updated": "2026-12-15T13:38:03+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "\"현 집행부 선거 개입 중단하라\"…중기중앙회장 선거 앞두고 공정성 논란",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612150925i",
+      "published": "2026-12-15T13:26:57+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "금융위 경영평가에... 부글부글 금감원 vs 함박웃음 국책은행 [금융당국 백브리핑]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612150491i",
+      "published": "2026-12-15T13:26:55+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 \"난 자유시장주의자\"…대중 AI 반도체 수출 허용론에 무게",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121508657",
+      "published": "2026-12-15T12:41:56+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"엔비디아 中 유출 못 막으면서\"…美 수출규제 거부한 유럽",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612150411i",
+      "published": "2026-12-15T12:28:42+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "도로·공원·주택에 담긴 68년의 이야기…HS화성 브랜딩북 발간",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612150734i",
+      "published": "2026-12-15T11:27:23+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울시, 5년간 정비구역 214곳 지정…31만 가구 착공 기반 마련",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612150666i",
+      "published": "2026-12-15T11:18:49+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "세인트루이스 연은 총재 \"내년 봄까지 금리 추가 인상\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121493291",
       "published": "2026-12-14T17:41:55+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'일자리 넘쳐도 안 살래요'…잘나가던 동네가 몰락한 사연",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121492531",
-      "published": "2026-12-14T17:38:43+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"지방 이전 성공하려면 '가족의 삶'까지 챙겨야\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121492541",
-      "published": "2026-12-14T17:37:41+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "우리은행, 신규 신용대출 한도 1천만원으로…연말까지 총량 관리",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214151600002",
-      "published": "2026-12-14T17:17:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피 상승폭 축소에 국고채 금리 장기물은 하락(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214144851008",
-      "published": "2026-12-14T17:02:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "이성훈 LH 사장 \"더 빚내 집 사라 할 때 아냐…5년간 100만 가구 공급\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612148643i",
-      "published": "2026-12-14T16:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[특징주] 항공주, 국제 유가 하락에 강세(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214031451008",
-      "published": "2026-12-14T15:40:29+09:00"
     }
   ]
 }
