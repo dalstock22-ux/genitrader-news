@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:08+09:00",
+ "updated": "2026-12-15T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
-   "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
-   "k": "'25파운드짜리 디저트를 2.87파운드에 구매했어요' - 할인 스티커가 붙은 상품으로 크리스마스 저녁 식사 비용을 절약하는 방법"
+   "t": "Pay growth fails to outstrip price rises for first time in more than three years",
+   "u": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
+   "k": "3년여 만에 처음으로 임금 상승률이 물가 상승률을 상회하지 못함"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "u": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-   "k": "젠슨 황이 CEO로 복귀한 이후 엔비디아 주가는 모든 상승분을 상쇄했습니다."
+   "t": "Treasury yields steady as traders brace for wholesale inflation data",
+   "u": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+   "k": "트레이더들이 도매 인플레이션 지표 발표를 앞두고 대비하면서 국채 수익률은 안정세를 보임"
   },
   {
    "s": "CNBC",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Dual US-Russian citizen indicted for conspiring to violate sanctions",
-   "u": "https://tass.com/society/2235053",
-   "k": "미국-러시아 이중 국적자가 제재 위반 공모 혐의로 기소됨"
+   "t": "Gas withdrawal rate from European underground storage slows sharply amid mild weather",
+   "u": "https://tass.com/economy/2235135",
+   "k": "온화한 날씨로 인해 유럽 지하 저장소의 가스 인출 속도가 급격히 둔화"
   },
   {
    "s": "Al Jazeera",
@@ -82,15 +82,15 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Thai consumer confidence rises for first time in three months",
-   "u": "https://www.bangkokpost.com/business/general/3372876/thai-consumer-confidence-rises-for-first-time-in-three-months-in-november",
-   "k": "태국 소비자 신뢰지수, 11월 3개월 만에 처음으로 상승"
+   "t": "Cabinet approves increase in rooftop solar subsidies",
+   "u": "https://www.bangkokpost.com/business/general/3372901/thailands-cabinet-approves-increase-in-rooftop-solar-subsidies",
+   "k": "내각, 옥상 태양광 발전 보조금 인상 승인"
   },
   {
    "s": "Euronews",
-   "t": "Forecast-topping revenue from Oracle unable to ease AI concerns",
-   "u": "https://www.euronews.com/2026/12/15/forecast-topping-revenue-from-oracle-unable-to-ease-ai-concerns",
-   "k": "예상치를 상회하는 오라클의 매출에도 불구하고 AI 관련 우려 해소 실패"
+   "t": "Qatar Financial Centre to build on key pillars of business strategy despite regional uncertainty",
+   "u": "https://www.euronews.com/2026/12/15/qatar-financial-centre-to-build-on-key-pillars-of-business-strategy-despite-regional-uncer",
+   "k": "카타르 금융 센터, 지역적 불확실성에도 불구하고 비즈니스 전략의 핵심 요소에 기반을 둔 성장 추구"
   },
   {
    "s": "MercoPress",
@@ -105,16 +105,10 @@
    "k": "미국, 아르헨티나의 광대한 셰일 지역에 35억 달러 규모의 AI 투자 지원"
   },
   {
-   "s": "SCMP",
-   "t": "Ningbo joins trillion-yuan export club as China’s trade machine defies Western pushback",
-   "u": "https://www.scmp.com/economy/china-economy/article/3378108/ningbo-joins-trillion-yuan-export-club-chinas-trade-machine-defies-western-pushback",
-   "k": "닝보, 중국의 무역 기제가 서방의 반발에 맞서면서 1조 위안 수출 클럽에 가입"
-  },
-  {
    "s": "Economic Times",
-   "t": "Gold rates today: Check prices across cities",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-15-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136747450.cms",
-   "k": "오늘의 금 시세: 여러 도시의 가격 확인하기"
+   "t": "Is interest earned on EPF corpus taxable?",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/i-have-resigned-at-52-if-i-remain-unemployed-till-58-and-retain-my-epf-corpus-will-interest-earned-be-taxable/articleshow/136749595.cms",
+   "k": "EPF 적립금에 대한 이자는 과세 대상인가요?"
   },
   {
    "s": "CNN",
@@ -124,15 +118,15 @@
   },
   {
    "s": "BBC",
-   "t": "Will the Nvidia scandal help rival chip makers?",
-   "u": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
-   "k": "Nvidia 스캔들이 경쟁 반도체 제조업체에 도움이 될까요?"
+   "t": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+   "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
+   "k": "'25파운드짜리 디저트를 2.87파운드에 구매했어요' - 할인 스티커가 붙은 상품으로 크리스마스 저녁 식사 비용을 절약하는 방법"
   },
   {
    "s": "CNBC",
-   "t": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-   "u": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-   "k": "G20 회의, 더욱 악화될 것으로 보이는 미중 관계 시험대"
+   "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "u": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "k": "젠슨 황이 CEO로 복귀한 이후 엔비디아 주가는 모든 상승분을 상쇄했습니다."
   },
   {
    "s": "CNBC",
@@ -160,9 +154,9 @@
   },
   {
    "s": "TASS",
-   "t": "UK prime minister warns 'dangerous' AI incident could be weeks away",
-   "u": "https://tass.com/society/2235045",
-   "k": "영국 총리, '위험한' AI 사고가 몇 주 내에 발생할 수 있다고 경고"
+   "t": "Gazprom Board to discuss 2027 investments on December 22",
+   "u": "https://tass.com/economy/2235127",
+   "k": "가즈프롬 이사회, 12월 22일 2027년 투자 논의 예정"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +175,12 @@
    "t": "ST Headstart: Out of office but still online?",
    "u": "https://www.straitstimes.com/business/st-headstart-out-of-office-but-still-online",
    "k": "ST 헤드스타트: 사무실에 없지만 여전히 온라인 상태인가요?"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Don’t make successors prove themselves on the old playing field",
+   "u": "https://www.bangkokpost.com/business/general/3372896/dont-make-successors-prove-themselves-on-the-old-playing-field",
+   "k": "후계자가 기존의 영역에서 자신의 능력을 입증하도록 하지 마세요."
   }
  ]
 }
