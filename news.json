@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:38:03+09:00",
+  "updated": "2026-12-15T17:38:00+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "조선업 노사정 협의체, AI활용 등 첫 산업안전 공동선언 서명 연기",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215075600530",
+      "published": "2026-12-15T17:33:23+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "산업은행, KDB생명 1조원 유증 추진…\"조기에 매각 여건 조성\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215168100002",
+      "published": "2026-12-15T17:30:44+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "\"현 집행부 선거 개입 중단하라\"…중기중앙회장 선거 앞두고 공정성 논란",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121492511",
       "published": "2026-12-14T17:48:56+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"에이즈 걸려 남성 43명과 성관계\" 여성 글 잡고보니 20대 남성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121488777",
-      "published": "2026-12-14T17:46:21+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "대학·연구소 통째로 이전…에어버스 도시 된 佛 툴루즈",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121493291",
-      "published": "2026-12-14T17:41:55+09:00"
     }
   ]
 }
