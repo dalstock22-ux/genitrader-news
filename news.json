@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:11:04+09:00",
+  "updated": "2026-12-15T22:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,10 +48,52 @@
   "items": [
     {
       "category": "해외시장",
+      "title": "무더위 지친 순록에게 맥주 먹인 정치인…동물단체 \"무책임한 행동\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121521857",
+      "published": "2026-12-15T21:20:15+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121521807",
+      "published": "2026-12-15T21:08:11+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "너도나도 '유니클로' 입더니 해냈다…한국서 세운 '대기록'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612150944g",
+      "published": "2026-12-15T21:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215181400030",
+      "published": "2026-12-15T20:48:36+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "재고 쌓인 스텔란티스, 북미 공장 올스톱",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121519021",
       "published": "2026-12-15T18:00:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "내년 단독주택 공시가격 2.8% 오른다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121519861",
+      "published": "2026-12-15T17:51:43+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "명동 옛 네이처리퍼블릭 ㎡당 2억 육박",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121519701",
+      "published": "2026-12-15T17:48:38+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121493391",
       "published": "2026-12-14T18:28:17+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "두산건설, 도시정비 '6조 클럽' 가입",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121493401",
-      "published": "2026-12-14T18:27:48+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "청주 흥덕·전북…지방도 오를 곳은 오른다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121493411",
-      "published": "2026-12-14T18:26:35+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"빚내 집 사라할 때 아냐…5년간 100만 가구 공급\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121493451",
-      "published": "2026-12-14T18:26:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "마포 신수동에 1220가구…서울시, 신통기획 확정",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121493461",
-      "published": "2026-12-14T18:25:48+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "GC녹십자 계열사 대표, 직원들에 폭언 논란…\"사실관계 확인중\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214163000017",
-      "published": "2026-12-14T18:11:05+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프, 차기 유엔대사로 딸 이방카 지목, 이방카는 에둘러 '거절'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121494117",
-      "published": "2026-12-14T18:04:47+09:00"
     }
   ]
 }
