@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:38:05+09:00",
+  "updated": "2026-12-16T05:38:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -122,6 +122,20 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261215181400030",
       "published": "2026-12-15T20:48:36+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'비상경영' 대동, 서울사무소·임직원용 사택 매각 추진",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215181600030",
+      "published": "2026-12-15T20:48:16+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215183000003",
+      "published": "2026-12-15T20:20:03+09:00"
     },
     {
       "category": "해외시장",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612159633i",
       "published": "2026-12-15T01:30:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "美 경제 떠받친 AI 인프라 투자…JP모건 \"내년 정점 가능성\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612159620i",
-      "published": "2026-12-15T00:21:23+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"진정한 반등 위해 더 큰 투매 필요\"…15일 앤트로픽 보호예수 해제 [박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612159621i",
-      "published": "2026-12-15T00:17:25+09:00"
     }
   ]
 }
