@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-16T16:38+09:00",
+ "updated": "2026-12-16T16:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Kaitlan Collins pushes Trump on corruption concerns",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzJ0TzMwdkVzay1kbXJuSGRzMFlzeW43aVhhYURHamNhZExBb2d6a21pU00zbFZlZUc3TmloQVVSZlVFblhQZkxJREstVEd3S3ZPQTN1WTlfdU9oS1JqVmJ5N3dUaHRFTXRrTDBkRDBlQnNhbk5pWGo3REJHM1laWGRFcEk4R2V4Sl8zTUVnZlBrMy01TnFaMk9RTFUxUXMxWnRKMkpGNTJobjM2bmZRcmc4UTdGQmlENGlmYTVhaHo?oc=5",
-   "k": "케틀린 콜린스, 트럼프에게 부패 우려에 대해 질문"
+   "t": "Attorney for Alex Pretti’s family: ‘this was a murder’",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0hMMVpENU8tNzh5d2Jsa2xMOXI4ay1BZ3UwUUhibFV6MlBXZUN5WVlYMGlyRWRBOVo3emRqemlQVHVQUTBRZnV0LTl5QnNwYndmNlhiX0s0dUJoQ2haNFNWYzZIQjJEUU1PSXNURG92UnNvMGRBZjJ4c2FrTWVtVlJac3pDT0xaSWktdGN1NVpucHpqNzR0bUpLYzc1eDh0R0E?oc=5",
+   "k": "알렉스 프레티(Alex Pretti)의 가족을 대리하는 변호사: '이것은 살인이었습니다'"
   },
   {
    "s": "CNN",
    "t": "The one real, significant shift from Trump’s G20 summit",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
+   "k": "트럼프 대통령의 G20 정상회담에서 나타난 유일하고도 중요한 변화"
   },
   {
    "s": "BBC",
    "t": "Government to propose £150 fee on all households to fund BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드 의무 수수료 부과를 제안할 예정"
+   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드의 의무 수수료를 부과하는 방안을 제안할 예정"
   },
   {
    "s": "BBC",
@@ -30,19 +30,19 @@
    "s": "CNBC",
    "t": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
    "u": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-   "k": "주식 매도세로 채권 수요가 증가하면서 소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이고 있습니다."
+   "k": "소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이며 주식 매도세가 채권 수요를 견인"
   },
   {
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
+   "t": "UK inflation holds at 3.6% as interest rate decision looms – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
+   "k": "영국 인플레이션, 금리 결정이 다가오면서 3.6% 수준 유지 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-   "u": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-   "k": "앨버니지 총리가 AI 안전 장치를 촉구하는 가운데 호주, 사이버 공격 물결 조사"
+   "t": "Should AI be shaped by faith?",
+   "u": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+   "k": "AI는 신앙에 의해 형성되어야 할까요?"
   },
   {
    "s": "Arab News",
@@ -90,13 +90,13 @@
    "s": "Bangkok Post",
    "t": "Chevron appoints new Thailand president",
    "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president",
-   "k": "셰브론, 신임 태국 사장 임명"
+   "k": "셰브론, 새로운 태국 사장 임명"
   },
   {
    "s": "Euronews",
    "t": "Europe's deforestation rule will raise grocery bills, not protect forests",
    "u": "https://www.euronews.com/2026/12/16/europes-deforestation-rule-will-raise-grocery-bills-not-protect-forests",
-   "k": "유럽의 산림 파괴 규제는 식료품 비용을 인상할 뿐 산림을 보호하지 못할 것입니다."
+   "k": "유럽의 산림 파괴 규제는 식료품 비용을 인상시킬 뿐 산림을 보호하지 못할 것입니다."
   },
   {
    "s": "MercoPress",
@@ -120,13 +120,13 @@
    "s": "Economic Times",
    "t": "Gold bond turns Rs 1L investment into Rs 2.73L",
    "u": "https://economictimes.indiatimes.com/wealth/invest/173-return-on-sgb-premature-redemption-gold-bond-turns-rs-1-lakh-investment-into-rs-2-73-lakh/articleshow/136780479.cms",
-   "k": "금 채권, 10만 루피 투자액을 273만 루피로 변신"
+   "k": "금 채권, 10만 루피 투자액을 273만 루피로 불려"
   },
   {
    "s": "CNN",
-   "t": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVRoSG1aRGh0cncwMW9Vd1U0VFRnX1gxZlpUQjhsWHgwalRYaWJvQ3ZhQVFxRmJyY0pZRkdoaGJlLUtaZGpsZjN6elE2RkNRZnNRdkd5VFdmOUV2WjZLblFZMWVLeF82NkVYVm56ZGxUZktVVXIzMWNrRG1SY3FmdFplQQ?oc=5",
-   "k": "보도: 엔비디아 CEO 젠슨 황, 더 많은 외국인과 성관계를 가졌다고 인정"
+   "t": "Kaitlan Collins pushes Trump on corruption concerns",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzJ0TzMwdkVzay1kbXJuSGRzMFlzeW43aVhhYURHamNhZExBb2d6a21pU00zbFZlZUc3TmloQVVSZlVFblhQZkxJREstVEd3S3ZPQTN1WTlfdU9oS1JqVmJ5N3dUaHRFTXRrTDBkRDBlQnNhbk5pWGo3REJHM1laWGRFcEk4R2V4Sl8zTUVnZlBrMy01TnFaMk9RTFUxUXMxWnRKMkpGNTJobjM2bmZRcmc4UTdGQmlENGlmYTVhaHo?oc=5",
+   "k": "케itl란 콜린스가 트럼프에게 부패 우려에 대해 질문을 던집니다."
   },
   {
    "s": "BBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
+   "t": "Travelodge branded ‘uncharitable’ after axing bookings for rough sleepers in UK",
+   "u": "https://www.theguardian.com/society/2026/dec/16/travelodge-axes-bookings-rough-sleepers-uk",
+   "k": "영국에서 노숙자들의 예약을 취소한 Travelodge, '비인도적'이라는 비난을 받다"
   },
   {
    "s": "MarketWatch",
@@ -162,19 +162,19 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
+   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
   },
   {
    "s": "TASS",
    "t": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
    "u": "https://tass.com/world/2235877",
-   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인을 EU에 돌린다고 밝혀"
+   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인은 EU에 있다고 주장"
   },
   {
    "s": "Al Jazeera",
-   "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-   "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-   "k": "기술 기업들이 우크라이나 전쟁을 위한 러시아의 모집 캠페인을 적발했다고 밝혔습니다."
+   "t": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+   "u": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+   "k": "앨버니지 총리가 AI 안전 장치를 촉구하는 가운데 호주, 사이버 공격 물결 조사"
   },
   {
    "s": "Arab News",
