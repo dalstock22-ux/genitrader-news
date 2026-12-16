@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-17T03:38+09:00",
+ "updated": "2026-12-17T04:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Critics are panning ‘Avengers: Doomsday,’ but this weekend could still break box office records",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcURPM0FZWGppblF0Q1VfWHBQVGljU045TWtCWm9ySVo0aG9XRS0yb0hEMmJxMWFCVmdjMWpfdXg5RkNHTG9FNHdBRjFVX1BEdVpIOXdXQ0xmQWJpTHJQUG1vX3htYjhpWHIyeXQ4VG51NFBNdW9ZeXBRcWZHdV80dll6dEVKbllJLUc3eXJ4TnU4dGpD?oc=5",
-   "k": "비평가들은 '어벤져스: 둠스데이'를 혹평하고 있지만, 이번 주말에도 여전히 흥행 기록을 경신할 수 있습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Jensen Huang told lawmakers he had sex with additional foreign women, sources say",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzRBV1hTUnZUVVVJaTBBRXphd2dJdVA0Tnp2S0NoMmhoclRqWERNallsQjhsLTIyeTlrMUFaU1BtSHFUR1NhWEVsMnBpZmJ0cG1LZl9TVUxqbUEyeHVSMldyN1k4Q0lYU1MtdzNRSWtESk5SSkxuY0k1Y0l0cjQtU21BM1FFdw?oc=5",
-   "k": "젠슨 황이 의원들에게 다른 외국인 여성들과도 성관계를 가졌다고 말했다고 소식통이 전했습니다."
+   "t": "New York Attorney General Letitia James opened probe into Nvidia",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm81QmFENExSMHVsd3hXNFF5TzJ3a1ctTjRpQktNUy1pMVFHZ3VsODVMNFJHWlZIdm44cUNzRjBmZTF3ZmZhMXNYLUh2b0tLOUlacE83ZTJ1NjVrYktka2lhaUpZU0czbndhQVVHQ0d1Y0dTVzkzbXpZdmtmUXhlTnBRaW9YS2lveHhXUEF3?oc=5",
+   "k": "뉴욕주 법무장관 레티샤 제임스가 엔비디아에 대한 조사 개시"
   },
   {
    "s": "BBC",
@@ -28,15 +22,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "u": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "k": "정부와 수십억 달러의 자금이 항공 여행을 더욱 안전하고 효율적으로 만들 수 있을까요?"
+   "t": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+   "u": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+   "k": "유니버설이 올랜도 에픽 유니버스 파크에 스피어 공연장을 선보입니다."
   },
   {
    "s": "CNBC",
-   "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
+   "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
   },
   {
    "s": "Guardian",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
-   "u": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-   "k": "비트코인은 공정 가치 추정치보다 31% 낮은 가격에 거래되고 있습니다. 역발상 투자자들이 매수 기회를 포착하는 이유."
+   "t": "Here’s how to get your spark back at work",
+   "u": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+   "k": "직장에서 열정을 되찾는 방법은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -58,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "About 300 American companies continue working in Russia — Deputy PM",
-   "u": "https://tass.com/economy/2236501",
-   "k": "약 300개의 미국 기업이 러시아에서 계속 사업을 영위하고 있다고 밝힌 러시아 부총리"
+   "t": "US investigating drone that violated airspace in G20 locale",
+   "u": "https://tass.com/world/2236513",
+   "k": "미국, G20 개최지 상공을 침범한 드론 조사 중"
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli forces raid school, detain students in occupied West Bank",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-   "k": "이스라엘군, 점령지 서안지구 학교 급습해 학생들 구금"
+   "t": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+   "u": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+   "k": "비용이 증가함에 따라 영국인들은 번햄 시장의 10개년 계획이 AI에 과도하게 집중될 것을 우려하고 있습니다."
   },
   {
    "s": "Arab News",
@@ -76,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
-   "u": "https://www.channelnewsasia.com/business/jpmorgan-bank-america-help-finance-us-chip-plants-nikkei-reports-6721186",
-   "k": "닛케이 보도에 따르면, JP모건과 뱅크오브아메리카가 미국 반도체 공장 자금 조달을 지원할 예정이라고 합니다."
+   "t": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
+   "u": "https://www.channelnewsasia.com/business/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-6721306",
+   "k": "Ramp의 기업 가치가 AI 핀테크에 대한 투자자들의 대규모 베팅으로 780억 달러까지 치솟았습니다."
   },
   {
    "s": "Straits Times",
@@ -106,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Argentina's economic troubles test Milei's re-election ambitions",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-economic-troubles-test-mileis-re-election-ambitions.phtml",
-   "k": "아르헨티나의 경제적 어려움이 밀레이 대통령의 재선 야망을 시험하다"
+   "t": "‘Give back the gold!’ – Milei under pressure after Argentina sends bars to UK",
+   "u": "https://www.batimes.com.ar/news/economy/give-back-the-gold-milei-under-pressure-after-argentina-sends-bars-to-uk.phtml",
+   "k": "‘금을 돌려줘!’ – 아르헨티나가 영국에 금괴를 보낸 후 밀레이 대통령이 압박을 받고 있음"
   },
   {
    "s": "SCMP",
@@ -118,15 +112,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Jeanine Pirro's debanking report names top US banks",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/jeanine-pirro-releases-debanking-report-names-jpmorgan-capital-one-bank-of-america-wells-fargo-can-a-bank-close-your-account-over-your-politics-and-what-can-you-do/articleshow/136799197.cms",
-   "k": "자닌 피로(Jeanine Pirro)의 디뱅킹(Debanking) 보고서에 미국 주요 은행 명명"
+   "t": "Drugs and jobs weigh on Punjab ahead of polls",
+   "u": "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/drug-menace-job-losses-and-business-closures-weigh-on-punjab-ahead-of-polls/articleshow/136800485.cms",
+   "k": "선거를 앞두고 마약과 일자리 문제가 펀자브주에 부담으로 작용"
   },
   {
    "s": "CNN",
-   "t": "American Airlines is changing how you earn miles and elite status. Here’s what it means for you",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ3g3dHJsdzVXQjlOUzIwU0didElWNFdwWUkwT2xSWHVjMnphSk5RVEl1RU1OTmFXbVdSNmhBQVQ0U3hmM2oxb2Y0OXhZbERKUnNfSklDZ3Zsb3BQWlItSkJYajdNWU54UDRQemlnM3BNMFhKWW9QaWo2ZGxMZ1FOaGFLZVVOekxKeUpV?oc=5",
-   "k": "아메리칸항공이 마일리지 적립 및 엘리트 등급 취득 방식을 변경합니다. 이 변화가 여러분에게 어떤 의미가 있는지 알아보세요."
+   "t": "Critics are panning ‘Avengers: Doomsday,’ but this weekend could still break box office records",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcURPM0FZWGppblF0Q1VfWHBQVGljU045TWtCWm9ySVo0aG9XRS0yb0hEMmJxMWFCVmdjMWpfdXg5RkNHTG9FNHdBRjFVX1BEdVpIOXdXQ0xmQWJpTHJQUG1vX3htYjhpWHIyeXQ4VG51NFBNdW9ZeXBRcWZHdV80dll6dEVKbllJLUc3eXJ4TnU4dGpD?oc=5",
+   "k": "비평가들은 '어벤져스: 둠스데이'를 혹평하고 있지만, 이번 주말에도 여전히 흥행 기록을 경신할 수 있습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Jensen Huang told lawmakers he had sex with additional foreign nationals, sources say",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzRBV1hTUnZUVVVJaTBBRXphd2dJdVA0Tnp2S0NoMmhoclRqWERNallsQjhsLTIyeTlrMUFaU1BtSHFUR1NhWEVsMnBpZmJ0cG1LZl9TVUxqbUEyeHVSMldyN1k4Q0lYU1MtdzNRSWtESk5SSkxuY0k1Y0l0cjQtU21BM1FFdw?oc=5",
+   "k": "젠슨 황이 의원들에게 다른 외국인 여성들과도 성관계를 가졌다고 말했다고 소식통이 전했습니다."
   },
   {
    "s": "BBC",
@@ -142,15 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
-  },
-  {
-   "s": "CNBC",
-   "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
+   "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
   },
   {
    "s": "Guardian",
@@ -160,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.",
-   "u": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-   "k": "의사가 아마도 집중하지 못하고 있을 것입니다. 그럼에도 불구하고 의사가 내 말에 귀를 기울이게 하는 방법."
+   "t": "Bond-market warnings about an economic slowdown are growing louder by the day",
+   "u": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+   "k": "경기 침체에 대한 채권 시장의 경고가 날로 커지고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -172,15 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia set dollar rate at 83.72 rubles for December 17",
-   "u": "https://tass.com/economy/2236495",
-   "k": "러시아 중앙은행, 12월 17일 달러 환율을 83.72루블로 고시"
+   "t": "About 300 American companies continue working in Russia — Deputy PM",
+   "u": "https://tass.com/economy/2236501",
+   "k": "약 300개의 미국 기업이 러시아에서 계속 사업을 영위하고 있다고 밝힌 러시아 부총리"
   },
   {
    "s": "Al Jazeera",
-   "t": "US states seek moratorium on AI development without safeguards",
-   "u": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
-   "k": "미국 주 정부, 안전 장치 없는 AI 개발에 대한 유예 조치 모색"
+   "t": "Israeli forces raid school, detain students in occupied West Bank",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+   "k": "이스라엘군, 점령지 서안지구 학교 급습해 학생들 구금"
+  },
+  {
+   "s": "Arab News",
+   "t": "Pope Leo tells Israeli president of his concern for Gaza and West Bank",
+   "u": "https://www.arabnews.com/world/pope-leo-tells-israeli-president-of-his-concern-for-gaza-and-west-bank-3016737",
+   "k": "교황 레오 13세, 이스라엘 대통령에게 가자 지구와 요르단강 서안에 대한 우려를 표명"
   }
  ]
 }
