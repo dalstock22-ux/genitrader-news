@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:08+09:00",
+ "updated": "2026-12-17T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
+   "t": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+   "u": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+   "k": "크리스마스가 그다지 즐겁지 않으신가요? 미국 경제가 연말에 흔들리는 듯합니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia ranked fourth in terms of EU gas imports in October 2026",
-   "u": "https://tass.com/economy/2236353",
-   "k": "러시아, 2026년 10월 EU 가스 수입량 기준 4위 차지"
+   "t": "Russian gold medalist Kornev says proud to hear national anthem standing on podium",
+   "u": "https://tass.com/sports/2236383",
+   "k": "러시아 금메달리스트 코르네프, 시상대에서 국가를 듣게 되어 자랑스럽다고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -64,15 +64,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia eyes greater role in cross-border electricity trade",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-eyes-greater-role-in-cross-border-electricity-trade-3016701",
-   "k": "사우디아라비아, 국경을 초월한 전력 거래에서 더 큰 역할 모색"
+   "t": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
+   "u": "https://www.arabnews.com/world/rescuers-continue-searching-site-of-serbian-arms-factory-blast-as-eu-sends-help-3016722",
+   "k": "EU가 지원을 보내는 가운데 구조대원들이 세르비아 무기 공장 폭발 현장을 계속 수색하고 있습니다."
   },
   {
    "s": "CNA",
-   "t": "Adobe launches AI agent to help brands sell via personal shopping agents",
-   "u": "https://www.channelnewsasia.com/business/adobe-launches-ai-agent-help-brands-sell-personal-shopping-agents-6720741",
-   "k": "Adobe, 브랜드가 개인 쇼핑 에이전트를 통해 판매할 수 있도록 AI 에이전트 출시"
+   "t": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
+   "u": "https://www.channelnewsasia.com/business/saudi-wealth-fund-pif-combines-ea-savvy-create-video-game-giant-6720926",
+   "k": "사우디아라비아 국부펀드 PIF, EA와 Savvy를 합병하여 비디오 게임 대기업 설립"
   },
   {
    "s": "Straits Times",
@@ -100,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Argentina’s YPF mulls restarting oil imports after nine-year pause",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-ypf-mulls-restarting-oil-imports-after-nine-year-pause.phtml",
-   "k": "아르헨티나 YPF, 9년 만에 석유 수입 재개 검토"
+   "t": "IMF delivers stark assessment of wages, jobs and poverty in Argentina",
+   "u": "https://www.batimes.com.ar/news/economy/imf-delivers-stark-assessment-of-wages-jobs-and-poverty-in-argentina.phtml",
+   "k": "IMF, 아르헨티나의 임금, 일자리, 빈곤에 대한 엄중한 평가 발표"
   },
   {
    "s": "SCMP",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Apple is capping Siri AI just as it gives users more reasons to try it",
-   "u": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-   "k": "Apple, 사용자에게 Siri AI를 사용해 봐야 할 이유를 더 많이 제시하면서도 Siri AI에 한계를 두다"
+   "t": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
+   "u": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
+   "k": "WNBA MVP 아자 윌슨, 리그에 '선수 우선' 커미셔너가 필요하다고 말해"
   },
   {
    "s": "CNBC",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-   "u": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-   "k": "애널리스트, \"Microsoft, Apple, Alphabet은 AI 시대를 위한 새로운 배당 전략이 필요하다\"고 말함"
+   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Turkey in close contact with Russia over possible re-export of S-400s — Erdogan",
-   "u": "https://tass.com/world/2236349",
-   "k": "S-400의 재수출 가능성에 대해 러시아와 긴밀히 협의 중인 터키 — 에르도안 대통령"
+   "t": "Russia ranked fourth in terms of EU gas imports in October 2026",
+   "u": "https://tass.com/economy/2236353",
+   "k": "러시아, 2026년 10월 EU 가스 수입량 기준 4위 차지"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Experts urge ethical AI use in Arab literature",
-   "u": "https://www.arabnews.com/saudi-arabia/experts-urge-ethical-ai-use-in-arab-literature-3016521",
-   "k": "전문가들이 아랍 문학에서 윤리적 AI 사용을 촉구하다"
+   "t": "Two oil tankers hit by drones near Iraq’s Basra port, third targeted further offshore",
+   "u": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714",
+   "k": "이라크 바스라 항 인근에서 드론에 피격된 유조선 2척, 3번째 유조선은 더 먼 해상에서 공격받아"
   }
  ]
 }
