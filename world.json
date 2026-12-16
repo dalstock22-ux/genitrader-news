@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T00:40+09:00",
+ "updated": "2026-12-17T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Meta is making it harder for teens to endlessly scroll on Instagram",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0hhNndJWWNGZmUxdU9EYnYwaUNMMU1OY2pteERXcGtUQkhBMk5YaHFDN21uV3dlQ1RLZTRqRHluUjFyd3NQeUlseUxuaXI5a2c4UlBDS2tEUXJOZzQ2d2dlTTh4cEJSZWtjMXVLTE1oQVRUSkhTV1p2ZEgtMnFxQzFRMA?oc=5",
-   "k": "Meta, 청소년이 Instagram에서 무한 스크롤하는 것을 더 어렵게 만들고 있습니다."
+   "t": "American Airlines is changing how you earn miles and elite status. Here’s what it means for you",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ3g3dHJsdzVXQjlOUzIwU0didElWNFdwWUkwT2xSWHVjMnphSk5RVEl1RU1OTmFXbVdSNmhBQVQ0U3hmM2oxb2Y0OXhZbERKUnNfSklDZ3Zsb3BQWlItSkJYajdNWU54UDRQemlnM3BNMFhKWW9QaWo2ZGxMZ1FOaGFLZVVOekxKeUpV?oc=5",
+   "k": "아메리칸항공이 마일리지 적립 및 엘리트 등급 취득 방식을 변경합니다. 이 변화가 여러분에게 어떤 의미가 있는지 알아보세요."
   },
   {
    "s": "BBC",
@@ -18,7 +18,7 @@
    "s": "BBC",
    "t": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
    "u": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
-   "k": "카가메 대통령, 르완다 신임 광물자원부 장관에 대한 EU의 제재에 반발"
+   "k": "카가메 대통령, 르완다 신임 광업부 장관에 대한 EU의 제재에 반발"
   },
   {
    "s": "CNBC",
@@ -30,19 +30,19 @@
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
-   "t": "Great Britain’s crisis-hit grid operator to scrap bonuses for bosses",
-   "u": "https://www.theguardian.com/business/2026/dec/16/great-britain-grid-operator-neseo-to-scrap-bosses-bonuses",
-   "k": "위기에 직면한 영국의 전력망 운영사, 경영진 보너스 폐지 결정"
+   "t": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+   "u": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
+   "k": "'제 자녀들도 보험 혜택을 잃었습니다': 트럼프의 메디케이드 삭감으로 의료 종사자들이 큰 타격을 입다"
   },
   {
    "s": "MarketWatch",
-   "t": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
-   "u": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
-   "k": "크리스마스가 그다지 즐겁지 않으신가요? 미국 경제가 연말에 흔들리는 듯합니다."
+   "t": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
+   "u": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
+   "k": "Google, 너무 강력해서 사용이 허용되지 않는다고 말하는 새로운 AI 사이버 보안 모델 공개"
   },
   {
    "s": "Moscow Times",
@@ -54,13 +54,13 @@
    "s": "TASS",
    "t": "Energy crisis led to record-high trade deficit in EU — statistics",
    "u": "https://tass.com/economy/2236391",
-   "k": "에너지 위기로 EU의 무역 적자가 사상 최고치를 기록하다 — 통계"
+   "k": "에너지 위기로 EU 무역 적자 사상 최고치 기록 — 통계"
   },
   {
    "s": "Al Jazeera",
-   "t": "Why has Australia sold half of its gold reserves?",
-   "u": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
-   "k": "호주가 금 보유고의 절반을 매각한 이유는 무엇인가요?"
+   "t": "US states seek moratorium on AI development without safeguards",
+   "u": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+   "k": "미국 주 정부, 안전 장치 없는 AI 개발에 대한 유예 조치 모색"
   },
   {
    "s": "Arab News",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
-   "u": "https://www.channelnewsasia.com/business/saudi-wealth-fund-pif-combines-ea-savvy-create-video-game-giant-6720926",
-   "k": "사우디아라비아 국부펀드 PIF, EA와 Savvy를 합병하여 비디오 게임 대기업 설립"
+   "t": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "u": "https://www.channelnewsasia.com/business/exclusive-google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971",
+   "k": "[단독] 구글, FTC 합의에 따라 10억 달러를 지불하고 학교가 AI 모드를 거부할 수 있도록 허용"
   },
   {
    "s": "Straits Times",
@@ -108,7 +108,7 @@
    "s": "SCMP",
    "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
    "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "k": "2026년 중국의 AI 투자액이 4배 증가하며 금융을 제치고 자본 투자 1위 부문으로 부상"
+   "k": "2026년 중국의 AI 투자 4배 증가, 자본 투자 1위 부문으로 금융을 제치다"
   },
   {
    "s": "Economic Times",
@@ -118,15 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "States sue AI companies to block ‘out-of-control’ models",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUVF5V3Z6NjlvbGh6cGdjMG1UVUhOQU1LUmhSSHY3ai1VMEhNbmZPWm9oSkxldHpJdi1LazZoMU1nTjI0V2N0OEFyeFAxMjVlWXFvY0tUZlNlcUFKM0l6SXAtMGVVYzFCR0xQRFZHekc?oc=5",
-   "k": "주 정부가 '통제 불능' 모델을 차단하기 위해 AI 기업을 고소하다"
-  },
-  {
-   "s": "CNN",
-   "t": "Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE45TlFvWHVFRlJYNnRzZUxTSjhvRDVfVGdoWllEc2FMNXQ5eUZmT01YRnJEWHJZbXV1UVdkUlBuWHVYQnlHal9DS3k1T2ZId3lzZjBpTXJ5T1JFVUxaMWxmeFI0SVk1QWxnd3JfdWZUakNGZw?oc=5",
-   "k": "트럼프 대통령이 시 주석에게 더 많은 칩을 중국에 '수출할 의향이 있다'고 말했다고 중국 외교부가 밝혔습니다."
+   "t": "Meta is making it harder for teens to endlessly scroll on Instagram",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0hhNndJWWNGZmUxdU9EYnYwaUNMMU1OY2pteERXcGtUQkhBMk5YaHFDN21uV3dlQ1RLZTRqRHluUjFyd3NQeUlseUxuaXI5a2c4UlBDS2tEUXJOZzQ2d2dlTTh4cEJSZWtjMXVLTE1oQVRUSkhTV1p2ZEgtMnFxQzFRMA?oc=5",
+   "k": "Meta, 청소년이 Instagram에서 무한 스크롤하는 것을 더욱 어렵게 만들고 있습니다."
   },
   {
    "s": "BBC",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
-   "u": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
-   "k": "WNBA MVP 아자 윌슨, 리그에 '선수 우선' 커미셔너가 필요하다고 말해"
+   "t": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+   "u": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+   "k": "호황도 불황도 없는 시장: GM, 포드, 미국 시장 점유율 하락. 콕스, 2027년 판매 성장 둔화 전망"
   },
   {
    "s": "CNBC",
@@ -148,39 +142,45 @@
   },
   {
    "s": "Guardian",
-   "t": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
-   "u": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
-   "k": "중대 사기 사건 수사국(Serious Fraud Office)이 택배 회사 Evri를 수사하면서 리즈에서 2명이 체포됨"
+   "t": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+   "u": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+   "k": "연구 결과에 따르면, 새로운 가스 발전 미국 데이터 센터는 독일의 연간 배출량과 맞먹는 배출량을 추가할 수 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
+   "t": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+   "u": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "k": "엔비디아의 주가는 상승세를 보이지만, 회사가 직면한 어려움은 가중되고 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
    "t": "Russian gold medalist Kornev says proud to hear national anthem standing on podium",
    "u": "https://tass.com/sports/2236383",
-   "k": "러시아 금메달리스트 코르네프, 시상대에서 국가를 들으며 자긍심 느꼈다고 밝혀"
+   "k": "러시아 금메달리스트 코르네프, 시상대에서 국가를 듣게 되어 자랑스럽다고 밝혀"
   },
   {
    "s": "Al Jazeera",
-   "t": "Tribal protesters demanding land and jobs storm India state parliament",
-   "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의회를 습격하다"
+   "t": "Why has Australia sold half of its gold reserves?",
+   "u": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+   "k": "호주가 금 보유고의 절반을 매각한 이유는 무엇인가요?"
   },
   {
    "s": "Arab News",
    "t": "Two oil tankers hit by drones near Iraq’s Basra port, third targeted further offshore",
    "u": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714",
-   "k": "이라크 바스라 항 인근에서 드론 공격을 받은 유조선 2척, 더 먼 해상에서 공격받은 유조선 1척"
+   "k": "이라크 바스라 항 인근에서 드론에 피격된 유조선 2척, 3번째 유조선은 더 먼 해상에서 공격받아"
+  },
+  {
+   "s": "CNA",
+   "t": "Canada's Apps wants to see domestic leagues after investment boost",
+   "u": "https://www.channelnewsasia.com/sport/canadas-apps-wants-see-domestic-leagues-after-investment-boost-6720966",
+   "k": "캐나다의 앱스, 투자 확대 후 국내 리그 진출 희망"
   }
  ]
 }
