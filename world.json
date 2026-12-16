@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:41+09:00",
+ "updated": "2026-12-16T21:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-   "u": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
-   "k": "Kalshi, 대법원에 스포츠 계약 관련 판결을 항소법원으로 돌려보낼 것을 요청"
+   "t": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "u": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "k": "정부와 수십억 달러의 자금이 항공 여행을 더욱 안전하고 효율적으로 만들 수 있을까요?"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
-   "u": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
-   "k": "'워런을 뿌리부터 흔들어 놓은' 스캔들과 버핏이 엔비디아를 포기한 이유 — 버크셔의 오랜 내부자 토드 콤스가 밝힘"
+   "t": "Can I ask for more severance pay? I’m scared they’ll just fire me.",
+   "u": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
+   "k": "퇴직금을 더 달라고 요구하는 현명한 방법은 무엇인가요? 제가 두려워하는 것은 그들이 제안을 철회하고 그냥 저를 해고하는 것입니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Gas negotiations to take place after formation of Serbian government — Russian envoy",
-   "u": "https://tass.com/politics/2236143",
-   "k": "세르비아 정부 구성 후 가스 협상 진행 예정 — 러시아 특사"
+   "t": "EU increased Russian pipeline gas, LNG purchases by 16% in 10M 2026",
+   "u": "https://tass.com/economy/2236165",
+   "k": "EU, 2026년 10개월 동안 러시아 파이프라인 가스 및 LNG 구매량 16% 증가"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "OpenAI says it has solved another million-dollar math problem",
-   "u": "https://www.arabnews.com/world/openai-says-it-has-solved-another-million-dollar-math-problem-3016684",
-   "k": "OpenAI, 또 다른 백만 달러짜리 수학 문제를 해결했다고 밝힘"
+   "t": "Global tech regulation needed to avoid significant harm",
+   "u": "https://www.arabnews.com/opinion/global-tech-regulation-needed-to-avoid-significant-harm-3016504",
+   "k": "중대한 피해를 방지하기 위해 필요한 글로벌 기술 규제"
   },
   {
    "s": "CNA",
@@ -76,9 +76,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies",
-   "u": "https://www.straitstimes.com/business/from-asia-to-latin-america-small-merchants-are-riding-the-cashless-boom-across-emerging-economies",
-   "k": "아시아에서 라틴 아메리카에 이르기까지, 신흥 경제권의 소상공인들이 현금 없는 결제 방식의 급성장을 경험하고 있습니다."
+   "t": "Waste management firm wins just $1,000 after suing ex-manager over alleged poaching of hotel clients",
+   "u": "https://www.straitstimes.com/business/waste-management-firm-wins-just-1000-after-suing-ex-manager-over-alleged-poaching-of-hotel-clients",
+   "k": "폐기물 관리 업체가 전 관리자를 상대로 제기한 호텔 고객 유치 혐의 소송에서 단돈 1,000달러의 배상금을 받아내다"
   },
   {
    "s": "Bangkok Post",
@@ -123,22 +123,16 @@
    "k": "알렉스 프레티(Alex Pretti)의 가족을 대리하는 변호사: '이것은 살인이었습니다'"
   },
   {
-   "s": "CNN",
-   "t": "The one real, significant shift from Trump’s G20 summit",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
-  },
-  {
    "s": "BBC",
-   "t": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+   "t": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
    "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
    "k": "영국 물가상승률 3.6% 유지"
   },
   {
    "s": "CNBC",
-   "t": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-   "u": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "k": "트럼프는 가상화폐로 큰돈을 벌었습니다. 이제 수십억 달러에 달하는 가문의 재산이 사라지고 있습니다."
+   "t": "The mortgage market is 'frozen,' says MBA economist",
+   "u": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
+   "k": "MBA 이코노미스트, \"주택담보대출 시장이 '동결' 상태\"라고 밝혀"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
-   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
+   "t": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+   "u": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
+   "k": "'워런을 뿌리부터 흔들어 놓은' 스캔들과 버핏이 엔비디아를 포기한 이유 — 버크셔의 오랜 내부자 토드 콤스가 밝힘"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Precious metal futures in the red — market data",
-   "u": "https://tass.com/economy/2236133",
-   "k": "하락세를 보이는 귀금속 선물 — 시장 데이터"
+   "t": "EU paid maximal amount for Russian pipeline gas in October 2026 since start of 2025",
+   "u": "https://tass.com/economy/2236163",
+   "k": "EU, 2025년 초 이후 2026년 10월에 러시아 파이프라인 가스에 대해 최대 금액 지불"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi’s Al-Qabbani wins two gold medals at the 2026 Arab Snooker Championship",
-   "u": "https://www.arabnews.com/sport/saudis-al-qabbani-wins-two-gold-medals-at-the-2026-arab-snooker-championship-3016670",
-   "k": "사우디아라비아의 알카바니, 2026 아랍 스누커 선수권 대회에서 금메달 2개 획득"
+   "t": "Lebanon’s economy could shrink 10% in 2026, minister warns",
+   "u": "https://www.arabnews.com/business/lebanons-economy-could-shrink-10-in-2026-minister-warns-3016687",
+   "k": "레바논 경제, 2026년 10% 위축 가능성 - 장관 경고"
+  },
+  {
+   "s": "CNA",
+   "t": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
+   "u": "https://www.channelnewsasia.com/business/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides-6719186",
+   "k": "연준의 금리 인상 전망에 달러가 사상 최고치를 경신하고, 스웨덴 크로나가 하락했습니다."
   }
  ]
 }
