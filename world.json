@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:40+09:00",
+ "updated": "2026-12-16T20:41+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -30,19 +30,19 @@
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
-   "t": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
-   "u": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
-   "k": "리사 낸디(Lisa Nandy)가 경쟁 당국의 우려에도 불구하고 BT의 TalkTalk 인수를 승인했습니다."
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
    "t": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
    "u": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
-   "k": "'워런을 뿌리부터 흔들어 놓은' 스캔들 — 그리고 버핏이 엔비디아를 포기한 이유, 버크셔의 오랜 내부자 토드 콤스가 밝힘"
+   "k": "'워런을 뿌리부터 흔들어 놓은' 스캔들과 버핏이 엔비디아를 포기한 이유 — 버크셔의 오랜 내부자 토드 콤스가 밝힘"
   },
   {
    "s": "Moscow Times",
@@ -60,13 +60,13 @@
    "s": "Al Jazeera",
    "t": "Tribal protesters demanding land and jobs storm India state parliament",
    "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의회를 습격하다"
+   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의사당을 습격하다"
   },
   {
    "s": "Arab News",
    "t": "OpenAI says it has solved another million-dollar math problem",
    "u": "https://www.arabnews.com/world/openai-says-it-has-solved-another-million-dollar-math-problem-3016684",
-   "k": "OpenAI, 또 다른 백만 달러짜리 수학 문제를 해결했다고 밝혀"
+   "k": "OpenAI, 또 다른 백만 달러짜리 수학 문제를 해결했다고 밝힘"
   },
   {
    "s": "CNA",
@@ -78,7 +78,7 @@
    "s": "Straits Times",
    "t": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies",
    "u": "https://www.straitstimes.com/business/from-asia-to-latin-america-small-merchants-are-riding-the-cashless-boom-across-emerging-economies",
-   "k": "아시아에서 라틴 아메리카에 이르기까지, 신흥 경제권의 소규모 상인들이 현금 없는 결제 방식의 급성장을 경험하고 있습니다."
+   "k": "아시아에서 라틴 아메리카에 이르기까지, 신흥 경제권의 소상공인들이 현금 없는 결제 방식의 급성장을 경험하고 있습니다."
   },
   {
    "s": "Bangkok Post",
@@ -90,7 +90,7 @@
    "s": "Euronews",
    "t": "Qatar appears to restart nearly all undamaged LNG units as another tanker is hit in Hormuz",
    "u": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
-   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보입니다."
+   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보인다."
   },
   {
    "s": "MercoPress",
@@ -108,13 +108,13 @@
    "s": "SCMP",
    "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
    "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "k": "2026년 중국의 AI 투자액이 4배 증가하며 금융을 제치고 자본 투자 1위 부문으로 부상"
+   "k": "2026년 중국의 AI 투자 4배 증가, 자본 투자 1위 부문으로 금융을 제치다"
   },
   {
    "s": "Economic Times",
    "t": "From labourer to PhD: Andhra student rejects jobs",
    "u": "https://economictimes.indiatimes.com/news/new-updates/andhra-labourer-who-scored-971-in-intermediate-and-secured-air-809-in-gate-rejects-rs-1-lakh-a-month-job-offers-of-coal-india-and-ntpc-to-pursue-phd-in-singapore/articleshow/136784184.cms",
-   "k": "노동자에서 박사 학위 취득자까지: 취업을 거절한 안드라프라데시 학생"
+   "k": "노동자에서 박사까지: 직장을 거절한 안드라프라데시 학생"
   },
   {
    "s": "CNN",
@@ -126,7 +126,7 @@
    "s": "CNN",
    "t": "The one real, significant shift from Trump’s G20 summit",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회담에서 나타난 유일하고도 중요한 변화"
+   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
   },
   {
    "s": "BBC",
@@ -138,7 +138,7 @@
    "s": "CNBC",
    "t": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
    "u": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "k": "트럼프는 가상화폐로 거액을 벌었습니다. 이제 수십억 달러에 달하는 가문의 재산이 사라지고 있습니다."
+   "k": "트럼프는 가상화폐로 큰돈을 벌었습니다. 이제 수십억 달러에 달하는 가문의 재산이 사라지고 있습니다."
   },
   {
    "s": "CNBC",
@@ -148,21 +148,21 @@
   },
   {
    "s": "Guardian",
-   "t": "UK inflation holds at 3.6% as interest rate decision looms – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
-   "k": "영국 인플레이션, 금리 결정이 다가오면서 3.6% 수준 유지 – 비즈니스 라이브"
+   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
   },
   {
    "s": "MarketWatch",
    "t": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
    "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 됩니다. 그가 세금을 최소화할 수 있는 방법은 무엇일까요?"
+   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
@@ -174,7 +174,7 @@
    "s": "Al Jazeera",
    "t": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
    "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-   "k": "영국, 러시아를 에너지 부문 사이버 공격 가해자로 지목: 사이버 공격이 증가하고 있나?"
+   "k": "영국, 러시아를 에너지 부문 사이버 공격 혐의로 고발: 사이버 공격이 증가하고 있나요?"
   },
   {
    "s": "Arab News",
