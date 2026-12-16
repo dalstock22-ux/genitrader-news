@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T07:38+09:00",
+ "updated": "2026-12-17T08:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Trump’s angry comments about corruption betray a major GOP problem",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TVlVyaEF6NmhLUjV6OExlbWZYUWVuYmFYV1h1dkxIV29pTjNLeUFtTlFzSS1nWFpQVm5Lb1dMTEVhRkdQSHJUbE1jX0VQUmxsMHlEWU9pYk1Eak5mcENJME00Q1AyNWYyZ1RRNEZGd3VFSjJtV1dzZVdZa2Vodnc?oc=5",
-   "k": "부패에 대한 트럼프의 분노 어린 발언은 공화당의 심각한 문제를 드러낸다"
+   "t": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5",
+   "k": "트럼프가 지미 키멀의 해고를 요구한 지 몇 달 후, 지미 키멀이 ABC와 계약을 갱신했습니다."
   },
   {
    "s": "BBC",
@@ -22,9 +22,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-   "u": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-   "k": "찰스 슈왑의 thinkorswim 거래 플랫폼이 서비스 중단을 겪고 있습니다."
+   "t": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "u": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "k": "로보택시 경쟁이 주가에 부담을 주면서 Uber의 연속 적자 기록이 이어지고 있습니다."
+  },
+  {
+   "s": "CNBC",
+   "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
   },
   {
    "s": "Guardian",
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-   "u": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-   "k": "마이크론의 실적 보고서가 큰 성장을 보일 것으로 예상되지만, 월스트리트는 불안해하고 있습니다."
+   "t": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "u": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "k": "애널리스트, AI 우려가 재무적 현실로 바뀌면서 Salesforce의 주가가 경쟁사보다 뒤처질 수 있다고 경고"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "US investigating drone that violated airspace in G20 locale",
-   "u": "https://tass.com/world/2236513",
-   "k": "미국, G20 개최지 상공을 침범한 드론 조사 중"
+   "t": "Houthis attack power plant in southwestern Saudi Arabia — Energy Ministry",
+   "u": "https://tass.com/world/2236555",
+   "k": "후티 반군, 사우디아라비아 남서부 발전소 공격 — 에너지부"
   },
   {
    "s": "Al Jazeera",
@@ -58,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "GCC chief, US trade official discuss expanding economic ties",
-   "u": "https://www.arabnews.com/saudi-arabia/gcc-chief-us-trade-official-discuss-expanding-economic-ties-3016691",
-   "k": "GCC 사무총장과 미국 통상 당국자, 경제 협력 확대 논의"
+   "t": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
+   "u": "https://www.arabnews.com/world/us-air-force-puts-sentinel-nuclear-missile-cost-at-up-to-185-billion-3016777",
+   "k": "미 공군, 센티넬 핵미사일 비용을 최대 1,850억 달러로 추산"
   },
   {
    "s": "CNA",
@@ -76,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "NT eyes profit recovery by fiscal 2029 through cloud, AI growth",
-   "u": "https://www.bangkokpost.com/business/general/3373896/nt-eyes-profit-recovery-by-fiscal-2029-through-cloud-ai-growth",
-   "k": "NT, 클라우드 및 AI 성장을 통해 2029 회계연도까지 수익 회복 기대"
+   "t": "NBTC wavers over fate of key broadcasting spectrum",
+   "u": "https://www.bangkokpost.com/business/general/3373956/nbtc-wavers-over-fate-of-key-broadcasting-spectrum",
+   "k": "NBTC, 핵심 방송 주파수 대역의 운명에 대해 망설임"
   },
   {
    "s": "Euronews",
@@ -112,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "New York Attorney General Letitia James opened probe into Nvidia",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm81QmFENExSMHVsd3hXNFF5TzJ3a1ctTjRpQktNUy1pMVFHZ3VsODVMNFJHWlZIdm44cUNzRjBmZTF3ZmZhMXNYLUh2b0tLOUlacE83ZTJ1NjVrYktka2lhaUpZU0czbndhQVVHQ0d1Y0dTVzkzbXpZdmtmUXhlTnBRaW9YS2lveHhXUEF3?oc=5",
-   "k": "뉴욕주 법무장관 레티샤 제임스가 엔비디아에 대한 조사 개시"
+   "t": "Trump’s angry comments about corruption betray a major GOP problem",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TVlVyaEF6NmhLUjV6OExlbWZYUWVuYmFYV1h1dkxIV29pTjNLeUFtTlFzSS1nWFpQVm5Lb1dMTEVhRkdQSHJUbE1jX0VQUmxsMHlEWU9pYk1Eak5mcENJME00Q1AyNWYyZ1RRNEZGd3VFSjJtV1dzZVdZa2Vodnc?oc=5",
+   "k": "부패에 대한 트럼프의 분노 어린 발언은 공화당의 심각한 문제를 드러낸다"
   },
   {
    "s": "BBC",
@@ -130,15 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-   "u": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
-   "k": "짐 크레이머, 주가는 하락하지만 비즈니스 모멘텀은 강화되는 스타벅스를 매수 대상으로 지목"
-  },
-  {
-   "s": "CNBC",
-   "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
+   "t": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "u": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "k": "찰스 슈왑의 thinkorswim 거래 플랫폼이 서비스 중단을 겪고 있습니다."
   },
   {
    "s": "Guardian",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-   "u": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-   "k": "1941년 이후 처음으로 S&P 500 지수가 한 해의 마지막 4개월 동안 모두 하락세를 보이고 있습니다."
+   "t": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+   "u": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "k": "엔비디아의 주가는 상승세를 보이지만, 회사가 직면한 어려움은 가중되고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -160,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "About 300 American companies continue working in Russia — Deputy PM",
-   "u": "https://tass.com/economy/2236501",
-   "k": "약 300개의 미국 기업이 러시아에서 계속 사업을 영위하고 있다고 밝힌 러시아 부총리"
+   "t": "Pablo Hernandez de Cos appointed European Central Bank President",
+   "u": "https://tass.com/world/2236553",
+   "k": "파블로 에르난데스 데 코스, 유럽중앙은행 총재로 임명"
   },
   {
    "s": "Al Jazeera",
@@ -172,9 +172,9 @@
   },
   {
    "s": "Arab News",
-   "t": "As Milei eyes 2027 elections, Argentina’s economy sputters",
-   "u": "https://www.arabnews.com/world/as-milei-eyes-2027-elections-argentinas-economy-sputters-3016764",
-   "k": "밀레이 대통령이 2027년 선거를 바라보는 가운데, 아르헨티나 경제는 침체되고 있습니다."
+   "t": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
+   "u": "https://www.arabnews.com/world/democrat-warner-says-he-will-investigate-counterintelligence-threats-tied-to-kushner-witkoff-3016775",
+   "k": "민주당 소속 워너 의원, 쿠슈너와 위트코프와 관련된 방첩 위협을 조사하겠다고 밝혀"
   },
   {
    "s": "CNA",
