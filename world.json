@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T11:38+09:00",
+ "updated": "2026-12-16T11:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "The Dow just wiped out its 2026 gains",
    "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5",
-   "k": "다우 지수가 2026년 상승분을 모두 상쇄했습니다."
+   "k": "다우 지수가 2026년의 상승분을 모두 상쇄했습니다."
   },
   {
    "s": "BBC",
@@ -24,19 +24,19 @@
    "s": "CNBC",
    "t": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
    "u": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "k": "11월 일본 수출 증가율, 예상치를 크게 하회... 수입은 예상치 상회"
+   "k": "11월 일본 수출 증가율, 예상치를 크게 하회... 수입은 예상치를 상회"
   },
   {
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
+   "t": "London tube drivers’ strike called off after last-minute talks",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
+   "k": "런던 지하철 기관사 파업, 막바지 협상 후 철회"
   },
   {
    "s": "MarketWatch",
@@ -84,7 +84,7 @@
    "s": "Bangkok Post",
    "t": "Chevron appoints new Thailand president",
    "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president",
-   "k": "셰브론, 신임 태국 사장 임명"
+   "k": "셰브론, 새로운 태국 사장 임명"
   },
   {
    "s": "Euronews",
@@ -96,7 +96,7 @@
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
+   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
   },
   {
    "s": "Buenos Aires Times",
@@ -112,15 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Banks seek faster settlement in guarantee schemes",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-move-ministry-for-faster-settlement-in-guarantee-schemes/articleshow/136769882.cms",
-   "k": "은행들은 보증 제도에서 더 빠른 정산을 원합니다."
+   "t": "Top tech and startup stories to start your day with",
+   "u": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/mettle-capitals-debut-fund-licious-in-talks-for-fresh-funding/articleshow/136775045.cms",
+   "k": "하루를 시작하기에 좋은 최고의 기술 및 스타트업 이야기"
   },
   {
    "s": "CNN",
    "t": "Exclusive: Kushner, Witkoff refuse to say whether Putin illegally invaded Ukraine",
    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQVJveG50QUY2NDlraHdkM2s3czVEa2tHZjBsNkVKVmFTelBSU1ZMQ01hNDloR2N2NVJ0cTBLeDg0UnNGZV95eHMxWWlsTUlhbjZlbERYNE5TVkREb092SFZtRi1PNzNlVVVRTW5OTWFnNkFna0pBcFotN0pBdHdzOXl6dXdNbVFLbDRwU0ZDNWdvUUpReGh2aHBsX3BXUUNmbTY3aEtqVGRnVzFYOXgzSlNKdW5FUmo4UTNkNjBTQUR1ZlNkbm5XcQ?oc=5",
-   "k": "단독: 쿠슈너, 위트코프, 푸틴이 우크라이나를 불법적으로 침공했는지 여부에 대한 답변 거부"
+   "k": "단독: 쿠슈너, 위트코프가 푸틴이 불법적으로 우크라이나를 침공했는지 여부에 대해 언급을 거부함"
   },
   {
    "s": "CNN",
@@ -132,13 +132,13 @@
    "s": "BBC",
    "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
    "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
+   "k": "감독 기관의 실수로 인해 자동차 금융 보상 제도가 폐지됨"
   },
   {
    "s": "CNBC",
    "t": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
    "u": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-   "k": "미니애폴리스에서 알렉스 프레티(Alex Pretti) 살해 혐의로 기소된 국경순찰대 요원"
+   "k": "미니애폴리스에서 알렉스 프레티 살해 혐의로 기소된 국경 순찰대 요원"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 화석 연료 수요가 2035년까지 감소하지 않을 것으로 예측하며 생산에 다시 집중"
   },
   {
    "s": "MarketWatch",
@@ -162,7 +162,7 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
+   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
   },
   {
    "s": "TASS",
@@ -174,13 +174,13 @@
    "s": "Al Jazeera",
    "t": "Protesters target British company with links to Israeli arms firm",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
-   "k": "시위대가 이스라엘 무기 회사와 연관된 영국 회사를 겨냥하다"
+   "k": "시위대가 이스라엘 무기 회사와 연계된 영국 회사를 겨냥하다"
   },
   {
    "s": "Arab News",
    "t": "Gaza baby rescued from dead mother’s womb taken off ventilator as hospital faces fuel crisis",
    "u": "https://www.arabnews.com/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3016615",
-   "k": "가자지구에서 사망한 어머니의 자궁에서 구조된 아기, 병원의 연료 부족 사태로 인공호흡기에서 분리됨"
+   "k": "가자지구 병원이 연료 부족 사태에 직면하면서 사망한 어머니의 자궁에서 구조된 아기가 인공호흡기를 떼게 되었습니다."
   }
  ]
 }
