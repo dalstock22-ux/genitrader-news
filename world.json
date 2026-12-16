@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:08+09:00",
+ "updated": "2026-12-16T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "u": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "k": "소식통에 따르면, 엔비디아의 황 CEO가 더 많은 외국인과 불륜 관계를 맺었다고 인정했다고 합니다."
+   "t": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+   "u": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "k": "주식 매도세로 채권 수요가 증가하면서 소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이고 있습니다."
   },
   {
    "s": "CNBC",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
-   "u": "https://tass.com/world/2235877",
-   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인을 EU에 돌린다고 밝혀"
+   "t": "Russian stocks up as main trading session opens",
+   "u": "https://tass.com/economy/2235943",
+   "k": "주요 거래 세션 개장과 함께 러시아 주식 상승"
   },
   {
    "s": "Al Jazeera",
@@ -87,10 +87,16 @@
    "k": "대만의 TSMC, 텍사스에 226억 달러 규모의 반도체 공장 부지 선정"
   },
   {
+   "s": "Bangkok Post",
+   "t": "Chevron appoints new Thailand president",
+   "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president",
+   "k": "셰브론, 신임 태국 사장 임명"
+  },
+  {
    "s": "Euronews",
-   "t": "Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
-   "u": "https://www.euronews.com/2026/12/15/leaders-sign-historic-trump-route-accords-declaration-to-reinforce-key-eurasian-transit-pr",
-   "k": "지도자들이 주요 유라시아 환승 프로젝트를 강화하기 위한 역사적인 트럼프 루트 협정 선언에 서명했습니다."
+   "t": "Europe's deforestation rule will raise grocery bills, not protect forests",
+   "u": "https://www.euronews.com/2026/12/16/europes-deforestation-rule-will-raise-grocery-bills-not-protect-forests",
+   "k": "유럽의 산림 파괴 규제는 식료품 비용을 인상할 뿐 산림을 보호하지 못할 것입니다."
   },
   {
    "s": "MercoPress",
@@ -112,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold investors, hold on! WGC has a ‘reality check’",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/hang-in-there-world-gold-council-chief-david-tait-on-gold-strategy-for-investors-a-budget-message-for-sitharaman/articleshow/136778205.cms",
-   "k": "금 투자자 여러분, 잠시만요! WGC가 ‘현실 점검’을 실시합니다"
+   "t": "Gold bond turns Rs 1L investment into Rs 2.73L",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/173-return-on-sgb-premature-redemption-gold-bond-turns-rs-1-lakh-investment-into-rs-2-73-lakh/articleshow/136780479.cms",
+   "k": "금 채권, 10만 루피 투자액을 273만 루피로 변신"
   },
   {
    "s": "CNN",
@@ -130,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-   "u": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "k": "SEC, WisdomTree에 주요 미국 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
+   "t": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "u": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "k": "소식통에 따르면, 엔비디아의 황 CEO가 더 많은 외국인과 불륜 관계를 맺었다고 인정했다고 합니다."
   },
   {
    "s": "CNBC",
@@ -160,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "G20 leaders adopt declaration on private sector, AI, omit Ukraine",
-   "u": "https://tass.com/world/2235863",
-   "k": "G20 정상, 민간 부문 및 AI 관련 선언 채택, 우크라이나 언급은 제외"
+   "t": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
+   "u": "https://tass.com/world/2235877",
+   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인을 EU에 돌린다고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -175,12 +181,6 @@
    "t": "Trump open to AI guardrails, but only with China as other leaders voice concerns",
    "u": "https://www.arabnews.com/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns-3016650",
    "k": "트럼프, AI 가드레일에 대해 개방적이지만 중국만 해당, 다른 지도자들은 우려 표명"
-  },
-  {
-   "s": "CNA",
-   "t": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-   "u": "https://www.channelnewsasia.com/asia/meta-launches-muse-ai-agent-india-6719701",
-   "k": "Meta, WhatsApp에서 경쟁사 에이전트를 퇴출한 지 며칠 만에 인도에서 Muse AI 에이전트 출시"
   }
  ]
 }
