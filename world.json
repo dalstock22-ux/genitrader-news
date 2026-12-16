@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:07+09:00",
+ "updated": "2026-12-16T09:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,21 +10,18 @@
   },
   {
    "s": "BBC",
-   "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
+   "t": "Tesco plans grocery deliveries by drone",
+   "u": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o"
   },
   {
    "s": "BBC",
-   "t": "Will the Nvidia scandal help rival chip makers?",
-   "u": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
-   "k": "Nvidia 스캔들이 경쟁 반도체 제조업체에 도움이 될까요?"
+   "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "u": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo"
   },
   {
    "s": "CNBC",
-   "t": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-   "u": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "k": "유나이티드헬스, 턴어라운드 추진 속 2027년 전망은 엇갈려"
+   "t": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "u": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
   },
   {
    "s": "CNBC",
@@ -52,9 +49,8 @@
   },
   {
    "s": "TASS",
-   "t": "G20 countries stress importance of oil reserves, free navigation",
-   "u": "https://tass.com/world/2235827",
-   "k": "G20 국가들, 석유 비축과 항행의 자유 중요성 강조"
+   "t": "G20 leaders adopt declaration on private sector, AI, omit Ukraine",
+   "u": "https://tass.com/world/2235863"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +66,8 @@
   },
   {
    "s": "CNA",
-   "t": "Kalshi asks US Supreme Court to intervene in prediction markets disputes",
-   "u": "https://www.channelnewsasia.com/business/kalshi-asks-us-supreme-court-intervene-in-prediction-markets-disputes-6718906",
-   "k": "칼시, 미국 대법원에 예측 시장 분쟁에 개입해 달라고 요청"
+   "t": "Japan exports rise 11.5% year/year in November",
+   "u": "https://www.channelnewsasia.com/business/japan-exports-rise-115-yearyear-in-november-6718951"
   },
   {
    "s": "Straits Times",
@@ -82,9 +77,8 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "TCEB banking on festival economy",
-   "u": "https://www.bangkokpost.com/business/general/3373305/tceb-banking-on-festival-economy",
-   "k": "축제 경제에 기대를 거는 TCEB"
+   "t": "Chevron appoints new Thailand president",
+   "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president"
   },
   {
    "s": "Euronews",
@@ -130,15 +124,14 @@
   },
   {
    "s": "BBC",
-   "t": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-   "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
-   "k": "'25파운드짜리 디저트를 2.87파운드에 구매했어요' - 할인 스티커가 붙은 상품으로 크리스마스 저녁 식사 비용을 절약하는 방법"
+   "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
   },
   {
    "s": "CNBC",
-   "t": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-   "u": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
-   "k": "Kalshi, 대법원에 스포츠 계약 관련 판결을 항소법원으로 돌려보낼 것을 요청"
+   "t": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+   "u": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html"
   },
   {
    "s": "CNBC",
@@ -166,9 +159,9 @@
   },
   {
    "s": "TASS",
-   "t": "G20 countries must ensure stability of global energy market — Xi Jinping",
-   "u": "https://tass.com/world/2235773",
-   "k": "G20 국가들은 글로벌 에너지 시장의 안정성을 보장해야 한다 — 시진핑 주석"
+   "t": "G20 countries stress importance of oil reserves, free navigation",
+   "u": "https://tass.com/world/2235827",
+   "k": "G20 국가들, 석유 비축과 항행의 자유 중요성 강조"
   },
   {
    "s": "Al Jazeera",
