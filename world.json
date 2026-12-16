@@ -1,16 +1,18 @@
 {
- "updated": "2026-12-16T22:38+09:00",
+ "updated": "2026-12-16T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "States sue AI companies to block ‘out-of-control’ models",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUVF5V3Z6NjlvbGh6cGdjMG1UVUhOQU1LUmhSSHY3ai1VMEhNbmZPWm9oSkxldHpJdi1LazZoMU1nTjI0V2N0OEFyeFAxMjVlWXFvY0tUZlNlcUFKM0l6SXAtMGVVYzFCR0xQRFZHekc?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUVF5V3Z6NjlvbGh6cGdjMG1UVUhOQU1LUmhSSHY3ai1VMEhNbmZPWm9oSkxldHpJdi1LazZoMU1nTjI0V2N0OEFyeFAxMjVlWXFvY0tUZlNlcUFKM0l6SXAtMGVVYzFCR0xQRFZHekc?oc=5",
+   "k": "주 정부가 '통제 불능' 모델을 차단하기 위해 AI 기업을 고소하다"
   },
   {
    "s": "BBC",
    "t": "Travelodge criticised for ending bookings for rough sleepers",
-   "u": "https://www.bbc.co.uk/news/articles/c91436106dleo"
+   "u": "https://www.bbc.co.uk/news/articles/c91436106dleo",
+   "k": "트래블로지, 노숙자 예약 중단으로 비판받아"
   },
   {
    "s": "BBC",
@@ -22,25 +24,25 @@
    "s": "CNBC",
    "t": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
    "u": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "k": "4개 주 법무장관, 안전 우려로 주요 AI 기업을 상대로 소송 제기"
+   "k": "안트로픽, OpenAI, 메타, 스페이스X, 안전 우려로 4개 주로부터 소송 제기당해"
   },
   {
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
   },
   {
    "s": "Guardian",
-   "t": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
-   "u": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
-   "k": "'제 자녀들도 보험 혜택을 잃었습니다': 트럼프의 메디케이드 삭감으로 의료 종사자들이 큰 타격을 입다"
+   "t": "UK inflation holds at 3.6% as interest rate decision looms – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
+   "k": "영국 인플레이션, 금리 결정이 다가오면서 3.6% 수준 유지 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
    "t": "Is Warren Buffett’s will transparent in a good way — or ‘a little crazy’?",
    "u": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-   "k": "워런 버핏의 유언: 과감한 투명성 공개일까, 아니면 과도한 정보 공개일까?"
+   "k": "워런 버핏의 유언은 긍정적인 의미에서 투명한 것일까요, 아니면 '약간 미친' 것일까요?"
   },
   {
    "s": "Moscow Times",
@@ -51,23 +53,26 @@
   {
    "s": "TASS",
    "t": "Germany’s underground gas reserves down below 45%",
-   "u": "https://tass.com/economy/2236271"
+   "u": "https://tass.com/economy/2236271",
+   "k": "독일의 지하 가스 매장량 45% 이하로 감소"
   },
   {
    "s": "Al Jazeera",
    "t": "Tribal protesters demanding land and jobs storm India state parliament",
    "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의사당을 습격하다"
+   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의회를 습격하다"
   },
   {
    "s": "Arab News",
    "t": "Experts urge ethical AI use in Arab literature",
-   "u": "https://www.arabnews.com/saudi-arabia/experts-urge-ethical-ai-use-in-arab-literature-3016521"
+   "u": "https://www.arabnews.com/saudi-arabia/experts-urge-ethical-ai-use-in-arab-literature-3016521",
+   "k": "전문가들이 아랍 문학에서 윤리적 AI 사용을 촉구하다"
   },
   {
    "s": "CNA",
    "t": "AI anxiety moves from layoff worries to existential fears",
-   "u": "https://www.channelnewsasia.com/business/ai-anxiety-moves-layoff-worries-existential-fears-6720631"
+   "u": "https://www.channelnewsasia.com/business/ai-anxiety-moves-layoff-worries-existential-fears-6720631",
+   "k": "AI에 대한 불안감이 해고 우려에서 실존적 두려움으로 전환"
   },
   {
    "s": "Straits Times",
@@ -85,7 +90,7 @@
    "s": "Euronews",
    "t": "Qatar appears to restart nearly all undamaged LNG units as another tanker is hit in Hormuz",
    "u": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
-   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보인다."
+   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보입니다."
   },
   {
    "s": "MercoPress",
@@ -103,7 +108,7 @@
    "s": "SCMP",
    "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
    "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "k": "2026년 중국의 AI 투자 4배 증가, 자본 투자 1위 부문으로 금융을 제치다"
+   "k": "2026년 중국의 AI 투자액이 4배 증가하며 금융을 제치고 자본 투자 1위 부문으로 부상"
   },
   {
    "s": "Economic Times",
@@ -127,7 +132,7 @@
    "s": "CNBC",
    "t": "Apple is capping Siri AI just as it gives users more reasons to try it",
    "u": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-   "k": "Apple, 사용자에게 Siri AI를 사용해 봐야 할 이유를 더 많이 제시하면서도 Siri AI에 한계를 두다"
+   "k": "Apple, 사용자에게 Siri AI를 사용해 볼 이유를 더 많이 제공하면서도 Siri AI에 한계를 두다"
   },
   {
    "s": "CNBC",
@@ -137,43 +142,45 @@
   },
   {
    "s": "Guardian",
-   "t": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-   "u": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "k": "연구 결과에 따르면, 새로운 가스 발전 미국 데이터 센터는 독일의 연간 배출량과 맞먹는 배출량을 추가할 수 있습니다."
+   "t": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
+   "u": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+   "k": "리사 낸디(Lisa Nandy)가 경쟁 당국의 우려에도 불구하고 BT의 TalkTalk 인수를 승인했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
    "u": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-   "k": "애널리스트, \"Microsoft, Apple, Alphabet은 AI 시대를 위한 새로운 배당 전략이 필요하다\"고 말함"
+   "k": "애널리스트는 Microsoft, Apple 및 Alphabet이 AI 시대를 위한 새로운 배당금 전략이 필요하다고 말합니다."
   },
   {
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
+   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
   },
   {
    "s": "TASS",
    "t": "Historian slams Romanian MFA’s statement on gold reserve as political speculation",
-   "u": "https://tass.com/society/2236263"
+   "u": "https://tass.com/society/2236263",
+   "k": "역사가, 루마니아 외교부의 금 보유고 관련 성명을 정치적 추측이라고 비난"
   },
   {
    "s": "Al Jazeera",
    "t": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
    "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-   "k": "영국, 러시아를 에너지 부문 사이버 공격 혐의로 고발: 사이버 공격이 증가하고 있나요?"
+   "k": "영국, 러시아를 에너지 부문 사이버 공격 가해자로 지목: 사이버 공격이 증가하고 있나?"
   },
   {
    "s": "Arab News",
    "t": "Keeping Nvidia’s chips out of China is only half the battle",
    "u": "https://www.arabnews.com/opinion/keeping-nvidias-chips-out-of-china-is-only-half-the-battle-3016387",
-   "k": "엔비디아의 칩을 중국에 공급하지 않는 것은 문제 해결의 절반에 불과합니다."
+   "k": "엔비디아의 칩을 중국에 공급하지 않는 것은 절반의 승리에 불과합니다."
   },
   {
    "s": "CNA",
    "t": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
-   "u": "https://www.channelnewsasia.com/business/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-6720581"
+   "u": "https://www.channelnewsasia.com/business/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-6720581",
+   "k": "미국 4개 주, 미국 및 중국 AI 대기업을 상대로 소송 제기, 독립적인 안전 감독 요구"
   }
  ]
 }
