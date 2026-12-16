@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:08+09:00",
+ "updated": "2026-12-17T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-   "k": "럿닉 장관이 엔비디아 스캔들과 관련해 직면할 수 있는 주요 질문"
+   "t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+   "k": "미국 주 정부, '극도로 위험한' AI를 중단시키기 위해 OpenAI, Anthropic, Google을 고소"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-   "u": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "k": "트럼프는 가상화폐로 큰돈을 벌었습니다. 이제 수십억 달러에 달하는 가문의 재산이 사라지고 있습니다."
+   "t": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "u": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "k": "정부와 수십억 달러의 자금이 항공 여행을 더욱 안전하고 효율적으로 만들 수 있을까요?"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
-   "u": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
-   "k": "내년에 소프트웨어 주식이 반등할 수 있습니다. 그리고 이 6개 주식이 최고의 선택으로 꼽혔습니다."
+   "t": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
+   "u": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
+   "k": "비트코인은 공정 가치 추정치보다 31% 낮은 가격에 거래되고 있습니다. 역발상 투자자들이 매수 기회를 포착하는 이유."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock market closed in the green — market data",
-   "u": "https://tass.com/economy/2236485",
-   "k": "러시아 주식 시장, 상승세로 마감 — 시장 데이터"
+   "t": "About 300 American companies continue working in Russia — Deputy PM",
+   "u": "https://tass.com/economy/2236501",
+   "k": "약 300개의 미국 기업이 러시아에서 계속 사업을 영위하고 있다고 밝힌 러시아 부총리"
   },
   {
    "s": "Al Jazeera",
@@ -76,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
-   "u": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171",
-   "k": "제프리스 하원의장 내정자, AI 안전성 의무 테스트 지지"
+   "t": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
+   "u": "https://www.channelnewsasia.com/business/jpmorgan-bank-america-help-finance-us-chip-plants-nikkei-reports-6721186",
+   "k": "닛케이 보도에 따르면, JP모건과 뱅크오브아메리카가 미국 반도체 공장 자금 조달을 지원할 예정이라고 합니다."
   },
   {
    "s": "Straits Times",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Volkswagen supervisory board backs Audi plant in Georgia despite controversial Trump campaign event",
-   "u": "https://www.euronews.com/2026/12/16/volkswagen-supervisory-board-backs-audi-plant-in-georgia-despite-controversial-trump-campa",
-   "k": "폭스바겐 감독이사회, 트럼프 캠페인 행사 논란에도 불구하고 조지아주 아우디 공장 지지"
+   "t": "Stellantis shares down 9% as payments to suppliers postponed after production stops",
+   "u": "https://www.euronews.com/2026/12/16/stellantis-shares-down-9-as-payments-to-suppliers-postponed-after-production-stops",
+   "k": "생산 중단에 따른 공급업체 대금 지급 연기로 스텔란티스 주가 9% 하락"
   },
   {
    "s": "MercoPress",
@@ -130,15 +130,21 @@
   },
   {
    "s": "BBC",
-   "t": "Travelodge criticised for ending bookings for rough sleepers",
-   "u": "https://www.bbc.co.uk/news/articles/c91436106dleo",
-   "k": "트래블로지, 노숙자 예약 중단으로 비판받아"
+   "t": "New BBC licence fee plan for every household set out by Nandy",
+   "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
+   "k": "난디(Nandy)가 제시한 모든 가구를 대상으로 하는 새로운 BBC 수신료 제도"
   },
   {
    "s": "BBC",
    "t": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
    "u": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
    "k": "카가메 대통령, 르완다 신임 광업부 장관에 대한 EU의 제재에 반발"
+  },
+  {
+   "s": "CNBC",
+   "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
   },
   {
    "s": "CNBC",
@@ -154,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-   "u": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-   "k": "엔비디아의 주가는 상승세를 보이지만, 회사가 직면한 어려움은 가중되고 있습니다."
+   "t": "Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.",
+   "u": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+   "k": "의사가 아마도 집중하지 못하고 있을 것입니다. 그럼에도 불구하고 의사가 내 말에 귀를 기울이게 하는 방법."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "OPEC Secretary General denies rumors about Iraq’s exit from organization",
-   "u": "https://tass.com/economy/2236481",
-   "k": "OPEC 사무총장, 이라크의 OPEC 탈퇴설 부인"
+   "t": "Bank of Russia set dollar rate at 83.72 rubles for December 17",
+   "u": "https://tass.com/economy/2236495",
+   "k": "러시아 중앙은행, 12월 17일 달러 환율을 83.72루블로 고시"
   },
   {
    "s": "Al Jazeera",
    "t": "US states seek moratorium on AI development without safeguards",
    "u": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
    "k": "미국 주 정부, 안전 장치 없는 AI 개발에 대한 유예 조치 모색"
-  },
-  {
-   "s": "Arab News",
-   "t": "Pope Leo tells Israeli president of his concern for Gaza and West Bank",
-   "u": "https://www.arabnews.com/world/pope-leo-tells-israeli-president-of-his-concern-for-gaza-and-west-bank-3016737",
-   "k": "교황 레오 13세, 이스라엘 대통령에게 가자 지구와 요르단강 서안에 대한 우려를 표명"
   }
  ]
 }
