@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:08+09:00",
+ "updated": "2026-12-16T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Government to propose £150 fee on all households to fund BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드 의무 수수료 부과를 제안할 예정"
+   "t": "UK inflation rate remains at 3.6%",
+   "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+   "k": "영국 물가상승률 3.6% 유지"
   },
   {
    "s": "BBC",
@@ -52,21 +52,21 @@
   },
   {
    "s": "TASS",
-   "t": "Defense industrial, energy sites in Kiev, Kharkov: targets of overnight Russian strike",
-   "u": "https://tass.com/politics/2235949",
-   "k": "키예프, 하르키프의 방위 산업 및 에너지 시설: 러시아의 야간 공습 목표"
+   "t": "China’s biomanufacturing industry exceeds $186.5 bln",
+   "u": "https://tass.com/economy/2235987",
+   "k": "중국의 바이오 제조 산업 규모, 1,865억 달러 돌파"
   },
   {
    "s": "Al Jazeera",
-   "t": "AI is opening a new frontier of exploitation in the Global South",
-   "u": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
-   "k": "AI는 글로벌 사우스에서 새로운 착취의 영역을 열고 있습니다."
+   "t": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+   "k": "아르헨티나의 밀레이 대통령, G20에서 AI 규제를 거부하고 트럼프의 입장을 지지"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Energy plans over $126.6bn to bolster power grid",
-   "u": "https://www.arabnews.com/energy/saudi-energy-plans-over-1266bn-to-bolster-power-grid-3016664",
-   "k": "사우디아라비아 에너지부, 전력망 강화에 1,266억 달러 이상 투자 계획"
+   "t": "UK govt proposes fee on all households to fund BBC",
+   "u": "https://www.arabnews.com/world/uk-govt-proposes-fee-on-all-households-to-fund-bbc-3016668",
+   "k": "영국 정부, BBC 자금 조달을 위해 모든 가구에 수수료 부과 제안"
   },
   {
    "s": "CNA",
@@ -106,15 +106,15 @@
   },
   {
    "s": "SCMP",
-   "t": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high",
-   "u": "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
-   "k": "엔비디아 주가가 사상 최고치에서 50% 하락한 후 투자자들이 기업 가치를 재평가하고 있습니다."
+   "t": "China’s NEV sector faces profitability squeeze despite booming exports: Goldman Sachs",
+   "u": "https://www.scmp.com/business/china-evs/article/3378298/chinas-nev-sector-faces-profitability-squeeze-despite-booming-exports-goldman-sachs",
+   "k": "중국의 NEV 부문, 수출 호황에도 불구하고 수익성 악화에 직면: 골드만삭스"
   },
   {
    "s": "Economic Times",
-   "t": "Gold bond turns Rs 1L investment into Rs 2.73L",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/173-return-on-sgb-premature-redemption-gold-bond-turns-rs-1-lakh-investment-into-rs-2-73-lakh/articleshow/136780479.cms",
-   "k": "금 채권, 10만 루피 투자액을 273만 루피로 변신"
+   "t": "Delhi NCR breaks into the world's top 10 AI cities",
+   "u": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/delhi-ncr-beats-beijing-mumbai-and-bengaluru-make-global-top-20-ai-cities/articleshow/136782186.cms",
+   "k": "델리 NCR, 세계 10대 AI 도시로 선정"
   },
   {
    "s": "CNN",
@@ -130,9 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "Tesco plans grocery deliveries by drone",
-   "u": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
-   "k": "Tesco, 드론을 이용한 식료품 배달 계획"
+   "t": "Government to propose £150 fee on all households to fund BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
+   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드 의무 수수료 부과를 제안할 예정"
   },
   {
    "s": "CNBC",
@@ -166,21 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Japan-Russia trade turnover rises by 20.56% to $710 mln in November",
-   "u": "https://tass.com/economy/2235951",
-   "k": "11월 일본-러시아 교역액, 20.56% 증가한 7억 1,000만 달러 기록"
+   "t": "Export of Russian LNG technologies to Alaska could form basis for cooperation in Arctic",
+   "u": "https://tass.com/economy/2235981",
+   "k": "러시아의 LNG 기술을 알래스카로 수출하는 것이 북극 지역 협력의 기반이 될 수 있음"
   },
   {
    "s": "Al Jazeera",
-   "t": "Should AI be shaped by faith?",
-   "u": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-   "k": "AI는 신앙에 의해 형성되어야 할까요?"
+   "t": "AI is opening a new frontier of exploitation in the Global South",
+   "u": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+   "k": "AI는 글로벌 사우스에서 새로운 착취의 영역을 열고 있습니다."
   },
   {
    "s": "Arab News",
-   "t": "Oil rebounds on US inventory draw, shipping tensions",
-   "u": "https://www.arabnews.com/energy/oil-rebounds-on-us-inventory-draw-shipping-tensions-3016659",
-   "k": "미국 재고 감소 및 해운 긴장으로 인한 유가 반등"
+   "t": "Saudi Energy plans over $126.6bn to bolster power grid",
+   "u": "https://www.arabnews.com/energy/saudi-energy-plans-over-1266bn-to-bolster-power-grid-3016664",
+   "k": "사우디아라비아 에너지부, 전력망 강화에 1,266억 달러 이상 투자 계획"
   }
  ]
 }
