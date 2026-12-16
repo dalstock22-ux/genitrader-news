@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:08:10+09:00",
+  "updated": "2026-12-17T04:38:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,20 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "삼성, 美에 'AI 반도체 턴키' 거점 구축…메모리 생산은 언급 안 했다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612174964i",
+      "published": "2026-12-17T02:07:46+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612174959i",
+      "published": "2026-12-17T01:21:04+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "AI 거품보다 무서운 사이버 공격…월가가 꼽은 내년 최대 리스크[월가 업&다운]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612174945i",
@@ -73,6 +87,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121648937",
       "published": "2026-12-16T22:57:36+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "중국인 반토막 난 일본…한국인 관광객 천만명 뚫었다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121648607",
+      "published": "2026-12-16T21:59:02+09:00"
     },
     {
       "category": "경제·증시",
@@ -101,6 +122,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121648221",
       "published": "2026-12-16T20:01:09+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "삼성 투자 美 기업, '암 진단 제품' FDA 승인…\"채혈로 암 찾는다\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121647927",
+      "published": "2026-12-16T19:16:17+09:00"
     },
     {
       "category": "해외시장",
@@ -171,6 +199,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121645051",
       "published": "2026-12-16T17:23:38+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"재초환 폐지하라\"…조합장들 한겨울 삭발까지",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121645081",
+      "published": "2026-12-16T17:23:30+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "토지거래허가 실거주 확인…서울시, 간편한 '휴대폰 인증'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121645061",
+      "published": "2026-12-16T17:22:53+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612162374i",
       "published": "2026-12-16T06:37:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "서울시, 청년 일하기 좋은 중소기업 42곳 신규 인증",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215165800004",
-      "published": "2026-12-16T06:00:10+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "서울시복지재단, 3년간 금융취약 청년 2천398명에 교육 지원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215173300004",
-      "published": "2026-12-16T06:00:05+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "한층 과감해진 시진핑, 힘 빠진 트럼프...中 과잉생산·환율조작 지적 못할 듯[이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612152090i",
-      "published": "2026-12-16T05:00:03+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'자율주행' 테슬라, 유럽 전역 달린다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121522141",
-      "published": "2026-12-16T01:23:24+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612162246i",
-      "published": "2026-12-16T00:21:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"유가 내려도 인플레 안 잡히네\"…11월 美근원생산자물가 4.9%↑",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612152230i",
-      "published": "2026-12-15T23:21:05+09:00"
     }
   ]
 }
