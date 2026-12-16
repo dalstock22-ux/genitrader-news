@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:38+09:00",
+ "updated": "2026-12-16T21:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,27 +22,27 @@
   },
   {
    "s": "CNBC",
-   "t": "Four state attorneys general sue leading AI companies over safety concerns",
+   "t": "Anthropic, OpenAI, Meta, SpaceX sued by four states over safety concerns",
    "u": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "k": "4개 주 법무장관, 안전 우려로 주요 AI 기업을 상대로 소송 제기"
+   "k": "안트로픽, OpenAI, 메타, 스페이스X, 안전 우려로 4개 주로부터 소송 제기당해"
   },
   {
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
   },
   {
    "s": "Guardian",
-   "t": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
-   "u": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
-   "k": "'제 자녀들도 보험 혜택을 잃었습니다': 트럼프의 메디케이드 삭감으로 의료 종사자들이 큰 타격을 입다"
+   "t": "UK inflation holds at 3.6% as interest rate decision looms – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
+   "k": "영국 인플레이션, 금리 결정이 다가오면서 3.6% 수준 유지 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
    "t": "The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.",
    "u": "https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c?mod=mw_rss_topstories",
-   "k": "기술적 분석의 '대부'는 주식 시장의 조정을 예상했습니다. 그가 지금 보고 있는 것은 그보다 더 심각합니다."
+   "k": "기술적 분석의 '대부'는 주식 시장의 조정을 예상했습니다. 지금 그가 보는 것은 그보다 더 심각합니다."
   },
   {
    "s": "Moscow Times",
@@ -54,13 +54,13 @@
    "s": "TASS",
    "t": "Crimea nationalizes over 6,100 properties of 550 individuals, companies since 2022",
    "u": "https://tass.com/politics/2236201",
-   "k": "크림, 2022년부터 550명의 개인 및 기업의 부동산 6,100건 이상 국유화"
+   "k": "크림, 2022년 이후 550명의 개인 및 기업의 부동산 6,100건 이상을 국유화"
   },
   {
    "s": "Al Jazeera",
    "t": "Tribal protesters demanding land and jobs storm India state parliament",
    "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의사당을 습격하다"
+   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의회를 습격하다"
   },
   {
    "s": "Arab News",
@@ -90,7 +90,7 @@
    "s": "Euronews",
    "t": "Qatar appears to restart nearly all undamaged LNG units as another tanker is hit in Hormuz",
    "u": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
-   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보인다."
+   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보입니다."
   },
   {
    "s": "MercoPress",
@@ -108,19 +108,13 @@
    "s": "SCMP",
    "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
    "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "k": "2026년 중국의 AI 투자 4배 증가, 자본 투자 1위 부문으로 금융을 제치다"
+   "k": "2026년 중국의 AI 투자액이 4배 증가하며 금융을 제치고 자본 투자 1위 부문으로 부상"
   },
   {
    "s": "Economic Times",
    "t": "What the India-EU FTA means for Indian exporters",
    "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-what-the-trade-deal-means-for-exporters-businesses-and-professionals-tariff-on-indian-goods-textiles-jewellery-cars-steel-tax-agriculture-export-import-trade/articleshow/136783957.cms",
    "k": "인도-EU FTA가 인도 수출업체에 미치는 영향"
-  },
-  {
-   "s": "CNN",
-   "t": "‘Keep it in your pants man’: Political strategist on Jensen Huang new revelations",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHF2VWhTMENhcGlXallCcFFSV29vTmVieUN2S284OEZLM1BnMlU1ODdhOWNicDJNd0Q4RHlBM0t5Qlp4ajZVNDJaM0dlVTY2b0lYdjQtbGxuT1hBWFBsZ0VaNUZFUF82ZnFzbFY4RGRXSW1vUGtBUW43NlloZ0lFQzUzNXdPVURRX1lTSk5RZHlvVTdHdi1sYkt6VjduV0JvOXlVaXN6d1dVYXdRYWd1Yi1ndF9pQ0gyTWFRQm1MaXJhME5NcF9v?oc=5",
-   "k": "'자제하세요, 형님': 젠슨 황의 새로운 폭로에 대한 정치 전략가의 의견"
   },
   {
    "s": "CNN",
@@ -138,7 +132,7 @@
    "s": "CNBC",
    "t": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
    "u": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
-   "k": "로리 매킬로이가 스페인에서 열리는 2031년 라이더컵 골프 코스를 설계합니다."
+   "k": "로리 매킬로이, 스페인에서 열리는 2031년 라이더컵 골프 코스 설계"
   },
   {
    "s": "CNBC",
@@ -148,39 +142,45 @@
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
+   "t": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
+   "u": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+   "k": "리사 낸디(Lisa Nandy)가 경쟁 당국의 우려에도 불구하고 BT의 TalkTalk 인수를 승인했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Can I ask for more severance pay? I’m scared they’ll just fire me.",
    "u": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
-   "k": "퇴직금을 더 달라고 요구하는 현명한 방법은 무엇인가요? 제가 두려워하는 것은 그들이 제안을 철회하고 그냥 저를 해고하는 것입니다."
+   "k": "퇴직금을 더 달라고 요청할 수 있나요? 그냥 해고당할까 봐 두렵습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
+   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
   },
   {
    "s": "TASS",
    "t": "Ukrainian battalion redeployed to Kharkov suffers heavy losses — Russian defense source",
    "u": "https://tass.com/politics/2236179",
-   "k": "우크라이나 대대가 하르키프로 재배치되면서 큰 피해를 입었다 — 러시아 국방부 소식통"
+   "k": "우크라이나 대대가 하르키프로 재배치되어 큰 피해를 입었다 — 러시아 국방부 소식통"
   },
   {
    "s": "Al Jazeera",
    "t": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
    "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-   "k": "영국, 러시아를 에너지 부문 사이버 공격 혐의로 고발: 사이버 공격이 증가하고 있나요?"
+   "k": "영국, 러시아를 에너지 부문 사이버 공격 가해자로 지목: 사이버 공격이 증가하고 있나?"
   },
   {
    "s": "Arab News",
    "t": "Lebanon’s economy could shrink 10% in 2026, minister warns",
    "u": "https://www.arabnews.com/business/lebanons-economy-could-shrink-10-in-2026-minister-warns-3016687",
    "k": "레바논 경제, 2026년 10% 위축 가능성 - 장관 경고"
+  },
+  {
+   "s": "CNA",
+   "t": "Cybersecurity company Cyera valued at $20 billion in latest funding round",
+   "u": "https://www.channelnewsasia.com/business/cybersecurity-company-cyera-valued-20-billion-in-latest-funding-round-6720466",
+   "k": "사이버 보안 기업 Cyera, 최근 투자 유치 라운드에서 기업 가치 200억 달러 평가받아"
   }
  ]
 }
