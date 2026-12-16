@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-16T15:38+09:00",
+ "updated": "2026-12-16T15:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "MacKenzie Scott donates record $1 billion to Feeding America, as food banks face rising demand",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0xmOS1iQXU5VzQyRVZzUWVoa0JfWWMyVVV0ZW1Zcm9aUEJBbmxyUzR6cURQNkh3M0tQekFwLWtSZkFqWGVnZDczSkJ0YTNDZmFzcllkWHFDM3d1bFF1anJhOXBoclJxbmc5RTJLVjlBS0RDTzZCb0xTd2J0RU80aklTNHFpeUd1MmJzRjZxVnpHUnhpZXhzTzRyLW9CNnM0Q3VITGxSRmRtWE1wbjE1dGVKdUI1a1gydXhYS3dlQjh4X2Jhb2pnQVBXVzdfU1U?oc=5",
-   "k": "푸드 뱅크의 수요가 증가함에 따라 매켄지 스콧이 Feeding America에 사상 최대 규모인 10억 달러를 기부했습니다."
+   "t": "Kaitlan Collins pushes Trump on corruption concerns",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzJ0TzMwdkVzay1kbXJuSGRzMFlzeW43aVhhYURHamNhZExBb2d6a21pU00zbFZlZUc3TmloQVVSZlVFblhQZkxJREstVEd3S3ZPQTN1WTlfdU9oS1JqVmJ5N3dUaHRFTXRrTDBkRDBlQnNhbk5pWGo3REJHM1laWGRFcEk4R2V4Sl8zTUVnZlBrMy01TnFaMk9RTFUxUXMxWnRKMkpGNTJobjM2bmZRcmc4UTdGQmlENGlmYTVhaHo?oc=5",
+   "k": "케itl란 콜린스가 트럼프에게 부패 우려에 대해 질문을 던집니다."
   },
   {
    "s": "CNN",
    "t": "The one real, significant shift from Trump’s G20 summit",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
+   "k": "트럼프 대통령의 G20 정상회담에서 나타난 유일하고도 중요한 변화"
   },
   {
    "s": "BBC",
    "t": "Government to propose mandatory £150 fee on all households to fund BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드 의무 수수료 부과를 제안할 예정"
+   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드의 의무 수수료를 부과하는 방안을 제안할 예정"
   },
   {
    "s": "BBC",
@@ -36,13 +36,13 @@
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
+   "t": "London tube drivers’ strike called off after last-minute talks",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
+   "k": "런던 지하철 기관사 파업, 막바지 협상 후 철회"
   },
   {
    "s": "MarketWatch",
@@ -60,7 +60,7 @@
    "s": "TASS",
    "t": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
    "u": "https://tass.com/world/2235877",
-   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인을 EU에 돌린다고 밝혀"
+   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인은 EU에 있다고 주장"
   },
   {
    "s": "Al Jazeera",
@@ -90,7 +90,7 @@
    "s": "Bangkok Post",
    "t": "Chevron appoints new Thailand president",
    "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president",
-   "k": "셰브론, 신임 태국 사장 임명"
+   "k": "셰브론, 새로운 태국 사장 임명"
   },
   {
    "s": "Euronews",
@@ -118,15 +118,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold investors, hold on! WGC has a ‘reality check’",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/hang-in-there-world-gold-council-chief-david-tait-on-gold-strategy-for-investors-a-budget-message-for-sitharaman/articleshow/136778205.cms",
-   "k": "금 투자자 여러분, 잠시만요! WGC가 ‘현실 점검’을 실시합니다"
+   "t": "Bengaluru TCS techie beaten over road dispute",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/bengaluru-tcs-techie-asks-cab-auto-drivers-to-clear-road-drivers-assault-him-with-stone-iron-rod-video-goes-viral/articleshow/136777982.cms",
+   "k": "벵갈루루 TCS 기술자, 도로 분쟁으로 폭행당해"
   },
   {
    "s": "CNN",
-   "t": "Hennepin County Attorney: We hope the federal agent charged in Alex Pretti shooting 'volunteers to turn himself in'",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbC00WGV4dmN2cENMekw1bUxrNmpjYWdWM2JTd08zakJ6NmZVc2NxdTQ2aUQ1T19GM1hjSDlzVU5RYXE3ZGdXM1NzblMzb05jYk54M1JJdkwzMDdfNkxNZFA3QzhCOHVNWTNUZDQ5b1lpaktscFV0T3ZGSnpNZy1rM1hqRkNoaFBoZE44?oc=5",
-   "k": "헤너핀 카운티 검사: 우리는 알렉스 프레티 총격 사건으로 기소된 연방 요원이 '자진 출두'하기를 바랍니다."
+   "t": "MacKenzie Scott donates record $1 billion to Feeding America, as food banks face rising demand",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0xmOS1iQXU5VzQyRVZzUWVoa0JfWWMyVVV0ZW1Zcm9aUEJBbmxyUzR6cURQNkh3M0tQekFwLWtSZkFqWGVnZDczSkJ0YTNDZmFzcllkWHFDM3d1bFF1anJhOXBoclJxbmc5RTJLVjlBS0RDTzZCb0xTd2J0RU80aklTNHFpeUd1MmJzRjZxVnpHUnhpZXhzTzRyLW9CNnM0Q3VITGxSRmRtWE1wbjE1dGVKdUI1a1gydXhYS3dlQjh4X2Jhb2pnQVBXVzdfU1U?oc=5",
+   "k": "푸드 뱅크에 대한 수요가 증가함에 따라 매켄지 스콧이 Feeding America에 사상 최대 규모인 10억 달러를 기부했습니다."
   },
   {
    "s": "BBC",
@@ -138,7 +138,7 @@
    "s": "CNBC",
    "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
    "u": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "k": "SEC, WisdomTree에 주요 미국 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
+   "k": "SEC, WisdomTree에 미국 주요 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 화석 연료 수요가 2035년까지 감소하지 않을 것으로 예측하며 생산에 다시 집중"
   },
   {
    "s": "MarketWatch",
@@ -162,7 +162,7 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
+   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
   },
   {
    "s": "TASS",
