@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-16T16:40+09:00",
+ "updated": "2026-12-16T17:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Attorney for Alex Pretti’s family: ‘this was a murder’",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0hMMVpENU8tNzh5d2Jsa2xMOXI4ay1BZ3UwUUhibFV6MlBXZUN5WVlYMGlyRWRBOVo3emRqemlQVHVQUTBRZnV0LTl5QnNwYndmNlhiX0s0dUJoQ2haNFNWYzZIQjJEUU1PSXNURG92UnNvMGRBZjJ4c2FrTWVtVlJac3pDT0xaSWktdGN1NVpucHpqNzR0bUpLYzc1eDh0R0E?oc=5",
-   "k": "알렉스 프레티(Alex Pretti)의 가족을 대리하는 변호사: '이것은 살인이었습니다'"
-  },
-  {
-   "s": "CNN",
-   "t": "The one real, significant shift from Trump’s G20 summit",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회담에서 나타난 유일하고도 중요한 변화"
+   "t": "US proposes $6 billion military sale to Libya, sparking ‘deep concerns’ over misuse",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
+   "k": "미국, 리비아에 60억 달러 규모의 군사 판매 제안으로 '심각한 우려' 야기"
   },
   {
    "s": "BBC",
    "t": "Government to propose £150 fee on all households to fund BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드의 의무 수수료를 부과하는 방안을 제안할 예정"
+   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드 의무 수수료 부과를 제안할 예정"
   },
   {
    "s": "BBC",
@@ -28,21 +22,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-   "u": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-   "k": "소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이며 주식 매도세가 채권 수요를 견인"
+   "t": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "k": "신화통신, 트럼프 대통령이 시 주석에게 미국이 중국에 더 많은 반도체를 수출할 의향이 있다고 말했다고 보도"
   },
   {
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
-   "t": "UK inflation holds at 3.6% as interest rate decision looms – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
-   "k": "영국 인플레이션, 금리 결정이 다가오면서 3.6% 수준 유지 – 비즈니스 라이브"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
@@ -58,21 +52,21 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stocks up as main trading session opens",
-   "u": "https://tass.com/economy/2235943",
-   "k": "주요 거래 세션 개장과 함께 러시아 주식 상승"
+   "t": "Defense industrial, energy sites in Kiev, Kharkov: targets of overnight Russian strike",
+   "u": "https://tass.com/politics/2235949",
+   "k": "키예프, 하르키프의 방위 산업 및 에너지 시설: 러시아의 야간 공습 목표"
   },
   {
    "s": "Al Jazeera",
-   "t": "Should AI be shaped by faith?",
-   "u": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-   "k": "AI는 신앙에 의해 형성되어야 할까요?"
+   "t": "AI is opening a new frontier of exploitation in the Global South",
+   "u": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+   "k": "AI는 글로벌 사우스에서 새로운 착취의 영역을 열고 있습니다."
   },
   {
    "s": "Arab News",
-   "t": "Oil rebounds on US inventory draw, shipping tensions",
-   "u": "https://www.arabnews.com/energy/oil-rebounds-on-us-inventory-draw-shipping-tensions-3016659",
-   "k": "미국 재고 감소 및 해운 긴장으로 인한 유가 반등"
+   "t": "Saudi Energy plans over $126.6bn to bolster power grid",
+   "u": "https://www.arabnews.com/energy/saudi-energy-plans-over-1266bn-to-bolster-power-grid-3016664",
+   "k": "사우디아라비아 에너지부, 전력망 강화에 1,266억 달러 이상 투자 계획"
   },
   {
    "s": "CNA",
@@ -88,15 +82,15 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Chevron appoints new Thailand president",
-   "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president",
-   "k": "셰브론, 새로운 태국 사장 임명"
+   "t": "Australia’s Woolworths suspends online shopping after hack",
+   "u": "https://www.bangkokpost.com/business/general/3373499/australias-woolworths-suspends-online-shopping-after-hack",
+   "k": "호주의 울워스, 해킹 후 온라인 쇼핑 중단"
   },
   {
    "s": "Euronews",
-   "t": "Europe's deforestation rule will raise grocery bills, not protect forests",
-   "u": "https://www.euronews.com/2026/12/16/europes-deforestation-rule-will-raise-grocery-bills-not-protect-forests",
-   "k": "유럽의 산림 파괴 규제는 식료품 비용을 인상시킬 뿐 산림을 보호하지 못할 것입니다."
+   "t": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
+   "u": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
+   "k": "황 CEO의 추가 스캔들 보도에 엔비디아 주가, 최고치 대비 50% 하락"
   },
   {
    "s": "MercoPress",
@@ -112,33 +106,39 @@
   },
   {
    "s": "SCMP",
-   "t": "Why China’s 10-year bond yield has fallen to a record low",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low",
-   "k": "중국의 10년 만기 국채 수익률이 사상 최저치로 하락한 이유"
+   "t": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high",
+   "u": "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
+   "k": "엔비디아 주가가 사상 최고치에서 50% 하락한 후 투자자들이 기업 가치를 재평가하고 있습니다."
   },
   {
    "s": "Economic Times",
    "t": "Gold bond turns Rs 1L investment into Rs 2.73L",
    "u": "https://economictimes.indiatimes.com/wealth/invest/173-return-on-sgb-premature-redemption-gold-bond-turns-rs-1-lakh-investment-into-rs-2-73-lakh/articleshow/136780479.cms",
-   "k": "금 채권, 10만 루피 투자액을 273만 루피로 불려"
+   "k": "금 채권, 10만 루피 투자액을 273만 루피로 변신"
   },
   {
    "s": "CNN",
-   "t": "Kaitlan Collins pushes Trump on corruption concerns",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzJ0TzMwdkVzay1kbXJuSGRzMFlzeW43aVhhYURHamNhZExBb2d6a21pU00zbFZlZUc3TmloQVVSZlVFblhQZkxJREstVEd3S3ZPQTN1WTlfdU9oS1JqVmJ5N3dUaHRFTXRrTDBkRDBlQnNhbk5pWGo3REJHM1laWGRFcEk4R2V4Sl8zTUVnZlBrMy01TnFaMk9RTFUxUXMxWnRKMkpGNTJobjM2bmZRcmc4UTdGQmlENGlmYTVhaHo?oc=5",
-   "k": "케itl란 콜린스가 트럼프에게 부패 우려에 대해 질문을 던집니다."
+   "t": "‘Keep it in your pants man’: Political strategist on Jensen Huang new revelations",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHF2VWhTMENhcGlXallCcFFSV29vTmVieUN2S284OEZLM1BnMlU1ODdhOWNicDJNd0Q4RHlBM0t5Qlp4ajZVNDJaM0dlVTY2b0lYdjQtbGxuT1hBWFBsZ0VaNUZFUF82ZnFzbFY4RGRXSW1vUGtBUW43NlloZ0lFQzUzNXdPVURRX1lTSk5RZHlvVTdHdi1sYkt6VjduV0JvOXlVaXN6d1dVYXdRYWd1Yi1ndF9pQ0gyTWFRQm1MaXJhME5NcF9v?oc=5",
+   "k": "'자제하세요, 형님': 젠슨 황의 새로운 폭로에 대한 정치 전략가의 의견"
+  },
+  {
+   "s": "CNN",
+   "t": "The one real, significant shift from Trump’s G20 summit",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
+   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
   },
   {
    "s": "BBC",
-   "t": "The key questions Lutnick could face over Nvidia scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-   "k": "럿닉 장관이 엔비디아 스캔들과 관련해 직면할 수 있는 주요 질문"
+   "t": "Tesco plans grocery deliveries by drone",
+   "u": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+   "k": "Tesco, 드론을 이용한 식료품 배달 계획"
   },
   {
    "s": "CNBC",
-   "t": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "u": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "k": "소식통에 따르면, 엔비디아의 황 CEO가 더 많은 외국인과 불륜 관계를 맺었다고 인정했다고 합니다."
+   "t": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+   "u": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "k": "주식 매도세로 채권 수요가 증가하면서 소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이고 있습니다."
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Travelodge branded ‘uncharitable’ after axing bookings for rough sleepers in UK",
-   "u": "https://www.theguardian.com/society/2026/dec/16/travelodge-axes-bookings-rough-sleepers-uk",
-   "k": "영국에서 노숙자들의 예약을 취소한 Travelodge, '비인도적'이라는 비난을 받다"
+   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
   },
   {
    "s": "MarketWatch",
@@ -162,25 +162,25 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
-   "t": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
-   "u": "https://tass.com/world/2235877",
-   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인은 EU에 있다고 주장"
+   "t": "Japan-Russia trade turnover rises by 20.56% to $710 mln in November",
+   "u": "https://tass.com/economy/2235951",
+   "k": "11월 일본-러시아 교역액, 20.56% 증가한 7억 1,000만 달러 기록"
   },
   {
    "s": "Al Jazeera",
-   "t": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-   "u": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-   "k": "앨버니지 총리가 AI 안전 장치를 촉구하는 가운데 호주, 사이버 공격 물결 조사"
+   "t": "Should AI be shaped by faith?",
+   "u": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+   "k": "AI는 신앙에 의해 형성되어야 할까요?"
   },
   {
    "s": "Arab News",
-   "t": "Trump open to AI guardrails, but only with China as other leaders voice concerns",
-   "u": "https://www.arabnews.com/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns-3016650",
-   "k": "트럼프, AI 가드레일에 대해 개방적이지만 중국만 해당, 다른 지도자들은 우려 표명"
+   "t": "Oil rebounds on US inventory draw, shipping tensions",
+   "u": "https://www.arabnews.com/energy/oil-rebounds-on-us-inventory-draw-shipping-tensions-3016659",
+   "k": "미국 재고 감소 및 해운 긴장으로 인한 유가 반등"
   }
  ]
 }
