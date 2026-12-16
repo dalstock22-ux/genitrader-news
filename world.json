@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:26+09:00",
+ "updated": "2026-12-17T05:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
-   "u": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
-   "k": "Salesforce 매도 의견에 동의하지 않는 이유 — 그리고 시장이 이 수준을 유지할 수 있을지 여부"
+   "t": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "u": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "k": "트럼프는 가상화폐로 큰돈을 벌었습니다. 이제 수십억 달러에 달하는 가문의 재산이 사라지고 있습니다."
   },
   {
    "s": "CNBC",
@@ -58,15 +58,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
-   "u": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
-   "k": "비용이 증가함에 따라 영국인들은 번햄 시장의 10개년 계획이 AI에 과도하게 집중될 것을 우려하고 있습니다."
+   "t": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+   "u": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+   "k": "교황 레오 13세, 이스라엘 대통령과의 통화에서 가자지구와 요르단강 서안지구에 대한 우려를 표명"
   },
   {
    "s": "Arab News",
-   "t": "Fatality rate in Congo’s Ebola outbreak reaches 50 percent",
-   "u": "https://www.arabnews.com/world/fatality-rate-in-congos-ebola-outbreak-reaches-50-percent-3016745",
-   "k": "콩고 에볼라 유행의 치사율이 50%에 달함"
+   "t": "Google to pay $1 bn penalty, let schools turn off AI search features",
+   "u": "https://www.arabnews.com/media/google-to-pay-1-bn-penalty-let-schools-turn-off-ai-search-features-3016759",
+   "k": "Google, 10억 달러의 벌금 납부 및 학교의 AI 검색 기능 비활성화 허용"
   },
   {
    "s": "CNA",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli forces raid school, detain students in occupied West Bank",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-   "k": "이스라엘군, 점령지 서안지구 학교 급습해 학생들 구금"
+   "t": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+   "u": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+   "k": "비용이 증가함에 따라 영국인들은 번햄 시장의 10개년 계획이 AI에 과도하게 집중될 것을 우려하고 있습니다."
   }
  ]
 }
