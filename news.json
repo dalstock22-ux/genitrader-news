@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:07:59+09:00",
+  "updated": "2026-12-16T10:11:40+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -62,6 +62,27 @@
     },
     {
       "category": "경제·증시",
+      "title": "[특징주] 은행주, '고금리 따른 신용위험' 부각에 이틀째 약세",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216060200008",
+      "published": "2026-12-16T09:58:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "내년 크레딧 만기 523조원…'특은채·A+회사채' 차환 시험대",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216053200008",
+      "published": "2026-12-16T09:56:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日국채 사들이는 외국인…장기금리 7개월 만에 최저",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612162374i",
+      "published": "2026-12-16T06:37:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "서울시, 청년 일하기 좋은 중소기업 42곳 신규 인증",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261215165800004",
@@ -107,7 +128,7 @@
       "title": "美 생산자물가 5개월만에 하락세…전월 대비 0.1% 내려",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612152218i",
-      "published": "2026-12-15T23:02:41+09:00"
+      "published": "2026-12-15T23:02:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -205,7 +226,7 @@
       "title": "내년 단독주택 공시가격 2.8% 오른다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121519861",
-      "published": "2026-12-15T17:51:43+09:00"
+      "published": "2026-12-15T17:51:00+09:00"
     },
     {
       "category": "부동산",
@@ -261,7 +282,7 @@
       "title": "수도권 중위 전셋값 3억 돌파",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121517891",
-      "published": "2026-12-15T17:24:19+09:00"
+      "published": "2026-12-15T17:24:00+09:00"
     },
     {
       "category": "부동산",
@@ -304,27 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612150411i",
       "published": "2026-12-15T12:28:42+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "도로·공원·주택에 담긴 68년의 이야기…HS화성 브랜딩북 발간",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612150734i",
-      "published": "2026-12-15T11:27:23+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울시, 5년간 정비구역 214곳 지정…31만 가구 착공 기반 마련",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612150666i",
-      "published": "2026-12-15T11:18:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "내년 단독주택 공시가 2.83% 오른다…5년 만에 최대폭",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612150520i",
-      "published": "2026-12-15T11:00:00+09:00"
     }
   ]
 }
