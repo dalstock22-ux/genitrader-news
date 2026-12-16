@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T23:38+09:00",
+ "updated": "2026-12-16T23:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Meta is making it harder for teens to endlessly scroll on Instagram",
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0hhNndJWWNGZmUxdU9EYnYwaUNMMU1OY2pteERXcGtUQkhBMk5YaHFDN21uV3dlQ1RLZTRqRHluUjFyd3NQeUlseUxuaXI5a2c4UlBDS2tEUXJOZzQ2d2dlTTh4cEJSZWtjMXVLTE1oQVRUSkhTV1p2ZEgtMnFxQzFRMA?oc=5",
-   "k": "Meta, 청소년이 Instagram에서 무한 스크롤하는 것을 더욱 어렵게 만들고 있습니다."
+   "k": "Meta, 청소년이 Instagram에서 무한 스크롤하는 것을 더 어렵게 만들고 있습니다."
   },
   {
    "s": "BBC",
@@ -18,31 +18,31 @@
    "s": "BBC",
    "t": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
    "u": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
-   "k": "카가메 대통령, 르완다 신임 광업부 장관에 대한 EU의 제재에 반발"
+   "k": "카가메 대통령, 르완다 신임 광물자원부 장관에 대한 EU의 제재에 반발"
   },
   {
    "s": "CNBC",
    "t": "Apple is capping Siri AI just as it gives users more reasons to try it",
    "u": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-   "k": "Apple, 사용자에게 Siri AI를 사용해 봐야 할 이유를 더 많이 제시하면서도 Siri AI에 한계를 두다"
+   "k": "Apple, 사용자에게 Siri AI를 사용해 볼 이유를 더 많이 제공하면서도 Siri AI에 한계를 두다"
   },
   {
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
   },
   {
    "s": "Guardian",
-   "t": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
-   "u": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
-   "k": "'제 자녀들도 보험 혜택을 잃었습니다': 트럼프의 메디케이드 삭감으로 의료 종사자들이 큰 타격을 입다"
+   "t": "UK inflation holds at 3.6% as interest rate decision looms – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
+   "k": "영국 인플레이션, 금리 결정이 다가오면서 3.6% 수준 유지 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
    "t": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
    "u": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-   "k": "애널리스트, \"Microsoft, Apple, Alphabet은 AI 시대를 위한 새로운 배당 전략이 필요하다\"고 말함"
+   "k": "애널리스트는 Microsoft, Apple 및 Alphabet이 AI 시대를 위한 새로운 배당금 전략이 필요하다고 말합니다."
   },
   {
    "s": "Moscow Times",
@@ -54,13 +54,13 @@
    "s": "TASS",
    "t": "G20 needs to continue playing role of leading economic forum — Russian Foreign Ministry",
    "u": "https://tass.com/politics/2236317",
-   "k": "G20, 주요 경제 포럼으로서의 역할 계속 수행해야 — 러시아 외무부"
+   "k": "G20, 주요 경제 포럼으로서의 역할 계속해야 — 러시아 외무부"
   },
   {
    "s": "Al Jazeera",
    "t": "Tribal protesters demanding land and jobs storm India state parliament",
    "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의사당을 습격하다"
+   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의회를 습격하다"
   },
   {
    "s": "Arab News",
@@ -108,7 +108,7 @@
    "s": "SCMP",
    "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
    "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "k": "2026년 중국의 AI 투자 4배 증가, 자본 투자 1위 부문으로 금융을 제치다"
+   "k": "2026년 중국의 AI 투자액이 4배 증가하며 금융을 제치고 자본 투자 1위 부문으로 부상"
   },
   {
    "s": "Economic Times",
@@ -142,9 +142,9 @@
   },
   {
    "s": "Guardian",
-   "t": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-   "u": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "k": "연구 결과에 따르면, 새로운 가스 발전 미국 데이터 센터는 독일의 연간 배출량과 맞먹는 배출량을 추가할 수 있습니다."
+   "t": "Tesco to test delivering groceries to shoppers’ homes by drone",
+   "u": "https://www.theguardian.com/business/2026/dec/16/tesco-drone-delivery-test",
+   "k": "Tesco, 드론을 이용한 식료품 배달 서비스 테스트 예정"
   },
   {
    "s": "MarketWatch",
@@ -156,7 +156,7 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
+   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
   },
   {
    "s": "TASS",
@@ -168,7 +168,7 @@
    "s": "Al Jazeera",
    "t": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
    "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-   "k": "영국, 러시아를 에너지 부문 사이버 공격 혐의로 고발: 사이버 공격이 증가하고 있나요?"
+   "k": "영국, 러시아를 에너지 부문 사이버 공격 가해자로 지목: 사이버 공격이 증가하고 있나?"
   },
   {
    "s": "Arab News",
@@ -180,7 +180,7 @@
    "s": "CNA",
    "t": "Databricks valued at $236 billion in latest funding round",
    "u": "https://www.channelnewsasia.com/business/databricks-valued-236-billion-in-latest-funding-round-6720701",
-   "k": "Databricks, 최근 투자 유치 라운드에서 기업 가치 2,360억 달러 평가받아"
+   "k": "Databricks, 최근 투자 유치 라운드에서 기업 가치 2,360억 달러 평가"
   }
  ]
 }
