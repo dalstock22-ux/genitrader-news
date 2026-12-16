@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T13:40+09:00",
+ "updated": "2026-12-16T14:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "MacKenzie Scott donates record $1 billion to Feeding America, as food banks face rising demand",
    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0xmOS1iQXU5VzQyRVZzUWVoa0JfWWMyVVV0ZW1Zcm9aUEJBbmxyUzR6cURQNkh3M0tQekFwLWtSZkFqWGVnZDczSkJ0YTNDZmFzcllkWHFDM3d1bFF1anJhOXBoclJxbmc5RTJLVjlBS0RDTzZCb0xTd2J0RU80aklTNHFpeUd1MmJzRjZxVnpHUnhpZXhzTzRyLW9CNnM0Q3VITGxSRmRtWE1wbjE1dGVKdUI1a1gydXhYS3dlQjh4X2Jhb2pnQVBXVzdfU1U?oc=5",
-   "k": "푸드 뱅크에 대한 수요가 증가함에 따라 매켄지 스콧이 Feeding America에 사상 최대 규모인 10억 달러를 기부했습니다."
+   "k": "푸드 뱅크의 수요가 증가함에 따라 매켄지 스콧이 Feeding America에 사상 최대 규모인 10억 달러를 기부했습니다."
   },
   {
    "s": "BBC",
@@ -30,13 +30,13 @@
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
-   "t": "London tube drivers’ strike called off after last-minute talks",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
-   "k": "런던 지하철 기관사 파업, 막바지 협상 후 철회"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
@@ -54,13 +54,13 @@
    "s": "TASS",
    "t": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
    "u": "https://tass.com/world/2235877",
-   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인은 EU에 있다고 주장"
+   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인을 EU에 돌린다고 밝혀"
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-   "k": "트럼프, G20 마지막 연설에서 젤렌스키 비판 및 중국 AI 언급"
+   "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+   "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+   "k": "기술 기업들이 우크라이나 전쟁을 위한 러시아의 모집 캠페인을 적발했다고 밝혔습니다."
   },
   {
    "s": "Arab News",
@@ -76,15 +76,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Unpaid salaries and CPF arrears: What options are available for workers in Singapore",
-   "u": "https://www.straitstimes.com/business/unpaid-salaries-and-cpf-arrears-what-options-are-available-for-workers-in-singapore",
-   "k": "미지급 급여 및 CPF 체납금: 싱가포르 근로자가 선택할 수 있는 옵션"
+   "t": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
+   "u": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
+   "k": "대만의 TSMC, 텍사스에 226억 달러 규모의 반도체 공장 부지 선정"
   },
   {
    "s": "Bangkok Post",
    "t": "Chevron appoints new Thailand president",
    "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president",
-   "k": "셰브론, 새로운 태국 사장 임명"
+   "k": "셰브론, 신임 태국 사장 임명"
   },
   {
    "s": "Euronews",
@@ -96,7 +96,7 @@
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
+   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
   },
   {
    "s": "Buenos Aires Times",
@@ -106,9 +106,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Big Short’s Michael Burry: China tech firms valued lower than even Depression-era stocks",
-   "u": "https://www.scmp.com/business/china-business/article/3378252/big-shorts-michael-burry-china-tech-firms-valued-lower-even-depression-era-stocks",
-   "k": "빅쇼트의 마이클 버리: 중국 IT 기업의 가치는 대공황 시대의 주식보다도 낮다"
+   "t": "Citadel Securities CEO joins Wall Street, crypto calls for justice over slain Chinese chef",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378250/citadel-securities-ceo-joins-wall-street-crypto-calls-justice-over-slain-chinese-chef",
+   "k": "Citadel Securities CEO, 월스트리트에 합류. 암호화폐 업계, 살해된 중국인 셰프에 대한 정의 실현 촉구"
   },
   {
    "s": "Economic Times",
@@ -118,27 +118,21 @@
   },
   {
    "s": "CNN",
-   "t": "Hennepin County Attorney: We hope the federal agent charged in Alex Pretti shooting 'volunteers to turn himself in'",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbC00WGV4dmN2cENMekw1bUxrNmpjYWdWM2JTd08zakJ6NmZVc2NxdTQ2aUQ1T19GM1hjSDlzVU5RYXE3ZGdXM1NzblMzb05jYk54M1JJdkwzMDdfNkxNZFA3QzhCOHVNWTNUZDQ5b1lpaktscFV0T3ZGSnpNZy1rM1hqRkNoaFBoZE44?oc=5",
-   "k": "헤너핀 카운티 검사: 우리는 알렉스 프레티 총격 사건과 관련해 기소된 연방 요원이 '자진 출두'하기를 바랍니다."
-  },
-  {
-   "s": "CNN",
    "t": "Beyond Wall Street: how an AI bust could hurt jobs and communities",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkU2alFPY0s4MEZwbzRFVTM4RFhQTl8xZFhHNTlDYU1yazc0WFMtbF9za0JFWWEySmlCRFZqZF9ZUGZEUHN6Uzlra2hjc2tOVXVTN2N1OGlIY2tZb05HLUxHNnFJV1Y1czlhdS1Dd0NtRWtHMXFPVWg0c0hENWNRRXhycDRyQV9ob2Nnek1lUQ?oc=5",
-   "k": "월스트리트를 넘어: AI 거품 붕괴가 일자리와 지역사회에 미칠 수 있는 영향"
+   "k": "월스트리트 너머: AI 거품 붕괴가 일자리와 지역사회에 미칠 수 있는 영향"
   },
   {
    "s": "BBC",
    "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
    "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "k": "감독 기관의 실수로 인해 자동차 금융 보상 제도가 폐지됨"
+   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
   },
   {
    "s": "CNBC",
    "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
    "u": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "k": "SEC, WisdomTree에 미국 주요 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
+   "k": "SEC, WisdomTree에 주요 미국 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
   },
   {
    "s": "CNBC",
@@ -148,9 +142,9 @@
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 화석 연료 수요가 2035년까지 감소하지 않을 것으로 예측하며 생산에 다시 집중"
+   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
   },
   {
    "s": "MarketWatch",
@@ -162,7 +156,7 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
@@ -172,15 +166,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Protesters target British company with links to Israeli arms firm",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
-   "k": "시위대가 이스라엘 무기 회사와 연계된 영국 회사를 겨냥하다"
+   "t": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+   "k": "트럼프, G20 마지막 연설에서 젤렌스키 비판 및 중국 AI 언급"
   },
   {
    "s": "Arab News",
    "t": "Trump says had to back Nvidia CEO to avoid financial crisis",
    "u": "https://www.arabnews.com/world/trump-says-had-to-back-nvidia-ceo-to-avoid-financial-crisis-3016633",
    "k": "트럼프, 금융 위기 방지를 위해 엔비디아 CEO를 지지해야 했다고 밝혀"
+  },
+  {
+   "s": "CNA",
+   "t": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI",
+   "u": "https://www.channelnewsasia.com/world/g20-takeaways-donald-trump-russia-xi-jinping-ai-6718751",
+   "k": "G20 주요 내용: 러시아에 대한 지원, 시진핑 주석에 대한 따뜻한 환영, AI 관련 진전 미미"
   }
  ]
 }
