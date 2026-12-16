@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+09:00",
+ "updated": "2026-12-17T03:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,15 +28,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-   "u": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-   "k": "제프리스, AI '권리장전' 발표... 민주당의 기술 규제 계획 제시"
+   "t": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "u": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "k": "트럼프는 가상화폐로 큰돈을 벌었습니다. 이제 수십억 달러에 달하는 가문의 재산이 사라지고 있습니다."
   },
   {
    "s": "CNBC",
-   "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
+   "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
   },
   {
    "s": "Guardian",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "OPEC Secretary General does not expect global oil market surplus in 2027",
-   "u": "https://tass.com/economy/2236467",
-   "k": "OPEC 사무총장, 2027년 세계 석유 시장의 공급 과잉을 예상하지 않음"
+   "t": "Russian stock market closed in the green — market data",
+   "u": "https://tass.com/economy/2236485",
+   "k": "러시아 주식 시장, 상승세로 마감 — 시장 데이터"
   },
   {
    "s": "Al Jazeera",
@@ -70,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Pope Leo tells Israeli president of his concern for Gaza and West Bank",
-   "u": "https://www.arabnews.com/world/pope-leo-tells-israeli-president-of-his-concern-for-gaza-and-west-bank-3016737",
-   "k": "교황 레오 13세, 이스라엘 대통령에게 가자 지구와 요르단강 서안에 대한 우려를 표명"
+   "t": "Fatality rate in Congo’s Ebola outbreak reaches 50 percent",
+   "u": "https://www.arabnews.com/world/fatality-rate-in-congos-ebola-outbreak-reaches-50-percent-3016745",
+   "k": "콩고 에볼라 유행의 치사율이 50%에 달함"
   },
   {
    "s": "CNA",
-   "t": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports",
-   "u": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
-   "k": "블룸버그 뉴스에 따르면, Anthropic이 Nvidia 칩을 구매하기 위해 170억 달러 규모의 자금 조달을 논의 중이라고 합니다."
+   "t": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+   "u": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171",
+   "k": "제프리스 하원의장 내정자, AI 안전성 의무 테스트 지지"
   },
   {
    "s": "Straits Times",
@@ -118,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "India Inc sees big gains from EU trade pact",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-to-boost-exports-investments-and-technology-partnerships-industry/articleshow/136798002.cms",
-   "k": "인도 기업, EU 무역 협정으로 큰 이익 기대"
+   "t": "Jeanine Pirro's debanking report names top US banks",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/jeanine-pirro-releases-debanking-report-names-jpmorgan-capital-one-bank-of-america-wells-fargo-can-a-bank-close-your-account-over-your-politics-and-what-can-you-do/articleshow/136799197.cms",
+   "k": "자닌 피로(Jeanine Pirro)의 디뱅킹(Debanking) 보고서에 미국 주요 은행 명명"
   },
   {
    "s": "CNN",
@@ -142,15 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-   "u": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "k": "대법원, E. 진 캐럴 사건에서 트럼프에 대한 8,300만 달러 배상 판결에 대한 항소 심리 예정"
-  },
-  {
-   "s": "CNBC",
-   "t": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-   "u": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-   "k": "예측 시장은 S&P 500 지수가 연말에 상승세를 보일 가능성이 낮다고 보고 있습니다."
+   "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
@@ -172,15 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Kyrgyzstan eyes stronger energy partnership with Russia — authorities",
-   "u": "https://tass.com/economy/2236459",
-   "k": "키르기스스탄, 러시아와의 에너지 파트너십 강화 모색 — 당국"
+   "t": "OPEC Secretary General denies rumors about Iraq’s exit from organization",
+   "u": "https://tass.com/economy/2236481",
+   "k": "OPEC 사무총장, 이라크의 OPEC 탈퇴설 부인"
   },
   {
    "s": "Al Jazeera",
    "t": "US states seek moratorium on AI development without safeguards",
    "u": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
    "k": "미국 주 정부, 안전 장치 없는 AI 개발에 대한 유예 조치 모색"
+  },
+  {
+   "s": "Arab News",
+   "t": "Pope Leo tells Israeli president of his concern for Gaza and West Bank",
+   "u": "https://www.arabnews.com/world/pope-leo-tells-israeli-president-of-his-concern-for-gaza-and-west-bank-3016737",
+   "k": "교황 레오 13세, 이스라엘 대통령에게 가자 지구와 요르단강 서안에 대한 우려를 표명"
   }
  ]
 }
