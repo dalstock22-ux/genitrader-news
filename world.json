@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:07+09:00",
+ "updated": "2026-12-16T19:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,16 +9,9 @@
    "k": "미국, 리비아에 60억 달러 규모의 군사 판매 제안으로 '심각한 우려' 야기"
   },
   {
-   "s": "CNN",
-   "t": "The one real, significant shift from Trump’s G20 summit",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
-  },
-  {
    "s": "BBC",
-   "t": "UK inflation rate remains at 3.6%",
-   "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-   "k": "영국 물가상승률 3.6% 유지"
+   "t": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo"
   },
   {
    "s": "BBC",
@@ -28,9 +21,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-   "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "k": "신화통신, 트럼프 대통령이 시 주석에게 미국이 중국에 더 많은 반도체를 수출할 의향이 있다고 말했다고 보도"
+   "t": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "u": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
   },
   {
    "s": "CNBC",
@@ -46,9 +38,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-   "u": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-   "k": "뉴욕 연방준비은행의 존 윌리엄스 총재가 방금 중앙은행의 입장을 암시했나요? 골드만삭스는 그렇게 생각합니다."
+   "t": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -58,15 +49,13 @@
   },
   {
    "s": "TASS",
-   "t": "Russia ready to resume dialogue with Argentina on nuclear energy — ambassador",
-   "u": "https://tass.com/economy/2236013",
-   "k": "러시아, 아르헨티나와의 원자력 에너지 관련 대화 재개 준비 완료 — 주아르헨티나 러시아 대사"
+   "t": "China says entire global community responsible for protecting energy infrastructure",
+   "u": "https://tass.com/world/2236087"
   },
   {
    "s": "Al Jazeera",
-   "t": "Why have sanctions failed to make Iran and Russia back down?",
-   "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
-   "k": "왜 제재에도 불구하고 이란과 러시아가 물러서지 않는 걸까요?"
+   "t": "Tribal protesters demanding land and jobs storm India state parliament",
+   "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -76,21 +65,18 @@
   },
   {
    "s": "CNA",
-   "t": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
-   "u": "https://www.channelnewsasia.com/business/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides-6719186",
-   "k": "연준의 금리 인상 전망에 달러가 사상 최고치를 경신하고, 스웨덴 크로나가 하락했습니다."
+   "t": "FIFA rejects calls for independent investigation into aborted investment plan",
+   "u": "https://www.channelnewsasia.com/sport/fifa-rejects-calls-independent-investigation-aborted-investment-plan-6720251"
   },
   {
    "s": "Straits Times",
-   "t": "AvePoint, Foundation Healthcare shares rebound after rocky start on SGX",
-   "u": "https://www.straitstimes.com/business/avepoint-foundation-healthcare-shares-rebound-after-rocky-start-on-sgx",
-   "k": "AvePoint, Foundation Healthcare 주가가 SGX 상장 후 부진한 출발을 뒤로하고 반등"
+   "t": "Singapore’s three data centre REITs fall amid growing doubts over AI spending",
+   "u": "https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending"
   },
   {
    "s": "Bangkok Post",
-   "t": "Australia’s Woolworths suspends online shopping after hack",
-   "u": "https://www.bangkokpost.com/business/general/3373499/australias-woolworths-suspends-online-shopping-after-hack",
-   "k": "호주의 울워스, 해킹 후 온라인 쇼핑 중단"
+   "t": "Tesco to trial grocery delivery by drone in UK",
+   "u": "https://www.bangkokpost.com/business/general/3373544/tesco-to-trial-grocery-delivery-by-drone-in-uk"
   },
   {
    "s": "Euronews",
@@ -118,9 +104,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Delhi NCR breaks into the world's top 10 AI cities",
-   "u": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/delhi-ncr-beats-beijing-mumbai-and-bengaluru-make-global-top-20-ai-cities/articleshow/136782186.cms",
-   "k": "델리 NCR, 세계 10대 AI 도시로 선정"
+   "t": "From labourer to PhD: Andhra student rejects jobs",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/andhra-labourer-who-scored-971-in-intermediate-and-secured-air-809-in-gate-rejects-rs-1-lakh-a-month-job-offers-of-coal-india-and-ntpc-to-pursue-phd-in-singapore/articleshow/136784184.cms"
   },
   {
    "s": "CNN",
@@ -129,16 +114,21 @@
    "k": "알렉스 프레티(Alex Pretti)의 가족을 대리하는 변호사: '이것은 살인이었습니다'"
   },
   {
+   "s": "CNN",
+   "t": "The one real, significant shift from Trump’s G20 summit",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
+   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
+  },
+  {
    "s": "BBC",
-   "t": "Government to propose £150 fee on all households to fund BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드 의무 수수료 부과를 제안할 예정"
+   "t": "UK inflation rate remains at 3.6%",
+   "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+   "k": "영국 물가상승률 3.6% 유지"
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-   "u": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-   "k": "주식 매도세로 채권 수요가 증가하면서 소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이고 있습니다."
+   "t": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+   "u": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
   },
   {
    "s": "CNBC",
@@ -154,9 +144,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
+   "t": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+   "u": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -166,15 +155,13 @@
   },
   {
    "s": "TASS",
-   "t": "Kiev suffering heavy losses near Pokrovskoye due to Russian army’s strikes — expert",
-   "u": "https://tass.com/politics/2235997",
-   "k": "러시아군의 공격으로 포크로프스코예 인근에서 키예프군이 큰 피해를 입고 있다고 전문가가 밝혔다."
+   "t": "Oil tanker strikes mine, catches fire in Strait of Hormuz — Iranian army",
+   "u": "https://tass.com/world/2236067"
   },
   {
    "s": "Al Jazeera",
-   "t": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-   "k": "아르헨티나의 밀레이 대통령, G20에서 AI 규제를 거부하고 트럼프의 입장을 지지"
+   "t": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+   "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss"
   },
   {
    "s": "Arab News",
