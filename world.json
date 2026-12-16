@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:37+09:00",
+ "updated": "2026-12-16T10:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -71,14 +71,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "Radiant World executive admits fabricating e-mails from Glencore",
-   "u": "https://www.straitstimes.com/business/radiant-world-executive-admits-fabricating-e-mails-from-glencore",
-   "k": "래디언트 월드(Radiant World) 임원, 글렌코어(Glencore) 사칭 이메일 조작 사실 인정"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Chevron appoints new Thailand president",
-   "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president"
+   "t": "Bankers who rode Asia data centre boom brace for sharp slowdown",
+   "u": "https://www.straitstimes.com/business/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown"
   },
   {
    "s": "Euronews",
@@ -94,9 +88,8 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Argentina monthly inflation hits lowest level of Milei era",
-   "u": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
-   "k": "아르헨티나 월간 인플레이션, 밀레이 정부 출범 이후 최저 수준 기록"
+   "t": "IMF unlocks US$900-million for Argentina in programme review",
+   "u": "https://www.batimes.com.ar/news/economy/imf-unlocks-us900-million-for-argentina-in-programme-review.phtml"
   },
   {
    "s": "SCMP",
@@ -174,6 +167,12 @@
    "t": "Gaza baby rescued from dead mother’s womb taken off ventilator as hospital faces fuel crisis",
    "u": "https://www.arabnews.com/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3016615",
    "k": "가자지구에서 사망한 어머니의 자궁에서 구조된 아기, 병원의 연료 부족 사태로 인공호흡기에서 분리됨"
+  },
+  {
+   "s": "CNA",
+   "t": "Kalshi asks US Supreme Court to intervene in prediction markets disputes",
+   "u": "https://www.channelnewsasia.com/business/kalshi-asks-us-supreme-court-intervene-in-prediction-markets-disputes-6718906",
+   "k": "칼시, 미국 대법원에 예측 시장 분쟁에 개입해 달라고 요청"
   }
  ]
 }
