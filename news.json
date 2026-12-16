@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:38:01+09:00",
+  "updated": "2026-12-17T06:08:09+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "\"청년들, 일·생활 균형 보장되면 중소기업 취업 의향 높아져\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216100900003",
+      "published": "2026-12-17T06:00:10+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "한-중앙아 실질협력 도모…산업부, 정책포럼·수입상담회 개최",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216168300003",
+      "published": "2026-12-17T06:00:06+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "삼성, 美에 'AI 반도체 턴키' 거점 구축…메모리 생산은 언급 안 했다",
@@ -132,6 +146,20 @@
     },
     {
       "category": "해외시장",
+      "title": "\"삼성 지분 15% 달라\"…트럼프도 질책한 러트닉 무리수",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121647627",
+      "published": "2026-12-16T18:55:55+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "가격 100배 뛰어도 어쩔 수 없다…중국이 쥔 '반도체 목줄'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121646241",
+      "published": "2026-12-16T18:15:31+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "금값·은값 다 떨어지는데…전 세계 돈 몰리는 '자산 피난처'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121646021",
@@ -215,6 +243,20 @@
       "published": "2026-12-16T17:22:53+09:00"
     },
     {
+      "category": "부동산",
+      "title": "재건축 조합장들 청와대 앞마당서 삭발까지 한 까닭은",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612164364i",
+      "published": "2026-12-16T16:53:17+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서초 롯데캐슬 아트팰리스, 1순위 평균 24.5 대 1로 마감",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612164332i",
+      "published": "2026-12-16T16:44:10+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
       "source": "연합뉴스",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261216060100002",
       "published": "2026-12-16T10:01:39+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "KB증권 \"신보 유동화수익증권 1·2차 5천390억원 발행 마무리\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261216055800008",
-      "published": "2026-12-16T10:00:59+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[특징주] 은행주, '고금리 따른 신용위험' 부각에 이틀째 약세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261216060200008",
-      "published": "2026-12-16T09:58:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "내년 크레딧 만기 523조원…'특은채·A+회사채' 차환 시험대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261216053200008",
-      "published": "2026-12-16T09:56:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "英 “러시아가 에너지 인프라 사이버 공격”…유럽 전역으로 확산하는 하이브리드 전쟁",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612162899i",
-      "published": "2026-12-16T09:46:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "4424가구 은마 이주 내년 5월부터 추진…기간 두 배로 늘려",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121626176",
-      "published": "2026-12-16T08:43:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日국채 사들이는 외국인…장기금리 7개월 만에 최저",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612162374i",
-      "published": "2026-12-16T06:37:00+09:00"
     }
   ]
 }
