@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:38+09:00",
+ "updated": "2026-12-16T17:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "US proposes $6 billion military sale to Libya, sparking ‘deep concerns’ over misuse",
    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
    "k": "미국, 리비아에 60억 달러 규모의 군사 판매 제안으로 '심각한 우려' 야기"
+  },
+  {
+   "s": "CNN",
+   "t": "The one real, significant shift from Trump’s G20 summit",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
+   "k": "트럼프 대통령의 G20 정상회담에서 나타난 유일하고도 중요한 변화"
   },
   {
    "s": "BBC",
@@ -30,13 +36,13 @@
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
+   "t": "UK inflation holds at 3.6% as interest rate decision looms – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
+   "k": "영국 인플레이션, 금리 결정이 다가오면서 3.6% 수준 유지 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -60,7 +66,7 @@
    "s": "Al Jazeera",
    "t": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-   "k": "아르헨티나의 밀레이 대통령, G20에서 AI 규제를 거부하고 트럼프의 입장을 지지"
+   "k": "아르헨티나의 밀레이 대통령, G20에서 AI 규제 거부하고 트럼프의 입장 지지"
   },
   {
    "s": "Arab News",
@@ -90,7 +96,7 @@
    "s": "Euronews",
    "t": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
    "u": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
-   "k": "황 CEO의 추가 스캔들 보도에 엔비디아 주가, 최고치 대비 50% 하락"
+   "k": "황 CEO의 추가 스캔들 보도에 엔비디아 주가, 최고가 대비 50% 하락"
   },
   {
    "s": "MercoPress",
@@ -108,37 +114,37 @@
    "s": "SCMP",
    "t": "China’s NEV sector faces profitability squeeze despite booming exports: Goldman Sachs",
    "u": "https://www.scmp.com/business/china-evs/article/3378298/chinas-nev-sector-faces-profitability-squeeze-despite-booming-exports-goldman-sachs",
-   "k": "중국의 NEV 부문, 수출 호황에도 불구하고 수익성 악화에 직면: 골드만삭스"
+   "k": "중국의 NEV 부문, 수출 호조에도 불구하고 수익성 악화에 직면: 골드만삭스"
   },
   {
    "s": "Economic Times",
    "t": "Delhi NCR breaks into the world's top 10 AI cities",
    "u": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/delhi-ncr-beats-beijing-mumbai-and-bengaluru-make-global-top-20-ai-cities/articleshow/136782186.cms",
-   "k": "델리 NCR, 세계 10대 AI 도시로 선정"
+   "k": "델리 NCR, 세계 10대 AI 도시로 부상"
   },
   {
    "s": "CNN",
    "t": "‘Keep it in your pants man’: Political strategist on Jensen Huang new revelations",
    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHF2VWhTMENhcGlXallCcFFSV29vTmVieUN2S284OEZLM1BnMlU1ODdhOWNicDJNd0Q4RHlBM0t5Qlp4ajZVNDJaM0dlVTY2b0lYdjQtbGxuT1hBWFBsZ0VaNUZFUF82ZnFzbFY4RGRXSW1vUGtBUW43NlloZ0lFQzUzNXdPVURRX1lTSk5RZHlvVTdHdi1sYkt6VjduV0JvOXlVaXN6d1dVYXdRYWd1Yi1ndF9pQ0gyTWFRQm1MaXJhME5NcF9v?oc=5",
-   "k": "'자제하세요, 형님': 젠슨 황의 새로운 폭로에 대한 정치 전략가의 의견"
+   "k": "‘자제하세요, 형님’: 젠슨 황의 새로운 폭로에 대한 정치 전략가의 의견"
   },
   {
    "s": "CNN",
-   "t": "The one real, significant shift from Trump’s G20 summit",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
+   "t": "Attorney for Alex Pretti’s family: ‘this was a murder’",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0hMMVpENU8tNzh5d2Jsa2xMOXI4ay1BZ3UwUUhibFV6MlBXZUN5WVlYMGlyRWRBOVo3emRqemlQVHVQUTBRZnV0LTl5QnNwYndmNlhiX0s0dUJoQ2haNFNWYzZIQjJEUU1PSXNURG92UnNvMGRBZjJ4c2FrTWVtVlJac3pDT0xaSWktdGN1NVpucHpqNzR0bUpLYzc1eDh0R0E?oc=5",
+   "k": "알렉스 프레티(Alex Pretti)의 가족을 대리하는 변호사: '이것은 살인이었습니다'"
   },
   {
    "s": "BBC",
    "t": "Government to propose £150 fee on all households to fund BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드 의무 수수료 부과를 제안할 예정"
+   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드의 의무 수수료를 부과하는 방안을 제안할 예정"
   },
   {
    "s": "CNBC",
    "t": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
    "u": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-   "k": "주식 매도세로 채권 수요가 증가하면서 소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이고 있습니다."
+   "k": "소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이며 주식 매도세가 채권 수요를 견인"
   },
   {
    "s": "CNBC",
@@ -148,9 +154,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
+   "t": "UK’s first robotic stone carving factory aims to revive dwindling craft",
+   "u": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+   "k": "영국의 첫 번째 로봇 석조 조각 공장은 사라져가는 공예를 부흥시키고자 합니다."
   },
   {
    "s": "MarketWatch",
@@ -162,7 +168,7 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
+   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
   },
   {
    "s": "TASS",
@@ -175,12 +181,6 @@
    "t": "AI is opening a new frontier of exploitation in the Global South",
    "u": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
    "k": "AI는 글로벌 사우스에서 새로운 착취의 영역을 열고 있습니다."
-  },
-  {
-   "s": "Arab News",
-   "t": "Saudi Energy plans over $126.6bn to bolster power grid",
-   "u": "https://www.arabnews.com/energy/saudi-energy-plans-over-1266bn-to-bolster-power-grid-3016664",
-   "k": "사우디아라비아 에너지부, 전력망 강화에 1,266억 달러 이상 투자 계획"
   }
  ]
 }
