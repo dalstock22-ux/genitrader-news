@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:11:29+09:00",
+  "updated": "2026-12-16T22:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,34 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "소비층 230만명 떠났지만 이건 '불티'…확 달라진 와인 지도 [현장+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612163761g",
+      "published": "2026-12-16T21:00:46+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216170500008",
+      "published": "2026-12-16T21:00:28+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "기적의 비만약 마운자로의 배신…실제 감량 효과는 '반토막'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121648197",
+      "published": "2026-12-16T20:58:45+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"러트닉, 삼성 지분 15% 요구…격분한 李 대통령, 방미 취소 경고도\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121648221",
+      "published": "2026-12-16T20:01:09+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "금값·은값 다 떨어지는데…전 세계 돈 몰리는 '자산 피난처'",
       "source": "한국경제",
@@ -61,6 +89,13 @@
       "published": "2026-12-16T17:54:00+09:00"
     },
     {
+      "category": "부동산",
+      "title": "고속도로 23개 새로 깔린다…고흥~세종엔 3개노선 구축",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121645721",
+      "published": "2026-12-16T17:46:41+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
       "source": "한국경제",
@@ -73,6 +108,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121645776",
       "published": "2026-12-16T17:35:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "전통시장 정비사업, 주택공급 단비 될까",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121645091",
+      "published": "2026-12-16T17:25:41+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121521807",
       "published": "2026-12-15T21:08:11+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "너도나도 '유니클로' 입더니 해냈다…한국서 세운 '대기록'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612150944g",
-      "published": "2026-12-15T21:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215181400030",
-      "published": "2026-12-15T20:48:36+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'비상경영' 대동, 서울사무소·임직원용 사택 매각 추진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215181600030",
-      "published": "2026-12-15T20:48:16+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215183000003",
-      "published": "2026-12-15T20:20:03+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "한국인 대마도 '스시자로' 싹쓸이에 결국 日정부 나섰다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121521037",
-      "published": "2026-12-15T19:20:51+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "韓 어뢰발사관 밀반출 의혹에 대만 \"노코멘트\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121519601",
-      "published": "2026-12-15T18:04:44+09:00"
     }
   ]
 }
