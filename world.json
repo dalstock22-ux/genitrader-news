@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:40+09:00",
+ "updated": "2026-12-16T20:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -11,8 +11,7 @@
   {
    "s": "BBC",
    "t": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
-   "k": "The Range, Wilko, Homebase가 최근 사이버 침해 사건으로 고객 데이터가 유출되었음을 경고"
+   "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo"
   },
   {
    "s": "BBC",
@@ -22,27 +21,25 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-   "u": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-   "k": "트럼프의 AI 용어가 G20 선언문에 포함되었으며, 이 선언문에는 우크라이나 전쟁과 기후 변화가 누락되어 있습니다."
+   "t": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+   "u": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html"
   },
   {
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
-   "t": "UK inflation holds at 3.6% as interest rate decision looms – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
-   "k": "영국 인플레이션, 금리 결정이 다가오면서 3.6% 수준 유지 – 비즈니스 라이브"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
-   "t": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
-   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 됩니다. 그가 세금을 최소화할 수 있는 방법은 무엇일까요?"
+   "t": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+   "u": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -52,45 +49,34 @@
   },
   {
    "s": "TASS",
-   "t": "China says entire global community responsible for protecting energy infrastructure",
-   "u": "https://tass.com/world/2236087",
-   "k": "중국, 에너지 인프라 보호는 전 세계 공동체의 책임이라고 밝혀"
+   "t": "TikTok to begin transferring personal data to US on January 14 — company",
+   "u": "https://tass.com/economy/2236103"
   },
   {
    "s": "Al Jazeera",
    "t": "Tribal protesters demanding land and jobs storm India state parliament",
-   "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-   "k": "토지와 일자리를 요구하는 부족 시위대가 인도 주 의회를 습격하다"
+   "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Saudi’s Al-Qabbani wins two gold medals at the 2026 Arab Snooker Championship",
-   "u": "https://www.arabnews.com/sport/saudis-al-qabbani-wins-two-gold-medals-at-the-2026-arab-snooker-championship-3016670",
-   "k": "사우디아라비아의 알카바니, 2026 아랍 스누커 선수권 대회에서 금메달 2개 획득"
+   "t": "OpenAI says it has solved another million-dollar math problem",
+   "u": "https://www.arabnews.com/world/openai-says-it-has-solved-another-million-dollar-math-problem-3016684"
   },
   {
    "s": "CNA",
    "t": "FIFA rejects calls for independent investigation into aborted investment plan",
-   "u": "https://www.channelnewsasia.com/sport/fifa-rejects-calls-independent-investigation-aborted-investment-plan-6720251",
-   "k": "FIFA, 중단된 투자 계획에 대한 독립적인 조사 요구 거부"
+   "u": "https://www.channelnewsasia.com/sport/fifa-rejects-calls-independent-investigation-aborted-investment-plan-6720251"
   },
   {
    "s": "Straits Times",
-   "t": "Singapore’s three data centre REITs fall amid growing doubts over AI spending",
-   "u": "https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending",
-   "k": "AI 지출에 대한 의구심이 커지면서 싱가포르의 3대 데이터 센터 REITs 주가가 하락했습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Tesco to trial grocery delivery by drone in UK",
-   "u": "https://www.bangkokpost.com/business/general/3373544/tesco-to-trial-grocery-delivery-by-drone-in-uk",
-   "k": "영국 테스코, 드론을 이용한 식료품 배달 시범 운영"
+   "t": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies",
+   "u": "https://www.straitstimes.com/business/from-asia-to-latin-america-small-merchants-are-riding-the-cashless-boom-across-emerging-economies"
   },
   {
    "s": "Euronews",
    "t": "Qatar appears to restart nearly all undamaged LNG units as another tanker is hit in Hormuz",
    "u": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
-   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보입니다."
+   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보인다."
   },
   {
    "s": "MercoPress",
@@ -108,19 +94,24 @@
    "s": "SCMP",
    "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
    "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "k": "2026년 중국의 AI 투자액이 4배 증가하며 금융을 제치고 자본 투자 1위 부문으로 부상"
+   "k": "2026년 중국의 AI 투자 4배 증가, 자본 투자 1위 부문으로 금융을 제치다"
   },
   {
    "s": "Economic Times",
    "t": "From labourer to PhD: Andhra student rejects jobs",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/andhra-labourer-who-scored-971-in-intermediate-and-secured-air-809-in-gate-rejects-rs-1-lakh-a-month-job-offers-of-coal-india-and-ntpc-to-pursue-phd-in-singapore/articleshow/136784184.cms",
-   "k": "노동자에서 박사 학위 취득자까지: 취업을 거절한 안드라프라데시 학생"
+   "u": "https://economictimes.indiatimes.com/news/new-updates/andhra-labourer-who-scored-971-in-intermediate-and-secured-air-809-in-gate-rejects-rs-1-lakh-a-month-job-offers-of-coal-india-and-ntpc-to-pursue-phd-in-singapore/articleshow/136784184.cms"
   },
   {
    "s": "CNN",
    "t": "Attorney for Alex Pretti’s family: ‘this was a murder’",
    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0hMMVpENU8tNzh5d2Jsa2xMOXI4ay1BZ3UwUUhibFV6MlBXZUN5WVlYMGlyRWRBOVo3emRqemlQVHVQUTBRZnV0LTl5QnNwYndmNlhiX0s0dUJoQ2haNFNWYzZIQjJEUU1PSXNURG92UnNvMGRBZjJ4c2FrTWVtVlJac3pDT0xaSWktdGN1NVpucHpqNzR0bUpLYzc1eDh0R0E?oc=5",
    "k": "알렉스 프레티(Alex Pretti)의 가족을 대리하는 변호사: '이것은 살인이었습니다'"
+  },
+  {
+   "s": "CNN",
+   "t": "The one real, significant shift from Trump’s G20 summit",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
+   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
   },
   {
    "s": "BBC",
@@ -130,9 +121,8 @@
   },
   {
    "s": "CNBC",
-   "t": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-   "u": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-   "k": "다우지수와 나스닥지수는 2026년 상승분을 모두 상쇄했습니다. 이 시장들은 여전히 선전하고 있습니다."
+   "t": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "u": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
   },
   {
    "s": "CNBC",
@@ -142,45 +132,42 @@
   },
   {
    "s": "Guardian",
-   "t": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
-   "u": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
-   "k": "전 내셔널 웨스트민스터 은행(NatWest) 회장, \"번햄 시장의 성장 계획은 히드로 공항 확장이 없으면 실현 불가능\"이라고 밝혀"
+   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
   },
   {
    "s": "MarketWatch",
-   "t": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
-   "u": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
-   "k": "이 베테랑 전략가에 따르면, S&P 500 지수가 11% 하락했음에도 불구하고 여전히 산타 랠리가 있을 시간이 남아 있는 이유"
+   "t": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
-   "t": "Oil tanker strikes mine, catches fire in Strait of Hormuz — Iranian army",
-   "u": "https://tass.com/world/2236067",
-   "k": "유조선이 기뢰에 부딪혀 호르무즈 해협에서 화재 발생 — 이란군"
+   "t": "China says entire global community responsible for protecting energy infrastructure",
+   "u": "https://tass.com/world/2236087"
   },
   {
    "s": "Al Jazeera",
    "t": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-   "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-   "k": "영국, 러시아를 에너지 부문 사이버 공격 가해자로 지목: 사이버 공격이 증가하고 있나?"
+   "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Jordan steps up energy cooperation with Syria, Japan",
-   "u": "https://www.arabnews.com/business/jordan-steps-up-energy-cooperation-with-syria-japan-3016661",
-   "k": "요르단, 시리아·일본과의 에너지 협력 강화"
+   "t": "Saudi’s Al-Qabbani wins two gold medals at the 2026 Arab Snooker Championship",
+   "u": "https://www.arabnews.com/sport/saudis-al-qabbani-wins-two-gold-medals-at-the-2026-arab-snooker-championship-3016670",
+   "k": "사우디아라비아의 알카바니, 2026 아랍 스누커 선수권 대회에서 금메달 2개 획득"
   },
   {
    "s": "CNA",
    "t": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
    "u": "https://www.channelnewsasia.com/business/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides-6719186",
-   "k": "연준 금리 인상 전망에 달러, 사상 최고치 경신. 스웨덴 크로나 하락"
+   "k": "연준의 금리 인상 전망에 달러가 사상 최고치를 경신하고, 스웨덴 크로나가 하락했습니다."
   }
  ]
 }
