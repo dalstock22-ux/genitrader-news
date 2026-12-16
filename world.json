@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-16T15:40+09:00",
+ "updated": "2026-12-16T16:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Kaitlan Collins pushes Trump on corruption concerns",
    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzJ0TzMwdkVzay1kbXJuSGRzMFlzeW43aVhhYURHamNhZExBb2d6a21pU00zbFZlZUc3TmloQVVSZlVFblhQZkxJREstVEd3S3ZPQTN1WTlfdU9oS1JqVmJ5N3dUaHRFTXRrTDBkRDBlQnNhbk5pWGo3REJHM1laWGRFcEk4R2V4Sl8zTUVnZlBrMy01TnFaMk9RTFUxUXMxWnRKMkpGNTJobjM2bmZRcmc4UTdGQmlENGlmYTVhaHo?oc=5",
-   "k": "케itl란 콜린스가 트럼프에게 부패 우려에 대해 질문을 던집니다."
+   "k": "케틀린 콜린스, 트럼프에게 부패 우려에 대해 질문"
   },
   {
    "s": "CNN",
    "t": "The one real, significant shift from Trump’s G20 summit",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회담에서 나타난 유일하고도 중요한 변화"
+   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
   },
   {
    "s": "BBC",
-   "t": "Government to propose mandatory £150 fee on all households to fund BBC",
+   "t": "Government to propose £150 fee on all households to fund BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드의 의무 수수료를 부과하는 방안을 제안할 예정"
+   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드 의무 수수료 부과를 제안할 예정"
   },
   {
    "s": "BBC",
@@ -36,13 +36,13 @@
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
-   "t": "London tube drivers’ strike called off after last-minute talks",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
-   "k": "런던 지하철 기관사 파업, 막바지 협상 후 철회"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
@@ -60,37 +60,31 @@
    "s": "TASS",
    "t": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
    "u": "https://tass.com/world/2235877",
-   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인은 EU에 있다고 주장"
+   "k": "불가리아 언론인, 대다수 국민이 러시아를 지지하며 경제 악화의 원인을 EU에 돌린다고 밝혀"
   },
   {
    "s": "Al Jazeera",
-   "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-   "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-   "k": "기술 기업들이 우크라이나 전쟁을 위한 러시아의 모집 캠페인을 적발했다고 밝혔습니다."
+   "t": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+   "u": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+   "k": "앨버니지 총리가 AI 안전 장치를 촉구하는 가운데 호주, 사이버 공격 물결 조사"
   },
   {
    "s": "Arab News",
-   "t": "Trump open to AI guardrails, but only with China as other leaders voice concerns",
-   "u": "https://www.arabnews.com/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns-3016650",
-   "k": "트럼프, AI 가드레일에 대해 개방적이지만 중국만 해당, 다른 지도자들은 우려 표명"
+   "t": "Oil rebounds on US inventory draw, shipping tensions",
+   "u": "https://www.arabnews.com/energy/oil-rebounds-on-us-inventory-draw-shipping-tensions-3016659",
+   "k": "미국 재고 감소 및 해운 긴장으로 인한 유가 반등"
   },
   {
    "s": "CNA",
-   "t": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-   "u": "https://www.channelnewsasia.com/asia/meta-launches-muse-ai-agent-india-6719701",
-   "k": "Meta, WhatsApp에서 경쟁사 에이전트를 퇴출한 지 며칠 만에 인도에서 Muse AI 에이전트 출시"
+   "t": "China enters 2027 with upper hand as US trade tensions rumble on",
+   "u": "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841",
+   "k": "미국과의 무역 갈등이 지속되는 가운데 중국, 2027년에도 우위를 점할 전망"
   },
   {
    "s": "Straits Times",
    "t": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
    "u": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
    "k": "대만의 TSMC, 텍사스에 226억 달러 규모의 반도체 공장 부지 선정"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Chevron appoints new Thailand president",
-   "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president",
-   "k": "셰브론, 새로운 태국 사장 임명"
   },
   {
    "s": "Euronews",
@@ -112,21 +106,21 @@
   },
   {
    "s": "SCMP",
-   "t": "Citadel Securities CEO joins Wall Street, crypto calls for justice over slain Chinese chef",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378250/citadel-securities-ceo-joins-wall-street-crypto-calls-justice-over-slain-chinese-chef",
-   "k": "Citadel Securities CEO, 월스트리트에 합류. 암호화폐 업계, 살해된 중국인 셰프에 대한 정의 실현 촉구"
+   "t": "Why China’s 10-year bond yield has fallen to a record low",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low",
+   "k": "중국의 10년 만기 국채 수익률이 사상 최저치로 하락한 이유"
   },
   {
    "s": "Economic Times",
-   "t": "Bengaluru TCS techie beaten over road dispute",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/bengaluru-tcs-techie-asks-cab-auto-drivers-to-clear-road-drivers-assault-him-with-stone-iron-rod-video-goes-viral/articleshow/136777982.cms",
-   "k": "벵갈루루 TCS 기술자, 도로 분쟁으로 폭행당해"
+   "t": "Gold investors, hold on! WGC has a ‘reality check’",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/hang-in-there-world-gold-council-chief-david-tait-on-gold-strategy-for-investors-a-budget-message-for-sitharaman/articleshow/136778205.cms",
+   "k": "금 투자자 여러분, 잠시만요! WGC가 ‘현실 점검’을 실시합니다"
   },
   {
    "s": "CNN",
-   "t": "MacKenzie Scott donates record $1 billion to Feeding America, as food banks face rising demand",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0xmOS1iQXU5VzQyRVZzUWVoa0JfWWMyVVV0ZW1Zcm9aUEJBbmxyUzR6cURQNkh3M0tQekFwLWtSZkFqWGVnZDczSkJ0YTNDZmFzcllkWHFDM3d1bFF1anJhOXBoclJxbmc5RTJLVjlBS0RDTzZCb0xTd2J0RU80aklTNHFpeUd1MmJzRjZxVnpHUnhpZXhzTzRyLW9CNnM0Q3VITGxSRmRtWE1wbjE1dGVKdUI1a1gydXhYS3dlQjh4X2Jhb2pnQVBXVzdfU1U?oc=5",
-   "k": "푸드 뱅크에 대한 수요가 증가함에 따라 매켄지 스콧이 Feeding America에 사상 최대 규모인 10억 달러를 기부했습니다."
+   "t": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVRoSG1aRGh0cncwMW9Vd1U0VFRnX1gxZlpUQjhsWHgwalRYaWJvQ3ZhQVFxRmJyY0pZRkdoaGJlLUtaZGpsZjN6elE2RkNRZnNRdkd5VFdmOUV2WjZLblFZMWVLeF82NkVYVm56ZGxUZktVVXIzMWNrRG1SY3FmdFplQQ?oc=5",
+   "k": "보도: 엔비디아 CEO 젠슨 황, 더 많은 외국인과 성관계를 가졌다고 인정"
   },
   {
    "s": "BBC",
@@ -138,7 +132,7 @@
    "s": "CNBC",
    "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
    "u": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "k": "SEC, WisdomTree에 미국 주요 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
+   "k": "SEC, WisdomTree에 주요 미국 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
   },
   {
    "s": "CNBC",
@@ -148,9 +142,9 @@
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 화석 연료 수요가 2035년까지 감소하지 않을 것으로 예측하며 생산에 다시 집중"
+   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
   },
   {
    "s": "MarketWatch",
@@ -162,7 +156,7 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
@@ -172,15 +166,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-   "k": "트럼프, G20 마지막 연설에서 젤렌스키 비판 및 중국 AI 언급"
+   "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+   "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+   "k": "기술 기업들이 우크라이나 전쟁을 위한 러시아의 모집 캠페인을 적발했다고 밝혔습니다."
   },
   {
    "s": "Arab News",
-   "t": "Trump says had to back Nvidia CEO to avoid financial crisis",
-   "u": "https://www.arabnews.com/world/trump-says-had-to-back-nvidia-ceo-to-avoid-financial-crisis-3016633",
-   "k": "트럼프, 금융 위기 방지를 위해 엔비디아 CEO를 지지해야 했다고 밝혀"
+   "t": "Trump open to AI guardrails, but only with China as other leaders voice concerns",
+   "u": "https://www.arabnews.com/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns-3016650",
+   "k": "트럼프, AI 가드레일에 대해 개방적이지만 중국만 해당, 다른 지도자들은 우려 표명"
+  },
+  {
+   "s": "CNA",
+   "t": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+   "u": "https://www.channelnewsasia.com/asia/meta-launches-muse-ai-agent-india-6719701",
+   "k": "Meta, WhatsApp에서 경쟁사 에이전트를 퇴출한 지 며칠 만에 인도에서 Muse AI 에이전트 출시"
   }
  ]
 }
