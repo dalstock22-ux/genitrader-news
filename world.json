@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:08+09:00",
+ "updated": "2026-12-17T04:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-   "u": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-   "k": "유니버설이 올랜도 에픽 유니버스 파크에 스피어 공연장을 선보입니다."
+   "t": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "u": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+   "k": "Principal CEO: 사이버 공격에 'AI가 개입된' 징후"
   },
   {
    "s": "CNBC",
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
-   "u": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
-   "k": "'제 자녀들도 보험 혜택을 잃었습니다': 트럼프의 메디케이드 삭감으로 의료 종사자들이 큰 타격을 입다"
+   "t": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+   "u": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+   "k": "캘리포니아의 트럭 2대에서 2억 달러 상당의 엔비디아 칩 도난 사건 발생"
   },
   {
    "s": "MarketWatch",
-   "t": "Here’s how to get your spark back at work",
-   "u": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-   "k": "직장에서 열정을 되찾는 방법은 다음과 같습니다."
+   "t": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+   "u": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+   "k": "RMD 미지급으로 인해 미국인들이 연간 10억 달러 이상을 손해보고 있습니다. 간단한 해결책이 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -100,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "‘Give back the gold!’ – Milei under pressure after Argentina sends bars to UK",
-   "u": "https://www.batimes.com.ar/news/economy/give-back-the-gold-milei-under-pressure-after-argentina-sends-bars-to-uk.phtml",
-   "k": "‘금을 돌려줘!’ – 아르헨티나가 영국에 금괴를 보낸 후 밀레이 대통령이 압박을 받고 있음"
+   "t": "INDEC confirms Argentina’s economy has entered recession",
+   "u": "https://www.batimes.com.ar/news/economy/indec-confirms-argentinas-economy-has-entered-recession.phtml",
+   "k": "INDEC, 아르헨티나 경제가 침체기에 접어들었다고 확인"
   },
   {
    "s": "SCMP",
@@ -142,21 +142,27 @@
   },
   {
    "s": "CNBC",
+   "t": "A massive trade just happened in Anthropic. Watch Options Action live",
+   "u": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+   "k": "방금 Anthropic에서 대규모 거래가 있었습니다. Options Action을 실시간으로 시청하세요"
+  },
+  {
+   "s": "CNBC",
    "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
    "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
    "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
   },
   {
    "s": "Guardian",
-   "t": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-   "u": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "k": "연구 결과에 따르면, 새로운 가스 발전 미국 데이터 센터는 독일의 연간 배출량과 맞먹는 배출량을 추가할 수 있습니다."
+   "t": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+   "u": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
+   "k": "'제 자녀들도 보험 혜택을 잃었습니다': 트럼프의 메디케이드 삭감으로 의료 종사자들이 큰 타격을 입다"
   },
   {
    "s": "MarketWatch",
-   "t": "Bond-market warnings about an economic slowdown are growing louder by the day",
-   "u": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
-   "k": "경기 침체에 대한 채권 시장의 경고가 날로 커지고 있습니다."
+   "t": "Here’s how to get your spark back at work",
+   "u": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+   "k": "직장에서 열정을 되찾는 방법은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -175,12 +181,6 @@
    "t": "Israeli forces raid school, detain students in occupied West Bank",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
    "k": "이스라엘군, 점령지 서안지구 학교 급습해 학생들 구금"
-  },
-  {
-   "s": "Arab News",
-   "t": "Pope Leo tells Israeli president of his concern for Gaza and West Bank",
-   "u": "https://www.arabnews.com/world/pope-leo-tells-israeli-president-of-his-concern-for-gaza-and-west-bank-3016737",
-   "k": "교황 레오 13세, 이스라엘 대통령에게 가자 지구와 요르단강 서안에 대한 우려를 표명"
   }
  ]
 }
