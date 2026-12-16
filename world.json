@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:07+09:00",
+ "updated": "2026-12-16T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "US proposes $6 billion military sale to Libya, sparking ‘deep concerns’ over misuse",
    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
    "k": "미국, 리비아에 60억 달러 규모의 군사 판매 제안으로 '심각한 우려' 야기"
+  },
+  {
+   "s": "CNN",
+   "t": "The one real, significant shift from Trump’s G20 summit",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
+   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
   },
   {
    "s": "BBC",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
+   "t": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+   "u": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+   "k": "뉴욕 연방준비은행의 존 윌리엄스 총재가 방금 중앙은행의 입장을 암시했나요? 골드만삭스는 그렇게 생각합니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Kiev suffering heavy losses near Pokrovskoye due to Russian army’s strikes — expert",
-   "u": "https://tass.com/politics/2235997",
-   "k": "러시아군의 공격으로 포크로프스코예 인근에서 키예프군이 큰 피해를 입고 있다고 전문가가 밝혔다."
+   "t": "Russia ready to resume dialogue with Argentina on nuclear energy — ambassador",
+   "u": "https://tass.com/economy/2236013",
+   "k": "러시아, 아르헨티나와의 원자력 에너지 관련 대화 재개 준비 완료 — 주아르헨티나 러시아 대사"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "UK govt proposes fee on all households to fund BBC",
-   "u": "https://www.arabnews.com/world/uk-govt-proposes-fee-on-all-households-to-fund-bbc-3016668",
-   "k": "영국 정부, BBC 자금 조달을 위해 모든 가구에 수수료 부과 제안"
+   "t": "Saudi’s Al-Qabbani wins two gold medals at the 2026 Arab Snooker Championship",
+   "u": "https://www.arabnews.com/sport/saudis-al-qabbani-wins-two-gold-medals-at-the-2026-arab-snooker-championship-3016670",
+   "k": "사우디아라비아의 알카바니, 2026 아랍 스누커 선수권 대회에서 금메달 2개 획득"
   },
   {
    "s": "CNA",
@@ -88,15 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
-   "u": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
-   "k": "황 CEO의 추가 스캔들 보도에 엔비디아 주가, 최고치 대비 50% 하락"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Brazil and India increase bilateral trade and celebrate 80 years of diplomatic relations",
-   "u": "https://en.mercopress.com/2026/12/16/brazil-and-india-increase-bilateral-trade-and-celebrate-80-years-of-diplomatic-relations?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "브라질과 인도가 양국 간 무역을 확대하고 수교 80주년을 기념하다"
+   "t": "Qatar appears to restart nearly all undamaged LNG units as another tanker is hit in Hormuz",
+   "u": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보인다."
   },
   {
    "s": "Buenos Aires Times",
@@ -121,12 +121,6 @@
    "t": "Attorney for Alex Pretti’s family: ‘this was a murder’",
    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0hMMVpENU8tNzh5d2Jsa2xMOXI4ay1BZ3UwUUhibFV6MlBXZUN5WVlYMGlyRWRBOVo3emRqemlQVHVQUTBRZnV0LTl5QnNwYndmNlhiX0s0dUJoQ2haNFNWYzZIQjJEUU1PSXNURG92UnNvMGRBZjJ4c2FrTWVtVlJac3pDT0xaSWktdGN1NVpucHpqNzR0bUpLYzc1eDh0R0E?oc=5",
    "k": "알렉스 프레티(Alex Pretti)의 가족을 대리하는 변호사: '이것은 살인이었습니다'"
-  },
-  {
-   "s": "CNN",
-   "t": "The one real, significant shift from Trump’s G20 summit",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
   },
   {
    "s": "BBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-   "u": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "k": "워런 버핏은 재산의 99%를 자선 단체에 기부했지만, 이것이 가장 놀라운 부분은 아닙니다."
+   "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "China’s biomanufacturing industry exceeds $186.5 bln",
-   "u": "https://tass.com/economy/2235987",
-   "k": "중국의 바이오 제조 산업 규모, 1,865억 달러 돌파"
+   "t": "Kiev suffering heavy losses near Pokrovskoye due to Russian army’s strikes — expert",
+   "u": "https://tass.com/politics/2235997",
+   "k": "러시아군의 공격으로 포크로프스코예 인근에서 키예프군이 큰 피해를 입고 있다고 전문가가 밝혔다."
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Energy plans over $126.6bn to bolster power grid",
-   "u": "https://www.arabnews.com/energy/saudi-energy-plans-over-1266bn-to-bolster-power-grid-3016664",
-   "k": "사우디아라비아 에너지부, 전력망 강화에 1,266억 달러 이상 투자 계획"
+   "t": "Jordan steps up energy cooperation with Syria, Japan",
+   "u": "https://www.arabnews.com/business/jordan-steps-up-energy-cooperation-with-syria-japan-3016661",
+   "k": "요르단, 시리아·일본과의 에너지 협력 강화"
+  },
+  {
+   "s": "CNA",
+   "t": "China enters 2027 with upper hand as US trade tensions rumble on",
+   "u": "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841",
+   "k": "미국과의 무역 갈등이 지속되는 가운데 중국, 2027년에도 우위를 점할 전망"
   }
  ]
 }
