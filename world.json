@@ -1,18 +1,16 @@
 {
- "updated": "2026-12-16T22:08+09:00",
+ "updated": "2026-12-16T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "US proposes $6 billion military sale to Libya, sparking ‘deep concerns’ over misuse",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
-   "k": "미국, 리비아에 60억 달러 규모의 군사 판매 제안으로 '심각한 우려' 야기"
+   "t": "States sue AI companies to block ‘out-of-control’ models",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUVF5V3Z6NjlvbGh6cGdjMG1UVUhOQU1LUmhSSHY3ai1VMEhNbmZPWm9oSkxldHpJdi1LazZoMU1nTjI0V2N0OEFyeFAxMjVlWXFvY0tUZlNlcUFKM0l6SXAtMGVVYzFCR0xQRFZHekc?oc=5"
   },
   {
    "s": "BBC",
-   "t": "Why cyber hacking is helping revive technology many thought obsolete",
-   "u": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o",
-   "k": "사이버 해킹이 많은 사람들이 구식이라고 생각하는 기술을 부활시키는 데 도움이 되는 이유"
+   "t": "Travelodge criticised for ending bookings for rough sleepers",
+   "u": "https://www.bbc.co.uk/news/articles/c91436106dleo"
   },
   {
    "s": "BBC",
@@ -22,9 +20,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Apple is capping Siri AI just as it gives users more reasons to try it",
-   "u": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-   "k": "Apple, 사용자에게 Siri AI를 사용해 봐야 할 이유를 더 많이 제시하면서도 Siri AI에 한계를 두다"
+   "t": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "u": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "k": "4개 주 법무장관, 안전 우려로 주요 AI 기업을 상대로 소송 제기"
   },
   {
    "s": "CNBC",
@@ -40,9 +38,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-   "u": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-   "k": "애널리스트, \"Microsoft, Apple, Alphabet은 AI 시대를 위한 새로운 배당 전략이 필요하다\"고 말함"
+   "t": "Is Warren Buffett’s will transparent in a good way — or ‘a little crazy’?",
+   "u": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "k": "워런 버핏의 유언: 과감한 투명성 공개일까, 아니면 과도한 정보 공개일까?"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +50,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russia, Qatar eyeing digital technology projects — First Deputy PM",
-   "u": "https://tass.com/economy/2236243",
-   "k": "러시아, 카타르 디지털 기술 프로젝트 추진 — 제1부총리"
+   "t": "Germany’s underground gas reserves down below 45%",
+   "u": "https://tass.com/economy/2236271"
   },
   {
    "s": "Al Jazeera",
@@ -64,15 +61,13 @@
   },
   {
    "s": "Arab News",
-   "t": "Keeping Nvidia’s chips out of China is only half the battle",
-   "u": "https://www.arabnews.com/opinion/keeping-nvidias-chips-out-of-china-is-only-half-the-battle-3016387",
-   "k": "엔비디아의 칩을 중국에 공급하지 않는 것은 문제 해결의 절반에 불과합니다."
+   "t": "Experts urge ethical AI use in Arab literature",
+   "u": "https://www.arabnews.com/saudi-arabia/experts-urge-ethical-ai-use-in-arab-literature-3016521"
   },
   {
    "s": "CNA",
-   "t": "Five US states sue American, Chinese AI giants, demand independent safety oversight",
-   "u": "https://www.channelnewsasia.com/business/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-6720581",
-   "k": "미국 5개 주, 미국 및 중국 AI 대기업을 상대로 소송 제기, 독립적인 안전 감독 요구"
+   "t": "AI anxiety moves from layoff worries to existential fears",
+   "u": "https://www.channelnewsasia.com/business/ai-anxiety-moves-layoff-worries-existential-fears-6720631"
   },
   {
    "s": "Straits Times",
@@ -118,27 +113,21 @@
   },
   {
    "s": "CNN",
-   "t": "‘Keep it in your pants man’: Political strategist on Jensen Huang new revelations",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHF2VWhTMENhcGlXallCcFFSV29vTmVieUN2S284OEZLM1BnMlU1ODdhOWNicDJNd0Q4RHlBM0t5Qlp4ajZVNDJaM0dlVTY2b0lYdjQtbGxuT1hBWFBsZ0VaNUZFUF82ZnFzbFY4RGRXSW1vUGtBUW43NlloZ0lFQzUzNXdPVURRX1lTSk5RZHlvVTdHdi1sYkt6VjduV0JvOXlVaXN6d1dVYXdRYWd1Yi1ndF9pQ0gyTWFRQm1MaXJhME5NcF9v?oc=5",
-   "k": "'자제하세요, 형님': 젠슨 황의 새로운 폭로에 대한 정치 전략가의 의견"
-  },
-  {
-   "s": "CNN",
-   "t": "Attorney for Alex Pretti’s family: ‘this was a murder’",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0hMMVpENU8tNzh5d2Jsa2xMOXI4ay1BZ3UwUUhibFV6MlBXZUN5WVlYMGlyRWRBOVo3emRqemlQVHVQUTBRZnV0LTl5QnNwYndmNlhiX0s0dUJoQ2haNFNWYzZIQjJEUU1PSXNURG92UnNvMGRBZjJ4c2FrTWVtVlJac3pDT0xaSWktdGN1NVpucHpqNzR0bUpLYzc1eDh0R0E?oc=5",
-   "k": "알렉스 프레티(Alex Pretti)의 가족을 대리하는 변호사: '이것은 살인이었습니다'"
+   "t": "US proposes $6 billion military sale to Libya, sparking ‘deep concerns’ over misuse",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
+   "k": "미국, 리비아에 60억 달러 규모의 군사 판매 제안으로 '심각한 우려' 야기"
   },
   {
    "s": "BBC",
-   "t": "What is happening to UK prices?",
-   "u": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo",
-   "k": "영국 가격은 어떻게 변하고 있나요?"
+   "t": "Why cyber hacking is helping revive technology many thought obsolete",
+   "u": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o",
+   "k": "사이버 해킹이 많은 사람들이 구식이라고 생각하는 기술을 부활시키는 데 도움이 되는 이유"
   },
   {
    "s": "CNBC",
-   "t": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "u": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "k": "소식통에 따르면, 엔비디아의 황 CEO가 더 많은 외국인과 불륜 관계를 맺었다고 인정했다고 합니다."
+   "t": "Apple is capping Siri AI just as it gives users more reasons to try it",
+   "u": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+   "k": "Apple, 사용자에게 Siri AI를 사용해 봐야 할 이유를 더 많이 제시하면서도 Siri AI에 한계를 두다"
   },
   {
    "s": "CNBC",
@@ -154,9 +143,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
-   "u": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-   "k": "상원이 내일 엔비디아 문제로 하워드 러트닉을 강하게 추궁할 예정입니다. 다음은 시장에 미칠 수 있는 위험 요소입니다."
+   "t": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+   "u": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+   "k": "애널리스트, \"Microsoft, Apple, Alphabet은 AI 시대를 위한 새로운 배당 전략이 필요하다\"고 말함"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +155,8 @@
   },
   {
    "s": "TASS",
-   "t": "Crimea nationalizes over 6,100 properties of 550 individuals, companies since 2022",
-   "u": "https://tass.com/politics/2236201",
-   "k": "크림, 2022년부터 550명의 개인 및 기업의 부동산 6,100건 이상 국유화"
+   "t": "Historian slams Romanian MFA’s statement on gold reserve as political speculation",
+   "u": "https://tass.com/society/2236263"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +166,14 @@
   },
   {
    "s": "Arab News",
-   "t": "Global tech regulation needed to avoid significant harm",
-   "u": "https://www.arabnews.com/opinion/global-tech-regulation-needed-to-avoid-significant-harm-3016504",
-   "k": "중대한 피해를 방지하기 위해 필요한 글로벌 기술 규제"
+   "t": "Keeping Nvidia’s chips out of China is only half the battle",
+   "u": "https://www.arabnews.com/opinion/keeping-nvidias-chips-out-of-china-is-only-half-the-battle-3016387",
+   "k": "엔비디아의 칩을 중국에 공급하지 않는 것은 문제 해결의 절반에 불과합니다."
+  },
+  {
+   "s": "CNA",
+   "t": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+   "u": "https://www.channelnewsasia.com/business/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-6720581"
   }
  ]
 }
