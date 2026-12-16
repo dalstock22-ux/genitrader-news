@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:08+09:00",
+ "updated": "2026-12-17T07:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,13 +22,7 @@
   },
   {
    "s": "CNBC",
-   "t": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-   "u": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-   "k": "로보택시 경쟁이 주가에 부담을 주면서 Uber의 연속 적자 기록이 이어지고 있습니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Charles Schwab's thinkorswim trading platform experiencing outage",
+   "t": "Charles Schwab's Thinkorswim trading platform experiencing outage",
    "u": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
    "k": "찰스 슈왑의 thinkorswim 거래 플랫폼이 서비스 중단을 겪고 있습니다."
   },
@@ -70,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "India-Pakistan films and TV dramas find fans across borders, but restrictions limit businesses opportunities",
-   "u": "https://www.channelnewsasia.com/asia/india-pakistan-films-and-tv-dramas-find-fans-across-borders-restrictions-limit-businesses-opportunities-6720281",
-   "k": "인도-파키스탄 영화와 TV 드라마는 국경을 넘어 팬을 확보하고 있지만, 규제로 인해 비즈니스 기회가 제한되고 있습니다."
+   "t": "Trading Day: Stocks bounce back, dollar surges",
+   "u": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
+   "k": "거래일: 주가 반등, 달러 급등"
   },
   {
    "s": "Straits Times",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Data centres face tighter location rules",
-   "u": "https://www.bangkokpost.com/business/general/3373871/data-centres-face-tighter-location-rules",
-   "k": "데이터 센터, 더 엄격한 위치 규제에 직면"
+   "t": "NT eyes profit recovery by fiscal 2029 through cloud, AI growth",
+   "u": "https://www.bangkokpost.com/business/general/3373896/nt-eyes-profit-recovery-by-fiscal-2029-through-cloud-ai-growth",
+   "k": "NT, 클라우드 및 AI 성장을 통해 2029 회계연도까지 수익 회복 기대"
   },
   {
    "s": "Euronews",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "u": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "k": "오즈 박사, 윤리 규정 준수 기한을 넘기고 연방 정부의 자금 지원 발표 당일에 병원 채권을 매각"
+   "t": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+   "u": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+   "k": "짐 크레이머, 주가는 하락하지만 비즈니스 모멘텀은 강화되는 스타벅스를 매수 대상으로 지목"
   },
   {
    "s": "CNBC",
@@ -181,6 +175,12 @@
    "t": "As Milei eyes 2027 elections, Argentina’s economy sputters",
    "u": "https://www.arabnews.com/world/as-milei-eyes-2027-elections-argentinas-economy-sputters-3016764",
    "k": "밀레이 대통령이 2027년 선거를 바라보는 가운데, 아르헨티나 경제는 침체되고 있습니다."
+  },
+  {
+   "s": "CNA",
+   "t": "India-Pakistan films and TV dramas find fans across borders, but restrictions limit businesses opportunities",
+   "u": "https://www.channelnewsasia.com/asia/india-pakistan-films-and-tv-dramas-find-fans-across-borders-restrictions-limit-businesses-opportunities-6720281",
+   "k": "인도-파키스탄 영화와 TV 드라마는 국경을 넘어 팬을 확보하고 있지만, 규제로 인해 비즈니스 기회가 제한되고 있습니다."
   }
  ]
 }
