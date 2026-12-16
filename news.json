@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:08:05+09:00",
+  "updated": "2026-12-17T01:08:10+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "AI 거품보다 무서운 사이버 공격…월가가 꼽은 내년 최대 리스크[월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612174945i",
+      "published": "2026-12-17T00:26:41+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "애플과 85억달러 계약에 마이크론 6% 급등…엔비디아도 반등 [월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612174937i",
+      "published": "2026-12-17T00:10:59+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "마르고 느린 사람 기대수명 '최악'…영국 47만명 분석 결과",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121642727",
+      "published": "2026-12-16T23:09:58+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"샤워타월 굳이 쓸 필요 없다\"…피부과 전문의의 경고",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121648937",
+      "published": "2026-12-16T22:57:36+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "소비층 230만명 떠났지만 이건 '불티'…확 달라진 와인 지도 [현장+]",
@@ -118,6 +146,13 @@
     },
     {
       "category": "부동산",
+      "title": "'강서 국회대로' 도심복합사업 5973가구",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121645011",
+      "published": "2026-12-16T17:24:01+09:00"
+    },
+    {
+      "category": "부동산",
       "title": "4424가구 대치동 은마아파트, 내년 5월부터 10개월간 이주",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121645031",
@@ -129,6 +164,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121645021",
       "published": "2026-12-16T17:24:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "한양도성 인근 행촌동에 1590가구 조성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121645051",
+      "published": "2026-12-16T17:23:38+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612152230i",
       "published": "2026-12-15T23:21:05+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 생산자물가 5개월만에 하락세…전월 대비 0.1% 내려",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612152218i",
-      "published": "2026-12-15T23:02:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[속보] 美 11월 생산자물가 전년대비 5.7%↑…시장 예상치 하회",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121522257",
-      "published": "2026-12-15T22:53:15+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "샤워실에 펜이 왜?…소름 돋는 70대 청소부에 명문대 뒤집혔다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121522107",
-      "published": "2026-12-15T22:50:50+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "테슬라, EU서 자율주행 돌파구…27개 회원국서 핸즈프리 승인",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612152207i",
-      "published": "2026-12-15T22:21:54+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "무더위 지친 순록에게 맥주 먹인 정치인…동물단체 \"무책임한 행동\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121521857",
-      "published": "2026-12-15T21:20:15+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121521807",
-      "published": "2026-12-15T21:08:11+09:00"
     }
   ]
 }
