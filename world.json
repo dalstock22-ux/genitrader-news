@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-16T23:08+09:00",
+ "updated": "2026-12-16T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "States sue AI companies to block ‘out-of-control’ models",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUVF5V3Z6NjlvbGh6cGdjMG1UVUhOQU1LUmhSSHY3ai1VMEhNbmZPWm9oSkxldHpJdi1LazZoMU1nTjI0V2N0OEFyeFAxMjVlWXFvY0tUZlNlcUFKM0l6SXAtMGVVYzFCR0xQRFZHekc?oc=5",
-   "k": "주 정부가 '통제 불능' 모델을 차단하기 위해 AI 기업을 고소하다"
+   "t": "Meta is making it harder for teens to endlessly scroll on Instagram",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0hhNndJWWNGZmUxdU9EYnYwaUNMMU1OY2pteERXcGtUQkhBMk5YaHFDN21uV3dlQ1RLZTRqRHluUjFyd3NQeUlseUxuaXI5a2c4UlBDS2tEUXJOZzQ2d2dlTTh4cEJSZWtjMXVLTE1oQVRUSkhTV1p2ZEgtMnFxQzFRMA?oc=5",
+   "k": "Meta, 청소년이 Instagram에서 무한 스크롤하는 것을 더욱 어렵게 만들고 있습니다."
   },
   {
    "s": "BBC",
-   "t": "Travelodge criticised for ending bookings for rough sleepers",
-   "u": "https://www.bbc.co.uk/news/articles/c91436106dleo",
-   "k": "트래블로지, 노숙자 예약 중단으로 비판받아"
+   "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+   "k": "럿닉 장관이 엔비디아 스캔들과 관련해 직면할 수 있는 주요 질문"
   },
   {
    "s": "BBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
-   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
+   "t": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+   "u": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+   "k": "애널리스트, \"Microsoft, Apple, Alphabet은 AI 시대를 위한 새로운 배당 전략이 필요하다\"고 말함"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Gold price falls below $3,650 per troy ounce for first time since December 2 — Comex",
-   "u": "https://tass.com/economy/2236313",
-   "k": "금 가격, 12월 2일 이후 처음으로 트로이 온스당 3,650달러 아래로 하락 — 코멕스(Comex)"
+   "t": "G20 needs to continue playing role of leading economic forum — Russian Foreign Ministry",
+   "u": "https://tass.com/politics/2236317",
+   "k": "G20, 주요 경제 포럼으로서의 역할 계속 수행해야 — 러시아 외무부"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Databricks valued at $236 billion in latest funding round",
-   "u": "https://www.channelnewsasia.com/business/databricks-valued-236-billion-in-latest-funding-round-6720701",
-   "k": "Databricks, 최근 투자 유치 라운드에서 기업 가치 2,360억 달러 평가받아"
+   "t": "Adobe launches AI agent to help brands sell via personal shopping agents",
+   "u": "https://www.channelnewsasia.com/business/adobe-launches-ai-agent-help-brands-sell-personal-shopping-agents-6720741",
+   "k": "Adobe, 브랜드가 개인 쇼핑 에이전트를 통해 판매할 수 있도록 AI 에이전트 출시"
   },
   {
    "s": "Straits Times",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Qatar appears to restart nearly all undamaged LNG units as another tanker is hit in Hormuz",
-   "u": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
-   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보인다."
+   "t": "Volkswagen supervisory board backs Audi plant in Georgia despite controversial Trump campaign event",
+   "u": "https://www.euronews.com/2026/12/16/volkswagen-supervisory-board-backs-audi-plant-in-georgia-despite-controversial-trump-campa",
+   "k": "폭스바겐 감독이사회, 트럼프 캠페인 행사 논란에도 불구하고 조지아주 아우디 공장 지지"
   },
   {
    "s": "MercoPress",
@@ -100,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "IMF approves US$900-million Argentina payment despite fiscal miss",
-   "u": "https://www.batimes.com.ar/news/economy/imf-approves-us900-million-argentina-payment-despite-fiscal-miss.phtml",
-   "k": "IMF, 재정 목표 미달에도 불구하고 아르헨티나에 9억 달러 지급 승인"
+   "t": "Argentina’s YPF mulls restarting oil imports after nine-year pause",
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-ypf-mulls-restarting-oil-imports-after-nine-year-pause.phtml",
+   "k": "아르헨티나 YPF, 9년 만에 석유 수입 재개 검토"
   },
   {
    "s": "SCMP",
@@ -118,21 +118,15 @@
   },
   {
    "s": "CNN",
-   "t": "Pay $200 to watch TV or risk going to court. Welcome to Britain’s new reality",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX0gtSlJ0RGJjSW92RTJaZ0FIRS13dnhlVEYtUVE2Mzdjb05Gd0d1b2t6Rm0zZEc2cHhjeXVOWnRubXo0Wk4zalpDTDJiZnRnQllJUktjdTZlYmppbksxdkZKZFR5b0hrNzhFaW5mUGJIeW9sSlk2MDBhSEhZMno3UE5lYnNSUQ?oc=5",
-   "k": "TV를 시청하려면 200달러를 내거나 법정에 설 위험을 감수하세요. 영국의 새로운 현실에 오신 것을 환영합니다."
+   "t": "States sue AI companies to block ‘out-of-control’ models",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUVF5V3Z6NjlvbGh6cGdjMG1UVUhOQU1LUmhSSHY3ai1VMEhNbmZPWm9oSkxldHpJdi1LazZoMU1nTjI0V2N0OEFyeFAxMjVlWXFvY0tUZlNlcUFKM0l6SXAtMGVVYzFCR0xQRFZHekc?oc=5",
+   "k": "주 정부가 '통제 불능' 모델을 차단하기 위해 AI 기업을 고소하다"
   },
   {
    "s": "BBC",
-   "t": "Why cyber hacking is helping revive technology many thought obsolete",
-   "u": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o",
-   "k": "사이버 해킹이 많은 사람들이 구식이라고 생각하는 기술을 부활시키는 데 도움이 되는 이유"
-  },
-  {
-   "s": "BBC",
-   "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "u": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-   "k": "앤트로픽은 인간이 더 이상 AI에 발맞출 수 없는 시점이 시작되었다고 말합니다."
+   "t": "Travelodge criticised for ending bookings for rough sleepers",
+   "u": "https://www.bbc.co.uk/news/articles/c91436106dleo",
+   "k": "트래블로지, 노숙자 예약 중단으로 비판받아"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Plunging gas prices give shoppers a boost. Retail sales rose sharply in November.",
-   "u": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
-   "k": "급락하는 휘발유 가격이 소비자들에게 활력을 불어넣고 있습니다. 11월 소매 판매가 급격히 증가했습니다."
+   "t": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "어머니께서 10년 전에 저에게 보석을 남기셨어요. 이제 제 동생이 그 보석이 제 것이라는 증거를 요구합니다. 어떻게 대응할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Europe’s daily LNG imports have neared all-time high",
-   "u": "https://tass.com/economy/2236287",
-   "k": "유럽의 일일 LNG 수입량이 사상 최고치에 근접했습니다."
+   "t": "Hungary disagrees with three provisions of EU draft budget — Magyar",
+   "u": "https://tass.com/world/2236319",
+   "k": "헝가리, EU 예산안 3개 조항에 반대 — Magyar"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +175,12 @@
    "t": "Experts urge ethical AI use in Arab literature",
    "u": "https://www.arabnews.com/saudi-arabia/experts-urge-ethical-ai-use-in-arab-literature-3016521",
    "k": "전문가들이 아랍 문학에서 윤리적 AI 사용을 촉구하다"
+  },
+  {
+   "s": "CNA",
+   "t": "Databricks valued at $236 billion in latest funding round",
+   "u": "https://www.channelnewsasia.com/business/databricks-valued-236-billion-in-latest-funding-round-6720701",
+   "k": "Databricks, 최근 투자 유치 라운드에서 기업 가치 2,360억 달러 평가받아"
   }
  ]
 }
