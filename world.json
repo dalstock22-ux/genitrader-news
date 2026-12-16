@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:07+09:00",
+ "updated": "2026-12-16T13:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,8 @@
   },
   {
    "s": "CNBC",
-   "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-   "u": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "k": "SEC, WisdomTree에 주요 미국 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
+   "t": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "u": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
   },
   {
    "s": "CNBC",
@@ -57,9 +56,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-   "k": "트럼프, G20 마지막 연설에서 젤렌스키 비판 및 중국 AI 언급"
+   "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+   "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -74,15 +72,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
-   "u": "https://www.straitstimes.com/business/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
-   "k": "AI 관련 거래 및 미국 금리 인상 우려로 아시아 증시 급락"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Chevron appoints new Thailand president",
-   "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president",
-   "k": "셰브론, 신임 태국 사장 임명"
+   "t": "Unpaid salaries and CPF arrears: What options are available for workers in Singapore",
+   "u": "https://www.straitstimes.com/business/unpaid-salaries-and-cpf-arrears-what-options-are-available-for-workers-in-singapore"
   },
   {
    "s": "Euronews",
@@ -104,15 +95,20 @@
   },
   {
    "s": "SCMP",
-   "t": "Companies rethink cross-border growth strategies amid heightened volatility and uncertainty",
-   "u": "https://www.scmp.com/native/business/banking-finance/topics/tapping-cross-border-opportunities/article/3377941/companies-rethink-cross-border-growth-strategies-amid-heightened-volatility-and-uncertainty",
-   "k": "기업들은 높은 변동성과 불확실성 속에서 국가 간 성장 전략을 재고하고 있습니다."
+   "t": "Big Short’s Michael Burry: China tech firms valued lower than even Depression-era stocks",
+   "u": "https://www.scmp.com/business/china-business/article/3378252/big-shorts-michael-burry-china-tech-firms-valued-lower-even-depression-era-stocks"
   },
   {
    "s": "Economic Times",
    "t": "G20's big talking points: AI, Putin and Trump",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/g20-takeaways-ai-anxiety-putins-virtual-return-trump-branded-diplomacy-rekindled-xi-bromance/articleshow/136775742.cms",
    "k": "G20의 주요 논의 사항: AI, 푸틴, 트럼프"
+  },
+  {
+   "s": "CNN",
+   "t": "Hennepin County Attorney: We hope the federal agent charged in Alex Pretti shooting 'volunteers to turn himself in'",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbC00WGV4dmN2cENMekw1bUxrNmpjYWdWM2JTd08zakJ6NmZVc2NxdTQ2aUQ1T19GM1hjSDlzVU5RYXE3ZGdXM1NzblMzb05jYk54M1JJdkwzMDdfNkxNZFA3QzhCOHVNWTNUZDQ5b1lpaktscFV0T3ZGSnpNZy1rM1hqRkNoaFBoZE44?oc=5",
+   "k": "헤너핀 카운티 검사: 우리는 알렉스 프레티 총격 사건으로 기소된 연방 요원이 '자진 출두'하기를 바랍니다."
   },
   {
    "s": "CNN",
@@ -128,9 +124,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-   "u": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-   "k": "트럼프, 엔비디아 CEO 젠슨 황에 대한 의혹에 대해 시 주석과 논의했다고 밝혀"
+   "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "u": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+   "k": "SEC, WisdomTree에 주요 미국 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
   },
   {
    "s": "CNBC",
@@ -164,9 +160,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Protesters target British company with links to Israeli arms firm",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
-   "k": "시위대가 이스라엘 무기 회사와 연관된 영국 회사를 겨냥하다"
+   "t": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+   "k": "트럼프, G20 마지막 연설에서 젤렌스키 비판 및 중국 AI 언급"
   },
   {
    "s": "Arab News",
@@ -175,10 +171,10 @@
    "k": "트럼프, 금융 위기 방지를 위해 엔비디아 CEO를 지지해야 했다고 밝혀"
   },
   {
-   "s": "CNA",
-   "t": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
-   "u": "https://www.channelnewsasia.com/world/australia-probes-criminal-links-cyberattacks-albanese-urges-ai-safeguards-6718971",
-   "k": "앨버니지 총리가 AI 안전 장치를 촉구하는 가운데, 호주가 사이버 공격과 범죄 연관성을 조사"
+   "s": "Straits Times",
+   "t": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+   "u": "https://www.straitstimes.com/business/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
+   "k": "AI 관련 거래 및 미국 금리 인상 우려로 아시아 증시 급락"
   }
  ]
 }
