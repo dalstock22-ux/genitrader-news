@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:08+09:00",
+ "updated": "2026-12-16T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
-   "k": "The Range, Wilko, Homebase가 최근 사이버 침해 사건으로 고객 데이터가 유출되었음을 경고"
+   "t": "What is happening to UK prices?",
+   "u": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo",
+   "k": "영국 가격은 어떻게 변하고 있나요?"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "u": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "k": "정부와 수십억 달러의 자금이 항공 여행을 더욱 안전하고 효율적으로 만들 수 있을까요?"
+   "t": "Four state attorneys general sue leading AI companies over safety concerns",
+   "u": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "k": "4개 주 법무장관, 안전 우려로 주요 AI 기업을 상대로 소송 제기"
   },
   {
    "s": "CNBC",
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
+   "t": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+   "u": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
+   "k": "'제 자녀들도 보험 혜택을 잃었습니다': 트럼프의 메디케이드 삭감으로 의료 종사자들이 큰 타격을 입다"
   },
   {
    "s": "MarketWatch",
-   "t": "Can I ask for more severance pay? I’m scared they’ll just fire me.",
-   "u": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
-   "k": "퇴직금을 더 달라고 요구하는 현명한 방법은 무엇인가요? 제가 두려워하는 것은 그들이 제안을 철회하고 그냥 저를 해고하는 것입니다."
+   "t": "The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.",
+   "u": "https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c?mod=mw_rss_topstories",
+   "k": "기술적 분석의 '대부'는 주식 시장의 조정을 예상했습니다. 그가 지금 보고 있는 것은 그보다 더 심각합니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU increased Russian pipeline gas, LNG purchases by 16% in 10M 2026",
-   "u": "https://tass.com/economy/2236165",
-   "k": "EU, 2026년 10개월 동안 러시아 파이프라인 가스 및 LNG 구매량 16% 증가"
+   "t": "Crimea nationalizes over 6,100 properties of 550 individuals, companies since 2022",
+   "u": "https://tass.com/politics/2236201",
+   "k": "크림, 2022년부터 550명의 개인 및 기업의 부동산 6,100건 이상 국유화"
   },
   {
    "s": "Al Jazeera",
@@ -70,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "FIFA slams door on independent review of abandoned investment plan",
-   "u": "https://www.channelnewsasia.com/world/fifa-world-cup-independent-review-investment-plan-6720251",
-   "k": "FIFA, 중단된 투자 계획에 대한 독립적 검토를 거부"
+   "t": "Imperial shares rise as investors bet on higher takeover bid",
+   "u": "https://www.channelnewsasia.com/business/imperial-shares-rise-investors-bet-higher-takeover-bid-6720511",
+   "k": "투자자들이 더 높은 인수 제안에 베팅하면서 Imperial 주가 상승"
   },
   {
    "s": "Straits Times",
-   "t": "Waste management firm wins just $1,000 after suing ex-manager over alleged poaching of hotel clients",
-   "u": "https://www.straitstimes.com/business/waste-management-firm-wins-just-1000-after-suing-ex-manager-over-alleged-poaching-of-hotel-clients",
-   "k": "폐기물 관리 업체가 전 관리자를 상대로 제기한 호텔 고객 유치 혐의 소송에서 단돈 1,000달러의 배상금을 받아내다"
+   "t": "Data storytelling platform Kontinentalist to cease operations by end-Jan 2027, 17 employees laid off",
+   "u": "https://www.straitstimes.com/business/data-storytelling-platform-kontinentalist-to-cease-operations-by-end-jan-2027-17-employees-laid-off",
+   "k": "데이터 스토리텔링 플랫폼 Kontinentalist, 2027년 1월 말까지 운영 중단, 직원 17명 해고"
   },
   {
    "s": "Bangkok Post",
@@ -112,9 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "From labourer to PhD: Andhra student rejects jobs",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/andhra-labourer-who-scored-971-in-intermediate-and-secured-air-809-in-gate-rejects-rs-1-lakh-a-month-job-offers-of-coal-india-and-ntpc-to-pursue-phd-in-singapore/articleshow/136784184.cms",
-   "k": "노동자에서 박사까지: 직장을 거절한 안드라프라데시 학생"
+   "t": "What the India-EU FTA means for Indian exporters",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-what-the-trade-deal-means-for-exporters-businesses-and-professionals-tariff-on-indian-goods-textiles-jewellery-cars-steel-tax-agriculture-export-import-trade/articleshow/136783957.cms",
+   "k": "인도-EU FTA가 인도 수출업체에 미치는 영향"
+  },
+  {
+   "s": "CNN",
+   "t": "‘Keep it in your pants man’: Political strategist on Jensen Huang new revelations",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHF2VWhTMENhcGlXallCcFFSV29vTmVieUN2S284OEZLM1BnMlU1ODdhOWNicDJNd0Q4RHlBM0t5Qlp4ajZVNDJaM0dlVTY2b0lYdjQtbGxuT1hBWFBsZ0VaNUZFUF82ZnFzbFY4RGRXSW1vUGtBUW43NlloZ0lFQzUzNXdPVURRX1lTSk5RZHlvVTdHdi1sYkt6VjduV0JvOXlVaXN6d1dVYXdRYWd1Yi1ndF9pQ0gyTWFRQm1MaXJhME5NcF9v?oc=5",
+   "k": "'자제하세요, 형님': 젠슨 황의 새로운 폭로에 대한 정치 전략가의 의견"
   },
   {
    "s": "CNN",
@@ -124,15 +130,15 @@
   },
   {
    "s": "BBC",
-   "t": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-   "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-   "k": "영국 물가상승률 3.6% 유지"
+   "t": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
+   "k": "The Range, Wilko, Homebase가 최근 사이버 침해 사건으로 고객 데이터가 유출되었음을 경고"
   },
   {
    "s": "CNBC",
-   "t": "The mortgage market is 'frozen,' says MBA economist",
-   "u": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-   "k": "MBA 이코노미스트, \"주택담보대출 시장이 '동결' 상태\"라고 밝혀"
+   "t": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+   "u": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
+   "k": "로리 매킬로이가 스페인에서 열리는 2031년 라이더컵 골프 코스를 설계합니다."
   },
   {
    "s": "CNBC",
@@ -142,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
-   "t": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
-   "u": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
-   "k": "'워런을 뿌리부터 흔들어 놓은' 스캔들과 버핏이 엔비디아를 포기한 이유 — 버크셔의 오랜 내부자 토드 콤스가 밝힘"
+   "t": "Can I ask for more severance pay? I’m scared they’ll just fire me.",
+   "u": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
+   "k": "퇴직금을 더 달라고 요구하는 현명한 방법은 무엇인가요? 제가 두려워하는 것은 그들이 제안을 철회하고 그냥 저를 해고하는 것입니다."
   },
   {
    "s": "Moscow Times",
@@ -160,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU paid maximal amount for Russian pipeline gas in October 2026 since start of 2025",
-   "u": "https://tass.com/economy/2236163",
-   "k": "EU, 2025년 초 이후 2026년 10월에 러시아 파이프라인 가스에 대해 최대 금액 지불"
+   "t": "Ukrainian battalion redeployed to Kharkov suffers heavy losses — Russian defense source",
+   "u": "https://tass.com/politics/2236179",
+   "k": "우크라이나 대대가 하르키프로 재배치되면서 큰 피해를 입었다 — 러시아 국방부 소식통"
   },
   {
    "s": "Al Jazeera",
@@ -175,12 +181,6 @@
    "t": "Lebanon’s economy could shrink 10% in 2026, minister warns",
    "u": "https://www.arabnews.com/business/lebanons-economy-could-shrink-10-in-2026-minister-warns-3016687",
    "k": "레바논 경제, 2026년 10% 위축 가능성 - 장관 경고"
-  },
-  {
-   "s": "CNA",
-   "t": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
-   "u": "https://www.channelnewsasia.com/business/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides-6719186",
-   "k": "연준의 금리 인상 전망에 달러가 사상 최고치를 경신하고, 스웨덴 크로나가 하락했습니다."
   }
  ]
 }
