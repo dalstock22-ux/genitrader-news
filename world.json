@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:08+09:00",
+ "updated": "2026-12-16T14:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -70,9 +70,8 @@
   },
   {
    "s": "CNA",
-   "t": "China, US agree to cooperate on chips in Xi-Trump talks",
-   "u": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-coorperation-6719536",
-   "k": "시진핑-트럼프 회담에서 반도체 협력에 합의한 중국과 미국"
+   "t": "Almost half of Singapore-based business leaders reported cyber incidents in 2026: Survey",
+   "u": "https://www.channelnewsasia.com/singapore/cybersecurity-incidents-businesses-qbe-survey-6719446"
   },
   {
    "s": "Straits Times",
@@ -112,9 +111,14 @@
   },
   {
    "s": "Economic Times",
-   "t": "G20's big talking points: AI, Putin and Trump",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/g20-takeaways-ai-anxiety-putins-virtual-return-trump-branded-diplomacy-rekindled-xi-bromance/articleshow/136775742.cms",
-   "k": "G20의 주요 논의 사항: AI, 푸틴, 트럼프"
+   "t": "The price that exposes Indian realty's new reality",
+   "u": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/rs-45-lakh-homes-the-price-bracket-that-exposes-indian-realtys-changing-reality-real-estate-homebuyers-housing-prices-property-market/articleshow/136777358.cms"
+  },
+  {
+   "s": "CNN",
+   "t": "Hennepin County Attorney: We hope the federal agent charged in Alex Pretti shooting 'volunteers to turn himself in'",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbC00WGV4dmN2cENMekw1bUxrNmpjYWdWM2JTd08zakJ6NmZVc2NxdTQ2aUQ1T19GM1hjSDlzVU5RYXE3ZGdXM1NzblMzb05jYk54M1JJdkwzMDdfNkxNZFA3QzhCOHVNWTNUZDQ5b1lpaktscFV0T3ZGSnpNZy1rM1hqRkNoaFBoZE44?oc=5",
+   "k": "헤너핀 카운티 검사: 우리는 알렉스 프레티 총격 사건으로 기소된 연방 요원이 '자진 출두'하기를 바랍니다."
   },
   {
    "s": "CNN",
@@ -175,12 +179,6 @@
    "t": "Trump says had to back Nvidia CEO to avoid financial crisis",
    "u": "https://www.arabnews.com/world/trump-says-had-to-back-nvidia-ceo-to-avoid-financial-crisis-3016633",
    "k": "트럼프, 금융 위기 방지를 위해 엔비디아 CEO를 지지해야 했다고 밝혀"
-  },
-  {
-   "s": "CNA",
-   "t": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI",
-   "u": "https://www.channelnewsasia.com/world/g20-takeaways-donald-trump-russia-xi-jinping-ai-6718751",
-   "k": "G20 주요 내용: 러시아에 대한 지원, 시진핑 주석에 대한 따뜻한 환영, AI 관련 진전 미미"
   }
  ]
 }
