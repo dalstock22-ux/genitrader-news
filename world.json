@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:37+09:00",
+ "updated": "2026-12-17T05:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,10 +9,16 @@
    "k": "뉴욕주 법무장관 레티샤 제임스가 엔비디아에 대한 조사 개시"
   },
   {
+   "s": "CNN",
+   "t": "Jensen Huang told lawmakers he had sex with additional foreign nationals, sources say",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzRBV1hTUnZUVVVJaTBBRXphd2dJdVA0Tnp2S0NoMmhoclRqWERNallsQjhsLTIyeTlrMUFaU1BtSHFUR1NhWEVsMnBpZmJ0cG1LZl9TVUxqbUEyeHVSMldyN1k4Q0lYU1MtdzNRSWtESk5SSkxuY0k1Y0l0cjQtU21BM1FFdw?oc=5",
+   "k": "젠슨 황이 의원들에게 다른 외국인 여성들과도 성관계를 가졌다고 말했다고 소식통이 전했습니다."
+  },
+  {
    "s": "BBC",
-   "t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-   "k": "미국 주 정부, '극도로 위험한' AI를 중단시키기 위해 OpenAI, Anthropic, Google을 고소"
+   "t": "New BBC licence fee plan for every household set out by culture secretary",
+   "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
+   "k": "난디(Nandy)가 제시한 모든 가구를 대상으로 하는 새로운 BBC 수신료 제도"
   },
   {
    "s": "BBC",
@@ -22,15 +28,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-   "u": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-   "k": "Principal CEO: 사이버 공격에 'AI가 개입된' 징후"
+   "t": "Options Action: A massive trade just happened in Anthropic",
+   "u": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+   "k": "방금 Anthropic에서 대규모 거래가 있었습니다. Options Action을 실시간으로 시청하세요"
   },
   {
    "s": "CNBC",
-   "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
+   "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
   },
   {
    "s": "Guardian",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
-   "u": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-   "k": "RMD 미지급으로 인해 미국인들이 연간 10억 달러 이상을 손해보고 있습니다. 간단한 해결책이 있습니다."
+   "t": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "'나는 소비에 익숙해질 수 없습니다': 저는 45세에 5백만 달러를 가지고 자녀 없이 은퇴했지만, 비즈니스석 항공편에만 돈을 펑펑 씁니다."
   },
   {
    "s": "Moscow Times",
@@ -70,15 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
-   "u": "https://www.channelnewsasia.com/business/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-6721306",
-   "k": "Ramp의 기업 가치가 AI 핀테크에 대한 투자자들의 대규모 베팅으로 780억 달러까지 치솟았습니다."
+   "t": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
+   "u": "https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376",
+   "k": "소식통에 따르면, Physical Intelligence는 신규 투자 라운드에서 15억 달러를 조달한 후 새로운 모델을 출시한다고 합니다."
   },
   {
    "s": "Straits Times",
-   "t": "Data storytelling platform Kontinentalist to cease operations by end-Jan 2027, 17 employees laid off",
-   "u": "https://www.straitstimes.com/business/data-storytelling-platform-kontinentalist-to-cease-operations-by-end-jan-2027-17-employees-laid-off",
-   "k": "데이터 스토리텔링 플랫폼 Kontinentalist, 2027년 1월 말까지 운영 중단, 직원 17명 해고"
+   "t": "Brunello Cucinelli, Loro Piana probe reported cyberattack on Italian luxury firms",
+   "u": "https://www.straitstimes.com/business/companies-markets/brunello-cucinelli-loro-piana-probe-reported-cyberattack-on-italian-luxury-firms",
+   "k": "브루넬로 쿠치넬리, 로로 피아나 조사 결과 이탈리아 명품 기업에 대한 사이버 공격이 보고됨"
   },
   {
    "s": "Bangkok Post",
@@ -123,16 +129,10 @@
    "k": "비평가들은 '어벤져스: 둠스데이'를 혹평하고 있지만, 이번 주말에도 여전히 흥행 기록을 경신할 수 있습니다."
   },
   {
-   "s": "CNN",
-   "t": "Jensen Huang told lawmakers he had sex with additional foreign nationals, sources say",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzRBV1hTUnZUVVVJaTBBRXphd2dJdVA0Tnp2S0NoMmhoclRqWERNallsQjhsLTIyeTlrMUFaU1BtSHFUR1NhWEVsMnBpZmJ0cG1LZl9TVUxqbUEyeHVSMldyN1k4Q0lYU1MtdzNRSWtESk5SSkxuY0k1Y0l0cjQtU21BM1FFdw?oc=5",
-   "k": "젠슨 황이 의원들에게 다른 외국인 여성들과도 성관계를 가졌다고 말했다고 소식통이 전했습니다."
-  },
-  {
    "s": "BBC",
-   "t": "New BBC licence fee plan for every household set out by Nandy",
-   "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
-   "k": "난디(Nandy)가 제시한 모든 가구를 대상으로 하는 새로운 BBC 수신료 제도"
+   "t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+   "k": "미국 주 정부, '극도로 위험한' AI를 중단시키기 위해 OpenAI, Anthropic, Google을 고소"
   },
   {
    "s": "BBC",
@@ -142,15 +142,15 @@
   },
   {
    "s": "CNBC",
-   "t": "A massive trade just happened in Anthropic. Watch Options Action live",
-   "u": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-   "k": "방금 Anthropic에서 대규모 거래가 있었습니다. Options Action을 실시간으로 시청하세요"
+   "t": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "u": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+   "k": "Principal CEO: 사이버 공격에 'AI가 개입된' 징후"
   },
   {
    "s": "CNBC",
-   "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
+   "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
   },
   {
    "s": "Guardian",
@@ -160,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Here’s how to get your spark back at work",
-   "u": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-   "k": "직장에서 열정을 되찾는 방법은 다음과 같습니다."
+   "t": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+   "u": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+   "k": "RMD 미지급으로 인해 미국인들이 연간 10억 달러 이상을 손해보고 있습니다. 간단한 해결책이 있습니다."
   },
   {
    "s": "Moscow Times",
