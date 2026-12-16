@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T12:40+09:00",
+ "updated": "2026-12-16T13:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "MacKenzie Scott donates record $1 billion to Feeding America, as food banks face rising demand",
    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0xmOS1iQXU5VzQyRVZzUWVoa0JfWWMyVVV0ZW1Zcm9aUEJBbmxyUzR6cURQNkh3M0tQekFwLWtSZkFqWGVnZDczSkJ0YTNDZmFzcllkWHFDM3d1bFF1anJhOXBoclJxbmc5RTJLVjlBS0RDTzZCb0xTd2J0RU80aklTNHFpeUd1MmJzRjZxVnpHUnhpZXhzTzRyLW9CNnM0Q3VITGxSRmRtWE1wbjE1dGVKdUI1a1gydXhYS3dlQjh4X2Jhb2pnQVBXVzdfU1U?oc=5",
-   "k": "푸드 뱅크에 대한 수요가 증가함에 따라 매켄지 스콧이 Feeding America에 사상 최대 규모인 10억 달러를 기부했습니다."
+   "k": "푸드 뱅크의 수요가 증가함에 따라 매켄지 스콧이 Feeding America에 사상 최대 규모인 10억 달러를 기부했습니다."
   },
   {
    "s": "BBC",
@@ -24,19 +24,19 @@
    "s": "CNBC",
    "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
    "u": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "k": "SEC, WisdomTree에 미국 주요 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
+   "k": "SEC, WisdomTree에 주요 미국 주식 시장 지수 ETF의 토큰화에 대한 '불개입' 승인"
   },
   {
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
-   "t": "London tube drivers’ strike called off after last-minute talks",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
-   "k": "런던 지하철 기관사 파업, 막바지 협상 후 철회"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
@@ -52,9 +52,8 @@
   },
   {
    "s": "TASS",
-   "t": "G20 leaders adopt declaration on private sector, AI, omit Ukraine",
-   "u": "https://tass.com/world/2235863",
-   "k": "G20 정상, 민간 부문 및 AI 관련 선언 채택, 우크라이나 언급은 제외"
+   "t": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
+   "u": "https://tass.com/world/2235877"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +63,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Trump says had to back Nvidia CEO to avoid financial crisis",
-   "u": "https://www.arabnews.com/world/trump-says-had-to-back-nvidia-ceo-to-avoid-financial-crisis-3016633",
-   "k": "트럼프, 금융 위기 방지를 위해 엔비디아 CEO를 지지해야 했다고 밝혀"
+   "t": "Trump open to AI guardrails, but only with China as other leaders voice concerns",
+   "u": "https://www.arabnews.com/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns-3016650"
   },
   {
    "s": "CNA",
@@ -84,7 +82,7 @@
    "s": "Bangkok Post",
    "t": "Chevron appoints new Thailand president",
    "u": "https://www.bangkokpost.com/business/general/3373260/chevron-appoints-new-thailand-president",
-   "k": "셰브론, 새로운 태국 사장 임명"
+   "k": "셰브론, 신임 태국 사장 임명"
   },
   {
    "s": "Euronews",
@@ -96,7 +94,7 @@
    "s": "MercoPress",
    "t": "Kast marks a year since election with 22% approval and Chile in technical recession",
    "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "카스트 대통령, 취임 1주년을 맞이한 가운데 지지율 22% 기록, 칠레는 기술적 경기 침체에 직면"
+   "k": "카스트 대통령, 취임 1년 만에 지지율 22% 기록 및 칠레 기술적 경기 침체 진입"
   },
   {
    "s": "Buenos Aires Times",
@@ -118,21 +116,15 @@
   },
   {
    "s": "CNN",
-   "t": "Hennepin County Attorney: We hope the federal agent charged in Alex Pretti shooting 'volunteers to turn himself in'",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbC00WGV4dmN2cENMekw1bUxrNmpjYWdWM2JTd08zakJ6NmZVc2NxdTQ2aUQ1T19GM1hjSDlzVU5RYXE3ZGdXM1NzblMzb05jYk54M1JJdkwzMDdfNkxNZFA3QzhCOHVNWTNUZDQ5b1lpaktscFV0T3ZGSnpNZy1rM1hqRkNoaFBoZE44?oc=5",
-   "k": "헤너핀 카운티 검사: 우리는 알렉스 프레티 총격 사건과 관련해 기소된 연방 요원이 '자진 출두'하기를 바랍니다."
-  },
-  {
-   "s": "CNN",
    "t": "Beyond Wall Street: how an AI bust could hurt jobs and communities",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkU2alFPY0s4MEZwbzRFVTM4RFhQTl8xZFhHNTlDYU1yazc0WFMtbF9za0JFWWEySmlCRFZqZF9ZUGZEUHN6Uzlra2hjc2tOVXVTN2N1OGlIY2tZb05HLUxHNnFJV1Y1czlhdS1Dd0NtRWtHMXFPVWg0c0hENWNRRXhycDRyQV9ob2Nnek1lUQ?oc=5",
-   "k": "월스트리트를 넘어: AI 거품 붕괴가 일자리와 지역사회에 미칠 수 있는 영향"
+   "k": "월스트리트 너머: AI 거품 붕괴가 일자리와 지역사회에 미칠 수 있는 영향"
   },
   {
    "s": "BBC",
    "t": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
    "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "k": "감독 기관의 실수로 인해 자동차 금융 보상 제도가 폐지됨"
+   "k": "주요 제도가 폐지된 후 자동차 금융 보상 지연 우려"
   },
   {
    "s": "CNBC",
@@ -148,9 +140,9 @@
   },
   {
    "s": "Guardian",
-   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "k": "BP, 화석 연료 수요가 2035년까지 감소하지 않을 것으로 예측하며 생산에 다시 집중"
+   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
   },
   {
    "s": "MarketWatch",
@@ -162,25 +154,31 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
-   "t": "G20 countries stress importance of oil reserves, free navigation",
-   "u": "https://tass.com/world/2235827",
-   "k": "G20 국가들, 석유 비축과 항행의 자유 중요성 강조"
+   "t": "G20 leaders adopt declaration on private sector, AI, omit Ukraine",
+   "u": "https://tass.com/world/2235863",
+   "k": "G20 정상, 민간 부문 및 AI 관련 선언 채택, 우크라이나 언급은 제외"
   },
   {
    "s": "Al Jazeera",
    "t": "Protesters target British company with links to Israeli arms firm",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
-   "k": "시위대가 이스라엘 무기 회사와 연계된 영국 회사를 겨냥하다"
+   "k": "시위대가 이스라엘 무기 회사와 연관된 영국 회사를 겨냥하다"
   },
   {
    "s": "Arab News",
-   "t": "Gaza baby rescued from dead mother’s womb taken off ventilator as hospital faces fuel crisis",
-   "u": "https://www.arabnews.com/middle-east/gaza-baby-rescued-from-dead-mothers-womb-taken-off-ventilator-as-hospital-faces-fuel-crisis-3016615",
-   "k": "가자지구 병원이 연료 부족 사태에 직면하면서 사망한 어머니의 자궁에서 구조된 아기가 인공호흡기를 떼게 되었습니다."
+   "t": "Trump says had to back Nvidia CEO to avoid financial crisis",
+   "u": "https://www.arabnews.com/world/trump-says-had-to-back-nvidia-ceo-to-avoid-financial-crisis-3016633",
+   "k": "트럼프, 금융 위기 방지를 위해 엔비디아 CEO를 지지해야 했다고 밝혀"
+  },
+  {
+   "s": "CNA",
+   "t": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
+   "u": "https://www.channelnewsasia.com/world/australia-probes-criminal-links-cyberattacks-albanese-urges-ai-safeguards-6718971",
+   "k": "앨버니지 총리가 AI 안전 장치를 촉구하는 가운데, 호주가 사이버 공격과 범죄 연관성을 조사"
   }
  ]
 }
