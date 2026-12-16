@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:40+09:00",
+ "updated": "2026-12-16T19:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "CNN",
    "t": "The one real, significant shift from Trump’s G20 summit",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
-   "k": "트럼프 대통령의 G20 정상회담에서 나타난 유일하고도 중요한 변화"
+   "k": "트럼프 대통령의 G20 정상회의에서 나타난 유일한 실질적이고 중요한 변화"
   },
   {
    "s": "BBC",
@@ -36,19 +36,19 @@
    "s": "CNBC",
    "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "u": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급"
+   "k": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 언급하며 AI의 영향력 언급"
   },
   {
    "s": "Guardian",
-   "t": "UK inflation holds at 3.6% as interest rate decision looms – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
-   "k": "영국 인플레이션, 금리 결정이 다가오면서 3.6% 수준 유지 – 비즈니스 라이브"
+   "t": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "u": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "k": "BP, 생산에 다시 집중하며 화석 연료 수요가 2030년대까지 증가할 것으로 전망"
   },
   {
    "s": "MarketWatch",
    "t": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
    "u": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-   "k": "뉴욕 연방준비은행의 존 윌리엄스 총재가 방금 중앙은행의 의도를 암시했나요? 골드만삭스는 그렇게 생각합니다."
+   "k": "뉴욕 연방준비은행의 존 윌리엄스 총재가 방금 중앙은행의 입장을 암시했나요? 골드만삭스는 그렇게 생각합니다."
   },
   {
    "s": "Moscow Times",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-   "k": "아르헨티나의 밀레이 대통령, G20에서 AI 규제 거부하고 트럼프의 입장 지지"
+   "t": "Why have sanctions failed to make Iran and Russia back down?",
+   "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+   "k": "왜 제재에도 불구하고 이란과 러시아가 물러서지 않는 걸까요?"
   },
   {
    "s": "Arab News",
@@ -76,15 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "Bank of Korea governor warns relocation from Seoul would undermine independence, credibility",
-   "u": "https://www.channelnewsasia.com/business/bank-korea-governor-warns-relocation-seoul-would-undermine-independence-credibility-6720071",
-   "k": "한국은행 총재, 서울 이전을 통한 독립성 및 신뢰성 훼손 우려 경고"
+   "t": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
+   "u": "https://www.channelnewsasia.com/business/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides-6719186",
+   "k": "연준의 금리 인상 전망에 달러가 사상 최고치를 경신하고, 스웨덴 크로나가 하락했습니다."
   },
   {
    "s": "Straits Times",
-   "t": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
-   "u": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
-   "k": "대만의 TSMC, 텍사스에 226억 달러 규모의 반도체 공장 부지 선정"
+   "t": "AvePoint, Foundation Healthcare shares rebound after rocky start on SGX",
+   "u": "https://www.straitstimes.com/business/avepoint-foundation-healthcare-shares-rebound-after-rocky-start-on-sgx",
+   "k": "AvePoint, Foundation Healthcare 주가가 SGX 상장 후 부진한 출발을 뒤로하고 반등"
   },
   {
    "s": "Bangkok Post",
@@ -96,7 +96,7 @@
    "s": "Euronews",
    "t": "Qatar appears to restart nearly all undamaged LNG units as another tanker is hit in Hormuz",
    "u": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
-   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보입니다."
+   "k": "호르무즈 해협에서 또 다른 유조선이 공격을 받으면서 카타르가 거의 모든 손상되지 않은 LNG 설비를 재가동하는 것으로 보인다."
   },
   {
    "s": "MercoPress",
@@ -112,15 +112,15 @@
   },
   {
    "s": "SCMP",
-   "t": "China’s NEV sector faces profitability squeeze despite booming exports: Goldman Sachs",
-   "u": "https://www.scmp.com/business/china-evs/article/3378298/chinas-nev-sector-faces-profitability-squeeze-despite-booming-exports-goldman-sachs",
-   "k": "중국의 NEV 부문, 수출 호조에도 불구하고 수익성 악화에 직면: 골드만삭스"
+   "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
+   "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
+   "k": "2026년 중국의 AI 투자 4배 증가, 자본 투자 1위 부문으로 금융을 제치다"
   },
   {
    "s": "Economic Times",
    "t": "Delhi NCR breaks into the world's top 10 AI cities",
    "u": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/delhi-ncr-beats-beijing-mumbai-and-bengaluru-make-global-top-20-ai-cities/articleshow/136782186.cms",
-   "k": "델리 NCR, 세계 10대 AI 도시로 부상"
+   "k": "델리 NCR, 세계 10대 AI 도시로 선정"
   },
   {
    "s": "CNN",
@@ -132,13 +132,13 @@
    "s": "BBC",
    "t": "Government to propose £150 fee on all households to fund BBC",
    "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드의 의무 수수료를 부과하는 방안을 제안할 예정"
+   "k": "정부가 BBC 자금 조달을 위해 모든 가구에 150파운드 의무 수수료 부과를 제안할 예정"
   },
   {
    "s": "CNBC",
    "t": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
    "u": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-   "k": "소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이며 주식 매도세가 채권 수요를 견인"
+   "k": "주식 매도세로 채권 수요가 증가하면서 소매 판매 데이터 발표를 앞두고 국채 수익률이 안정세를 보이고 있습니다."
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
-   "u": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
-   "k": "리사 낸디(Lisa Nandy)가 경쟁 당국의 우려에도 불구하고 BT의 TalkTalk 인수를 승인했습니다."
+   "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+   "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+   "k": "트럼프 전 대통령, 1월 19일부터 시작되는 100억 달러 규모의 BBC 소송에서 증언에 동의"
   },
   {
    "s": "MarketWatch",
@@ -162,19 +162,19 @@
    "s": "Moscow Times",
    "t": "Companies Double ‘Voluntary’ Budget Contributions Despite Tax Hikes, Pro-Kremlin Business Lobby Says",
    "u": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
-   "k": "친크렘린 비즈니스 로비에 따르면, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 합니다."
+   "k": "친크렘린 비즈니스 로비 단체, 세금 인상에도 불구하고 기업들이 '자발적' 예산 기여를 두 배로 늘렸다고 밝혀"
   },
   {
    "s": "TASS",
    "t": "Kiev suffering heavy losses near Pokrovskoye due to Russian army’s strikes — expert",
    "u": "https://tass.com/politics/2235997",
-   "k": "러시아군의 공격으로 포크로프스코예 인근에서 키예프군이 큰 피해를 입고 있다고 전문가가 밝혔습니다."
+   "k": "러시아군의 공격으로 포크로프스코예 인근에서 키예프군이 큰 피해를 입고 있다고 전문가가 밝혔다."
   },
   {
    "s": "Al Jazeera",
-   "t": "AI is opening a new frontier of exploitation in the Global South",
-   "u": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
-   "k": "AI는 글로벌 사우스에서 새로운 착취의 영역을 열고 있습니다."
+   "t": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+   "k": "아르헨티나의 밀레이 대통령, G20에서 AI 규제를 거부하고 트럼프의 입장을 지지"
   },
   {
    "s": "Arab News",
