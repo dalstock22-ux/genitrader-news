@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:13:32+09:00",
+  "updated": "2026-12-16T12:02:37+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "국고채 금리, 증시 약세에 하락…3년물 최종금리 컨센 3.5% 하회",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216096500008",
+      "published": "2026-12-16T11:49:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "코스피, 장중 1% 이내로 낙폭 축소해 4,900대…코스닥 1%대↓",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216087300008",
+      "published": "2026-12-16T11:11:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "구글, 개인용 AI 에이전트 공개…메타·오픈AI와 경쟁 본격화",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612162980i",
+      "published": "2026-12-16T10:12:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "카카오뱅크, 글로벌 AI 학회서 논문 10편 채택",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261216060100002",
@@ -73,6 +94,20 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261216053200008",
       "published": "2026-12-16T09:56:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "英 “러시아가 에너지 인프라 사이버 공격”…유럽 전역으로 확산하는 하이브리드 전쟁",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612162899i",
+      "published": "2026-12-16T09:46:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "4424가구 은마 이주 내년 5월부터 추진…기간 두 배로 늘려",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121626176",
+      "published": "2026-12-16T08:43:00+09:00"
     },
     {
       "category": "해외시장",
@@ -219,7 +254,7 @@
       "title": "서울 단독주택 5.5% 뛰어…강남·한강벨트 보유세 확 오른다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121519731",
-      "published": "2026-12-15T17:52:42+09:00"
+      "published": "2026-12-15T17:52:00+09:00"
     },
     {
       "category": "부동산",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121517921",
       "published": "2026-12-15T17:23:34+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "지난달 서울 토지거래허가 신청 '최저'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121517901",
-      "published": "2026-12-15T17:22:52+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"현 집행부 선거 개입 중단하라\"…중기중앙회장 선거 앞두고 공정성 논란",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612150925i",
-      "published": "2026-12-15T13:26:57+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "금융위 경영평가에... 부글부글 금감원 vs 함박웃음 국책은행 [금융당국 백브리핑]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612150491i",
-      "published": "2026-12-15T13:26:55+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 \"난 자유시장주의자\"…대중 AI 반도체 수출 허용론에 무게",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121508657",
-      "published": "2026-12-15T12:41:56+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"엔비디아 中 유출 못 막으면서\"…美 수출규제 거부한 유럽",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612150411i",
-      "published": "2026-12-15T12:28:42+09:00"
     }
   ]
 }
