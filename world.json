@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:41+09:00",
+ "updated": "2026-12-18T05:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -15,21 +15,26 @@
   },
   {
    "s": "CNBC",
+   "t": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+   "u": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "k": "OpenAI, 예상되는 IPO에 앞서 새로운 채용 공고에서 소액 투자자 유치 모색"
+  },
+  {
+   "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
    "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
   },
   {
    "s": "MarketWatch",
-   "t": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
-   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
-   "k": "2027년, 사이버 보안 주식이 또 한 번의 호황을 누릴 수 있습니다. 그중에서도 이 세 종목이 유망주로 꼽힙니다."
+   "t": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+   "u": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+   "k": "럿닉 장관, 상원 청문회에서 엔비디아의 첨단 칩에 대한 자신의 대응을 옹호하며 '훨씬 더 강력한' 규정을 홍보"
   },
   {
    "s": "Moscow Times",
@@ -99,8 +104,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Banking liquidity records widest shortfall in 2 yrs",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banking-liquidity-records-widest-shortfall-in-two-years/articleshow/136831615.cms"
+   "t": "GPT-6.3 Astra fuelling AI doomsday fears",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/openais-gpt-6-3-astra-fuelling-ai-doomsday-fears-chatgpts-new-ai-model-can-diagnose-car-problems-build-3d-worlds-and-guess-phone-passwords-check-price-features-and-more/articleshow/136831819.cms",
+   "k": "GPT-6.3 Astra가 AI 종말에 대한 두려움을 불러일으키다"
   },
   {
    "s": "CNN",
@@ -128,9 +134,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-   "u": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-   "k": "Anthropic의 다니엘라 아모데이, 미국에서 가장 부유한 자수성가 여성으로 등극"
+   "t": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+   "u": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
   },
   {
    "s": "CNBC",
@@ -140,15 +145,14 @@
   },
   {
    "s": "Guardian",
-   "t": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-   "k": "해고된 애플 직원들이 회사 '지니어스 바'에 맞서는 직원 소유의 경쟁사를 설립했습니다."
+   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
+   "t": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+   "u": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -173,11 +177,6 @@
    "t": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
    "u": "https://www.arabnews.com/world/eu-lifts-sanctions-on-georgian-oil-refinery-after-it-halted-russian-imports-3016884",
    "k": "EU, 러시아 수입 중단한 조지아 정유사에 대한 제재 해제"
-  },
-  {
-   "s": "CNA",
-   "t": "AT&T pays $59 million to settle state lawsuits over data breaches",
-   "u": "https://www.channelnewsasia.com/business/att-pays-59-million-settle-state-lawsuits-over-data-breaches-6723881"
   }
  ]
 }
