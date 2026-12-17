@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:40+09:00",
+ "updated": "2026-12-17T22:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Bank of England holds interest rates at 4%, against expectations",
-   "u": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "k": "영국은행, 예상과 달리 기준금리 4% 동결"
+   "t": "New York City Council votes on delivery bill Amazon has fought for months",
+   "u": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "k": "뉴욕시의회, 아마존이 수개월 동안 반대해 온 배달 법안에 대해 투표"
   },
   {
    "s": "CNBC",
@@ -28,15 +28,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-   "k": "영국 금리가 오늘 인상될 수 있음. 경영난에 처한 상수도 기업들이 상호 소유 체제로 전환될 예정 – 비즈니스 라이브"
+   "t": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
+   "u": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
+   "k": "투표 시스템 업체 스마트매틱, 판사에게 폭스뉴스에 마리아 바르티로모 해고 관련 세부 정보 공개 강제 요청"
   },
   {
    "s": "MarketWatch",
    "t": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
    "u": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-   "k": "‘사실상 눈을 가린 채 비행하는 것과 같았습니다’ — 인기 데스크톱 플랫폼인 Thinkorswim이 서비스 중단 사태를 겪으면서 찰스 슈왑(Schwab) 고객들이 분노를 표출했습니다."
+   "k": "‘사실상 눈을 가린 채 비행하는 것과 같았습니다’ — 인기 데스크톱 플랫폼인 Thinkorswim이 서비스 중단 사태를 겪으면서 슈왑(Schwab) 고객들이 분노를 표출했습니다."
   },
   {
    "s": "Moscow Times",
@@ -46,9 +46,8 @@
   },
   {
    "s": "TASS",
-   "t": "EU imposes export restrictions on 19 companies from six countries",
-   "u": "https://tass.com/world/2236891",
-   "k": "EU, 6개국 19개 기업에 수출 제한 조치"
+   "t": "EU imposes additional sanctions on Belarus in energy and sports sectors",
+   "u": "https://tass.com/world/2236907"
   },
   {
    "s": "Al Jazeera",
@@ -72,19 +71,17 @@
    "s": "Straits Times",
    "t": "Sim Lian jolts EC market with low $428 psf ppr sole bid for Admiralty Walk site at $208 million",
    "u": "https://www.straitstimes.com/business/property/sim-lian-jolts-ec-market-with-low-428-psf-ppr-sole-bid-for-admiralty-walk-site-at-208-million",
-   "k": "심리안, 어드미럴티 워크 부지에 대한 유일한 입찰가로 평방피트당 가격(psf ppr) $428의 낮은 가격인 $2억 800만 달러를 제시하며 EC 시장에 충격을 줌"
+   "k": "심리안, 4억 2,800만 싱가포르달러(약 4,200억원)의 낮은 가격으로 어드미럴티 워크 부지에 대한 단독 입찰가 2억 800만 싱가포르달러(약 2,040억원)를 제시하며 EC 시장에 충격을 줌"
   },
   {
    "s": "Bangkok Post",
-   "t": "Malaysia plans special train to Surat Thani",
-   "u": "https://www.bangkokpost.com/business/general/3374151/malaysia-plans-special-train-to-surat-thani",
-   "k": "말레이시아, 수랏타니행 특별 열차 운행 계획"
+   "t": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
+   "u": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure"
   },
   {
    "s": "Euronews",
-   "t": "Biodiversity: Can Africa Turn Its Natural Wealth into Economic Power? [Business Africa]",
-   "u": "https://www.euronews.com/2026/12/17/biodiversity-can-africa-turn-its-natural-wealth-into-economic-power-business-africa",
-   "k": "생물다양성: 아프리카는 천연 자원을 경제력으로 전환할 수 있을까? [Business Africa]"
+   "t": "The Bank of England holds 4% interest rate in surprise move",
+   "u": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
   },
   {
    "s": "MercoPress",
@@ -100,9 +97,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong luxury home nets US$29.5m gain after selling for over 60 times its 1978 price",
-   "u": "https://www.scmp.com/business/article/3378470/hong-kong-luxury-home-nets-us295m-gain-after-selling-over-60-times-its-1978-price",
-   "k": "홍콩의 고급 주택, 1978년 가격의 60배 이상에 매각되어 2,950만 달러의 차익 실현"
+   "t": "Hong Kong pension regulator plans wide-ranging MPF fee cuts after US$13b loss",
+   "u": "https://www.scmp.com/business/money/article/3378497/hong-kong-pension-regulator-plans-wide-ranging-mpf-fee-cuts-after-us13b-loss",
+   "k": "홍콩 연금 규제 당국, 130억 달러 손실 후 광범위한 MPF 수수료 인하 계획"
   },
   {
    "s": "Economic Times",
@@ -114,19 +111,19 @@
    "s": "CNN",
    "t": "RNC chair boosted wealth while investing in companies benefiting from Trump’s agenda",
    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdMRUNMOHEzZ0M5bHZDNTIwdVF6eF9laV9ISzdBc1dBRmdyZ1YtMXNzd0V4UmdfekVlOHVPT2k0c0NBc1hUck51d1VBN0JhdnVFZXpyUnBNaXlXTTdZelBoNjJPMXMxQUotMU5ZUVhzWVlEMjA5RUZsVG5CWnRxdkVB?oc=5",
-   "k": "공화당 전국위원회(RNC) 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하며 재산을 늘렸습니다."
+   "k": "RNC 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하면서 재산을 늘렸습니다."
   },
   {
    "s": "CNN",
    "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
-   "k": "하워드 러트닉 상무부 장관이 엔비디아 스캔들의 핵심인 이유"
+   "k": "하워드 러트닉 상무장관이 엔비디아 스캔들의 핵심인 이유"
   },
   {
    "s": "BBC",
    "t": "What's happening to UK interest rates and what does it mean for mortgages?",
    "u": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
-   "k": "영국의 금리는 어떻게 변화하고 있으며, 이는 모기지에 어떤 영향을 미칠까요?"
+   "k": "영국의 금리는 어떻게 되고 있으며, 이는 모기지에 어떤 영향을 미칠까요?"
   },
   {
    "s": "CNBC",
@@ -138,43 +135,43 @@
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업이 자신의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "The law needs to protect both AI innovation and human knowledge",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
-   "k": "법은 AI 혁신과 인간의 지식 모두를 보호해야 합니다."
+   "t": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+   "u": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+   "k": "캘리포니아의 트럭 2대에서 2억 달러 상당의 엔비디아 칩 도난 사건 발생"
   },
   {
    "s": "MarketWatch",
    "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 됩니다. 그가 세금을 최소화할 수 있는 방법은 무엇일까요?"
+   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Offers Up to $119K in Debt Relief to Army Recruits Facing Bankruptcy",
    "u": "https://www.themoscowtimes.com/2026/12/16/putin-offers-up-to-119k-in-debt-relief-to-army-recruits-facing-bankruptcy-a812546",
-   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자에게 최대 119,000달러의 채무 구제 제안"
+   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자들에게 최대 119,000달러의 채무 구제 혜택 제공"
   },
   {
    "s": "TASS",
-   "t": "EU expanded anti-Russian sanction list, added 163 positions",
-   "u": "https://tass.com/world/2236877",
-   "k": "EU, 대러시아 제재 명단 확대... 163개 항목 추가"
+   "t": "EU imposes export restrictions on 19 companies from six countries",
+   "u": "https://tass.com/world/2236891",
+   "k": "EU, 6개국 19개 기업에 수출 제한 조치"
   },
   {
    "s": "Al Jazeera",
    "t": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
    "u": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-   "k": "왜 미국 상무부 장관 루트닉이 AI 칩 수출에 대해 증언하는 것일까요?"
+   "k": "왜 미국 상무부 장관 럿닉이 AI 칩 수출에 대해 증언하는 것일까요?"
   },
   {
    "s": "Arab News",
    "t": "Saudi Arabia’s Humain targets early 2027 opening for AI campus",
    "u": "https://www.arabnews.com/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3016822",
-   "k": "사우디아라비아의 휴메인, 2027년 초 AI 캠퍼스 개장을 목표로 하다"
+   "k": "사우디아라비아의 휴메인, 2027년 초 AI 캠퍼스 개원을 목표로 하다"
   },
   {
    "s": "CNA",
