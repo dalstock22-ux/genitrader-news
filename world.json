@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:08+09:00",
+ "updated": "2026-12-18T07:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,8 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-   "u": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+   "t": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+   "u": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+   "k": "FIFA, 2030년 및 2034년 남자 월드컵이 미국에서 넷플릭스를 통해 중계될 것이라고 확인"
   },
   {
    "s": "CNBC",
@@ -33,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-   "u": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-   "k": "엔비디아 주가, 젠슨 황 CEO 복귀일 이후 최대 상승폭 기록"
+   "t": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "u": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "k": "나이키의 실적, 수년간 지속되는 실적 개선으로 월스트리트의 인내심 시험"
   },
   {
    "s": "Moscow Times",
@@ -45,29 +46,33 @@
   },
   {
    "s": "TASS",
-   "t": "EU violates third countries’ sovereignty in 22nd sanctions package — Russian mission",
-   "u": "https://tass.com/politics/2237435",
-   "k": "EU, 제22차 제재 패키지로 제3국 주권 침해 — 러시아 대표부"
+   "t": "Ukraine is Europe's undisputed phone scam capital, CNN investigation finds",
+   "u": "https://tass.com/society/2237443",
+   "k": "CNN 조사 결과, 우크라이나가 유럽의 명백한 전화 사기 중심지인 것으로 밝혀짐"
   },
   {
    "s": "Al Jazeera",
    "t": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-   "u": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+   "k": "미국 인구조사국, 추방 조치 강화 속 72년 만에 가장 낮은 이주율 기록"
   },
   {
    "s": "Arab News",
    "t": "California pastor charged with using church funds for Tesla cars, beachfront home, Las Vegas rooms",
-   "u": "https://www.arabnews.com/world/california-pastor-charged-with-using-church-funds-for-tesla-cars-beachfront-home-las-vegas-rooms-3016922"
+   "u": "https://www.arabnews.com/world/california-pastor-charged-with-using-church-funds-for-tesla-cars-beachfront-home-las-vegas-rooms-3016922",
+   "k": "캘리포니아의 한 목사가 교회 자금을 사용하여 테슬라 자동차, 해변가 주택, 라스베이거스 숙소를 구입한 혐의로 기소되었습니다."
   },
   {
    "s": "CNA",
-   "t": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-   "u": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111"
+   "t": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+   "u": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221",
+   "k": "AI 스타트업 Mercor, Anthropic 중단 후 올해 두 번째 사이버 공격 확인"
   },
   {
    "s": "Straits Times",
    "t": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
-   "u": "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally"
+   "u": "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally",
+   "k": "주가 급등, 기술주 강세에 나스닥 약 4% 급등"
   },
   {
    "s": "Bangkok Post",
@@ -83,9 +88,9 @@
   },
   {
    "s": "MercoPress",
-   "t": "Argentina moves closer to sanctions on firms exploiting Falklands resources",
-   "u": "https://en.mercopress.com/2026/12/17/argentina-moves-closer-to-sanctions-on-firms-exploiting-falklands-resources?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "아르헨티나, 포클랜드 자원을 착취하는 기업에 대한 제재에 한 걸음 더 다가서다"
+   "t": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
+   "u": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "우루과이, 메르코수르 외부에서 진행되는 브라질-캐나다 무역 협상에 환영의 뜻 표명"
   },
   {
    "s": "Buenos Aires Times",
@@ -113,14 +118,15 @@
   },
   {
    "s": "CNN",
-   "t": "Europe slaps TikTok with record $2 billion fine over addictive design",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkJzUURUVF91bHBHOFlKcWtYM1U3Q200UldaNDA5dmlfWUdIMFFuUjhFSlVjcENnVHo0ZHVtVlVCSHNsdF9uYkxCM24wVkRvUEtZeExzcjVScGp1Snc1SDRYc1EwZTNEdnp2UkR2LXI5ajE1VE1RUklPYTkyY2s3NHhEbw?oc=5",
-   "k": "유럽, 중독성 디자인으로 틱톡에 20억 달러의 벌금 부과"
+   "t": "Epstein bill veto shows Trump is in burn-it-all-down mode",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHBLNUdPRjNjSjNIRFdUdkRBOGYxaWNKYzJfeU9hOG16cEJrLUlfVTBaeGJrYjN2a2xfcS1wWWJQbHp2SkRubDRkUGNyakxCZHdwd2d6M0ZfdlFQTXphOEZJOEZFdjdWYXBSRzYta1BvcmtQMFl3ckNONFgtTkE2dUxwYS0?oc=5",
+   "k": "에프스타인 법안 거부권 행사로 트럼프 대통령의 '모든 것을 불태우겠다'는 태도가 드러났다"
   },
   {
    "s": "BBC",
    "t": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-   "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o"
+   "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+   "k": "버넘(Burnham) 시장의 10개년 계획에 따라 상원이 폐지될 예정이며, 왕실은 세부 사항에 대한 확답을 요구하고 있습니다."
   },
   {
    "s": "BBC",
@@ -130,8 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-   "u": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
+   "t": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+   "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "k": "Nike는 장 마감 후 실적을 발표할 예정입니다. 다음은 예상되는 내용입니다."
   },
   {
    "s": "CNBC",
@@ -141,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
+   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+   "k": "노동당이 마침내 에너지 비용 절감을 진지하게 고려하고 있습니다. 이제야 제대로 | 닐스 프랫리"
   },
   {
    "s": "MarketWatch",
-   "t": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-   "u": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-   "k": "머크와 공동 개발한 암 백신이 방광암에서 '고무적인' 결과를 보여주면서 모더나의 주가가 급등했습니다."
+   "t": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+   "u": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "k": "엔비디아 주가, 젠슨 황 CEO 복귀일 이후 최대 상승폭 기록"
   },
   {
    "s": "Moscow Times",
@@ -159,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU running out of economic leverage to pressure Russia — senator",
-   "u": "https://tass.com/politics/2237433",
-   "k": "러시아에 압력을 가할 경제적 수단이 고갈되고 있는 EU — 상원의원"
+   "t": "EU violates third countries’ sovereignty in 22nd sanctions package — Russian mission",
+   "u": "https://tass.com/politics/2237435",
+   "k": "EU, 제22차 제재 패키지로 제3국 주권 침해 — 러시아 대표부"
   },
   {
    "s": "Al Jazeera",
