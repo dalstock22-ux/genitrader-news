@@ -1,24 +1,11 @@
 {
- "updated": "2026-12-18T04:40+09:00",
+ "updated": "2026-12-18T04:41+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
-   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연에 자금을 지원한 러시아 사업가에 제재 가함"
-  },
-  {
-   "s": "CNN",
-   "t": "Europe slaps TikTok with record $2 billion fine over addictive design",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkJzUURUVF91bHBHOFlKcWtYM1U3Q200UldaNDA5dmlfWUdIMFFuUjhFSlVjcENnVHo0ZHVtVlVCSHNsdF9uYkxCM24wVkRvUEtZeExzcjVScGp1Snc1SDRYc1EwZTNEdnp2UkR2LXI5ajE1VE1RUklPYTkyY2s3NHhEbw?oc=5",
-   "k": "유럽, 중독성 디자인으로 틱톡에 20억 달러의 벌금 부과"
-  },
-  {
-   "s": "BBC",
-   "t": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "u": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
-   "k": "미국 의회, 2042년까지 중국산 전기차 판매 금지안 통과"
+   "t": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5"
   },
   {
    "s": "BBC",
@@ -28,33 +15,27 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-   "u": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-   "k": "Anthropic의 다니엘라 아모데이, 미국에서 가장 부유한 자수성가 여성으로 등극"
-  },
-  {
-   "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
   },
   {
    "s": "Guardian",
-   "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "k": "앨리스 황(Alice Huang) 임원이 엔비디아 스캔들로 기소될 것으로 예상된다고 럿닉(Lutnick)이 밝혔습니다."
+   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
    "u": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
-   "k": "2027년, 사이버 보안 주식은 또 한 번의 호황을 누릴 수 있을 것으로 보이며, 이 세 종목이 유망한 선택지로 꼽힙니다."
+   "k": "2027년, 사이버 보안 주식이 또 한 번의 호황을 누릴 수 있습니다. 그중에서도 이 세 종목이 유망주로 꼽힙니다."
   },
   {
    "s": "Moscow Times",
    "t": "EU Eases Banking Restrictions for Russians Lawfully in the Bloc Without Residence Permits",
    "u": "https://www.themoscowtimes.com/2026/12/17/eu-eases-banking-restrictions-for-russians-lawfully-in-the-bloc-without-a812556",
-   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 제한 완화"
+   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 거래 제한 완화"
   },
   {
    "s": "TASS",
@@ -66,31 +47,31 @@
    "s": "Al Jazeera",
    "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
    "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-   "k": "이스라엘 정착민들이 점령지인 서안지구의 모스크를 불태우려 시도하다"
+   "k": "이스라엘 정착민들이 점령지 서안지구의 모스크를 불태우려 시도하다"
   },
   {
    "s": "Arab News",
    "t": "Italy has lowest marriage rate in the EU, stats agency says",
    "u": "https://www.arabnews.com/world/italy-has-lowest-marriage-rate-in-the-eu-stats-agency-says-3016885",
-   "k": "통계청에 따르면 이탈리아의 결혼율이 EU에서 가장 낮다고 합니다."
+   "k": "통계청에 따르면 이탈리아는 EU에서 결혼율이 가장 낮은 국가입니다."
   },
   {
    "s": "CNA",
    "t": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
    "u": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
-   "k": "The Information에 따르면 Microsoft 365 Copilot의 분기별 가입자 증가율이 급격히 둔화되고 있다고 합니다."
+   "k": "The Information 보도에 따르면 Microsoft 365 Copilot 분기별 가입자 증가율이 급격히 둔화되고 있다고 합니다."
   },
   {
    "s": "Straits Times",
    "t": "Ageing populations could push 75% of sovereigns into ‘junk’ territory, S&P warns",
    "u": "https://www.straitstimes.com/business/economy/ageing-populations-could-push-75-of-sovereigns-into-junk-territory-sp-warns",
-   "k": "S&P, 고령화 인구가 국가 신용등급의 75%를 '정크' 등급으로 끌어내릴 수 있다고 경고"
+   "k": "S&P, 고령화 인구가 국가 신용등급의 75%를 '정크' 수준으로 끌어내릴 수 있다고 경고"
   },
   {
    "s": "Bangkok Post",
    "t": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
    "u": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure",
-   "k": "SET, 공매도 압력 억제를 위해 어퍼틱 룰(Uptick Rule)을 2027년 6월까지 연장"
+   "k": "SET, 공매도 압력 억제를 위해 어프틱 룰(Uptick Rule)을 2027년 6월까지 연장"
   },
   {
    "s": "Euronews",
@@ -119,50 +100,55 @@
   {
    "s": "Economic Times",
    "t": "Banking liquidity records widest shortfall in 2 yrs",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banking-liquidity-records-widest-shortfall-in-two-years/articleshow/136831615.cms",
-   "k": "은행 유동성, 2년 만에 가장 큰 부족액 기록"
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banking-liquidity-records-widest-shortfall-in-two-years/articleshow/136831615.cms"
   },
   {
    "s": "CNN",
-   "t": "‘I’m sacrificing everything’: What it takes to spread holiday cheer this year",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wS1B4b1AzVXdqZWJGSGt3MjdrM2lHalNyVE40Tk11aTY2cldlRzNPZ1lqMlJUUlRRaExxRGdhVWtZSjExVDgtbjk2c3BjTUNoVGpoRTUxdWVJVzZzd2haVzdjS0ZubndRb2xHS2cxRFMzN0EySDF6MDNBYnFXUQ?oc=5",
-   "k": "'나는 모든 것을 희생하고 있습니다': 올해 연말연시의 즐거움을 전파하기 위해 필요한 것"
+   "t": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
+   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연 자금 지원에 도움을 준 러시아 사업가에 제재 가함"
+  },
+  {
+   "s": "CNN",
+   "t": "Europe slaps TikTok with record $2 billion fine over addictive design",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkJzUURUVF91bHBHOFlKcWtYM1U3Q200UldaNDA5dmlfWUdIMFFuUjhFSlVjcENnVHo0ZHVtVlVCSHNsdF9uYkxCM24wVkRvUEtZeExzcjVScGp1Snc1SDRYc1EwZTNEdnp2UkR2LXI5ajE1VE1RUklPYTkyY2s3NHhEbw?oc=5",
+   "k": "유럽, 중독성 디자인으로 틱톡에 20억 달러의 벌금 부과"
   },
   {
    "s": "BBC",
-   "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-   "k": "금리, 치열한 표심 경쟁 끝에 4%로 동결되었지만 2월 인상 가능성도 있음"
+   "t": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+   "u": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
+   "k": "미국 의회, 2042년까지 중국산 전기차 판매 금지안 통과"
   },
   {
    "s": "BBC",
    "t": "Five countries first to receive cash from UN loss and damage climate fund",
    "u": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-   "k": "유엔 기후 기금으로부터 사상 최초로 자금을 지원받을 5개국"
+   "k": "UN 기후 기금에서 사상 최초로 지급금을 받는 5개국"
   },
   {
    "s": "CNBC",
-   "t": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "u": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "k": "피터슨: 금융 시스템의 가장 큰 사이버 위험은 연준의 하루 5조 달러 규모의 '스테로이드를 맞은 벤모'입니다."
+   "t": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+   "u": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+   "k": "Anthropic의 다니엘라 아모데이, 미국에서 가장 부유한 자수성가 여성으로 등극"
   },
   {
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
-   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
-   "k": "노동당이 마침내 에너지 비용 절감을 진지하게 고려하기 시작했습니다. 이제야 제대로 | 닐스 프랫리"
+   "t": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+   "k": "해고된 애플 직원들이 회사 '지니어스 바'에 맞서는 직원 소유의 경쟁사를 설립했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 됩니다. 그가 세금을 최소화할 수 있는 방법은 무엇일까요?"
+   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -181,6 +167,17 @@
    "t": "Qatar grant aims to ease Gaza’s fuel crisis",
    "u": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
    "k": "카타르의 지원금은 가자지구의 연료 위기를 완화하는 것을 목표로 한다."
+  },
+  {
+   "s": "Arab News",
+   "t": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
+   "u": "https://www.arabnews.com/world/eu-lifts-sanctions-on-georgian-oil-refinery-after-it-halted-russian-imports-3016884",
+   "k": "EU, 러시아 수입 중단한 조지아 정유사에 대한 제재 해제"
+  },
+  {
+   "s": "CNA",
+   "t": "AT&T pays $59 million to settle state lawsuits over data breaches",
+   "u": "https://www.channelnewsasia.com/business/att-pays-59-million-settle-state-lawsuits-over-data-breaches-6723881"
   }
  ]
 }
