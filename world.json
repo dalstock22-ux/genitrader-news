@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-17T19:07+09:00",
+ "updated": "2026-12-17T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
+   "t": "‘$1.7 million on a single phone call’: Inside the global scam call empire in Ukraine",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EMTlfbEJvOHVuSTdvMmNfMS1IdDVtX213bnJBUVZ1UUo2OXRrcFRXR1dHbGRlc3VPY2NmZVZBRlRXa0o3Tkc2SFo0bVZlTTgzVXVlQXFmbWRxLWdSSktybThBdzJNLVVwTjZhdUx5b3VvcXlGUWp4SDlRQQ?oc=5",
+   "k": "‘단 한 번의 전화 통화로 170만 달러’: 우크라이나의 글로벌 보이스피싱 제국 내부 이야기"
   },
   {
    "s": "CNN",
@@ -20,16 +21,10 @@
    "k": "마이크로소프트와 아마존, 트럼프의 AI 협정에 동참. 한편, 한 IT 기업 CEO는 사이버 공격 증가에 대해 경고"
   },
   {
-   "s": "BBC",
-   "t": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-   "u": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko",
-   "k": "가나 공무원에게 뇌물을 준 혐의로 미국에서 10년형을 선고받은 전 골드만삭스 뱅커"
-  },
-  {
    "s": "CNBC",
-   "t": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-   "u": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "k": "월스트리트는 AI 부채에 대해 점점 경계심을 높이고 있습니다. 월스트리트가 여전히 자금을 지원할 분야는 다음과 같습니다."
+   "t": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+   "u": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+   "k": "중국 경쟁사들의 공세에 지프 제조업체 스텔란티스, 시가총액에서 르노에 뒤처져"
   },
   {
    "s": "CNBC",
@@ -45,8 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-   "u": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories"
+   "t": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+   "u": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "k": "'나는 그럴 여유가 있다': 제 동생이 자녀들에게 크리스마스 선물을 사기 위해 2,000달러를 달라고 했습니다. 제가 '네'라고 해야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -57,33 +53,44 @@
   {
    "s": "TASS",
    "t": "Press review: Oil market adjusts to Hormuz blockade as Israel's new PM seeks policy shift",
-   "u": "https://tass.com/pressreview/2236625"
+   "u": "https://tass.com/pressreview/2236625",
+   "k": "언론 보도: 이스라엘의 새 총리가 정책 전환을 모색하는 가운데 호르무즈 해협 봉쇄에 적응하는 석유 시장"
   },
   {
    "s": "Al Jazeera",
-   "t": "High-speed chase uncovers $200m in stolen Nvidia chips",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss"
+   "t": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+   "u": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+   "k": "왜 미국 상무부 장관 럿닉이 AI 칩 수출에 대해 증언하는 것일까요?"
   },
   {
    "s": "Arab News",
-   "t": "‘Important step forward’: New partnership secures long-term future of FIA Rally-Raid World Championship",
-   "u": "https://www.arabnews.com/sport/important-step-forward-new-partnership-secures-long-term-future-of-fia-rally-raid-world-championship-3016788-3016789"
+   "t": "Syria issues more than 5,500 industrial and craft licenses in 2026",
+   "u": "https://www.arabnews.com/business/syria-issues-more-than-5500-industrial-and-craft-licenses-in-2026-3016816",
+   "k": "시리아, 2026년 산업 및 수공예 면허 5,500건 이상 발급"
   },
   {
    "s": "CNA",
    "t": "US caps AI chip sales to China at Nvidia's H200 level, says Treasury Secretary",
-   "u": "https://www.channelnewsasia.com/world/us-caps-ai-chip-sales-china-nvidias-h200-level-says-treasury-secretary-6722821"
+   "u": "https://www.channelnewsasia.com/world/us-caps-ai-chip-sales-china-nvidias-h200-level-says-treasury-secretary-6722821",
+   "k": "미국 재무부 장관, 엔비디아 H200 수준으로 중국에 대한 AI 칩 판매 제한한다고 밝혀"
   },
   {
    "s": "Straits Times",
    "t": "Most Japanese firms with regional HQs in S’pore keep headcount despite Chinese competition: Survey",
-   "u": "https://www.straitstimes.com/business/japanese-firms-with-regional-hqs-in-spore-keep-headcount-despite-chinese-competition-survey"
+   "u": "https://www.straitstimes.com/business/japanese-firms-with-regional-hqs-in-spore-keep-headcount-despite-chinese-competition-survey",
+   "k": "싱가포르에 지역 본사를 둔 일본 기업 대부분, 중국의 경쟁에도 불구하고 직원 수 유지: 설문조사"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Malaysia plans special train to Surat Thani",
+   "u": "https://www.bangkokpost.com/business/general/3374151/malaysia-plans-special-train-to-surat-thani",
+   "k": "말레이시아, 수랏타니행 특별 열차 운행 계획"
   },
   {
    "s": "Euronews",
-   "t": "Stellantis shares down 9% as payments to suppliers postponed after production stops",
-   "u": "https://www.euronews.com/2026/12/16/stellantis-shares-down-9-as-payments-to-suppliers-postponed-after-production-stops",
-   "k": "생산 중단에 따른 공급업체 대금 지급 연기로 스텔란티스 주가 9% 하락"
+   "t": "Samsung increases US chipmaking investment to €123.6bn",
+   "u": "https://www.euronews.com/2026/12/17/samsung-increases-us-chipmaking-investment-to-1236bn",
+   "k": "삼성, 미국 반도체 투자액 1,236억 유로로 증액"
   },
   {
    "s": "MercoPress",
@@ -99,19 +106,21 @@
   },
   {
    "s": "SCMP",
-   "t": "AI drives office demand in China’s tech hubs – but only in certain districts",
-   "u": "https://www.scmp.com/business/article/3378415/ai-drives-office-demand-chinas-tech-hubs-only-certain-districts",
-   "k": "AI가 중국의 테크 허브에서 사무실 수요를 견인하고 있지만, 이는 특정 지역에만 해당됩니다."
+   "t": "Hong Kong pension regulator plans wide-ranging MPF fee cuts after US$13b loss",
+   "u": "https://www.scmp.com/business/money/article/3378497/hong-kong-pension-regulator-plans-wide-ranging-mpf-fee-cuts-after-us13b-loss",
+   "k": "홍콩 연금 규제 당국, 130억 달러 손실 후 광범위한 MPF 수수료 인하 계획"
   },
   {
    "s": "Economic Times",
    "t": "Modi's trade hat-trick after years of hurdles",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modis-trade-hat-trick-india-advances-major-trade-deals-with-the-us-eu-and-canada/articleshow/136814565.cms"
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modis-trade-hat-trick-india-advances-major-trade-deals-with-the-us-eu-and-canada/articleshow/136814565.cms",
+   "k": "수년간의 난관 끝에 이룬 모디 총리의 무역 협정 3연속 성사"
   },
   {
    "s": "CNN",
-   "t": "‘$1.7 million on a single phone call’: Inside the global scam call empire in Ukraine",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EMTlfbEJvOHVuSTdvMmNfMS1IdDVtX213bnJBUVZ1UUo2OXRrcFRXR1dHbGRlc3VPY2NmZVZBRlRXa0o3Tkc2SFo0bVZlTTgzVXVlQXFmbWRxLWdSSktybThBdzJNLVVwTjZhdUx5b3VvcXlGUWp4SDlRQQ?oc=5"
+   "t": "Trump strongly considers a veto of Epstein files bill, sources say",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3EzeWJxdTNVUDZERnFXbXY3SUR1ckdWdEpkbzQ2VTgzNjVjQXNMRFRUQXJKd3ZRS0IwNmdFVWRlcmlNMEZ5OVNOZGdyQzRoQVhjblc5YnBJWTZVdEN3LXpTX0hYUkhhMXJOaUJhdkg0RWxmeEpvR2FJRnBhZ3ZpWDFzeVVYTC1OSzZSMU4tdFlFLTRJRVdnUXhCR2lEQlUxSUZoQmJKaXhMVEpPQndMXw?oc=5",
+   "k": "소식통에 따르면, 트럼프 대통령이 에프스타인 사건 관련 서류 공개 법안에 대해 강력하게 거부권을 행사할 것을 고려하고 있다고 합니다."
   },
   {
    "s": "CNN",
@@ -127,8 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-   "u": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
+   "t": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "u": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "k": "월스트리트는 AI 부채에 대해 점점 경계심을 높이고 있습니다. 월스트리트가 여전히 자금을 지원할 분야는 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -144,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "'나는 소비에 익숙해질 수 없습니다': 저는 45세에 5백만 달러를 가지고 자녀 없이 은퇴했지만, 비즈니스석 항공편에만 돈을 펑펑 씁니다."
+   "t": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "u": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+   "k": "주식 시장은 월스트리트 경제학자들이 예상하는 경기 침체 위험의 거의 두 배를 반영하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -157,18 +167,20 @@
   {
    "s": "TASS",
    "t": "Global coal trade to contract by 3% annually until 2031— IEA",
-   "u": "https://tass.com/economy/2236685"
+   "u": "https://tass.com/economy/2236685",
+   "k": "2031년까지 전 세계 석탄 무역량이 매년 3%씩 감소할 전망— IEA"
   },
   {
    "s": "Al Jazeera",
-   "t": "US House rejects $1.15 trillion defence bill for third time",
-   "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
-   "k": "미 하원, 1조 1,500억 달러 규모의 국방 예산안을 세 번째로 부결"
+   "t": "High-speed chase uncovers $200m in stolen Nvidia chips",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
+   "k": "고속 추격전 끝에 도난당한 엔비디아 칩 2억 달러어치 발견"
   },
   {
    "s": "Arab News",
-   "t": "Iran’s navy says oil tanker catches fire after hitting mine in Strait of Hormuz",
-   "u": "https://www.arabnews.com/middle-east/irans-navy-says-oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-3016815"
+   "t": "New Israel defense minister hails approval of new homes in West Bank settlements",
+   "u": "https://www.arabnews.com/middle-east/new-israel-defense-minister-hails-approval-of-new-homes-in-west-bank-settlements-3016821",
+   "k": "이스라엘 신임 국방장관, 요르단강 서안 정착촌 신규 주택 승인에 환영의 뜻을 표하다"
   }
  ]
 }
