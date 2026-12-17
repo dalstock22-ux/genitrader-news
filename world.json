@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:08+09:00",
+ "updated": "2026-12-17T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,15 +10,15 @@
   },
   {
    "s": "BBC",
-   "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-   "k": "TikTok, 19억 유로의 벌금 부과 및 '중독성 기능' 중단 명령"
+   "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+   "k": "금리, 치열한 투표 끝에 4%로 동결되었지만 2월 인상 '가능성'"
   },
   {
    "s": "CNBC",
-   "t": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "u": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "k": "영국은행, 예상과 달리 기준금리 4% 동결"
+   "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
-   "u": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-   "k": "럿닉 장관, 상원 청문회에서 엔비디아의 첨단 칩에 대한 자신의 대응을 옹호하며 '훨씬 더 강력한' 규정을 홍보"
+   "t": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
+   "u": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
+   "k": "미국의 끊임없는 단백질 추구로 인해 수프 코너가 새롭게 단장하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -46,27 +46,27 @@
   },
   {
    "s": "TASS",
-   "t": "Communication with AI may breed infantilism — Moscow Patriarch",
-   "u": "https://tass.com/society/2236955",
-   "k": "인공지능과의 소통은 유아성을 키울 수 있다 — 모스크바 총대주교"
+   "t": "Germany’s Helsing wins contract to supply Kiev with some 6,000 drones — newspaper",
+   "u": "https://tass.com/world/2236969",
+   "k": "독일의 헬싱, 키이우에 드론 약 6,000대 공급 계약 체결 — 신문 보도"
   },
   {
    "s": "Al Jazeera",
-   "t": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-   "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-   "k": "러시아의 공습으로 우크라이나에서 8명 사망, EU는 새로운 제재로 대응"
+   "t": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+   "u": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+   "k": "'얼굴은 다르지만 정책은 동일': 이스라엘이 요르단강 서안지구에 3,000채의 주택을 승인한 방법"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia to localize 16 transport, logistics jobs, with quotas reaching 70%",
-   "u": "https://www.arabnews.com/business/saudi-arabia-to-localize-16-transport-logistics-jobs-with-quotas-reaching-70-3016838",
-   "k": "사우디아라비아, 운송 및 물류 분야 일자리 16개 현지화 추진, 할당량 70%에 달할 전망"
+   "t": "EU chief visits Serbia after explosives factory blast",
+   "u": "https://www.arabnews.com/world/eu-chief-visits-serbia-after-explosives-factory-blast-3016847",
+   "k": "EU 수장, 폭발물 공장 폭발 사고 후 세르비아 방문"
   },
   {
    "s": "CNA",
-   "t": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
-   "u": "https://www.channelnewsasia.com/business/crypto-thefts-double-10-billion-in-2026-after-record-binance-heist-researchers-say-6723426",
-   "k": "바이낸스 사상 최대 규모의 도난 사건 이후 2026년 암호화폐 도난액이 100억 달러로 두 배 증가할 것이라고 연구원들이 밝혔습니다."
+   "t": "Micron plans $25 billion US chip packaging site in New York",
+   "u": "https://www.channelnewsasia.com/business/micron-plans-25-billion-us-chip-packaging-site-in-new-york-6723481",
+   "k": "마이크론, 뉴욕에 250억 달러 규모의 미국 반도체 패키징 공장 건설 계획"
   },
   {
    "s": "Straits Times",
@@ -106,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Bought Bitcoin a year ago? You're down 49%",
-   "u": "https://economictimes.indiatimes.com/world/business/anyone-who-bought-bitcoin-btc-usd-a-year-ago-is-down-about-half-what-a-nearly-49-loss-means-and-how-long-have-past-recoveries-have-taken/articleshow/136822147.cms",
-   "k": "1년 전에 비트코인을 구매하셨나요? 49% 하락했습니다."
+   "t": "Budget 2027: India's widening trade challenge",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-india-foreign-trade-exports-imports-trade-deficit-us-tariffs-global-trade-budget-2027-rising-imports-widening-trade-gap-put-export-competitiveness-in-focus/articleshow/136823096.cms",
+   "k": "2027년 예산: 인도 무역 분야의 확대되는 과제"
   },
   {
    "s": "CNN",
@@ -124,15 +124,15 @@
   },
   {
    "s": "BBC",
-   "t": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "u": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
-   "k": "영국의 금리는 어떻게 되고 있으며, 이는 모기지에 어떤 영향을 미칠까요?"
+   "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+   "k": "TikTok, 19억 유로의 벌금 부과 및 '중독성 기능' 중단 명령"
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-   "u": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "k": "짐 크레이머가 꼽은 목요일 주식 시장에서 주목해야 할 10가지 사항"
+   "t": "The VIP events topping the calendar for the ultra-wealthy in 2027",
+   "u": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
+   "k": "2027년 초고액 자산가를 위한 VIP 이벤트 일정"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
-   "u": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
-   "k": "미국의 끊임없는 단백질 추구로 인해 수프 코너가 새롭게 단장하고 있습니다."
+   "t": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+   "u": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+   "k": "RMD 미지급으로 인해 미국인들이 연간 10억 달러 이상을 손해보고 있습니다. 간단한 해결책이 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -160,27 +160,27 @@
   },
   {
    "s": "TASS",
-   "t": "IN BRIEF: What is known about EU’s 22nd package of anti-Russian sanctions",
-   "u": "https://tass.com/world/2236953",
-   "k": "요약: EU의 22차 대러시아 제재 패키지에 대해 알려진 사항"
+   "t": "Azerbaijani-Russian trade turnover down 25% in 11 months",
+   "u": "https://tass.com/economy/2236963",
+   "k": "아제르바이잔-러시아 교역액, 11개월 만에 25% 감소"
   },
   {
    "s": "Al Jazeera",
-   "t": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-   "u": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-   "k": "왜 미국 상무부 장관 럿닉이 AI 칩 수출에 대해 증언하는 것일까요?"
+   "t": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+   "k": "러시아의 공습으로 우크라이나에서 8명 사망, EU는 새로운 제재로 대응"
   },
   {
    "s": "Arab News",
-   "t": "Saudi crown prince receives world’s first purple gold coin",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-crown-prince-receives-worlds-first-purple-gold-coin-3016837",
-   "k": "사우디아라비아 왕세자, 세계 최초의 퍼플 골드 코인 수령"
+   "t": "Saudi Arabia to localize 16 transport, logistics jobs, with quotas reaching 70%",
+   "u": "https://www.arabnews.com/business/saudi-arabia-to-localize-16-transport-logistics-jobs-with-quotas-reaching-70-3016838",
+   "k": "사우디아라비아, 운송 및 물류 분야 일자리 16개 현지화 추진, 할당량 70%에 달할 전망"
   },
   {
    "s": "CNA",
-   "t": "Poland's Orlen halts gas trading after cyberattack",
-   "u": "https://www.channelnewsasia.com/business/polands-orlen-halts-gas-trading-after-cyberattack-6723206",
-   "k": "폴란드 Orlen, 사이버 공격 후 가스 거래 중단"
+   "t": "Burnham unveils 10-year plan to reset Britain with AI and political reform",
+   "u": "https://www.channelnewsasia.com/world/burnham-unveils-10-year-plan-reset-britain-ai-and-political-reform-6723446",
+   "k": "버넘 시장, AI와 정치 개혁을 통해 영국을 재정비하는 10개년 계획을 발표하다"
   }
  ]
 }
