@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-17T20:38+09:00",
+ "updated": "2026-12-17T21:08+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "‘$1.7 million on a single phone call’: Inside the global scam call empire in Ukraine",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EMTlfbEJvOHVuSTdvMmNfMS1IdDVtX213bnJBUVZ1UUo2OXRrcFRXR1dHbGRlc3VPY2NmZVZBRlRXa0o3Tkc2SFo0bVZlTTgzVXVlQXFmbWRxLWdSSktybThBdzJNLVVwTjZhdUx5b3VvcXlGUWp4SDlRQQ?oc=5",
-   "k": "‘단 한 번의 전화 통화로 170만 달러’: 우크라이나의 글로벌 보이스피싱 제국 내부 이야기"
-  },
   {
    "s": "CNN",
    "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
@@ -16,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
-   "k": "연금 예상액이 연간 £83라는 사실에 충격을 받았어요. 저축을 시작하기에 너무 늦은 때는 없어요."
+   "t": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+   "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+   "k": "금리, 치열한 투표 끝에 4%로 동결되었지만 2월 인상 '가능성'"
   },
   {
    "s": "CNBC",
@@ -40,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
-   "u": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
-   "k": "아마존 CEO, \"AWS가 먼저 2,200억 달러의 비용을 감당할 수 있다면 1조 달러 규모의 비즈니스가 될 수 있다\"고 말해"
+   "t": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+   "u": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+   "k": "머크와 공동 개발한 암 백신이 방광암에서 '고무적인' 결과를 보여주면서 모더나의 주가가 급등했습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian fish exports to Norway surged by 14% in 11M 2026",
-   "u": "https://tass.com/economy/2236839",
-   "k": "2026년 1~11월 러시아의 노르웨이산 수산물 수출액 14% 급증"
+   "t": "Sri Lanka to purchase oil from Russia once it resolves internal issues — foreign minister",
+   "u": "https://tass.com/economy/2236847",
+   "k": "스리랑카, 내부 문제 해결 후 러시아산 석유 구매 예정 — 외무부 장관"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
-   "u": "https://www.channelnewsasia.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-6722996",
-   "k": "트럼프가 지지하는 기업들이 공격적인 비트코인 베팅으로 인해 가상화폐 폭락의 타격을 받았습니다."
+   "t": "Accenture beats quarterly revenue estimates on consulting demand",
+   "u": "https://www.channelnewsasia.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-6723151",
+   "k": "Accenture, 컨설팅 수요에 힘입어 분기 매출 예상치 상회"
   },
   {
    "s": "Straits Times",
@@ -118,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump strongly considers a veto of Epstein files bill, sources say",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3EzeWJxdTNVUDZERnFXbXY3SUR1ckdWdEpkbzQ2VTgzNjVjQXNMRFRUQXJKd3ZRS0IwNmdFVWRlcmlNMEZ5OVNOZGdyQzRoQVhjblc5YnBJWTZVdEN3LXpTX0hYUkhhMXJOaUJhdkg0RWxmeEpvR2FJRnBhZ3ZpWDFzeVVYTC1OSzZSMU4tdFlFLTRJRVdnUXhCR2lEQlUxSUZoQmJKaXhMVEpPQndMXw?oc=5",
-   "k": "소식통에 따르면, 트럼프 대통령이 에프스타인 사건 관련 서류 공개 법안에 대해 강력하게 거부권을 행사할 것을 고려하고 있다고 합니다."
+   "t": "Democrat previews what he’ll ask Commerce Secretary Howard Lutnick during public testimony",
+   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHdMVFptTERPaFRMQm5lWEVRNzhfVG5UZWc5SnVHaVRXRG1UdFhnMmFQNjNLbVp5VzJFNjBRVHJLdVpmb1ZLVFFOZmVHcVlRYm1DSlNQclZKSGFvZWhwQWFEYk04UjRubnZzbkxKeEgzUkpUWGpjT1NHR2pNbmc5ZkJvNDJ6dE1TMVlBMlcwWXg3T055UzZKX0t2ejdqZnIzY2owY1pfQ3p4S0ZNaGxqa0J4UjJpV2xhYXpJbWhnOTl2UWw5MDBhVzhLY2cyVTRBa3ZhYXQ0cnI0YmdI?oc=5",
+   "k": "민주당 의원이 하워드 러트닉 상무부 장관에게 공개 증언에서 할 질문을 미리 공개하다"
   },
   {
    "s": "CNN",
@@ -130,15 +124,15 @@
   },
   {
    "s": "BBC",
-   "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-   "k": "TikTok, 19억 유로의 벌금 부과 및 '중독성 기능' 중단 명령"
+   "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
+   "k": "연금 예상액이 연간 £83라는 사실에 충격을 받았어요. 저축을 시작하기에 너무 늦은 때는 없어요."
   },
   {
    "s": "CNBC",
-   "t": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-   "u": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-   "k": "Principal CEO: 사이버 공격에 'AI가 개입된' 징후"
+   "t": "Bank of England holds interest rates at 4%, against expectations",
+   "u": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "k": "영국은행, 예상과 달리 기준금리 4% 동결"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
-   "u": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-   "k": "210억 달러 규모의 헤지펀드 설립자는 채권 투자자들이 적자 위험에 대해 충분한 보상을 받지 못하고 있으며 AI 채권 시장이 '불안정하다'고 경고합니다."
+   "t": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+   "u": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+   "k": "아마존 CEO, \"AWS가 먼저 2,200억 달러의 비용을 감당할 수 있다면 1조 달러 규모의 비즈니스가 될 수 있다\"고 말해"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Moscow, Minsk openly discuss economic interaction",
-   "u": "https://tass.com/world/2236797",
-   "k": "모스크바와 민스크, 경제 협력에 대해 공개적으로 논의"
+   "t": "Russian fish exports to Norway surged by 14% in 11M 2026",
+   "u": "https://tass.com/economy/2236839",
+   "k": "2026년 1~11월 러시아의 노르웨이산 수산물 수출액 14% 급증"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +175,12 @@
    "t": "Syria issues more than 5,500 industrial and craft licenses in 2026",
    "u": "https://www.arabnews.com/business/syria-issues-more-than-5500-industrial-and-craft-licenses-in-2026-3016816",
    "k": "시리아, 2026년 산업 및 수공예 면허 5,500건 이상 발급"
+  },
+  {
+   "s": "CNA",
+   "t": "EU fines TikTok US$2 billion for 'harmful impact' on users",
+   "u": "https://www.channelnewsasia.com/world/eu-fines-tiktok-harmful-impact-6723076",
+   "k": "EU, 사용자에게 '해로운 영향'을 미친 틱톡에 20억 달러의 벌금 부과"
   }
  ]
 }
