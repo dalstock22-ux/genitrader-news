@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:08+09:00",
+ "updated": "2026-12-17T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,15 +16,15 @@
   },
   {
    "s": "BBC",
-   "t": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-   "k": "마이크로소프트와 아마존, 트럼프의 AI 협정에 동참. 한편, 한 IT 기업 CEO는 사이버 공격 증가에 대해 경고"
+   "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
+   "k": "연금 예상액이 연간 £83라는 사실에 충격을 받았어요. 저축을 시작하기에 너무 늦은 때는 없어요."
   },
   {
    "s": "CNBC",
-   "t": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
-   "u": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-   "k": "중국 경쟁사들의 공세에 지프 제조업체 스텔란티스, 시가총액에서 르노에 뒤처져"
+   "t": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+   "u": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "k": "틱톡, '유해한' 중독성 앱 디자인으로 EU로부터 20억 달러의 벌금 부과"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
-   "u": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-   "k": "'나는 그럴 여유가 있다': 제 동생이 자녀들에게 크리스마스 선물을 사기 위해 2,000달러를 달라고 했습니다. 제가 '네'라고 해야 할까요?"
+   "t": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+   "u": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+   "k": "아마존 CEO, \"AWS가 먼저 2,200억 달러의 비용을 감당할 수 있다면 1조 달러 규모의 비즈니스가 될 수 있다\"고 말해"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Moscow, Minsk openly discuss economic interaction",
-   "u": "https://tass.com/world/2236797",
-   "k": "모스크바와 민스크, 경제 협력에 대해 공개적으로 논의"
+   "t": "Russian fish exports to Norway surged by 14% in 11M 2026",
+   "u": "https://tass.com/economy/2236839",
+   "k": "2026년 1~11월 러시아의 노르웨이산 수산물 수출액 14% 급증"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Dutch watchdog sees big increase in AI-assisted cyberattacks",
-   "u": "https://www.channelnewsasia.com/business/dutch-watchdog-sees-big-increase-in-ai-assisted-cyberattacks-6722906",
-   "k": "네덜란드 규제 당국, AI 지원 사이버 공격 급증 확인"
+   "t": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
+   "u": "https://www.channelnewsasia.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-6722996",
+   "k": "트럼프가 지지하는 기업들이 공격적인 비트코인 베팅으로 인해 가상화폐 폭락의 타격을 받았습니다."
   },
   {
    "s": "Straits Times",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "EU will struggle to compete on cars, India’s Trade Minister says",
-   "u": "https://www.euronews.com/2026/12/17/eu-will-struggle-to-compete-on-cars-indias-trade-minister-says",
-   "k": "EU, 자동차 부문에서 경쟁에 어려움을 겪을 것이라고 인도 통상부 장관이 밝혔습니다."
+   "t": "Biodiversity: Can Africa Turn Its Natural Wealth into Economic Power? [Business Africa]",
+   "u": "https://www.euronews.com/2026/12/17/biodiversity-can-africa-turn-its-natural-wealth-into-economic-power-business-africa",
+   "k": "생물다양성: 아프리카는 천연 자원을 경제력으로 전환할 수 있을까? [Business Africa]"
   },
   {
    "s": "MercoPress",
@@ -112,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Budget 2027: What is India's GDP growth rate?",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-india-gdp-growth-rate-economic-growth-forecast-nirmala-sitharaman-budget-expectations/articleshow/136814402.cms",
-   "k": "2027년 예산: 인도의 GDP 성장률은 얼마인가요?"
+   "t": "Gen Z to reshape credit market with 13 cr strength",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/mobile-phones-first-bigger-loans-next-gen-z-to-bring-12-7-crore-new-borrowers-into-indias-credit-market/articleshow/136817941.cms",
+   "k": "1억 3천만 명의 인구를 가진 Z세대가 신용 시장을 재편하다"
   },
   {
    "s": "CNN",
@@ -130,15 +130,15 @@
   },
   {
    "s": "BBC",
-   "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-   "k": "럿닉 장관이 엔비디아 스캔들과 관련해 직면할 수 있는 주요 질문"
+   "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+   "k": "TikTok, 19억 유로의 벌금 부과 및 '중독성 기능' 중단 명령"
   },
   {
    "s": "CNBC",
-   "t": "New York City Council votes on delivery bill Amazon has fought for months",
-   "u": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "k": "뉴욕시의회, 아마존이 수개월 동안 반대해 온 배달 법안에 대해 투표"
+   "t": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "u": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+   "k": "Principal CEO: 사이버 공격에 'AI가 개입된' 징후"
   },
   {
    "s": "CNBC",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-   "u": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-   "k": "주식 시장은 월스트리트 경제학자들이 예상하는 경기 침체 위험의 거의 두 배를 반영하고 있습니다."
+   "t": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
+   "u": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+   "k": "210억 달러 규모의 헤지펀드 설립자는 채권 투자자들이 적자 위험에 대해 충분한 보상을 받지 못하고 있으며 AI 채권 시장이 '불안정하다'고 경고합니다."
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian forces strike Ukrainian army’s transport, energy sites over past day — top brass",
-   "u": "https://tass.com/politics/2236799",
-   "k": "러시아군, 지난 24시간 동안 우크라이나군의 수송 및 에너지 시설 공격 — 고위 장성"
+   "t": "Moscow, Minsk openly discuss economic interaction",
+   "u": "https://tass.com/world/2236797",
+   "k": "모스크바와 민스크, 경제 협력에 대해 공개적으로 논의"
   },
   {
    "s": "Al Jazeera",
