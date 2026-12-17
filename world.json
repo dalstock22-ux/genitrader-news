@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-18T05:08+09:00",
+ "updated": "2026-12-18T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
+   "k": "럿닉 청문회에서 '결정적 증거'가 나오지 않자 엔비디아가 미국 주식을 급등시켰습니다."
   },
   {
    "s": "BBC",
@@ -28,13 +29,14 @@
   {
    "s": "Guardian",
    "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 관련 양당의 격렬한 질타에 직면"
   },
   {
    "s": "MarketWatch",
-   "t": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-   "u": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-   "k": "럿닉 장관, 상원 청문회에서 엔비디아의 첨단 칩에 대한 자신의 대응을 옹호하며 '훨씬 더 강력한' 규정을 홍보"
+   "t": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+   "u": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+   "k": "AI 붐으로 인해 미국 주요 수입품의 가격이 사상 최고 속도로 상승하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -44,27 +46,27 @@
   },
   {
    "s": "TASS",
-   "t": "Russia, Ethiopia discuss expanding nuclear energy cooperation",
-   "u": "https://tass.com/economy/2237407",
-   "k": "러시아와 에티오피아, 원자력 에너지 협력 확대 논의"
+   "t": "IN BRIEF: Russian defense chief on course of special op, Kiev’s losses, NATO threats",
+   "u": "https://tass.com/defense/2237417",
+   "k": "요약: 러시아 국방장관, 특별 작전 진행 상황, 키예프의 손실, 나토의 위협에 대해 언급"
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-   "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-   "k": "이스라엘 정착민들이 점령지 서안지구의 모스크를 불태우려 시도하다"
+   "t": "Iranian FM visits western Africa to build trade and security relations",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+   "k": "이란 외무장관, 무역 및 안보 관계 구축을 위해 서아프리카 방문"
   },
   {
    "s": "Arab News",
-   "t": "Italy has lowest marriage rate in the EU, stats agency says",
-   "u": "https://www.arabnews.com/world/italy-has-lowest-marriage-rate-in-the-eu-stats-agency-says-3016885",
-   "k": "통계청에 따르면 이탈리아는 EU에서 결혼율이 가장 낮은 국가입니다."
+   "t": "West Bank settlement construction plans a ‘worrying signal’, says France",
+   "u": "https://www.arabnews.com/middle-east/west-bank-settlement-construction-plans-a-worrying-signal-says-france-3016907",
+   "k": "프랑스, 요르단강 서안 정착촌 건설 계획을 '우려스러운 신호'라고 평가"
   },
   {
    "s": "CNA",
-   "t": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
-   "u": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
-   "k": "The Information 보도에 따르면 Microsoft 365 Copilot 분기별 가입자 증가율이 급격히 둔화되고 있다고 합니다."
+   "t": "US records first net migration loss in more than 70 years, Census Bureau says",
+   "u": "https://www.channelnewsasia.com/world/us-records-first-net-migration-loss-in-more-70-years-census-bureau-says-6724046",
+   "k": "미국 인구조사국, 70년 만에 처음으로 순유입 인구 감소 기록"
   },
   {
    "s": "Straits Times",
@@ -135,7 +137,8 @@
   {
    "s": "CNBC",
    "t": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "u": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+   "u": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "k": "이란이 중동 유조선에 대한 공격을 강화하면서 유가가 4% 급등했습니다."
   },
   {
    "s": "CNBC",
@@ -151,8 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
-   "u": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories"
+   "t": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+   "u": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+   "k": "럿닉 장관, 상원 청문회에서 엔비디아의 첨단 칩에 대한 자신의 대응을 옹호하며 '훨씬 더 강력한' 규정을 홍보"
   },
   {
    "s": "Moscow Times",
@@ -162,21 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia lowers dollar rate to 83.29 rubles for December 18",
-   "u": "https://tass.com/economy/2237399",
-   "k": "러시아 중앙은행, 12월 18일 달러 환율을 83.29루블로 하향 조정"
+   "t": "Russia, Ethiopia discuss expanding nuclear energy cooperation",
+   "u": "https://tass.com/economy/2237407",
+   "k": "러시아와 에티오피아, 원자력 에너지 협력 확대 논의"
   },
   {
    "s": "Al Jazeera",
-   "t": "Qatar grant aims to ease Gaza’s fuel crisis",
-   "u": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-   "k": "카타르의 지원금은 가자지구의 연료 위기를 완화하는 것을 목표로 한다."
+   "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+   "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+   "k": "이스라엘 정착민들이 점령지 서안지구의 모스크를 불태우려 시도하다"
   },
   {
    "s": "Arab News",
-   "t": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
-   "u": "https://www.arabnews.com/world/eu-lifts-sanctions-on-georgian-oil-refinery-after-it-halted-russian-imports-3016884",
-   "k": "EU, 러시아 수입 중단한 조지아 정유사에 대한 제재 해제"
+   "t": "West Bank paramedics risk their lives trying to save others as settler violence rises",
+   "u": "https://www.arabnews.com/middle-east/west-bank-paramedics-risk-their-lives-trying-to-save-others-as-settler-violence-rises-3016903",
+   "k": "정착민의 폭력이 증가하는 가운데 다른 사람들을 구하기 위해 목숨을 걸고 일하는 요르단강 서안지구의 응급구조사들"
   }
  ]
 }
