@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-18T02:08+09:00",
+ "updated": "2026-12-18T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
+   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연 자금 지원에 도움을 준 러시아 사업가에 제재 가함"
+  },
   {
    "s": "CNN",
    "t": "Europe slaps TikTok with record $2 billion fine over addictive design",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-   "u": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-   "k": "스텔란티스 주가, 자동차 제조업체가 자본금 증자 계획을 '강력히 부인'하면서 반등"
+   "t": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+   "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+   "k": "Micron은 장 마감 후 실적을 발표합니다. 짐 크레이머가 주식 시장에서 일어나는 일에 대해 내다보는 바"
   },
   {
    "s": "CNBC",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-   "u": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
-   "k": "AMD와 Broadcom이 Wells Fargo의 내년 최고 반도체 주식에 포함되는 이유 — 하지만 Micron은 그렇지 않습니다."
+   "t": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+   "u": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+   "k": "럿닉 장관, 상원 청문회에서 엔비디아의 첨단 칩에 대한 자신의 대응을 옹호하며 '훨씬 더 강력한' 규정을 홍보"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Europe draws down 20 bcm of gas from storage since start of heating season",
-   "u": "https://tass.com/economy/2237325",
-   "k": "유럽, 난방 시즌 시작 이후 가스 비축분 200억㎥ 사용"
+   "t": "Russian stock market closes with decline in benchmark indices",
+   "u": "https://tass.com/economy/2237349",
+   "k": "러시아 주식 시장, 벤치마크 지수 하락하며 장 마감"
   },
   {
    "s": "Al Jazeera",
@@ -64,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "UK counter-terrorism police investigating threats sent to Muslim-linked venues",
-   "u": "https://www.arabnews.com/world/uk-counter-terrorism-police-investigating-threats-sent-to-muslim-linked-venues-3016873",
-   "k": "영국 대테러 경찰, 이슬람교와 연관된 장소에 대한 위협 행위 조사"
+   "t": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
+   "u": "https://www.arabnews.com/world/eu-lifts-sanctions-on-georgian-oil-refinery-after-it-halted-russian-imports-3016884",
+   "k": "EU, 러시아 수입 중단한 조지아 정유사에 대한 제재 해제"
   },
   {
    "s": "CNA",
-   "t": "Micron deepens US chipmaking push with $25 billion New York investment",
-   "u": "https://www.channelnewsasia.com/business/micron-deepens-us-chipmaking-push-25-billion-new-york-investment-6723616",
-   "k": "마이크론, 250억 달러 규모의 뉴욕 투자로 미국 반도체 제조 확대"
+   "t": "US appeals court overturns $525 million patent verdict against Amazon",
+   "u": "https://www.channelnewsasia.com/business/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-6723716",
+   "k": "미국 항소법원, 아마존에 대한 5억 2,500만 달러의 특허 판결을 뒤집다"
   },
   {
    "s": "Straits Times",
@@ -118,12 +124,6 @@
   },
   {
    "s": "CNN",
-   "t": "RNC chair boosted wealth while investing in companies benefiting from Trump’s agenda",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdMRUNMOHEzZ0M5bHZDNTIwdVF6eF9laV9ISzdBc1dBRmdyZ1YtMXNzd0V4UmdfekVlOHVPT2k0c0NBc1hUck51d1VBN0JhdnVFZXpyUnBNaXlXTTdZelBoNjJPMXMxQUotMU5ZUVhzWVlEMjA5RUZsVG5CWnRxdkVB?oc=5",
-   "k": "RNC 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하면서 재산을 늘렸습니다."
-  },
-  {
-   "s": "CNN",
    "t": "Trump strongly considers a veto of Epstein files bill, sources say",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3EzeWJxdTNVUDZERnFXbXY3SUR1ckdWdEpkbzQ2VTgzNjVjQXNMRFRUQXJKd3ZRS0IwNmdFVWRlcmlNMEZ5OVNOZGdyQzRoQVhjblc5YnBJWTZVdEN3LXpTX0hYUkhhMXJOaUJhdkg0RWxmeEpvR2FJRnBhZ3ZpWDFzeVVYTC1OSzZSMU4tdFlFLTRJRVdnUXhCR2lEQlUxSUZoQmJKaXhMVEpPQndMXw?oc=5",
    "k": "소식통에 따르면, 트럼프 대통령이 에프스타인 사건 관련 서류 공개 법안에 대해 강력하게 거부권을 행사할 것을 고려하고 있다고 합니다."
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nike is set to report earnings after the bell. Here's what to expect",
-   "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "k": "Nike는 장 마감 후 실적을 발표할 예정입니다. 다음은 예상되는 내용입니다."
+   "t": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
+   "u": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "k": "트럼프 대통령, 자정 마감 시한을 앞두고 에프스타인 사건 관련 서류 공개 법안에 거부권 행사, 하원은 거부권 재고 투표 계획"
   },
   {
    "s": "CNBC",
@@ -148,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+   "t": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
    "u": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
    "k": "해고된 애플 직원들이 회사 '지니어스 바'에 맞서는 직원 소유의 경쟁사를 설립했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
-   "u": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-   "k": "EU가 '슬롯 머신'처럼 행동했다는 이유로 틱톡에 20억 달러의 벌금을 부과하고 무한 스크롤을 중단하라고 명령한 이유"
+   "t": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+   "u": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+   "k": "AMD와 Broadcom이 Wells Fargo의 내년 최고 반도체 주식에 포함되는 이유 — 하지만 Micron은 그렇지 않습니다."
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian army cuts supply vehicle losses by more than half — defense minister",
-   "u": "https://tass.com/defense/2237287",
-   "k": "러시아군, 보급 차량 손실을 절반 이상 줄여 — 국방장관"
+   "t": "Over 2,500 Russian servicemen use AI built on domestic platform — Defense Minister",
+   "u": "https://tass.com/defense/2237341",
+   "k": "2,500명 이상의 러시아 군인이 자국 플랫폼 기반의 AI 사용 — 국방부 장관"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Far-right settlers target mosque in West Bank arson attempt",
-   "u": "https://www.arabnews.com/middle-east/far-right-settlers-target-mosque-in-west-bank-arson-attempt-3016866",
-   "k": "극우파 정착민들이 요르단강 서안지구의 모스크를 대상으로 방화 시도"
+   "t": "UK counter-terrorism police investigating threats sent to Muslim-linked venues",
+   "u": "https://www.arabnews.com/world/uk-counter-terrorism-police-investigating-threats-sent-to-muslim-linked-venues-3016873",
+   "k": "영국 대테러 경찰, 이슬람교와 연관된 장소에 대한 위협 행위 조사"
   }
  ]
 }
