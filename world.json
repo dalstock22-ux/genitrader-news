@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:07+09:00",
+ "updated": "2026-12-17T09:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,7 +10,7 @@
   },
   {
    "s": "BBC",
-   "t": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "t": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
    "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
    "k": "엔비디아의 황 사장은 비공개 청문회에서 외국인과의 성적 접촉이 더 많았음을 인정했습니다."
   },
@@ -22,7 +22,7 @@
   },
   {
    "s": "CNBC",
-   "t": "Senate passes bill banning Chinese automakers in U.S.",
+   "t": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
    "u": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
    "k": "미 상원, 중국 자동차 제조업체의 미국 진출을 금지하는 법안 통과"
   },
@@ -34,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-   "u": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
-   "k": "투표 시스템 업체 스마트매틱, 판사에게 폭스뉴스에 마리아 바르티로모 해고 관련 세부 정보 공개 강제 요청"
+   "t": "The Range, Homebase and Wilko hit by cybersecurity incident",
+   "u": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+   "k": "The Range, Homebase, Wilko가 사이버 보안 사고로 피해를 입었습니다."
   },
   {
    "s": "MarketWatch",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Google agrees to $1bn settlement over AI use in schools",
-   "u": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
-   "k": "Google, 학교 내 AI 사용과 관련해 10억 달러 합의에 동의"
+   "t": "Oil tanker sunk, four crew missing after attack off Djibouti",
+   "u": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+   "k": "지부티 해안에서 공격을 받은 유조선 침몰, 승무원 4명 실종"
   },
   {
    "s": "Arab News",
@@ -70,21 +70,21 @@
   },
   {
    "s": "CNA",
-   "t": "TSMC confirms new $22.6 billion factory in Texas",
-   "u": "https://www.channelnewsasia.com/business/tsmc-confirms-new-226-billion-factory-in-texas-6721661",
-   "k": "TSMC, 텍사스에 226억 달러 규모의 신규 공장 건설 확정"
+   "t": "Singapore, Canada ink economic partnership framework to deepen ties in 6 areas",
+   "u": "https://www.channelnewsasia.com/singapore/singapore-canada-ink-economic-partnership-framework-deepen-ties-in-6-areas-6721721",
+   "k": "싱가포르와 캐나다, 6개 분야에서 관계를 심화하기 위한 경제 파트너십 협정 체결"
   },
   {
    "s": "Straits Times",
-   "t": "US stocks rally, powered by tech shares",
-   "u": "https://www.straitstimes.com/business/companies-markets/us-stocks-rally-powered-by-tech-shares",
-   "k": "기술주에 힘입어 상승한 미국 주식 시장"
+   "t": "Singapore’s key exports growth slows to 28.3% in November despite surge in electronics shipments",
+   "u": "https://www.straitstimes.com/business/economy/singapores-key-exports-slows-to-28-3-in-november",
+   "k": "싱가포르의 주요 수출 증가율, 전자제품 수출 급증에도 불구하고 11월 28.3%로 둔화"
   },
   {
    "s": "Bangkok Post",
-   "t": "Italy's Comau selects Thailand as key hub",
-   "u": "https://www.bangkokpost.com/business/motoring/3373866/italys-comau-selects-thailand-as-key-hub",
-   "k": "이탈리아의 코마우, 태국을 핵심 허브로 선정"
+   "t": "Loxley shifts focus to profitability",
+   "u": "https://www.bangkokpost.com/business/general/3373951/loxley-shifts-focus-to-profitability",
+   "k": "록슬리, 수익성 확보에 중점"
   },
   {
    "s": "Euronews",
@@ -124,9 +124,9 @@
   },
   {
    "s": "BBC",
-   "t": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-   "u": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o",
-   "k": "버넘 시장, '권력을 국민의 손에 되돌려주기'를 위한 10개년 계획 발표 예정"
+   "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
+   "k": "연금 예상액이 연간 £83라는 사실에 충격을 받았어요. 저축을 시작하기에 너무 늦은 때는 없어요."
   },
   {
    "s": "BBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-   "u": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-   "k": "캘리포니아의 트럭 2대에서 2억 달러 상당의 엔비디아 칩 도난 사건 발생"
+   "t": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
+   "k": "트럼프의 G20에 대한 가디언의 시각: 우리가 필요로 하는 해결책 대신 가짜 이벤트 | 사설"
   },
   {
    "s": "MarketWatch",
@@ -166,9 +166,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Alaska says no criminality in same-name US Senate race investigation",
-   "u": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-   "k": "알래스카주, 동명이인 상원 선거 조사에서 범죄 혐의 없음"
+   "t": "Google agrees to $1bn settlement over AI use in schools",
+   "u": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+   "k": "Google, 학교 내 AI 사용과 관련해 10억 달러 합의에 동의"
   },
   {
    "s": "Arab News",
@@ -178,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Trading Day: Stocks bounce back, dollar surges",
-   "u": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
-   "k": "거래일: 주가 반등, 달러 급등"
+   "t": "TSMC confirms new $22.6 billion factory in Texas",
+   "u": "https://www.channelnewsasia.com/business/tsmc-confirms-new-226-billion-factory-in-texas-6721661",
+   "k": "TSMC, 텍사스에 226억 달러 규모의 신규 공장 건설 확정"
   }
  ]
 }
