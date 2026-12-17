@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-18T01:08+09:00",
+ "updated": "2026-12-18T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
-   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연 자금 지원에 도움을 준 러시아 사업가에 제재 가함"
-  },
   {
    "s": "CNN",
    "t": "Europe slaps TikTok with record $2 billion fine over addictive design",
@@ -16,15 +10,15 @@
   },
   {
    "s": "BBC",
-   "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-   "k": "금리, 치열한 투표 끝에 4%로 동결되었지만 2월 인상 '가능성'"
+   "t": "US lawmakers vote to ban Chinese EV sales until 2042",
+   "u": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
+   "k": "미국 의회, 2042년까지 중국산 전기차 판매 금지안 통과"
   },
   {
    "s": "CNBC",
-   "t": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "u": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "k": "피터슨: 금융 시스템의 가장 큰 사이버 위험은 연준의 하루 5조 달러 규모의 '스테로이드를 맞은 벤모'입니다."
+   "t": "House votes to override Trump veto of Epstein files bill",
+   "u": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "k": "트럼프 대통령, 자정 마감 시한을 앞두고 에프스타인 사건 관련 서류 공개 법안에 거부권 행사, 하원은 거부권 재고 투표 계획"
   },
   {
    "s": "CNBC",
@@ -40,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-   "u": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-   "k": "AI 붐으로 인해 미국 주요 수입품의 가격이 사상 최고 속도로 상승하고 있습니다."
+   "t": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+   "u": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+   "k": "AMD와 Broadcom이 Wells Fargo의 내년 최고 반도체 주식에 포함되는 이유 — 하지만 Micron은 그렇지 않습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian arms exports exceed $12.5 bln — minister",
-   "u": "https://tass.com/defense/2237263",
-   "k": "러시아의 무기 수출액, 125억 달러를 초과 — 장관"
+   "t": "Russian army cuts supply vehicle losses by more than half — defense minister",
+   "u": "https://tass.com/defense/2237287",
+   "k": "러시아군, 보급 차량 손실을 절반 이상 줄여 — 국방장관"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Russia’s seaborne grain exports remain near record lows in November, data shows",
-   "u": "https://www.arabnews.com/world/russias-seaborne-grain-exports-remain-near-record-lows-in-november-data-shows-3016865",
-   "k": "러시아의 해상 곡물 수출이 11월에도 여전히 사상 최저 수준에 근접한 것으로 나타났습니다."
+   "t": "Far-right settlers target mosque in West Bank arson attempt",
+   "u": "https://www.arabnews.com/middle-east/far-right-settlers-target-mosque-in-west-bank-arson-attempt-3016866",
+   "k": "극우파 정착민들이 요르단강 서안지구의 모스크를 대상으로 방화 시도"
   },
   {
    "s": "CNA",
@@ -118,21 +112,21 @@
   },
   {
    "s": "CNN",
+   "t": "RNC chair boosted wealth while investing in companies benefiting from Trump’s agenda",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdMRUNMOHEzZ0M5bHZDNTIwdVF6eF9laV9ISzdBc1dBRmdyZ1YtMXNzd0V4UmdfekVlOHVPT2k0c0NBc1hUck51d1VBN0JhdnVFZXpyUnBNaXlXTTdZelBoNjJPMXMxQUotMU5ZUVhzWVlEMjA5RUZsVG5CWnRxdkVB?oc=5",
+   "k": "RNC 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하면서 재산을 늘렸습니다."
+  },
+  {
+   "s": "CNN",
    "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
    "k": "하워드 러트닉 상무장관이 엔비디아 스캔들의 핵심인 이유"
   },
   {
    "s": "BBC",
-   "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-   "k": "TikTok, 19억 유로의 벌금 부과 및 '중독성 기능' 중단 명령"
-  },
-  {
-   "s": "CNBC",
-   "t": "House votes to override Trump veto of Epstein files bill",
-   "u": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-   "k": "트럼프 대통령, 자정 마감 시한을 앞두고 에프스타인 사건 관련 서류 공개 법안에 거부권 행사, 하원은 거부권 재고 투표 계획"
+   "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+   "k": "금리, 치열한 투표 끝에 4%로 동결되었지만 2월 인상 '가능성'"
   },
   {
    "s": "CNBC",
@@ -148,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-   "u": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-   "k": "럿닉 장관, 상원 청문회에서 엔비디아의 첨단 칩에 대한 자신의 대응을 옹호하며 '훨씬 더 강력한' 규정을 홍보"
+   "t": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+   "u": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+   "k": "EU가 '슬롯 머신'처럼 행동했다는 이유로 틱톡에 20억 달러의 벌금을 부과하고 무한 스크롤을 중단하라고 명령한 이유"
   },
   {
    "s": "Moscow Times",
@@ -160,9 +154,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian armed forces' growth not aggression but answer to NATO expansion — Putin",
-   "u": "https://tass.com/defense/2237151",
-   "k": "러시아군의 증강은 침략이 아니라 나토(NATO)의 확장에 대한 대응 — 푸틴 대통령"
+   "t": "Russian arms exports exceed $12.5 bln — minister",
+   "u": "https://tass.com/defense/2237263",
+   "k": "러시아의 무기 수출액, 125억 달러를 초과 — 장관"
   },
   {
    "s": "Al Jazeera",
@@ -172,15 +166,21 @@
   },
   {
    "s": "Arab News",
-   "t": "EU chief visits Serbia after explosives factory blast",
-   "u": "https://www.arabnews.com/world/eu-chief-visits-serbia-after-explosives-factory-blast-3016847",
-   "k": "EU 수장, 폭발물 공장 폭발 사고 후 세르비아 방문"
+   "t": "Russia’s seaborne grain exports remain near record lows in November, data shows",
+   "u": "https://www.arabnews.com/world/russias-seaborne-grain-exports-remain-near-record-lows-in-november-data-shows-3016865",
+   "k": "러시아의 해상 곡물 수출이 11월에도 여전히 사상 최저 수준에 근접한 것으로 나타났습니다."
   },
   {
    "s": "CNA",
    "t": "Micron to invest $25 billion in New York advanced chip packaging facility",
    "u": "https://www.channelnewsasia.com/business/micron-invest-25-billion-in-new-york-advanced-chip-packaging-facility-6723481",
    "k": "마이크론, 뉴욕 첨단 칩 패키징 시설에 250억 달러 투자"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Temasek-backed UST Global said to weigh US$1 billion IPO in India",
+   "u": "https://www.straitstimes.com/business/temasek-backed-ust-global-said-to-weigh-us1-billion-ipo-in-india",
+   "k": "테마섹이 지원하는 UST Global, 인도에서 10억 달러 규모의 IPO를 검토 중이라고 밝힘"
   }
  ]
 }
