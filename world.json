@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-17T13:07+09:00",
+ "updated": "2026-12-17T13:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Resy is down and people are losing it",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkl5UmQ5a203MzJNVU5wTjBLZnJyangtY09DMTBJU2szeEVlalVyS0tGWUo1UkdTa3RldGdWTUtUb2lpNTlwZEpEamtaTXZ2SzV4dU41STBOVnVDaU1OeTBKSTkyX0l1VjRhR3hUNVdKTnJJTEJZXzZKY3lwaXFyWFFpWmV1bXlBSVpMdA?oc=5",
-   "k": "Resy가 다운되어 사람들이 당황하고 있습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
-   "k": "하워드 러트닉 상무장관이 엔비디아 스캔들의 핵심인 이유"
-  },
   {
    "s": "BBC",
    "t": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
@@ -64,9 +52,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-   "u": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-   "k": "바그다드의 균형 유지 노력: 이라크, 무장 단체 단속 및 미국 석유 대기업 유치"
+   "t": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+   "u": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -82,15 +69,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "As turbulent year draws to a close, ECB to hike rates again",
-   "u": "https://www.straitstimes.com/business/as-turbulent-year-draws-to-a-close-ecb-to-hike-rates-again",
-   "k": "격동의 한 해가 저물어가는 가운데, 유럽중앙은행(ECB)이 다시 금리를 인상할 예정입니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Cabinet approves 50% export duty on some scrap metal",
-   "u": "https://www.bangkokpost.com/business/general/3374034/cabinet-approves-50-export-duty-on-some-scrap-metal",
-   "k": "내각, 일부 고철에 대해 50%의 수출관세 부과 승인"
+   "t": "Market Watch: DBS falls under $60 per share, all three local banks slide",
+   "u": "https://www.straitstimes.com/business/companies-markets/market-watch-dbs-falls-under-60-per-share-all-three-local-banks-slide"
   },
   {
    "s": "Euronews",
@@ -123,28 +103,10 @@
    "k": "오늘 델리 공항 인디고, 에어 인디아 항공편 운항 현황 확인하기"
   },
   {
-   "s": "CNN",
-   "t": "Nvidia CEO’s relationships with foreign women spark security concerns",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
-   "k": "Nvidia CEO의 외국인 여성과의 관계가 보안 우려를 불러일으킴"
-  },
-  {
-   "s": "CNN",
-   "t": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5",
-   "k": "트럼프가 지미 키멀의 해고를 요구한 지 몇 달 후, 지미 키멀이 ABC와 계약을 갱신했습니다."
-  },
-  {
    "s": "BBC",
    "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
    "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
    "k": "럿닉 장관이 엔비디아 스캔들과 관련해 직면할 수 있는 주요 질문"
-  },
-  {
-   "s": "BBC",
-   "t": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-   "u": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
-   "k": "카가메 대통령, 르완다 신임 광업부 장관에 대한 EU의 제재에 반발"
   },
   {
    "s": "CNBC",
@@ -181,6 +143,39 @@
    "t": "Pablo Hernandez de Cos appointed European Central Bank President",
    "u": "https://tass.com/world/2236553",
    "k": "파블로 에르난데스 데 코스, 유럽중앙은행 총재로 임명"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+   "u": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+   "k": "바그다드의 균형 유지 노력: 이라크, 무장 단체 단속 및 미국 석유 대기업 유치"
+  },
+  {
+   "s": "Arab News",
+   "t": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
+   "u": "https://www.arabnews.com/world/democrat-warner-says-he-will-investigate-counterintelligence-threats-tied-to-kushner-witkoff-3016775",
+   "k": "민주당 소속 워너 의원, 쿠슈너와 위트코프와 관련된 방첩 위협을 조사하겠다고 밝혀"
+  },
+  {
+   "s": "CNA",
+   "t": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
+   "u": "https://www.channelnewsasia.com/business/japans-fy-2027-new-debt-issuance-seen-around-40-trillion-yen-bloomberg-reports-6722131"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Korean Air’s Asiana merger positions South Korea to compete for global aviation dominance",
+   "u": "https://www.straitstimes.com/business/korean-airs-asiana-merger-positions-south-korea-to-compete-for-global-aviation-dominance"
+  },
+  {
+   "s": "Euronews",
+   "t": "Volkswagen supervisory board backs Audi plant in Georgia despite controversial Trump campaign event",
+   "u": "https://www.euronews.com/2026/12/16/volkswagen-supervisory-board-backs-audi-plant-in-georgia-despite-controversial-trump-campa",
+   "k": "폭스바겐 감독이사회, 트럼프 캠페인 행사 논란에도 불구하고 조지아주 아우디 공장 지지"
+  },
+  {
+   "s": "MercoPress",
+   "t": "How Britain’s Gambling Tax Reforms Are Reshaping the Digital Economy",
+   "u": "https://en.mercopress.com/2026/12/16/how-britain-s-gambling-tax-reforms-are-reshaping-the-digital-economy?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   }
  ]
 }
