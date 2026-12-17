@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:38+09:00",
+ "updated": "2026-12-18T08:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-   "u": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-   "k": "FIFA, 2030년 및 2034년 남자 월드컵이 미국에서 넷플릭스를 통해 중계될 것이라고 확인"
+   "t": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "u": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "k": "Micron, 매출이 4배 이상 증가하며 실적 호조를 보였지만 주가는 여전히 하락"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine is Europe's undisputed phone scam capital, CNN investigation finds",
-   "u": "https://tass.com/society/2237443",
-   "k": "CNN 조사 결과, 우크라이나가 유럽의 명백한 전화 사기 중심지인 것으로 밝혀짐"
+   "t": "Bank of Russia to decide on key rate",
+   "u": "https://tass.com/economy/2237445",
+   "k": "러시아 중앙은행, 기준금리 결정 예정"
   },
   {
    "s": "Al Jazeera",
@@ -94,15 +94,15 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Argentina enters technical recession as signs of recovery emerge",
-   "u": "https://www.batimes.com.ar/news/economy/argentina-enters-technical-recession-as-signs-of-recovery-emerge.phtml",
-   "k": "아르헨티나, 경기 회복 조짐이 나타나는 가운데 기술적 경기 침체에 진입"
+   "t": "Argentina’s US$20-billion US swap line won’t fund bond buybacks",
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-us20-billion-us-swap-line-wont-fund-bond-buybacks.phtml",
+   "k": "아르헨티나의 200억 달러 규모 미화 스왑 라인은 채권 매입 자금으로 사용되지 않을 것"
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong pension regulator plans wide-ranging MPF fee cuts after US$13b loss",
-   "u": "https://www.scmp.com/business/money/article/3378497/hong-kong-pension-regulator-plans-wide-ranging-mpf-fee-cuts-after-us13b-loss",
-   "k": "홍콩 연금 규제 당국, 130억 달러 손실 후 광범위한 MPF 수수료 인하 계획"
+   "t": "Bessent renews push to cut US pharmaceutical reliance on China despite industry pushback",
+   "u": "https://www.scmp.com/business/china-business/article/3378511/bessent-renews-push-cut-us-pharmaceutical-reliance-china-despite-industry-pushback",
+   "k": "베센트, 업계의 반발에도 불구하고 중국에 대한 미국 제약 산업의 의존도를 낮추기 위한 노력 재개"
   },
   {
    "s": "Economic Times",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-   "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "k": "Nike는 장 마감 후 실적을 발표할 예정입니다. 다음은 예상되는 내용입니다."
+   "t": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+   "u": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+   "k": "FIFA, 2030년 및 2034년 남자 월드컵이 미국에서 넷플릭스를 통해 중계될 것이라고 확인"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
-   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
-   "k": "노동당이 마침내 에너지 비용 절감을 진지하게 고려하고 있습니다. 이제야 제대로 | 닐스 프랫리"
+   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
   },
   {
    "s": "MarketWatch",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU violates third countries’ sovereignty in 22nd sanctions package — Russian mission",
-   "u": "https://tass.com/politics/2237435",
-   "k": "EU, 제22차 제재 패키지로 제3국 주권 침해 — 러시아 대표부"
+   "t": "Ukraine is Europe's undisputed phone scam capital, CNN investigation finds",
+   "u": "https://tass.com/society/2237443",
+   "k": "CNN 조사 결과, 우크라이나가 유럽의 명백한 전화 사기 중심지인 것으로 밝혀짐"
   },
   {
    "s": "Al Jazeera",
