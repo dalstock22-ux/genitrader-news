@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:38+09:00",
+ "updated": "2026-12-17T20:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "s": "CNBC",
-   "t": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+   "t": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
    "u": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
    "k": "중국 경쟁사들의 공세에 지프 제조업체 스텔란티스, 시가총액에서 르노에 뒤처져"
   },
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Press review: Oil market adjusts to Hormuz blockade as Israel's new PM seeks policy shift",
-   "u": "https://tass.com/pressreview/2236625",
-   "k": "언론 보도: 이스라엘의 새 총리가 정책 전환을 모색하는 가운데 호르무즈 해협 봉쇄에 적응하는 석유 시장"
+   "t": "Moscow, Minsk openly discuss economic interaction",
+   "u": "https://tass.com/world/2236797",
+   "k": "모스크바와 민스크, 경제 협력에 대해 공개적으로 논의"
   },
   {
    "s": "Al Jazeera",
@@ -64,15 +64,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Syria issues more than 5,500 industrial and craft licenses in 2026",
-   "u": "https://www.arabnews.com/business/syria-issues-more-than-5500-industrial-and-craft-licenses-in-2026-3016816",
-   "k": "시리아, 2026년 산업 및 수공예 면허 5,500건 이상 발급"
+   "t": "Saudi Arabia’s Humain targets early 2027 opening for AI campus",
+   "u": "https://www.arabnews.com/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3016822",
+   "k": "사우디아라비아의 휴메인, 2027년 초 AI 캠퍼스 개원을 목표로 하다"
   },
   {
    "s": "CNA",
-   "t": "US caps AI chip sales to China at Nvidia's H200 level, says Treasury Secretary",
-   "u": "https://www.channelnewsasia.com/world/us-caps-ai-chip-sales-china-nvidias-h200-level-says-treasury-secretary-6722821",
-   "k": "미국 재무부 장관, 엔비디아 H200 수준으로 중국에 대한 AI 칩 판매 제한한다고 밝혀"
+   "t": "Dutch watchdog sees big increase in AI-assisted cyberattacks",
+   "u": "https://www.channelnewsasia.com/business/dutch-watchdog-sees-big-increase-in-ai-assisted-cyberattacks-6722906",
+   "k": "네덜란드 규제 당국, AI 지원 사이버 공격 급증 확인"
   },
   {
    "s": "Straits Times",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Samsung increases US chipmaking investment to €123.6bn",
-   "u": "https://www.euronews.com/2026/12/17/samsung-increases-us-chipmaking-investment-to-1236bn",
-   "k": "삼성, 미국 반도체 투자액 1,236억 유로로 증액"
+   "t": "EU will struggle to compete on cars, India’s Trade Minister says",
+   "u": "https://www.euronews.com/2026/12/17/eu-will-struggle-to-compete-on-cars-indias-trade-minister-says",
+   "k": "EU, 자동차 부문에서 경쟁에 어려움을 겪을 것이라고 인도 통상부 장관이 밝혔습니다."
   },
   {
    "s": "MercoPress",
@@ -106,15 +106,15 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong pension regulator plans wide-ranging MPF fee cuts after US$13b loss",
-   "u": "https://www.scmp.com/business/money/article/3378497/hong-kong-pension-regulator-plans-wide-ranging-mpf-fee-cuts-after-us13b-loss",
-   "k": "홍콩 연금 규제 당국, 130억 달러 손실 후 광범위한 MPF 수수료 인하 계획"
+   "t": "Hong Kong luxury home nets US$29.5m gain after selling for over 60 times its 1978 price",
+   "u": "https://www.scmp.com/business/article/3378470/hong-kong-luxury-home-nets-us295m-gain-after-selling-over-60-times-its-1978-price",
+   "k": "홍콩의 고급 주택, 1978년 가격의 60배 이상에 매각되어 2,950만 달러의 차익 실현"
   },
   {
    "s": "Economic Times",
-   "t": "Modi's trade hat-trick after years of hurdles",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modis-trade-hat-trick-india-advances-major-trade-deals-with-the-us-eu-and-canada/articleshow/136814565.cms",
-   "k": "수년간의 난관 끝에 이룬 모디 총리의 무역 협정 3연속 성사"
+   "t": "Budget 2027: What is India's GDP growth rate?",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-india-gdp-growth-rate-economic-growth-forecast-nirmala-sitharaman-budget-expectations/articleshow/136814402.cms",
+   "k": "2027년 예산: 인도의 GDP 성장률은 얼마인가요?"
   },
   {
    "s": "CNN",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-   "u": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "k": "월스트리트는 AI 부채에 대해 점점 경계심을 높이고 있습니다. 월스트리트가 여전히 자금을 지원할 분야는 다음과 같습니다."
+   "t": "New York City Council votes on delivery bill Amazon has fought for months",
+   "u": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "k": "뉴욕시의회, 아마존이 수개월 동안 반대해 온 배달 법안에 대해 투표"
   },
   {
    "s": "CNBC",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Global coal trade to contract by 3% annually until 2031— IEA",
-   "u": "https://tass.com/economy/2236685",
-   "k": "2031년까지 전 세계 석탄 무역량이 매년 3%씩 감소할 전망— IEA"
+   "t": "Russian forces strike Ukrainian army’s transport, energy sites over past day — top brass",
+   "u": "https://tass.com/politics/2236799",
+   "k": "러시아군, 지난 24시간 동안 우크라이나군의 수송 및 에너지 시설 공격 — 고위 장성"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "New Israel defense minister hails approval of new homes in West Bank settlements",
-   "u": "https://www.arabnews.com/middle-east/new-israel-defense-minister-hails-approval-of-new-homes-in-west-bank-settlements-3016821",
-   "k": "이스라엘 신임 국방장관, 요르단강 서안 정착촌 신규 주택 승인에 환영의 뜻을 표하다"
+   "t": "Syria issues more than 5,500 industrial and craft licenses in 2026",
+   "u": "https://www.arabnews.com/business/syria-issues-more-than-5500-industrial-and-craft-licenses-in-2026-3016816",
+   "k": "시리아, 2026년 산업 및 수공예 면허 5,500건 이상 발급"
   }
  ]
 }
