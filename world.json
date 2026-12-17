@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T05:38+09:00",
+ "updated": "2026-12-18T05:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
-   "k": "럿닉 청문회에서 '결정적 증거'가 나오지 않자 엔비디아가 미국 주식을 급등시켰습니다."
+   "k": "럿닉 청문회에서 '결정적 증거'가 나오지 않자 엔비디아가 미국 주식을 끌어올렸습니다."
   },
   {
    "s": "BBC",
@@ -18,19 +18,19 @@
    "s": "CNBC",
    "t": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
    "u": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-   "k": "OpenAI, 예상되는 IPO에 앞서 새로운 채용 공고에서 소액 투자자 유치 모색"
+   "k": "OpenAI, 예상되는 IPO에 앞서 새로운 채용 공고를 통해 소액 투자자 유치 계획"
   },
   {
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
   },
   {
    "s": "Guardian",
    "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
    "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 관련 양당의 격렬한 질타에 직면"
+   "k": "앨리스 황(Alice Huang) 임원이 엔비디아 스캔들로 기소될 것으로 예상된다고 럿닉(Lutnick)이 밝혔습니다."
   },
   {
    "s": "MarketWatch",
@@ -42,19 +42,19 @@
    "s": "Moscow Times",
    "t": "EU Eases Banking Restrictions for Russians Lawfully in the Bloc Without Residence Permits",
    "u": "https://www.themoscowtimes.com/2026/12/17/eu-eases-banking-restrictions-for-russians-lawfully-in-the-bloc-without-a812556",
-   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 거래 제한 완화"
+   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 제한 완화"
   },
   {
    "s": "TASS",
    "t": "IN BRIEF: Russian defense chief on course of special op, Kiev’s losses, NATO threats",
    "u": "https://tass.com/defense/2237417",
-   "k": "요약: 러시아 국방장관, 특별 작전 진행 상황, 키예프의 손실, 나토의 위협에 대해 언급"
+   "k": "요약: 러시아 국방장관, 특수 작전 진행 상황, 키예프의 손실, 나토의 위협에 대해 언급"
   },
   {
    "s": "Al Jazeera",
-   "t": "Iranian FM visits western Africa to build trade and security relations",
-   "u": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-   "k": "이란 외무장관, 무역 및 안보 관계 구축을 위해 서아프리카 방문"
+   "t": "India and the EU sign landmark free trade agreement",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+   "k": "인도와 EU, 획기적인 자유무역협정 체결"
   },
   {
    "s": "Arab News",
@@ -66,19 +66,19 @@
    "s": "CNA",
    "t": "US records first net migration loss in more than 70 years, Census Bureau says",
    "u": "https://www.channelnewsasia.com/world/us-records-first-net-migration-loss-in-more-70-years-census-bureau-says-6724046",
-   "k": "미국 인구조사국, 70년 만에 처음으로 순유입 인구 감소 기록"
+   "k": "미국 인구조사국, 70년 만에 처음으로 순유입 인구 감소 기록했다고 밝혀"
   },
   {
    "s": "Straits Times",
    "t": "Ageing populations could push 75% of sovereigns into ‘junk’ territory, S&P warns",
    "u": "https://www.straitstimes.com/business/economy/ageing-populations-could-push-75-of-sovereigns-into-junk-territory-sp-warns",
-   "k": "S&P, 고령화 인구가 국가 신용등급의 75%를 '정크' 수준으로 끌어내릴 수 있다고 경고"
+   "k": "S&P, 고령화 인구가 국가 신용등급의 75%를 '정크' 등급으로 끌어내릴 수 있다고 경고"
   },
   {
    "s": "Bangkok Post",
    "t": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
    "u": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure",
-   "k": "SET, 공매도 압력 억제를 위해 어프틱 룰(Uptick Rule)을 2027년 6월까지 연장"
+   "k": "SET, 공매도 압력 억제를 위해 어퍼틱 룰(Uptick Rule)을 2027년 6월까지 연장"
   },
   {
    "s": "Euronews",
@@ -108,13 +108,13 @@
    "s": "Economic Times",
    "t": "GPT-6.3 Astra fuelling AI doomsday fears",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/openais-gpt-6-3-astra-fuelling-ai-doomsday-fears-chatgpts-new-ai-model-can-diagnose-car-problems-build-3d-worlds-and-guess-phone-passwords-check-price-features-and-more/articleshow/136831819.cms",
-   "k": "GPT-6.3 Astra가 AI 종말에 대한 두려움을 불러일으키다"
+   "k": "GPT-6.3 Astra, AI 종말론적 두려움 가중"
   },
   {
    "s": "CNN",
    "t": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
-   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연 자금 지원에 도움을 준 러시아 사업가에 제재 가함"
+   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연에 자금을 지원한 러시아 사업가에 제재 가함"
   },
   {
    "s": "CNN",
@@ -132,31 +132,31 @@
    "s": "BBC",
    "t": "Five countries first to receive cash from UN loss and damage climate fund",
    "u": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-   "k": "UN 기후 기금에서 사상 최초로 지급금을 받는 5개국"
+   "k": "유엔 기후 기금으로부터 사상 최초로 자금을 지원받을 5개국"
   },
   {
    "s": "CNBC",
    "t": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
    "u": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "k": "이란이 중동 유조선에 대한 공격을 강화하면서 유가가 4% 급등했습니다."
+   "k": "이란이 중동 유조선에 대한 공격을 강화하면서 유가가 4% 급등"
   },
   {
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
+   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+   "k": "노동당이 마침내 에너지 비용 절감을 진지하게 고려하기 시작했습니다. 이제야 제대로 | 닐스 프랫리"
   },
   {
    "s": "MarketWatch",
    "t": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
    "u": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-   "k": "럿닉 장관, 상원 청문회에서 엔비디아의 첨단 칩에 대한 자신의 대응을 옹호하며 '훨씬 더 강력한' 규정을 홍보"
+   "k": "럿닉, 상원 청문회에서 엔비디아의 첨단 칩 처리 방식을 옹호하며 양당의 반발에 직면"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-   "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-   "k": "이스라엘 정착민들이 점령지 서안지구의 모스크를 불태우려 시도하다"
+   "t": "Iranian FM visits western Africa to build trade and security relations",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+   "k": "이란 외무장관, 무역 및 안보 관계 구축을 위해 서아프리카 방문"
   },
   {
    "s": "Arab News",
    "t": "West Bank paramedics risk their lives trying to save others as settler violence rises",
    "u": "https://www.arabnews.com/middle-east/west-bank-paramedics-risk-their-lives-trying-to-save-others-as-settler-violence-rises-3016903",
-   "k": "정착민의 폭력이 증가하는 가운데 다른 사람들을 구하기 위해 목숨을 걸고 일하는 요르단강 서안지구의 응급구조사들"
+   "k": "정착민의 폭력이 증가하는 가운데 다른 사람들의 생명을 구하기 위해 자신의 목숨을 걸고 일하는 요르단강 서안지구의 구급대원들"
   }
  ]
 }
