@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:38+09:00",
+ "updated": "2026-12-17T23:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,13 +12,13 @@
    "s": "BBC",
    "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
    "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-   "k": "금리, 치열한 투표 끝에 4%로 동결되었지만 2월 인상 '가능성'"
+   "k": "금리, 치열한 표심 경쟁 끝에 4%로 동결되었지만 2월 인상 가능성도 있음"
   },
   {
    "s": "CNBC",
-   "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-   "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "t": "New York City Council votes on delivery bill Amazon has fought for months",
+   "u": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "k": "뉴욕시의회, 아마존이 수개월 동안 반대해 온 배달 법안에 대해 투표"
   },
   {
    "s": "CNBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+   "k": "영국 금리가 오늘 인상될 수 있음. 경영난에 처한 상수도 기업들이 상호 소유 체제로 전환될 예정 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -46,15 +46,15 @@
   },
   {
    "s": "TASS",
-   "t": "Germany’s Helsing wins contract to supply Kiev with some 6,000 drones — newspaper",
-   "u": "https://tass.com/world/2236969",
-   "k": "독일의 헬싱, 키이우에 드론 약 6,000대 공급 계약 체결 — 신문 보도"
+   "t": "MOEX Russia Index drops below 2,200 points — market data",
+   "u": "https://tass.com/economy/2237041",
+   "k": "MOEX 러시아 지수, 2,200포인트 아래로 하락 — 시장 데이터"
   },
   {
    "s": "Al Jazeera",
    "t": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
    "u": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-   "k": "'얼굴은 다르지만 정책은 동일': 이스라엘이 요르단강 서안지구에 3,000채의 주택을 승인한 방법"
+   "k": "‘다른 얼굴, 같은 정책’: 이스라엘이 요르단강 서안지구에 3,000세대 주택을 승인한 방법"
   },
   {
    "s": "Arab News",
@@ -72,19 +72,19 @@
    "s": "Straits Times",
    "t": "IKEA to roll out more than 200 city-centre stores in two years",
    "u": "https://www.straitstimes.com/business/ikea-to-roll-out-more-than-200-city-centre-stores-in-two-years",
-   "k": "이케아, 2년 내 도심 매장 200곳 이상 개점 예정"
+   "k": "이케아, 2년 내 도심 매장 200곳 이상 오픈 예정"
   },
   {
    "s": "Bangkok Post",
    "t": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
    "u": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure",
-   "k": "SET, 공매도 압력 억제를 위해 어프틱 룰(Uptick Rule)을 2027년 6월까지 연장"
+   "k": "SET, 공매도 압력 억제를 위해 어퍼틱 룰(Uptick Rule)을 2027년 6월까지 연장"
   },
   {
    "s": "Euronews",
    "t": "The Bank of England holds 4% interest rate in surprise move",
    "u": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
-   "k": "영국은행, 예상을 뒤엎고 기준금리 4% 동결"
+   "k": "영국은행, 예상 밖의 결정으로 기준금리 4% 동결"
   },
   {
    "s": "MercoPress",
@@ -108,19 +108,19 @@
    "s": "Economic Times",
    "t": "Budget 2027: India's widening trade challenge",
    "u": "https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-india-foreign-trade-exports-imports-trade-deficit-us-tariffs-global-trade-budget-2027-rising-imports-widening-trade-gap-put-export-competitiveness-in-focus/articleshow/136823096.cms",
-   "k": "2027년 예산: 인도 무역 분야의 확대되는 과제"
+   "k": "2027년 예산: 인도 무역 분야의 심화되는 과제"
   },
   {
    "s": "CNN",
    "t": "RNC chair boosted wealth while investing in companies benefiting from Trump’s agenda",
    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdMRUNMOHEzZ0M5bHZDNTIwdVF6eF9laV9ISzdBc1dBRmdyZ1YtMXNzd0V4UmdfekVlOHVPT2k0c0NBc1hUck51d1VBN0JhdnVFZXpyUnBNaXlXTTdZelBoNjJPMXMxQUotMU5ZUVhzWVlEMjA5RUZsVG5CWnRxdkVB?oc=5",
-   "k": "RNC 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하면서 재산을 늘렸습니다."
+   "k": "공화당 전국위원회(RNC) 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하며 재산을 늘렸습니다."
   },
   {
    "s": "CNN",
    "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
-   "k": "하워드 러트닉 상무장관이 엔비디아 스캔들의 핵심인 이유"
+   "k": "하워드 러트닉 상무부 장관이 엔비디아 스캔들의 핵심인 이유"
   },
   {
    "s": "BBC",
@@ -130,21 +130,21 @@
   },
   {
    "s": "CNBC",
-   "t": "The VIP events topping the calendar for the ultra-wealthy in 2027",
-   "u": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
-   "k": "2027년 초고액 자산가를 위한 VIP 이벤트 일정"
+   "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업이 자신의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-   "k": "해고된 애플 직원들이 회사 '지니어스 바'에 맞서는 직원 소유의 경쟁사를 설립했습니다."
+   "t": "HSBC prevents AI agents from accessing customer accounts",
+   "u": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "k": "HSBC, AI 에이전트의 고객 계정 접근 차단"
   },
   {
    "s": "MarketWatch",
@@ -156,13 +156,13 @@
    "s": "Moscow Times",
    "t": "Putin Offers Up to $119K in Debt Relief to Army Recruits Facing Bankruptcy",
    "u": "https://www.themoscowtimes.com/2026/12/16/putin-offers-up-to-119k-in-debt-relief-to-army-recruits-facing-bankruptcy-a812546",
-   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자들에게 최대 119,000달러의 채무 구제 혜택 제공"
+   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자에게 최대 119,000달러의 채무 구제 제안"
   },
   {
    "s": "TASS",
-   "t": "Azerbaijani-Russian trade turnover down 25% in 11 months",
-   "u": "https://tass.com/economy/2236963",
-   "k": "아제르바이잔-러시아 교역액, 11개월 만에 25% 감소"
+   "t": "Germany’s Helsing wins contract to supply Kiev with some 6,000 drones — newspaper",
+   "u": "https://tass.com/world/2236969",
+   "k": "독일의 헬싱, 키이우에 드론 약 6,000대 공급 계약 체결 — 신문 보도"
   },
   {
    "s": "Al Jazeera",
@@ -180,7 +180,7 @@
    "s": "CNA",
    "t": "Burnham unveils 10-year plan to reset Britain with AI and political reform",
    "u": "https://www.channelnewsasia.com/world/burnham-unveils-10-year-plan-reset-britain-ai-and-political-reform-6723446",
-   "k": "버넘 시장, AI와 정치 개혁을 통해 영국을 재정비하는 10개년 계획을 발표하다"
+   "k": "버넘 시장, AI와 정치 개혁을 통해 영국을 재정비하는 10년 계획을 발표하다"
   }
  ]
 }
