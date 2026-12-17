@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:38+09:00",
+ "updated": "2026-12-17T09:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-   "u": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-   "k": "애벗 주지사, TSMC의 220억 달러 규모 텍사스 공장 건설 계획으로 자신의 업적을 공고히 하려 함"
+   "t": "Senate passes bill banning Chinese automakers in U.S.",
+   "u": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "k": "미 상원, 중국 자동차 제조업체의 미국 진출을 금지하는 법안 통과"
   },
   {
    "s": "CNBC",
@@ -136,12 +136,6 @@
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-   "u": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
-   "k": "짐 크레이머가 월스트리트에 나쁜 소식이 필요한 이유를 설명합니다. 하지만 너무 많아서는 안 됩니다."
-  },
-  {
-   "s": "CNBC",
    "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
    "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
    "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
@@ -181,6 +175,12 @@
    "t": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
    "u": "https://www.arabnews.com/world/democrat-warner-says-he-will-investigate-counterintelligence-threats-tied-to-kushner-witkoff-3016775",
    "k": "민주당 소속 워너 의원, 쿠슈너와 위트코프와 관련된 방첩 위협을 조사하겠다고 밝혀"
+  },
+  {
+   "s": "CNA",
+   "t": "Trading Day: Stocks bounce back, dollar surges",
+   "u": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
+   "k": "거래일: 주가 반등, 달러 급등"
   }
  ]
 }
