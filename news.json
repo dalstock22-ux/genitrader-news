@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:08:16+09:00",
+  "updated": "2026-12-18T05:38:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,13 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "최윤범 고려아연 회장 페루행…핵심 광물 공급망 논의",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612176805i",
+      "published": "2026-12-18T04:37:02+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "글로벌 큰손들,190조원 산타랠리 되살리나…나스닥 2.9% 급등",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612187539i",
@@ -73,6 +80,27 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612177531i",
       "published": "2026-12-17T23:51:38+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "대낮에 들이닥친 4인조 강도…보석상서 14억어치 털어갔다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121775287",
+      "published": "2026-12-17T23:45:15+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612177515i",
+      "published": "2026-12-17T23:24:46+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "이란 혁명수비대 \"호르무즈서 유조선 2척 폭발…미군 호위 작전 실패\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121775167",
+      "published": "2026-12-17T22:58:10+09:00"
     },
     {
       "category": "해외시장",
@@ -174,10 +202,24 @@
     },
     {
       "category": "부동산",
+      "title": "'공사비 갈등' 마천4, 착공 6개월 당긴 비결",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121770221",
+      "published": "2026-12-17T17:29:12+09:00"
+    },
+    {
+      "category": "부동산",
       "title": "주택연금·안심신탁 동시가입 허용",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121770271",
       "published": "2026-12-17T17:29:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "공사비 못 줬는데…경매 나온 5000억대 자산 물적분할 추진",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121770231",
+      "published": "2026-12-17T17:28:37+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121631496",
       "published": "2026-12-17T06:30:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "현금줄 마르는 오픈AI…이르면 내년 봄 상장",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612175057i",
-      "published": "2026-12-17T06:28:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"청년들, 일·생활 균형 보장되면 중소기업 취업 의향 높아져\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261216100900003",
-      "published": "2026-12-17T06:00:10+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한-중앙아 실질협력 도모…산업부, 정책포럼·수입상담회 개최",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261216168300003",
-      "published": "2026-12-17T06:00:06+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "삼성, 美에 'AI 반도체 턴키' 거점 구축…메모리 생산은 언급 안 했다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612174964i",
-      "published": "2026-12-17T02:07:46+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612174959i",
-      "published": "2026-12-17T01:21:04+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "AI 거품보다 무서운 사이버 공격…월가가 꼽은 내년 최대 리스크[월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612174945i",
-      "published": "2026-12-17T00:26:41+09:00"
     }
   ]
 }
