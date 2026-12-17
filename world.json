@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-17T11:07+09:00",
+ "updated": "2026-12-17T11:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Venezuelan delivery driver shot by ICE officer in Texas received no additional time in prison",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKVkJ4SEszYTFrVnRWMHNMNUgyc0ZlZjNlQ1VwSUhLN2tSd05UUmVGd2hLQUJOX3gyMjZpNWw3dVQ5VEFONF9kaV85a1hPMXk0aDM1QkFQX2NVaDM2OXNaQk1VTnNxZDluMHJVQ2JwYjN2dEc4bHpvNEIyTTZCZw?oc=5",
-   "k": "텍사스에서 ICE 요원에게 총격을 당한 베네수엘라 출신 배달 기사, 추가 징역형 선고받지 않아"
-  },
-  {
-   "s": "CNN",
-   "t": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5",
-   "k": "트럼프가 지미 키멀의 해고를 요구한 지 몇 달 후, 지미 키멀이 ABC와 계약을 갱신했습니다."
+   "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
+   "k": "하워드 러트닉 상무장관이 엔비디아 스캔들의 핵심인 이유"
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "u": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "k": "오즈 박사, 윤리 규정 준수 기한을 넘기고 연방 정부의 자금 지원 발표 당일에 병원 채권을 매각"
+   "t": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "u": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "k": "과장된 기대 너머: 아시아에서 로봇을 일상생활에 도입하기 위한 경쟁"
   },
   {
    "s": "CNBC",
@@ -76,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "Oil prices rise as Middle East tanker attacks revive supply concerns",
-   "u": "https://www.channelnewsasia.com/business/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-6721801",
-   "k": "중동 유조선 공격으로 공급 우려가 다시 고조되면서 유가 상승"
+   "t": "Rising Japanese yields spur comeback in retail yen investment products",
+   "u": "https://www.channelnewsasia.com/business/rising-japanese-yields-spur-comeback-in-retail-yen-investment-products-6721956",
+   "k": "일본 국채 수익률 상승으로 소매 엔화 투자 상품이 다시 인기를 끌고 있다."
   },
   {
    "s": "Straits Times",
-   "t": "Samsung to spend up to US$133 billion to expand US chipmaking operations",
-   "u": "https://www.straitstimes.com/business/samsung-to-spend-up-to-us133-billion-to-expand-us-chipmaking-operations",
-   "k": "삼성, 미국 반도체 제조 사업 확장을 위해 최대 1,330억 달러 투자"
+   "t": "China’s welfare crackdown risks squeezing the consumers it needs",
+   "u": "https://www.straitstimes.com/business/chinas-welfare-crackdown-risks-squeezing-the-consumers-it-needs",
+   "k": "중국의 복지 단속, 필요한 소비자층을 위축시킬 위험이 있다"
   },
   {
    "s": "Bangkok Post",
@@ -118,15 +112,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "SpaceX developing AI chips with Broadcom",
-   "u": "https://economictimes.indiatimes.com/news/international/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say/articleshow/136806021.cms",
-   "k": "SpaceX, Broadcom과 함께 AI 칩 개발 중"
+   "t": "Top tech and startup stories to start your day with",
+   "u": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/digital-lenders-profits-surge-pollution-related-insurance-claims-rise/articleshow/136806512.cms",
+   "k": "하루를 시작하기에 좋은 최고의 기술 및 스타트업 이야기"
   },
   {
    "s": "CNN",
-   "t": "Prosecutors question Maduro raid soldier accused of misusing classified info to make $400,000 on Polymarket",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTlsc3BLMVN6RHV6SjE5bEFKY082YmJ0VUkwTzlYT3BidE1kWVB1WXVhM0lORVNhdllybEtDWjVack5sWjkzNFctY1N1TUQyalRFMnJxcFZEeThBYTZ1TGs4M1J1SUFsVFJBRFM3VEtQRVdFVU41MUNWRmV1NHRWc0ZmY0l1WnY5R1RlQ05UZWIxbkhJVVppOEdMYk5XbThMUUxlSg?oc=5",
-   "k": "검찰, 마두로 습격 사건에 연루된 군인에게 기밀 정보를 악용해 Polymarket에서 40만 달러를 벌었다는 혐의로 신문"
+   "t": "Venezuelan delivery driver shot by ICE officer in Texas received no additional time in prison",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKVkJ4SEszYTFrVnRWMHNMNUgyc0ZlZjNlQ1VwSUhLN2tSd05UUmVGd2hLQUJOX3gyMjZpNWw3dVQ5VEFONF9kaV85a1hPMXk0aDM1QkFQX2NVaDM2OXNaQk1VTnNxZDluMHJVQ2JwYjN2dEc4bHpvNEIyTTZCZw?oc=5",
+   "k": "텍사스에서 ICE 요원에게 총격을 당한 베네수엘라 출신 배달 기사, 추가 징역형 선고받지 않아"
+  },
+  {
+   "s": "CNN",
+   "t": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5",
+   "k": "트럼프가 지미 키멀의 해고를 요구한 지 몇 달 후, 지미 키멀이 ABC와 계약을 갱신했습니다."
   },
   {
    "s": "BBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-   "u": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-   "k": "미국과 한국 정부 관계자, 워싱턴이 삼성 지분을 원했다는 주장을 부인"
+   "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "u": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "k": "오즈 박사, 윤리 규정 준수 기한을 넘기고 연방 정부의 자금 지원 발표 당일에 병원 채권을 매각"
   },
   {
    "s": "CNBC",
