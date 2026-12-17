@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:38+09:00",
+ "updated": "2026-12-18T01:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -24,13 +24,13 @@
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "Bank of England leaves interest rates on hold at 4%",
+   "u": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+   "k": "영국은행, 기준금리 4% 동결"
   },
   {
    "s": "MarketWatch",
@@ -42,13 +42,13 @@
    "s": "Moscow Times",
    "t": "EU Eases Banking Restrictions for Russians Lawfully in the Bloc Without Residence Permits",
    "u": "https://www.themoscowtimes.com/2026/12/17/eu-eases-banking-restrictions-for-russians-lawfully-in-the-bloc-without-a812556",
-   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 거래 제한 완화"
+   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 제한 완화"
   },
   {
    "s": "TASS",
    "t": "Russian army cuts supply vehicle losses by more than half — defense minister",
    "u": "https://tass.com/defense/2237287",
-   "k": "러시아군, 보급 차량 손실을 절반 이상 줄여 — 국방장관"
+   "k": "러시아군, 보급 차량 손실을 절반 이상 줄여 — 국방부 장관"
   },
   {
    "s": "Al Jazeera",
@@ -60,7 +60,7 @@
    "s": "Arab News",
    "t": "Far-right settlers target mosque in West Bank arson attempt",
    "u": "https://www.arabnews.com/middle-east/far-right-settlers-target-mosque-in-west-bank-arson-attempt-3016866",
-   "k": "극우파 정착민들이 요르단강 서안지구의 모스크를 대상으로 방화 시도"
+   "k": "극우파 정착민들이 요르단강 서안의 모스크를 표적으로 방화 시도"
   },
   {
    "s": "CNA",
@@ -72,13 +72,13 @@
    "s": "Straits Times",
    "t": "IKEA to roll out more than 200 city-centre stores in two years",
    "u": "https://www.straitstimes.com/business/ikea-to-roll-out-more-than-200-city-centre-stores-in-two-years",
-   "k": "이케아, 2년 내 도심 매장 200곳 이상 개점 예정"
+   "k": "이케아, 2년 내 도심 매장 200곳 이상 오픈 예정"
   },
   {
    "s": "Bangkok Post",
    "t": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
    "u": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure",
-   "k": "SET, 공매도 압력 억제를 위해 어프틱 룰(Uptick Rule)을 2027년 6월까지 연장"
+   "k": "SET, 공매도 압력 억제를 위해 어퍼틱 룰(Uptick Rule)을 2027년 6월까지 연장"
   },
   {
    "s": "Euronews",
@@ -106,45 +106,45 @@
   },
   {
    "s": "Economic Times",
-   "t": "AC prices to climb by up to 6% from January",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/durables/ac-prices-to-climb-by-up-to-6-from-january-2027-as-copper-costs-bite-just-weeks-after-november-hike/articleshow/136826662.cms",
-   "k": "1월부터 에어컨 가격 최대 6% 인상"
+   "t": "Bill Gates' warning amid AI doomsday fears",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/ai-doomsday-fears-bill-gates-warns-therell-be-something-happening-every-week-as-ai-cyberattacks-rise-and-canada-tells-citizens-to-prepare-for-digital-collapse/articleshow/136827798.cms",
+   "k": "AI 종말론에 대한 우려 속에서 빌 게이츠의 경고"
   },
   {
    "s": "CNN",
    "t": "RNC chair boosted wealth while investing in companies benefiting from Trump’s agenda",
    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdMRUNMOHEzZ0M5bHZDNTIwdVF6eF9laV9ISzdBc1dBRmdyZ1YtMXNzd0V4UmdfekVlOHVPT2k0c0NBc1hUck51d1VBN0JhdnVFZXpyUnBNaXlXTTdZelBoNjJPMXMxQUotMU5ZUVhzWVlEMjA5RUZsVG5CWnRxdkVB?oc=5",
-   "k": "RNC 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하면서 재산을 늘렸습니다."
+   "k": "공화당 전국위원회(RNC) 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하며 재산을 늘렸습니다."
   },
   {
    "s": "CNN",
    "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
-   "k": "하워드 러트닉 상무장관이 엔비디아 스캔들의 핵심인 이유"
+   "k": "하워드 러트닉 상무부 장관이 엔비디아 스캔들의 핵심인 이유"
   },
   {
    "s": "BBC",
    "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
    "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-   "k": "금리, 치열한 투표 끝에 4%로 동결되었지만 2월 인상 '가능성'"
+   "k": "금리, 치열한 표심 경쟁 끝에 4%로 동결되었지만 2월 인상 가능성도 있음"
   },
   {
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-   "k": "해고된 애플 직원들이 회사 '지니어스 바'에 맞서는 직원 소유의 경쟁사를 설립했습니다."
+   "t": "The store that lost its way: historic Paris emporium BHV facing collapse",
+   "u": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+   "k": "길을 잃은 백화점: 파산 위기에 직면한 파리의 유서 깊은 백화점 BHV"
   },
   {
    "s": "MarketWatch",
    "t": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
    "u": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-   "k": "EU가 '슬롯 머신'처럼 행동했다는 이유로 틱톡에 20억 달러의 벌금을 부과하고 무한 스크롤을 중단하라고 명령한 이유"
+   "k": "EU가 TikTok에 '슬롯 머신'처럼 행동했다며 20억 달러의 벌금을 부과하고 무한 스크롤을 중단하라고 명령한 이유"
   },
   {
    "s": "Moscow Times",
@@ -156,13 +156,13 @@
    "s": "TASS",
    "t": "Russian arms exports exceed $12.5 bln — minister",
    "u": "https://tass.com/defense/2237263",
-   "k": "러시아의 무기 수출액, 125억 달러를 초과 — 장관"
+   "k": "러시아 무기 수출액 125억 달러 초과 — 장관"
   },
   {
    "s": "Al Jazeera",
    "t": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-   "k": "EU, 사용자에게 '해로운 영향'을 미쳤다는 이유로 틱톡에 20억 달러의 벌금 부과"
+   "k": "EU, 사용자에게 '해로운 영향'을 미친 틱톡에 20억 달러의 벌금 부과"
   },
   {
    "s": "Arab News",
