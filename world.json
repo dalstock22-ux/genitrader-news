@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T22:08+09:00",
+ "updated": "2026-12-17T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Europe slaps TikTok with $2 billion fine over addictive design",
+   "t": "Europe slaps TikTok with record $2 billion fine over addictive design",
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkJzUURUVF91bHBHOFlKcWtYM1U3Q200UldaNDA5dmlfWUdIMFFuUjhFSlVjcENnVHo0ZHVtVlVCSHNsdF9uYkxCM24wVkRvUEtZeExzcjVScGp1Snc1SDRYc1EwZTNEdnp2UkR2LXI5ajE1VE1RUklPYTkyY2s3NHhEbw?oc=5",
    "k": "유럽, 중독성 디자인으로 틱톡에 20억 달러의 벌금 부과"
   },
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "New York City Council votes on delivery bill Amazon has fought for months",
-   "u": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "k": "뉴욕시의회, 아마존이 수개월 동안 반대해 온 배달 법안에 대해 투표"
+   "t": "European Central Bank follows Fed with interest rate hike",
+   "u": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "k": "영국은행, 예상과 달리 기준금리 4% 동결"
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-   "u": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-   "k": "‘사실상 눈을 가린 채 비행하는 것과 같았습니다’ — 인기 데스크톱 플랫폼인 Thinkorswim이 서비스 중단 사태를 겪으면서 슈왑(Schwab) 고객들이 분노를 표출했습니다."
+   "t": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+   "u": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+   "k": "EU가 '슬롯 머신'처럼 행동했다는 이유로 틱톡에 20억 달러의 벌금을 부과하고 무한 스크롤을 중단하라고 명령한 이유"
   },
   {
    "s": "Moscow Times",
@@ -46,8 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU imposes additional sanctions on Belarus in energy and sports sectors",
-   "u": "https://tass.com/world/2236907"
+   "t": "Global crypto exchanges liquidate $537 mln in positions of over 100,000 traders in 24H",
+   "u": "https://tass.com/economy/2236943",
+   "k": "글로벌 암호화폐 거래소, 24시간 동안 10만 명 이상의 거래자 포지션에서 5억 3,700만 달러 청산"
   },
   {
    "s": "Al Jazeera",
@@ -57,15 +58,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi crown prince receives world’s first purple gold coin",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-crown-prince-receives-worlds-first-purple-gold-coin-3016837",
-   "k": "사우디아라비아 왕세자, 세계 최초의 퍼플 골드 코인 수령"
+   "t": "Saudi Arabia to localize 16 transport, logistics jobs, with quotas reaching 70%",
+   "u": "https://www.arabnews.com/business/saudi-arabia-to-localize-16-transport-logistics-jobs-with-quotas-reaching-70-3016838",
+   "k": "사우디아라비아, 운송 및 물류 분야 일자리 16개 현지화 추진, 할당량 70%에 달할 전망"
   },
   {
    "s": "CNA",
-   "t": "Poland's Orlen hit by cyberattack, halts gas trading",
-   "u": "https://www.channelnewsasia.com/business/polands-orlen-hit-cyberattack-halts-gas-trading-6723206",
-   "k": "폴란드의 Orlen, 사이버 공격으로 가스 거래 중단"
+   "t": "Poland's Orlen halts gas trading after cyberattack",
+   "u": "https://www.channelnewsasia.com/business/polands-orlen-halts-gas-trading-after-cyberattack-6723206",
+   "k": "폴란드 Orlen, 사이버 공격 후 가스 거래 중단"
   },
   {
    "s": "Straits Times",
@@ -76,12 +77,14 @@
   {
    "s": "Bangkok Post",
    "t": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
-   "u": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure"
+   "u": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure",
+   "k": "SET, 공매도 압력 억제를 위해 어프틱 룰(Uptick Rule)을 2027년 6월까지 연장"
   },
   {
    "s": "Euronews",
    "t": "The Bank of England holds 4% interest rate in surprise move",
-   "u": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+   "u": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+   "k": "영국은행, 예상을 뒤엎고 기준금리 4% 동결"
   },
   {
    "s": "MercoPress",
@@ -103,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gen Z to reshape credit market with 13 cr strength",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/mobile-phones-first-bigger-loans-next-gen-z-to-bring-12-7-crore-new-borrowers-into-indias-credit-market/articleshow/136817941.cms",
-   "k": "1억 3천만 명의 인구를 가진 Z세대가 신용 시장을 재편하다"
+   "t": "Bought Bitcoin a year ago? You're down 49%",
+   "u": "https://economictimes.indiatimes.com/world/business/anyone-who-bought-bitcoin-btc-usd-a-year-ago-is-down-about-half-what-a-nearly-49-loss-means-and-how-long-have-past-recoveries-have-taken/articleshow/136822147.cms",
+   "k": "1년 전에 비트코인을 구매하셨나요? 49% 하락했습니다."
   },
   {
    "s": "CNN",
@@ -127,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-   "u": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-   "k": "모더나와 머크, 맞춤형 암 백신이 방광암 임상시험에서 유망한 초기 징후를 보였다고 밝힘"
+   "t": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "u": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "k": "트럼프 대통령, 자정 마감 시한을 앞두고 에프스타인 사건 관련 서류 공개 법안에 거부권 행사, 하원은 거부권 재고 투표 계획"
   },
   {
    "s": "CNBC",
@@ -145,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
+   "t": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+   "u": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+   "k": "‘사실상 눈을 가린 채 비행하는 것과 같았습니다’ — 인기 데스크톱 플랫폼인 Thinkorswim이 서비스 중단 사태를 겪으면서 슈왑(Schwab) 고객들이 분노를 표출했습니다."
   },
   {
    "s": "Moscow Times",
@@ -157,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "EU imposes export restrictions on 19 companies from six countries",
-   "u": "https://tass.com/world/2236891",
-   "k": "EU, 6개국 19개 기업에 수출 제한 조치"
+   "t": "Kazakhstan has several oil production scenarios for next year — minister",
+   "u": "https://tass.com/economy/2236931",
+   "k": "카자흐스탄, 내년 석유 생산에 대한 여러 시나리오 보유 — 장관"
   },
   {
    "s": "Al Jazeera",
@@ -169,9 +172,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia’s Humain targets early 2027 opening for AI campus",
-   "u": "https://www.arabnews.com/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3016822",
-   "k": "사우디아라비아의 휴메인, 2027년 초 AI 캠퍼스 개원을 목표로 하다"
+   "t": "Saudi crown prince receives world’s first purple gold coin",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-crown-prince-receives-worlds-first-purple-gold-coin-3016837",
+   "k": "사우디아라비아 왕세자, 세계 최초의 퍼플 골드 코인 수령"
   },
   {
    "s": "CNA",
