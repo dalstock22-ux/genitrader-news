@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:08+09:00",
+ "updated": "2026-12-17T14:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,15 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "u": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "k": "싱가포르의 비석유 수출 증가율이 11월에 급격히 하락하며 기대치를 크게 밑돌았습니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
+   "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
-   "u": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
-   "k": "한국의 ChatGPT 무료 대안인 'AI for All'이란 무엇인가요?"
+   "t": "California police recover $200m in stolen Nvidia chips in freeway chase",
+   "u": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+   "k": "캘리포니아 경찰, 고속도로 추격전 끝에 도난당한 엔비디아 칩 2억 달러어치 회수"
   },
   {
    "s": "Arab News",
@@ -76,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "SpaceX eases Musk lock-up restrictions so he can fund child Trump Accounts",
-   "u": "https://www.channelnewsasia.com/business/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-6722236",
-   "k": "SpaceX, 머스크의 매도 제한 완화로 트럼프 자녀 계좌에 자금 지원 가능"
+   "t": "Police investigate woman for public nuisance, harassment at Yishun MRT station",
+   "u": "https://www.channelnewsasia.com/singapore/woman-yishun-mrt-public-nuisance-harassment-police-6722211",
+   "k": "경찰, 이슌 MRT역에서 공공기물 파손 및 괴롭힘 혐의로 여성 수사"
   },
   {
    "s": "Straits Times",
@@ -100,9 +94,9 @@
   },
   {
    "s": "MercoPress",
-   "t": "Uruguayan court suspends Ancap's offshore oil exploration contracts",
-   "u": "https://en.mercopress.com/2026/12/17/uruguayan-court-suspends-ancap-s-offshore-oil-exploration-contracts?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "우루과이 법원, ANCAP의 해상 석유 탐사 계약 중단"
+   "t": "Argentina moves closer to sanctions on firms exploiting Falklands resources",
+   "u": "https://en.mercopress.com/2026/12/17/argentina-moves-closer-to-sanctions-on-firms-exploiting-falklands-resources?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "아르헨티나, 포클랜드 자원을 착취하는 기업에 대한 제재에 한 걸음 더 다가서다"
   },
   {
    "s": "Buenos Aires Times",
@@ -118,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Tata Power's $490 million Russian mine mystery",
-   "u": "https://economictimes.indiatimes.com/industry/energy/power/tata-power-faces-scrutiny-over-490-million-russian-mine-that-never-opened/articleshow/136809373.cms",
-   "k": "타타 파워의 4억 9천만 달러 규모 러시아 광산 미스터리"
+   "t": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-silver-rate-today-december-17-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-joyalukkas-tanishq-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136805715.cms",
+   "k": "오늘의 금 시세: 24K, 22K, 20K, 18K 가격 비교"
   },
   {
    "s": "CNN",
@@ -142,15 +136,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Beyond the hype: The race to bring robots into everyday life in Asia",
-   "u": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-   "k": "과장된 기대 너머: 아시아에서 로봇을 일상생활에 도입하기 위한 경쟁"
+   "t": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+   "u": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "k": "싱가포르의 비석유 수출 증가율이 11월에 급격히 하락하며 기대치를 크게 밑돌았습니다."
   },
   {
    "s": "CNBC",
-   "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
+   "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
   },
   {
    "s": "Guardian",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-   "u": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-   "k": "바그다드의 균형 유지 노력: 이라크, 무장 단체 단속 및 미국 석유 대기업 유치"
+   "t": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+   "u": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+   "k": "한국의 ChatGPT 무료 대안인 'AI for All'이란 무엇인가요?"
+  },
+  {
+   "s": "Arab News",
+   "t": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
+   "u": "https://www.arabnews.com/world/democrat-warner-says-he-will-investigate-counterintelligence-threats-tied-to-kushner-witkoff-3016775",
+   "k": "민주당 소속 워너 의원, 쿠슈너와 위트코프와 관련된 방첩 위협을 조사하겠다고 밝혀"
   }
  ]
 }
