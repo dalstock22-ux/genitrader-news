@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-17T12:08+09:00",
+ "updated": "2026-12-17T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Nvidia CEO’s relationships with foreign women spark security concerns",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
-   "k": "Nvidia CEO의 외국인 여성과의 관계가 보안 우려를 불러일으킴"
+   "t": "Resy is down and people are losing it",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkl5UmQ5a203MzJNVU5wTjBLZnJyangtY09DMTBJU2szeEVlalVyS0tGWUo1UkdTa3RldGdWTUtUb2lpNTlwZEpEamtaTXZ2SzV4dU41STBOVnVDaU1OeTBKSTkyX0l1VjRhR3hUNVdKTnJJTEJZXzZKY3lwaXFyWFFpWmV1bXlBSVpMdA?oc=5",
+   "k": "Resy가 다운되어 사람들이 당황하고 있습니다."
   },
   {
    "s": "CNN",
-   "t": "Air Force’s new nuclear missile program coming at higher cost, later than planned",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1pXWnI1Vk44aUxXdGVCVFFPeHctZGhoc3pQeDlOZWdndGQ3cGlHVW5CQ3ZYSWRXOC11a1NmRnIwNzFOTmloSm5wOG5ON2pMOVVMTmh1eDZnX0tGZ25Mcl9PbFNtdWc0Mi1mYVBjeFlGQUZocXlGanBBMjB6d1UxdjdDalNUZEJ3TllveUxnM3p2UQ?oc=5",
-   "k": "공군의 새로운 핵미사일 프로그램, 계획보다 높은 비용으로 늦게 진행"
+   "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
+   "k": "하워드 러트닉 상무장관이 엔비디아 스캔들의 핵심인 이유"
   },
   {
    "s": "BBC",
-   "t": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+   "t": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
    "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
    "k": "마이크로소프트와 아마존, 트럼프의 AI 협정에 동참. 한편, 한 IT 기업 CEO는 사이버 공격 증가에 대해 경고"
   },
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Beyond the hype: The race to bring robots into everyday life in Asia",
-   "u": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-   "k": "과장된 기대 너머: 아시아에서 로봇을 일상생활에 도입하기 위한 경쟁"
+   "t": "Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
+   "u": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "k": "싱가포르의 비석유 수출 증가율이 11월에 급격히 하락하며 기대치를 크게 밑돌았습니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-   "u": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
-   "k": "투표 시스템 업체 스마트매틱, 판사에게 폭스뉴스에 마리아 바르티로모 해고 관련 세부 정보 공개 강제 요청"
+   "t": "The Range, Homebase and Wilko hit by cybersecurity incident",
+   "u": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+   "k": "The Range, Homebase, Wilko가 사이버 보안 사고로 피해를 입었습니다."
   },
   {
    "s": "MarketWatch",
@@ -76,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "Thailand approves 50% export duty on some scrap metal",
-   "u": "https://www.channelnewsasia.com/business/thailand-approves-50-export-duty-some-scrap-metal-6722011",
-   "k": "태국, 일부 고철에 대해 50%의 수출관세 부과 승인"
+   "t": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+   "u": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026",
+   "k": "포브스 보도에 따르면, 안트로픽이 사이버 공격 후 AI 데이터 스타트업 메르코르와의 협업을 중단했다고 합니다."
   },
   {
    "s": "Straits Times",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Loxley shifts focus to profitability",
-   "u": "https://www.bangkokpost.com/business/general/3373951/loxley-shifts-focus-to-profitability",
-   "k": "록슬리, 수익성 확보에 중점"
+   "t": "Cabinet approves 50% export duty on some scrap metal",
+   "u": "https://www.bangkokpost.com/business/general/3374034/cabinet-approves-50-export-duty-on-some-scrap-metal",
+   "k": "내각, 일부 고철에 대해 50%의 수출관세 부과 승인"
   },
   {
    "s": "Euronews",
@@ -112,9 +112,9 @@
   },
   {
    "s": "SCMP",
-   "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
-   "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "k": "2026년 중국의 AI 투자 4배 증가, 자본 투자 1위 부문으로 금융을 제치다"
+   "t": "Bridgewater’s flagship China fund may post first annual loss amid stock rout",
+   "u": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
+   "k": "브리지워터의 대표 중국 펀드, 주가 폭락으로 첫 연간 손실 기록할 듯"
   },
   {
    "s": "Economic Times",
@@ -124,9 +124,9 @@
   },
   {
    "s": "CNN",
-   "t": "Venezuelan delivery driver shot by ICE officer in Texas received no additional time in prison",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKVkJ4SEszYTFrVnRWMHNMNUgyc0ZlZjNlQ1VwSUhLN2tSd05UUmVGd2hLQUJOX3gyMjZpNWw3dVQ5VEFONF9kaV85a1hPMXk0aDM1QkFQX2NVaDM2OXNaQk1VTnNxZDluMHJVQ2JwYjN2dEc4bHpvNEIyTTZCZw?oc=5",
-   "k": "텍사스에서 ICE 요원에게 총격을 당한 베네수엘라 출신 배달 기사, 추가 징역형 선고받지 않아"
+   "t": "Nvidia CEO’s relationships with foreign women spark security concerns",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
+   "k": "Nvidia CEO의 외국인 여성과의 관계가 보안 우려를 불러일으킴"
   },
   {
    "s": "CNN",
@@ -148,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "u": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "k": "오즈 박사, 윤리 규정 준수 기한을 넘기고 연방 정부의 자금 지원 발표 당일에 병원 채권을 매각"
+   "t": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "u": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "k": "과장된 기대 너머: 아시아에서 로봇을 일상생활에 도입하기 위한 경쟁"
   },
   {
    "s": "CNBC",
@@ -160,9 +160,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-   "u": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-   "k": "캘리포니아의 트럭 2대에서 2억 달러 상당의 엔비디아 칩 도난 사건 발생"
+   "t": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
+   "k": "트럼프의 G20에 대한 가디언의 시각: 우리가 필요로 하는 해결책 대신 가짜 이벤트 | 사설"
   },
   {
    "s": "MarketWatch",
