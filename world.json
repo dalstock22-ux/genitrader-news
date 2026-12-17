@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-17T13:38+09:00",
+ "updated": "2026-12-17T13:40+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Resy is down and people are losing it",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkl5UmQ5a203MzJNVU5wTjBLZnJyangtY09DMTBJU2szeEVlalVyS0tGWUo1UkdTa3RldGdWTUtUb2lpNTlwZEpEamtaTXZ2SzV4dU41STBOVnVDaU1OeTBKSTkyX0l1VjRhR3hUNVdKTnJJTEJZXzZKY3lwaXFyWFFpWmV1bXlBSVpMdA?oc=5",
+   "k": "Resy가 다운되어 사람들이 당황하고 있습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
+   "k": "하워드 러트닉 상무부 장관이 엔비디아 스캔들의 핵심인 이유"
+  },
   {
    "s": "BBC",
    "t": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
    "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-   "k": "마이크로소프트와 아마존, 트럼프의 AI 협정에 동참. 한편, 한 IT 기업 CEO는 사이버 공격 증가에 대해 경고"
+   "k": "마이크로소프트와 아마존, 트럼프의 AI 협약에 동참. 기술 업계 수장, 사이버 공격 증가 경고"
   },
   {
    "s": "BBC",
@@ -18,31 +30,31 @@
    "s": "CNBC",
    "t": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
    "u": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "k": "싱가포르의 비석유 수출 증가율이 11월에 급격히 하락하며 기대치를 크게 밑돌았습니다."
+   "k": "싱가포르의 비석유 수출 증가율이 11월에 급격히 하락하며 예상치를 크게 밑돌았습니다."
   },
   {
    "s": "CNBC",
    "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
+   "k": "피로, 트럼프의 은행 거래 중단을 결정한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 밝혀"
   },
   {
    "s": "Guardian",
-   "t": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-   "u": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
-   "k": "투표 시스템 업체 스마트매틱, 판사에게 폭스뉴스에 마리아 바르티로모 해고 관련 세부 정보 공개 강제 요청"
+   "t": "The Range, Homebase and Wilko hit by cybersecurity incident",
+   "u": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+   "k": "The Range, Homebase, Wilko가 사이버 보안 사고로 피해를 입었습니다."
   },
   {
    "s": "MarketWatch",
    "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "'나는 소비에 익숙해질 수 없습니다': 저는 45세에 5백만 달러를 가지고 자녀 없이 은퇴했지만, 비즈니스석 항공편에만 돈을 펑펑 씁니다."
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Offers Up to $119K in Debt Relief to Army Recruits Facing Bankruptcy",
    "u": "https://www.themoscowtimes.com/2026/12/16/putin-offers-up-to-119k-in-debt-relief-to-army-recruits-facing-bankruptcy-a812546",
-   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자들에게 최대 119,000달러의 채무 구제 혜택 제공"
+   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자에게 최대 119,000달러의 채무 구제 제안"
   },
   {
    "s": "TASS",
@@ -52,31 +64,39 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
-   "u": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss"
+   "t": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+   "u": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+   "k": "바그다드의 균형 유지 노력: 이라크, 무장 단체에 대한 단속 강화 및 미국 석유 대기업 유치"
   },
   {
    "s": "Arab News",
    "t": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
    "u": "https://www.arabnews.com/world/us-air-force-puts-sentinel-nuclear-missile-cost-at-up-to-185-billion-3016777",
-   "k": "미 공군, 센티넬 핵미사일 비용을 최대 1,850억 달러로 추산"
+   "k": "미국 공군, 센티넬 핵미사일 비용을 최대 1,850억 달러로 추산"
   },
   {
    "s": "CNA",
    "t": "New Zealand advises citizens to stock up on essentials amid spike in cyberattacks",
    "u": "https://www.channelnewsasia.com/world/new-zealand-stockpile-essentials-amid-cyberattacks-6722006",
-   "k": "뉴질랜드, 사이버 공격 급증에 따라 시민들에게 필수품 비축 권고"
+   "k": "뉴질랜드, 사이버 공격 급증에 따라 시민들에게 생필품 비축 권고"
   },
   {
    "s": "Straits Times",
    "t": "Market Watch: DBS falls under $60 per share, all three local banks slide",
-   "u": "https://www.straitstimes.com/business/companies-markets/market-watch-dbs-falls-under-60-per-share-all-three-local-banks-slide"
+   "u": "https://www.straitstimes.com/business/companies-markets/market-watch-dbs-falls-under-60-per-share-all-three-local-banks-slide",
+   "k": "시장 동향: DBS 주가가 주당 60달러 이하로 하락, 현지 은행 3곳 모두 주가 하락"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Cabinet approves 50% export duty on some scrap metal",
+   "u": "https://www.bangkokpost.com/business/general/3374034/cabinet-approves-50-export-duty-on-some-scrap-metal",
+   "k": "내각, 일부 고철에 50%의 수출 관세 부과 승인"
   },
   {
    "s": "Euronews",
    "t": "Stellantis shares down 9% as payments to suppliers postponed after production stops",
    "u": "https://www.euronews.com/2026/12/16/stellantis-shares-down-9-as-payments-to-suppliers-postponed-after-production-stops",
-   "k": "생산 중단에 따른 공급업체 대금 지급 연기로 스텔란티스 주가 9% 하락"
+   "k": "생산 중단으로 공급업체에 대한 대금 지급이 연기되면서 스텔란티스 주가가 9% 하락"
   },
   {
    "s": "MercoPress",
@@ -103,6 +123,18 @@
    "k": "오늘 델리 공항 인디고, 에어 인디아 항공편 운항 현황 확인하기"
   },
   {
+   "s": "CNN",
+   "t": "Nvidia CEO’s relationships with foreign women spark security concerns",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
+   "k": "Nvidia CEO의 외국인 여성과의 관계가 보안 우려를 불러일으킴"
+  },
+  {
+   "s": "CNN",
+   "t": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5",
+   "k": "트럼프가 지미 키멀의 해고를 요구한 지 몇 달 후, 지미 키멀이 ABC와 계약을 갱신했습니다."
+  },
+  {
    "s": "BBC",
    "t": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
    "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
@@ -118,19 +150,19 @@
    "s": "CNBC",
    "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
    "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
+   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장으로 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
   },
   {
    "s": "Guardian",
-   "t": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-   "u": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-   "k": "캘리포니아의 트럭 2대에서 2억 달러 상당의 엔비디아 칩 도난 사건 발생"
+   "t": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
+   "k": "트럼프의 G20에 대한 가디언의 시각: 우리가 필요로 하는 해결책 대신에 벌어진 가짜 이벤트 | 사설"
   },
   {
    "s": "MarketWatch",
    "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
+   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 됩니다. 그가 세금을 최소화할 수 있는 방법은 무엇일까요?"
   },
   {
    "s": "Moscow Times",
@@ -146,36 +178,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-   "u": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-   "k": "바그다드의 균형 유지 노력: 이라크, 무장 단체 단속 및 미국 석유 대기업 유치"
-  },
-  {
-   "s": "Arab News",
-   "t": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
-   "u": "https://www.arabnews.com/world/democrat-warner-says-he-will-investigate-counterintelligence-threats-tied-to-kushner-witkoff-3016775",
-   "k": "민주당 소속 워너 의원, 쿠슈너와 위트코프와 관련된 방첩 위협을 조사하겠다고 밝혀"
-  },
-  {
-   "s": "CNA",
-   "t": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
-   "u": "https://www.channelnewsasia.com/business/japans-fy-2027-new-debt-issuance-seen-around-40-trillion-yen-bloomberg-reports-6722131"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Korean Air’s Asiana merger positions South Korea to compete for global aviation dominance",
-   "u": "https://www.straitstimes.com/business/korean-airs-asiana-merger-positions-south-korea-to-compete-for-global-aviation-dominance"
-  },
-  {
-   "s": "Euronews",
-   "t": "Volkswagen supervisory board backs Audi plant in Georgia despite controversial Trump campaign event",
-   "u": "https://www.euronews.com/2026/12/16/volkswagen-supervisory-board-backs-audi-plant-in-georgia-despite-controversial-trump-campa",
-   "k": "폭스바겐 감독이사회, 트럼프 캠페인 행사 논란에도 불구하고 조지아주 아우디 공장 지지"
-  },
-  {
-   "s": "MercoPress",
-   "t": "How Britain’s Gambling Tax Reforms Are Reshaping the Digital Economy",
-   "u": "https://en.mercopress.com/2026/12/16/how-britain-s-gambling-tax-reforms-are-reshaping-the-digital-economy?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   "t": "Oil tanker sunk, four crew missing after attack off Djibouti",
+   "u": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+   "k": "지부티 해안에서 공격을 받은 유조선 침몰, 승무원 4명 실종"
   }
  ]
 }
