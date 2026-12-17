@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:35:55+09:00",
+  "updated": "2026-12-18T01:08:09+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "글로벌 큰손들,190조원 산타랠리 되살리나…나스닥 2.9% 급등",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612187539i",
+      "published": "2026-12-18T00:47:48+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "트럼프의 엔비디아 구출작전…마이크론 실적 앞두고 월가 긴장[박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612187536i",
+      "published": "2026-12-18T00:28:53+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 美 상무, 반도체 中유출 의혹 앨리스 황에 \"곧 기소될 것\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121775347",
+      "published": "2026-12-17T23:55:46+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 주택시장 얼어붙었는데…실업수당 청구는 57년 만에 최저",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612177531i",
+      "published": "2026-12-17T23:51:38+09:00"
+    },
     {
       "category": "해외시장",
       "title": "[속보] 영국 기준금리 연 4%로 동결",
@@ -115,6 +143,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121770211",
       "published": "2026-12-17T17:31:48+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "한강변 자양7구역에 45층 1065가구 건립",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121770251",
+      "published": "2026-12-17T17:30:35+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121770241",
+      "published": "2026-12-17T17:29:57+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121642727",
       "published": "2026-12-16T23:09:58+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"샤워타월 굳이 쓸 필요 없다\"…피부과 전문의의 경고",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121648937",
-      "published": "2026-12-16T22:57:36+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "중국인 반토막 난 일본…한국인 관광객 천만명 뚫었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121648607",
-      "published": "2026-12-16T21:59:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "소비층 230만명 떠났지만 이건 '불티'…확 달라진 와인 지도 [현장+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612163761g",
-      "published": "2026-12-16T21:00:46+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261216170500008",
-      "published": "2026-12-16T21:00:28+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "기적의 비만약 마운자로의 배신…실제 감량 효과는 '반토막'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121648197",
-      "published": "2026-12-16T20:58:45+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"러트닉, 삼성 지분 15% 요구…격분한 李 대통령, 방미 취소 경고도\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121648221",
-      "published": "2026-12-16T20:01:09+09:00"
     }
   ]
 }
