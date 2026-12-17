@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:08+09:00",
+ "updated": "2026-12-17T17:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -64,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Asian stock markets climb amid renewed faith in AI boom",
-   "u": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
-   "k": "AI 붐에 대한 신뢰 회복으로 아시아 증시 상승"
+   "t": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
+   "u": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
+   "k": "기술 분야의 선도자들이 경고음을 울리는 '특이점'이란 무엇일까요?"
   },
   {
    "s": "Arab News",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNN",
-   "t": "Air Force’s new nuclear missile program coming at higher cost, later than planned",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1pXWnI1Vk44aUxXdGVCVFFPeHctZGhoc3pQeDlOZWdndGQ3cGlHVW5CQ3ZYSWRXOC11a1NmRnIwNzFOTmloSm5wOG5ON2pMOVVMTmh1eDZnX0tGZ25Mcl9PbFNtdWc0Mi1mYVBjeFlGQUZocXlGanBBMjB6d1UxdjdDalNUZEJ3TllveUxnM3p2UQ?oc=5",
-   "k": "공군의 새로운 핵미사일 프로그램, 계획보다 높은 비용으로 늦게 진행"
+   "t": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5",
+   "k": "트럼프가 지미 키멀의 해고를 요구한 지 몇 달 후, 지미 키멀이 ABC와 계약을 갱신했습니다."
   },
   {
    "s": "BBC",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "California police recover $200m in stolen Nvidia chips in freeway chase",
-   "u": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-   "k": "캘리포니아 경찰, 고속도로 추격전 끝에 도난당한 엔비디아 칩 2억 달러어치 회수"
+   "t": "Asian stock markets climb amid renewed faith in AI boom",
+   "u": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
+   "k": "AI 붐에 대한 신뢰 회복으로 아시아 증시 상승"
   }
  ]
 }
