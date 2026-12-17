@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:08:03+09:00",
+  "updated": "2026-12-17T21:35:55+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,13 @@
   "items": [
     {
       "category": "해외시장",
+      "title": "[속보] 영국 기준금리 연 4%로 동결",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121774597",
+      "published": "2026-12-17T21:04:00+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "청동 절도 기승…3400만원어치 '묘지 명판까지 떼어 가'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121774067",
@@ -75,6 +82,20 @@
       "published": "2026-12-17T18:33:49+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217176100002",
+      "published": "2026-12-17T18:31:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "정상회담 하루 뒤…\"美中 무역휴전 연장\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121772401",
+      "published": "2026-12-17T18:07:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "택시 불렀는데 기사님이 없다?…2년 뒤 달라질 출퇴근 풍경",
       "source": "한국경제",
@@ -82,11 +103,25 @@
       "published": "2026-12-17T17:58:46+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "EU, 한국 車부품 '유럽산 인정' 이틀 만에 급제동…수출 타격 우려",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121771811",
+      "published": "2026-12-17T17:57:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "\"월세 70만원짜리 투룸이 100만원됐다\"…평택의 '눈물'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121770211",
       "published": "2026-12-17T17:31:48+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "주택연금·안심신탁 동시가입 허용",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121770271",
+      "published": "2026-12-17T17:29:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -128,7 +163,7 @@
       "title": "\"72억 아파트가 58억에\"…서울 집값 '하락 도미노' 시작되나",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121760076",
-      "published": "2026-12-17T14:00:02+09:00"
+      "published": "2026-12-17T14:00:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121648221",
       "published": "2026-12-16T20:01:09+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "삼성 투자 美 기업, '암 진단 제품' FDA 승인…\"채혈로 암 찾는다\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121647927",
-      "published": "2026-12-16T19:16:17+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"삼성 지분 15% 달라\"…트럼프도 질책한 러트닉 무리수",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121647627",
-      "published": "2026-12-16T18:55:55+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "가격 100배 뛰어도 어쩔 수 없다…중국이 쥔 '반도체 목줄'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121646241",
-      "published": "2026-12-16T18:15:31+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "금값·은값 다 떨어지는데…전 세계 돈 몰리는 '자산 피난처'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121646021",
-      "published": "2026-12-16T17:57:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'킹달러'가 돌아왔다…달러인덱스 21개월來 최고",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121646501",
-      "published": "2026-12-16T17:54:00+09:00"
     }
   ]
 }
