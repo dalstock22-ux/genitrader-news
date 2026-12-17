@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:02:04+09:00",
+  "updated": "2026-12-17T16:08:08+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "용인 마평~원삼 구간 국지도 57호선 개량 사업 가시화",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217146800061",
+      "published": "2026-12-17T16:02:20+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "울산시, 현대차 울산공장 미준공 산단 80만㎡ 준공 절차 돌입",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217146200057",
+      "published": "2026-12-17T16:02:16+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 재무장관 \"Fed, 백미러만 본다\"…과잉 긴축 경계 목소리",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121765277",
+      "published": "2026-12-17T15:08:03+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "10센트 동전보다 가볍다…美 로키산맥서 신종 땃쥐 발견",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612175690i",
+      "published": "2026-12-17T15:06:48+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'145억→432억'…원빈·이나영 부부 빌딩, 287억 뛰었다 [집코노미-핫!부동산]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121763157",
+      "published": "2026-12-17T14:28:29+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"72억 아파트가 58억에\"…서울 집값 '하락 도미노' 시작되나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121760076",
+      "published": "2026-12-17T14:00:02+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "국고채 금리 일제히 상승…3년물 장중 연 3.496%",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121645031",
       "published": "2026-12-16T17:24:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "15억 강남 주택은 세금 줄어드는데…9억대 집주인 '울상'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121645021",
-      "published": "2026-12-16T17:24:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "한양도성 인근 행촌동에 1590가구 조성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121645051",
-      "published": "2026-12-16T17:23:38+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"재초환 폐지하라\"…조합장들 한겨울 삭발까지",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121645081",
-      "published": "2026-12-16T17:23:30+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "토지거래허가 실거주 확인…서울시, 간편한 '휴대폰 인증'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121645061",
-      "published": "2026-12-16T17:22:53+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "재건축 조합장들 청와대 앞마당서 삭발까지 한 까닭은",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612164364i",
-      "published": "2026-12-16T16:53:17+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서초 롯데캐슬 아트팰리스, 1순위 평균 24.5 대 1로 마감",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612164332i",
-      "published": "2026-12-16T16:44:10+09:00"
     }
   ]
 }
