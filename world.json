@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T18:37+09:00",
+ "updated": "2026-12-17T19:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "‘$1.7 million on a single phone call’: Inside the global scam call empire in Ukraine",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EMTlfbEJvOHVuSTdvMmNfMS1IdDVtX213bnJBUVZ1UUo2OXRrcFRXR1dHbGRlc3VPY2NmZVZBRlRXa0o3Tkc2SFo0bVZlTTgzVXVlQXFmbWRxLWdSSktybThBdzJNLVVwTjZhdUx5b3VvcXlGUWp4SDlRQQ?oc=5"
+   "t": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
   },
   {
    "s": "CNN",
@@ -27,9 +27,9 @@
   },
   {
    "s": "CNBC",
-   "t": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-   "u": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "k": "엑손모빌, 파푸아뉴기니의 아시아 에너지 시장 진출을 염두에 두고 145억 달러 투자"
+   "t": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "u": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "k": "월스트리트는 AI 부채에 대해 점점 경계심을 높이고 있습니다. 월스트리트가 여전히 자금을 지원할 분야는 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -45,9 +45,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "'나는 소비에 익숙해질 수 없습니다': 저는 45세에 5백만 달러를 가지고 자녀 없이 은퇴했지만, 비즈니스석 항공편에만 돈을 펑펑 씁니다."
+   "t": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "u": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -57,14 +56,13 @@
   },
   {
    "s": "TASS",
-   "t": "Global coal trade to contract by 3% annually until 2031— IEA",
-   "u": "https://tass.com/economy/2236685"
+   "t": "Press review: Oil market adjusts to Hormuz blockade as Israel's new PM seeks policy shift",
+   "u": "https://tass.com/pressreview/2236625"
   },
   {
    "s": "Al Jazeera",
-   "t": "US House rejects $1.15 trillion defence bill for third time",
-   "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
-   "k": "미 하원, 1조 1,500억 달러 규모의 국방 예산안을 세 번째로 부결"
+   "t": "High-speed chase uncovers $200m in stolen Nvidia chips",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -73,19 +71,13 @@
   },
   {
    "s": "CNA",
-   "t": "BTS fever grips Singapore as businesses look to tap into K-pop group's star power",
-   "u": "https://www.channelnewsasia.com/singapore/bts-concert-singapore-kpop-fans-sentosa-rws-stb-6722676"
+   "t": "US caps AI chip sales to China at Nvidia's H200 level, says Treasury Secretary",
+   "u": "https://www.channelnewsasia.com/world/us-caps-ai-chip-sales-china-nvidias-h200-level-says-treasury-secretary-6722821"
   },
   {
    "s": "Straits Times",
-   "t": "DBS falls under $60 per share, all three local banks close the day lower",
-   "u": "https://www.straitstimes.com/business/companies-markets/market-watch-dbs-falls-under-60-per-share-all-three-local-banks-slide",
-   "k": "DBS 주가가 주당 60달러 이하로 하락하며 현지 은행 3곳 모두 주가 하락"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Malaysia plans special train to Surat Thani",
-   "u": "https://www.bangkokpost.com/business/general/3374151/malaysia-plans-special-train-to-surat-thani"
+   "t": "Most Japanese firms with regional HQs in S’pore keep headcount despite Chinese competition: Survey",
+   "u": "https://www.straitstimes.com/business/japanese-firms-with-regional-hqs-in-spore-keep-headcount-despite-chinese-competition-survey"
   },
   {
    "s": "Euronews",
@@ -118,15 +110,14 @@
   },
   {
    "s": "CNN",
-   "t": "Nvidia CEO’s relationships with foreign women spark security concerns",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
-   "k": "Nvidia CEO의 외국인 여성과의 관계가 보안 우려를 불러일으킴"
+   "t": "‘$1.7 million on a single phone call’: Inside the global scam call empire in Ukraine",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EMTlfbEJvOHVuSTdvMmNfMS1IdDVtX213bnJBUVZ1UUo2OXRrcFRXR1dHbGRlc3VPY2NmZVZBRlRXa0o3Tkc2SFo0bVZlTTgzVXVlQXFmbWRxLWdSSktybThBdzJNLVVwTjZhdUx5b3VvcXlGUWp4SDlRQQ?oc=5"
   },
   {
    "s": "CNN",
-   "t": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5",
-   "k": "트럼프가 지미 키멀의 해고를 요구한 지 몇 달 후, 지미 키멀이 ABC와 계약을 갱신했습니다."
+   "t": "Air Force’s new nuclear missile program coming at higher cost, later than planned",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1pXWnI1Vk44aUxXdGVCVFFPeHctZGhoc3pQeDlOZWdndGQ3cGlHVW5CQ3ZYSWRXOC11a1NmRnIwNzFOTmloSm5wOG5ON2pMOVVMTmh1eDZnX0tGZ25Mcl9PbFNtdWc0Mi1mYVBjeFlGQUZocXlGanBBMjB6d1UxdjdDalNUZEJ3TllveUxnM3p2UQ?oc=5",
+   "k": "공군의 새로운 핵미사일 프로그램, 계획보다 높은 비용으로 늦게 진행"
   },
   {
    "s": "BBC",
@@ -136,9 +127,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-   "u": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-   "k": "트럼프 대통령, 자정 마감 시한을 앞두고 에프스타인 사건 관련 서류 공개 법안에 거부권 행사, 하원은 거부권 재고 투표 계획"
+   "t": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+   "u": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
   },
   {
    "s": "CNBC",
@@ -154,9 +144,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "'나는 소비에 익숙해질 수 없습니다': 저는 45세에 5백만 달러를 가지고 자녀 없이 은퇴했지만, 비즈니스석 항공편에만 돈을 펑펑 씁니다."
   },
   {
    "s": "Moscow Times",
@@ -166,14 +156,19 @@
   },
   {
    "s": "TASS",
-   "t": "China, Russia made important contribution to defending international justice — Chinese MFA",
-   "u": "https://tass.com/world/2236683"
+   "t": "Global coal trade to contract by 3% annually until 2031— IEA",
+   "u": "https://tass.com/economy/2236685"
   },
   {
    "s": "Al Jazeera",
-   "t": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
-   "u": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
-   "k": "기술 분야의 선도자들이 경고음을 울리는 '특이점'이란 무엇일까요?"
+   "t": "US House rejects $1.15 trillion defence bill for third time",
+   "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+   "k": "미 하원, 1조 1,500억 달러 규모의 국방 예산안을 세 번째로 부결"
+  },
+  {
+   "s": "Arab News",
+   "t": "Iran’s navy says oil tanker catches fire after hitting mine in Strait of Hormuz",
+   "u": "https://www.arabnews.com/middle-east/irans-navy-says-oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-3016815"
   }
  ]
 }
