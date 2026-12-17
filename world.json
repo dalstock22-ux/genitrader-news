@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-18T08:07+09:00",
+ "updated": "2026-12-18T08:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Texas Tech QB files lawsuit to restore eligibility before playoff amid forfeit warning",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HYmJCRDVPV25zc1dhTVZnbkFDRDFHNkI2YnFtTlhFQl8wQTNsdXpGdm9sc3AxSUs3dDd2dG9vUUVOQ2cwRnVkRG5RZmZlMjhaWklXVkk4Szk5RnRVMXZOeTlEdWNjQTQ1NXExZllPMA?oc=5",
+   "k": "텍사스 테크 대학교 쿼터백, 포기 경고 속 플레이오프 전 자격 회복을 위한 소송 제기"
+  },
   {
    "s": "CNN",
    "t": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade",
@@ -18,7 +24,7 @@
    "s": "CNBC",
    "t": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
    "u": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-   "k": "Micron, 매출이 4배 이상 증가하며 실적 호조를 보였지만 주가는 여전히 하락"
+   "k": "Micron, 매출이 4배 이상 증가하며 실적 예상치를 상회. 주가는 여전히 하락"
   },
   {
    "s": "CNBC",
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "u": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "k": "나이키의 실적, 수년간 지속되는 실적 개선으로 월스트리트의 인내심 시험"
+   "t": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+   "u": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+   "k": "이제 웨고비는 잊으세요. 미국인들은 새로운 체중 감량 주사를 선택할 수 있게 됩니다."
   },
   {
    "s": "Moscow Times",
@@ -96,25 +102,19 @@
    "s": "Buenos Aires Times",
    "t": "Argentina’s US$20-billion US swap line won’t fund bond buybacks",
    "u": "https://www.batimes.com.ar/news/economy/argentinas-us20-billion-us-swap-line-wont-fund-bond-buybacks.phtml",
-   "k": "아르헨티나의 200억 달러 규모 미화 스왑 라인은 채권 매입 자금으로 사용되지 않을 것"
+   "k": "아르헨티나의 200억 달러 규모 미 달러 스왑 라인은 채권 매입 자금으로 사용되지 않을 것"
   },
   {
    "s": "SCMP",
    "t": "Bessent renews push to cut US pharmaceutical reliance on China despite industry pushback",
    "u": "https://www.scmp.com/business/china-business/article/3378511/bessent-renews-push-cut-us-pharmaceutical-reliance-china-despite-industry-pushback",
-   "k": "베센트, 업계의 반발에도 불구하고 중국에 대한 미국 제약 산업의 의존도를 낮추기 위한 노력 재개"
+   "k": "베센트, 업계의 반발에도 불구하고 중국에 대한 미국 제약 업계의 의존도를 낮추기 위한 노력 재개"
   },
   {
    "s": "Economic Times",
    "t": "GPT-6.3 Astra fuelling AI doomsday fears",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/openais-gpt-6-3-astra-fuelling-ai-doomsday-fears-chatgpts-new-ai-model-can-diagnose-car-problems-build-3d-worlds-and-guess-phone-passwords-check-price-features-and-more/articleshow/136831819.cms",
    "k": "GPT-6.3 Astra가 AI 종말에 대한 두려움을 불러일으키다"
-  },
-  {
-   "s": "CNN",
-   "t": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
-   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연 자금 지원에 도움을 준 러시아 사업가에 제재 가함"
   },
   {
    "s": "CNN",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-   "u": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-   "k": "엔비디아 주가, 젠슨 황 CEO 복귀일 이후 최대 상승폭 기록"
+   "t": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "u": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "k": "나이키의 실적, 수년간 지속되는 실적 개선으로 월스트리트의 인내심 시험"
   },
   {
    "s": "Moscow Times",
