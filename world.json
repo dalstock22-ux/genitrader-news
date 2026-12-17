@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:08+09:00",
+ "updated": "2026-12-18T04:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,15 +22,15 @@
   },
   {
    "s": "BBC",
-   "t": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-   "u": "https://www.bbc.co.uk/news/videos/c5dj118z222eo",
-   "k": "주요 순간: 럿닉, 엔비디아 칩 관련 상원 청문회에서 집중 추궁받아"
+   "t": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "k": "루트닉, 격렬한 청문회에서 엔비디아 칩 밀수 혐의를 부인하며 사퇴 요구에 직면"
   },
   {
    "s": "CNBC",
-   "t": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
-   "u": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-   "k": "할리우드에서 가장 기대되는 개봉 주말을 맞아 디즈니와 워너 브라더스가 맞붙는 '듄스데이'"
+   "t": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+   "u": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+   "k": "Anthropic의 다니엘라 아모데이, 미국에서 가장 부유한 자수성가 여성으로 등극"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
+   "t": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
+   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
+   "k": "2027년, 사이버 보안 주식이 또 한 번의 호황을 누릴 수 있습니다. 그중에서도 이 세 종목이 유망주로 꼽힙니다."
   },
   {
    "s": "Moscow Times",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Qatar grant aims to ease Gaza’s fuel crisis",
-   "u": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-   "k": "카타르의 지원금은 가자지구의 연료 위기를 완화하는 것을 목표로 한다."
+   "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+   "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+   "k": "이스라엘 정착민들이 점령지 서안지구의 모스크를 불태우려 시도하다"
   },
   {
    "s": "Arab News",
@@ -118,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "ET Leadership Dialogues: India Inc's AI test",
-   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/et-leadership-dialogues-india-incs-ai-test-look-beyond-staff-productivity/articleshow/136830997.cms",
-   "k": "ET 리더십 대화: 인도 기업의 AI 테스트"
+   "t": "GPT-6.3 Astra fuelling AI doomsday fears",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/openais-gpt-6-3-astra-fuelling-ai-doomsday-fears-chatgpts-new-ai-model-can-diagnose-car-problems-build-3d-worlds-and-guess-phone-passwords-check-price-features-and-more/articleshow/136831819.cms",
+   "k": "GPT-6.3 Astra가 AI 종말에 대한 두려움을 불러일으키다"
   },
   {
    "s": "CNN",
@@ -142,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-   "u": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-   "k": "트럼프 대통령, 자정 마감 시한을 앞두고 에프스타인 사건 관련 서류 공개 법안에 거부권 행사, 하원은 거부권 재고 투표 계획"
+   "t": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "u": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "k": "피터슨: 금융 시스템의 가장 큰 사이버 위험은 연준의 하루 5조 달러 규모의 '스테로이드를 맞은 벤모'입니다."
   },
   {
    "s": "CNBC",
@@ -160,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "'나는 소비에 익숙해질 수 없습니다': 저는 45세에 5백만 달러를 가지고 자녀 없이 은퇴했지만, 비즈니스석 항공편에만 돈을 펑펑 씁니다."
+   "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-   "u": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-   "k": "럿닉, 엔비디아 칩 스캔들 속 앨리스 황 기소 '임박'이라고 밝혀"
+   "t": "Qatar grant aims to ease Gaza’s fuel crisis",
+   "u": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+   "k": "카타르의 지원금은 가자지구의 연료 위기를 완화하는 것을 목표로 한다."
   }
  ]
 }
