@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:08:08+09:00",
+  "updated": "2026-12-17T20:08:03+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "청동 절도 기승…3400만원어치 '묘지 명판까지 떼어 가'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121774067",
+      "published": "2026-12-17T19:57:41+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "뉴라이즌, UNIST에 청년 창업 발전 기금 5천만원 기탁",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217180900057",
+      "published": "2026-12-17T19:10:47+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "2041년까지 中 자동차 못 팔게 한다…美 상원 만장일치 통과 [이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612177387i",
+      "published": "2026-12-17T19:02:33+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "백화점 한 곳서 4조 벌었다…정유경의 '승부수' 통했다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121771451",
+      "published": "2026-12-17T18:33:49+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "택시 불렀는데 기사님이 없다?…2년 뒤 달라질 출퇴근 풍경",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121771761",
+      "published": "2026-12-17T17:58:46+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"월세 70만원짜리 투룸이 100만원됐다\"…평택의 '눈물'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121770211",
+      "published": "2026-12-17T17:31:48+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "용인 마평~원삼 구간 국지도 57호선 개량 사업 가시화",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121646501",
       "published": "2026-12-16T17:54:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "고속도로 23개 새로 깔린다…고흥~세종엔 3개노선 구축",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121645721",
-      "published": "2026-12-16T17:46:41+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121646121",
-      "published": "2026-12-16T17:38:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "내년부터 모든 증권사 유동성 규제…종투사 3년·중소형 5년 걸쳐 상향",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121645776",
-      "published": "2026-12-16T17:35:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "전통시장 정비사업, 주택공급 단비 될까",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121645091",
-      "published": "2026-12-16T17:25:41+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'강서 국회대로' 도심복합사업 5973가구",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121645011",
-      "published": "2026-12-16T17:24:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "4424가구 대치동 은마아파트, 내년 5월부터 10개월간 이주",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121645031",
-      "published": "2026-12-16T17:24:00+09:00"
     }
   ]
 }
