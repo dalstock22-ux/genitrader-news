@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:38+09:00",
+ "updated": "2026-12-17T09:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
    "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
-   "k": "엔비디아의 황 사장은 비공개 청문회에서 외국인과의 성적 접촉이 더 많았음을 인정했습니다."
+   "k": "엔비디아의 황 CEO, 미국 의회 의원들에게 외국인과의 성적 접촉이 더 많았다고 인정"
   },
   {
    "s": "BBC",
@@ -24,13 +24,13 @@
    "s": "CNBC",
    "t": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
    "u": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-   "k": "미 상원, 중국 자동차 제조업체의 미국 진출을 금지하는 법안 통과"
+   "k": "미 상원, 2042년까지 중국 자동차 제조업체의 미국 진출을 금지하는 법안 통과"
   },
   {
    "s": "CNBC",
    "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "u": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "k": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해"
+   "k": "피로, 트럼프의 은행 거래 중단을 결정한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 밝혀"
   },
   {
    "s": "Guardian",
@@ -42,13 +42,13 @@
    "s": "MarketWatch",
    "t": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
    "u": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-   "k": "‘사실상 눈을 가린 채 비행하는 것과 같았습니다’ — 인기 데스크톱 플랫폼인 Thinkorswim이 서비스 중단 사태를 겪으면서 슈왑(Schwab) 고객들이 분노를 표출했습니다."
+   "k": "‘사실상 눈을 가린 채 비행하는 것과 같았습니다’ — 인기 데스크톱 플랫폼인 Thinkorswim이 서비스 중단 사태를 겪으면서 찰스 슈왑(Schwab) 고객들이 분노를 표출했습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Offers Up to $119K in Debt Relief to Army Recruits Facing Bankruptcy",
    "u": "https://www.themoscowtimes.com/2026/12/16/putin-offers-up-to-119k-in-debt-relief-to-army-recruits-facing-bankruptcy-a812546",
-   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자들에게 최대 119,000달러의 채무 구제 혜택 제공"
+   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자에게 최대 119,000달러의 채무 구제 제안"
   },
   {
    "s": "TASS",
@@ -66,13 +66,13 @@
    "s": "Arab News",
    "t": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
    "u": "https://www.arabnews.com/world/us-air-force-puts-sentinel-nuclear-missile-cost-at-up-to-185-billion-3016777",
-   "k": "미 공군, 센티넬 핵미사일 비용을 최대 1,850억 달러로 추산"
+   "k": "미국 공군, 센티넬 핵미사일 비용을 최대 1,850억 달러로 추산"
   },
   {
    "s": "CNA",
    "t": "Singapore, Canada ink economic partnership framework to deepen ties in 6 areas",
    "u": "https://www.channelnewsasia.com/singapore/singapore-canada-ink-economic-partnership-framework-deepen-ties-in-6-areas-6721721",
-   "k": "싱가포르와 캐나다, 6개 분야에서 관계를 심화하기 위한 경제 파트너십 협정 체결"
+   "k": "싱가포르와 캐나다, 6개 분야에서 관계를 심화하기 위한 경제 파트너십 프레임워크 체결"
   },
   {
    "s": "Straits Times",
@@ -90,7 +90,7 @@
    "s": "Euronews",
    "t": "Stellantis shares down 9% as payments to suppliers postponed after production stops",
    "u": "https://www.euronews.com/2026/12/16/stellantis-shares-down-9-as-payments-to-suppliers-postponed-after-production-stops",
-   "k": "생산 중단에 따른 공급업체 대금 지급 연기로 스텔란티스 주가 9% 하락"
+   "k": "생산 중단으로 공급업체에 대한 대금 지급이 연기되면서 스텔란티스 주가가 9% 하락"
   },
   {
    "s": "MercoPress",
@@ -108,13 +108,13 @@
    "s": "SCMP",
    "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
    "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "k": "2026년 중국의 AI 투자 4배 증가, 자본 투자 1위 부문으로 금융을 제치다"
+   "k": "2026년 중국의 AI 투자액이 4배 증가하며 금융을 제치고 자본 투자 1위 부문으로 부상"
   },
   {
    "s": "Economic Times",
    "t": "Drugs and jobs weigh on Punjab ahead of polls",
    "u": "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/drug-menace-job-losses-and-business-closures-weigh-on-punjab-ahead-of-polls/articleshow/136800485.cms",
-   "k": "선거를 앞두고 마약과 일자리 문제가 펀자브주에 부담으로 작용"
+   "k": "선거를 앞둔 펀자브, 마약과 일자리 문제가 중대 이슈로 부상"
   },
   {
    "s": "CNN",
@@ -126,31 +126,31 @@
    "s": "BBC",
    "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
    "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
-   "k": "연금 예상액이 연간 £83라는 사실에 충격을 받았어요. 저축을 시작하기에 너무 늦은 때는 없어요."
+   "k": "연금 예상액이 연간 £83라는 사실에 충격을 받았어요. 저축을 시작하기에 너무 늦은 때는 없답니다."
   },
   {
    "s": "BBC",
    "t": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
    "u": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
-   "k": "카가메 대통령, 르완다 신임 광업부 장관에 대한 EU의 제재에 반발"
+   "k": "카가메 대통령, 르완다 신임 광물자원부 장관에 대한 EU의 제재에 반발"
   },
   {
    "s": "CNBC",
    "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
    "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장에 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
+   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장으로 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
   },
   {
    "s": "Guardian",
    "t": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
    "u": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
-   "k": "트럼프의 G20에 대한 가디언의 시각: 우리가 필요로 하는 해결책 대신 가짜 이벤트 | 사설"
+   "k": "트럼프의 G20에 대한 가디언의 시각: 우리가 필요로 하는 해결책 대신에 벌어진 가짜 이벤트 | 사설"
   },
   {
    "s": "MarketWatch",
    "t": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
    "u": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-   "k": "애널리스트, AI 우려가 재무적 현실로 바뀌면서 Salesforce의 주가가 경쟁사보다 뒤처질 수 있다고 경고"
+   "k": "애널리스트, AI 우려가 재정적 현실로 바뀌면서 Salesforce의 주가가 경쟁사보다 뒤처질 수 있다고 경고"
   },
   {
    "s": "Moscow Times",
@@ -168,13 +168,13 @@
    "s": "Al Jazeera",
    "t": "Google agrees to $1bn settlement over AI use in schools",
    "u": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
-   "k": "Google, 학교 내 AI 사용과 관련해 10억 달러 합의에 동의"
+   "k": "Google, 학교에서의 AI 사용과 관련해 10억 달러 합의에 동의"
   },
   {
    "s": "Arab News",
    "t": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
    "u": "https://www.arabnews.com/world/democrat-warner-says-he-will-investigate-counterintelligence-threats-tied-to-kushner-witkoff-3016775",
-   "k": "민주당 소속 워너 의원, 쿠슈너와 위트코프와 관련된 방첩 위협을 조사하겠다고 밝혀"
+   "k": "민주당 워너 의원, 쿠슈너와 위트코프와 관련된 방첩 위협을 조사하겠다고 밝혀"
   },
   {
    "s": "CNA",
