@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:07+09:00",
+ "updated": "2026-12-18T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-   "u": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-   "k": "모더나와 머크, 맞춤형 암 백신이 방광암 임상시험에서 유망한 초기 징후를 보였다고 밝힘"
+   "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "u": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "k": "오즈 박사, 윤리 규정 준수 기한을 넘기고 연방 정부의 자금 지원 발표 당일에 병원 채권을 매각"
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
-   "u": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
-   "k": "이들은 수년 만에 신입 졸업생에게 가장 열악한 시장에서 일자리를 얻었습니다. 그들이 어떻게 성공했는지 알아보겠습니다."
+   "t": "Nvidia’s stock heads for for its biggest gain since the day of Jensen Huang’s return",
+   "u": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "k": "엔비디아 주가, 젠슨 황 CEO 복귀일 이후 최대 상승폭 기록"
   },
   {
    "s": "Moscow Times",
@@ -46,15 +46,15 @@
   },
   {
    "s": "TASS",
-   "t": "MOEX Russia Index drops below 2,200 points — market data",
-   "u": "https://tass.com/economy/2237041",
-   "k": "MOEX 러시아 지수, 2,200포인트 아래로 하락 — 시장 데이터"
+   "t": "Russian armed forces' growth not aggression but answer to NATO expansion — Putin",
+   "u": "https://tass.com/defense/2237151",
+   "k": "러시아군의 증강은 침략이 아니라 나토(NATO)의 확장에 대한 대응 — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
-   "t": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-   "u": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-   "k": "'얼굴은 다르지만 정책은 동일': 이스라엘이 요르단강 서안지구에 3,000채의 주택을 승인한 방법"
+   "t": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+   "k": "EU, 사용자에게 '해로운 영향'을 미쳤다는 이유로 틱톡에 20억 달러의 벌금 부과"
   },
   {
    "s": "Arab News",
@@ -64,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Micron to invest $25 billion in New York advanced chip packaging facility",
-   "u": "https://www.channelnewsasia.com/business/micron-invest-25-billion-in-new-york-advanced-chip-packaging-facility-6723481",
-   "k": "마이크론, 뉴욕 첨단 칩 패키징 시설에 250억 달러 투자"
+   "t": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+   "u": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561",
+   "k": "럿닉, 엔비디아 스캔들의 중국인 사업가 앨리스 황 곧 기소될 것이라고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Euronews",
-   "t": "IKEA bets big on smaller stores with more than 200 set to open",
-   "u": "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
-   "k": "이케아, 200개 이상의 소규모 매장 개점을 통해 대대적인 승부수 던져"
+   "t": "When banks, insurers and hospitals join forces: A blind spot in EU competition law",
+   "u": "https://www.euronews.com/2026/12/17/when-banks-insurers-and-hospitals-join-forces-a-blind-spot-in-eu-competition-law",
+   "k": "은행, 보험사, 병원이 힘을 합칠 때: EU 경쟁법의 사각지대"
   },
   {
    "s": "MercoPress",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "u": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "k": "오즈 박사, 윤리 규정 준수 기한을 넘기고 연방 정부의 자금 지원 발표 당일에 병원 채권을 매각"
+   "t": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "u": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "k": "영국은행, 예상과 달리 기준금리 4% 동결"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 될 것입니다. 그는 어떻게 세금을 최소화할 수 있을까요?"
+   "t": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+   "u": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+   "k": "본인의 나이에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다."
   },
   {
    "s": "Moscow Times",
@@ -160,15 +160,15 @@
   },
   {
    "s": "TASS",
-   "t": "Germany’s Helsing wins contract to supply Kiev with some 6,000 drones — newspaper",
-   "u": "https://tass.com/world/2236969",
-   "k": "독일의 헬싱, 키이우에 드론 약 6,000대 공급 계약 체결 — 신문 보도"
+   "t": "MOEX Russia Index drops below 2,200 points — market data",
+   "u": "https://tass.com/economy/2237041",
+   "k": "MOEX 러시아 지수, 2,200포인트 아래로 하락 — 시장 데이터"
   },
   {
    "s": "Al Jazeera",
-   "t": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-   "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-   "k": "러시아의 공습으로 우크라이나에서 8명 사망, EU는 새로운 제재로 대응"
+   "t": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+   "u": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+   "k": "'얼굴은 다르지만 정책은 동일': 이스라엘이 요르단강 서안지구에 3,000채의 주택을 승인한 방법"
   },
   {
    "s": "Arab News",
@@ -178,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Burnham unveils 10-year plan to reset Britain with AI and political reform",
-   "u": "https://www.channelnewsasia.com/world/burnham-unveils-10-year-plan-reset-britain-ai-and-political-reform-6723446",
-   "k": "버넘 시장, AI와 정치 개혁을 통해 영국을 재정비하는 10개년 계획을 발표하다"
+   "t": "Micron to invest $25 billion in New York advanced chip packaging facility",
+   "u": "https://www.channelnewsasia.com/business/micron-invest-25-billion-in-new-york-advanced-chip-packaging-facility-6723481",
+   "k": "마이크론, 뉴욕 첨단 칩 패키징 시설에 250억 달러 투자"
   }
  ]
 }
