@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:38+09:00",
+ "updated": "2026-12-17T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,15 +28,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-   "u": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
-   "k": "투표 시스템 업체 스마트매틱, 판사에게 폭스뉴스에 마리아 바르티로모 해고 관련 세부 정보 공개 강제 요청"
+   "t": "HSBC prevents AI agents from accessing customer accounts",
+   "u": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "k": "HSBC, AI 에이전트의 고객 계정 접근 차단"
   },
   {
    "s": "MarketWatch",
    "t": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
    "u": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-   "k": "EU가 '슬롯 머신'처럼 행동했다는 이유로 틱톡에 20억 달러의 벌금을 부과하고 무한 스크롤을 중단하라고 명령한 이유"
+   "k": "EU가 TikTok에 '슬롯 머신'처럼 행동했다며 20억 달러의 벌금을 부과하고 무한 스크롤을 중단하라고 명령한 이유"
   },
   {
    "s": "Moscow Times",
@@ -66,25 +66,25 @@
    "s": "CNA",
    "t": "Poland's Orlen halts gas trading after cyberattack",
    "u": "https://www.channelnewsasia.com/business/polands-orlen-halts-gas-trading-after-cyberattack-6723206",
-   "k": "폴란드 Orlen, 사이버 공격 후 가스 거래 중단"
+   "k": "폴란드의 오를렌, 사이버 공격 후 가스 거래 중단"
   },
   {
    "s": "Straits Times",
    "t": "Sim Lian jolts EC market with low $428 psf ppr sole bid for Admiralty Walk site at $208 million",
    "u": "https://www.straitstimes.com/business/property/sim-lian-jolts-ec-market-with-low-428-psf-ppr-sole-bid-for-admiralty-walk-site-at-208-million",
-   "k": "심리안, 4억 2,800만 싱가포르달러(약 4,200억원)의 낮은 가격으로 어드미럴티 워크 부지에 대한 단독 입찰가 2억 800만 싱가포르달러(약 2,040억원)를 제시하며 EC 시장에 충격을 줌"
+   "k": "심리안, 어드미럴티 워크 부지에 대한 유일한 입찰가로 평방피트당 가격(psf ppr) $428의 낮은 가격인 $2억 800만 달러를 제시하며 EC 시장에 충격을 줌"
   },
   {
    "s": "Bangkok Post",
    "t": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
    "u": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure",
-   "k": "SET, 공매도 압력 억제를 위해 어프틱 룰(Uptick Rule)을 2027년 6월까지 연장"
+   "k": "SET, 공매도 압력 억제를 위해 어퍼틱 룰(Uptick Rule)을 2027년 6월까지 연장"
   },
   {
    "s": "Euronews",
    "t": "The Bank of England holds 4% interest rate in surprise move",
    "u": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
-   "k": "영국은행, 예상을 뒤엎고 기준금리 4% 동결"
+   "k": "영국은행, 예상 밖의 결정으로 기준금리 4% 동결"
   },
   {
    "s": "MercoPress",
@@ -114,19 +114,13 @@
    "s": "CNN",
    "t": "RNC chair boosted wealth while investing in companies benefiting from Trump’s agenda",
    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdMRUNMOHEzZ0M5bHZDNTIwdVF6eF9laV9ISzdBc1dBRmdyZ1YtMXNzd0V4UmdfekVlOHVPT2k0c0NBc1hUck51d1VBN0JhdnVFZXpyUnBNaXlXTTdZelBoNjJPMXMxQUotMU5ZUVhzWVlEMjA5RUZsVG5CWnRxdkVB?oc=5",
-   "k": "RNC 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하면서 재산을 늘렸습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
-   "k": "하워드 러트닉 상무장관이 엔비디아 스캔들의 핵심인 이유"
+   "k": "공화당 전국위원회(RNC) 위원장이 트럼프의 정책으로 이익을 보는 기업에 투자하며 재산을 늘렸습니다."
   },
   {
    "s": "BBC",
    "t": "What's happening to UK interest rates and what does it mean for mortgages?",
    "u": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
-   "k": "영국의 금리는 어떻게 되고 있으며, 이는 모기지에 어떤 영향을 미칠까요?"
+   "k": "영국의 금리는 어떻게 변화하고 있으며, 이는 모기지에 어떤 영향을 미칠까요?"
   },
   {
    "s": "CNBC",
@@ -138,25 +132,25 @@
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업이 자신의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-   "u": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-   "k": "캘리포니아의 트럭 2대에서 2억 달러 상당의 엔비디아 칩 도난 사건 발생"
+   "t": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/17/britain-10-year-plan-andy-burnham-housing-transport-energy-water",
+   "k": "영국을 누가, 누구를 위해 운영하는가? 이 10개년 계획을 통해 이 나라는 여러분에 의해, 여러분을 위해 운영됩니다 | 앤디 번햄"
   },
   {
    "s": "MarketWatch",
    "t": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
    "u": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-   "k": "‘사실상 눈을 가린 채 비행하는 것과 같았습니다’ — 인기 데스크톱 플랫폼인 Thinkorswim이 서비스 중단 사태를 겪으면서 슈왑(Schwab) 고객들이 분노를 표출했습니다."
+   "k": "‘사실상 눈을 가린 채 비행하는 것과 같았습니다’ — 인기 데스크톱 플랫폼인 Thinkorswim이 서비스 중단 사태를 겪으면서 찰스 슈왑(Schwab) 고객들이 분노를 표출했습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Offers Up to $119K in Debt Relief to Army Recruits Facing Bankruptcy",
    "u": "https://www.themoscowtimes.com/2026/12/16/putin-offers-up-to-119k-in-debt-relief-to-army-recruits-facing-bankruptcy-a812546",
-   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자들에게 최대 119,000달러의 채무 구제 혜택 제공"
+   "k": "푸틴 대통령, 파산 위기에 처한 군 입대자에게 최대 119,000달러의 채무 구제 제안"
   },
   {
    "s": "TASS",
@@ -168,7 +162,7 @@
    "s": "Al Jazeera",
    "t": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
    "u": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-   "k": "왜 미국 상무부 장관 럿닉이 AI 칩 수출에 대해 증언하는 것일까요?"
+   "k": "왜 미국 상무부 장관 루트닉이 AI 칩 수출에 대해 증언하는 것일까요?"
   },
   {
    "s": "Arab News",
@@ -181,6 +175,12 @@
    "t": "EU fines TikTok US$2 billion for 'harmful impact' on users",
    "u": "https://www.channelnewsasia.com/world/eu-fines-tiktok-harmful-impact-6723076",
    "k": "EU, 사용자에게 '해로운 영향'을 미친 틱톡에 20억 달러의 벌금 부과"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Only 1 in 5 companies listed on SGX meet enhanced disclosure requirements: Study",
+   "u": "https://www.straitstimes.com/business/companies-markets/only-1-in-5-sgx-listed-companies-meet-enhanced-disclosure-requirements-sgx-smu-study",
+   "k": "SGX에 상장된 기업 5곳 중 1곳만이 강화된 공시 요건을 충족: 연구 결과"
   }
  ]
 }
