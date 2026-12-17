@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T02:38+09:00",
+ "updated": "2026-12-18T02:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
-   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연 자금 지원에 도움을 준 러시아 사업가에 제재 가함"
+   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연에 자금을 지원한 러시아 사업가에 제재 가함"
   },
   {
    "s": "CNN",
@@ -24,43 +24,43 @@
    "s": "BBC",
    "t": "Five countries to receive first ever payouts from UN climate fund",
    "u": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-   "k": "UN 기후 기금에서 사상 최초로 지급금을 받는 5개국"
+   "k": "유엔 기후 기금으로부터 사상 최초로 자금을 지원받을 5개국"
   },
   {
    "s": "CNBC",
    "t": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
    "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
-   "k": "Micron은 장 마감 후 실적을 발표합니다. 짐 크레이머가 주식 시장에서 일어나는 일에 대해 내다보는 바"
+   "k": "Micron은 장 마감 후 실적을 발표합니다. 짐 크레이머가 주식 시장에서 일어나는 일에 대해 내다보는 것"
   },
   {
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "k": "앨리스 황(Alice Huang) 임원이 엔비디아 스캔들로 기소될 것으로 예상된다고 럿닉(Lutnick)이 밝혔습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
    "u": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-   "k": "럿닉 장관, 상원 청문회에서 엔비디아의 첨단 칩에 대한 자신의 대응을 옹호하며 '훨씬 더 강력한' 규정을 홍보"
+   "k": "럿닉, 상원 청문회에서 엔비디아의 첨단 칩 처리 방식을 옹호하며 양당의 반발에 직면"
   },
   {
    "s": "Moscow Times",
    "t": "EU Eases Banking Restrictions for Russians Lawfully in the Bloc Without Residence Permits",
    "u": "https://www.themoscowtimes.com/2026/12/17/eu-eases-banking-restrictions-for-russians-lawfully-in-the-bloc-without-a812556",
-   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 거래 제한 완화"
+   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 제한 완화"
   },
   {
    "s": "TASS",
    "t": "Russian stock market closes with decline in benchmark indices",
    "u": "https://tass.com/economy/2237349",
-   "k": "러시아 주식 시장, 벤치마크 지수 하락하며 장 마감"
+   "k": "러시아 주식 시장, 주요 지수 하락하며 장 마감"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
-   "u": "https://www.arabnews.com/world/eu-lifts-sanctions-on-georgian-oil-refinery-after-it-halted-russian-imports-3016884",
-   "k": "EU, 러시아 수입 중단한 조지아 정유사에 대한 제재 해제"
+   "t": "Italy has lowest marriage rate in the EU, stats agency says",
+   "u": "https://www.arabnews.com/world/italy-has-lowest-marriage-rate-in-the-eu-stats-agency-says-3016885",
+   "k": "통계청에 따르면 이탈리아의 결혼율이 EU에서 가장 낮다고 합니다."
   },
   {
    "s": "CNA",
@@ -84,13 +84,13 @@
    "s": "Straits Times",
    "t": "IKEA to roll out more than 200 city-centre stores in two years",
    "u": "https://www.straitstimes.com/business/ikea-to-roll-out-more-than-200-city-centre-stores-in-two-years",
-   "k": "이케아, 2년 내 도심 매장 200곳 이상 개점 예정"
+   "k": "이케아, 2년 내 도심 매장 200곳 이상 오픈 예정"
   },
   {
    "s": "Bangkok Post",
    "t": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
    "u": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure",
-   "k": "SET, 공매도 압력 억제를 위해 어프틱 룰(Uptick Rule)을 2027년 6월까지 연장"
+   "k": "SET, 공매도 압력 억제를 위해 어퍼틱 룰(Uptick Rule)을 2027년 6월까지 연장"
   },
   {
    "s": "Euronews",
@@ -120,19 +120,19 @@
    "s": "Economic Times",
    "t": "Bill Gates' warning amid AI doomsday fears",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/ai-doomsday-fears-bill-gates-warns-therell-be-something-happening-every-week-as-ai-cyberattacks-rise-and-canada-tells-citizens-to-prepare-for-digital-collapse/articleshow/136827798.cms",
-   "k": "AI 종말에 대한 우려 속에서 빌 게이츠의 경고"
+   "k": "AI 종말론에 대한 우려 속에서 빌 게이츠의 경고"
   },
   {
    "s": "CNN",
    "t": "Trump strongly considers a veto of Epstein files bill, sources say",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3EzeWJxdTNVUDZERnFXbXY3SUR1ckdWdEpkbzQ2VTgzNjVjQXNMRFRUQXJKd3ZRS0IwNmdFVWRlcmlNMEZ5OVNOZGdyQzRoQVhjblc5YnBJWTZVdEN3LXpTX0hYUkhhMXJOaUJhdkg0RWxmeEpvR2FJRnBhZ3ZpWDFzeVVYTC1OSzZSMU4tdFlFLTRJRVdnUXhCR2lEQlUxSUZoQmJKaXhMVEpPQndMXw?oc=5",
-   "k": "소식통에 따르면, 트럼프 대통령이 에프스타인 사건 관련 서류 공개 법안에 대해 강력하게 거부권을 행사할 것을 고려하고 있다고 합니다."
+   "k": "소식통에 따르면 트럼프 대통령이 에프스타인 사건 관련 서류 공개 법안에 대해 강력하게 거부권을 행사할 것을 고려하고 있다고 합니다."
   },
   {
    "s": "BBC",
    "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
    "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-   "k": "금리, 치열한 투표 끝에 4%로 동결되었지만 2월 인상 '가능성'"
+   "k": "금리, 치열한 표심 경쟁 끝에 4%로 동결되었지만 2월 인상 가능성도 있음"
   },
   {
    "s": "CNBC",
@@ -144,13 +144,13 @@
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-   "k": "해고된 애플 직원들이 회사 '지니어스 바'에 맞서는 직원 소유의 경쟁사를 설립했습니다."
+   "t": "Bank of England leaves interest rates on hold at 4%",
+   "u": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+   "k": "영국은행, 기준금리 4% 동결"
   },
   {
    "s": "MarketWatch",
@@ -168,19 +168,19 @@
    "s": "TASS",
    "t": "Over 2,500 Russian servicemen use AI built on domestic platform — Defense Minister",
    "u": "https://tass.com/defense/2237341",
-   "k": "2,500명 이상의 러시아 군인이 자국 플랫폼 기반의 AI 사용 — 국방부 장관"
+   "k": "2,500명 이상의 러시아 군인이 국내 플랫폼 기반의 AI를 사용하고 있다고 밝힌 국방부 장관"
   },
   {
    "s": "Al Jazeera",
    "t": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-   "k": "EU, 사용자에게 '해로운 영향'을 미쳤다는 이유로 틱톡에 20억 달러의 벌금 부과"
+   "k": "EU, 사용자에게 '해로운 영향'을 미친 틱톡에 20억 달러의 벌금 부과"
   },
   {
    "s": "Arab News",
-   "t": "UK counter-terrorism police investigating threats sent to Muslim-linked venues",
-   "u": "https://www.arabnews.com/world/uk-counter-terrorism-police-investigating-threats-sent-to-muslim-linked-venues-3016873",
-   "k": "영국 대테러 경찰, 이슬람교와 연관된 장소에 대한 위협 행위 조사"
+   "t": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
+   "u": "https://www.arabnews.com/world/eu-lifts-sanctions-on-georgian-oil-refinery-after-it-halted-russian-imports-3016884",
+   "k": "EU, 러시아 수입 중단한 조지아 정유사에 대한 제재 해제"
   }
  ]
 }
