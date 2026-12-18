@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:08:12+09:00",
+  "updated": "2026-12-19T03:38:31+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -101,6 +101,20 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218171000008",
       "published": "2026-12-18T19:54:28+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218164200008",
+      "published": "2026-12-18T19:38:28+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218164800008",
+      "published": "2026-12-18T19:38:18+09:00"
     },
     {
       "category": "부동산",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121775287",
       "published": "2026-12-17T23:45:15+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612177515i",
-      "published": "2026-12-17T23:24:46+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "이란 혁명수비대 \"호르무즈서 유조선 2척 폭발…미군 호위 작전 실패\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121775167",
-      "published": "2026-12-17T22:58:00+09:00"
     }
   ]
 }
