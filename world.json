@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:38+09:00",
+ "updated": "2026-12-18T11:01+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "CNN",
    "t": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RTW5xU05GdGJfRC0xaE41QkR0b3hocHRYUlZzMlVWTHFMZThTS2JTcmVYMUhCQmUyMlRqVUdYamR0eWwyVWcyMTRRLTQ1TG16am5SeXZTSUpkcUEyS0RtZEw0MGFGZjQz?oc=5",
-   "k": "FedEx 조종사들이 조사관들에게 마이애미 활주로에서 비행기가 '미끄러져' 나가는 것을 막을 수 없었다고 진술하며 연휴 여행에 차질이 빚어졌습니다."
+   "k": "FedEx 조종사들이 조사관들에게 마이애미에서 활주로를 '벗어나' 활주로 밖으로 '미끄러지는' 것을 막을 수 없었다고 진술하면서 연휴 여행에 차질이 발생했습니다."
   },
   {
    "s": "BBC",
@@ -28,27 +28,27 @@
   },
   {
    "s": "CNBC",
-   "t": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "u": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "k": "일본 핵심 인플레이션, 1년 만에 최고치로 급등... 시장은 일본은행의 결정에 촉각"
+   "t": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+   "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "k": "Micron의 실적 호조와 전망 상향 조정만으로는 충분하지 않았습니다. 주가에 영향을 미치는 요인과 이에 대한 당사의 견해"
   },
   {
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
   },
   {
    "s": "Guardian",
    "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
    "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 문제로 양당의 격렬한 질타에 직면"
+   "k": "앨리스 황(Alice Huang) 임원이 엔비디아 스캔들로 기소될 것으로 예상된다고 럿닉(Lutnick)이 밝혔습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "u": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "k": "나이키의 실적, 수년간 지속되는 실적 개선으로 월스트리트의 인내심 시험"
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -60,7 +60,7 @@
    "s": "TASS",
    "t": "Serbia's API Bank to challenge inclusion in EU's 22nd anti-Russian sanctions package",
    "u": "https://tass.com/economy/2237449",
-   "k": "세르비아 API 은행, EU의 22차 대러시아 제재 대상 포함에 이의 제기"
+   "k": "세르비아의 API Bank, EU의 22차 대러시아 제재 대상 포함에 이의 제기"
   },
   {
    "s": "Al Jazeera",
@@ -76,15 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "Making AI work takes more than technology",
-   "u": "https://www.channelnewsasia.com/brand-studio/making-ai-work-takes-more-technology-6719911",
-   "k": "AI를 작동시키려면 기술 이상의 것이 필요합니다."
+   "t": "Oil slips but Middle East tanker attacks reboot risk premium",
+   "u": "https://www.channelnewsasia.com/business/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-6724551",
+   "k": "유가는 하락했지만 중동 유조선 공격으로 인해 위험 프리미엄이 다시 상승"
   },
   {
    "s": "Straits Times",
-   "t": "Micron flags pressure on chip demand from export controls, China weakness",
-   "u": "https://www.straitstimes.com/business/micron-flags-pressure-on-chip-demand-from-export-controls-china-weakness",
-   "k": "마이크론, 수출 통제 및 중국 경기 침체로 인한 칩 수요 감소 우려"
+   "t": "Britain prepares for a more frugal Christmas this year",
+   "u": "https://www.straitstimes.com/business/britain-prepares-for-a-more-frugal-christmas-this-year",
+   "k": "영국, 올해는 더 검소한 크리스마스를 준비하다"
   },
   {
    "s": "Bangkok Post",
@@ -120,13 +120,13 @@
    "s": "Economic Times",
    "t": "GPT-6.3 Astra fuelling AI doomsday fears",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/openais-gpt-6-3-astra-fuelling-ai-doomsday-fears-chatgpts-new-ai-model-can-diagnose-car-problems-build-3d-worlds-and-guess-phone-passwords-check-price-features-and-more/articleshow/136831819.cms",
-   "k": "GPT-6.3 Astra가 AI 종말론적 두려움을 불러일으키다"
+   "k": "GPT-6.3 Astra, AI 종말론적 두려움 가중"
   },
   {
    "s": "CNN",
    "t": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
-   "k": "엔비디아에 대한 우려가 완화되고 AI 거래에 대한 신뢰가 회복되면서 월스트리트 주가가 상승했습니다."
+   "k": "럿닉 청문회에서 '결정적 증거'가 나오지 않자 엔비디아가 미국 주식을 끌어올렸습니다."
   },
   {
    "s": "BBC",
@@ -138,31 +138,31 @@
    "s": "BBC",
    "t": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
    "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "k": "미국 상무부 장관, 격렬한 청문회에서 엔비디아 칩이 중국으로 유입되는 것에 대한 비난을 거부"
+   "k": "루트닉, 격렬한 청문회에서 엔비디아 칩 밀수 혐의를 부인하며 사퇴 요구에 직면"
   },
   {
    "s": "CNBC",
-   "t": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-   "u": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-   "k": "일론 머스크, SpaceXSI가 메릴랜드주 남성의 도박 중독, 자살로 인해 소송을 당했습니다."
+   "t": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "u": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "k": "일본 핵심 인플레이션, 1년 만에 최고치로 급등... 시장은 일본은행의 결정에 촉각"
   },
   {
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
+   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+   "k": "노동당이 마침내 에너지 비용 절감을 진지하게 고려하기 시작했습니다. 이제야 제대로 | 닐스 프랫리"
   },
   {
    "s": "MarketWatch",
-   "t": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-   "u": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-   "k": "Micron의 호황기 실적 전망은 과거의 일이 될 수 있으며, 주가는 압박을 받고 있습니다."
+   "t": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "u": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "k": "나이키의 실적, 수년간 지속되는 실적 개선으로 월스트리트의 인내심 시험"
   },
   {
    "s": "Moscow Times",
@@ -180,7 +180,7 @@
    "s": "Al Jazeera",
    "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "k": "이란 전쟁 실시간 속보: 호르무즈에서 하루 동안 유조선 8척이 공격을 받아 피해 규모가 역대 최대를 기록했습니다."
+   "k": "이란 전쟁 실시간 속보: 호르무즈에서 하루 동안 유조선 8척이 공격을 받아 사상 최대 피해 기록"
   }
  ]
 }
