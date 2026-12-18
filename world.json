@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:38+09:00",
+ "updated": "2026-12-19T03:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,6 +22,12 @@
   },
   {
    "s": "CNBC",
+   "t": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "u": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "k": "미 상무부, 러트닉 상원 청문회 후 메가스피드 인도네시아 및 수십 개 기업을 블랙리스트에 추가"
+  },
+  {
+   "s": "CNBC",
    "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
    "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
    "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia-Thailand trade turnover expected to exceed $2 bln this year — ambassador",
-   "u": "https://tass.com/politics/2238127",
-   "k": "러시아-태국 교역액, 올해 20억 달러 초과 예상 — 주태국 러시아 대사"
+   "t": "Bank of Russia notes gradual easing of tensions related to energy supplies",
+   "u": "https://tass.com/economy/2238131",
+   "k": "러시아 중앙은행, 에너지 공급과 관련된 긴장이 점차 완화되고 있다고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Hull being investigated by football regulator over stadium security disclosure",
-   "u": "https://www.channelnewsasia.com/sport/hull-being-investigated-football-regulator-over-stadium-security-disclosure-6726116",
-   "k": "헐 시티, 경기장 보안 정보 공개로 축구 규제 기관의 조사 대상이 되다"
+   "t": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+   "u": "https://www.channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146",
+   "k": "슈머 의원, AI에 대한 안전장치 마련이 새 의회에서 민주당의 최우선 의제가 될 것이라고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -82,7 +88,7 @@
   },
   {
    "s": "Euronews",
-   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
    "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
    "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   },
@@ -94,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Senate approves ‘Super RIGI’ tech tax incentives, 2027 Budget",
-   "u": "https://www.batimes.com.ar/news/argentina/senate-approves-super-rigi-tech-tax-incentives-2027-budget.phtml",
-   "k": "상원, '슈퍼 RIGI' 기술 세제 혜택 및 2027년 예산안 승인"
+   "t": "River shake off crisis with end-of-year flourish",
+   "u": "https://www.batimes.com.ar/news/sports/river-shake-off-crisis-with-end-of-year-flourish.phtml",
+   "k": "River, 연말 호조로 위기 극복"
   },
   {
    "s": "SCMP",
@@ -106,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Palantir stock jumps 5%: Can PLTR hit a new high?",
-   "u": "https://economictimes.indiatimes.com/world/business/palantir-stock-jumps-5-will-pltr-hit-a-new-52-week-high-today-after-jpmorgan-names-it-a-top-2027-tech-stock-pick/articleshow/136858939.cms",
-   "k": "팔란티어 주가 5% 급등: PLTR, 사상 최고치를 경신할 수 있을까?"
+   "t": "Why Anthropic stock is surging today?",
+   "u": "https://economictimes.indiatimes.com/world/business/why-is-anthropic-stock-surging-today-ant-hits-record-high-gains-73-from-ipo-as-market-cap-approaches-1-9-trillion/articleshow/136859177.cms",
+   "k": "오늘 Anthropic 주가가 급등하는 이유는 무엇인가요?"
   },
   {
    "s": "CNN",
@@ -124,6 +130,12 @@
   },
   {
    "s": "CNBC",
+   "t": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+   "u": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+   "k": "평론가들은 '어벤져스: 둠스데이'를 혹평했습니다. 진짜 시험대는 개봉 주말 이후에 찾아온다"
+  },
+  {
+   "s": "CNBC",
    "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
    "k": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락"
@@ -136,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-   "u": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-   "k": "SpaceX, 로켓 공학 분야 최대의 성과를 달성할 수 있는 어려운 도전에 다시 나섭니다"
+   "t": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+   "u": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+   "k": "시장이 혼란스러울 때에도 전통적인 60/40 포트폴리오가 여전히 제 역할을 하는 이유"
   },
   {
    "s": "Moscow Times",
@@ -148,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russneft to produce 5.7 mln tons of oil, 2 bln cubic meters of gas in 2026",
-   "u": "https://tass.com/economy/2238125",
-   "k": "루스네프트, 2026년 석유 570만 톤, 가스 20억 세제곱미터 생산 예정"
+   "t": "Bank of Russia gold reserves down 0.1 mln ounces in November",
+   "u": "https://tass.com/economy/2238133",
+   "k": "러시아 중앙은행의 금 보유량, 11월에 0.1백만 온스 감소"
   },
   {
    "s": "Al Jazeera",
@@ -160,27 +172,15 @@
   },
   {
    "s": "CNA",
-   "t": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
-   "u": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101",
-   "k": "Microsoft, NSA의 AI 위협 경고 후 양자 후 암호화 개편 속도 높여"
+   "t": "Hull being investigated by football regulator over stadium security disclosure",
+   "u": "https://www.channelnewsasia.com/sport/hull-being-investigated-football-regulator-over-stadium-security-disclosure-6726116",
+   "k": "헐 시티, 경기장 보안 정보 공개로 축구 규제 기관의 조사 대상이 되다"
   },
   {
    "s": "Straits Times",
    "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
    "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
    "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
-   "u": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
-   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 퇴색하다"
-  },
-  {
-   "s": "Euronews",
-   "t": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
-   "u": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
-   "k": "미국 의회, 막바지 수정으로 메르세데스-벤츠에 유리한 15년 중국산 자동차 수입 금지안 지지"
   }
  ]
 }
