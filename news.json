@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:08:07+09:00",
+  "updated": "2026-12-18T18:11:48+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,34 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "효성티앤에스, 영국 2위 ATM 운영업체 2천514억원에 인수",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218156100003",
+      "published": "2026-12-18T17:38:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "마이크론, 분기 영업익 역대 최대…\"2028년까지 메모리 공급부족\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121894751",
+      "published": "2026-12-18T17:29:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "압구정3·목동8단지 1.3만가구 재건축 '탄력'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121893811",
+      "published": "2026-12-18T17:02:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울 전역·경기 12곳 토허구역 내년 6월까지 연장",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121893821",
+      "published": "2026-12-18T17:00:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "[특징주] 비만치료제 기술이전 기대감?…관련 제약·바이오주 강세 마감(종합)",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218074951008",
@@ -87,6 +115,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612188953i",
       "published": "2026-12-18T15:07:54+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "키옥시아, 도시바 필리핀 공장 인수…AI發 낸드 수요 대응",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612188958i",
+      "published": "2026-12-18T14:43:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日 금리 인상에 엔화 반등…달러당 160엔대 복귀",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612188723i",
+      "published": "2026-12-18T13:29:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121771811",
       "published": "2026-12-17T17:57:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"월세 70만원짜리 투룸이 100만원됐다\"…평택의 '눈물'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121770211",
-      "published": "2026-12-17T17:31:48+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "한강변 자양7구역에 45층 1065가구 건립",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121770251",
-      "published": "2026-12-17T17:30:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'공사비 갈등' 마천4, 착공 6개월 당긴 비결",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121770221",
-      "published": "2026-12-17T17:29:12+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121770241",
-      "published": "2026-12-17T17:29:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "주택연금·안심신탁 동시가입 허용",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121770271",
-      "published": "2026-12-17T17:29:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "공사비 못 줬는데…경매 나온 5000억대 자산 물적분할 추진",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121770231",
-      "published": "2026-12-17T17:28:37+09:00"
     }
   ]
 }
