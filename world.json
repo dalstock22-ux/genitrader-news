@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T01:40+09:00",
+ "updated": "2026-12-19T02:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
-   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 안간힘을 쓰는 도시"
+   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
   },
   {
    "s": "BBC",
@@ -22,39 +22,33 @@
   },
   {
    "s": "CNBC",
-   "t": "Google launches Gemini Helium AI model that can cut coding costs",
-   "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "k": "Google, 코딩 비용을 절감할 수 있는 Gemini Helium AI 모델 출시"
-  },
-  {
-   "s": "CNBC",
    "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
    "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "k": "연준은 금리 신호 전달 방식을 재고하고 있습니다. '점도표'를 대체할 수 있는 것은 무엇일까요?"
+   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
   },
   {
    "s": "Guardian",
-   "t": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-   "k": "CMA, 불법 건설 카르텔이 학교, 병원, 자선 단체의 수리 입찰을 조작했다고 밝힘 – 비즈니스 라이브"
+   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
   },
   {
    "s": "MarketWatch",
-   "t": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-   "u": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-   "k": "이 앱은 낯선 사람들이 여러분의 충동 구매에 대해 거부권을 행사할 수 있도록 해줍니다. 100만 명 이상의 사용자가 가입했습니다."
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
-   "t": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
-   "u": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-   "k": "소식통에 따르면 러시아의 석유 정제량이 포스트소비에트 시대 이후 최저 수준을 유지하고 있다고 합니다."
+   "t": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions",
+   "u": "https://www.themoscowtimes.com/2026/12/18/russian-womens-team-tossed-from-water-polo-world-cup-event-after-eu-sanctions-a812571",
+   "k": "러시아 여자 대표팀, EU 제재로 인해 수구 월드컵 대회에서 제외"
   },
   {
    "s": "TASS",
-   "t": "Russian Energy Ministry suggests keeping current transport tariff for coal companies",
-   "u": "https://tass.com/economy/2238109",
-   "k": "러시아 에너지부, 석탄 기업에 대한 현재 운송 요금 유지 제안"
+   "t": "Houthis launch attacks on Saudi Arabia’s energy sites — military spokesman",
+   "u": "https://tass.com/world/2238117",
+   "k": "후티 반군, 사우디아라비아 에너지 시설 공격 개시 — 군 대변인"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Women's World Cup ticket sales pass 1 million mark",
-   "u": "https://www.channelnewsasia.com/sport/womens-world-cup-ticket-sales-pass-1-million-mark-6725996",
-   "k": "여자 월드컵 티켓 판매량 100만 장 돌파"
+   "t": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
+   "u": "https://www.channelnewsasia.com/business/brazils-data-centers-face-15-billion-in-lost-investments-over-tax-incentive-delays-6726071",
+   "k": "브라질 데이터 센터, 세제 혜택 지연으로 150억 달러의 투자 손실에 직면"
   },
   {
    "s": "Straits Times",
@@ -93,6 +87,12 @@
    "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   },
   {
+   "s": "MercoPress",
+   "t": "US renews $20 billion swap line with Argentina through 2027 election",
+   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "Senate approves ‘Super RIGI’ tech tax incentives, 2027 Budget",
    "u": "https://www.batimes.com.ar/news/argentina/senate-approves-super-rigi-tech-tax-incentives-2027-budget.phtml",
@@ -108,7 +108,7 @@
    "s": "Economic Times",
    "t": "Bitcoin to $25K? Bulls beware, experts warn",
    "u": "https://economictimes.indiatimes.com/world/business/bitcoin-crash-warning-why-kevin-oleary-and-peter-schiff-predict-btc-usd-price-could-fall-to-25000-regulatory-delays-quantum-fears-etf-risks-and-other-key-reasons-explained/articleshow/136855020.cms",
-   "k": "비트코인 가격이 25,000달러에 이를까요? 전문가들이 강세론자에게 주의를 당부합니다."
+   "k": "비트코인 가격이 25,000달러에 이를까요? 전문가들이 강세론자들에게 주의를 당부합니다."
   },
   {
    "s": "CNN",
@@ -124,9 +124,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-   "u": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "k": "Darden Restaurants 주가, Uber Eats와의 파트너십 및 Olive Garden 실적 회복으로 상승"
+   "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "k": "마이크론, AI 구축에 대한 연말 확신 제공. 하지만 여전히 회의적인 시각 존재"
   },
   {
    "s": "CNBC",
@@ -136,27 +136,27 @@
   },
   {
    "s": "Guardian",
-   "t": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-   "u": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
-   "k": "영국에서 크리스마스 '패닉 주말' 쇼핑이 사상 최고액인 36억 파운드에 이를 것으로 예상됩니다."
+   "t": "California passes historic ban on some artificial stone products amid lung disease crisis",
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+   "k": "캘리포니아, 폐질환 위기 속 일부 인공 석재 제품에 대한 역사적인 금지 조치 통과"
   },
   {
    "s": "MarketWatch",
-   "t": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "k": "10년 전, 돌아가신 어머니께서 저에게 2만 달러 상당의 주얼리 컬렉션을 물려주시겠다고 약속하셨습니다. 그런데 이제 제 동생이 그 컬렉션이 제 것이라는 증거를 대라고 합니다."
+   "t": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+   "u": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
+   "k": "SpaceX, 로켓 공학 분야 최대의 성과를 달성할 수 있는 어려운 도전에 다시 나섭니다"
   },
   {
    "s": "Moscow Times",
-   "t": "Russian Central Bank Holds Key Rate at 14%, Warns of Possible Hikes",
-   "u": "https://www.themoscowtimes.com/2026/12/18/russian-central-bank-holds-key-rate-at-14-warns-of-possible-hikes-a812565",
-   "k": "러시아 중앙은행, 기준금리 14% 동결 및 금리 인상 가능성 경고"
+   "t": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
+   "u": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
+   "k": "소식통에 따르면 러시아 정유 산업은 여전히 포스트소비에트 시대 최저 수준을 유지하고 있다고 합니다."
   },
   {
    "s": "TASS",
-   "t": "Russia’s unemployment rate at low of 2.2%, youth unemployment at around 5% — Putin",
-   "u": "https://tass.com/politics/2238105",
-   "k": "러시아의 실업률은 2.2%로 낮고, 청년 실업률은 약 5% — 푸틴 대통령"
+   "t": "Russian Energy Ministry suggests keeping current transport tariff for coal companies",
+   "u": "https://tass.com/economy/2238109",
+   "k": "러시아 에너지부, 석탄 기업에 대한 현행 운송 요금 유지 제안"
   },
   {
    "s": "Al Jazeera",
@@ -166,21 +166,21 @@
   },
   {
    "s": "CNA",
-   "t": "Love of learning or means to a living? Universities navigate changing school-to-work pathways in the age of AI",
-   "u": "https://www.channelnewsasia.com/cna-insider/big-read/university-ai-education-graduates-job-skills-6722731",
-   "k": "학문의 즐거움인가, 생계 수단인가? 대학은 AI 시대에 변화하는 학교에서 직장으로의 진로를 탐색합니다."
+   "t": "Women's World Cup ticket sales pass 1 million mark",
+   "u": "https://www.channelnewsasia.com/sport/womens-world-cup-ticket-sales-pass-1-million-mark-6725996",
+   "k": "여자 월드컵 티켓 판매량 100만 장 돌파"
   },
   {
    "s": "Straits Times",
    "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
    "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
-   "k": "말레이시아 11월 수출액, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
+   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   },
   {
    "s": "Bangkok Post",
    "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
    "u": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
-   "k": "AI 열풍이 냉혹한 현실에 자리를 내주면서 중국 주식의 매력이 감소하고 있습니다."
+   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 퇴색하다"
   }
  ]
 }
