@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:38:21+09:00",
+  "updated": "2026-12-18T11:05:41+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "현대차그룹, 새만금 AI데이터센터에 10조 투자…3월 착공",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218059400003",
+      "published": "2026-12-18T10:35:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "내년 정책금융 261조원…성장 온기 확산에 8.6조원 증액",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218055300002",
+      "published": "2026-12-18T10:30:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "544가구 모집에 청약은 달랑 52건…경기 분양시장 '비상'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121878706",
+      "published": "2026-12-18T08:51:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "IBK증권 \"SK텔레콤 4분기 적자전환 전망…희망퇴직 비용탓\"",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218027300008",
@@ -93,7 +114,7 @@
       "title": "美 주택시장 얼어붙었는데…실업수당 청구는 57년 만에 최저",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612177531i",
-      "published": "2026-12-17T23:51:38+09:00"
+      "published": "2026-12-17T23:51:00+09:00"
     },
     {
       "category": "해외시장",
@@ -115,6 +136,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121775167",
       "published": "2026-12-17T22:58:10+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75%",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121774897",
+      "published": "2026-12-17T22:18:00+09:00"
     },
     {
       "category": "해외시장",
@@ -292,39 +320,11 @@
       "published": "2026-12-17T11:19:00+09:00"
     },
     {
-      "category": "해외시장",
-      "title": "아스트라제네카, 美 리듬 112억달러에 인수…희소 비만치료제 시장 공략",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612175471i",
-      "published": "2026-12-17T09:38:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 장초반 1%대 상승 5,100대 회복…코스닥 0.7%↑(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261217037751008",
-      "published": "2026-12-17T09:26:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "전문가들 \"청년 고용 부진·일자리 격차 심화…정책 대응 시급\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261216178400530",
-      "published": "2026-12-17T09:00:00+09:00"
-    },
-    {
       "category": "부동산",
-      "title": "\"내년 월세 오른다\" 10명 중 7명…이사 앞둔 64% \"주거비 안 늘려\"",
+      "title": "주택연금·안심신탁 동시가입 허용…월 463만원 '따박따박'",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121753296",
-      "published": "2026-12-17T08:54:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] 트럼프 \"중국과 첨단 아닌 반도체 협력 확대 의향\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121751667",
-      "published": "2026-12-17T07:43:00+09:00"
+      "url": "https://www.hankyung.com/article/202612175758i",
+      "published": "2026-12-17T11:00:00+09:00"
     }
   ]
 }
