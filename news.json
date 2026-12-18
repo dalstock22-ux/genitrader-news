@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:08:11+09:00",
+  "updated": "2026-12-19T05:38:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,13 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "'빅쇼트' 버리의 절묘한 타이밍…무지성 산타랠리도 갈 수 있다?[월가 백브리핑]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612199826i",
+      "published": "2026-12-19T05:14:51+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "산타랠리 복병 마이크론…'네 마녀의 날' 운명은?[박신영의 개장전 요것만]",
@@ -145,6 +152,27 @@
       "published": "2026-12-18T19:38:08+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "13세 여학생에 \"스쿼트 250회 실시\"…걷지도 못한 채 병원행",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121896787",
+      "published": "2026-12-18T19:31:27+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218150751063",
+      "published": "2026-12-18T18:32:42+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "서대문구, '담뱃불 화재' 빌라 불법 용도변경 확인…조치 예정",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218162200004",
+      "published": "2026-12-18T18:21:08+09:00"
+    },
+    {
       "category": "부동산",
       "title": "깜빡 조는 것까지 잡아낸다…확 달라진 버스 기사님들",
       "source": "한국경제",
@@ -215,6 +243,20 @@
       "published": "2026-12-18T17:00:00+09:00"
     },
     {
+      "category": "부동산",
+      "title": "'구미 파크원데시앙', 19일부터 선착순 계약…전매제한 없어",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121892026",
+      "published": "2026-12-18T16:13:29+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "반도체 붐, 이제는 발전소로…삼성물산 싱가포르서 1.9조 수주",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612189205i",
+      "published": "2026-12-18T16:03:25+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "[특징주] 비만치료제 기술이전 기대감?…관련 제약·바이오주 강세 마감(종합)",
       "source": "연합뉴스",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121884597",
       "published": "2026-12-18T11:02:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "현대차그룹, 새만금 AI데이터센터에 10조 투자…3월 착공",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218059400003",
-      "published": "2026-12-18T10:35:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "내년 정책금융 261조원…성장 온기 확산에 8.6조원 증액",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218055300002",
-      "published": "2026-12-18T10:30:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "544가구 모집에 청약은 달랑 52건…경기 분양시장 '비상'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121878706",
-      "published": "2026-12-18T08:51:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "IBK증권 \"SK텔레콤 4분기 적자전환 전망…희망퇴직 비용탓\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218027300008",
-      "published": "2026-12-18T08:18:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "서초구, 양재ICT지구 기업 재산세 3년간 50% 감면",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218024800004",
-      "published": "2026-12-18T08:06:57+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[밤사이 해외뉴스]AI에 밀린 소프트웨어 기업…사모대출 평가손실 200억달러 추정",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612187741i",
-      "published": "2026-12-18T08:04:00+09:00"
     }
   ]
 }
