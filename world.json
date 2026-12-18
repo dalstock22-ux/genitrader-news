@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:08+09:00",
+ "updated": "2026-12-18T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,10 +9,10 @@
    "k": "은행 서비스 중단에 대비하기 위한 5가지 팁"
   },
   {
-   "s": "BBC",
-   "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
-   "k": "엘리자베스 홈즈, 증거 은폐를 이유로 사기 유죄 판결 취소를 요청"
+   "s": "CNN",
+   "t": "American marijuana is illegally invading Europe",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2p1eGRMdmo1bHU4bnFrZ3lDbEllNHQxekpDM0Z1UWtIUWVUR1J3VEFoWTFHR1RSODFnYm5MY0tFZHRMbHFWNkFUZHlkTmF3S2pnTVphd081QUdaeFZWbmlObWM1LXBhV09QR3NmOHVYTEZQaVEyTUhDeE9UeTVPMHN2cHR3a1lC?oc=5",
+   "k": "미국산 마리화나가 유럽에 불법적으로 유입되고 있습니다."
   },
   {
    "s": "BBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "u": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "k": "나이키의 실적, 수년간 지속되는 실적 개선으로 월스트리트의 인내심 시험"
+   "t": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+   "u": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+   "k": "'선행 지표 중 선행 지표'가 내년 이익 성장에 대한 경고 신호를 보내고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Kazakhstan increases exports of grain, flour by 1.9% boosting shipments to Asian countries",
-   "u": "https://tass.com/economy/2237547",
-   "k": "카자흐스탄, 아시아 국가로의 수출을 늘리며 곡물 및 밀가루 수출 1.9% 증가"
+   "t": "Inflation in Belarus stands at seven-year low of 5.5% — prime minister",
+   "u": "https://tass.com/economy/2237577",
+   "k": "벨라루스 인플레이션, 7년 만에 최저치인 5.5% 기록 — 총리"
   },
   {
    "s": "Al Jazeera",
@@ -70,21 +70,21 @@
   },
   {
    "s": "CNA",
-   "t": "Japan to prepare military, industry and civilians for prolonged conflict under new security plan",
-   "u": "https://www.channelnewsasia.com/east-asia/japan-security-prepare-military-civilians-prolonged-conflict-6725141",
-   "k": "일본, 새로운 안보 계획에 따라 장기적 분쟁에 대비해 군, 산업, 민간 부문 준비"
+   "t": "Instarem to shut down consumer business, including Amaze travel card services",
+   "u": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231",
+   "k": "Instarem, Amaze 트래블 카드 서비스를 포함한 소비자 비즈니스 중단 예정"
   },
   {
    "s": "Straits Times",
-   "t": "Qualcomm confirms job cuts amid smartphone chip slump",
-   "u": "https://www.straitstimes.com/business/qualcomm-confirms-job-cuts-amid-smartphone-chip-slump",
-   "k": "퀄컴, 스마트폰 칩 수요 감소로 인한 인력 감축 확인"
+   "t": "India weighs $3.6 billion plan to get airlines to buy locally made smaller jets",
+   "u": "https://www.straitstimes.com/business/india-weighs-3-6-billion-plan-to-get-airlines-to-buy-locally-made-smaller-jets",
+   "k": "인도, 항공사들이 국산 소형 제트기를 구매하도록 하는 36억 달러 규모의 계획 검토 중"
   },
   {
    "s": "Bangkok Post",
-   "t": "Huge backlog remains after national telecom body meeting postponed",
-   "u": "https://www.bangkokpost.com/business/general/3374715/huge-backlog-remains-after-national-telecom-body-meeting-postponed",
-   "k": "국가 통신 기관 회의 연기로 인해 여전히 많은 업무가 지연되고 있음"
+   "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+   "u": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
+   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 퇴색하다"
   },
   {
    "s": "Euronews",
@@ -112,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Iran's economy is under siege, but resisting collapse",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/irans-economy-is-under-siege-but-resisting-collapse/articleshow/136842578.cms",
-   "k": "이란 경제는 위기에 처해 있지만 붕괴는 피하고 있다"
+   "t": "Mercedes-Benz revises ex-showroom prices",
+   "u": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/mercedes-benz-cars-becomes-cheaper-by-rs-65-lakh-locally-made-models-to-cost-more-from-january-1-check-new-ex-showroom-prices/articleshow/136845041.cms",
+   "k": "메르세데스-벤츠, 출고가 조정"
   },
   {
    "s": "CNN",
@@ -123,16 +123,10 @@
    "k": "뉴욕시의회, 마드다니 의원이 지지하는 아마존 배송 관행 관련 법안 통과"
   },
   {
-   "s": "CNN",
-   "t": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RTW5xU05GdGJfRC0xaE41QkR0b3hocHRYUlZzMlVWTHFMZThTS2JTcmVYMUhCQmUyMlRqVUdYamR0eWwyVWcyMTRRLTQ1TG16am5SeXZTSUpkcUEyS0RtZEw0MGFGZjQz?oc=5",
-   "k": "FedEx 조종사들이 조사관들에게 마이애미 활주로에서 비행기가 '미끄러져' 나가는 것을 막을 수 없었다고 진술하며 연휴 여행에 차질이 빚어졌습니다."
-  },
-  {
    "s": "BBC",
-   "t": "Crypto thefts soar past $9bn to new high, researchers say",
-   "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
-   "k": "연구자들에 따르면, 암호화폐 도난 피해액이 90억 달러를 넘어 사상 최고치를 경신했다고 합니다."
+   "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+   "k": "엘리자베스 홈즈, 증거 은폐를 이유로 사기 유죄 판결 취소를 요청"
   },
   {
    "s": "BBC",
@@ -160,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
+   "t": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+   "u": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+   "k": "마이크론 주가가 실적 발표 후 하락하고 AI 관련 주식 전반에 하방 압력을 가하는 이유"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s container market up 6.5% in 11M to 7.1 mln TEU",
-   "u": "https://tass.com/economy/2237537",
-   "k": "러시아 컨테이너 시장, 11개월 동안 6.5% 성장해 710만 TEU 기록"
+   "t": "Kazakhstan increases exports of grain, flour by 1.9% boosting shipments to Asian countries",
+   "u": "https://tass.com/economy/2237547",
+   "k": "카자흐스탄, 아시아 국가로의 수출을 늘리며 곡물 및 밀가루 수출 1.9% 증가"
   },
   {
    "s": "Al Jazeera",
    "t": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
    "u": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
    "k": "미국의 베센트(Bessent)는 달러의 지배력이 지속될 것이라고 말합니다. 그가 아마도 옳은 이유"
+  },
+  {
+   "s": "Arab News",
+   "t": "Silicon Valley-backed property firm bets on Saudi market with plans to nearly double homes",
+   "u": "https://www.arabnews.com/business/silicon-valley-backed-property-firm-bets-on-saudi-market-with-plans-to-nearly-double-homes-3016944",
+   "k": "실리콘밸리의 지원을 받는 부동산 기업, 주택 수를 거의 두 배로 늘릴 계획을 세우며 사우디아라비아 시장에 베팅"
   }
  ]
 }
