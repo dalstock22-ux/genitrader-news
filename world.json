@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:38+09:00",
+ "updated": "2026-12-18T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -30,13 +30,13 @@
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
   },
   {
    "s": "Guardian",
-   "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 문제로 양당의 격렬한 질타에 직면"
+   "t": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "u": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "k": "영국, 주당 100건 이상의 사이버 공격을 받고 있다고 감시 기관이 밝혔다"
   },
   {
    "s": "MarketWatch",
@@ -78,19 +78,19 @@
    "s": "Straits Times",
    "t": "India weighs $3.6 billion plan to get airlines to buy locally made smaller jets",
    "u": "https://www.straitstimes.com/business/india-weighs-3-6-billion-plan-to-get-airlines-to-buy-locally-made-smaller-jets",
-   "k": "인도, 항공사들이 국산 소형 제트기를 구매하도록 하는 36억 달러 규모의 계획 검토 중"
+   "k": "인도, 항공사들이 국내 생산 소형 제트기 구매하도록 하는 36억 달러 규모의 계획 검토 중"
   },
   {
    "s": "Bangkok Post",
    "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
    "u": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
-   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 퇴색하다"
+   "k": "AI 열풍이 냉혹한 현실에 자리를 내주면서 중국 주식의 매력이 감소하고 있습니다."
   },
   {
    "s": "Euronews",
    "t": "Cyberattack on Polish oil giant Orlen disrupts operations in three European countries",
    "u": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
-   "k": "폴란드 석유 대기업 Orlen, 유럽 3개국에서 사이버 공격으로 운영 중단"
+   "k": "폴란드 석유 대기업 Orlen, 3개 유럽 국가에서 사이버 공격으로 운영 중단"
   },
   {
    "s": "MercoPress",
@@ -126,13 +126,13 @@
    "s": "BBC",
    "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
    "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
-   "k": "엘리자베스 홈즈, 증거 은폐를 이유로 사기 유죄 판결 취소를 요청"
+   "k": "엘리자베스 홈즈, 증거 은폐를 이유로 사기 유죄 판결 취소를 요청하다"
   },
   {
    "s": "BBC",
    "t": "Anthropic unveils hundreds of potential biological AI discoveries",
    "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
+   "k": "앤트로픽, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
   },
   {
    "s": "CNBC",
@@ -144,13 +144,13 @@
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "Food insecurity is a serious and existential threat – but our governments are failing us",
+   "u": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
+   "k": "식량 불안정은 심각하고 실존적인 위협이지만, 우리 정부는 우리를 외면하고 있습니다."
   },
   {
    "s": "MarketWatch",
@@ -168,7 +168,7 @@
    "s": "TASS",
    "t": "Kazakhstan increases exports of grain, flour by 1.9% boosting shipments to Asian countries",
    "u": "https://tass.com/economy/2237547",
-   "k": "카자흐스탄, 아시아 국가로의 수출을 늘리며 곡물 및 밀가루 수출 1.9% 증가"
+   "k": "카자흐스탄, 아시아 국가로의 수출 증가로 곡물 및 밀가루 수출 1.9% 증가"
   },
   {
    "s": "Al Jazeera",
@@ -180,7 +180,7 @@
    "s": "Arab News",
    "t": "Silicon Valley-backed property firm bets on Saudi market with plans to nearly double homes",
    "u": "https://www.arabnews.com/business/silicon-valley-backed-property-firm-bets-on-saudi-market-with-plans-to-nearly-double-homes-3016944",
-   "k": "실리콘밸리의 지원을 받는 부동산 기업, 주택 수를 거의 두 배로 늘릴 계획을 세우며 사우디아라비아 시장에 베팅"
+   "k": "실리콘밸리의 지원을 받는 부동산 회사가 주택 수를 거의 두 배로 늘릴 계획을 세우며 사우디아라비아 시장에 베팅하다"
   }
  ]
 }
