@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:38:22+09:00",
+  "updated": "2026-12-19T01:08:12+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,34 @@
   "items": [
     {
       "category": "해외시장",
+      "title": "35살에 심장질환 앓던 침팬지…세계 최초 '기적의 수술'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121898017",
+      "published": "2026-12-18T23:16:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 日 홋카이도 인근 해역서 규모 7.2 지진 발생",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121897947",
+      "published": "2026-12-18T22:21:49+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218176200002",
+      "published": "2026-12-18T22:10:25+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "연봉 8000만원 남편 두고…4000만원 버는 아내 카드 쓴 이유 [연말정산의 고수]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120245736",
+      "published": "2026-12-18T22:00:01+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "SNS 역기능? 뇌종양 투병 10대 영상 도용해 3000만원 챙긴 일당",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121897447",
@@ -89,11 +117,25 @@
       "published": "2026-12-18T17:38:31+09:00"
     },
     {
+      "category": "부동산",
+      "title": "대우건설, 3.2조 파푸아뉴기니 LNG 플랜트 수주",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121895271",
+      "published": "2026-12-18T17:38:13+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "효성티앤에스, 영국 2위 ATM 운영업체 2천514억원에 인수",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218156100003",
       "published": "2026-12-18T17:38:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "핵심 기능·권한 다 가져온 英리즈…청사 간판만 옮겨온 달링턴",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121894641",
+      "published": "2026-12-18T17:32:39+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121775167",
       "published": "2026-12-17T22:58:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75%",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121774897",
-      "published": "2026-12-17T22:18:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] 영국 기준금리 연 4%로 동결",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121774597",
-      "published": "2026-12-17T21:04:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261217186300017",
-      "published": "2026-12-17T20:53:59+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "청동 절도 기승…3400만원어치 '묘지 명판까지 떼어 가'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121774067",
-      "published": "2026-12-17T19:57:41+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "뉴라이즌, UNIST에 청년 창업 발전 기금 5천만원 기탁",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261217180900057",
-      "published": "2026-12-17T19:10:47+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "2041년까지 中 자동차 못 팔게 한다…美 상원 만장일치 통과 [이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612177387i",
-      "published": "2026-12-17T19:02:33+09:00"
     }
   ]
 }
