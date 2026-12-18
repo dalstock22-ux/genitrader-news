@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:08+09:00",
+ "updated": "2026-12-19T01:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
-   "k": "규제 당국, 건설사 카르텔이 학교와 병원에 과도한 비용을 청구했다고 밝혀"
+   "t": "We have never seen this many cyber-attacks. This is why they're happening",
+   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
   },
   {
    "s": "BBC",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "AI could affect over 60% of jobs — Russian deputy PM",
-   "u": "https://tass.com/economy/2238081",
-   "k": "러시아 부총리, AI가 60% 이상의 일자리에 영향을 미칠 수 있다고 밝혀"
+   "t": "Russian Energy Ministry suggests keeping current transport tariff for coal companies",
+   "u": "https://tass.com/economy/2238109",
+   "k": "러시아 에너지부, 석탄 기업에 대한 현행 운송 요금 유지 제안"
   },
   {
    "s": "Al Jazeera",
@@ -124,9 +124,9 @@
   },
   {
    "s": "BBC",
-   "t": "We have never seen this many cyber-attacks. This is why they're happening",
-   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
+   "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
+   "k": "규제 당국, 건설사 카르텔이 학교와 병원에 과도한 비용을 청구했다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -160,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Thailand interested in importing Russian LNG, companies in talks — Russian ambassador",
-   "u": "https://tass.com/politics/2238073",
-   "k": "태국, 러시아산 LNG 수입에 관심... 양국 기업 간 협상 진행 중 — 러시아 대사"
+   "t": "Russia’s unemployment rate at low of 2.2%, youth unemployment at around 5% — Putin",
+   "u": "https://tass.com/politics/2238105",
+   "k": "러시아의 실업률은 2.2%로 낮고, 청년 실업률은 약 5% — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
@@ -171,16 +171,16 @@
    "k": "시리아 내 평화유지군에 대한 이스라엘의 공격: 지금까지의 조사 결과"
   },
   {
-   "s": "Arab News",
-   "t": "India targets Arab markets with new medical tourism platform",
-   "u": "https://www.arabnews.com/world/india-targets-arab-markets-with-new-medical-tourism-platform-3016960",
-   "k": "인도, 새로운 의료 관광 플랫폼으로 아랍 시장 공략"
-  },
-  {
    "s": "CNA",
    "t": "Love of learning or means to a living? Universities navigate changing school-to-work pathways in the age of AI",
    "u": "https://www.channelnewsasia.com/cna-insider/big-read/university-ai-education-graduates-job-skills-6722731",
    "k": "학문의 즐거움인가, 생계 수단인가? 대학은 AI 시대에 변화하는 학교에서 직장으로의 진로를 탐색합니다."
+  },
+  {
+   "s": "Straits Times",
+   "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
+   "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
+   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   }
  ]
 }
