@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:08+09:00",
+ "updated": "2026-12-18T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -52,15 +52,15 @@
   },
   {
    "s": "Moscow Times",
-   "t": "EU Eases Banking Restrictions for Russians Lawfully in the Bloc Without Residence Permits",
-   "u": "https://www.themoscowtimes.com/2026/12/17/eu-eases-banking-restrictions-for-russians-lawfully-in-the-bloc-without-a812556",
-   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 제한 완화"
+   "t": "Russian Central Bank Holds Key Rate at 14%, Warns of Possible Hikes",
+   "u": "https://www.themoscowtimes.com/2026/12/18/russian-central-bank-holds-key-rate-at-14-warns-of-possible-hikes-a812565",
+   "k": "러시아 중앙은행, 기준금리 14% 동결 및 금리 인상 가능성 경고"
   },
   {
    "s": "TASS",
-   "t": "Europe sets new all-time daily record for LNG imports",
-   "u": "https://tass.com/economy/2237719",
-   "k": "유럽, LNG 수입량 일일 기준 사상 최고치 경신"
+   "t": "Huawei plans to double AI chip shipments in 2027 — Reuters",
+   "u": "https://tass.com/economy/2237743",
+   "k": "화웨이, 2027년 AI 칩 출하량 2배로 늘릴 계획 — 로이터 통신"
   },
   {
    "s": "Al Jazeera",
@@ -70,21 +70,21 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment: Executive",
-   "u": "https://www.arabnews.com/business/saudi-arabia-moving-toward-full-scale-ai-deployment-as-aws-expands-cloud-investment-executive-3013740",
-   "k": "AWS가 클라우드 투자를 확대함에 따라 사우디아라비아는 본격적인 AI 도입을 추진하고 있음 - 임원"
+   "t": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment, executive confirms",
+   "u": "https://www.arabnews.com/business/saudi-arabia-moving-toward-full-scale-ai-deployment-as-aws-expands-cloud-investment-executive-confirms-3013740",
+   "k": "AWS가 클라우드 투자를 확대함에 따라 사우디아라비아가 본격적인 AI 도입에 나서는 것으로 확인"
   },
   {
    "s": "CNA",
-   "t": "AI boom fuels stronger Dutch economic growth, central bank says",
-   "u": "https://www.channelnewsasia.com/business/ai-boom-fuels-stronger-dutch-economic-growth-central-bank-says-6725436",
-   "k": "네덜란드 중앙은행, AI 붐이 네덜란드 경제 성장을 더욱 가속화하고 있다고 밝혀"
+   "t": "Bitcoin likely to remain subdued next year after a painful 2026",
+   "u": "https://www.channelnewsasia.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-6725506",
+   "k": "비트코인은 고통스러운 2026년 이후 내년에도 부진할 것으로 예상됩니다."
   },
   {
    "s": "Straits Times",
-   "t": "Too ‘Scottish’ to be Canadian? Whisky maker loses bid to register Dunrobin trademark in Singapore",
-   "u": "https://www.straitstimes.com/business/too-scottish-to-be-canadian-whisky-maker-loses-bid-to-register-dunrobin-trademark-in-singapore",
-   "k": "캐나다 제품이 되기에는 너무 '스코틀랜드적'인가요? 위스키 제조업체, 싱가포르에서 던로빈 상표 등록 신청 실패"
+   "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
+   "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
+   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   },
   {
    "s": "Bangkok Post",
@@ -94,15 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
-   "u": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
-   "k": "미국 의회, 막바지 수정으로 메르세데스-벤츠에 유리한 15년 중국산 자동차 수입 금지안 지지"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
-   "u": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "우루과이, 메르코수르 외부에서 진행되는 브라질-캐나다 무역 협상에 환영의 뜻 표명"
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
+   "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
+   "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -160,15 +154,15 @@
   },
   {
    "s": "Moscow Times",
-   "t": "EU Adopts 22nd Package of Sanctions Against Russia",
-   "u": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551",
-   "k": "EU, 러시아에 대한 22차 제재 패키지 채택"
+   "t": "EU Eases Banking Restrictions for Russians Lawfully in the Bloc Without Residence Permits",
+   "u": "https://www.themoscowtimes.com/2026/12/17/eu-eases-banking-restrictions-for-russians-lawfully-in-the-bloc-without-a812556",
+   "k": "EU, 거주 허가 없이 합법적으로 EU에 거주하는 러시아인에 대한 은행 제한 완화"
   },
   {
    "s": "TASS",
-   "t": "MOEX Index resumes gains after decline following Bank of Russia’s key rate decision",
-   "u": "https://tass.com/economy/2237703",
-   "k": "러시아 중앙은행의 기준금리 결정에 따른 하락 후 MOEX 지수가 다시 상승세를 보이고 있습니다."
+   "t": "Malicious AI use could threaten Russia’s cybersecurity, officials warn",
+   "u": "https://tass.com/economy/2237727",
+   "k": "러시아 정부 관계자들, 악의적인 AI 사용이 러시아의 사이버 보안을 위협할 수 있다고 경고"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +175,12 @@
    "t": "Iran warns over high gas consumption, extends online classes amid shortages",
    "u": "https://www.arabnews.com/middle-east/iran-warns-over-high-gas-consumption-extends-online-classes-amid-shortages-3016946",
    "k": "이란, 가스 소비량 증가에 대한 경고 및 부족 사태 속 온라인 수업 연장"
+  },
+  {
+   "s": "CNA",
+   "t": "AI boom fuels stronger Dutch economic growth, central bank says",
+   "u": "https://www.channelnewsasia.com/business/ai-boom-fuels-stronger-dutch-economic-growth-central-bank-says-6725436",
+   "k": "네덜란드 중앙은행, AI 붐이 네덜란드 경제 성장을 더욱 가속화하고 있다고 밝혀"
   }
  ]
 }
