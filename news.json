@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:11:48+09:00",
+  "updated": "2026-12-18T21:38:22+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "SNS 역기능? 뇌종양 투병 10대 영상 도용해 3000만원 챙긴 일당",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121897447",
+      "published": "2026-12-18T20:43:15+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "BNK경남은행장에 김태한 연임…BNK시스템 대표에 배진호",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218173400051",
+      "published": "2026-12-18T20:25:53+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"딸이 성인용품 추천해줘\"…영부인 '자식 자랑'에 쓴소리",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121897197",
+      "published": "2026-12-18T20:25:05+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218171000008",
+      "published": "2026-12-18T19:54:28+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "깜빡 조는 것까지 잡아낸다…확 달라진 버스 기사님들",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121895091",
+      "published": "2026-12-18T17:44:38+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "위례과천선·CTX 민자철도사업 본격화…내년 상반기 우선협상",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612189548i",
+      "published": "2026-12-18T17:38:31+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "효성티앤에스, 영국 2위 ATM 운영업체 2천514억원에 인수",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612177387i",
       "published": "2026-12-17T19:02:33+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "백화점 한 곳서 4조 벌었다…정유경의 '승부수' 통했다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121771451",
-      "published": "2026-12-17T18:33:49+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261217176100002",
-      "published": "2026-12-17T18:31:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261217175400002",
-      "published": "2026-12-17T18:07:20+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "정상회담 하루 뒤…\"美中 무역휴전 연장\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121772401",
-      "published": "2026-12-17T18:07:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "택시 불렀는데 기사님이 없다?…2년 뒤 달라질 출퇴근 풍경",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121771761",
-      "published": "2026-12-17T17:58:46+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "EU, 한국 車부품 '유럽산 인정' 이틀 만에 급제동…수출 타격 우려",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121771811",
-      "published": "2026-12-17T17:57:00+09:00"
     }
   ]
 }
