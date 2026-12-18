@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-19T07:08+09:00",
+ "updated": "2026-12-19T07:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Who are the key figures implicated in the Nvidia scandal?",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
+   "k": "Nvidia 스캔들에 연루된 핵심 인물은 누구인가요?"
+  },
   {
    "s": "BBC",
    "t": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -16,14 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-  },
-  {
-   "s": "CNBC",
-   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
+   "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "k": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락"
   },
   {
    "s": "Guardian",
@@ -50,9 +51,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-   "u": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-   "k": "미국, 메가스피드 자회사 등 47개 기업을 거래 블랙리스트에 추가"
+   "t": "US government to extend Trump tariff refunds to small importers",
+   "u": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -66,9 +66,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
-   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
-   "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
+   "t": "Stocks close higher for third day, but Micron weighs on chip rally",
+   "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
   },
   {
    "s": "Euronews",
@@ -101,6 +100,12 @@
    "k": "미국에서 한 주 동안 141건의 AI 사이버 공격 신고가 접수되는 등 AI 사이버 공격이 급증하고 있습니다."
   },
   {
+   "s": "CNN",
+   "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
+   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
+  },
+  {
    "s": "BBC",
    "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
@@ -108,15 +113,14 @@
   },
   {
    "s": "CNBC",
-   "t": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-   "u": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-   "k": "트럼프 대통령이 온타리오호를 '미국호'로 개명한 것을 취소하려는 소송 제기"
+   "t": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
   },
   {
    "s": "CNBC",
-   "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
+   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
   },
   {
    "s": "Guardian",
@@ -143,9 +147,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-   "u": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-   "k": "드론, 무기 수출: 일본의 새로운 국가 안보 전략에는 무엇이 포함되어 있나요?"
+   "t": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+   "u": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+   "k": "미국, 메가스피드 자회사 등 47개 기업을 거래 블랙리스트에 추가"
   },
   {
    "s": "Arab News",
@@ -161,21 +165,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
-   "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
-   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
+   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
+   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
+   "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
   },
   {
    "s": "Euronews",
    "t": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
    "u": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
    "k": "미국 의회, 막바지 수정으로 메르세데스-벤츠에 유리한 15년 중국산 자동차 수입 금지안 지지"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
-   "u": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "우루과이, 메르코수르 외부에서 진행되는 브라질-캐나다 무역 협상에 환영의 뜻 표명"
   }
  ]
 }
