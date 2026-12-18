@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:08+09:00",
+ "updated": "2026-12-19T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,15 +46,15 @@
   },
   {
    "s": "TASS",
-   "t": "Houthis launch attacks on Saudi Arabia’s energy sites — military spokesman",
-   "u": "https://tass.com/world/2238117",
-   "k": "후티 반군, 사우디아라비아 에너지 시설 공격 개시 — 군 대변인"
+   "t": "Russia-Thailand trade turnover expected to exceed $2 bln this year — ambassador",
+   "u": "https://tass.com/politics/2238127",
+   "k": "러시아-태국 교역액, 올해 20억 달러 초과 예상 — 주태국 러시아 대사"
   },
   {
    "s": "Al Jazeera",
-   "t": "Al Jazeera tracks growth of Israeli weapons factories overseas",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
-   "k": "알자지라, 해외 이스라엘 무기 공장의 증가 추적"
+   "t": "Belgian forgery investigators seize thousands of artworks",
+   "u": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+   "k": "벨기에 위조품 수사관들이 수천 점의 예술품을 압수하다"
   },
   {
    "s": "Arab News",
@@ -64,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
-   "u": "https://www.channelnewsasia.com/business/brazils-data-centers-face-15-billion-in-lost-investments-over-tax-incentive-delays-6726071",
-   "k": "브라질 데이터 센터, 세제 혜택 지연으로 150억 달러의 투자 손실에 직면"
+   "t": "Hull being investigated by football regulator over stadium security disclosure",
+   "u": "https://www.channelnewsasia.com/sport/hull-being-investigated-football-regulator-over-stadium-security-disclosure-6726116",
+   "k": "헐 시티, 경기장 보안 정보 공개로 축구 규제 기관의 조사 대상이 되다"
   },
   {
    "s": "Straits Times",
@@ -106,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Bitcoin to $25K? Bulls beware, experts warn",
-   "u": "https://economictimes.indiatimes.com/world/business/bitcoin-crash-warning-why-kevin-oleary-and-peter-schiff-predict-btc-usd-price-could-fall-to-25000-regulatory-delays-quantum-fears-etf-risks-and-other-key-reasons-explained/articleshow/136855020.cms",
-   "k": "비트코인 가격이 25,000달러에 이를까요? 전문가들이 강세론자들에게 주의를 당부합니다."
+   "t": "Palantir stock jumps 5%: Can PLTR hit a new high?",
+   "u": "https://economictimes.indiatimes.com/world/business/palantir-stock-jumps-5-will-pltr-hit-a-new-52-week-high-today-after-jpmorgan-names-it-a-top-2027-tech-stock-pick/articleshow/136858939.cms",
+   "k": "팔란티어 주가 5% 급등: PLTR, 사상 최고치를 경신할 수 있을까?"
   },
   {
    "s": "CNN",
@@ -124,15 +124,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "k": "마이크론, AI 구축에 대한 연말 확신 제공. 하지만 여전히 회의적인 시각 존재"
-  },
-  {
-   "s": "CNBC",
-   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
+   "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "k": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락"
   },
   {
    "s": "Guardian",
@@ -154,21 +148,21 @@
   },
   {
    "s": "TASS",
-   "t": "Russian Energy Ministry suggests keeping current transport tariff for coal companies",
-   "u": "https://tass.com/economy/2238109",
-   "k": "러시아 에너지부, 석탄 기업에 대한 현행 운송 요금 유지 제안"
+   "t": "Russneft to produce 5.7 mln tons of oil, 2 bln cubic meters of gas in 2026",
+   "u": "https://tass.com/economy/2238125",
+   "k": "루스네프트, 2026년 석유 570만 톤, 가스 20억 세제곱미터 생산 예정"
   },
   {
    "s": "Al Jazeera",
-   "t": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-   "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-   "k": "시리아 내 평화유지군에 대한 이스라엘의 공격: 지금까지의 조사 결과"
+   "t": "Al Jazeera tracks growth of Israeli weapons factories overseas",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
+   "k": "알자지라, 해외 이스라엘 무기 공장의 증가 추적"
   },
   {
    "s": "CNA",
-   "t": "Women's World Cup ticket sales pass 1 million mark",
-   "u": "https://www.channelnewsasia.com/sport/womens-world-cup-ticket-sales-pass-1-million-mark-6725996",
-   "k": "여자 월드컵 티켓 판매량 100만 장 돌파"
+   "t": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "u": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101",
+   "k": "Microsoft, NSA의 AI 위협 경고 후 양자 후 암호화 개편 속도 높여"
   },
   {
    "s": "Straits Times",
@@ -181,6 +175,12 @@
    "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
    "u": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
    "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 퇴색하다"
+  },
+  {
+   "s": "Euronews",
+   "t": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
+   "u": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
+   "k": "미국 의회, 막바지 수정으로 메르세데스-벤츠에 유리한 15년 중국산 자동차 수입 금지안 지지"
   }
  ]
 }
