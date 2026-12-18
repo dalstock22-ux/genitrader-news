@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:02:03+09:00",
+  "updated": "2026-12-18T16:08:07+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[특징주] 비만치료제 기술이전 기대감?…관련 제약·바이오주 강세 마감(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218074951008",
+      "published": "2026-12-18T16:00:43+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "양주시, 고용노동부 산재 예방 지방정부 우수기관 선정",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218130100060",
+      "published": "2026-12-18T15:57:30+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "하루 11시간 일하던 가장의 죽음…15세 가해자 석방에 '시끌'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121891717",
+      "published": "2026-12-18T15:51:38+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "토허구역 6개월 연장…전셋값 96주째 오르는데 '실거주 2년' 그대로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612189118i",
+      "published": "2026-12-18T15:32:03+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "1355가구 구미 파크원 데시앙, 오는 19일 선착순 계약",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612189110i",
+      "published": "2026-12-18T15:30:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "“시총 1위에 투자했더니 수익률 13분의 1”…초대형주 투자의 함정",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612188953i",
+      "published": "2026-12-18T15:07:54+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "국고채 금리 일제히 상승…3년물 장중 연 3.549%",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121770231",
       "published": "2026-12-17T17:28:37+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "용인 마평~원삼 구간 국지도 57호선 개량 사업 가시화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261217146800061",
-      "published": "2026-12-17T16:02:20+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "울산시, 현대차 울산공장 미준공 산단 80만㎡ 준공 절차 돌입",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261217146200057",
-      "published": "2026-12-17T16:02:16+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 재무장관 \"Fed, 백미러만 본다\"…과잉 긴축 경계 목소리",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121765277",
-      "published": "2026-12-17T15:08:03+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "10센트 동전보다 가볍다…美 로키산맥서 신종 땃쥐 발견",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612175690i",
-      "published": "2026-12-17T15:06:48+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'145억→432억'…원빈·이나영 부부 빌딩, 287억 뛰었다 [집코노미-핫!부동산]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121763157",
-      "published": "2026-12-17T14:28:29+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"72억 아파트가 58억에\"…서울 집값 '하락 도미노' 시작되나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121760076",
-      "published": "2026-12-17T14:00:00+09:00"
     }
   ]
 }
