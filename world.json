@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:08+09:00",
+ "updated": "2026-12-19T00:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,15 +22,15 @@
   },
   {
    "s": "CNBC",
-   "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
+   "t": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "k": "항공사들이 향후 수년간의 수익을 창출하기 위해 그 어느 때보다 부유층에 집중하고 있습니다."
   },
   {
    "s": "CNBC",
-   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
+   "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
   },
   {
    "s": "Guardian",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-   "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-   "k": "시리아 내 평화유지군에 대한 이스라엘의 공격: 지금까지의 조사 결과"
+   "t": "Al Jazeera tracks growth of Israeli weapons factories overseas",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
+   "k": "알자지라, 해외 이스라엘 무기 공장의 증가 추적"
   },
   {
    "s": "Arab News",
@@ -136,15 +136,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-   "u": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-   "k": "Anthropic이 나스닥 100에 편입될 예정입니다. 주식에 대한 수요가 있을 것으로 예상됩니다."
+   "t": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+   "u": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+   "k": "시장이 사상 최고 수준의 옵션 만기를 향해 나아가면서 1929년과 오싹할 정도로 유사한 모습이 나타나고 있습니다."
   },
   {
    "s": "CNBC",
-   "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
+   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
   },
   {
    "s": "Guardian",
@@ -171,16 +171,16 @@
    "k": "푸틴 대통령, 전체 수입 구조 평가 명령"
   },
   {
+   "s": "Al Jazeera",
+   "t": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+   "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+   "k": "시리아 내 평화유지군에 대한 이스라엘의 공격: 지금까지의 조사 결과"
+  },
+  {
    "s": "Arab News",
    "t": "Preventing an AI apocalypse",
    "u": "https://www.arabnews.com/opinion/preventing-an-ai-apocalypse-3016798",
    "k": "AI 종말 방지"
-  },
-  {
-   "s": "CNA",
-   "t": "I feared motherhood would mean giving up my business. Instead, it changed what success meant to me",
-   "u": "https://www.channelnewsasia.com/cna-insider/voices/motherhood-work-business-ambition-success-entrepreneur-6633286",
-   "k": "저는 엄마가 되면 제 사업을 포기해야 할 거라고 생각했습니다. 오히려 성공에 대한 제 생각이 바뀌었습니다."
   }
  ]
 }
