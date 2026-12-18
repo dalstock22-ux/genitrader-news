@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:38+09:00",
+ "updated": "2026-12-18T12:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "CNN",
    "t": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RTW5xU05GdGJfRC0xaE41QkR0b3hocHRYUlZzMlVWTHFMZThTS2JTcmVYMUhCQmUyMlRqVUdYamR0eWwyVWcyMTRRLTQ1TG16am5SeXZTSUpkcUEyS0RtZEw0MGFGZjQz?oc=5",
-   "k": "FedEx 조종사들이 조사관들에게 마이애미 활주로에서 비행기가 '미끄러져' 나가는 것을 막을 수 없었다고 진술하며 연휴 여행에 차질이 빚어졌습니다."
+   "k": "FedEx 조종사들이 조사관들에게 마이애미에서 활주로를 '벗어나' 활주로 밖으로 '미끄러지는' 것을 막을 수 없었다고 진술하면서 연휴 여행에 차질이 발생했습니다."
   },
   {
    "s": "BBC",
@@ -36,13 +36,13 @@
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
   },
   {
    "s": "Guardian",
    "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
    "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 문제로 양당의 격렬한 질타에 직면"
+   "k": "앨리스 황(Alice Huang) 임원이 엔비디아 스캔들로 기소될 것으로 예상된다고 럿닉(Lutnick)이 밝혔습니다."
   },
   {
    "s": "MarketWatch",
@@ -60,13 +60,13 @@
    "s": "TASS",
    "t": "Serbia's API Bank to challenge inclusion in EU's 22nd anti-Russian sanctions package",
    "u": "https://tass.com/economy/2237449",
-   "k": "세르비아 API 은행, EU의 22차 대러시아 제재 대상 포함에 이의 제기"
+   "k": "세르비아의 API Bank, EU의 22차 대러시아 제재 대상 포함에 이의 제기"
   },
   {
    "s": "Al Jazeera",
-   "t": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
-   "u": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
-   "k": "짐바브웨 다이아몬드 위기로 인해 노동자들은 임금을 받지 못하고 가족들은 어려움을 겪고 있습니다."
+   "t": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+   "u": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+   "k": "패널, 앤디 오글스를 '부풀려진' 자금 문제로 미국 법무부에 고발"
   },
   {
    "s": "Arab News",
@@ -120,13 +120,13 @@
    "s": "Economic Times",
    "t": "Trump's immigration reshapes US population growth",
    "u": "https://economictimes.indiatimes.com/nri/latest-updates/us-population-grew-at-record-slow-rate-amid-trumps-immigration-crackdown/articleshow/136837616.cms",
-   "k": "트럼프의 이민 정책이 미국 인구 증가 추세를 바꾸다"
+   "k": "트럼프의 이민 정책이 미국 인구 증가에 미치는 영향"
   },
   {
    "s": "CNN",
    "t": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
-   "k": "엔비디아에 대한 우려가 완화되고 AI 거래에 대한 신뢰가 회복되면서 월스트리트 주가가 상승했습니다."
+   "k": "럿닉 청문회에서 '결정적 증거'가 나오지 않자 엔비디아가 미국 주식을 끌어올렸습니다."
   },
   {
    "s": "BBC",
@@ -138,25 +138,25 @@
    "s": "BBC",
    "t": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
    "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "k": "미국 상무부 장관, 격렬한 청문회에서 엔비디아 칩이 중국으로 유입되는 것에 대한 비난을 거부"
+   "k": "루트닉, 격렬한 청문회에서 엔비디아 칩 밀수 혐의를 부인하며 사퇴 요구에 직면"
   },
   {
    "s": "CNBC",
    "t": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
    "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-   "k": "Micron의 실적 호조와 전망 상향 조정만으로는 충분하지 않았습니다. 주가에 영향을 미치는 요인과 이에 대한 우리의 생각"
+   "k": "Micron의 실적 호조와 전망 상향 조정만으로는 충분하지 않았습니다. 주가에 영향을 미치는 요인과 이에 대한 당사의 견해"
   },
   {
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
+   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+   "k": "노동당이 마침내 에너지 비용 절감을 진지하게 고려하기 시작했습니다. 이제야 제대로 | 닐스 프랫리"
   },
   {
    "s": "MarketWatch",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-   "u": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-   "k": "패널, 앤디 오글스를 '부풀려진' 자금 문제로 미국 법무부에 고발"
+   "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "k": "이란 전쟁 실시간 속보: 호르무즈에서 하루 동안 유조선 8척이 공격을 받아 사상 최대 피해 기록"
   }
  ]
 }
