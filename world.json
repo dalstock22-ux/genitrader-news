@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:08+09:00",
+ "updated": "2026-12-18T11:36+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,8 @@
   },
   {
    "s": "BBC",
-   "t": "Amazon versus Walmart – the race for faster delivery",
-   "u": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
-   "k": "아마존 대 월마트 – 더 빠른 배송을 위한 경쟁"
+   "t": "Crypto thefts soar past $9bn to new high, researchers say",
+   "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o"
   },
   {
    "s": "BBC",
@@ -28,9 +27,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-   "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-   "k": "Micron의 실적 호조와 전망 상향 조정만으로는 충분하지 않았습니다. 주가에 영향을 미치는 요인과 이에 대한 우리의 생각"
+   "t": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "u": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "k": "일본 핵심 인플레이션, 1년 만에 최고치로 급등... 시장은 일본은행의 결정에 촉각"
   },
   {
    "s": "CNBC",
@@ -76,21 +75,13 @@
   },
   {
    "s": "CNA",
-   "t": "Singapore to strengthen 'AI Commons' in region as ASEAN chair: PM Wong",
-   "u": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516",
-   "k": "싱가포르, 아세안 의장국으로서 지역 내 'AI 커먼즈' 강화할 것 - 총리 웡"
+   "t": "Rayson jumps 44% in Hong Kong debut after $128 million IPO",
+   "u": "https://www.channelnewsasia.com/business/rayson-jumps-44-in-hong-kong-debut-after-128-million-ipo-6724586"
   },
   {
    "s": "Straits Times",
-   "t": "Britain prepares for a more frugal Christmas this year",
-   "u": "https://www.straitstimes.com/business/britain-prepares-for-a-more-frugal-christmas-this-year",
-   "k": "영국, 올해는 더 검소한 크리스마스를 준비하다"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "AI, cybersecurity lead list of rising business sectors",
-   "u": "https://www.bangkokpost.com/business/general/3374305/ai-cybersecurity-lead-list-of-rising-business-sectors",
-   "k": "AI, 사이버 보안이 떠오르는 비즈니스 부문 목록의 선두를 차지하다"
+   "t": "Anthropic offers US$100 million in grants to help prove hundreds of biology ‘conjectures’",
+   "u": "https://www.straitstimes.com/business/anthropic-offers-us100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures"
   },
   {
    "s": "Euronews",
@@ -130,9 +121,9 @@
   },
   {
    "s": "BBC",
-   "t": "Why some cyclists run red lights - and what could stop them",
-   "u": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
-   "k": "일부 자전거 이용자가 신호를 위반하는 이유와 이를 막을 수 있는 방법"
+   "t": "Amazon versus Walmart – the race for faster delivery",
+   "u": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+   "k": "아마존 대 월마트 – 더 빠른 배송을 위한 경쟁"
   },
   {
    "s": "BBC",
@@ -142,9 +133,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "u": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "k": "일본 핵심 인플레이션, 1년 만에 최고치로 급등... 시장은 일본은행의 결정에 촉각"
+   "t": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+   "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "k": "Micron의 실적 호조와 전망 상향 조정만으로는 충분하지 않았습니다. 주가에 영향을 미치는 요인과 이에 대한 우리의 생각"
   },
   {
    "s": "CNBC",
@@ -181,6 +172,11 @@
    "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
    "k": "이란 전쟁 실시간 속보: 호르무즈에서 하루 동안 유조선 8척이 공격을 받아 피해 규모가 역대 최대를 기록했습니다."
+  },
+  {
+   "s": "Arab News",
+   "t": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+   "u": "https://www.arabnews.com/world/commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip-sales-in-combative-senate-hearing-3016921"
   }
  ]
 }
