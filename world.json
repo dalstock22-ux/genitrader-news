@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-18T09:38+09:00",
+ "updated": "2026-12-18T10:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
+   "k": "엔비디아에 대한 우려가 완화되고 AI 거래에 대한 신뢰가 회복되면서 월스트리트 주가가 상승했습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RTW5xU05GdGJfRC0xaE41QkR0b3hocHRYUlZzMlVWTHFMZThTS2JTcmVYMUhCQmUyMlRqVUdYamR0eWwyVWcyMTRRLTQ1TG16am5SeXZTSUpkcUEyS0RtZEw0MGFGZjQz?oc=5",
+   "k": "FedEx 조종사들이 조사관들에게 마이애미 활주로에서 비행기가 '미끄러져' 나가는 것을 막을 수 없었다고 진술하며 연휴 여행에 차질이 빚어졌습니다."
+  },
   {
    "s": "BBC",
    "t": "Amazon versus Walmart – the race for faster delivery",
@@ -10,9 +22,9 @@
   },
   {
    "s": "BBC",
-   "t": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "k": "미국 상무부 장관, 격렬한 청문회에서 엔비디아 칩이 중국으로 유입되는 것에 대한 비난을 거부"
+   "t": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
   },
   {
    "s": "CNBC",
@@ -35,7 +47,8 @@
   {
    "s": "MarketWatch",
    "t": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-   "u": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "k": "Micron의 호황기 실적 전망은 과거의 일이 될 수 있으며, 주가는 압박을 받고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,7 +65,8 @@
   {
    "s": "Al Jazeera",
    "t": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-   "u": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+   "k": "패널, 앤디 오글스를 '부풀려진' 자금 문제로 미국 법무부에 고발"
   },
   {
    "s": "Arab News",
@@ -62,14 +76,21 @@
   },
   {
    "s": "CNA",
-   "t": "Japan's core consumer inflation jumps in November",
-   "u": "https://www.channelnewsasia.com/business/japans-core-consumer-inflation-jumps-in-november-6724371",
-   "k": "일본의 핵심 소비자 물가 상승률, 11월에 급등"
+   "t": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+   "u": "https://www.channelnewsasia.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-2023-6724466",
+   "k": "일본은행의 금리 인상을 앞두고 엔화 가치가 하락하며, 달러화는 2023년 이후 최고의 상승세를 보이고 있습니다."
+  },
+  {
+   "s": "Straits Times",
+   "t": "Micron flags pressure on chip demand from export controls, China weakness",
+   "u": "https://www.straitstimes.com/business/micron-flags-pressure-on-chip-demand-from-export-controls-china-weakness",
+   "k": "마이크론, 수출 통제 및 중국 경기 침체로 인한 칩 수요 감소 우려"
   },
   {
    "s": "Bangkok Post",
    "t": "KGI highlights transport sector growth drivers",
-   "u": "https://www.bangkokpost.com/business/general/3374530/kgi-highlights-transport-sector-growth-drivers"
+   "u": "https://www.bangkokpost.com/business/general/3374530/kgi-highlights-transport-sector-growth-drivers",
+   "k": "KGI, 운송 부문 성장 동력 강조"
   },
   {
    "s": "Euronews",
@@ -91,15 +112,27 @@
   },
   {
    "s": "SCMP",
-   "t": "Bessent renews push to cut US pharmaceutical reliance on China despite industry pushback",
-   "u": "https://www.scmp.com/business/china-business/article/3378511/bessent-renews-push-cut-us-pharmaceutical-reliance-china-despite-industry-pushback",
-   "k": "베센트, 업계의 반발에도 불구하고 중국에 대한 미국 제약 산업의 의존도를 낮추기 위한 노력 재개"
+   "t": "China, Poland central banks lead purchases of gold even as some nations offload reserves",
+   "u": "https://www.scmp.com/business/commodities/article/3378504/china-poland-central-banks-lead-purchases-gold-even-some-nations-offload-reserves",
+   "k": "일부 국가가 금 보유고를 매각하는 와중에도 중국과 폴란드 중앙은행이 금 매수를 주도하고 있다."
   },
   {
    "s": "Economic Times",
    "t": "GPT-6.3 Astra fuelling AI doomsday fears",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/openais-gpt-6-3-astra-fuelling-ai-doomsday-fears-chatgpts-new-ai-model-can-diagnose-car-problems-build-3d-worlds-and-guess-phone-passwords-check-price-features-and-more/articleshow/136831819.cms",
    "k": "GPT-6.3 Astra가 AI 종말론적 두려움을 불러일으키다"
+  },
+  {
+   "s": "CNN",
+   "t": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
+   "k": "우마르 크렘레프: EU, 트럼프 주니어의 결혼식 축하연 자금 지원에 도움을 준 러시아 사업가에 제재 가함"
+  },
+  {
+   "s": "CNN",
+   "t": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3V4YlZBVDYxUGFIR2JHWVVXd1hobl9RbVlINzN3YnFVamwxVi1xRGtuX3hIUXZnOVVyVHlHMjhRTHZ2Nnh5QmRYNU5yaUZfSER3ajNHOVEybmhmWGVIdElSREU5REcyOTN4WDFOY3k2MkN4OWMzWWUyX3M3eG5KbkpXaE9ReHpfVWZtUVIxZGFTZW1aZ09CMWY1NmJLY0s3YzYydA?oc=5",
+   "k": "캐나다, AI 기반 사이버 공격에 대한 경고와 함께 긴급 체크리스트 발표"
   },
   {
    "s": "BBC",
@@ -109,9 +142,9 @@
   },
   {
    "s": "BBC",
-   "t": "Five countries first to receive cash from UN loss and damage climate fund",
-   "u": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-   "k": "유엔 기후 손실 및 피해 기금에서 현금을 최초로 지원받는 5개국"
+   "t": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "k": "미국 상무부 장관, 격렬한 청문회에서 엔비디아 칩이 중국으로 유입되는 것에 대한 비난을 거부"
   },
   {
    "s": "CNBC",
@@ -148,32 +181,6 @@
    "t": "Bank of Russia to decide on key rate",
    "u": "https://tass.com/economy/2237445",
    "k": "러시아 중앙은행, 기준금리 결정 예정"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
-  },
-  {
-   "s": "Arab News",
-   "t": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-   "u": "https://www.arabnews.com/world/commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip-sales-in-combative-senate-hearing-3016921"
-  },
-  {
-   "s": "CNA",
-   "t": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
-   "u": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221"
-  },
-  {
-   "s": "Straits Times",
-   "t": "AT&T pays US$59 million to settle state lawsuits over data breaches",
-   "u": "https://www.straitstimes.com/business/att-pays-us59-million-to-settle-state-lawsuits-over-data-breaches",
-   "k": "AT&T, 데이터 유출 관련 주 정부 소송을 해결하기 위해 5,900만 달러를 지불"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Line to introduce AI agents, revive startup investment",
-   "u": "https://www.bangkokpost.com/business/general/3374375/line-to-introduce-ai-agents-revive-startup-investment"
   }
  ]
 }
