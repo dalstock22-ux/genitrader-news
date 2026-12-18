@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:05:41+09:00",
+  "updated": "2026-12-18T12:02:03+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,20 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.549%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218082000008",
+      "published": "2026-12-18T11:42:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[속보] 정부, 대미투자 1호 프로젝트에 76억달러 추가송금 결정",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121884597",
+      "published": "2026-12-18T11:02:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "현대차그룹, 새만금 AI데이터센터에 10조 투자…3월 착공",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218059400003",
@@ -80,6 +94,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218024800004",
       "published": "2026-12-18T08:06:57+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[밤사이 해외뉴스]AI에 밀린 소프트웨어 기업…사모대출 평가손실 200억달러 추정",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612187741i",
+      "published": "2026-12-18T08:04:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -135,7 +156,7 @@
       "title": "이란 혁명수비대 \"호르무즈서 유조선 2척 폭발…미군 호위 작전 실패\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121775167",
-      "published": "2026-12-17T22:58:10+09:00"
+      "published": "2026-12-17T22:58:00+09:00"
     },
     {
       "category": "해외시장",
@@ -233,14 +254,7 @@
       "title": "한강변 자양7구역에 45층 1065가구 건립",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121770251",
-      "published": "2026-12-17T17:30:35+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121770241",
-      "published": "2026-12-17T17:29:57+09:00"
+      "published": "2026-12-17T17:30:00+09:00"
     },
     {
       "category": "부동산",
@@ -248,6 +262,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121770221",
       "published": "2026-12-17T17:29:12+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121770241",
+      "published": "2026-12-17T17:29:00+09:00"
     },
     {
       "category": "부동산",
@@ -304,27 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121760076",
       "published": "2026-12-17T14:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.496%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261217093900008",
-      "published": "2026-12-17T11:40:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[오전시황] 반도체가 끌고 보험·보안주가 뛰었다...5100선 지키는 코스피",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612175936i",
-      "published": "2026-12-17T11:19:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "주택연금·안심신탁 동시가입 허용…월 463만원 '따박따박'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612175758i",
-      "published": "2026-12-17T11:00:00+09:00"
     }
   ]
 }
