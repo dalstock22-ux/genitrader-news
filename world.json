@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:36+09:00",
+ "updated": "2026-12-18T11:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -17,7 +17,8 @@
   {
    "s": "BBC",
    "t": "Crypto thefts soar past $9bn to new high, researchers say",
-   "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o"
+   "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+   "k": "연구자들에 따르면, 암호화폐 도난 피해액이 90억 달러를 넘어 사상 최고치를 경신했다고 합니다."
   },
   {
    "s": "BBC",
@@ -76,12 +77,20 @@
   {
    "s": "CNA",
    "t": "Rayson jumps 44% in Hong Kong debut after $128 million IPO",
-   "u": "https://www.channelnewsasia.com/business/rayson-jumps-44-in-hong-kong-debut-after-128-million-ipo-6724586"
+   "u": "https://www.channelnewsasia.com/business/rayson-jumps-44-in-hong-kong-debut-after-128-million-ipo-6724586",
+   "k": "레이슨, 1억 2,800만 달러 규모의 IPO 후 홍콩 증시 상장 첫날 44% 급등"
   },
   {
    "s": "Straits Times",
    "t": "Anthropic offers US$100 million in grants to help prove hundreds of biology ‘conjectures’",
-   "u": "https://www.straitstimes.com/business/anthropic-offers-us100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures"
+   "u": "https://www.straitstimes.com/business/anthropic-offers-us100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures",
+   "k": "앤트로픽, 수백 가지 생물학적 '가설'을 입증하는 데 도움이 되는 1억 달러 규모의 보조금 제공"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "AI, cybersecurity lead list of rising business sectors",
+   "u": "https://www.bangkokpost.com/business/general/3374305/ai-cybersecurity-lead-list-of-rising-business-sectors",
+   "k": "AI, 사이버 보안이 떠오르는 비즈니스 부문 목록의 선두를 차지하다"
   },
   {
    "s": "Euronews",
@@ -109,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "US hints at delay in 50% Canada auto tariffs",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/enough-progress-us-hints-at-delay-in-50-canada-auto-tariffs/articleshow/136837218.cms",
-   "k": "미국, 캐나다 자동차 관세 50% 인상 연기 시사"
+   "t": "Landlady gets tax notice for cash rent and fees",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/landlady-receives-rs-2-4-lakh-rent-and-rs-2-28-lakh-tuition-fees-in-cash-income-tax-dept-sends-her-notice-for-unexplained-cash-she-wins-the-case-in-itat-ranchi-for-this-reason/articleshow/136820998.cms",
+   "k": "집주인이 현금 임대료 및 수수료에 대한 세금 고지서를 받음"
   },
   {
    "s": "CNN",
@@ -172,11 +181,6 @@
    "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
    "k": "이란 전쟁 실시간 속보: 호르무즈에서 하루 동안 유조선 8척이 공격을 받아 피해 규모가 역대 최대를 기록했습니다."
-  },
-  {
-   "s": "Arab News",
-   "t": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-   "u": "https://www.arabnews.com/world/commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip-sales-in-combative-senate-hearing-3016921"
   }
  ]
 }
