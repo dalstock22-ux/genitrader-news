@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-19T06:38+09:00",
+ "updated": "2026-12-19T07:08+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Who are the key figures implicated in the Nvidia scandal?",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
-   "k": "Nvidia 스캔들에 연루된 핵심 인물은 누구인가요?"
-  },
   {
    "s": "BBC",
    "t": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -22,9 +16,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "k": "마이크론, AI 구축에 대한 연말 확신 제공. 하지만 여전히 회의적인 시각 존재"
+   "t": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
   },
   {
    "s": "CNBC",
@@ -40,9 +33,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-   "u": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-   "k": "Perella Weinberg의 주가 폭락으로 월스트리트의 '레인메이커'에 대한 의존도가 높아지고 있다는 위험이 드러나다"
+   "t": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -64,27 +56,19 @@
   },
   {
    "s": "Arab News",
-   "t": "Libya faces import-financing squeeze after US suspends central bank transfers",
-   "u": "https://www.arabnews.com/middle-east/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers-3017025",
-   "k": "미국이 중앙은행 송금을 중단한 후 리비아는 수입 자금 조달에 어려움을 겪고 있다."
+   "t": "Tunisia to seek larger, higher-value olive oil export quotas with EU",
+   "u": "https://www.arabnews.com/middle-east/tunisia-to-seek-larger-higher-value-olive-oil-export-quotas-with-eu-3017026"
   },
   {
    "s": "CNA",
-   "t": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-   "u": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
-   "k": "OpenAI는 연구원들이 핵심적인 선택에 있어서도 AI 도구가 내린 결정을 종종 파악할 수 없다고 말합니다."
+   "t": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
+   "u": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341"
   },
   {
    "s": "Straits Times",
    "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
    "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
    "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Huge backlog remains as telecom regulator’s meeting aborted",
-   "u": "https://www.bangkokpost.com/business/general/3374715/huge-backlog-remains-as-telecom-regulators-meeting-aborted",
-   "k": "통신 규제 기관 회의 중단으로 인해 여전히 많은 사안이 처리되지 않은 채 남아 있음"
   },
   {
    "s": "Euronews",
@@ -117,12 +101,6 @@
    "k": "미국에서 한 주 동안 141건의 AI 사이버 공격 신고가 접수되는 등 AI 사이버 공격이 급증하고 있습니다."
   },
   {
-   "s": "CNN",
-   "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
-   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
-  },
-  {
    "s": "BBC",
    "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
@@ -130,9 +108,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-   "k": "한때 초콜릿, 맥주, 자동차 부품이 러스트 벨트의 이 지역을 이끌었습니다. 이제 마이크론의 1,000억 달러 규모 AI 칩 투자가 시작됩니다."
+   "t": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+   "u": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "k": "트럼프 대통령이 온타리오호를 '미국호'로 개명한 것을 취소하려는 소송 제기"
   },
   {
    "s": "CNBC",
@@ -148,9 +126,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett’s will is full of information — but is it too much information?",
-   "u": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-   "k": "워런 버핏의 유언장은 정보로 가득 차 있습니다. 하지만 정보가 너무 많은 것일까요?"
+   "t": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+   "u": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +149,33 @@
   },
   {
    "s": "Arab News",
-   "t": "US agrees to extend Trump tariff refunds for smaller importers",
-   "u": "https://www.arabnews.com/world/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-3017018",
-   "k": "미국, 소규모 수입업체에 대한 트럼프 관세 환급 연장에 합의"
+   "t": "Libya faces import-financing squeeze after US suspends central bank transfers",
+   "u": "https://www.arabnews.com/middle-east/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers-3017025",
+   "k": "미국이 중앙은행 송금을 중단한 후 리비아는 수입 자금 조달에 어려움을 겪고 있다."
   },
   {
    "s": "CNA",
-   "t": "Takeover target Imperial should seek £52 a share or walk away, investor says",
-   "u": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
-   "k": "투자자는 인수 대상인 임페리얼이 주당 52파운드를 요구하거나 인수 협상을 중단해야 한다고 말합니다."
+   "t": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+   "u": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
+   "k": "OpenAI는 연구원들이 핵심적인 선택에 있어서도 AI 도구가 내린 결정을 종종 파악할 수 없다고 말합니다."
+  },
+  {
+   "s": "Straits Times",
+   "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
+   "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
+   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
+  },
+  {
+   "s": "Euronews",
+   "t": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
+   "u": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
+   "k": "미국 의회, 막바지 수정으로 메르세데스-벤츠에 유리한 15년 중국산 자동차 수입 금지안 지지"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
+   "u": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "우루과이, 메르코수르 외부에서 진행되는 브라질-캐나다 무역 협상에 환영의 뜻 표명"
   }
  ]
 }
