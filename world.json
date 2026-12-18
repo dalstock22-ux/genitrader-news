@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T00:37+09:00",
+ "updated": "2026-12-19T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
-   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
+   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 안간힘을 쓰는 도시"
   },
   {
    "s": "BBC",
@@ -18,25 +18,25 @@
    "s": "BBC",
    "t": "Anthropic unveils hundreds of potential biological AI discoveries",
    "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
+   "k": "앤트로픽, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
   },
   {
    "s": "CNBC",
-   "t": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "k": "항공사들이 향후 수년간의 수익을 창출하기 위해 그 어느 때보다 부유층에 집중하고 있습니다."
+   "t": "Family offices butt heads as they try to boost headcount",
+   "u": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+   "k": "가족 사무실, 인원 충원 시도하며 갈등 겪어"
   },
   {
    "s": "CNBC",
    "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
    "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
+   "k": "연준은 금리 신호 전달 방식을 재고하고 있습니다. '점도표'를 대체할 수 있는 것은 무엇일까요?"
   },
   {
    "s": "Guardian",
-   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
+   "t": "Anthropic paid UK staff £1.2m on average last year",
+   "u": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+   "k": "Anthropic, 지난해 영국 직원에게 평균 120만 파운드 지급"
   },
   {
    "s": "MarketWatch",
@@ -48,7 +48,7 @@
    "s": "Moscow Times",
    "t": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
    "u": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-   "k": "소식통에 따르면 러시아 정유 산업은 여전히 포스트소비에트 시대 최저 수준을 유지하고 있다고 합니다."
+   "k": "소식통에 따르면 러시아의 석유 정제량이 포스트소비에트 시대 이후 최저 수준을 유지하고 있다고 합니다."
   },
   {
    "s": "TASS",
@@ -78,7 +78,7 @@
    "s": "Straits Times",
    "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
    "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
-   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
+   "k": "말레이시아 11월 수출액, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   },
   {
    "s": "Bangkok Post",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-   "u": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-   "k": "시장이 사상 최고 수준의 옵션 만기를 향해 나아가면서 1929년과 오싹할 정도로 유사한 모습이 나타나고 있습니다."
+   "t": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "k": "항공사들이 향후 몇 년간의 수익을 창출하기 위해 그 어느 때보다 부유층에 집중하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -148,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "California passes historic ban on some artificial stone products amid lung disease crisis",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
-   "k": "캘리포니아, 폐질환 위기 속 일부 인공 석재 제품에 대한 역사적인 금지 조치 통과"
+   "t": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+   "k": "CMA, 불법 건설 카르텔이 학교, 병원, 자선 단체의 수리 입찰을 조작했다고 밝힘 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
    "t": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
    "u": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
-   "k": "만 75세에 크리스마스 직전에 은퇴한다면, 즉시 RMD를 인출해야 하나요?"
+   "k": "만 75세에 크리스마스 직전에 은퇴하면, 즉시 RMD를 인출해야 하나요?"
   },
   {
    "s": "Moscow Times",
