@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:38+09:00",
+ "updated": "2026-12-19T08:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -35,7 +35,8 @@
   {
    "s": "MarketWatch",
    "t": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "k": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유"
   },
   {
    "s": "Moscow Times",
@@ -51,23 +52,33 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US government to extend Trump tariff refunds to small importers",
-   "u": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss"
+   "t": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "k": "쿠바의 GDP가 급락하고 미국이 새로운 제재를 가합니다. 우리가 알고 있는 것"
   },
   {
    "s": "Arab News",
    "t": "Tunisia to seek larger, higher-value olive oil export quotas with EU",
-   "u": "https://www.arabnews.com/middle-east/tunisia-to-seek-larger-higher-value-olive-oil-export-quotas-with-eu-3017026"
+   "u": "https://www.arabnews.com/middle-east/tunisia-to-seek-larger-higher-value-olive-oil-export-quotas-with-eu-3017026",
+   "k": "튀니지, EU에 더 크고 더 높은 가치의 올리브오일 수출 할당량 요청 예정"
   },
   {
    "s": "CNA",
    "t": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
-   "u": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341"
+   "u": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341",
+   "k": "세무 전문가들은 싱가포르에 진출한 미국 다국적 기업들의 수십억 달러 규모의 세금 절감이 이익 이전의 증거가 되지 않는다고 말합니다."
   },
   {
    "s": "Straits Times",
    "t": "Stocks close higher for third day, but Micron weighs on chip rally",
-   "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
+   "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+   "k": "주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Huge backlog remains as telecom regulator’s meeting aborted",
+   "u": "https://www.bangkokpost.com/business/general/3374715/huge-backlog-remains-as-telecom-regulators-meeting-aborted",
+   "k": "통신 규제 기관 회의 중단으로 인해 여전히 많은 사안이 처리되지 않은 채 남아 있음"
   },
   {
    "s": "Euronews",
@@ -114,7 +125,8 @@
   {
    "s": "CNBC",
    "t": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+   "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "k": "앤트로픽, 12% 급등하며 사상 최초로 시가총액 2조 달러를 돌파했습니다."
   },
   {
    "s": "CNBC",
@@ -131,7 +143,8 @@
   {
    "s": "MarketWatch",
    "t": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-   "u": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "k": "Nvidia 주가가 시장에서 가장 인기 있는 AI 거래에서 가장 부진한 종목 중 하나로 전락한 이유"
   },
   {
    "s": "Moscow Times",
@@ -147,9 +160,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-   "u": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-   "k": "미국, 메가스피드 자회사 등 47개 기업을 거래 블랙리스트에 추가"
+   "t": "US government to extend Trump tariff refunds to small importers",
+   "u": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+   "k": "미국 정부, 중소 수입업체에 대한 트럼프 관세 환급 연장"
   },
   {
    "s": "Arab News",
@@ -168,12 +181,6 @@
    "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
    "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
    "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
-  },
-  {
-   "s": "Euronews",
-   "t": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
-   "u": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
-   "k": "미국 의회, 막바지 수정으로 메르세데스-벤츠에 유리한 15년 중국산 자동차 수입 금지안 지지"
   }
  ]
 }
