@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:08+09:00",
+ "updated": "2026-12-18T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "k": "이란 유조선 공격이 호르무즈 해협을 넘어 확산되면서 브렌트유 가격이 90달러 선에 머무름"
+   "t": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+   "u": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+   "k": "의회에서 러트닉 CEO가 집중 질의를 받은 후 엔비디아의 향후 행보는?"
   },
   {
    "s": "CNBC",
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 문제로 양당의 격렬한 질타에 직면"
+   "t": "Lina Khan on whether the blue wave can save consumer protections: ‘Corporate predation has gone unchecked’",
+   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
   },
   {
    "s": "MarketWatch",
-   "t": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
-   "u": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
-   "k": "금요일의 기록적인 9조 달러 규모의 '트리플 위칭'이 연말 대규모 랠리의 길을 열 수 있는 방법"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -52,8 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Remaining Water Polo World Cup matches cancelled due to EU sanctions against Russians",
-   "u": "https://tass.com/sports/2237805"
+   "t": "Gus-7 interceptor drone with nearly 100% target hit rate unveiled in Moscow",
+   "u": "https://tass.com/defense/2237815",
+   "k": "모스크바에서 목표물 명중률이 거의 100%에 달하는 구스-7 요격 드론 공개"
   },
   {
    "s": "Al Jazeera",
@@ -64,13 +65,14 @@
   {
    "s": "Arab News",
    "t": "India targets Arab markets with new medical tourism platform",
-   "u": "https://www.arabnews.com/world/india-targets-arab-markets-with-new-medical-tourism-platform-3016960"
+   "u": "https://www.arabnews.com/world/india-targets-arab-markets-with-new-medical-tourism-platform-3016960",
+   "k": "인도, 새로운 의료 관광 플랫폼으로 아랍 시장 공략"
   },
   {
    "s": "CNA",
-   "t": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
-   "u": "https://www.channelnewsasia.com/business/ai-euphoria-anxiety-nvidias-turbulent-2026-in-five-charts-6725566",
-   "k": "AI에 대한 환희에서 불안으로: 5개의 차트로 보는 엔비디아의 격동의 2026년"
+   "t": "Love of learning or means to a living? Universities navigate changing school-to-work pathways in the age of AI",
+   "u": "https://www.channelnewsasia.com/cna-insider/big-read/university-ai-education-graduates-job-skills-6722731",
+   "k": "학문의 즐거움인가, 생계 수단인가? 대학은 AI 시대에 변화하는 학교에서 직장으로의 진로를 탐색합니다."
   },
   {
    "s": "Straits Times",
@@ -110,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "India's forex reserves rise by $3.45 billion",
-   "u": "https://economictimes.indiatimes.com/news/economy/finance/india-forex-reserves-rise-3-45-billion-to-702-billion-december-11/articleshow/136850878.cms",
-   "k": "인도 외환보유액 34억 5천만 달러 증가"
+   "t": "RBI rules out rate cuts as inflation tops 4% target",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/rbi-governor-sanjay-malhotra-rules-out-rate-cuts-for-now-says-inflation-to-remain-above-4-target/articleshow/136852394.cms",
+   "k": "인플레이션이 목표치인 4%를 초과함에 따라 RBI가 금리 인하 가능성을 배제"
   },
   {
    "s": "CNN",
@@ -129,12 +131,14 @@
   {
    "s": "BBC",
    "t": "Watch: Why is the US population growing at its lowest rate in history?",
-   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po"
+   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
+   "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
   },
   {
    "s": "CNBC",
-   "t": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
-   "u": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+   "t": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
+   "u": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+   "k": "Nvidia, AI 클라우드 제공업체에 고객의 고객을 단속하도록 요구하는 것으로 나타나"
   },
   {
    "s": "CNBC",
@@ -144,15 +148,15 @@
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "California passes historic ban on some artificial stone products amid lung disease crisis",
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+   "k": "캘리포니아, 폐질환 위기 속 일부 인공 석재 제품에 대한 역사적인 금지 조치 통과"
   },
   {
    "s": "MarketWatch",
-   "t": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
-   "u": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
-   "k": "S&P 500 지수가 이틀 만에 4.4% 급등했습니다. 메릴린치의 전 기술적 분석 책임자는 향후 12% 하락을 전망합니다."
+   "t": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+   "u": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+   "k": "이제 웨고비는 잊으세요. 미국인들은 새로운 체중 감량 주사를 선택할 수 있게 됩니다."
   },
   {
    "s": "Moscow Times",
@@ -162,8 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "China’s Hainan accelerates its growth one year after transition to new customs regime",
-   "u": "https://tass.com/economy/2237803"
+   "t": "China developing 'smart' rifle that uses AI aiming — newspaper",
+   "u": "https://tass.com/world/2237809",
+   "k": "중국, AI 조준 기능을 사용하는 '스마트' 소총 개발 중 — 신문 보도"
   },
   {
    "s": "Arab News",
@@ -173,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Bitcoin likely to remain subdued next year after a painful 2026",
-   "u": "https://www.channelnewsasia.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-6725506",
-   "k": "비트코인은 고통스러운 2026년 이후 내년에도 부진할 것으로 예상됩니다."
+   "t": "I feared motherhood would mean giving up my business. Instead, it changed what success meant to me",
+   "u": "https://www.channelnewsasia.com/cna-insider/voices/motherhood-work-business-ambition-success-entrepreneur-6633286",
+   "k": "저는 엄마가 되면 제 사업을 포기해야 할 거라고 생각했습니다. 오히려 성공에 대한 제 생각이 바뀌었습니다."
   }
  ]
 }
