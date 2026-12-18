@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-18T21:08+09:00",
+ "updated": "2026-12-18T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Inside Sobrino de Botín: How the world’s oldest restaurant has survived 300 years",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb2hqekNtLVQ0aEpLeDBWdEY5bUFsR3FpMzF0NEhRaWxGSVZ6amFQRFFrRDJzd1FvZVByUUxUMThTQ0NuaTRhMHNEenlUTU1CY290RDdrWlNpRVhQRG1XM0ZGbUhhTDBiVWpuZFExVERXUFdVUVFITHdkVWExcmdFbUJCaHZkdw?oc=5",
-   "k": "소브리노 데 보틴 내부: 세계에서 가장 오래된 레스토랑이 300년을 버텨낸 비결"
+   "t": "CRWD Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZE5TVjR3TmhUdHhOcl9ibU1ieUpfd05kR0U3UU1qV1I0amtKNWZFUV9EYy1kMGE5elAtWlpfYVRLYXBEcHBZeGRHV1J5LUJr?oc=5",
+   "k": "CRWD 주가 시세 및 전망"
   },
   {
    "s": "CNN",
-   "t": "5 Tips to prepare for a bank outage",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FaVlPck9JamxzMElYUDBqcjlCX3FzU3Q3enhTd1RSVmNpWTd2YzlqOEZPZDRUV0xjUGtkSXBzUGZQN2VoaXN3a09jdnpiemd3MGFsN09Fd3BCSTJCd0ZSLXlpVmlITmFVT3M5YkwxelNpVFJLQWNpcQ?oc=5",
-   "k": "은행 서비스 중단에 대비하기 위한 5가지 팁"
+   "t": "BA Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc2dScnU5N1REM1pqeUJYVE1SR29tR19PS0F2aDl1bnVNdUktVzJ0X2pRN2hBeU9CQVppaU5BZEdHZURGUkRQQlZqOE1fUQ?oc=5",
+   "k": "BA 주가 및 전망"
   },
   {
    "s": "BBC",
-   "t": "We have never seen this many cyber-attacks. This is why they're happening",
-   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
+   "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
+   "k": "규제 당국, 건설사 카르텔이 학교와 병원에 과도한 비용을 청구했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "k": "마이크론, AI 구축에 대한 연말 확신 제공. 하지만 여전히 회의적인 시각 존재"
+   "t": "How managers can coach their teams as AI changes the job",
+   "u": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+   "k": "AI가 업무를 변화시키면서 관리자가 팀을 코칭할 수 있는 방법"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
-   "u": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
-   "k": "이번 주 주식 시장의 급격한 상승세는 예정대로 진행되었습니다. 이 전략가들에 따르면, 이러한 상승세가 지속되지 않을 수 있는 이유가 있습니다."
+   "t": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+   "u": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+   "k": "금요일의 기록적인 9조 달러 규모의 '트리플 위칭'이 연말 대규모 랠리의 길을 열 수 있는 방법"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "IN BRIEF: What is known about Bank of Russia’s decision to keep key rate at 14%",
-   "u": "https://tass.com/economy/2237755",
-   "k": "요약: 러시아 중앙은행의 기준금리 14% 동결 결정에 대해 알려진 사항"
+   "t": "Bank of Russia keeps key rate at 14% per annum",
+   "u": "https://tass.com/economy/2237775",
+   "k": "러시아 중앙은행, 기준금리 연 14% 유지"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment, executive confirms",
-   "u": "https://www.arabnews.com/business/saudi-arabia-moving-toward-full-scale-ai-deployment-as-aws-expands-cloud-investment-executive-confirms-3013740",
-   "k": "AWS가 클라우드 투자를 확대함에 따라 사우디아라비아가 본격적인 AI 도입에 나서는 것으로 확인"
+   "t": "Preventing an AI apocalypse",
+   "u": "https://www.arabnews.com/opinion/preventing-an-ai-apocalypse-3016798",
+   "k": "AI 종말 방지"
   },
   {
    "s": "CNA",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
-   "u": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
-   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 퇴색하다"
+   "t": "Huge backlog remains as telecom regulator’s meeting aborted",
+   "u": "https://www.bangkokpost.com/business/general/3374715/huge-backlog-remains-as-telecom-regulators-meeting-aborted",
+   "k": "통신 규제 기관 회의 중단으로 인해 여전히 많은 사안이 처리되지 않은 채 남아 있음"
   },
   {
    "s": "Euronews",
@@ -118,27 +118,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Mercedes-Benz revises ex-showroom prices",
-   "u": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/mercedes-benz-cars-becomes-cheaper-by-rs-65-lakh-locally-made-models-to-cost-more-from-january-1-check-new-ex-showroom-prices/articleshow/136845041.cms",
-   "k": "메르세데스-벤츠, 출고가 조정"
+   "t": "India's forex reserves rise by $3.45 billion",
+   "u": "https://economictimes.indiatimes.com/news/economy/finance/india-forex-reserves-rise-3-45-billion-to-702-billion-december-11/articleshow/136850878.cms",
+   "k": "인도 외환보유액 34억 5천만 달러 증가"
   },
   {
    "s": "CNN",
-   "t": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1gxLVI4cUxfRkR1SVhRdGNJT0tCTjViN3kzdkUydGNmSUx0UWlVUTFpeklWazZqQTNGaEJ6NjBBTkF6RXJ5ZS1XSk9OR2R0N3Z2bXkycjBCaVYwZWwzUlpUaENGYm5CdGlsQ0VmMlh0WGVuQ1VidWQwU3Nabk1RN1R0OFFuVGM?oc=5",
-   "k": "급격한 성장, 비밀스러운 공급망, 그리고 수개월 동안 답이 없는 질문: 엔비디아 스캔들에 대해 문서가 밝히는 내용"
-  },
-  {
-   "s": "CNN",
-   "t": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RTW5xU05GdGJfRC0xaE41QkR0b3hocHRYUlZzMlVWTHFMZThTS2JTcmVYMUhCQmUyMlRqVUdYamR0eWwyVWcyMTRRLTQ1TG16am5SeXZTSUpkcUEyS0RtZEw0MGFGZjQz?oc=5",
-   "k": "FedEx 조종사들이 조사관들에게 마이애미 활주로에서 비행기가 '미끄러져' 나가는 것을 막을 수 없었다고 진술하며 연휴 여행에 차질이 빚어졌습니다."
+   "t": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01NnZsTnZpaGkzdF92WnJlRngwMEw3MG9tM3NvbUEyb3FvS3RqV3RmdzVPOVFZcHRYZ29pUVBBRG9USDBmOUZkb3VaVGpia3Z4dXhnMG15RzQzZHpNMmJGc2xoNldBa2NQTGhYX2FYcmQ4R1ZGTFNVcXlzMA?oc=5",
+   "k": "상원에서의 힘겨운 러트닉 청문회에서 AI 시장에 대한 중요한 진실이 누락되었습니다."
   },
   {
    "s": "BBC",
-   "t": "Flood of console sales for GTA 6 drives up UK retail activity",
-   "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
-   "k": "GTA 6 콘솔 판매 급증으로 영국 소매 활동 활성화"
+   "t": "We have never seen this many cyber-attacks. This is why they're happening",
+   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
   },
   {
    "s": "BBC",
@@ -148,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "k": "항공사들이 향후 수년간의 수익을 창출하기 위해 그 어느 때보다 부유층에 집중하고 있습니다."
+   "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "k": "마이크론, AI 구축에 대한 연말 확신 제공. 하지만 여전히 회의적인 시각 존재"
   },
   {
    "s": "CNBC",
@@ -166,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
-   "u": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
-   "k": "유명 공매도 투자자는 AI 수익이 ‘스테로이드 주사를 맞은 듯’ 급증하고 있으며, 지출이 감소한다면 이는 나쁜 소식이 될 것이라고 말합니다."
+   "t": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+   "u": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+   "k": "S&P 500 지수가 이틀 만에 4.4% 급등했습니다. 메릴린치의 전 기술적 분석 책임자는 향후 12% 하락을 전망합니다."
   },
   {
    "s": "Moscow Times",
@@ -178,9 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Huawei plans to double AI chip shipments in 2027 — Reuters",
-   "u": "https://tass.com/economy/2237743",
-   "k": "화웨이, 2027년 AI 칩 출하량 2배로 늘릴 계획 — 로이터 통신"
+   "t": "Putin lifts bank on transactions with Mercedes Benz Bank Rus stock",
+   "u": "https://tass.com/economy/2237769",
+   "k": "푸틴 대통령, 메르세데스-벤츠 뱅크 루스 주식 거래 금지 해제"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
+   "u": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
+   "k": "미국의 베센트(Bessent)는 달러의 지배력이 지속될 것이라고 말합니다. 그가 아마도 옳은 이유"
   }
  ]
 }
