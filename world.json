@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-19T03:38+09:00",
+ "updated": "2026-12-19T04:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Who are the key figures implicated in the Nvidia scandal?",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
+   "k": "Nvidia 스캔들에 연루된 핵심 인물은 누구인가요?"
+  },
   {
    "s": "BBC",
    "t": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -16,8 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+   "t": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+   "u": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "k": "트럼프 대통령이 온타리오호를 '미국호'로 개명한 것을 취소하려는 소송 제기"
   },
   {
    "s": "CNBC",
@@ -34,7 +41,8 @@
   {
    "s": "MarketWatch",
    "t": "Warren Buffett’s will is full of information — but is it too much information?",
-   "u": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "k": "워런 버핏의 유언장은 정보로 가득 차 있습니다. 하지만 정보가 너무 많은 것일까요?"
   },
   {
    "s": "Moscow Times",
@@ -44,8 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Those who enjoy discussing Russia’s defeat should think about AI-posed threats — Medvedev",
-   "u": "https://tass.com/politics/2238139"
+   "t": "Nuclear defense systems must be protected from AI takeover — Medvedev",
+   "u": "https://tass.com/politics/2238153",
+   "k": "핵 방어 시스템은 AI의 장악으로부터 보호되어야 한다 — 메드베데프"
   },
   {
    "s": "Al Jazeera",
@@ -56,7 +65,8 @@
   {
    "s": "Arab News",
    "t": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
-   "u": "https://www.arabnews.com/world/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade-3017008"
+   "u": "https://www.arabnews.com/world/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade-3017008",
+   "k": "미국, 석유 및 석유화학 제품 거래를 겨냥한 대이란 제재 발동"
   },
   {
    "s": "CNA",
@@ -107,6 +117,12 @@
    "k": "오늘 Anthropic 주가가 급등하는 이유는 무엇인가요?"
   },
   {
+   "s": "CNN",
+   "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
+   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
+  },
+  {
    "s": "BBC",
    "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
@@ -114,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-   "u": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-   "k": "미 상무부, 러트닉 상원 청문회 후 메가스피드 인도네시아 및 수십 개 기업을 블랙리스트에 추가"
+   "t": "Bank stocks show signs of life after a bruising sell-off. What happened — and what's next",
+   "u": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
+   "k": "은행주가 큰 폭의 매도세 이후 회복 조짐을 보이고 있습니다. 무슨 일이 있었는지 — 그리고 앞으로 어떻게 될지"
   },
   {
    "s": "CNBC",
@@ -133,7 +149,8 @@
   {
    "s": "MarketWatch",
    "t": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-   "u": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+   "k": "이 앱은 낯선 사람들에게 여러분의 충동 구매에 대한 거부권을 부여합니다. 1백만 명 이상의 사용자가 가입했습니다."
   },
   {
    "s": "Moscow Times",
@@ -143,21 +160,15 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia notes gradual easing of tensions related to energy supplies",
-   "u": "https://tass.com/economy/2238131",
-   "k": "러시아 중앙은행, 에너지 공급과 관련된 긴장이 점차 완화되고 있다고 밝혀"
+   "t": "Those who enjoy discussing Russia’s defeat should think about AI-posed threats — Medvedev",
+   "u": "https://tass.com/politics/2238139",
+   "k": "러시아의 패배에 대해 논하는 것을 즐기는 사람들은 AI가 제기하는 위협에 대해 생각해 봐야 한다 — 메드베데프"
   },
   {
    "s": "Al Jazeera",
    "t": "Al Jazeera tracks growth of Israeli weapons factories overseas",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
    "k": "알자지라, 해외 이스라엘 무기 공장의 증가 추적"
-  },
-  {
-   "s": "Arab News",
-   "t": "Iranian-born engineer avoids prison in US for scheme to export parts to Iran",
-   "u": "https://www.arabnews.com/world/iranian-born-engineer-avoids-prison-in-us-for-scheme-to-export-parts-to-iran-3016985",
-   "k": "이란 출신의 엔지니어가 이란으로 부품을 수출하려 한 혐의로 미국에서 징역형을 면함"
   },
   {
    "s": "CNA",
@@ -170,12 +181,6 @@
    "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
    "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
    "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
-   "u": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
-   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 퇴색하다"
   }
  ]
 }
