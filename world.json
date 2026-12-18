@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:08+09:00",
+ "updated": "2026-12-18T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,15 +16,15 @@
   },
   {
    "s": "BBC",
-   "t": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
+   "t": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
   },
   {
    "s": "CNBC",
-   "t": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-   "u": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-   "k": "한국은행이 76년 만에 처음으로 파업 가능성에 직면한 이유"
+   "t": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "u": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+   "k": "CD 판매량이 급증하고 있습니다. Z세대가 실물 음악의 부활을 이끄는 이유를 알아보세요."
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 문제로 양당의 격렬한 질타에 직면"
+   "t": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "u": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "k": "영국, 주당 100건 이상의 사이버 공격을 받고 있다고 감시 기관이 밝혔습니다."
   },
   {
    "s": "MarketWatch",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Serbia's API Bank to challenge inclusion in EU's 22nd anti-Russian sanctions package",
-   "u": "https://tass.com/economy/2237449",
-   "k": "세르비아 API 은행, EU의 22차 대러시아 제재 대상 포함에 이의 제기"
+   "t": "Russian stock indices edge down as main trading session opens on Moscow Exchange",
+   "u": "https://tass.com/economy/2237509",
+   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가지수가 하락세로 전환"
   },
   {
    "s": "Al Jazeera",
@@ -70,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "Bank of Japan Governor Ueda's comments at news conference",
-   "u": "https://www.channelnewsasia.com/business/bank-japan-governor-uedas-comments-news-conference-6725111",
-   "k": "우에다 일본은행 총재의 기자회견 발언"
+   "t": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "u": "https://www.channelnewsasia.com/east-asia/huawei-targets-ai-chips-2027-memory-shortage-6725011",
+   "k": "화웨이, 2027년 AI 칩 200만 개 이상 목표로 하지만 메모리 부족이 목표 달성을 위협한다고 소식통 전해"
   },
   {
    "s": "Straits Times",
-   "t": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-   "u": "https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
-   "k": "화웨이, 2027년 AI 칩 200만 개 이상 생산 목표 설정했지만 메모리 부족으로 목표 달성 위기"
+   "t": "IndiGo slides on report Adani in talks with co-founder Gangwal over airline venture",
+   "u": "https://www.straitstimes.com/business/indigo-slides-on-report-adani-in-talks-with-co-founder-gangwal-over-airline-venture",
+   "k": "아다니 그룹이 항공사 벤처 사업과 관련해 공동 창업자인 강왈과 협상 중이라는 보도에 인디고 주가 하락"
   },
   {
    "s": "Bangkok Post",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high",
-   "u": "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n",
-   "k": "일본 중앙은행, 인플레이션 안정화를 위해 기준금리를 인상하며 31년 만에 최고치를 기록"
+   "t": "Cyberattack on Polish oil giant Orlen disrupts operations in three European countries",
+   "u": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
+   "k": "폴란드 석유 대기업 Orlen, 유럽 3개국에서 사이버 공격으로 운영 중단"
   },
   {
    "s": "MercoPress",
@@ -130,15 +130,15 @@
   },
   {
    "s": "BBC",
-   "t": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "k": "미국 상무부 장관, 격렬한 청문회에서 엔비디아 칩이 중국으로 유입되는 것에 대한 비난을 거부"
+   "t": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
   },
   {
    "s": "CNBC",
-   "t": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-   "u": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-   "k": "CD 판매량이 급증하고 있습니다. Z세대가 실물 음악의 부활을 이끄는 이유를 알아보세요."
+   "t": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+   "u": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+   "k": "한국은행이 76년 만에 처음으로 파업 가능성에 직면한 이유"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "Food insecurity is a serious and existential threat – but our governments are failing us",
+   "u": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
+   "k": "식량 불안은 심각하고 실존적인 위협이지만, 우리 정부는 우리를 외면하고 있습니다."
   },
   {
    "s": "MarketWatch",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia to decide on key rate",
-   "u": "https://tass.com/economy/2237445",
-   "k": "러시아 중앙은행, 기준금리 결정 예정"
+   "t": "Serbia's API Bank to challenge inclusion in EU's 22nd anti-Russian sanctions package",
+   "u": "https://tass.com/economy/2237449",
+   "k": "세르비아 API 은행, EU의 22차 대러시아 제재 대상 포함에 이의 제기"
   },
   {
    "s": "Al Jazeera",
