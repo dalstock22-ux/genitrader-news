@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:08+09:00",
+ "updated": "2026-12-18T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,15 +10,15 @@
   },
   {
    "s": "BBC",
-   "t": "Crypto thefts soar past $9bn to new high, researchers say",
-   "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
-   "k": "연구자들에 따르면, 암호화폐 도난 피해액이 90억 달러를 넘어 사상 최고치를 경신했다고 합니다."
+   "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+   "k": "엘리자베스 홈즈, 증거 은폐를 이유로 사기 유죄 판결 취소를 요청"
   },
   {
    "s": "BBC",
-   "t": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
+   "t": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "u": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+   "k": "일본, 다시 금리 인상... 1989년 이후 가장 많은 인상으로 한 해 마무리"
   },
   {
    "s": "CNBC",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock indices edge down as main trading session opens on Moscow Exchange",
-   "u": "https://tass.com/economy/2237509",
-   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가지수가 하락세로 전환"
+   "t": "Russia’s container market up 6.5% in 11M to 7.1 mln TEU",
+   "u": "https://tass.com/economy/2237537",
+   "k": "러시아 컨테이너 시장, 11개월 동안 6.5% 성장해 710만 TEU 기록"
   },
   {
    "s": "Al Jazeera",
@@ -70,21 +70,21 @@
   },
   {
    "s": "CNA",
-   "t": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-   "u": "https://www.channelnewsasia.com/east-asia/huawei-targets-ai-chips-2027-memory-shortage-6725011",
-   "k": "화웨이, 2027년 AI 칩 200만 개 이상 목표로 하지만 메모리 부족이 목표 달성을 위협한다고 소식통 전해"
+   "t": "Japan to prepare military, industry and civilians for prolonged conflict under new security plan",
+   "u": "https://www.channelnewsasia.com/east-asia/japan-security-prepare-military-civilians-prolonged-conflict-6725141",
+   "k": "일본, 새로운 안보 계획에 따라 장기적 분쟁에 대비해 군, 산업, 민간 부문 준비"
   },
   {
    "s": "Straits Times",
-   "t": "Thailand weighs letting 15-year-olds open share trading accounts",
-   "u": "https://www.straitstimes.com/business/thailand-weighs-letting-15-year-olds-open-share-trading-accounts",
-   "k": "태국, 만 15세 청소년의 주식 거래 계좌 개설 허용 검토 중"
+   "t": "Qualcomm confirms job cuts amid smartphone chip slump",
+   "u": "https://www.straitstimes.com/business/qualcomm-confirms-job-cuts-amid-smartphone-chip-slump",
+   "k": "퀄컴, 스마트폰 칩 수요 감소로 인한 인력 감축 확인"
   },
   {
    "s": "Bangkok Post",
-   "t": "Title, part of AssetWise Group, unveils DARAYANA flagship in Phuket",
-   "u": "https://www.bangkokpost.com/business/general/3372930/title-part-of-assetwise-group-unveils-darayana-flagship-in-phuket",
-   "k": "AssetWise Group 계열사인 Title, 푸껫에서 DARAYANA 플래그십 프로젝트 공개"
+   "t": "Huge backlog remains after national telecom body meeting postponed",
+   "u": "https://www.bangkokpost.com/business/general/3374715/huge-backlog-remains-after-national-telecom-body-meeting-postponed",
+   "k": "국가 통신 기관 회의 연기로 인해 여전히 많은 업무가 지연되고 있음"
   },
   {
    "s": "Euronews",
@@ -130,9 +130,15 @@
   },
   {
    "s": "BBC",
-   "t": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
+   "t": "Crypto thefts soar past $9bn to new high, researchers say",
+   "u": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+   "k": "연구자들에 따르면, 암호화폐 도난 피해액이 90억 달러를 넘어 사상 최고치를 경신했다고 합니다."
+  },
+  {
+   "s": "BBC",
+   "t": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
   },
   {
    "s": "CNBC",
@@ -166,21 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Serbia's API Bank to challenge inclusion in EU's 22nd anti-Russian sanctions package",
-   "u": "https://tass.com/economy/2237449",
-   "k": "세르비아 API 은행, EU의 22차 대러시아 제재 대상 포함에 이의 제기"
+   "t": "Russian stock indices edge down as main trading session opens on Moscow Exchange",
+   "u": "https://tass.com/economy/2237509",
+   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가지수가 하락세로 전환"
   },
   {
    "s": "Al Jazeera",
    "t": "Can AI Break the Locks Protecting Your Data?",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
    "k": "AI가 여러분의 데이터를 보호하는 잠금 장치를 해제할 수 있을까요?"
-  },
-  {
-   "s": "Arab News",
-   "t": "California pastor charged with using church funds for Tesla cars, beachfront home, Las Vegas rooms",
-   "u": "https://www.arabnews.com/world/california-pastor-charged-with-using-church-funds-for-tesla-cars-beachfront-home-las-vegas-rooms-3016922",
-   "k": "캘리포니아의 한 목사가 교회 자금을 사용하여 테슬라 자동차, 해변가 주택, 라스베이거스 숙소를 구입한 혐의로 기소되었습니다."
   }
  ]
 }
