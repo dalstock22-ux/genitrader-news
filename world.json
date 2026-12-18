@@ -1,18 +1,24 @@
 {
- "updated": "2026-12-18T19:08+09:00",
+ "updated": "2026-12-18T19:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "5 Tips to prepare for a bank outage",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FaVlPck9JamxzMElYUDBqcjlCX3FzU3Q3enhTd1RSVmNpWTd2YzlqOEZPZDRUV0xjUGtkSXBzUGZQN2VoaXN3a09jdnpiemd3MGFsN09Fd3BCSTJCd0ZSLXlpVmlITmFVT3M5YkwxelNpVFJLQWNpcQ?oc=5",
-   "k": "은행 서비스 중단에 대비하기 위한 5가지 팁"
+   "t": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1gxLVI4cUxfRkR1SVhRdGNJT0tCTjViN3kzdkUydGNmSUx0UWlVUTFpeklWazZqQTNGaEJ6NjBBTkF6RXJ5ZS1XSk9OR2R0N3Z2bXkycjBCaVYwZWwzUlpUaENGYm5CdGlsQ0VmMlh0WGVuQ1VidWQwU3Nabk1RN1R0OFFuVGM?oc=5",
+   "k": "급격한 성장, 비밀스러운 공급망, 그리고 수개월 동안 답이 없는 질문: 엔비디아 스캔들에 대해 문서가 밝히는 내용"
   },
   {
    "s": "CNN",
    "t": "American marijuana is illegally invading Europe",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2p1eGRMdmo1bHU4bnFrZ3lDbEllNHQxekpDM0Z1UWtIUWVUR1J3VEFoWTFHR1RSODFnYm5MY0tFZHRMbHFWNkFUZHlkTmF3S2pnTVphd081QUdaeFZWbmlObWM1LXBhV09QR3NmOHVYTEZQaVEyTUhDeE9UeTVPMHN2cHR3a1lC?oc=5",
    "k": "미국산 마리화나가 유럽에 불법적으로 유입되고 있습니다."
+  },
+  {
+   "s": "BBC",
+   "t": "Flood of console sales for GTA 6 drives up UK retail activity",
+   "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+   "k": "GTA 6 콘솔 판매 급증으로 영국 소매 활동 활성화"
   },
   {
    "s": "BBC",
@@ -52,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Press review: Russia upgrades nuclear triad as EU approves new anti-Russian sanctions",
-   "u": "https://tass.com/pressreview/2237505",
-   "k": "언론 보도: EU가 새로운 대러시아 제재를 승인하는 가운데 러시아가 핵전력 삼축 체계를 업그레이드하다"
+   "t": "Fesco’s revenue rises by 18% in first ten months of 2026",
+   "u": "https://tass.com/economy/2237621",
+   "k": "Fesco, 2026년 1~10월 매출 18% 증가"
   },
   {
    "s": "Al Jazeera",
@@ -64,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Iran warns over high gas consumption, extends online classes amid shortages",
-   "u": "https://www.arabnews.com/middle-east/iran-warns-over-high-gas-consumption-extends-online-classes-amid-shortages-3016946",
-   "k": "이란, 가스 소비량 증가에 대한 경고 및 부족 사태 속 온라인 수업 연장"
+   "t": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment: Executive",
+   "u": "https://www.arabnews.com/business/saudi-arabia-moving-toward-full-scale-ai-deployment-as-aws-expands-cloud-investment-executive-3013740",
+   "k": "AWS가 클라우드 투자를 확대함에 따라 사우디아라비아는 본격적인 AI 도입을 추진하고 있음 - 임원"
   },
   {
    "s": "CNA",
-   "t": "India weighs $3.6 billion plan to get airlines to buy locally made smaller jets",
-   "u": "https://www.channelnewsasia.com/asia/india-aviation-plan-local-smaller-jets-foreign-planes-6725326",
-   "k": "인도, 항공사들이 국내 생산 소형 제트기 구매하도록 하는 36억 달러 규모의 계획 검토 중"
+   "t": "Can Hainan's Free Trade Port deliver lasting economic growth?",
+   "u": "https://www.channelnewsasia.com/east-asia/hainan-island-china-free-trade-port-chocolate-cocoa-beans-6725371",
+   "k": "하이난 자유무역항은 지속적인 경제 성장을 이룰 수 있을까?"
   },
   {
    "s": "Straits Times",
@@ -118,15 +124,9 @@
   },
   {
    "s": "CNN",
-   "t": "New York City Council passes Mamdani-backed bill on Amazon’s delivery practices",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrYUFsN0k1UjNsQmlVQ1dLbDZ4ckFmOTNsS3RYZUJ0WHptMDBRYWJQeXZqSHlOQ3ljQ19iTTM4OXBqWThSRnN6OFJKeGtqUFZ4REdpWExUdEFSMUlfNVB3X0ZYWXFrcF82LVdDbzdPdEo?oc=5",
-   "k": "뉴욕시의회, 마드다니 의원이 지지하는 아마존 배송 관행 관련 법안 통과"
-  },
-  {
-   "s": "BBC",
-   "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
-   "k": "엘리자베스 홈즈, 증거 은폐를 이유로 사기 유죄 판결 취소를 요청"
+   "t": "5 Tips to prepare for a bank outage",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FaVlPck9JamxzMElYUDBqcjlCX3FzU3Q3enhTd1RSVmNpWTd2YzlqOEZPZDRUV0xjUGtkSXBzUGZQN2VoaXN3a09jdnpiemd3MGFsN09Fd3BCSTJCd0ZSLXlpVmlITmFVT3M5YkwxelNpVFJLQWNpcQ?oc=5",
+   "k": "은행 서비스 중단에 대비하기 위한 5가지 팁"
   },
   {
    "s": "BBC",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-   "u": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-   "k": "마이크론 주가가 실적 발표 후 하락하고 AI 관련 주식 전반에 하방 압력을 가하는 이유"
+   "t": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "u": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "k": "나이키의 실적, 수년간 지속되는 실적 개선으로 월스트리트의 인내심 시험"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia-Sri Lanka trade turnover reaches about $300 million in January-August — envoy",
-   "u": "https://tass.com/economy/2237587",
-   "k": "러시아-스리랑카 교역액, 1~8월 약 3억 달러에 달해 — 대사"
+   "t": "Press review: Russia upgrades nuclear triad as EU approves new anti-Russian sanctions",
+   "u": "https://tass.com/pressreview/2237505",
+   "k": "언론 보도: EU가 새로운 대러시아 제재를 승인하는 가운데 러시아가 핵전력 삼축 체계를 업그레이드하다"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Silicon Valley-backed property firm bets on Saudi market with plans to nearly double homes",
-   "u": "https://www.arabnews.com/business/silicon-valley-backed-property-firm-bets-on-saudi-market-with-plans-to-nearly-double-homes-3016944",
-   "k": "실리콘밸리의 지원을 받는 부동산 기업, 주택 수를 거의 두 배로 늘릴 계획을 세우며 사우디아라비아 시장에 베팅"
+   "t": "Iran warns over high gas consumption, extends online classes amid shortages",
+   "u": "https://www.arabnews.com/middle-east/iran-warns-over-high-gas-consumption-extends-online-classes-amid-shortages-3016946",
+   "k": "이란, 가스 소비량 증가에 대한 경고 및 부족 사태 속 온라인 수업 연장"
   }
  ]
 }
