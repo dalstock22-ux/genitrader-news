@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-19T03:08+09:00",
+ "updated": "2026-12-19T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
-   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
-  },
   {
    "s": "BBC",
    "t": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -22,9 +16,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-   "u": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-   "k": "미 상무부, 러트닉 상원 청문회 후 메가스피드 인도네시아 및 수십 개 기업을 블랙리스트에 추가"
+   "t": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
   },
   {
    "s": "CNBC",
@@ -40,9 +33,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
+   "t": "Warren Buffett’s will is full of information — but is it too much information?",
+   "u": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +44,8 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia notes gradual easing of tensions related to energy supplies",
-   "u": "https://tass.com/economy/2238131",
-   "k": "러시아 중앙은행, 에너지 공급과 관련된 긴장이 점차 완화되고 있다고 밝혀"
+   "t": "Those who enjoy discussing Russia’s defeat should think about AI-posed threats — Medvedev",
+   "u": "https://tass.com/politics/2238139"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +55,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Iranian-born engineer avoids prison in US for scheme to export parts to Iran",
-   "u": "https://www.arabnews.com/world/iranian-born-engineer-avoids-prison-in-us-for-scheme-to-export-parts-to-iran-3016985",
-   "k": "이란 출신의 엔지니어가 이란으로 부품을 수출하려 한 혐의로 미국에서 징역형을 면함"
+   "t": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+   "u": "https://www.arabnews.com/world/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade-3017008"
   },
   {
    "s": "CNA",
@@ -88,7 +78,7 @@
   },
   {
    "s": "Euronews",
-   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
    "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
    "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   },
@@ -117,12 +107,6 @@
    "k": "오늘 Anthropic 주가가 급등하는 이유는 무엇인가요?"
   },
   {
-   "s": "CNN",
-   "t": "CRWD Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZE5TVjR3TmhUdHhOcl9ibU1ieUpfd05kR0U3UU1qV1I0amtKNWZFUV9EYy1kMGE5elAtWlpfYVRLYXBEcHBZeGRHV1J5LUJr?oc=5",
-   "k": "CRWD 주가 시세 및 전망"
-  },
-  {
    "s": "BBC",
    "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
@@ -130,9 +114,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-   "u": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-   "k": "평론가들은 '어벤져스: 둠스데이'를 혹평했습니다. 진짜 시험대는 개봉 주말 이후에 찾아온다"
+   "t": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "u": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "k": "미 상무부, 러트닉 상원 청문회 후 메가스피드 인도네시아 및 수십 개 기업을 블랙리스트에 추가"
   },
   {
    "s": "CNBC",
@@ -148,9 +132,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-   "u": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
-   "k": "시장이 혼란스러울 때에도 전통적인 60/40 포트폴리오가 여전히 제 역할을 하는 이유"
+   "t": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+   "u": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -160,15 +143,21 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia gold reserves down 0.1 mln ounces in November",
-   "u": "https://tass.com/economy/2238133",
-   "k": "러시아 중앙은행의 금 보유량, 11월에 0.1백만 온스 감소"
+   "t": "Bank of Russia notes gradual easing of tensions related to energy supplies",
+   "u": "https://tass.com/economy/2238131",
+   "k": "러시아 중앙은행, 에너지 공급과 관련된 긴장이 점차 완화되고 있다고 밝혀"
   },
   {
    "s": "Al Jazeera",
    "t": "Al Jazeera tracks growth of Israeli weapons factories overseas",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
    "k": "알자지라, 해외 이스라엘 무기 공장의 증가 추적"
+  },
+  {
+   "s": "Arab News",
+   "t": "Iranian-born engineer avoids prison in US for scheme to export parts to Iran",
+   "u": "https://www.arabnews.com/world/iranian-born-engineer-avoids-prison-in-us-for-scheme-to-export-parts-to-iran-3016985",
+   "k": "이란 출신의 엔지니어가 이란으로 부품을 수출하려 한 혐의로 미국에서 징역형을 면함"
   },
   {
    "s": "CNA",
@@ -181,6 +170,12 @@
    "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
    "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
    "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+   "u": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
+   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 퇴색하다"
   }
  ]
 }
