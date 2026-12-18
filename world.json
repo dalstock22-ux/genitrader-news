@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T21:40+09:00",
+ "updated": "2026-12-18T22:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "BA Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc2dScnU5N1REM1pqeUJYVE1SR29tR19PS0F2aDl1bnVNdUktVzJ0X2pRN2hBeU9CQVppaU5BZEdHZURGUkRQQlZqOE1fUQ?oc=5",
-   "k": "BA 주가 시세 및 전망"
+   "t": "CRWD Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZE5TVjR3TmhUdHhOcl9ibU1ieUpfd05kR0U3UU1qV1I0amtKNWZFUV9EYy1kMGE5elAtWlpfYVRLYXBEcHBZeGRHV1J5LUJr?oc=5",
+   "k": "CRWD 주가 시세 및 전망"
   },
   {
    "s": "BBC",
@@ -16,27 +16,27 @@
   },
   {
    "s": "BBC",
-   "t": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "u": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-   "k": "일본, 다시 금리 인상... 1989년 이후 가장 많은 인상으로 한 해 마무리"
+   "t": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
   },
   {
    "s": "CNBC",
-   "t": "How managers can coach their teams as AI changes the job",
-   "u": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-   "k": "AI가 업무를 변화시킴에 따라 관리자가 팀을 코칭할 수 있는 방법"
+   "t": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "k": "이란 유조선 공격이 호르무즈 해협을 넘어 확산되면서 브렌트유 가격이 90달러 선에 머무름"
   },
   {
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
   },
   {
    "s": "Guardian",
-   "t": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-   "k": "CMA, 불법 건설 카르텔이 학교, 병원, 자선 단체의 수리 입찰을 조작했다고 밝힘 – 비즈니스 라이브"
+   "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 문제로 양당의 격렬한 질타에 직면"
   },
   {
    "s": "MarketWatch",
@@ -48,13 +48,12 @@
    "s": "Moscow Times",
    "t": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
    "u": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-   "k": "소식통에 따르면 러시아의 석유 정제량이 포스트소비에트 시대 이후 최저 수준을 유지하고 있다고 합니다."
+   "k": "소식통에 따르면 러시아 정유 산업은 여전히 포스트소비에트 시대 최저 수준을 유지하고 있다고 합니다."
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia keeps key rate at 14% per annum",
-   "u": "https://tass.com/economy/2237775",
-   "k": "러시아 중앙은행, 기준금리 연 14% 유지"
+   "t": "Remaining Water Polo World Cup matches cancelled due to EU sanctions against Russians",
+   "u": "https://tass.com/sports/2237805"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +63,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Preventing an AI apocalypse",
-   "u": "https://www.arabnews.com/opinion/preventing-an-ai-apocalypse-3016798",
-   "k": "AI 종말 방지"
+   "t": "India targets Arab markets with new medical tourism platform",
+   "u": "https://www.arabnews.com/world/india-targets-arab-markets-with-new-medical-tourism-platform-3016960"
   },
   {
    "s": "CNA",
@@ -78,7 +76,7 @@
    "s": "Straits Times",
    "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
    "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
-   "k": "말레이시아 11월 수출액, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
+   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   },
   {
    "s": "Bangkok Post",
@@ -114,19 +112,13 @@
    "s": "Economic Times",
    "t": "India's forex reserves rise by $3.45 billion",
    "u": "https://economictimes.indiatimes.com/news/economy/finance/india-forex-reserves-rise-3-45-billion-to-702-billion-december-11/articleshow/136850878.cms",
-   "k": "인도 외환보유고 34억 5천만 달러 증가"
+   "k": "인도 외환보유액 34억 5천만 달러 증가"
   },
   {
    "s": "CNN",
-   "t": "Inside Sobrino de Botín: How the world’s oldest restaurant has survived 300 years",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb2hqekNtLVQ0aEpLeDBWdEY5bUFsR3FpMzF0NEhRaWxGSVZ6amFQRFFrRDJzd1FvZVByUUxUMThTQ0NuaTRhMHNEenlUTU1CY290RDdrWlNpRVhQRG1XM0ZGbUhhTDBiVWpuZFExVERXUFdVUVFITHdkVWExcmdFbUJCaHZkdw?oc=5",
-   "k": "소브리노 데 보틴 내부: 세계에서 가장 오래된 레스토랑이 300년을 버텨낸 비결"
-  },
-  {
-   "s": "CNN",
-   "t": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01NnZsTnZpaGkzdF92WnJlRngwMEw3MG9tM3NvbUEyb3FvS3RqV3RmdzVPOVFZcHRYZ29pUVBBRG9USDBmOUZkb3VaVGpia3Z4dXhnMG15RzQzZHpNMmJGc2xoNldBa2NQTGhYX2FYcmQ4R1ZGTFNVcXlzMA?oc=5",
-   "k": "상원에서의 힘겨운 러트닉 청문회에서 AI 시장에 대한 중요한 진실이 빠졌습니다."
+   "t": "BA Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc2dScnU5N1REM1pqeUJYVE1SR29tR19PS0F2aDl1bnVNdUktVzJ0X2pRN2hBeU9CQVppaU5BZEdHZURGUkRQQlZqOE1fUQ?oc=5",
+   "k": "BA 주가 및 전망"
   },
   {
    "s": "BBC",
@@ -136,33 +128,31 @@
   },
   {
    "s": "BBC",
-   "t": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "k": "앤트로픽, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
+   "t": "Watch: Why is the US population growing at its lowest rate in history?",
+   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po"
   },
   {
    "s": "CNBC",
-   "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "k": "마이크론, AI 구축에 대한 연말 확신을 제공하지만 회의론은 여전합니다."
+   "t": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
+   "u": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
   },
   {
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "UK car production slumps to lowest November level since 1952",
-   "u": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
-   "k": "영국 자동차 생산량, 1952년 이후 11월 기준 최저 수준으로 하락"
+   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
   },
   {
    "s": "MarketWatch",
    "t": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
    "u": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
-   "k": "S&P 500 지수가 이틀 만에 4.4% 급등했습니다. Merrill Lynch의 전 기술적 분석 책임자는 향후 12% 하락을 전망합니다."
+   "k": "S&P 500 지수가 이틀 만에 4.4% 급등했습니다. 메릴린치의 전 기술적 분석 책임자는 향후 12% 하락을 전망합니다."
   },
   {
    "s": "Moscow Times",
@@ -172,15 +162,20 @@
   },
   {
    "s": "TASS",
-   "t": "Putin lifts bank on transactions with Mercedes Benz Bank Rus stock",
-   "u": "https://tass.com/economy/2237769",
-   "k": "푸틴 대통령, 메르세데스-벤츠 뱅크 루스 주식 거래 금지 해제"
+   "t": "China’s Hainan accelerates its growth one year after transition to new customs regime",
+   "u": "https://tass.com/economy/2237803"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment, executive confirms",
-   "u": "https://www.arabnews.com/business/saudi-arabia-moving-toward-full-scale-ai-deployment-as-aws-expands-cloud-investment-executive-confirms-3013740",
-   "k": "AWS가 클라우드 투자를 확대함에 따라 사우디아라비아가 본격적인 AI 도입에 나서는 것으로 확인"
+   "t": "Preventing an AI apocalypse",
+   "u": "https://www.arabnews.com/opinion/preventing-an-ai-apocalypse-3016798",
+   "k": "AI 종말 방지"
+  },
+  {
+   "s": "CNA",
+   "t": "Bitcoin likely to remain subdued next year after a painful 2026",
+   "u": "https://www.channelnewsasia.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-6725506",
+   "k": "비트코인은 고통스러운 2026년 이후 내년에도 부진할 것으로 예상됩니다."
   }
  ]
 }
