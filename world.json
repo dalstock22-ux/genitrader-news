@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T23:08+09:00",
+ "updated": "2026-12-18T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "CRWD Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZE5TVjR3TmhUdHhOcl9ibU1ieUpfd05kR0U3UU1qV1I0amtKNWZFUV9EYy1kMGE5elAtWlpfYVRLYXBEcHBZeGRHV1J5LUJr?oc=5",
-   "k": "CRWD 주가 시세 및 전망"
+   "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
+   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "k": "이란 유조선 공격이 호르무즈 해협을 넘어 확산되면서 브렌트유 가격이 90달러 선에 머무름"
+   "t": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+   "u": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+   "k": "2027년 구리 가격 전망: 금속 시장의 AI 관련 주식 랠리가 둔화될 수 있을까요?"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "Micron’s days of blowout earnings forecasts may be in the past",
+   "u": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "k": "Micron의 호황기 실적 전망은 과거의 일이 될 수 있으며, 주가는 압박을 받고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,13 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Putin orders assessment of overall import structure",
-   "u": "https://tass.com/politics/2237863"
+   "t": "Putin calls for more investment in sectors strengthening Russia’s economic potential",
+   "u": "https://tass.com/economy/2237903",
+   "k": "푸틴 대통령, 러시아의 경제 잠재력을 강화하는 부문에 대한 투자 확대 촉구"
   },
   {
    "s": "Al Jazeera",
    "t": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-   "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+   "k": "시리아 내 평화유지군에 대한 이스라엘의 공격: 지금까지의 조사 결과"
   },
   {
    "s": "Arab News",
@@ -92,9 +94,9 @@
   },
   {
    "s": "MercoPress",
-   "t": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
-   "u": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "우루과이, 메르코수르 외부에서 진행되는 브라질-캐나다 무역 협상에 환영의 뜻 표명"
+   "t": "US renews $20 billion swap line with Argentina through 2027 election",
+   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
   },
   {
    "s": "Buenos Aires Times",
@@ -116,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "BA Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc2dScnU5N1REM1pqeUJYVE1SR29tR19PS0F2aDl1bnVNdUktVzJ0X2pRN2hBeU9CQVppaU5BZEdHZURGUkRQQlZqOE1fUQ?oc=5",
-   "k": "BA 주가 및 전망"
+   "t": "CRWD Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZE5TVjR3TmhUdHhOcl9ibU1ieUpfd05kR0U3UU1qV1I0amtKNWZFUV9EYy1kMGE5elAtWlpfYVRLYXBEcHBZeGRHV1J5LUJr?oc=5",
+   "k": "CRWD 주가 시세 및 전망"
   },
   {
    "s": "BBC",
@@ -134,8 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Our top 10 things to watch in the stock market Friday",
-   "u": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html"
+   "t": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+   "u": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+   "k": "부의 내면: 인력 충원을 시도하면서 갈등을 빚는 패밀리 오피스"
   },
   {
    "s": "CNBC",
@@ -151,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "u": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "k": "나이키의 실적, 수년간 지속되는 실적 개선으로 월스트리트의 인내심 시험"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -163,20 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Bitcoin price falls by a quarter since beginning of December",
-   "u": "https://tass.com/economy/2237833"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Japan hikes interest rates to highest level since 1995",
-   "u": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-   "k": "일본, 1995년 이후 최고 수준으로 금리 인상"
+   "t": "Putin orders assessment of overall import structure",
+   "u": "https://tass.com/politics/2237863",
+   "k": "푸틴 대통령, 전체 수입 구조 평가 명령"
   },
   {
    "s": "Arab News",
    "t": "Preventing an AI apocalypse",
    "u": "https://www.arabnews.com/opinion/preventing-an-ai-apocalypse-3016798",
    "k": "AI 종말 방지"
+  },
+  {
+   "s": "CNA",
+   "t": "I feared motherhood would mean giving up my business. Instead, it changed what success meant to me",
+   "u": "https://www.channelnewsasia.com/cna-insider/voices/motherhood-work-business-ambition-success-entrepreneur-6633286",
+   "k": "저는 엄마가 되면 제 사업을 포기해야 할 거라고 생각했습니다. 오히려 성공에 대한 제 생각이 바뀌었습니다."
   }
  ]
 }
