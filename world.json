@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:08+09:00",
+ "updated": "2026-12-19T04:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-   "u": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-   "k": "트럼프 대통령이 온타리오호를 '미국호'로 개명한 것을 취소하려는 소송 제기"
+   "t": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+   "u": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
   },
   {
    "s": "CNBC",
@@ -52,9 +51,8 @@
   },
   {
    "s": "TASS",
-   "t": "Nuclear defense systems must be protected from AI takeover — Medvedev",
-   "u": "https://tass.com/politics/2238153",
-   "k": "핵 방어 시스템은 AI의 장악으로부터 보호되어야 한다 — 메드베데프"
+   "t": "No one in world wants AI to get out of control — security official",
+   "u": "https://tass.com/politics/2238165"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +68,8 @@
   },
   {
    "s": "CNA",
-   "t": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-   "u": "https://www.channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146",
-   "k": "슈머 의원, AI에 대한 안전장치 마련이 새 의회에서 민주당의 최우선 의제가 될 것이라고 밝혀"
+   "t": "Takeover target Imperial should seek £52 a share or walk away, investor says",
+   "u": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211"
   },
   {
    "s": "Straits Times",
@@ -88,7 +85,7 @@
   },
   {
    "s": "Euronews",
-   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
    "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
    "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   },
@@ -112,9 +109,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Why Anthropic stock is surging today?",
-   "u": "https://economictimes.indiatimes.com/world/business/why-is-anthropic-stock-surging-today-ant-hits-record-high-gains-73-from-ipo-as-market-cap-approaches-1-9-trillion/articleshow/136859177.cms",
-   "k": "오늘 Anthropic 주가가 급등하는 이유는 무엇인가요?"
+   "t": "AI cyberattacks surge as US claims hit 141 in a week",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/ai-cyberattacks-trigger-alarm-us-insurance-claims-surge-more-than-10-fold-to-141-in-one-week-as-canada-warns-citizens-to-prepare-for-possible-internet-banking-outages/articleshow/136861638.cms"
   },
   {
    "s": "CNN",
@@ -130,9 +126,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Bank stocks show signs of life after a bruising sell-off. What happened — and what's next",
-   "u": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
-   "k": "은행주가 큰 폭의 매도세 이후 회복 조짐을 보이고 있습니다. 무슨 일이 있었는지 — 그리고 앞으로 어떻게 될지"
+   "t": "Google launches Gemini Helium AI model that can cut coding costs",
+   "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "k": "Google, 코딩 비용을 절감할 수 있는 Gemini Helium AI 모델 출시"
   },
   {
    "s": "CNBC",
@@ -160,9 +156,9 @@
   },
   {
    "s": "TASS",
-   "t": "Those who enjoy discussing Russia’s defeat should think about AI-posed threats — Medvedev",
-   "u": "https://tass.com/politics/2238139",
-   "k": "러시아의 패배에 대해 논하는 것을 즐기는 사람들은 AI가 제기하는 위협에 대해 생각해 봐야 한다 — 메드베데프"
+   "t": "Nuclear defense systems must be protected from AI takeover — Medvedev",
+   "u": "https://tass.com/politics/2238153",
+   "k": "핵 방어 시스템은 AI의 장악으로부터 보호되어야 한다 — 메드베데프"
   },
   {
    "s": "Al Jazeera",
@@ -172,9 +168,9 @@
   },
   {
    "s": "CNA",
-   "t": "Hull being investigated by football regulator over stadium security disclosure",
-   "u": "https://www.channelnewsasia.com/sport/hull-being-investigated-football-regulator-over-stadium-security-disclosure-6726116",
-   "k": "헐 시티, 경기장 보안 정보 공개로 축구 규제 기관의 조사 대상이 되다"
+   "t": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+   "u": "https://www.channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146",
+   "k": "슈머 의원, AI에 대한 안전장치 마련이 새 의회에서 민주당의 최우선 의제가 될 것이라고 밝혀"
   },
   {
    "s": "Straits Times",
