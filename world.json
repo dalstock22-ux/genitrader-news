@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:38+09:00",
+ "updated": "2026-12-18T16:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -18,7 +18,7 @@
    "s": "BBC",
    "t": "Anthropic unveils hundreds of potential biological AI discoveries",
    "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
+   "k": "앤트로픽, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
   },
   {
    "s": "CNBC",
@@ -30,13 +30,13 @@
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
   },
   {
    "s": "Guardian",
    "t": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
    "u": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-   "k": "영국, 주당 100건 이상의 사이버 공격을 받고 있다고 감시 기관이 밝혔습니다."
+   "k": "영국, 주당 100건 이상의 사이버 공격을 받고 있다고 감시 기관이 밝혔다"
   },
   {
    "s": "MarketWatch",
@@ -54,7 +54,7 @@
    "s": "TASS",
    "t": "Russian stock indices edge down as main trading session opens on Moscow Exchange",
    "u": "https://tass.com/economy/2237509",
-   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가지수가 하락세로 전환"
+   "k": "모스크바 증권거래소의 주요 거래 세션이 시작되면서 러시아 주가 지수가 하락세로 전환"
   },
   {
    "s": "Al Jazeera",
@@ -72,25 +72,25 @@
    "s": "CNA",
    "t": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
    "u": "https://www.channelnewsasia.com/east-asia/huawei-targets-ai-chips-2027-memory-shortage-6725011",
-   "k": "화웨이, 2027년 AI 칩 200만 개 이상 목표로 하지만 메모리 부족이 목표 달성을 위협한다고 소식통 전해"
+   "k": "소식통에 따르면, 화웨이는 2027년에 200만 개 이상의 AI 칩을 목표로 하고 있지만 메모리 부족이 목표 달성을 위협하고 있다고 합니다."
   },
   {
    "s": "Straits Times",
    "t": "IndiGo slides on report Adani in talks with co-founder Gangwal over airline venture",
    "u": "https://www.straitstimes.com/business/indigo-slides-on-report-adani-in-talks-with-co-founder-gangwal-over-airline-venture",
-   "k": "아다니 그룹이 항공사 벤처 사업과 관련해 공동 창업자인 강왈과 협상 중이라는 보도에 인디고 주가 하락"
+   "k": "아다니 그룹이 항공사 벤처 사업과 관련해 공동 창업자인 강왈과 협의 중이라는 보도에 인디고 주가 하락"
   },
   {
    "s": "Bangkok Post",
    "t": "Title, part of AssetWise Group, unveils DARAYANA flagship in Phuket",
    "u": "https://www.bangkokpost.com/business/general/3372930/title-part-of-assetwise-group-unveils-darayana-flagship-in-phuket",
-   "k": "AssetWise Group 계열사인 Title, 푸껫에서 DARAYANA 플래그십 프로젝트 공개"
+   "k": "AssetWise Group 계열사인 Title, 푸껫에서 DARAYANA 플래그십 공개"
   },
   {
    "s": "Euronews",
    "t": "Cyberattack on Polish oil giant Orlen disrupts operations in three European countries",
    "u": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
-   "k": "폴란드 석유 대기업 Orlen, 유럽 3개국에서 사이버 공격으로 운영 중단"
+   "k": "폴란드 석유 대기업 Orlen, 3개 유럽 국가에서 사이버 공격으로 운영 중단"
   },
   {
    "s": "MercoPress",
@@ -108,13 +108,13 @@
    "s": "SCMP",
    "t": "Hong Kong banking body, clearing agency briefly suspend websites amid cybersecurity worries",
    "u": "https://www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries",
-   "k": "홍콩 은행 기관, 사이버 보안 우려로 인해 청산 기관 웹사이트를 잠시 중단"
+   "k": "홍콩 금융 기관, 사이버 보안 우려로 인해 청산 기관 웹사이트를 잠시 중단"
   },
   {
    "s": "Economic Times",
-   "t": "Tamil Nadu announces bank holiday list 2027",
-   "u": "https://economictimes.indiatimes.com/wealth/save/tamil-nadu-government-bank-holiday-list-2027-state-government-announces-public-holiday-calendar-check-full-list-of-dates/articleshow/136787773.cms",
-   "k": "타밀나두주, 2027년 은행 휴무일 목록 발표"
+   "t": "Iran's economy is under siege, but resisting collapse",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/irans-economy-is-under-siege-but-resisting-collapse/articleshow/136842578.cms",
+   "k": "이란 경제는 위기에 처해 있지만 붕괴는 피하고 있다"
   },
   {
    "s": "CNN",
@@ -126,7 +126,7 @@
    "s": "CNN",
    "t": "FedEx pilots tell investigators they couldn’t stop plane from ‘sliding’ off runway in Miami, snarling holiday travel",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RTW5xU05GdGJfRC0xaE41QkR0b3hocHRYUlZzMlVWTHFMZThTS2JTcmVYMUhCQmUyMlRqVUdYamR0eWwyVWcyMTRRLTQ1TG16am5SeXZTSUpkcUEyS0RtZEw0MGFGZjQz?oc=5",
-   "k": "FedEx 조종사들이 조사관들에게 마이애미 활주로에서 비행기가 '미끄러져' 나가는 것을 막을 수 없었다고 진술하며 연휴 여행에 차질이 빚어졌습니다."
+   "k": "FedEx 조종사들이 조사관들에게 마이애미에서 활주로를 '벗어나' 활주로 밖으로 '미끄러지는' 것을 막을 수 없었다고 진술하면서 연휴 여행에 차질이 발생했습니다."
   },
   {
    "s": "BBC",
@@ -144,13 +144,13 @@
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
    "t": "Food insecurity is a serious and existential threat – but our governments are failing us",
    "u": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
-   "k": "식량 불안은 심각하고 실존적인 위협이지만, 우리 정부는 우리를 외면하고 있습니다."
+   "k": "식량 불안정은 심각하고 실존적인 위협이지만, 우리 정부는 우리를 외면하고 있습니다."
   },
   {
    "s": "MarketWatch",
@@ -168,7 +168,7 @@
    "s": "TASS",
    "t": "Serbia's API Bank to challenge inclusion in EU's 22nd anti-Russian sanctions package",
    "u": "https://tass.com/economy/2237449",
-   "k": "세르비아 API 은행, EU의 22차 대러시아 제재 대상 포함에 이의 제기"
+   "k": "세르비아의 API Bank, EU의 22차 대러시아 제재 대상 포함에 이의 제기"
   },
   {
    "s": "Al Jazeera",
