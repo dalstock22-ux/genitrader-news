@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-19T08:08+09:00",
+ "updated": "2026-12-19T08:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Who are the key figures implicated in the Nvidia scandal?",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
-   "k": "Nvidia 스캔들에 연루된 핵심 인물은 누구인가요?"
-  },
   {
    "s": "BBC",
    "t": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -19,6 +13,11 @@
    "t": "Watch: Why is the US population growing at its lowest rate in history?",
    "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
    "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
+  },
+  {
+   "s": "CNBC",
+   "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
   },
   {
    "s": "CNBC",
@@ -34,9 +33,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "k": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -64,21 +63,14 @@
   },
   {
    "s": "CNA",
-   "t": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
-   "u": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341",
-   "k": "세무 전문가들은 싱가포르에 진출한 미국 다국적 기업들의 수십억 달러 규모의 세금 절감이 이익 이전의 증거가 되지 않는다고 말합니다."
+   "t": "US stocks close higher for third day but Micron weighs on chip rally",
+   "u": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531"
   },
   {
    "s": "Straits Times",
    "t": "Stocks close higher for third day, but Micron weighs on chip rally",
    "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
    "k": "주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Huge backlog remains as telecom regulator’s meeting aborted",
-   "u": "https://www.bangkokpost.com/business/general/3374715/huge-backlog-remains-as-telecom-regulators-meeting-aborted",
-   "k": "통신 규제 기관 회의 중단으로 인해 여전히 많은 사안이 처리되지 않은 채 남아 있음"
   },
   {
    "s": "Euronews",
@@ -111,12 +103,6 @@
    "k": "미국에서 한 주 동안 141건의 AI 사이버 공격 신고가 접수되는 등 AI 사이버 공격이 급증하고 있습니다."
   },
   {
-   "s": "CNN",
-   "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
-   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
-  },
-  {
    "s": "BBC",
    "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
@@ -124,9 +110,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-   "k": "앤트로픽, 12% 급등하며 사상 최초로 시가총액 2조 달러를 돌파했습니다."
+   "t": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+   "u": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
   },
   {
    "s": "CNBC",
@@ -142,9 +127,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-   "u": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-   "k": "Nvidia 주가가 시장에서 가장 인기 있는 AI 거래에서 가장 부진한 종목 중 하나로 전락한 이유"
+   "t": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+   "u": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +156,27 @@
   },
   {
    "s": "CNA",
-   "t": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-   "u": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
-   "k": "OpenAI는 연구원들이 핵심적인 선택에 있어서도 AI 도구가 내린 결정을 종종 파악할 수 없다고 말합니다."
+   "t": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
+   "u": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341",
+   "k": "세무 전문가들은 싱가포르에 진출한 미국 다국적 기업들의 수십억 달러 규모의 세금 절감이 이익 이전의 증거가 되지 않는다고 말합니다."
   },
   {
    "s": "Straits Times",
    "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
    "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
    "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
+  },
+  {
+   "s": "Euronews",
+   "t": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
+   "u": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
+   "k": "미국 의회, 막바지 수정으로 메르세데스-벤츠에 유리한 15년 중국산 자동차 수입 금지안 지지"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
+   "u": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "우루과이, 메르코수르 외부에서 진행되는 브라질-캐나다 무역 협상에 환영의 뜻 표명"
   }
  ]
 }
