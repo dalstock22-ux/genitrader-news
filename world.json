@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:37+09:00",
+ "updated": "2026-12-18T19:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -36,13 +36,13 @@
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
   },
   {
    "s": "Guardian",
-   "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 문제로 양당의 격렬한 질타에 직면"
+   "t": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+   "k": "CMA, 불법 건설 카르텔이 학교, 병원, 자선 단체의 수리 입찰을 조작했다고 밝힘 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -72,7 +72,7 @@
    "s": "Arab News",
    "t": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment: Executive",
    "u": "https://www.arabnews.com/business/saudi-arabia-moving-toward-full-scale-ai-deployment-as-aws-expands-cloud-investment-executive-3013740",
-   "k": "AWS가 클라우드 투자를 확대함에 따라 사우디아라비아는 본격적인 AI 도입을 추진하고 있음 - 임원"
+   "k": "AWS가 클라우드 투자를 확대함에 따라 사우디아라비아가 본격적인 AI 도입에 나서고 있다 - 임원"
   },
   {
    "s": "CNA",
@@ -84,19 +84,19 @@
    "s": "Straits Times",
    "t": "Too ‘Scottish’ to be Canadian? Whisky maker loses bid to register Dunrobin trademark in Singapore",
    "u": "https://www.straitstimes.com/business/too-scottish-to-be-canadian-whisky-maker-loses-bid-to-register-dunrobin-trademark-in-singapore",
-   "k": "캐나다 제품이 되기에는 너무 '스코틀랜드적'인가요? 위스키 제조업체, 싱가포르에서 던로빈 상표 등록 신청 실패"
+   "k": "캐나다산이라고 하기에는 너무 '스코틀랜드'스럽다? 위스키 제조업체, 싱가포르에서 던로빈 상표 등록 신청 실패"
   },
   {
    "s": "Bangkok Post",
    "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
    "u": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
-   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 퇴색하다"
+   "k": "AI 열풍이 냉혹한 현실에 자리를 내주면서 중국 주식의 매력이 감소하고 있습니다."
   },
   {
    "s": "Euronews",
    "t": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
    "u": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
-   "k": "미국 의회, 막바지 수정으로 메르세데스-벤츠에 유리한 15년 중국산 자동차 수입 금지안 지지"
+   "k": "미국 의회, 막바지 변경으로 메르세데스-벤츠에 이익이 돌아간 후 중국산 자동차 15년 수입 금지안 지지"
   },
   {
    "s": "MercoPress",
@@ -118,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold prices down by 29%: What should you do now?",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-prices-crash-29-from-january-2026-did-you-buy-gold-at-january-peak-heres-what-you-should-do-in-new-year/articleshow/136844175.cms",
-   "k": "금 가격 29% 하락: 지금 어떻게 해야 할까요?"
+   "t": "Mercedes-Benz revises ex-showroom prices",
+   "u": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/mercedes-benz-cars-becomes-cheaper-by-rs-65-lakh-locally-made-models-to-cost-more-from-january-1-check-new-ex-showroom-prices/articleshow/136845041.cms",
+   "k": "메르세데스-벤츠, 출고가 조정"
   },
   {
    "s": "CNN",
@@ -132,25 +132,25 @@
    "s": "BBC",
    "t": "Anthropic unveils hundreds of potential biological AI discoveries",
    "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
+   "k": "앤트로픽, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
   },
   {
    "s": "CNBC",
    "t": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
    "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "k": "이란 유조선 공격이 호르무즈 해협을 넘어 확산되면서 브렌트유 가격이 90달러 선에 머무름"
+   "k": "이란 유조선 공격이 호르무즈 해협을 넘어 확산되면서 브렌트유 가격이 90달러 선에 머무르고 있습니다."
   },
   {
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "u": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "k": "'슬롯 머신 같은' 앱의 영향으로 인해 TikTok이 EU로부터 사상 최대인 19억 유로의 벌금을 부과받았습니다."
+   "t": "UK car production slumps to lowest November level since 1952",
+   "u": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
+   "k": "영국 자동차 생산량, 1952년 이후 11월 기준 최저 수준으로 하락"
   },
   {
    "s": "MarketWatch",
@@ -168,7 +168,7 @@
    "s": "TASS",
    "t": "Press review: Russia upgrades nuclear triad as EU approves new anti-Russian sanctions",
    "u": "https://tass.com/pressreview/2237505",
-   "k": "언론 보도: EU가 새로운 대러시아 제재를 승인하는 가운데 러시아가 핵전력 삼축 체계를 업그레이드하다"
+   "k": "언론 동향: EU가 새로운 대러시아 제재를 승인하는 가운데 러시아가 핵전력 삼축 체계를 업그레이드하다"
   },
   {
    "s": "Al Jazeera",
