@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:40+09:00",
+ "updated": "2026-12-18T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -18,49 +18,47 @@
    "s": "BBC",
    "t": "Anthropic unveils hundreds of potential biological AI discoveries",
    "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "k": "앤트로픽, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
+   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
   },
   {
    "s": "CNBC",
-   "t": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "u": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-   "k": "의회에서 루트닉 CEO가 집중 질의를 받은 후 엔비디아의 향후 행보는?"
+   "t": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "k": "이란 유조선 공격이 호르무즈 해협을 넘어 확산되면서 브렌트유 가격이 90달러 선에 머무름"
   },
   {
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 초래하고 있다고 경고"
   },
   {
    "s": "Guardian",
-   "t": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-   "k": "CMA, 불법 건설 카르텔이 학교, 병원, 자선 단체의 수리 입찰을 조작했다고 밝힘 – 비즈니스 라이브"
+   "t": "Lina Khan on whether the blue wave can save consumer protections: ‘Corporate predation has gone unchecked’",
+   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 돈을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
    "u": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-   "k": "소식통에 따르면 러시아의 석유 정제량이 포스트소비에트 시대 이후 최저 수준을 유지하고 있다고 합니다."
+   "k": "소식통에 따르면 러시아 정유 산업은 여전히 포스트소비에트 시대 최저 수준을 유지하고 있다고 합니다."
   },
   {
    "s": "TASS",
-   "t": "Gus-7 interceptor drone with nearly 100% target hit rate unveiled in Moscow",
-   "u": "https://tass.com/defense/2237815",
-   "k": "모스크바에서 목표물 명중률이 거의 100%에 달하는 구스-7(Gus-7) 요격 드론 공개"
+   "t": "Putin orders assessment of overall import structure",
+   "u": "https://tass.com/politics/2237863"
   },
   {
    "s": "Al Jazeera",
-   "t": "Japan hikes interest rates to highest level since 1995",
-   "u": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-   "k": "일본, 1995년 이후 최고 수준으로 금리 인상"
+   "t": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+   "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -78,7 +76,7 @@
    "s": "Straits Times",
    "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
    "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
-   "k": "말레이시아 11월 수출액, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
+   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   },
   {
    "s": "Bangkok Post",
@@ -120,7 +118,7 @@
    "s": "CNN",
    "t": "BA Stock Quote Price and Forecast",
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfc2dScnU5N1REM1pqeUJYVE1SR29tR19PS0F2aDl1bnVNdUktVzJ0X2pRN2hBeU9CQVppaU5BZEdHZURGUkRQQlZqOE1fUQ?oc=5",
-   "k": "BA 주가 시세 및 전망"
+   "k": "BA 주가 및 전망"
   },
   {
    "s": "BBC",
@@ -136,27 +134,26 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
-   "u": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-   "k": "Nvidia, AI 클라우드 제공업체에 고객의 고객을 감시하도록 요구하는 것으로 나타나"
+   "t": "Our top 10 things to watch in the stock market Friday",
+   "u": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html"
   },
   {
    "s": "CNBC",
    "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "k": "JPMorgan의 초부유층 고객 담당 은행가들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
+   "k": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "UK car production slumps to lowest November level since 1952",
-   "u": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
-   "k": "영국 자동차 생산량, 1952년 이후 11월 기준 최저 수준으로 하락"
+   "t": "California passes historic ban on some artificial stone products amid lung disease crisis",
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+   "k": "캘리포니아, 폐질환 위기 속 일부 인공 석재 제품에 대한 역사적인 금지 조치 통과"
   },
   {
    "s": "MarketWatch",
-   "t": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-   "u": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-   "k": "이제 웨고비(Wegovy)는 잊으세요. 미국인들은 새로운 체중 감량 주사를 선택할 수 있게 됩니다."
+   "t": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "u": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "k": "나이키의 실적, 수년간 지속되는 실적 개선으로 월스트리트의 인내심 시험"
   },
   {
    "s": "Moscow Times",
@@ -166,21 +163,20 @@
   },
   {
    "s": "TASS",
-   "t": "China developing 'smart' rifle that uses AI aiming — newspaper",
-   "u": "https://tass.com/world/2237809",
-   "k": "중국, AI 조준 기능을 사용하는 '스마트' 소총 개발 중 — 신문 보도"
+   "t": "Bitcoin price falls by a quarter since beginning of December",
+   "u": "https://tass.com/economy/2237833"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Japan hikes interest rates to highest level since 1995",
+   "u": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+   "k": "일본, 1995년 이후 최고 수준으로 금리 인상"
   },
   {
    "s": "Arab News",
    "t": "Preventing an AI apocalypse",
    "u": "https://www.arabnews.com/opinion/preventing-an-ai-apocalypse-3016798",
    "k": "AI 종말 방지"
-  },
-  {
-   "s": "CNA",
-   "t": "I feared motherhood would mean giving up my business. Instead, it changed what success meant to me",
-   "u": "https://www.channelnewsasia.com/cna-insider/voices/motherhood-work-business-ambition-success-entrepreneur-6633286",
-   "k": "저는 엄마가 되면 제 사업을 포기해야 할 거라고 생각했습니다. 오히려, 성공이 제게 의미하는 바가 바뀌었습니다."
   }
  ]
 }
