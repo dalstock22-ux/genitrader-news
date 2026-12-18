@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:08+09:00",
+ "updated": "2026-12-19T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "k": "이란 유조선 공격이 호르무즈 해협을 넘어 확산되면서 브렌트유 가격이 90달러 선에 머무름"
+   "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "k": "마이크론, AI 구축에 대한 연말 확신 제공. 하지만 여전히 회의적인 시각 존재"
   },
   {
    "s": "CNBC",
@@ -58,15 +58,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Belgian forgery investigators seize thousands of artworks",
-   "u": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-   "k": "벨기에 위조품 수사관들이 수천 점의 예술품을 압수하다"
+   "t": "Serbia raises death toll from arms factory explosions to 16 people",
+   "u": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+   "k": "세르비아, 무기 공장 폭발 사망자 수를 16명으로 상향 조정"
   },
   {
    "s": "Arab News",
-   "t": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
-   "u": "https://www.arabnews.com/world/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade-3017008",
-   "k": "미국, 석유 및 석유화학 제품 거래를 겨냥한 대이란 제재 발동"
+   "t": "US agrees to extend Trump tariff refunds for smaller importers",
+   "u": "https://www.arabnews.com/world/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-3017018",
+   "k": "미국, 소규모 수입업체에 대한 트럼프 관세 환급 연장에 합의"
   },
   {
    "s": "CNA",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "u": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-   "k": "Microsoft, NSA의 경고에 따라 양자컴퓨터 시대 이후의 암호화 준비 시기를 2027년으로 앞당겨"
+   "t": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "k": "이란 유조선 공격이 호르무즈 해협을 넘어 확산되면서 브렌트유 가격이 90달러 선에 머무름"
   },
   {
    "s": "CNBC",
@@ -166,21 +166,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Al Jazeera tracks growth of Israeli weapons factories overseas",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
-   "k": "알자지라, 해외 이스라엘 무기 공장의 증가 추적"
+   "t": "Belgian forgery investigators seize thousands of artworks",
+   "u": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+   "k": "벨기에 위조품 수사관들이 수천 점의 예술품을 압수하다"
+  },
+  {
+   "s": "Arab News",
+   "t": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+   "u": "https://www.arabnews.com/world/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade-3017008",
+   "k": "미국, 석유 및 석유화학 제품 거래를 겨냥한 대이란 제재 발동"
   },
   {
    "s": "CNA",
    "t": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
    "u": "https://www.channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146",
    "k": "슈머 의원, AI에 대한 안전장치 마련이 새 의회에서 민주당의 최우선 의제가 될 것이라고 밝혀"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
-   "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
-   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   }
  ]
 }
