@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:38+09:00",
+ "updated": "2026-12-19T05:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,14 +22,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-   "u": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
+   "t": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "k": "이란 유조선 공격이 호르무즈 해협을 넘어 확산되면서 브렌트유 가격이 90달러 선에 머무름"
   },
   {
    "s": "CNBC",
-   "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
+   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
   },
   {
    "s": "Guardian",
@@ -51,8 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "No one in world wants AI to get out of control — security official",
-   "u": "https://tass.com/politics/2238165"
+   "t": "All countries need to agree on AI just as they did with New START — Medvedev",
+   "u": "https://tass.com/economy/2238169",
+   "k": "모든 국가는 뉴 스타트(New START)와 마찬가지로 AI에 대해서도 합의해야 한다 — 메드베데프"
   },
   {
    "s": "Al Jazeera",
@@ -69,7 +71,8 @@
   {
    "s": "CNA",
    "t": "Takeover target Imperial should seek £52 a share or walk away, investor says",
-   "u": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211"
+   "u": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
+   "k": "투자자는 인수 대상인 임페리얼이 주당 52파운드를 요구하거나 인수 협상을 중단해야 한다고 말합니다."
   },
   {
    "s": "Straits Times",
@@ -85,7 +88,7 @@
   },
   {
    "s": "Euronews",
-   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
    "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
    "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   },
@@ -110,7 +113,8 @@
   {
    "s": "Economic Times",
    "t": "AI cyberattacks surge as US claims hit 141 in a week",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/ai-cyberattacks-trigger-alarm-us-insurance-claims-surge-more-than-10-fold-to-141-in-one-week-as-canada-warns-citizens-to-prepare-for-possible-internet-banking-outages/articleshow/136861638.cms"
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/ai-cyberattacks-trigger-alarm-us-insurance-claims-surge-more-than-10-fold-to-141-in-one-week-as-canada-warns-citizens-to-prepare-for-possible-internet-banking-outages/articleshow/136861638.cms",
+   "k": "미국에서 한 주 동안 141건의 AI 사이버 공격 신고가 접수되는 등 AI 사이버 공격이 급증하고 있습니다."
   },
   {
    "s": "CNN",
@@ -126,15 +130,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Google launches Gemini Helium AI model that can cut coding costs",
-   "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "k": "Google, 코딩 비용을 절감할 수 있는 Gemini Helium AI 모델 출시"
+   "t": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "u": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "k": "Microsoft, NSA의 경고에 따라 양자컴퓨터 시대 이후의 암호화 준비 시기를 2027년으로 앞당겨"
   },
   {
    "s": "CNBC",
-   "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "k": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락"
+   "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
   },
   {
    "s": "Guardian",
@@ -156,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Nuclear defense systems must be protected from AI takeover — Medvedev",
-   "u": "https://tass.com/politics/2238153",
-   "k": "핵 방어 시스템은 AI의 장악으로부터 보호되어야 한다 — 메드베데프"
+   "t": "No one in world wants AI to get out of control — security official",
+   "u": "https://tass.com/politics/2238165",
+   "k": "세계 어느 누구도 AI가 통제 불능 상태가 되기를 원하지 않는다 — 보안 관계자"
   },
   {
    "s": "Al Jazeera",
