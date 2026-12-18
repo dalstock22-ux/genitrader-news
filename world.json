@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:43+09:00",
+ "updated": "2026-12-19T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,15 +16,15 @@
   },
   {
    "s": "BBC",
-   "t": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "k": "Anthropic, 수백 가지의 잠재적인 생물학적 AI 발견 사항 공개"
+   "t": "Watch: Why is the US population growing at its lowest rate in history?",
+   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
+   "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
   },
   {
    "s": "CNBC",
-   "t": "Family offices butt heads as they try to boost headcount",
-   "u": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-   "k": "부의 내면: 인력 충원을 시도하면서 갈등을 빚는 패밀리 오피스"
+   "t": "Google launches Gemini Helium AI model that can cut coding costs",
+   "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "k": "Google, 코딩 비용을 절감할 수 있는 Gemini Helium AI 모델 출시"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
+   "t": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "k": "10년 전, 돌아가신 어머니께서 저에게 2만 달러 상당의 주얼리 컬렉션을 물려주시겠다고 약속하셨습니다. 그런데 이제 제 동생이 그 컬렉션이 제 것이라는 증거를 요구합니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Putin calls for more investment in sectors strengthening Russia’s economic potential",
-   "u": "https://tass.com/economy/2237903",
-   "k": "푸틴 대통령, 러시아의 경제 잠재력을 강화하는 부문에 대한 투자 확대 촉구"
+   "t": "AI could affect over 60% of jobs — Russian deputy PM",
+   "u": "https://tass.com/economy/2238081",
+   "k": "러시아 부총리, AI가 60% 이상의 일자리에 영향을 미칠 수 있다고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -64,21 +64,21 @@
   },
   {
    "s": "Arab News",
-   "t": "India targets Arab markets with new medical tourism platform",
-   "u": "https://www.arabnews.com/world/india-targets-arab-markets-with-new-medical-tourism-platform-3016960",
-   "k": "인도, 새로운 의료 관광 플랫폼으로 아랍 시장 공략"
+   "t": "Iranian-born engineer avoids prison in US for scheme to export parts to Iran",
+   "u": "https://www.arabnews.com/world/iranian-born-engineer-avoids-prison-in-us-for-scheme-to-export-parts-to-iran-3016985",
+   "k": "이란 출신의 엔지니어가 이란으로 부품을 수출하려 한 혐의로 미국에서 징역형을 면함"
   },
   {
    "s": "CNA",
-   "t": "Love of learning or means to a living? Universities navigate changing school-to-work pathways in the age of AI",
-   "u": "https://www.channelnewsasia.com/cna-insider/big-read/university-ai-education-graduates-job-skills-6722731",
-   "k": "학문의 즐거움인가, 생계 수단인가? 대학은 AI 시대에 변화하는 학교에서 직장으로의 진로를 탐색합니다."
+   "t": "Women's World Cup ticket sales pass 1 million mark",
+   "u": "https://www.channelnewsasia.com/sport/womens-world-cup-ticket-sales-pass-1-million-mark-6725996",
+   "k": "여자 월드컵 티켓 판매량 100만 장 돌파"
   },
   {
    "s": "Straits Times",
-   "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
-   "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
-   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
+   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
+   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
+   "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
   },
   {
    "s": "Bangkok Post",
@@ -88,7 +88,7 @@
   },
   {
    "s": "Euronews",
-   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang shouldn't face charges",
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
    "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
    "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   },
@@ -112,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "RBI rules out rate cuts as inflation tops 4% target",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/rbi-governor-sanjay-malhotra-rules-out-rate-cuts-for-now-says-inflation-to-remain-above-4-target/articleshow/136852394.cms",
-   "k": "인플레이션이 목표치인 4%를 초과함에 따라 RBI가 금리 인하 가능성을 배제"
+   "t": "Bitcoin to $25K? Bulls beware, experts warn",
+   "u": "https://economictimes.indiatimes.com/world/business/bitcoin-crash-warning-why-kevin-oleary-and-peter-schiff-predict-btc-usd-price-could-fall-to-25000-regulatory-delays-quantum-fears-etf-risks-and-other-key-reasons-explained/articleshow/136855020.cms",
+   "k": "비트코인 가격이 25,000달러에 이를까요? 전문가들이 강세론자들에게 주의를 당부합니다."
   },
   {
    "s": "CNN",
@@ -129,16 +129,10 @@
    "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
   },
   {
-   "s": "BBC",
-   "t": "Watch: Why is the US population growing at its lowest rate in history?",
-   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
-   "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
-  },
-  {
    "s": "CNBC",
-   "t": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "k": "항공사들이 향후 수년간의 수익을 창출하기 위해 그 어느 때보다 부유층에 집중하고 있습니다."
+   "t": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+   "u": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "k": "Darden Restaurants 주가, Uber Eats와의 파트너십 및 Olive Garden 실적 회복으로 상승"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
-   "u": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
-   "k": "만 75세에 크리스마스 직전에 은퇴한다면, 즉시 RMD를 인출해야 하나요?"
+   "t": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+   "u": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+   "k": "마이크론 주가가 실적 발표 후 하락하고 AI 관련 주식 전반에 하방 압력을 가하는 이유"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Putin orders assessment of overall import structure",
-   "u": "https://tass.com/politics/2237863",
-   "k": "푸틴 대통령, 전체 수입 구조 평가 명령"
+   "t": "Thailand interested in importing Russian LNG, companies in talks — Russian ambassador",
+   "u": "https://tass.com/politics/2238073",
+   "k": "태국, 러시아산 LNG 수입에 관심... 양국 기업 간 협상 진행 중 — 러시아 대사"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Preventing an AI apocalypse",
-   "u": "https://www.arabnews.com/opinion/preventing-an-ai-apocalypse-3016798",
-   "k": "AI 종말 방지"
+   "t": "India targets Arab markets with new medical tourism platform",
+   "u": "https://www.arabnews.com/world/india-targets-arab-markets-with-new-medical-tourism-platform-3016960",
+   "k": "인도, 새로운 의료 관광 플랫폼으로 아랍 시장 공략"
+  },
+  {
+   "s": "CNA",
+   "t": "Love of learning or means to a living? Universities navigate changing school-to-work pathways in the age of AI",
+   "u": "https://www.channelnewsasia.com/cna-insider/big-read/university-ai-education-graduates-job-skills-6722731",
+   "k": "학문의 즐거움인가, 생계 수단인가? 대학은 AI 시대에 변화하는 학교에서 직장으로의 진로를 탐색합니다."
   }
  ]
 }
