@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:08+09:00",
+ "updated": "2026-12-20T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "k": "콘솔 전용 GTA VI 불법 복제 버전이 AI 덕분에 PC에서 실행되는 방법"
+   "t": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "u": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "k": "시장 폭락에서 반등까지: 월스트리트의 격동적인 주식 시장 한 주를 헤쳐나간 방법"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "Guardian",
-   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
+   "t": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+   "u": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+   "k": "‘전쟁 행위’: 암호화폐 거물이 카리브해에 개인 영토를 건설하려는 계획이 분노를 불러일으키는 이유"
   },
   {
    "s": "MarketWatch",
@@ -59,12 +59,14 @@
   {
    "s": "TASS",
    "t": "Police detain 370 people during mass demonstrations against rising prices in France",
-   "u": "https://tass.com/world/2238341"
+   "u": "https://tass.com/world/2238341",
+   "k": "프랑스에서 물가 상승에 반대하는 대규모 시위 중 경찰이 370명을 체포했습니다."
   },
   {
    "s": "Al Jazeera",
    "t": "Gas station explosion injures several and destroys cars in Nigeria",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+   "k": "나이지리아에서 주유소 폭발로 여러 명이 부상을 입고 차량이 파손되었습니다."
   },
   {
    "s": "Arab News",
@@ -116,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "AI files FIR over alleged theft of aircraft parts",
-   "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-files-police-complaint-over-alleged-theft-of-aircraft-parts-worth-rs-2-5-crore-fir-names-15-people-2-firms/articleshow/136879894.cms",
-   "k": "에어 인디아, 항공기 부품 도난 의혹에 대해 FIR(사건 보고서) 제출"
+   "t": "Tech, startups, sports: BJP eyes wider youth connect",
+   "u": "https://economictimes.indiatimes.com/news/politics-and-nation/tech-startups-sports-bjp-eyes-wider-youth-connect/articleshow/136882989.cms",
+   "k": "기술, 스타트업, 스포츠: BJP, 더 폭넓은 청년층과의 소통 모색"
   },
   {
    "s": "CNN",
@@ -140,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-   "u": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-   "k": "'어벤져스: 둠스데이'가 조시 다마로 CEO의 '원 디즈니' 전략에 초점을 맞춥니다"
+   "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "k": "콘솔 전용 GTA VI 불법 복제 버전이 AI 덕분에 PC에서 실행되는 방법"
   },
   {
    "s": "CNBC",
@@ -152,9 +154,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
+   "t": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+   "u": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "k": "‘이제 모두가 표적이다’: AI 기반 해킹으로 사이버 보안 기업들이 ‘한계에 도달’"
   },
   {
    "s": "MarketWatch",
@@ -171,7 +173,8 @@
   {
    "s": "TASS",
    "t": "Pentagon expects to supply weapons to Europe for transfer to Ukraine",
-   "u": "https://tass.com/world/2238349"
+   "u": "https://tass.com/world/2238349",
+   "k": "미 국방부, 우크라이나에 전달하기 위해 유럽에 무기 공급 예정"
   },
   {
    "s": "Al Jazeera",
