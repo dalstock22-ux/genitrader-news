@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:08:26+09:00",
+  "updated": "2026-12-20T04:21:26+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -174,6 +174,13 @@
     },
     {
       "category": "경제·증시",
+      "title": "아디다스 신발 사러 갔다가 '깜짝'…강남 매장에 무슨 일이 [강윤지의 유통 체크인]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612189133i",
+      "published": "2026-12-19T15:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261219044600002",
@@ -185,6 +192,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121902687",
       "published": "2026-12-19T14:16:40+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "스페이스X, 또 일내나…세계 최초 로켓 1·2단 회수 재도전",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121902597",
+      "published": "2026-12-19T14:04:33+09:00"
     },
     {
       "category": "부동산",
@@ -311,20 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218074300052",
       "published": "2026-12-19T07:55:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "부산시민공원 인근 재개발구역서 또 오염토…정밀조사 명령",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218123100051",
-      "published": "2026-12-19T07:44:57+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "양자회담 앞두고 삼성·한화·현대차 투자 강조한 백악관 [이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612199865i",
-      "published": "2026-12-19T06:24:19+09:00"
     }
   ]
 }
