@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:21:26+09:00",
+  "updated": "2026-12-20T04:38:07+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -216,6 +216,13 @@
     },
     {
       "category": "경제·증시",
+      "title": "박주미·한가인이 아시아나에 작별 인사를 건넨 이유 [김소연의 얼굴전략]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612188988g",
+      "published": "2026-12-19T13:00:01+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "[코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218173800002",
@@ -234,6 +241,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121901867",
       "published": "2026-12-19T12:04:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"맥도날드 가면 버거킹 와퍼가 13원\"…무신사도 작정했다 [권용훈의 트렌드워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612164610i",
+      "published": "2026-12-19T12:00:02+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218173600002",
       "published": "2026-12-19T09:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 \"내년 김정은과 회동 일정 잡힐듯\"…남북 대화 촉구도",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121999907",
-      "published": "2026-12-19T08:15:14+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218074300052",
-      "published": "2026-12-19T07:55:00+09:00"
     }
   ]
 }
