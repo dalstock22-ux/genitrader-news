@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:08+09:00",
+ "updated": "2026-12-19T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -19,6 +19,12 @@
    "t": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
    "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
    "k": "일본, '강한 위기감'에 대응해 대규모 방위비 증액 승인"
+  },
+  {
+   "s": "CNBC",
+   "t": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "u": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "k": "각국이 소형 원자로 건설에 박차를 가하고 있습니다. 국가들은 누가 비용을 부담해야 하는지에 대해 의견이 엇갈리고 있습니다."
   },
   {
    "s": "CNBC",
@@ -58,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Tunisia to seek larger, higher-value olive oil export quotas with EU",
-   "u": "https://www.arabnews.com/middle-east/tunisia-to-seek-larger-higher-value-olive-oil-export-quotas-with-eu-3017026",
-   "k": "튀니지, EU에 더 크고 더 높은 가치의 올리브오일 수출 할당량 요청 예정"
+   "t": "Trump administration moves to send Israel $7 billion in arms, NY Times reports",
+   "u": "https://www.arabnews.com/middle-east/trump-administration-moves-to-send-israel-7-billion-in-arms-ny-times-reports-3017041",
+   "k": "뉴욕타임스, 트럼프 행정부가 이스라엘에 70억 달러 규모의 무기 지원 계획 보도"
   },
   {
    "s": "CNA",
@@ -106,15 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "The mystery co behind $6.3 billion heist",
-   "u": "https://economictimes.indiatimes.com/news/international/business/binance-crypto-heist-how-a-fake-company-helped-north-korean-hackers-steal-6-3-billion-worlds-largest-crypto-exchange/articleshow/136867440.cms",
-   "k": "63억 달러 규모의 절도 사건 배후에 있는 미스터리 기업"
+   "t": "Aurobindo Pharma makes $165 million US health bet",
+   "u": "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-at-165-million-enterprise-value/articleshow/136869294.cms",
+   "k": "아우로빈도 파마, 미국 의료 시장에 1억 6,500만 달러 베팅"
   },
   {
    "s": "CNN",
-   "t": "Attorney for Elizabeth Holmes details new attempt to get her released from prison",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUEdMRDIwc3VlMlo1TzJFVTc5bmtNc2lwTFN5MjhpNmUzaDJNY05RamJMZ0FnZ2loWjBZdFd6eHExaF9YRVJxdjZHMzVrYXVkUGFoWWlESEo3VGQwdUhlQi1peWI5Sm9GTEQtSXd4OXZvZnpvVUJ3MXk2S2EtZmotZ0l2cGRfUGJmdnpGMTNmcDdVdGlpNGlQY2hrTUs3Vk9sc0VfRzk2UWloY1psNnRrMDlkaGY0YmtPUTJrdjJYZUJvQ1hEZy1oNGcwU3Q1Y1V1U2dkLUhrb25IUQ?oc=5",
-   "k": "엘리자베스 홈스의 변호사가 그녀를 감옥에서 석방시키기 위한 새로운 시도를 상세히 설명하다"
+   "t": "Where Is Alice Huang?",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYi1YSDA4Mmw5WGllaEhEeTAtWm9lbjhMakg4WWZRNGJCU3F3ak1BamtIVFlvSkV2dVVubFRYNkxKd0JQLWNnS3dhQXZHeThJcFJXeE42eFlVUFhQSkRtMDE0elpSSDRzVlZmWTlMYmE2bndYaThWdlZETEJyeTFWZEQ4a2dmNE55UWZFMFBHeXM2c00?oc=5",
+   "k": "앨리스 황은 어디에 있나요?"
   },
   {
    "s": "BBC",
@@ -127,12 +133,6 @@
    "t": "Watch: Why is the US population growing at its lowest rate in history?",
    "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
    "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
-  },
-  {
-   "s": "CNBC",
-   "t": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-   "u": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-   "k": "짐 크레이머의 투자 가이드: 모든 투자자가 배워야 할 두 가지 교훈"
   },
   {
    "s": "CNBC",
@@ -172,9 +172,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Libya faces import-financing squeeze after US suspends central bank transfers",
-   "u": "https://www.arabnews.com/middle-east/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers-3017025",
-   "k": "미국이 중앙은행 송금을 중단한 후 리비아는 수입 자금 조달에 어려움을 겪고 있다."
+   "t": "Saudi banks’ liquidity pressures ‘cyclical rather than structural,’ says Bank of America",
+   "u": "https://www.arabnews.com/finance/saudi-banks-liquidity-pressures-cyclical-rather-than-structural-says-bank-of-america-3016957",
+   "k": "뱅크오브아메리카, \"사우디아라비아 은행의 유동성 압력은 구조적이라기보다는 주기적\"이라고 밝힘"
   },
   {
    "s": "CNA",
