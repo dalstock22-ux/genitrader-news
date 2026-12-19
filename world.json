@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:38+09:00",
+ "updated": "2026-12-19T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -30,13 +30,13 @@
    "s": "CNBC",
    "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "k": "마두로 대통령 체포 시도 사건과 관련한 Polymarket 베팅 사안에서 전자 통신 사기 혐의로 유죄 판결을 받은 미국 군인"
+   "k": "마두로 습격 사건과 관련한 Polymarket 베팅 사건에서 전자 통신 사기로 유죄 판결을 받은 미국 군인"
   },
   {
    "s": "Guardian",
-   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
+   "t": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+   "u": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+   "k": "폭리 수준의 요금에 종지부를 찍을 수 있을까요? 번햄 시장의 철도 계획에 대한 승객들의 반응"
   },
   {
    "s": "MarketWatch",
@@ -66,7 +66,7 @@
    "s": "Arab News",
    "t": "Saudi firms turn to AI to drive business efficiency and productivity, Snowflake says",
    "u": "https://www.arabnews.com/business/saudi-firms-turn-to-ai-to-drive-business-efficiency-and-productivity-snowflake-says-3009976",
-   "k": "Snowflake, 사우디아라비아 기업들이 비즈니스 효율성과 생산성을 높이기 위해 AI를 활용하고 있다고 밝혀"
+   "k": "Snowflake, 사우디 기업들이 비즈니스 효율성과 생산성을 높이기 위해 AI를 활용하고 있다고 밝혀"
   },
   {
    "s": "CNA",
@@ -84,7 +84,7 @@
    "s": "Bangkok Post",
    "t": "Annual healthcare cost of Thai air pollution put at B300bn",
    "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
-   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
+   "k": "태국 대기 오염으로 인한 연간 의료비 3천억 바트 추정"
   },
   {
    "s": "Euronews",
@@ -108,7 +108,7 @@
    "s": "SCMP",
    "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
    "u": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
-   "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사하고 있습니다."
+   "k": "에버그란데부터 어자일(Agile)까지, PAG는 부실 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사합니다."
   },
   {
    "s": "Economic Times",
@@ -142,27 +142,27 @@
   },
   {
    "s": "Guardian",
-   "t": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-   "u": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
-   "k": "폭로: 중국계 소유의 창고에서 일하는 영국 근로자들이 임금을 받지 못하고 무급으로 일하도록 강요당함"
+   "t": "Fowl play: the grim reality behind fried chicken’s pop culture boom",
+   "u": "https://www.theguardian.com/food/2026/dec/19/fried-chicken-farming-conditions-fastfood",
+   "k": "닭고기 장난: 프라이드 치킨의 대중문화 붐 뒤에 숨겨진 암울한 현실"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 돈을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
    "u": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-   "k": "소식통에 따르면 러시아 정유 산업은 여전히 포스트소비에트 시대 최저 수준을 유지하고 있다고 합니다."
+   "k": "소식통에 따르면 러시아의 석유 정제량이 포스트소비에트 시대 이후 최저 수준을 유지하고 있다고 합니다."
   },
   {
    "s": "TASS",
    "t": "Lebanese lawmakers blame waste crisis in Beirut on Hezbollah",
    "u": "https://tass.com/world/2238211",
-   "k": "레바논 의원들, 베이루트 쓰레기 위기 사태의 원인을 헤즈볼라에 돌리다"
+   "k": "레바논 의원들, 베이루트 쓰레기 위기 사태의 원인을 헤즈볼라에 돌려"
   },
   {
    "s": "Al Jazeera",
@@ -180,7 +180,7 @@
    "s": "CNA",
    "t": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
    "u": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
-   "k": "싱가포르 전염병 관리청, AI를 활용해 최대 4주 전 코로나19, 독감 유행 예측"
+   "k": "싱가포르 전염병 관리청, AI를 활용해 최대 4주 전 코로나19, 독감 유행을 예측"
   }
  ]
 }
