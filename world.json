@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-20T06:08+09:00",
+ "updated": "2026-12-20T06:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
+   "k": "A'ja Wilson과 Bam Adebayo가 첫 아이를 기다리고 있다고 발표했습니다."
+  },
   {
    "s": "CNN",
    "t": "‘Dunesday’ on track to smash box office records",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,25 +64,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Gas station explosion injures several and destroys cars in Nigeria",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-   "k": "나이지리아에서 주유소 폭발로 여러 명이 부상을 입고 차량이 파손되었습니다."
+   "t": "Israel imposes sweeping movement restrictions across West Bank",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+   "k": "이스라엘, 요르단강 서안 전역에 광범위한 이동 제한 조치 시행"
   },
   {
    "s": "Arab News",
    "t": "US believes Russia was behind Serbia explosives factory blast: NY Times",
-   "u": "https://www.arabnews.com/world/us-believes-russia-was-behind-serbia-explosives-factory-blast-ny-times-3017112"
-  },
-  {
-   "s": "CNA",
-   "t": "US mulls AI role in air traffic control: New York Times",
-   "u": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
-   "k": "미국, 항공 교통 관제에 AI 역할 도입 검토: 뉴욕타임스"
+   "u": "https://www.arabnews.com/world/us-believes-russia-was-behind-serbia-explosives-factory-blast-ny-times-3017112",
+   "k": "미국, 세르비아 폭발물 공장 폭발 배후에 러시아가 있다고 판단: 뉴욕타임스"
   },
   {
    "s": "Straits Times",
    "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
-   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams"
+   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
+   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
   },
   {
    "s": "Bangkok Post",
@@ -116,12 +118,6 @@
   },
   {
    "s": "CNN",
-   "t": "Bans and heavy police presence appear to stifle turnout in latest wave of French protests",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yZWdzRGxVOTNhczNqTEgxVTJYTlRUZzNteVJRTzNadG9WSEcxM2dWZ2JjcnczYTVOUFVVY3M2RVhFem9uOXVKdnQxcG1Ia2ZzbzBSS0lZaGJ0MlFYQ2dMdXRCMTlBbC03RF94dlZ4RE9wMEx4?oc=5",
-   "k": "프랑스가 성탄절 전 시위 사태에 대비하는 가운데 소매업체들은 쇼핑 차질을 우려하고 있습니다."
-  },
-  {
-   "s": "CNN",
    "t": "Americans have moved on from hating Walmart. Here’s why",
    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
    "k": "월마트가 미국인들이 신뢰하는 동네 상점이 된 비결"
@@ -152,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-   "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "k": "10년 전, 돌아가신 어머니께서 저에게 2만 달러 상당의 주얼리 컬렉션을 물려주시겠다고 약속하셨습니다. 그런데 이제 제 동생이 그 컬렉션이 제 것이라는 증거를 요구합니다."
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -170,15 +166,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-   "k": "예루살렘 데일리: 이스라엘, 점령 중인 서안지구에 대한 통제 강화"
+   "t": "Gas station explosion injures several and destroys cars in Nigeria",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+   "k": "나이지리아에서 주유소 폭발로 여러 명이 부상을 입고 차량이 파손되었습니다."
   },
   {
    "s": "Arab News",
    "t": "Military tightens West Bank closures as settler violence continues",
    "u": "https://www.arabnews.com/middle-east/military-tightens-west-bank-closures-as-settler-violence-continues-3017099",
    "k": "정착민 폭력 사태가 계속되면서 군이 서안지구 봉쇄를 강화하다"
+  },
+  {
+   "s": "CNA",
+   "t": "US mulls AI role in air traffic control: New York Times",
+   "u": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
+   "k": "미국, 항공 교통 관제에 AI 역할 도입 검토: 뉴욕타임스"
   }
  ]
 }
