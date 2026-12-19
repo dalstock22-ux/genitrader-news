@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:38:02+09:00",
+  "updated": "2026-12-19T13:38:10+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218173800002",
+      "published": "2026-12-19T13:00:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261219029800011",
+      "published": "2026-12-19T10:30:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612189118i",
       "published": "2026-12-18T15:32:03+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "1355가구 구미 파크원 데시앙, 오는 19일 선착순 계약",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612189110i",
-      "published": "2026-12-18T15:30:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "호서대 벤처대학원 공간경영연구실, 연탄 1000장 나눔",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612189089i",
-      "published": "2026-12-18T15:25:23+09:00"
     }
   ]
 }
