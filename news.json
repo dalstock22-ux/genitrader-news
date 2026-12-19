@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:38:10+09:00",
+  "updated": "2026-12-19T17:08:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,10 +48,52 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261219050600002",
+      "published": "2026-12-19T16:28:44+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121903517",
+      "published": "2026-12-19T16:25:34+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261219049900053",
+      "published": "2026-12-19T16:18:11+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'라이브러리 바'로 李대통령 안내한 트럼프…격의없는 소통",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121903417",
+      "published": "2026-12-19T16:09:03+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "20년 보유한 아파트, 이제는 양도세 혜택이 없다고? [고인선의 택스인사이트]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612188211i",
+      "published": "2026-12-19T14:00:01+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "[코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218173800002",
       "published": "2026-12-19T13:00:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'매출 49조 증발' 그게 끝이 아니었다…연쇄폐업에 비명 [얼어붙은 공사판上]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121883406",
+      "published": "2026-12-19T10:30:02+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121893821",
       "published": "2026-12-18T17:00:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'구미 파크원데시앙', 19일부터 선착순 계약…전매제한 없어",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121892026",
-      "published": "2026-12-18T16:13:29+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "반도체 붐, 이제는 발전소로…삼성물산 싱가포르서 1.9조 수주",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612189205i",
-      "published": "2026-12-18T16:03:25+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[특징주] 비만치료제 기술이전 기대감?…관련 제약·바이오주 강세 마감(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218074951008",
-      "published": "2026-12-18T16:00:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "양주시, 고용노동부 산재 예방 지방정부 우수기관 선정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218130100060",
-      "published": "2026-12-18T15:57:30+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "하루 11시간 일하던 가장의 죽음…15세 가해자 석방에 '시끌'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121891717",
-      "published": "2026-12-18T15:51:38+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "토허구역 6개월 연장…전셋값 96주째 오르는데 '실거주 2년' 그대로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612189118i",
-      "published": "2026-12-18T15:32:03+09:00"
     }
   ]
 }
