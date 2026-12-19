@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:08+09:00",
+ "updated": "2026-12-19T09:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -11,7 +11,8 @@
   {
    "s": "CNN",
    "t": "US soldier who made Polymarket bets on Maduro’s capture is convicted of wire fraud but acquitted of misusing classified info",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYNlBxX1FyT1EtTlVReGUyRDZlam1IejdmbHA0ZlVnSDAzVFk1bmhuN19SSURlZ0NIeC1pYWRXdmxtMWdoYXQzNWtGS0czWVpvSG1oZGV1NlNxRXZEWXloWWlSaDdnbDg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYNlBxX1FyT1EtTlVReGUyRDZlam1IejdmbHA0ZlVnSDAzVFk1bmhuN19SSURlZ0NIeC1pYWRXdmxtMWdoYXQzNWtGS0czWVpvSG1oZGV1NlNxRXZEWXloWWlSaDdnbDg?oc=5",
+   "k": "마두로 대통령 체포에 대해 Polymarket에서 베팅한 미국 군인이 전자 통신 사기 혐의로 유죄 판결을 받았지만 기밀 정보 오용 혐의는 무죄 판결을 받았습니다."
   },
   {
    "s": "BBC",
@@ -39,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -51,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "All countries need to agree on AI just as they did with New START — Medvedev",
-   "u": "https://tass.com/economy/2238169",
-   "k": "모든 국가는 뉴 스타트(New START)와 마찬가지로 AI에 대해서도 합의해야 한다 — 메드베데프"
+   "t": "Estonia spends 167 million euro to upgrade infrastructure of border with Russia — portal",
+   "u": "https://tass.com/world/2238201",
+   "k": "에스토니아, 러시아 국경 인프라 현대화에 1억 6,700만 유로 지출 — 포털"
   },
   {
    "s": "Al Jazeera",
@@ -78,6 +79,12 @@
    "t": "Stocks close higher for third day, but Micron weighs on chip rally",
    "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
    "k": "주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "BBL sees gradual SME lending uptick",
+   "u": "https://www.bangkokpost.com/business/general/3374925/bbl-sees-gradual-sme-lending-uptick",
+   "k": "BBL, 중소기업 대출 점진적 증가 전망"
   },
   {
    "s": "Euronews",
@@ -141,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-   "u": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-   "k": "주가 급등으로 기업 가치가 2조 달러를 넘어선 Anthropic, 이제는 희소한 영역에 진입"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -153,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "No one in world wants AI to get out of control — security official",
-   "u": "https://tass.com/politics/2238165",
-   "k": "세계 어느 누구도 AI가 통제 불능 상태가 되기를 원하지 않는다 — 보안 관계자"
+   "t": "All countries need to agree on AI just as they did with New START — Medvedev",
+   "u": "https://tass.com/economy/2238169",
+   "k": "모든 국가는 뉴 스타트(New START)와 마찬가지로 AI에 대해서도 합의해야 한다 — 메드베데프"
   },
   {
    "s": "Al Jazeera",
@@ -174,12 +181,6 @@
    "t": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
    "u": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341",
    "k": "세무 전문가들은 싱가포르에 진출한 미국 다국적 기업들의 수십억 달러 규모의 세금 절감이 이익 이전의 증거가 되지 않는다고 말합니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
-   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
-   "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
   }
  ]
 }
