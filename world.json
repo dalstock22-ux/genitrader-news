@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-20T03:38+09:00",
+ "updated": "2026-12-20T04:08+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Bans and heavy police presence appear to stifle turnout in latest wave of French protests",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yZWdzRGxVOTNhczNqTEgxVTJYTlRUZzNteVJRTzNadG9WSEcxM2dWZ2JjcnczYTVOUFVVY3M2RVhFem9uOXVKdnQxcG1Ia2ZzbzBSS0lZaGJ0MlFYQ2dMdXRCMTlBbC03RF94dlZ4RE9wMEx4?oc=5",
-   "k": "프랑스가 성탄절 전 시위 사태에 대비하는 가운데 소매업체들은 쇼핑 차질을 우려하고 있습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "How Walmart’s image makeover won over shoppers",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
-   "k": "월마트가 미국인들이 신뢰하는 동네 상점이 된 비결"
-  },
   {
    "s": "BBC",
    "t": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -40,9 +28,9 @@
   },
   {
    "s": "Guardian",
-   "t": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-   "u": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-   "k": "‘전쟁 행위’: 암호화폐 거물이 카리브해에 개인 영토를 건설하려는 계획이 분노를 불러일으키는 이유"
+   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
   },
   {
    "s": "MarketWatch",
@@ -58,9 +46,8 @@
   },
   {
    "s": "TASS",
-   "t": "Police detain 370 people during mass demonstrations against rising prices in France",
-   "u": "https://tass.com/world/2238341",
-   "k": "프랑스에서 물가 상승에 반대하는 대규모 시위 중 경찰이 370명을 체포했습니다."
+   "t": "About 73,000 people rally against rising prices in France — AFP",
+   "u": "https://tass.com/world/2238359"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +57,8 @@
   },
   {
    "s": "Arab News",
-   "t": "US considering sanctions that could dismantle UNRWA, Israeli media reports",
-   "u": "https://www.arabnews.com/middle-east/us-considering-sanctions-that-could-dismantle-unrwa-israeli-media-reports-3017088",
-   "k": "미국, UNRWA 해체 가능성 있는 제재 검토 중이라고 이스라엘 언론 보도"
+   "t": "World Central Kitchen founder urges easing of Gaza import rules",
+   "u": "https://www.arabnews.com/middle-east/world-central-kitchen-founder-urges-easing-of-gaza-import-rules-3017103"
   },
   {
    "s": "CNA",
@@ -85,12 +71,6 @@
    "t": "Stocks close higher for third day, but Micron weighs on chip rally",
    "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
    "k": "주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Annual healthcare cost of Thai air pollution put at B300bn",
-   "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
-   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
   },
   {
    "s": "Euronews",
@@ -123,12 +103,6 @@
    "k": "기술, 스타트업, 스포츠: BJP, 더 폭넓은 청년층과의 소통 모색"
   },
   {
-   "s": "CNN",
-   "t": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlBBYUJsUlpZRVAxZDlfa1NCa0JnSnFnajdQaTE5T2pzNC0xQUFrSWhVNHVoRWZGMlVQUXhqNENmY0VlUWF6XzZUWjhtUDhKUE1XX1U0bDUwNDhOU1F0RVpoWFMwLXF1eFRIXzktXzVHak5NbmlNdWNCMHk3eFZFekFGNVkwUVBRZGNrdUdXcmpmX21MM2NUWkgxbw?oc=5",
-   "k": "이란, 호르무즈 해협을 넘어 공격 범위 확대하며 석유 공급 차단 위협"
-  },
-  {
    "s": "BBC",
    "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
@@ -154,9 +128,9 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-   "u": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-   "k": "‘이제 모두가 표적이다’: AI 기반 해킹으로 사이버 보안 기업들이 ‘한계에 도달’"
+   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
   },
   {
    "s": "MarketWatch",
@@ -172,15 +146,39 @@
   },
   {
    "s": "TASS",
-   "t": "Pentagon expects to supply weapons to Europe for transfer to Ukraine",
-   "u": "https://tass.com/world/2238349",
-   "k": "미 국방부, 우크라이나에 전달하기 위해 유럽에 무기 공급 예정"
+   "t": "Police detain 370 people during mass demonstrations against rising prices in France",
+   "u": "https://tass.com/world/2238341",
+   "k": "프랑스에서 물가 상승에 반대하는 대규모 시위 중 경찰이 370명을 체포했습니다."
   },
   {
    "s": "Al Jazeera",
    "t": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
    "k": "예루살렘 데일리: 이스라엘, 점령 중인 서안지구에 대한 통제 강화"
+  },
+  {
+   "s": "Arab News",
+   "t": "US considering sanctions that could dismantle UNRWA, Israeli media reports",
+   "u": "https://www.arabnews.com/middle-east/us-considering-sanctions-that-could-dismantle-unrwa-israeli-media-reports-3017088",
+   "k": "미국, UNRWA 해체 가능성 있는 제재 검토 중이라고 이스라엘 언론 보도"
+  },
+  {
+   "s": "Straits Times",
+   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
+   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
+   "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
+  },
+  {
+   "s": "Euronews",
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+   "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
+   "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
+  },
+  {
+   "s": "MercoPress",
+   "t": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
+   "u": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "우루과이, 메르코수르 외부에서 진행되는 브라질-캐나다 무역 협상에 환영의 뜻 표명"
   }
  ]
 }
