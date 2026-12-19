@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T12:08+09:00",
+ "updated": "2026-12-19T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Jurors split verdict for US soldier accused of misusing classified info to profit from Polymarket bets on Maduro capture",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHE0WXRONVR1Ym1rN05hVzRBT1p2Q1dtdjFhYnc3dDJ5WXpCUUdFRUI2QVU3Tlp6LTdyZHNaVUhYVlhJSFd0ZGRpSXRxcWN2QTdnemZWT1l3RHk3MmtacjlRWUthM1h4WFp3STlaZU1Qa2dWLTZTcDNnYjMtLTMwTTctU3dMSC1DRVNDWEFqVlhiMVVYbzkxUTFn?oc=5",
-   "k": "마두로 체포에 대한 Polymarket 베팅으로 이익을 얻기 위해 기밀 정보를 오용한 혐의를 받는 미국 군인에 대한 배심원들의 평결이 엇갈렸습니다."
+   "t": "Attorney for Elizabeth Holmes details new attempt to get her released from prison",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUEdMRDIwc3VlMlo1TzJFVTc5bmtNc2lwTFN5MjhpNmUzaDJNY05RamJMZ0FnZ2loWjBZdFd6eHExaF9YRVJxdjZHMzVrYXVkUGFoWWlESEo3VGQwdUhlQi1peWI5Sm9GTEQtSXd4OXZvZnpvVUJ3MXk2S2EtZmotZ0l2cGRfUGJmdnpGMTNmcDdVdGlpNGlQY2hrTUs3Vk9sc0VfRzk2UWloY1psNnRrMDlkaGY0YmtPUTJrdjJYZUJvQ1hEZy1oNGcwU3Q1Y1V1U2dkLUhrb25IUQ?oc=5",
+   "k": "엘리자베스 홈스의 변호사가 그녀를 감옥에서 석방시키기 위한 새로운 시도를 상세히 설명하다"
   },
   {
    "s": "BBC",
@@ -64,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Bessent, Lutnick 'straightened out' China chip export dispute: Trump",
-   "u": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536",
-   "k": "트럼프, \"베센트와 루트닉이 중국 반도체 수출 분쟁을 '해결했다'\""
+   "t": "Anthropic expands Claude safeguards on AI research",
+   "u": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601",
+   "k": "Anthropic, AI 연구에 대한 Claude 안전 장치 확대"
   },
   {
    "s": "Straits Times",
@@ -106,15 +106,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "'AI is going too fast': Google's Neel Nanda quits",
-   "u": "https://economictimes.indiatimes.com/news/international/business/second-google-engineer-neel-nanda-resigns-publicly-amid-ai-concerns/articleshow/136867084.cms",
-   "k": "'AI가 너무 빠르게 발전하고 있다': 구글의 닐 난다 퇴사"
+   "t": "$7 billion, 40,000 bombs: US arms push for Israel",
+   "u": "https://economictimes.indiatimes.com/news/defence/trumps-7-billion-israel-arms-push-packs-40000-bombs-20000-warheads-and-1-billion-in-missiles-despite-congressional-objections/articleshow/136867397.cms",
+   "k": "70억 달러, 폭탄 4만 발: 이스라엘에 대한 미국의 무기 지원"
   },
   {
    "s": "CNN",
-   "t": "Attorney for Elizabeth Holmes details new attempt to get her released from prison",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUEdMRDIwc3VlMlo1TzJFVTc5bmtNc2lwTFN5MjhpNmUzaDJNY05RamJMZ0FnZ2loWjBZdFd6eHExaF9YRVJxdjZHMzVrYXVkUGFoWWlESEo3VGQwdUhlQi1peWI5Sm9GTEQtSXd4OXZvZnpvVUJ3MXk2S2EtZmotZ0l2cGRfUGJmdnpGMTNmcDdVdGlpNGlQY2hrTUs3Vk9sc0VfRzk2UWloY1psNnRrMDlkaGY0YmtPUTJrdjJYZUJvQ1hEZy1oNGcwU3Q1Y1V1U2dkLUhrb25IUQ?oc=5",
-   "k": "엘리자베스 홈스의 변호사가 그녀를 감옥에서 석방시키기 위한 새로운 시도를 상세히 설명하다"
+   "t": "Jurors split verdict for US soldier accused of misusing classified info to profit from Polymarket bets on Maduro capture",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHE0WXRONVR1Ym1rN05hVzRBT1p2Q1dtdjFhYnc3dDJ5WXpCUUdFRUI2QVU3Tlp6LTdyZHNaVUhYVlhJSFd0ZGRpSXRxcWN2QTdnemZWT1l3RHk3MmtacjlRWUthM1h4WFp3STlaZU1Qa2dWLTZTcDNnYjMtLTMwTTctU3dMSC1DRVNDWEFqVlhiMVVYbzkxUTFn?oc=5",
+   "k": "마두로 체포에 대한 Polymarket 베팅으로 이익을 얻기 위해 기밀 정보를 오용한 혐의를 받는 미국 군인에 대한 배심원들의 평결이 엇갈렸습니다."
   },
   {
    "s": "BBC",
@@ -172,9 +172,9 @@
   },
   {
    "s": "CNA",
-   "t": "US stocks close higher for third day but Micron weighs on chip rally",
-   "u": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
-   "k": "미국 주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
+   "t": "Bessent, Lutnick 'straightened out' China chip export dispute: Trump",
+   "u": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536",
+   "k": "트럼프, \"베센트와 루트닉이 중국 반도체 수출 분쟁을 '해결했다'\""
   },
   {
    "s": "Straits Times",
