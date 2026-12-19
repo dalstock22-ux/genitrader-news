@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:38+09:00",
+ "updated": "2026-12-19T13:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,8 @@
   },
   {
    "s": "BBC",
-   "t": "Watch: Why is the US population growing at its lowest rate in history?",
-   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
-   "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
+   "t": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+   "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
   },
   {
    "s": "CNBC",
@@ -64,21 +63,14 @@
   },
   {
    "s": "CNA",
-   "t": "Anthropic expands Claude safeguards on AI research",
-   "u": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601",
-   "k": "Anthropic, AI 연구에 대한 Claude 안전 장치 확대"
+   "t": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
+   "u": "https://www.channelnewsasia.com/business/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741"
   },
   {
    "s": "Straits Times",
    "t": "Stocks close higher for third day, but Micron weighs on chip rally",
    "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
    "k": "주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Centara to open Cosi Nana hotel",
-   "u": "https://www.bangkokpost.com/business/general/3375110/centara-to-open-cosi-nana-hotel",
-   "k": "센타라, 코시 나나 호텔 개장 예정"
   },
   {
    "s": "Euronews",
@@ -121,6 +113,12 @@
    "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
    "k": "규제 당국, 건설사 카르텔이 학교와 병원에 과도한 비용을 청구했다고 밝혀"
+  },
+  {
+   "s": "BBC",
+   "t": "Watch: Why is the US population growing at its lowest rate in history?",
+   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
+   "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
   },
   {
    "s": "CNBC",
@@ -172,9 +170,8 @@
   },
   {
    "s": "CNA",
-   "t": "Bessent, Lutnick 'straightened out' China chip export dispute: Trump",
-   "u": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536",
-   "k": "트럼프, \"베센트와 루트닉이 중국 반도체 수출 분쟁을 '해결했다'\""
+   "t": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
+   "u": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696"
   },
   {
    "s": "Straits Times",
