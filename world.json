@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T19:42+09:00",
+ "updated": "2026-12-19T20:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "symbol__ Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zNEhyUXQydlRkY0sxQ1QwVVMtbjBTMVUyM04tTjE5MGFBc1loa0VkczAwdkRDdnVUREpfdmlsb294aHFRSFVUOWxlMnBwcm5F?oc=5",
-   "k": "symbol__ 주가 및 전망"
+   "t": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
+   "k": "이란, 호르무즈 해협을 넘어 공격 범위를 확대하며 석유 공급 차단 위협"
   },
   {
    "s": "BBC",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
-   "u": "https://tass.com/economy/2238257",
-   "k": "러시아와 중국, 에너지 파트너십을 강화하기 위한 새로운 천연가스 프로젝트 개발 중 — 주중 러시아 대사"
+   "t": "Russian forces strike Ukrainian army’s transport, energy sites over past day — top brass",
+   "u": "https://tass.com/defense/2238279",
+   "k": "러시아군, 지난 24시간 동안 우크라이나군의 수송 및 에너지 시설 공격 — 고위 장성"
   },
   {
    "s": "Al Jazeera",
@@ -118,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
-   "k": "이란, 호르무즈 해협을 넘어 공격 범위를 확대하며 석유 공급 차단 위협"
+   "t": "Where Is Alice Huang?",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYi1YSDA4Mmw5WGllaEhEeTAtWm9lbjhMakg4WWZRNGJCU3F3ak1BamtIVFlvSkV2dVVubFRYNkxKd0JQLWNnS3dhQXZHeThJcFJXeE42eFlVUFhQSkRtMDE0elpSSDRzVlZmWTlMYmE2bndYaThWdlZETEJyeTFWZEQ4a2dmNE55UWZFMFBHeXM2c00?oc=5",
+   "k": "앨리스 황은 어디에 있나요?"
   },
   {
    "s": "BBC",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Lebanese lawmakers blame waste crisis in Beirut on Hezbollah",
-   "u": "https://tass.com/world/2238211",
-   "k": "레바논 의원들, 베이루트 쓰레기 위기 사태의 원인을 헤즈볼라에 돌리다"
+   "t": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
+   "u": "https://tass.com/economy/2238257",
+   "k": "러시아와 중국, 에너지 파트너십을 강화하기 위한 새로운 천연가스 프로젝트 개발 중 — 주중 러시아 대사"
   },
   {
    "s": "Al Jazeera",
