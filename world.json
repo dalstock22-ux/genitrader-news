@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:07+09:00",
+ "updated": "2026-12-20T08:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -19,6 +19,12 @@
    "t": "We have never seen this many cyber-attacks. This is why they're happening",
    "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
    "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
+  },
+  {
+   "s": "BBC",
+   "t": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "u": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+   "k": "그의 놀라운 시험 결과는 AI 부정행위에 대한 의혹을 불러일으켰고, 이후 그는 사망한 채 발견되었습니다."
   },
   {
    "s": "CNBC",
@@ -175,12 +181,6 @@
    "t": "Military tightens West Bank closures as settler violence continues",
    "u": "https://www.arabnews.com/middle-east/military-tightens-west-bank-closures-as-settler-violence-continues-3017099",
    "k": "정착민 폭력 사태가 계속되면서 군이 서안지구 봉쇄를 강화하다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
-   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
-   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
   }
  ]
 }
