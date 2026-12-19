@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:38+09:00",
+ "updated": "2026-12-19T16:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -30,13 +30,13 @@
    "s": "CNBC",
    "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "k": "마두로 대통령 체포 시도 사건과 관련한 Polymarket 베팅 사안에서 전자 통신 사기 혐의로 유죄 판결을 받은 미국 군인"
+   "k": "마두로 습격 사건과 관련한 Polymarket 베팅 사건에서 전자 통신 사기로 유죄 판결을 받은 미국 군인"
   },
   {
    "s": "Guardian",
-   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
+   "t": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+   "k": "저는 Google DeepMind에서 사직합니다. 우리는 지금 AI 개발 속도를 늦춰야 합니다 | 닐 난다(Neel Nanda)"
   },
   {
    "s": "MarketWatch",
@@ -66,7 +66,7 @@
    "s": "Arab News",
    "t": "Trump administration moves to send Israel $7 billion in arms, NY Times reports",
    "u": "https://www.arabnews.com/middle-east/trump-administration-moves-to-send-israel-7-billion-in-arms-ny-times-reports-3017041",
-   "k": "뉴욕타임스, 트럼프 행정부가 이스라엘에 70억 달러 규모의 무기 지원 계획 보도"
+   "k": "뉴욕타임스 보도, 트럼프 행정부가 이스라엘에 70억 달러 상당의 무기 지원 계획"
   },
   {
    "s": "CNA",
@@ -108,7 +108,7 @@
    "s": "SCMP",
    "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
    "u": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
-   "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사하고 있습니다."
+   "k": "에버그란데부터 어자일(Agile)까지, PAG는 부실 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사합니다."
   },
   {
    "s": "Economic Times",
@@ -142,27 +142,27 @@
   },
   {
    "s": "Guardian",
-   "t": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-   "u": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
-   "k": "폭로: 중국계 소유의 창고에서 일하는 영국 근로자들이 임금을 받지 못하고 무급으로 일하도록 강요당함"
+   "t": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "u": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "k": "구글의 선도적인 AI 연구원이 'AI 체르노빌'을 경고하며 사임하고 속도 조절을 촉구하다"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 돈을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
    "u": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-   "k": "소식통에 따르면 러시아 정유 산업은 여전히 포스트소비에트 시대 최저 수준을 유지하고 있다고 합니다."
+   "k": "소식통에 따르면 러시아의 석유 정제량이 포스트소비에트 시대 이후 최저 수준을 유지하고 있다고 합니다."
   },
   {
    "s": "TASS",
    "t": "Lebanese lawmakers blame waste crisis in Beirut on Hezbollah",
    "u": "https://tass.com/world/2238211",
-   "k": "레바논 의원들, 베이루트 쓰레기 위기 사태의 원인을 헤즈볼라에 돌리다"
+   "k": "레바논 의원들, 베이루트 쓰레기 위기 사태의 원인을 헤즈볼라에 돌려"
   },
   {
    "s": "Al Jazeera",
@@ -174,13 +174,13 @@
    "s": "Arab News",
    "t": "Saudi banks’ liquidity pressures ‘cyclical rather than structural,’ says Bank of America",
    "u": "https://www.arabnews.com/finance/saudi-banks-liquidity-pressures-cyclical-rather-than-structural-says-bank-of-america-3016957",
-   "k": "뱅크오브아메리카, \"사우디아라비아 은행의 유동성 압력은 구조적이라기보다는 주기적\"이라고 밝힘"
+   "k": "뱅크오브아메리카, \"사우디아라비아 은행의 유동성 압력은 구조적이라기보다는 주기적\"이라고 밝혀"
   },
   {
    "s": "CNA",
    "t": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
    "u": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
-   "k": "Seedly, 데이터 유출로 일부 사용자의 은행 계좌 정보 및 거래 내역에 피해 발생"
+   "k": "Seedly, 데이터 유출로 일부 사용자의 은행 계좌 정보 및 거래 내역에 영향"
   }
  ]
 }
