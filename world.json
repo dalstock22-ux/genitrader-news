@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-20T01:07+09:00",
+ "updated": "2026-12-20T01:25+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Retailers fear shopping disruption as France braces for pre-Christmas protests",
+   "t": "Bans and heavy police presence appear to stifle turnout in latest wave of French protests",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yZWdzRGxVOTNhczNqTEgxVTJYTlRUZzNteVJRTzNadG9WSEcxM2dWZ2JjcnczYTVOUFVVY3M2RVhFem9uOXVKdnQxcG1Ia2ZzbzBSS0lZaGJ0MlFYQ2dMdXRCMTlBbC03RF94dlZ4RE9wMEx4?oc=5",
-   "k": "프랑스가 성탄절 전 시위 사태에 대비하는 가운데 소매업체들은 쇼핑 차질을 우려하고 있습니다."
+   "k": "금지령과 대규모 경찰 배치로 인해 최근 프랑스 시위 참여율이 저조한 것으로 보인다."
+  },
+  {
+   "s": "CNN",
+   "t": "How Walmart’s image makeover won over shoppers",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
+   "k": "월마트가 미국인들이 신뢰하는 동네 매장이 된 비결"
   },
   {
    "s": "BBC",
@@ -24,25 +30,25 @@
    "s": "CNBC",
    "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "k": "콘솔 전용 GTA VI 불법 복제 버전이 AI 덕분에 PC에서 실행되는 방법"
+   "k": "GTA VI의 콘솔 전용 불법 버전이 AI 덕분에 PC에서 실행되는 방법"
   },
   {
    "s": "CNBC",
    "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "k": "마두로 대통령 체포 시도 사건과 관련한 Polymarket 베팅 사안에서 전자 통신 사기 혐의로 유죄 판결을 받은 미국 군인"
+   "k": "마두로 습격 사건과 관련한 Polymarket 베팅 사건에서 전자 통신 사기로 유죄 판결을 받은 미국 군인"
   },
   {
    "s": "Guardian",
-   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
+   "t": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+   "k": "슈퍼마켓 직원에게 자작 불뿜는 기구를 사용한 절도범이 징역형을 선고받았습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
    "u": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-   "k": "유선 헤드폰과 디지털 카메라가 다시 위시리스트 상단에 오르고 있습니다. 레트로 테크의 부활이 이제 막 시작되는 이유."
+   "k": "유선 헤드폰과 디지털 카메라가 다시 위시리스트 상단에 올랐습니다. 레트로 테크의 부활이 이제 막 시작되는 이유."
   },
   {
    "s": "Moscow Times",
@@ -66,7 +72,7 @@
    "s": "Arab News",
    "t": "Taiwan to investigate companies named in new US tech blacklist",
    "u": "https://www.arabnews.com/world/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-3017073",
-   "k": "대만, 미국이 새로 발표한 기술 분야 블랙리스트에 오른 기업들 조사 예정"
+   "k": "대만, 미국이 새로 발표한 기술 분야 블랙리스트에 오른 기업 조사에 착수"
   },
   {
    "s": "CNA",
@@ -84,7 +90,7 @@
    "s": "Bangkok Post",
    "t": "Annual healthcare cost of Thai air pollution put at B300bn",
    "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
-   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
+   "k": "태국 대기 오염으로 인한 연간 의료비 3천억 바트 추정"
   },
   {
    "s": "Euronews",
@@ -108,19 +114,19 @@
    "s": "SCMP",
    "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
    "u": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
-   "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사하고 있습니다."
+   "k": "에버그란데부터 어자일(Agile)까지, PAG는 부실 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사합니다."
   },
   {
    "s": "Economic Times",
    "t": "AI files FIR over alleged theft of aircraft parts",
    "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-files-police-complaint-over-alleged-theft-of-aircraft-parts-worth-rs-2-5-crore-fir-names-15-people-2-firms/articleshow/136879894.cms",
-   "k": "에어 인디아, 항공기 부품 도난 의혹에 대해 FIR(사건 보고서) 제출"
+   "k": "항공기 부품 도난 혐의로 에어 인디아가 FIR(사건 보고서) 제출"
   },
   {
    "s": "CNN",
-   "t": "How Walmart’s image makeover won over shoppers",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
-   "k": "월마트가 미국인들이 신뢰하는 동네 상점이 된 비결"
+   "t": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlBBYUJsUlpZRVAxZDlfa1NCa0JnSnFnajdQaTE5T2pzNC0xQUFrSWhVNHVoRWZGMlVQUXhqNENmY0VlUWF6XzZUWjhtUDhKUE1XX1U0bDUwNDhOU1F0RVpoWFMwLXF1eFRIXzktXzVHak5NbmlNdWNCMHk3eFZFekFGNVkwUVBRZGNrdUdXcmpmX21MM2NUWkgxbw?oc=5",
+   "k": "이란, 호르무즈 해협을 넘어 공격 범위 확대... 석유 공급 차단 위협"
   },
   {
    "s": "BBC",
@@ -138,7 +144,7 @@
    "s": "CNBC",
    "t": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
    "u": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-   "k": "'어벤져스: 둠스데이'가 조시 다마로 CEO의 '원 디즈니' 전략에 초점을 맞춥니다"
+   "k": "'어벤져스: 둠스데이'는 조시 다마로 CEO의 '원 디즈니' 전략에 초점을 맞춥니다."
   },
   {
    "s": "CNBC",
@@ -148,9 +154,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
+   "t": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "u": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "k": "모델 에이전시, 패션 브랜드에 AI 생성 모델 사용 공개 촉구"
   },
   {
    "s": "MarketWatch",
@@ -162,7 +168,7 @@
    "s": "Moscow Times",
    "t": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
    "u": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-   "k": "소식통에 따르면 러시아 정유 산업은 여전히 포스트소비에트 시대 최저 수준을 유지하고 있다고 합니다."
+   "k": "소식통에 따르면 러시아의 석유 정제량이 포스트소비에트 시대 이후 최저 수준을 유지하고 있다고 합니다."
   },
   {
    "s": "TASS",
@@ -175,12 +181,6 @@
    "t": "Why is the world fighting over AI chips?",
    "u": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
    "k": "왜 전 세계가 AI 칩을 두고 경쟁하고 있을까요?"
-  },
-  {
-   "s": "Arab News",
-   "t": "India, Arab nations seek to boost ties with partnerships in energy, manufacturing",
-   "u": "https://www.arabnews.com/world/india-arab-nations-seek-to-boost-ties-with-partnerships-in-energy-manufacturing-3017059",
-   "k": "인도, 아랍 국가들과 에너지, 제조업 분야 파트너십을 통한 관계 강화 모색"
   }
  ]
 }
