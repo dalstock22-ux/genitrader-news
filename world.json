@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:38+09:00",
+ "updated": "2026-12-19T13:59+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -17,7 +17,8 @@
   {
    "s": "BBC",
    "t": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-   "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+   "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
+   "k": "일본, '강한 위기감'에 대응해 대규모 방위비 증액 승인"
   },
   {
    "s": "CNBC",
@@ -64,13 +65,20 @@
   {
    "s": "CNA",
    "t": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
-   "u": "https://www.channelnewsasia.com/business/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741"
+   "u": "https://www.channelnewsasia.com/business/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741",
+   "k": "FAA 관계자들이 비공개적으로 AI가 일부 항공 교통 관제 업무를 수행하도록 추진하고 있다고 뉴욕타임스가 보도했습니다."
   },
   {
    "s": "Straits Times",
    "t": "Stocks close higher for third day, but Micron weighs on chip rally",
    "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
    "k": "주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Centara to open Cosi Nana hotel",
+   "u": "https://www.bangkokpost.com/business/general/3375110/centara-to-open-cosi-nana-hotel",
+   "k": "센타라, 코시 나나 호텔 개장 예정"
   },
   {
    "s": "Euronews",
@@ -99,7 +107,8 @@
   {
    "s": "Economic Times",
    "t": "US to extend tariff refunds for smaller importers",
-   "u": "https://economictimes.indiatimes.com/world/business/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers/articleshow/136867528.cms"
+   "u": "https://economictimes.indiatimes.com/world/business/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers/articleshow/136867528.cms",
+   "k": "미국, 소규모 수입업체에 대한 관세 환급 연장"
   },
   {
    "s": "CNN",
@@ -170,13 +179,8 @@
   {
    "s": "CNA",
    "t": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
-   "u": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696"
-  },
-  {
-   "s": "Straits Times",
-   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
-   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
-   "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
+   "u": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
+   "k": "MoneyMax, Beyond The Vines 등 싱가포르 기업들이 최근 사이버 보안 사고를 신고함"
   }
  ]
 }
