@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:48+09:00",
+ "updated": "2026-12-19T09:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -24,25 +24,19 @@
    "s": "CNBC",
    "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "k": "마두로 대통령 체포 시도 사건과 관련한 Polymarket 베팅 사안에서 전자 통신 사기 혐의로 유죄 판결을 받은 미국 군인"
-  },
-  {
-   "s": "CNBC",
-   "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "k": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락"
+   "k": "마두로 습격 사건과 관련한 Polymarket 베팅 사건에서 전자 통신 사기로 유죄 판결을 받은 미국 군인"
   },
   {
    "s": "Guardian",
-   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
+   "t": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+   "k": "저는 Google DeepMind에서 사직합니다. 우리는 지금 AI 개발 속도를 늦춰야 합니다 | 닐 난다(Neel Nanda)"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 돈을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -60,7 +54,7 @@
    "s": "Al Jazeera",
    "t": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
    "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-   "k": "쿠바의 GDP가 급락하고 미국이 새로운 제재를 가합니다. 우리가 알고 있는 것"
+   "k": "쿠바의 GDP가 급락하고 미국이 새로운 제재를 가합니다. 우리가 알고 있는 사실은 다음과 같습니다."
   },
   {
    "s": "Arab News",
@@ -72,7 +66,7 @@
    "s": "CNA",
    "t": "US stocks close higher for third day but Micron weighs on chip rally",
    "u": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
-   "k": "미국 주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
+   "k": "미국 주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담을 줌"
   },
   {
    "s": "Straits Times",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Huge backlog remains as telecom regulator’s meeting aborted",
-   "u": "https://www.bangkokpost.com/business/general/3374715/huge-backlog-remains-as-telecom-regulators-meeting-aborted",
-   "k": "통신 규제 기관 회의 중단으로 인해 여전히 많은 사안이 처리되지 않은 채 남아 있음"
+   "t": "Foreign bank rules under review",
+   "u": "https://www.bangkokpost.com/business/general/3375080/foreign-bank-rules-under-review",
+   "k": "외국 은행 규정 검토 중"
   },
   {
    "s": "Euronews",
@@ -120,7 +114,7 @@
    "s": "CNN",
    "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
-   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
+   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 안간힘을 쓰는 도시"
   },
   {
    "s": "BBC",
@@ -136,33 +130,33 @@
   },
   {
    "s": "CNBC",
-   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
+   "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "k": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락"
   },
   {
    "s": "Guardian",
-   "t": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-   "u": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
-   "k": "폭로: 중국계 소유의 창고에서 일하는 영국 근로자들이 임금을 받지 못하고 무급으로 일하도록 강요당함"
+   "t": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "u": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "k": "구글의 선도적인 AI 연구원이 'AI 체르노빌'을 경고하며 사임하고 속도 조절을 촉구하다"
   },
   {
    "s": "MarketWatch",
    "t": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
    "u": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-   "k": "주가 급등으로 기업 가치가 2조 달러를 넘어선 Anthropic, 이제는 희소한 영역에 진입"
+   "k": "주가 급등으로 기업 가치가 2조 달러를 넘어선 Anthropic, 이제 희소한 영역에 진입"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
    "u": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-   "k": "소식통에 따르면 러시아 정유 산업은 여전히 포스트소비에트 시대 최저 수준을 유지하고 있다고 합니다."
+   "k": "소식통에 따르면 러시아의 석유 정제량이 포스트소비에트 시대 이후 최저 수준을 유지하고 있다고 합니다."
   },
   {
    "s": "TASS",
    "t": "No one in world wants AI to get out of control — security official",
    "u": "https://tass.com/politics/2238165",
-   "k": "세계 어느 누구도 AI가 통제 불능 상태가 되기를 원하지 않는다 — 보안 관계자"
+   "k": "세계 어느 누구도 AI가 통제 불능 상태가 되기를 원하지 않는다 — 보안 담당자"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +175,12 @@
    "t": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
    "u": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341",
    "k": "세무 전문가들은 싱가포르에 진출한 미국 다국적 기업들의 수십억 달러 규모의 세금 절감이 이익 이전의 증거가 되지 않는다고 말합니다."
+  },
+  {
+   "s": "Straits Times",
+   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
+   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
+   "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
   }
  ]
 }
