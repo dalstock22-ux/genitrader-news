@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:07+09:00",
+ "updated": "2026-12-19T21:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
+   "t": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+   "u": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+   "k": "민주당이 곧 의회를 장악할 것입니다. 수혜를 입을 수 있는 3가지 주식을 소개합니다."
   },
   {
    "s": "Moscow Times",
@@ -93,12 +93,6 @@
    "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
   },
   {
-   "s": "MercoPress",
-   "t": "US renews $20 billion swap line with Argentina through 2027 election",
-   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "Argentina’s unemployment rate hits 8.3%, highest since 2021",
    "u": "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml",
@@ -112,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Macron earns more than $1 million in second term",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/french-president-macron-earns-more-than-1-million-in-second-term/articleshow/136872597.cms",
-   "k": "마크롱 대통령, 2기 임기 동안 100만 달러 이상 수입"
+   "t": "Anthropic billionaire's chilling AI warning",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/get-some-sleep-anthropic-billionaires-chilling-2027-warning-as-ai-threatens-to-unleash-biological-weapons-overthrow-governments-and-wipe-out-jobs/articleshow/136875480.cms",
+   "k": "앤트로픽의 억만장자가 내놓은 섬뜩한 AI 경고"
   },
   {
    "s": "CNN",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -181,6 +175,12 @@
    "t": "Saudi cyclist Al-Dubaissi wins double gold at Track Asia II 2026",
    "u": "https://www.arabnews.com/sport/saudi-cyclist-al-dubaissi-wins-double-gold-at-track-asia-ii-2026-3017051",
    "k": "사우디아라비아 사이클 선수 알두바이시, 트랙 아시아 II 2026에서 2관왕 달성"
+  },
+  {
+   "s": "CNA",
+   "t": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
+   "u": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
+   "k": "싱가포르 전염병 관리청, AI를 활용해 최대 4주 전 코로나19, 독감 유행 예측"
   }
  ]
 }
