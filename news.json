@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:38:17+09:00",
+  "updated": "2026-12-20T02:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -143,6 +143,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121903417",
       "published": "2026-12-19T16:09:03+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "장애인 자녀에 5억 증여해도 세금 '0원'…내년엔 10억까지",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612114433i",
+      "published": "2026-12-19T16:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"다니던 회사 폐업했는데\"…잊고 지낸 퇴직연금 받을 수 있을까",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612114789i",
+      "published": "2026-12-19T16:00:02+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121897487",
       "published": "2026-12-18T21:26:28+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "SNS 역기능? 뇌종양 투병 10대 영상 도용해 3000만원 챙긴 일당",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121897447",
-      "published": "2026-12-18T20:43:15+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "BNK경남은행장에 김태한 연임…BNK시스템 대표에 배진호",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218173400051",
-      "published": "2026-12-18T20:25:53+09:00"
     }
   ]
 }
