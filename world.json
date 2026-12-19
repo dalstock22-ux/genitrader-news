@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-19T10:07+09:00",
+ "updated": "2026-12-19T10:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Who are the key figures implicated in the Nvidia scandal?",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
-   "k": "Nvidia 스캔들에 연루된 핵심 인물은 누구인가요?"
-  },
-  {
-   "s": "CNN",
-   "t": "US soldier who made Polymarket bets on Maduro’s capture is convicted of wire fraud but acquitted of misusing classified info",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYNlBxX1FyT1EtTlVReGUyRDZlam1IejdmbHA0ZlVnSDAzVFk1bmhuN19SSURlZ0NIeC1pYWRXdmxtMWdoYXQzNWtGS0czWVpvSG1oZGV1NlNxRXZEWXloWWlSaDdnbDg?oc=5",
-   "k": "마두로 대통령 체포에 대해 Polymarket에서 베팅한 미국 군인이 전자 통신 사기 혐의로 유죄 판결을 받았지만 기밀 정보 오용 혐의는 무죄 판결을 받았습니다."
+   "t": "Attorney for Elizabeth Holmes details new attempt to get her released from prison",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUEdMRDIwc3VlMlo1TzJFVTc5bmtNc2lwTFN5MjhpNmUzaDJNY05RamJMZ0FnZ2loWjBZdFd6eHExaF9YRVJxdjZHMzVrYXVkUGFoWWlESEo3VGQwdUhlQi1peWI5Sm9GTEQtSXd4OXZvZnpvVUJ3MXk2S2EtZmotZ0l2cGRfUGJmdnpGMTNmcDdVdGlpNGlQY2hrTUs3Vk9sc0VfRzk2UWloY1psNnRrMDlkaGY0YmtPUTJrdjJYZUJvQ1hEZy1oNGcwU3Q1Y1V1U2dkLUhrb25IUQ?oc=5",
+   "k": "엘리자베스 홈스의 변호사가 그녀를 감옥에서 석방시키기 위한 새로운 시도를 상세히 설명하다"
   },
   {
    "s": "BBC",
@@ -52,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Estonia spends 167 million euro to upgrade infrastructure of border with Russia — portal",
-   "u": "https://tass.com/world/2238201",
-   "k": "에스토니아, 러시아 국경 인프라 현대화에 1억 6,700만 유로 지출 — 포털"
+   "t": "Lebanese lawmakers blame waste crisis in Beirut on Hezbollah",
+   "u": "https://tass.com/world/2238211",
+   "k": "레바논 의원들, 베이루트 쓰레기 위기 사태의 원인을 헤즈볼라에 돌리다"
   },
   {
    "s": "Al Jazeera",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "BBL sees gradual SME lending uptick",
-   "u": "https://www.bangkokpost.com/business/general/3374925/bbl-sees-gradual-sme-lending-uptick",
-   "k": "BBL, 중소기업 대출 점진적 증가 전망"
+   "t": "Centara to open Cosi Nana hotel",
+   "u": "https://www.bangkokpost.com/business/general/3375110/centara-to-open-cosi-nana-hotel",
+   "k": "센타라, 코시 나나 호텔 개장 예정"
   },
   {
    "s": "Euronews",
@@ -118,9 +112,15 @@
   },
   {
    "s": "CNN",
-   "t": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
-   "k": "대학 미식축구 플레이오프 확대의 숨겨진 비용: 2,500만 달러의 공백을 메우기 위해 고군분투하는 도시"
+   "t": "Who are the key figures implicated in the Nvidia scandal?",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
+   "k": "Nvidia 스캔들에 연루된 핵심 인물은 누구인가요?"
+  },
+  {
+   "s": "CNN",
+   "t": "US soldier who made Polymarket bets on Maduro’s capture is convicted of wire fraud but acquitted of misusing classified info",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYNlBxX1FyT1EtTlVReGUyRDZlam1IejdmbHA0ZlVnSDAzVFk1bmhuN19SSURlZ0NIeC1pYWRXdmxtMWdoYXQzNWtGS0czWVpvSG1oZGV1NlNxRXZEWXloWWlSaDdnbDg?oc=5",
+   "k": "마두로 대통령 체포에 대해 Polymarket에서 베팅한 미국 군인이 전자 통신 사기 혐의로 유죄 판결을 받았지만 기밀 정보 오용 혐의는 무죄 판결을 받았습니다."
   },
   {
    "s": "BBC",
@@ -160,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "All countries need to agree on AI just as they did with New START — Medvedev",
-   "u": "https://tass.com/economy/2238169",
-   "k": "모든 국가는 뉴 스타트(New START)와 마찬가지로 AI에 대해서도 합의해야 한다 — 메드베데프"
+   "t": "Estonia spends 167 million euro to upgrade infrastructure of border with Russia — portal",
+   "u": "https://tass.com/world/2238201",
+   "k": "에스토니아, 러시아 국경 인프라 현대화에 1억 6,700만 유로 지출 — 포털"
   },
   {
    "s": "Al Jazeera",
