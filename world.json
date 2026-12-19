@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:21+09:00",
+ "updated": "2026-12-20T04:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "BBC",
-   "t": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-   "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
-   "k": "일본, '강한 위기감'에 대응해 대규모 방위비 증액 승인"
+   "t": "Watch: Why is the US population growing at its lowest rate in history?",
+   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
+   "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
-   "u": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-   "k": "유선 헤드폰과 디지털 카메라가 다시 위시리스트 상단에 오르고 있습니다. 레트로 테크의 부활이 이제 막 시작되는 이유."
+   "t": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "k": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유"
   },
   {
    "s": "Moscow Times",
@@ -141,12 +141,6 @@
    "k": "규제 당국, 건설사 카르텔이 학교와 병원에 과도한 비용을 청구했다고 밝혀"
   },
   {
-   "s": "BBC",
-   "t": "Watch: Why is the US population growing at its lowest rate in history?",
-   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
-   "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
-  },
-  {
    "s": "CNBC",
    "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
@@ -166,9 +160,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
+   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
   },
   {
    "s": "Moscow Times",
@@ -181,6 +175,12 @@
    "t": "About 73,000 people rally against rising prices in France — AFP",
    "u": "https://tass.com/world/2238359",
    "k": "프랑스에서 물가 상승에 반대하는 시위에 약 73,000명이 참여 — AFP"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "k": "예루살렘 데일리: 이스라엘, 점령 중인 서안지구에 대한 통제 강화"
   }
  ]
 }
