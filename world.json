@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:08+09:00",
+ "updated": "2026-12-19T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
-   "u": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
-   "k": "싱가포르 전염병 관리청, AI를 활용해 최대 4주 전 코로나19, 독감 유행 예측"
+   "t": "Malaysian banks impose temporary US$2,400 limit on some digital payment services amid rising cyberthreats",
+   "u": "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951",
+   "k": "말레이시아 은행들이 사이버 위협 증가에 대응하여 일부 디지털 결제 서비스에 대해 미화 2,400달러의 한시적 한도를 부과"
   },
   {
    "s": "Straits Times",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Rich tourists shun protest-prone Paris",
-   "u": "https://www.bangkokpost.com/business/general/3375260/rich-tourists-shun-protestprone-paris",
-   "k": "부유한 관광객들이 시위가 잦은 파리를 기피하고 있습니다."
+   "t": "Annual healthcare cost of Thai air pollution put at B300bn",
+   "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
+   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
   },
   {
    "s": "Euronews",
@@ -112,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "India's IT dream is losing its entry-level jobs to AI",
-   "u": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871413.cms",
-   "k": "인도의 IT 꿈은 AI로 인해 초급자 수준의 일자리를 잃고 있습니다."
+   "t": "Macron earns more than $1 million in second term",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/french-president-macron-earns-more-than-1-million-in-second-term/articleshow/136872597.cms",
+   "k": "마크롱 대통령, 2기 임기 동안 100만 달러 이상 수입"
   },
   {
    "s": "CNN",
@@ -178,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "US approves US$6 billion in arms sales to Israel",
-   "u": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
-   "k": "미국, 이스라엘에 60억 달러 규모의 무기 판매 승인"
+   "t": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
+   "u": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
+   "k": "싱가포르 전염병 관리청, AI를 활용해 최대 4주 전 코로나19, 독감 유행 예측"
   }
  ]
 }
