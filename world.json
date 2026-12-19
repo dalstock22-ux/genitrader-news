@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-19T19:08+09:00",
+ "updated": "2026-12-19T19:37+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
+   "k": "이란, 호르무즈 해협을 넘어 공격 범위를 확대하며 석유 공급 차단 위협"
+  },
   {
    "s": "BBC",
    "t": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -17,7 +23,8 @@
   {
    "s": "CNBC",
    "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+   "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "k": "콘솔 전용 GTA VI 불법 복제 버전이 AI 덕분에 PC에서 실행되는 방법"
   },
   {
    "s": "CNBC",
@@ -110,6 +117,12 @@
    "k": "마크롱 대통령, 2기 임기 동안 100만 달러 이상 수입"
   },
   {
+   "s": "CNN",
+   "t": "Where Is Alice Huang?",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYi1YSDA4Mmw5WGllaEhEeTAtWm9lbjhMakg4WWZRNGJCU3F3ak1BamtIVFlvSkV2dVVubFRYNkxKd0JQLWNnS3dhQXZHeThJcFJXeE42eFlVUFhQSkRtMDE0elpSSDRzVlZmWTlMYmE2bndYaThWdlZETEJyeTFWZEQ4a2dmNE55UWZFMFBHeXM2c00?oc=5",
+   "k": "앨리스 황은 어디에 있나요?"
+  },
+  {
    "s": "BBC",
    "t": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
@@ -168,18 +181,6 @@
    "t": "Saudi cyclist Al-Dubaissi wins double gold at Track Asia II 2026",
    "u": "https://www.arabnews.com/sport/saudi-cyclist-al-dubaissi-wins-double-gold-at-track-asia-ii-2026-3017051",
    "k": "사우디아라비아 사이클 선수 알두바이시, 트랙 아시아 II 2026에서 2관왕 달성"
-  },
-  {
-   "s": "CNA",
-   "t": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
-   "u": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
-   "k": "싱가포르 전염병 관리청, AI를 활용해 최대 4주 전 코로나19, 독감 유행 예측"
-  },
-  {
-   "s": "Straits Times",
-   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
-   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
-   "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
   }
  ]
 }
