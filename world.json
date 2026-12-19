@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:37+09:00",
+ "updated": "2026-12-19T12:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -100,27 +100,21 @@
   },
   {
    "s": "SCMP",
-   "t": "AIIB plans record US$15 billion borrowing in 2027 as demand for loans grows",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378620/aiib-plans-record-us15-billion-borrowing-2027-demand-loans-grows",
-   "k": "AIIB, 대출 수요 증가에 따라 2027년 사상 최대 규모인 150억 달러 차입 계획"
+   "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+   "u": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+   "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사하고 있습니다."
   },
   {
    "s": "Economic Times",
-   "t": "2 Indian firms, 3 officials caught in US Iran sanctions",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms",
-   "k": "미국, 이란 제재로 인도 기업 2곳과 공무원 3명 적발"
+   "t": "'AI is going too fast': Google's Neel Nanda quits",
+   "u": "https://economictimes.indiatimes.com/news/international/business/second-google-engineer-neel-nanda-resigns-publicly-amid-ai-concerns/articleshow/136867084.cms",
+   "k": "'AI가 너무 빠르게 발전하고 있다': 구글의 닐 난다 퇴사"
   },
   {
    "s": "CNN",
-   "t": "Who are the key figures implicated in the Nvidia scandal?",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
-   "k": "Nvidia 스캔들에 연루된 핵심 인물은 누구인가요?"
-  },
-  {
-   "s": "CNN",
-   "t": "US soldier who made Polymarket bets on Maduro’s capture is convicted of wire fraud but acquitted of misusing classified info",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYNlBxX1FyT1EtTlVReGUyRDZlam1IejdmbHA0ZlVnSDAzVFk1bmhuN19SSURlZ0NIeC1pYWRXdmxtMWdoYXQzNWtGS0czWVpvSG1oZGV1NlNxRXZEWXloWWlSaDdnbDg?oc=5",
-   "k": "마두로 대통령 체포에 대해 Polymarket에서 베팅한 미국 군인이 전자 통신 사기 혐의로 유죄 판결을 받았지만 기밀 정보 오용 혐의는 무죄 판결을 받았습니다."
+   "t": "Attorney for Elizabeth Holmes details new attempt to get her released from prison",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUEdMRDIwc3VlMlo1TzJFVTc5bmtNc2lwTFN5MjhpNmUzaDJNY05RamJMZ0FnZ2loWjBZdFd6eHExaF9YRVJxdjZHMzVrYXVkUGFoWWlESEo3VGQwdUhlQi1peWI5Sm9GTEQtSXd4OXZvZnpvVUJ3MXk2S2EtZmotZ0l2cGRfUGJmdnpGMTNmcDdVdGlpNGlQY2hrTUs3Vk9sc0VfRzk2UWloY1psNnRrMDlkaGY0YmtPUTJrdjJYZUJvQ1hEZy1oNGcwU3Q1Y1V1U2dkLUhrb25IUQ?oc=5",
+   "k": "엘리자베스 홈스의 변호사가 그녀를 감옥에서 석방시키기 위한 새로운 시도를 상세히 설명하다"
   },
   {
    "s": "BBC",
@@ -181,6 +175,12 @@
    "t": "US stocks close higher for third day but Micron weighs on chip rally",
    "u": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
    "k": "미국 주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
+  },
+  {
+   "s": "Straits Times",
+   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
+   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
+   "k": "중국의 지리(Geely), 볼보자동차 공장 2곳 인수하며 유럽 생산 확대"
   }
  ]
 }
