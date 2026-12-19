@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:37+09:00",
+ "updated": "2026-12-20T08:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -21,12 +21,6 @@
    "k": "'사이버 보안의 혼돈 단계가 도래했습니다' - 한 가지 AI 도구가 해킹을 어떻게 강화하고 있는지"
   },
   {
-   "s": "BBC",
-   "t": "Watch: Why is the US population growing at its lowest rate in history?",
-   "u": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
-   "k": "동영상: 미국 인구가 역사상 가장 낮은 속도로 증가하는 이유는 무엇인가요?"
-  },
-  {
    "s": "CNBC",
    "t": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "u": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
+   "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "k": "제 아들이 소송에서 30만 달러의 합의금을 받게 됩니다. IRS(미국 국세청)로부터 이 금액을 어떻게 보호할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
   },
   {
    "s": "Moscow Times",
@@ -181,6 +175,12 @@
    "t": "Military tightens West Bank closures as settler violence continues",
    "u": "https://www.arabnews.com/middle-east/military-tightens-west-bank-closures-as-settler-violence-continues-3017099",
    "k": "정착민 폭력 사태가 계속되면서 군이 서안지구 봉쇄를 강화하다"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
+   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
+   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
   }
  ]
 }
