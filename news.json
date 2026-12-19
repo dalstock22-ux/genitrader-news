@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:38:02+09:00",
+  "updated": "2026-12-19T09:38:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218177800002",
+      "published": "2026-12-19T09:31:55+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "기보, 꼬마 과학자 양성·진로체험…지역 상생형 교육기부",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218028300051",
+      "published": "2026-12-19T09:00:07+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 \"내년 김정은과 회동 일정 잡힐듯\"…남북 대화 촉구도",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121999907",
+      "published": "2026-12-19T08:15:14+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "양자회담 앞두고 삼성·한화·현대차 투자 강조한 백악관 [이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612199865i",
+      "published": "2026-12-19T06:24:19+09:00"
+    },
     {
       "category": "해외시장",
       "title": "'빅쇼트' 버리의 절묘한 타이밍…무지성 산타랠리도 갈 수 있다?[월가 백브리핑]",
@@ -292,39 +320,11 @@
       "published": "2026-12-18T15:30:00+09:00"
     },
     {
-      "category": "해외시장",
-      "title": "“시총 1위에 투자했더니 수익률 13분의 1”…초대형주 투자의 함정",
+      "category": "부동산",
+      "title": "호서대 벤처대학원 공간경영연구실, 연탄 1000장 나눔",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612188953i",
-      "published": "2026-12-18T15:07:54+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "키옥시아, 도시바 필리핀 공장 인수…AI發 낸드 수요 대응",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612188958i",
-      "published": "2026-12-18T14:43:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日 금리 인상에 엔화 반등…달러당 160엔대 복귀",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612188723i",
-      "published": "2026-12-18T13:29:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.549%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218082000008",
-      "published": "2026-12-18T11:42:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[속보] 정부, 대미투자 1호 프로젝트에 76억달러 추가송금 결정",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121884597",
-      "published": "2026-12-18T11:02:00+09:00"
+      "url": "https://www.hankyung.com/article/202612189089i",
+      "published": "2026-12-18T15:25:23+09:00"
     }
   ]
 }
