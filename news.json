@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:34:34+09:00",
+  "updated": "2026-12-20T01:38:17+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -59,6 +59,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612177496g",
       "published": "2026-12-19T21:00:01+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121893046",
+      "published": "2026-12-19T20:53:34+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "마트서 3만원어치 장 봤더니…새로 생긴 '뜻밖의 혜택' [류은혁의 유통기한]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612189040i",
+      "published": "2026-12-19T20:00:01+09:00"
     },
     {
       "category": "해외시장",
@@ -187,6 +201,13 @@
       "published": "2026-12-19T11:13:00+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "홋카이도 규모 7.4 지진…日기상청 \"향후 일주일 주의\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121900507",
+      "published": "2026-12-19T11:01:33+09:00"
+    },
+    {
       "category": "부동산",
       "title": "'매출 49조 증발' 그게 끝이 아니었다…연쇄폐업에 비명 [얼어붙은 공사판上]",
       "source": "한국경제",
@@ -199,6 +220,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261219029800011",
       "published": "2026-12-19T10:30:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "책상 50개 깐 브린, 4.5m에 연구진 모은 저커버그…빅테크의 '창업자 모드' [김인엽의 AI 프런티어]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612199868i",
+      "published": "2026-12-19T10:00:02+09:00"
     },
     {
       "category": "경제·증시",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261218173400051",
       "published": "2026-12-18T20:25:53+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"딸이 성인용품 추천해줘\"…영부인 '자식 자랑'에 쓴소리",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121897197",
-      "published": "2026-12-18T20:25:05+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218171000008",
-      "published": "2026-12-18T19:54:28+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218164200008",
-      "published": "2026-12-18T19:38:28+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218164800008",
-      "published": "2026-12-18T19:38:18+09:00"
     }
   ]
 }
