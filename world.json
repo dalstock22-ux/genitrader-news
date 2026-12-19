@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:08+09:00",
+ "updated": "2026-12-20T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -85,12 +85,6 @@
    "t": "Stocks close higher for third day, but Micron weighs on chip rally",
    "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
    "k": "주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Annual healthcare cost of Thai air pollution put at B300bn",
-   "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
-   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
   },
   {
    "s": "Euronews",
@@ -181,6 +175,12 @@
    "t": "Why is the world fighting over AI chips?",
    "u": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
    "k": "왜 전 세계가 AI 칩을 두고 경쟁하고 있을까요?"
+  },
+  {
+   "s": "Arab News",
+   "t": "Taiwan to investigate companies named in new US tech blacklist",
+   "u": "https://www.arabnews.com/world/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-3017073",
+   "k": "대만, 미국이 새로 발표한 기술 분야 블랙리스트에 오른 기업들 조사 예정"
   }
  ]
 }
