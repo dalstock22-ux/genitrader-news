@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:37+09:00",
+ "updated": "2026-12-20T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -64,9 +64,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Military tightens West Bank closures as settler violence continues",
-   "u": "https://www.arabnews.com/middle-east/military-tightens-west-bank-closures-as-settler-violence-continues-3017099",
-   "k": "정착민 폭력 사태가 계속되면서 군이 서안지구 봉쇄를 강화하다"
+   "t": "US believes Russia was behind Serbia explosives factory blast: NY Times",
+   "u": "https://www.arabnews.com/world/us-believes-russia-was-behind-serbia-explosives-factory-blast-ny-times-3017112"
   },
   {
    "s": "CNA",
@@ -76,9 +75,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "Stocks close higher for third day, but Micron weighs on chip rally",
-   "u": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
-   "k": "주식, 3일 연속 상승 마감했지만 마이크론이 반도체 랠리에 부담"
+   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
+   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams"
   },
   {
    "s": "Bangkok Post",
@@ -178,9 +176,9 @@
   },
   {
    "s": "Arab News",
-   "t": "World Central Kitchen founder urges easing of Gaza import rules",
-   "u": "https://www.arabnews.com/middle-east/world-central-kitchen-founder-urges-easing-of-gaza-import-rules-3017103",
-   "k": "월드 센트럴 키친(World Central Kitchen) 창립자, 가자지구 수입 규제 완화 촉구"
+   "t": "Military tightens West Bank closures as settler violence continues",
+   "u": "https://www.arabnews.com/middle-east/military-tightens-west-bank-closures-as-settler-violence-continues-3017099",
+   "k": "정착민 폭력 사태가 계속되면서 군이 서안지구 봉쇄를 강화하다"
   }
  ]
 }
