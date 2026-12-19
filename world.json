@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:38+09:00",
+ "updated": "2026-12-19T16:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,9 +58,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-   "u": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-   "k": "'가정의 붕괴를 막기 위해': 저임금 일자리에 나서는 예멘 여성들"
+   "t": "Hull City under investigation by regulator over stadium security disclosure",
+   "u": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -70,9 +69,8 @@
   },
   {
    "s": "CNA",
-   "t": "Trump presses South Korea on trade gap, troop costs at summit",
-   "u": "https://www.channelnewsasia.com/world/donald-trump-lee-jae-myung-south-korea-trade-surpls-defence-spending-6726846",
-   "k": "트럼프 대통령, 정상회담에서 무역 적자와 주한미군 비용 문제에 대해 한국에 압박 가해"
+   "t": "US approves US$6 billion in arms sales to Israel",
+   "u": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891"
   },
   {
    "s": "Straits Times",
@@ -166,9 +164,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-   "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-   "k": "쿠바의 GDP가 급락하고 미국이 새로운 제재를 가합니다. 우리가 알고 있는 것"
+   "t": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+   "u": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+   "k": "'가정의 붕괴를 막기 위해': 저임금 일자리에 나서는 예멘 여성들"
   },
   {
    "s": "Arab News",
@@ -178,9 +176,8 @@
   },
   {
    "s": "CNA",
-   "t": "FAA officials push for AI to take some air traffic control duties, NYT reports",
-   "u": "https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741",
-   "k": "FAA 관계자들, AI가 일부 항공 교통 관제 업무를 맡도록 추진 중이라고 뉴욕타임스 보도"
+   "t": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
+   "u": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
   }
  ]
 }
