@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-20T07:26+09:00",
+ "updated": "2026-12-20T07:37+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
+   "k": "A'ja Wilson과 Bam Adebayo가 첫 아이를 기다리고 있다고 발표했습니다."
+  },
   {
    "s": "CNN",
    "t": "‘Dunesday’ on track to smash box office records",
@@ -34,9 +40,9 @@
   },
   {
    "s": "Guardian",
-   "t": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-   "u": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-   "k": "‘전쟁 행위’: 암호화폐 거물이 카리브해에 개인 영토를 건설하려는 계획이 분노를 불러일으키는 이유"
+   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
   },
   {
    "s": "MarketWatch",
@@ -142,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-   "u": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-   "k": "‘이제 모두가 표적이다’: AI 기반 해킹으로 사이버 보안 기업들이 ‘한계에 도달’"
+   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
   },
   {
    "s": "MarketWatch",
@@ -175,12 +181,6 @@
    "t": "Military tightens West Bank closures as settler violence continues",
    "u": "https://www.arabnews.com/middle-east/military-tightens-west-bank-closures-as-settler-violence-continues-3017099",
    "k": "정착민 폭력 사태가 계속되면서 군이 서안지구 봉쇄를 강화하다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
-   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
-   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
   }
  ]
 }
