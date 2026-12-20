@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:53:48+09:00",
+  "updated": "2026-12-21T03:08:00+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -174,6 +174,20 @@
     },
     {
       "category": "경제·증시",
+      "title": "기업 60% \"회사채 발행 어려워졌다\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122012971",
+      "published": "2026-12-20T18:27:23+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "주요 상장사 4곳 중 1곳, 감사위원 물갈이 되나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122013031",
+      "published": "2026-12-20T18:27:07+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "내년 실손보험료 8~9% 뛸듯…4세대 상품은 두자릿수 전망",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122013001",
@@ -292,39 +306,25 @@
       "published": "2026-12-20T15:26:49+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "한겨울 러시아산 LNG 끊는 EU…미국·중국은 '반사이익'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612200850i",
+      "published": "2026-12-20T15:20:05+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "식탁에 오른 돼지고기 알고 보니…충격적 실태 드러났다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122010417",
+      "published": "2026-12-20T14:45:19+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "AI 투자 심리 불안 속에서도…고액자산가 원픽은 '삼성전자'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612200998i",
       "published": "2026-12-20T13:19:37+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"20조 팔더니 또 9조원\"…산타랠리 '이상신호' 포착 [노정동의 어쩌다 투자자]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121893056",
-      "published": "2026-12-20T13:00:02+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "건설사들이 집을 안 짓는다…3년 뒤 서울 아파트 '경고등' [얼어붙은 공사판 下]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121891066",
-      "published": "2026-12-20T12:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "3년 새 매출 43% 급감…'명품 제국' 구찌에 무슨 일이",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612200870i",
-      "published": "2026-12-20T11:26:50+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "양양공항 국제선 정기편, 3년 7개월 만에 다시 뜬다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612190334i",
-      "published": "2026-12-20T11:00:04+09:00"
     }
   ]
 }
