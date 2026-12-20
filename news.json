@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:08:05+09:00",
+  "updated": "2026-12-21T05:38:09+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -257,6 +257,20 @@
       "published": "2026-12-20T18:19:59+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "GPU 금융, 여전히 대기업 신용 의존",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122013161",
+      "published": "2026-12-20T18:19:44+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "화웨이, 내년 AI칩 생산 두 배로 늘린다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122013191",
+      "published": "2026-12-20T18:19:33+09:00"
+    },
+    {
       "category": "부동산",
       "title": "현대건설, 파푸아뉴기니서 2.1조 LNG 프로젝트 수주",
       "source": "한국경제",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122011771",
       "published": "2026-12-20T17:21:54+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "韓총리 \"초광역특구법, 상생의 원칙 아래 논의 속도 내겠다\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220042600001",
-      "published": "2026-12-20T17:19:04+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "英 명문대 동성애자 총장, 학생과 '부적절 관계' 의혹에 직무 중단",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122011527",
-      "published": "2026-12-20T17:08:01+09:00"
     }
   ]
 }
