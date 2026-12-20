@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:08+09:00",
+ "updated": "2026-12-20T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
    "k": "A'ja Wilson과 Bam Adebayo가 첫 아이를 기다리고 있다고 발표했습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Jeers against Vance at Turning Point event were coordinated by far-right Nick Fuentes’ supporters",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWZIOVpuOUFzZ3hsbF9FT1AxcnY2NzZweGVGYUdYb3JKdG0ySFk2QlBzUGZkR3c3dHZxT0VUQk1pb2x1Q3owNU1FVkljNG9KdGhneTlJNjZtVlpUMHJwZ0duWHZGZnl2SUctbjItSkdycEpDVEt6bW9VUUowNkpfQmtsZWEzSnduT3BXbg?oc=5",
-   "k": "터닝 포인트 행사에서 밴스에 대한 야유는 극우 성향의 닉 푸엔테스의 지지자들이 주도했습니다."
   },
   {
    "s": "BBC",
@@ -58,9 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russia remains major global economy, says US Secretary of State Rubio",
-   "u": "https://tass.com/economy/2238413",
-   "k": "미국 국무장관 루비오, \"러시아는 여전히 세계 주요 경제국\"이라고 밝혀"
+   "t": "Russian oil supplies to China rise by 17.5% in January-November",
+   "u": "https://tass.com/economy/2238435",
+   "k": "1~11월 러시아의 중국산 석유 공급량 17.5% 증가"
+  },
+  {
+   "s": "Arab News",
+   "t": "Iranian lawmakers approve new oil minister",
+   "u": "https://www.arabnews.com/middle-east/iranian-lawmakers-approve-new-oil-minister-3017143",
+   "k": "이란 의회, 새 석유부 장관 인준"
   },
   {
    "s": "CNA",
@@ -160,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "NATO calls on large companies to prepare for war",
-   "u": "https://tass.com/world/2238369",
-   "k": "NATO, 대기업에 전쟁 대비 준비 촉구"
+   "t": "Russia remains major global economy, says US Secretary of State Rubio",
+   "u": "https://tass.com/economy/2238413",
+   "k": "미국 국무장관 루비오, \"러시아는 여전히 세계 주요 경제국\"이라고 밝혀"
   },
   {
    "s": "CNA",
@@ -172,9 +172,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
-   "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
-   "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
+   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
+   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
+   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
   },
   {
    "s": "Bangkok Post",
