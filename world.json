@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:07+09:00",
+ "updated": "2026-12-20T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
    "k": "A'ja Wilson과 Bam Adebayo가 첫 아이를 기다리고 있다고 발표했습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Miami overcomes controversial calls and late deficits to defeat Texas Tech in College Football Playoff",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oSU90WjFaM05zVm1pTEVHSmFHRHhWMVlJUXNVMVNENnJLOGZYX3VFRWthWXhGZjJFblhTU1pIQ1diTUpNaXYxOHEwcnpCZmFOdzk5RUJtaHBob0d0ajhPaGQ4bDZoRm9RMVAwV1VR?oc=5",
+   "k": "마이애미, 논란의 판정과 후반전 열세를 극복하고 대학 미식축구 플레이오프에서 텍사스 테크를 꺾다"
   },
   {
    "s": "BBC",
@@ -112,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "'AI may take jobs, taxes must pay the price'",
-   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/microsoft-ai-ceo-warns-of-massive-job-losses-calls-for-higher-taxes-and-wealth-redistribution/articleshow/136889138.cms",
-   "k": "'AI가 일자리를 빼앗을 수 있으므로 세금이 그 대가를 치러야 합니다'"
+   "t": "Hormuz flows up to 80%, Iranian oil blocked: Rubio",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms",
+   "k": "호르무즈 해협의 유류 수송량 최대 80% 감소, 이란산 석유 수출 차단: 루비오 상원의원"
   },
   {
    "s": "CNN",
@@ -172,15 +178,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
-   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
-   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Rich tourists shun protest-prone Paris",
-   "u": "https://www.bangkokpost.com/business/general/3375260/rich-tourists-shun-protestprone-paris",
-   "k": "부유한 관광객들이 시위가 잦은 파리를 기피하고 있습니다."
+   "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
+   "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
+   "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
   }
  ]
 }
