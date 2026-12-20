@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:07+09:00",
+ "updated": "2026-12-21T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-   "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "k": "상원이 엔비디아 스캔들 속에서 반도체 수출 통제 법안을 승인하고 하원으로 이송"
+   "t": "Anthropic to block Claude from being used to pretrain new AI models",
+   "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
   },
   {
    "s": "CNBC",
@@ -64,9 +63,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Israeli army arrests 63 Palestinians in West Bank raids",
-   "u": "https://www.arabnews.com/middle-east/israeli-army-arrests-63-palestinians-in-west-bank-raids-3017199",
-   "k": "이스라엘군, 요르단강 서안지구 급습에서 팔레스타인인 63명 체포"
+   "t": "Riyadh’s independent path to credible crisis mediation",
+   "u": "https://www.arabnews.com/opinion/riyadhs-independent-path-to-credible-crisis-mediation-3016652"
   },
   {
    "s": "CNA",
@@ -79,12 +77,6 @@
    "t": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
    "u": "https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
    "k": "한때 외면받았던 중국 브랜드가 상하이의 명품 쇼핑몰에서 인기 있는 입점 브랜드로 거듭나다"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Annual healthcare cost of Thai air pollution put at B300bn",
-   "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
-   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
   },
   {
    "s": "Euronews",
@@ -112,9 +104,8 @@
   },
   {
    "s": "CNN",
-   "t": "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWJ1YUZoSzJCZnBKdDM5SlA2U1dSbXB0V1N0ZnN3ei1TSkxzNFJQdkl6SXZFVGpjbGtBdzlTdV9ENzRpajZlVlNoX05iUnFZeTZvOEQtRDJxNGd3bTJqTTFidkgyRjZqRklkTnpOVTRBRl9xTzRwZ1k2OFR5UnE2Sy1nbw?oc=5",
-   "k": "이란 언론, '표적 암살'로 테헤란 인근에서 차량 폭발로 2명 사망 보도"
+   "t": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ?oc=5"
   },
   {
    "s": "BBC",
@@ -130,9 +121,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-   "u": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-   "k": "12월 31일은 더 큰 연방 학자금 대출 자동 이체 할인을 신청할 수 있는 마감일입니다. 할인 혜택을 받는 방법은 다음과 같습니다."
+   "t": "3 big things we're watching in the holiday-shortened trading week ahead",
+   "u": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
   },
   {
    "s": "CNBC",
@@ -166,9 +156,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Lebanon opens northern airport, reopens Syria border crossing to boost trade and travel",
-   "u": "https://www.arabnews.com/middle-east/lebanon-opens-northern-airport-reopens-syria-border-crossing-to-boost-trade-and-travel-3017189",
-   "k": "레바논, 무역 및 여행 활성화를 위해 북부 공항 개항 및 시리아 국경 검문소 재개장"
+   "t": "Israeli army arrests 63 Palestinians in West Bank raids",
+   "u": "https://www.arabnews.com/middle-east/israeli-army-arrests-63-palestinians-in-west-bank-raids-3017199",
+   "k": "이스라엘군, 요르단강 서안지구 급습에서 팔레스타인인 63명 체포"
   },
   {
    "s": "CNA",
@@ -178,9 +168,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
-   "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
-   "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
+   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
+   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
+   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
+  },
+  {
+   "s": "Euronews",
+   "t": "Global gambling industry nears $1 trillion as AI and online betting reshape the market",
+   "u": "https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market",
+   "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
   }
  ]
 }
