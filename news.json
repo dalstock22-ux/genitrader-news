@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:08:00+09:00",
+  "updated": "2026-12-20T14:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "AI 투자 심리 불안 속에서도…고액자산가 원픽은 '삼성전자'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612200998i",
+      "published": "2026-12-20T13:19:37+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"20조 팔더니 또 9조원\"…산타랠리 '이상신호' 포착 [노정동의 어쩌다 투자자]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121893056",
+      "published": "2026-12-20T13:00:02+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"집값 좀 떨어지나 했더니\"…3년 뒤 서울 아파트 '경고등' [얼어붙은 공사판 下]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121891066",
+      "published": "2026-12-20T12:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "3년 새 매출 43% 급감…'명품 제국' 구찌에 무슨 일이",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612200870i",
+      "published": "2026-12-20T11:26:50+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "양양공항 국제선 정기편, 3년 7개월 만에 다시 뜬다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612190334i",
+      "published": "2026-12-20T11:00:04+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'900억달러' 콕 집었지만…트럼프 청구서에서 빠진 5가지",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612190238i",
+      "published": "2026-12-20T10:53:39+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "삼성전자, CES서 세탁건조기 '비스포크 AI 콤보' 신모델 공개",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121901867",
       "published": "2026-12-19T12:04:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"맥도날드 가면 버거킹 와퍼가 13원\"…무신사도 작정했다 [권용훈의 트렌드워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612164610i",
-      "published": "2026-12-19T12:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612190129i",
-      "published": "2026-12-19T11:13:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "홋카이도 규모 7.4 지진…日기상청 \"향후 일주일 주의\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121900507",
-      "published": "2026-12-19T11:01:33+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'매출 49조 증발' 그게 끝이 아니었다…연쇄폐업에 비명 [얼어붙은 공사판上]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121883406",
-      "published": "2026-12-19T10:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261219029800011",
-      "published": "2026-12-19T10:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261219029700530",
-      "published": "2026-12-19T10:23:50+09:00"
     }
   ]
 }
