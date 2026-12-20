@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:15:56+09:00",
+  "updated": "2026-12-20T23:38:03+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,34 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122014467",
+      "published": "2026-12-20T21:23:14+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "건설경기 죽을 판인데…또다른 '반도체 잭팟' 삼성 E&A '훨훨' [분석+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122010427",
+      "published": "2026-12-20T21:00:03+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "우산 든 사람한테 수갑까지…한국계 교사에 총 쏜 美 요원",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122014117",
+      "published": "2026-12-20T20:43:44+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"의원·보좌진 성적 관계 금지\"…美의회 칼 빼들었다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122014237",
+      "published": "2026-12-20T20:21:55+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"(종합)",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261220020051001",
@@ -59,6 +87,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122013141",
       "published": "2026-12-20T19:02:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "양양공항 국제선 3년여 만에 재개…\"강원에 유커 몰려온다\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122012361",
+      "published": "2026-12-20T18:29:31+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "올해 서울에 집 산 사람 48%는 '생애 첫 집'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122012951",
+      "published": "2026-12-20T18:28:35+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121893846",
       "published": "2026-12-19T16:27:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121903517",
-      "published": "2026-12-19T16:25:34+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261219049900053",
-      "published": "2026-12-19T16:18:11+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'라이브러리 바'로 李대통령 안내한 트럼프…격의없는 소통",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121903417",
-      "published": "2026-12-19T16:09:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "장애인 자녀에 5억 증여해도 세금 '0원'…내년엔 10억까지",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612114433i",
-      "published": "2026-12-19T16:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"다니던 회사 폐업했는데\"…잊고 지낸 퇴직연금 받을 수 있을까",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612114789i",
-      "published": "2026-12-19T16:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121902957",
-      "published": "2026-12-19T15:04:07+09:00"
     }
   ]
 }
