@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:08+09:00",
+ "updated": "2026-12-20T14:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-   "u": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-   "k": "‘전쟁 행위’: 암호화폐 거물이 카리브해에 개인 영토를 건설하려는 계획이 분노를 불러일으키는 이유"
+   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
   },
   {
    "s": "MarketWatch",
@@ -93,6 +93,12 @@
    "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
   },
   {
+   "s": "MercoPress",
+   "t": "US renews $20 billion swap line with Argentina through 2027 election",
+   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "Argentina’s unemployment rate hits 8.3%, highest since 2021",
    "u": "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml",
@@ -142,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-   "u": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-   "k": "‘이제 모두가 표적이다’: AI 기반 해킹으로 사이버 보안 기업들이 ‘한계에 도달’"
+   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
   },
   {
    "s": "MarketWatch",
@@ -163,12 +169,6 @@
    "t": "NATO calls on large companies to prepare for war",
    "u": "https://tass.com/world/2238369",
    "k": "NATO, 대기업에 전쟁 대비 준비 촉구"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Israel imposes sweeping movement restrictions across West Bank",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-   "k": "이스라엘, 요르단강 서안 전역에 광범위한 이동 제한 조치 시행"
   },
   {
    "s": "Straits Times",
