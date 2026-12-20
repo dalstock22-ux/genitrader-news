@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-20T13:07+09:00",
+ "updated": "2026-12-20T13:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
-   "k": "A'ja Wilson과 Bam Adebayo가 첫 아이를 기다리고 있다고 발표했습니다."
-  },
   {
    "s": "BBC",
    "t": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -93,6 +87,12 @@
    "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
   },
   {
+   "s": "MercoPress",
+   "t": "US renews $20 billion swap line with Argentina through 2027 election",
+   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "Argentina’s unemployment rate hits 8.3%, highest since 2021",
    "u": "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml",
@@ -106,15 +106,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Tech, startups, sports: BJP eyes wider youth connect",
-   "u": "https://economictimes.indiatimes.com/news/politics-and-nation/tech-startups-sports-bjp-eyes-wider-youth-connect/articleshow/136882989.cms",
-   "k": "기술, 스타트업, 스포츠: BJP, 더 폭넓은 청년층과의 소통 모색"
-  },
-  {
-   "s": "CNN",
-   "t": "Bans, more security appear to stifle French demonstrations",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGo2MXVUbTJqVDFkZlF5TzhteFY0WDFUOUxvdkJKMnlTaFpXX2Jia25kekF3MUJkbU9oaThPSDVCYzJIbmprUVB5RnY3UWlxdmlabHFzd0VNcF91Y0ZfdFdFNnJRWTdBYVFDdktoMEU1eV9EQmJuaGozTUctNk9jYm4wM29GZlBaNThLZlJMZU02WGRsZEZjS005dVh6ZUFjbTg0MXFnbw?oc=5",
-   "k": "시위 금지령과 보안 강화로 프랑스 시위가 진정되는 듯"
+   "t": "'AI may take jobs, taxes must pay the price'",
+   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/microsoft-ai-ceo-warns-of-massive-job-losses-calls-for-higher-taxes-and-wealth-redistribution/articleshow/136889138.cms"
   },
   {
    "s": "BBC",
@@ -181,6 +174,12 @@
    "t": "Rich tourists shun protest-prone Paris",
    "u": "https://www.bangkokpost.com/business/general/3375260/rich-tourists-shun-protestprone-paris",
    "k": "부유한 관광객들이 시위가 잦은 파리를 기피하고 있습니다."
+  },
+  {
+   "s": "Euronews",
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+   "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
+   "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   }
  ]
 }
