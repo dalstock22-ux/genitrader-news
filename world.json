@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:38+09:00",
+ "updated": "2026-12-20T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -30,19 +30,19 @@
    "s": "CNBC",
    "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "k": "마두로 대통령 체포 시도 사건과 관련한 Polymarket 베팅 사안에서 전자 통신 사기 혐의로 유죄 판결을 받은 미국 군인"
+   "k": "마두로 습격 사건과 관련한 Polymarket 베팅 사건에서 전자 통신 사기로 유죄 판결을 받은 미국 군인"
   },
   {
    "s": "Guardian",
-   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
+   "t": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+   "k": "‘이상하다고 생각합니다’: 지연 보상 불일치로 인해 불만을 느끼는 철도 승객들"
   },
   {
    "s": "MarketWatch",
    "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "제 아들이 소송에서 30만 달러의 합의금을 받게 됩니다. IRS(미국 국세청)로부터 이 금액을 어떻게 보호할 수 있을까요?"
+   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 됩니다. 그가 세금을 최소화할 수 있는 방법은 무엇일까요?"
   },
   {
    "s": "Moscow Times",
@@ -54,7 +54,7 @@
    "s": "TASS",
    "t": "Russian oil supplies to China rise by 17.5% in January-November",
    "u": "https://tass.com/economy/2238435",
-   "k": "1~11월 러시아의 중국산 석유 공급량 17.5% 증가"
+   "k": "1~11월 러시아의 중국 석유 공급량 17.5% 증가"
   },
   {
    "s": "Al Jazeera",
@@ -72,7 +72,7 @@
    "s": "CNA",
    "t": "China taps more copper concentrate from Russia even as total imports fall",
    "u": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
-   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 동 정광 수입량 확대"
+   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 구리 정광 수입량 확대"
   },
   {
    "s": "Straits Times",
@@ -84,13 +84,19 @@
    "s": "Bangkok Post",
    "t": "Annual healthcare cost of Thai air pollution put at B300bn",
    "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
-   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
+   "k": "태국 대기 오염으로 인한 연간 의료비 3천억 바트 추정"
   },
   {
    "s": "Euronews",
    "t": "Global gambling industry nears $1 trillion as AI and online betting reshape the market",
    "u": "https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market",
    "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
+  },
+  {
+   "s": "MercoPress",
+   "t": "US renews $20 billion swap line with Argentina through 2027 election",
+   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,7 +114,7 @@
    "s": "Economic Times",
    "t": "Hormuz flows up to 80%, Iranian oil blocked: Rubio",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms",
-   "k": "호르무즈 해협의 유류 수송량 최대 80% 감소, 이란산 석유 수출 차단: 루비오 상원의원"
+   "k": "호르무즈 해협의 유조선 통행량이 최대 80%까지 증가, 이란산 석유 운송 차단: 루비오 상원의원"
   },
   {
    "s": "CNN",
@@ -132,7 +138,7 @@
    "s": "CNBC",
    "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "k": "콘솔 전용 GTA VI 불법 복제 버전이 AI 덕분에 PC에서 실행되는 방법"
+   "k": "GTA VI의 콘솔 전용 불법 버전이 AI 덕분에 PC에서 실행되는 방법"
   },
   {
    "s": "CNBC",
@@ -142,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-   "u": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "k": "리나 칸, 블루 웨이브가 소비자 보호를 구할 수 있는지에 대해: ‘기업의 약탈이 통제되지 않고 있습니다’"
+   "t": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+   "u": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+   "k": "셀라필드 핵폐기물 매립지 정화 비용이 1년 만에 400억 파운드로 급증했습니다."
   },
   {
    "s": "MarketWatch",
@@ -168,19 +174,13 @@
    "s": "CNA",
    "t": "French prosecutors put Credit Mutuel Arkea cyber heist at €220 million, Les Echos reports",
    "u": "https://www.channelnewsasia.com/business/french-prosecutors-put-credit-mutuel-arkea-cyber-heist-eur220-million-les-echos-reports-6727856",
-   "k": "프랑스 검찰, 크레디 뮤투엘 아르케아(Credit Mutuel Arkea) 사이버 절도 피해액을 2억 2천만 유로로 추정 - 레제코(Les Echos) 보도"
+   "k": "프랑스 검찰, 크레디트 뮤투엘 아르케아(Credit Mutuel Arkea) 사이버 절도 피해액을 2억 2천만 유로로 추정 - 레제코(Les Echos) 보도"
   },
   {
    "s": "Straits Times",
    "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
    "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
    "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Rich tourists shun protest-prone Paris",
-   "u": "https://www.bangkokpost.com/business/general/3375260/rich-tourists-shun-protestprone-paris",
-   "k": "부유한 관광객들이 시위가 잦은 파리를 기피하고 있습니다."
   }
  ]
 }
