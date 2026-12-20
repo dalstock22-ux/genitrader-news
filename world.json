@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:38+09:00",
+ "updated": "2026-12-20T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -57,12 +57,6 @@
    "k": "러시아 여자 대표팀, EU 제재로 인해 수구 월드컵 대회에서 제외"
   },
   {
-   "s": "TASS",
-   "t": "NATO calls on large companies to prepare for war",
-   "u": "https://tass.com/world/2238369",
-   "k": "NATO, 대기업에 전쟁 대비 준비 촉구"
-  },
-  {
    "s": "Al Jazeera",
    "t": "Police fire tear gas as anti-government protests sweep France",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
-   "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
-   "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
+   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
+   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
+   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
   },
   {
    "s": "Bangkok Post",
@@ -165,12 +159,6 @@
    "k": "소식통에 따르면 러시아 정유 산업은 여전히 포스트소비에트 시대 최저 수준을 유지하고 있다고 합니다."
   },
   {
-   "s": "TASS",
-   "t": "New Congress to investigate circumstances of start of war with Iran — senator",
-   "u": "https://tass.com/world/2238361",
-   "k": "새로운 의회가 이란과의 전쟁 개시 상황을 조사할 예정 — 상원의원"
-  },
-  {
    "s": "Al Jazeera",
    "t": "Israel imposes sweeping movement restrictions across West Bank",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
@@ -181,6 +169,18 @@
    "t": "Military tightens West Bank closures as settler violence continues",
    "u": "https://www.arabnews.com/middle-east/military-tightens-west-bank-closures-as-settler-violence-continues-3017099",
    "k": "정착민 폭력 사태가 계속되면서 군이 서안지구 봉쇄를 강화하다"
+  },
+  {
+   "s": "Straits Times",
+   "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
+   "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
+   "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Rich tourists shun protest-prone Paris",
+   "u": "https://www.bangkokpost.com/business/general/3375260/rich-tourists-shun-protestprone-paris",
+   "k": "부유한 관광객들이 시위가 잦은 파리를 기피하고 있습니다."
   }
  ]
 }
