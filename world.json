@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:08+09:00",
+ "updated": "2026-12-20T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "u": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-   "k": "시장 폭락에서 반등까지: 월스트리트의 격동적인 주식 시장 한 주를 헤쳐나간 방법"
+   "t": "New Berkshire buys push its Delta stake above 10%",
+   "u": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+   "k": "버크셔 해서웨이의 신규 매수로 델타항공 지분 10% 초과"
   },
   {
    "s": "CNBC",
@@ -59,18 +59,20 @@
   {
    "s": "TASS",
    "t": "Ukrainian forces attack LPR energy infrastructure again, around 40,000 without power",
-   "u": "https://tass.com/emergencies/2238481"
+   "u": "https://tass.com/emergencies/2238481",
+   "k": "우크라이나군, 루간스크 인민공화국(LPR) 에너지 인프라를 다시 공격, 약 4만 명 정전 피해"
   },
   {
    "s": "Al Jazeera",
-   "t": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-   "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "k": "사우디아라비아 주도 연합군, 후티족 드론이 제다 가스 시설을 공격했다고 밝혀"
+   "t": "How severe is Iran’s energy crisis as winter sets in?",
+   "u": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+   "k": "겨울이 다가오면서 이란의 에너지 위기는 얼마나 심각한가요?"
   },
   {
    "s": "Arab News",
-   "t": "Oman’s inflation cools to 2.5% as food prices climb",
-   "u": "https://www.arabnews.com/business/omans-inflation-cools-to-25-as-food-prices-climb-3017161"
+   "t": "Qatar sets 50% national employment target for banking sector by 2030",
+   "u": "https://www.arabnews.com/business/qatar-sets-50-national-employment-target-for-banking-sector-by-2030-3017152",
+   "k": "카타르, 2030년까지 은행 부문 국민 고용률 50% 목표 설정"
   },
   {
    "s": "CNA",
@@ -93,7 +95,8 @@
   {
    "s": "Euronews",
    "t": "Egypt builds new trade route across Sinai to link Europe with Jordan, Iraq and Syria",
-   "u": "https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria"
+   "u": "https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria",
+   "k": "이집트, 유럽과 요르단, 이라크, 시리아를 연결하는 시나이 반도 횡단 신규 무역로 건설"
   },
   {
    "s": "MercoPress",
@@ -122,7 +125,8 @@
   {
    "s": "CNN",
    "t": "Grizzly country is growing. Can humans adapt?",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONHY1d3d4cC12QkwxaVpFUzJabTBUT21pWEZiSGpPTk1wSlNrWlVwbVNQX2wwU0tlRm41Q2hJNkltUTFVOXNYM3JGcTQ1NnFObWtvQ2kwRndzOE0xSEttVTVPSkQwMTZ3cDhCTDhXZTdjMnJWdjh6Q1Nab3FCbzlFSFpzSWJ0dw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONHY1d3d4cC12QkwxaVpFUzJabTBUT21pWEZiSGpPTk1wSlNrWlVwbVNQX2wwU0tlRm41Q2hJNkltUTFVOXNYM3JGcTQ1NnFObWtvQ2kwRndzOE0xSEttVTVPSkQwMTZ3cDhCTDhXZTdjMnJWdjh6Q1Nab3FCbzlFSFpzSWJ0dw?oc=5",
+   "k": "그리즐리곰의 서식지가 확대되고 있습니다. 인간은 이에 적응할 수 있을까요?"
   },
   {
    "s": "BBC",
@@ -138,9 +142,9 @@
   },
   {
    "s": "CNBC",
-   "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "k": "콘솔 전용 GTA VI 불법 복제 버전이 AI 덕분에 PC에서 실행되는 방법"
+   "t": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "u": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "k": "시장 폭락에서 반등까지: 월스트리트의 격동적인 주식 시장 한 주를 헤쳐나간 방법"
   },
   {
    "s": "CNBC",
@@ -163,19 +167,20 @@
   {
    "s": "TASS",
    "t": "Houthis launch drone attack on gas company in Saudi city of Jeddah",
-   "u": "https://tass.com/world/2238479"
+   "u": "https://tass.com/world/2238479",
+   "k": "후티 반군, 사우디아라비아 제다시에 위치한 가스 회사에 드론 공격 가해"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "k": "사우디아라비아 주도 연합군, 후티족 드론이 제다 가스 시설을 공격했다고 밝혀"
   },
   {
    "s": "Arab News",
-   "t": "Navigating rising interest rates in Saudi Arabia",
-   "u": "https://www.arabnews.com/business/navigating-rising-interest-rates-in-saudi-arabia-3017167",
-   "k": "사우디아라비아의 금리 인상에 대처하는 방법"
-  },
-  {
-   "s": "CNA",
-   "t": "China taps more copper concentrate from Russia even as total imports fall",
-   "u": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
-   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 동 정광 수입량 확대"
+   "t": "Oman’s inflation cools to 2.5% as food prices climb",
+   "u": "https://www.arabnews.com/business/omans-inflation-cools-to-25-as-food-prices-climb-3017161",
+   "k": "식품 가격 상승에도 불구하고 오만의 인플레이션이 2.5%로 하락"
   }
  ]
 }
