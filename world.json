@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-21T05:08+09:00",
+ "updated": "2026-12-21T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "He lost everything betting on sports — except for VIP perks at DraftKings",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZF9qUUJsMTBHV0Y2NEhVUzZoejE2emdMOVJNYUdibHoyZkhxcTBkOFN0UFl1NXFpMk1YTmRITWFBdEJjQ29ZRER3RnpTcXB0WDR6OEdGOXZMVjlta1BKS1Zoc1llTEZoQVM4aGRzU2lvYTBRYkpPSkdSU0xhUQ?oc=5",
-   "k": "그는 DraftKings의 VIP 혜택을 제외하고 스포츠 베팅으로 모든 것을 잃었습니다."
-  },
   {
    "s": "CNN",
    "t": "Benihana is betting people want its food — without the show",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "k": "상원이 엔비디아 스캔들 속에서 반도체 수출 통제 법안을 승인하고 하원으로 이송"
+   "t": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+   "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "k": "SpaceX, 역대 최대 규모의 로켓인 스타십의 새로운 시험 비행 준비"
   },
   {
    "s": "CNBC",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "u": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "k": "이스라엘이 점령 중인 서안지구에서 60명 이상의 팔레스타인인이 체포됨"
+   "t": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "k": "이란의 새로운 석유부 장관 하미드 보바르드는 누구인가?"
   },
   {
    "s": "Arab News",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic to block Claude from being used to pretrain new AI models",
-   "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "k": "Anthropic, Claude가 새로운 AI 모델 사전 학습에 사용되는 것을 차단"
+   "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "k": "상원이 엔비디아 스캔들 속에서 반도체 수출 통제 법안을 승인하고 하원으로 이송"
   },
   {
    "s": "CNBC",
@@ -166,9 +160,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Fire kills furniture factory workers in India",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-   "k": "인도 가구 공장 화재로 근로자 사망"
+   "t": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "u": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+   "k": "미 상원, 국방 정책 예산안 통과 실패로 65년 연속 통과 기록 중단 가능성"
   },
   {
    "s": "Arab News",
@@ -181,6 +175,12 @@
    "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
    "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
    "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Rich tourists shun protest-prone Paris",
+   "u": "https://www.bangkokpost.com/business/general/3375260/rich-tourists-shun-protestprone-paris",
+   "k": "부유한 관광객들이 시위가 잦은 파리를 기피하고 있습니다."
   }
  ]
 }
