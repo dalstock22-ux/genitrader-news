@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-20T20:40+09:00",
+ "updated": "2026-12-20T21:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "‘Is this even a real company?’: The little-known shippers behind your late packages",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5",
-   "k": "‘이게 진짜 회사이긴 한가요?’: 배송이 늦은 택배의 배후에 있는 잘 알려지지 않은 배송업체"
+   "k": "‘이게 진짜 회사이긴 한가요?’: 늦게 배송되는 택배와 알쏭달쏫한 알림의 배후에 있는 잘 알려지지 않은 배송업체"
   },
   {
    "s": "CNN",
    "t": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
-   "k": "세르비아, 러시아의 개입설이 제기되는 가운데 공장 폭발 사건 조사에 국제적 지원 요청"
+   "k": "세르비아, 러시아 개입설 속 공장 폭발 사고 조사에 국제적 지원 요청"
   },
   {
    "s": "BBC",
    "t": "Iran bans sale of GTA 6 over violence and nudity",
    "u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
-   "k": "이란, 폭력과 노출 탓에 GTA 6 판매 금지"
+   "k": "이란, 폭력 및 나체 묘사로 GTA 6 판매 금지"
   },
   {
    "s": "BBC",
@@ -36,19 +36,19 @@
    "s": "CNBC",
    "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "k": "마두로 습격 사건과 관련한 Polymarket 베팅 사건에서 전자 통신 사기로 유죄 판결을 받은 미국 군인"
+   "k": "마두로 대통령 체포 시도 사건과 관련한 Polymarket 베팅 사안에서 전자 통신 사기 혐의로 유죄 판결을 받은 미국 군인"
   },
   {
    "s": "Guardian",
-   "t": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
-   "u": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
-   "k": "‘급성장 중’: 철도 서비스가 중단되면서 이번 크리스마스에는 고속버스 여행이 각광받을 전망"
+   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
   },
   {
    "s": "MarketWatch",
    "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "k": "‘우리는 비용이 많이 드는 실수를 피하고 싶습니다’: 제 아들이 소송을 통해 30만 달러를 받게 됩니다. 그가 세금을 최소화할 수 있는 방법은 무엇일까요?"
+   "k": "제 아들이 소송에서 30만 달러의 합의금을 받게 됩니다. IRS(미국 국세청)로부터 이 금액을 어떻게 보호할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,8 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s public debt situation has passed point of no return",
-   "u": "https://tass.com/economy/2238469",
-   "k": "우크라이나의 공공 부채 상황은 돌이킬 수 없는 지점을 넘어섰다."
+   "t": "Ukrainian forces attack LPR energy infrastructure again, around 40,000 without power",
+   "u": "https://tass.com/emergencies/2238481"
   },
   {
    "s": "Al Jazeera",
@@ -70,15 +69,14 @@
   },
   {
    "s": "Arab News",
-   "t": "Navigating rising interest rates in Saudi Arabia",
-   "u": "https://www.arabnews.com/business/navigating-rising-interest-rates-in-saudi-arabia-3017167",
-   "k": "사우디아라비아의 금리 인상에 대처하기"
+   "t": "Oman’s inflation cools to 2.5% as food prices climb",
+   "u": "https://www.arabnews.com/business/omans-inflation-cools-to-25-as-food-prices-climb-3017161"
   },
   {
    "s": "CNA",
    "t": "Police investigating suspected AI-generated image of cyclists protesting along Tanah Merah Coast Road",
    "u": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851",
-   "k": "경찰, 타나 메라 해안 도로에서 시위하는 자전거 타는 사람들의 AI 생성 의심 이미지 수사"
+   "k": "경찰, 타나 메라 해안 도로에서 시위하는 자전거 이용자들의 AI 생성 의심 이미지를 조사 중"
   },
   {
    "s": "Straits Times",
@@ -90,13 +88,18 @@
    "s": "Bangkok Post",
    "t": "Annual healthcare cost of Thai air pollution put at B300bn",
    "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
-   "k": "태국 대기 오염으로 인한 연간 의료비 3천억 바트 추정"
+   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
   },
   {
    "s": "Euronews",
-   "t": "Global gambling industry nears $1 trillion as AI and online betting reshape the market",
-   "u": "https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market",
-   "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
+   "t": "Egypt builds new trade route across Sinai to link Europe with Jordan, Iraq and Syria",
+   "u": "https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria"
+  },
+  {
+   "s": "MercoPress",
+   "t": "US renews $20 billion swap line with Argentina through 2027 election",
+   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
   },
   {
    "s": "Buenos Aires Times",
@@ -114,13 +117,12 @@
    "s": "Economic Times",
    "t": "Cong opposes raising foreign investment cap in PSBs",
    "u": "https://economictimes.indiatimes.com/news/politics-and-nation/congress-to-oppose-bill-raising-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/136893328.cms",
-   "k": "공공부문 은행(PSB)에 대한 외국인 투자 한도 상향에 반대하는 의회"
+   "k": "공공부문은행(PSB)의 외국인 투자 한도 상향에 반대하는 의회"
   },
   {
    "s": "CNN",
-   "t": "Netanyahu takes campaign against Eisenkot’s new government to the streets",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0hIaW15dWlvY1I0VnNFeGtIeTNNbUdWSjNsX1JoR3RrbURkcVB5LUpkcWlNMzZHOTVKeGJ5dkE0NDFzenJ4ckdxVzJXWWFXRjVpVW1jNTJaSU4tRm81V3FET0d6Ui0xVE9SNXlxZm5tc2R6UzJ6Qm9OLXRSX0ozX3hFSjVqcUZYTllzc3VJMnhNcW9FRmFxWVo4eGs3WEpfT0R0M291ZWw?oc=5",
-   "k": "네타냐후, 아이젠코트의 새 정부에 대한 반대 운동을 거리로 옮기다"
+   "t": "Grizzly country is growing. Can humans adapt?",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONHY1d3d4cC12QkwxaVpFUzJabTBUT21pWEZiSGpPTk1wSlNrWlVwbVNQX2wwU0tlRm41Q2hJNkltUTFVOXNYM3JGcTQ1NnFObWtvQ2kwRndzOE0xSEttVTVPSkQwMTZ3cDhCTDhXZTdjMnJWdjh6Q1Nab3FCbzlFSFpzSWJ0dw?oc=5"
   },
   {
    "s": "BBC",
@@ -138,19 +140,13 @@
    "s": "CNBC",
    "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "k": "GTA VI의 콘솔 전용 불법 버전이 AI 덕분에 PC에서 실행되는 방법"
+   "k": "콘솔 전용 GTA VI 불법 복제 버전이 AI 덕분에 PC에서 실행되는 방법"
   },
   {
    "s": "CNBC",
    "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
    "k": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락"
-  },
-  {
-   "s": "Guardian",
-   "t": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
-   "k": "‘이상하다고 생각합니다’: 지연 보상 불일치로 인해 불만을 느끼는 철도 승객들"
   },
   {
    "s": "MarketWatch",
@@ -166,21 +162,20 @@
   },
   {
    "s": "TASS",
-   "t": "Gas reserves in European storage facilities fall below 56%",
-   "u": "https://tass.com/economy/2238467",
-   "k": "유럽 가스 저장 시설의 가스 비축량, 56% 미만으로 하락"
+   "t": "Houthis launch drone attack on gas company in Saudi city of Jeddah",
+   "u": "https://tass.com/world/2238479"
   },
   {
    "s": "Arab News",
-   "t": "Jazan business forum concludes with 44 cooperation agreements",
-   "u": "https://www.arabnews.com/business/jazan-business-forum-concludes-with-44-cooperation-agreements-3017150",
-   "k": "자잔 비즈니스 포럼, 44건의 협력 협정 체결하며 마무리"
+   "t": "Navigating rising interest rates in Saudi Arabia",
+   "u": "https://www.arabnews.com/business/navigating-rising-interest-rates-in-saudi-arabia-3017167",
+   "k": "사우디아라비아의 금리 인상에 대처하는 방법"
   },
   {
    "s": "CNA",
    "t": "China taps more copper concentrate from Russia even as total imports fall",
    "u": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
-   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 구리 정광 수입량 확대"
+   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 동 정광 수입량 확대"
   }
  ]
 }
