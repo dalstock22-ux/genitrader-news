@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:07+09:00",
+ "updated": "2026-12-20T11:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
    "k": "A'ja Wilson과 Bam Adebayo가 첫 아이를 기다리고 있다고 발표했습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Bans, more security appear to stifle French demonstrations",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGo2MXVUbTJqVDFkZlF5TzhteFY0WDFUOUxvdkJKMnlTaFpXX2Jia25kekF3MUJkbU9oaThPSDVCYzJIbmprUVB5RnY3UWlxdmlabHFzd0VNcF91Y0ZfdFdFNnJRWTdBYVFDdktoMEU1eV9EQmJuaGozTUctNk9jYm4wM29GZlBaNThLZlJMZU02WGRsZEZjS005dVh6ZUFjbTg0MXFnbw?oc=5",
-   "k": "시위 금지령과 보안 강화로 프랑스 시위가 진정되는 듯"
   },
   {
    "s": "BBC",
@@ -99,12 +93,6 @@
    "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
   },
   {
-   "s": "MercoPress",
-   "t": "US renews $20 billion swap line with Argentina through 2027 election",
-   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "Argentina’s unemployment rate hits 8.3%, highest since 2021",
    "u": "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml",
@@ -124,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "‘Dunesday’ on track to smash box office records",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmZkdOazFaNW5SMXg3NjdtYTNObzBGdXhpcVB0MUQyWV9DYVoteVd4b0czQl95QjhzRGh5NFF2cW90MjBRaW1jVVh1N2ltbDExN00zdGZRZVpVYzJHa2xyMU5yYjlCVk1pc2dacURjRWhfRExQTWlaTWZkT2xzXzQ?oc=5",
-   "k": "'듄스데이(Dunesday)', 박스오피스 기록을 경신할 전망"
+   "t": "Bans, more security appear to stifle French demonstrations",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGo2MXVUbTJqVDFkZlF5TzhteFY0WDFUOUxvdkJKMnlTaFpXX2Jia25kekF3MUJkbU9oaThPSDVCYzJIbmprUVB5RnY3UWlxdmlabHFzd0VNcF91Y0ZfdFdFNnJRWTdBYVFDdktoMEU1eV9EQmJuaGozTUctNk9jYm4wM29GZlBaNThLZlJMZU02WGRsZEZjS005dVh6ZUFjbTg0MXFnbw?oc=5",
+   "k": "시위 금지령과 보안 강화로 프랑스 시위가 진정되는 듯"
   },
   {
    "s": "BBC",
@@ -178,9 +166,21 @@
   },
   {
    "s": "Straits Times",
-   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
-   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
-   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
+   "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
+   "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
+   "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Rich tourists shun protest-prone Paris",
+   "u": "https://www.bangkokpost.com/business/general/3375260/rich-tourists-shun-protestprone-paris",
+   "k": "부유한 관광객들이 시위가 잦은 파리를 기피하고 있습니다."
+  },
+  {
+   "s": "Euronews",
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+   "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
+   "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   }
  ]
 }
