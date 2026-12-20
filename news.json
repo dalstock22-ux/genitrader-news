@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:38:00+09:00",
+  "updated": "2026-12-21T05:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -236,11 +236,25 @@
       "published": "2026-12-20T18:20:18+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "글로벌 D램 시장 규모 내년 첫 1조달러 돌파하나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122013171",
+      "published": "2026-12-20T18:20:11+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "日 금리 뛰자 뒤집힌 '엔캐리'…달러 빌려 엔화로 바꾼다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122013121",
       "published": "2026-12-20T18:20:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'내 삼전닉스 어쩌나'…중국 잡겠다며 美서 나온 초강수",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122013181",
+      "published": "2026-12-20T18:19:59+09:00"
     },
     {
       "category": "부동산",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122011527",
       "published": "2026-12-20T17:08:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220042700003",
-      "published": "2026-12-20T17:04:13+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'일왕 외동딸' 아이코도 왕이 될 수 없다…日서 불붙은 논쟁",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122011227",
-      "published": "2026-12-20T16:23:37+09:00"
     }
   ]
 }
