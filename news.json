@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:38:03+09:00",
+  "updated": "2026-12-21T01:38:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -61,6 +61,13 @@
       "published": "2026-12-20T21:00:03+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612201437i",
+      "published": "2026-12-20T20:55:22+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "우산 든 사람한테 수갑까지…한국계 교사에 총 쏜 美 요원",
       "source": "한국경제",
@@ -76,6 +83,13 @@
     },
     {
       "category": "경제·증시",
+      "title": "정부, 초광역특구 추진 논의…주 52시간제 특례 등 쟁점",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261220053000002",
+      "published": "2026-12-20T20:15:54+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"(종합)",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261220020051001",
@@ -87,6 +101,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122013141",
       "published": "2026-12-20T19:02:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "9세 소년이 뽑은 카드 한 장…28년 뒤 '75억'에 팔렸다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122013417",
+      "published": "2026-12-20T18:47:22+09:00"
     },
     {
       "category": "부동산",
@@ -118,10 +139,31 @@
     },
     {
       "category": "해외시장",
+      "title": "유엔 사무총장 공석…65년만에 대행 체제",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122013111",
+      "published": "2026-12-20T18:21:03+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "日 금리 뛰자 뒤집힌 '엔캐리'…달러 빌려 엔화로 바꾼다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122013121",
       "published": "2026-12-20T18:20:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "현대건설, 파푸아뉴기니서 2.1조 LNG 프로젝트 수주",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122012481",
+      "published": "2026-12-20T18:18:32+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "노도강 집주인들 앞다퉈 집 파는데…강남은 '뜻밖의 선택'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122012921",
+      "published": "2026-12-20T17:46:24+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026121904387",
       "published": "2026-12-19T19:52:45+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "293억 빌딩이 1100억 됐다…이승엽 17년 만에 '대박' [집코노미-핫!부동산]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121904257",
-      "published": "2026-12-19T19:07:25+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"왜 저런 집을 사냐\" 비웃음 샀는데…임하룡 '125억 잭팟' [집코노미-핫!부동산]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121904187",
-      "published": "2026-12-19T18:41:44+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "비트코인 폭락에 투자자 '비명'…평가손실 538조 넘었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121904007",
-      "published": "2026-12-19T18:04:28+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한국서 236억어치 팔았다…독일서 건너온 신발의 정체 [권용훈의 트렌드워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612164824i",
-      "published": "2026-12-19T18:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261219050600002",
-      "published": "2026-12-19T16:28:44+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121893846",
-      "published": "2026-12-19T16:27:00+09:00"
     }
   ]
 }
