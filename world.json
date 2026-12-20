@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:08+09:00",
+ "updated": "2026-12-21T06:29+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -77,7 +77,8 @@
   {
    "s": "Straits Times",
    "t": "askST Jobs: Can I decline an exit interview with HR?",
-   "u": "https://www.straitstimes.com/business/askst-jobs-can-i-decline-an-exit-interview-with-hr"
+   "u": "https://www.straitstimes.com/business/askst-jobs-can-i-decline-an-exit-interview-with-hr",
+   "k": "askST 채용: HR과의 퇴사 면담을 거절할 수 있나요?"
   },
   {
    "s": "Bangkok Post",
@@ -172,7 +173,8 @@
   {
    "s": "Straits Times",
    "t": "Singapore’s F&B squeeze has not curbed some players’ appetite for expansion",
-   "u": "https://www.straitstimes.com/business/singapores-fb-squeeze-has-not-curbed-some-players-appetite-for-expansion"
+   "u": "https://www.straitstimes.com/business/singapores-fb-squeeze-has-not-curbed-some-players-appetite-for-expansion",
+   "k": "싱가포르의 식음료 업계 침체에도 불구하고 일부 기업의 사업 확장 의지는 꺾이지 않았습니다."
   },
   {
    "s": "Bangkok Post",
