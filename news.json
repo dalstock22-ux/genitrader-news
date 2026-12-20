@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:38:06+09:00",
+  "updated": "2026-12-21T04:08:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -194,6 +194,20 @@
       "published": "2026-12-20T18:27:00+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "쪼그라든 대주주 의결권…국민연금 입김 더 세질 수도",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122013041",
+      "published": "2026-12-20T18:26:56+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "국힘 필리버스터 예고…일몰 법안 비상",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122012401",
+      "published": "2026-12-20T18:24:06+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "유엔 사무총장 공석…65년만에 대행 체제",
       "source": "한국경제",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612201084i",
       "published": "2026-12-20T15:33:07+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "중국 옷 입고 30분씩 기다린다는데…20대들 몰린 '이곳'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122010787",
-      "published": "2026-12-20T15:26:49+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "한겨울 러시아산 LNG 끊는 EU…미국·중국은 '반사이익'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612200850i",
-      "published": "2026-12-20T15:20:05+09:00"
     }
   ]
 }
