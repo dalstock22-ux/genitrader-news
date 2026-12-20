@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-20T20:08+09:00",
+ "updated": "2026-12-20T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "‘Is this even a real company?’: The little-known shippers behind your late packages and mysterious notifications",
+   "t": "‘Is this even a real company?’: The little-known shippers behind your late packages",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5",
    "k": "‘이게 진짜 회사이긴 한가요?’: 늦게 배송되는 택배와 알쏭달쏫한 알림의 배후에 있는 잘 알려지지 않은 배송업체"
   },
   {
    "s": "CNN",
-   "t": "Netanyahu takes campaign against Eisenkot’s new government to the streets",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0hIaW15dWlvY1I0VnNFeGtIeTNNbUdWSjNsX1JoR3RrbURkcVB5LUpkcWlNMzZHOTVKeGJ5dkE0NDFzenJ4ckdxVzJXWWFXRjVpVW1jNTJaSU4tRm81V3FET0d6Ui0xVE9SNXlxZm5tc2R6UzJ6Qm9OLXRSX0ozX3hFSjVqcUZYTllzc3VJMnhNcW9FRmFxWVo4eGs3WEpfT0R0M291ZWw?oc=5",
-   "k": "네타냐후, 아이젠코트의 새 정부에 대한 반대 캠페인을 거리로 가져가다"
+   "t": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
+   "k": "세르비아, 러시아 개입설 속 공장 폭발 사고 조사에 국제적 지원 요청"
   },
   {
    "s": "BBC",
@@ -70,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi justice minister launches AI tools, digital legal library",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-justice-minister-launches-ai-tools-digital-legal-library-3017151",
-   "k": "사우디아라비아 법무부 장관, AI 도구 및 디지털 법률 도서관 개시"
+   "t": "Navigating rising interest rates in Saudi Arabia",
+   "u": "https://www.arabnews.com/business/navigating-rising-interest-rates-in-saudi-arabia-3017167",
+   "k": "사우디아라비아의 금리 인상에 대처하는 방법"
   },
   {
    "s": "CNA",
@@ -99,12 +99,6 @@
    "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
   },
   {
-   "s": "MercoPress",
-   "t": "US renews $20 billion swap line with Argentina through 2027 election",
-   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "Argentina’s unemployment rate hits 8.3%, highest since 2021",
    "u": "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml",
@@ -124,15 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Nightmare before Christmas as cyberhack hits major grocery chain",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOG9HTmZmOTBPNzBlM3JGOHJCOWt2TkUxb3daNzA2X0F0b2xqTms4MlJEMUs5cl9wal9rUUlvVlFvWjNPajFxY2hlTWJYOHNDR2tMWTZBWHg4YzhZdFozOTRXa3hQb2RtZEVHX3RndkMxbnRWZlI2UlQ5ZjRaLTI0c1Iwd1JVZDRuWW1lNjFaMHRiN19M?oc=5",
-   "k": "대형 식료품 체인에 사이버 해킹이 발생하면서 크리스마스 전 악몽이 현실이 되다"
-  },
-  {
-   "s": "CNN",
-   "t": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
-   "k": "A'ja Wilson과 Bam Adebayo가 첫 아이를 기다리고 있다고 발표했습니다."
+   "t": "Netanyahu takes campaign against Eisenkot’s new government to the streets",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0hIaW15dWlvY1I0VnNFeGtIeTNNbUdWSjNsX1JoR3RrbURkcVB5LUpkcWlNMzZHOTVKeGJ5dkE0NDFzenJ4ckdxVzJXWWFXRjVpVW1jNTJaSU4tRm81V3FET0d6Ui0xVE9SNXlxZm5tc2R6UzJ6Qm9OLXRSX0ozX3hFSjVqcUZYTllzc3VJMnhNcW9FRmFxWVo4eGs3WEpfT0R0M291ZWw?oc=5",
+   "k": "네타냐후, 아이젠코트의 새 정부에 대한 반대 캠페인을 거리로 가져가다"
   },
   {
    "s": "BBC",
@@ -178,9 +166,21 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi business revenues jump 18.2% in October on mining gains",
-   "u": "https://www.arabnews.com/business/saudi-business-revenues-jump-182-in-october-on-mining-gains-3017146",
-   "k": "사우디아라비아 기업 매출, 광업 부문 호조에 힘입어 10월 18.2% 급증"
+   "t": "Jazan business forum concludes with 44 cooperation agreements",
+   "u": "https://www.arabnews.com/business/jazan-business-forum-concludes-with-44-cooperation-agreements-3017150",
+   "k": "자잔 비즈니스 포럼, 44건의 협력 협정 체결하며 마무리"
+  },
+  {
+   "s": "CNA",
+   "t": "China taps more copper concentrate from Russia even as total imports fall",
+   "u": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
+   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 동 정광 수입량 확대"
+  },
+  {
+   "s": "Straits Times",
+   "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
+   "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
+   "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
   }
  ]
 }
