@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:08:05+09:00",
+  "updated": "2026-12-20T10:08:00+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "삼성전자, CES서 세탁건조기 '비스포크 AI 콤보' 신모델 공개",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261220011300003",
+      "published": "2026-12-20T10:00:06+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "서울 제치고 타이베이 1위…日연말연시 해외여행지 지각변동",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612200743i",
+      "published": "2026-12-20T09:16:45+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'은둔의 로봇 강자' 화낙도 달라졌다…日 증시 밸류업 확산",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612200709i",
+      "published": "2026-12-20T09:04:15+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "자금 해외서 끌어오는 日 기업…외화채 발행액 국내채의 1.5배",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612200704i",
+      "published": "2026-12-20T08:51:35+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "토허구역 6개월 더…전셋집 귀해지고 월세 부담 커질까",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261219029700530",
       "published": "2026-12-19T10:23:50+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612189036i",
-      "published": "2026-12-19T10:00:03+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "책상 50개 깐 브린, 4.5m에 연구진 모은 저커버그…빅테크의 '창업자 모드' [김인엽의 AI 프런티어]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612199868i",
-      "published": "2026-12-19T10:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218177800002",
-      "published": "2026-12-19T09:31:55+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"저력 믿는다\" 53만전자 기다리는 개미들…내년 역대급 전망 [강경주의 테크X]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121885806",
-      "published": "2026-12-19T09:30:02+09:00"
     }
   ]
 }
