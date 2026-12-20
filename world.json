@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:07+09:00",
+ "updated": "2026-12-20T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -57,6 +57,12 @@
    "k": "1~11월 러시아의 중국산 석유 공급량 17.5% 증가"
   },
   {
+   "s": "Al Jazeera",
+   "t": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "k": "사우디아라비아 주도 연합군, 후티족 드론이 제다 가스 시설을 공격했다고 밝혀"
+  },
+  {
    "s": "Arab News",
    "t": "Iranian lawmakers approve new oil minister",
    "u": "https://www.arabnews.com/middle-east/iranian-lawmakers-approve-new-oil-minister-3017143",
@@ -64,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Malaysia says banking system secure, no reported theft of savings through cyberattacks",
-   "u": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
-   "k": "말레이시아, \"은행 시스템은 안전하며 사이버 공격을 통한 저축액 도난 신고 없음\""
+   "t": "China taps more copper concentrate from Russia even as total imports fall",
+   "u": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
+   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 동 정광 수입량 확대"
   },
   {
    "s": "Straits Times",
@@ -85,12 +91,6 @@
    "t": "Global gambling industry nears $1 trillion as AI and online betting reshape the market",
    "u": "https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market",
    "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
-  },
-  {
-   "s": "MercoPress",
-   "t": "US renews $20 billion swap line with Argentina through 2027 election",
-   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
   },
   {
    "s": "Buenos Aires Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "CNA",
-   "t": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
-   "u": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296",
-   "k": "해설: 싱가포르가 미국의 관세 부과 대상이 된 이유는 무엇인가? 게으른 사고방식 탓이다."
+   "t": "French prosecutors put Credit Mutuel Arkea cyber heist at €220 million, Les Echos reports",
+   "u": "https://www.channelnewsasia.com/business/french-prosecutors-put-credit-mutuel-arkea-cyber-heist-eur220-million-les-echos-reports-6727856",
+   "k": "프랑스 검찰, 크레디 뮤투엘 아르케아(Credit Mutuel Arkea) 사이버 절도 피해액을 2억 2천만 유로로 추정 - 레제코(Les Echos) 보도"
   },
   {
    "s": "Straits Times",
