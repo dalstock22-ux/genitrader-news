@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:07+09:00",
+ "updated": "2026-12-20T12:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -93,12 +93,6 @@
    "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
   },
   {
-   "s": "MercoPress",
-   "t": "US renews $20 billion swap line with Argentina through 2027 election",
-   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "Argentina’s unemployment rate hits 8.3%, highest since 2021",
    "u": "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml",
@@ -181,6 +175,12 @@
    "t": "Rich tourists shun protest-prone Paris",
    "u": "https://www.bangkokpost.com/business/general/3375260/rich-tourists-shun-protestprone-paris",
    "k": "부유한 관광객들이 시위가 잦은 파리를 기피하고 있습니다."
+  },
+  {
+   "s": "Euronews",
+   "t": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+   "u": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
+   "k": "럿닉 장관 후보자가 젠슨 황 CEO에 대한 기소 반대 의사를 밝히자 엔비디아 주가가 12% 가까이 급등했습니다."
   }
  ]
 }
