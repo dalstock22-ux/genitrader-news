@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-20T22:40+09:00",
+ "updated": "2026-12-20T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "‘Is this even a real company?’: The little-known shippers behind your late packages",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5",
-   "k": "‘이게 진짜 회사이긴 한가요?’: 배송이 늦은 택배의 배후에 있는 잘 알려지지 않은 배송업체"
+   "k": "‘이게 진짜 회사이긴 한가요?’: 늦게 배송되는 택배와 알쏭달쏫한 알림의 배후에 있는 잘 알려지지 않은 배송업체"
   },
   {
    "s": "CNN",
    "t": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
-   "k": "세르비아, 러시아의 개입설이 제기되는 가운데 공장 폭발 사건 조사에 국제적 지원 요청"
+   "k": "세르비아, 러시아 개입설 속 공장 폭발 사고 조사에 국제적 지원 요청"
   },
   {
    "s": "BBC",
    "t": "Iran bans sale of GTA 6 over violence and nudity",
    "u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
-   "k": "이란, 폭력과 노출 탓에 GTA 6 판매 금지"
+   "k": "이란, 폭력 및 나체 묘사로 GTA 6 판매 금지"
   },
   {
    "s": "BBC",
@@ -36,19 +36,19 @@
    "s": "CNBC",
    "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "k": "마두로 습격 사건과 관련한 Polymarket 베팅 사건에서 전자 통신 사기로 유죄 판결을 받은 미국 군인"
+   "k": "마두로 대통령 체포 시도 사건과 관련한 Polymarket 베팅 사안에서 전자 통신 사기 혐의로 유죄 판결을 받은 미국 군인"
   },
   {
    "s": "Guardian",
-   "t": "EV owners on how ditching petrol has improved their finances: ‘It’s a huge saving’",
-   "u": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
-   "k": "휘발유 차량을 버리고 전기차를 선택한 차주들이 말하는 재정적 이점: ‘엄청난 비용 절감 효과가 있습니다’"
+   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 돈을 탕진할 수 있을까요?"
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia leads world in AI-powered robotic systems — expert",
-   "u": "https://tass.com/economy/2238487",
-   "k": "러시아, AI 기반 로봇 시스템 분야에서 세계 선도 — 전문가 의견"
+   "t": "Tasnim: iranian high-tech specialist killed in car blast near Tehran",
+   "u": "https://tass.com/world/2238495",
+   "k": "타스님: 이란의 첨단 기술 전문가가 테헤란 인근에서 차량 폭발로 사망"
   },
   {
    "s": "Al Jazeera",
@@ -70,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Two oil tankers targeted by drones at Iraq’s Basra ports, say sources",
-   "u": "https://www.arabnews.com/middle-east/two-oil-tankers-targeted-by-drones-at-iraqs-basra-ports-say-sources-3017176",
-   "k": "정보통에 따르면 이라크 바스라 항구에서 드론이 두 대의 유조선을 공격했다고 합니다."
+   "t": "Grand Mosque mobility system wins gold award",
+   "u": "https://www.arabnews.com/saudi-arabia/grand-mosque-mobility-system-wins-gold-award-3017157",
+   "k": "그랜드 모스크 이동성 시스템이 금상 수상"
   },
   {
    "s": "CNA",
    "t": "Police investigating suspected AI-generated image of cyclists protesting along Tanah Merah Coast Road",
    "u": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851",
-   "k": "경찰, 타나 메라 해안 도로에서 시위하는 자전거 타는 사람들의 AI 생성 의심 이미지 수사"
+   "k": "경찰, 타나 메라 해안 도로에서 시위하는 자전거 이용자들의 AI 생성 의심 이미지를 조사 중"
   },
   {
    "s": "Straits Times",
@@ -90,7 +90,7 @@
    "s": "Bangkok Post",
    "t": "Annual healthcare cost of Thai air pollution put at B300bn",
    "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
-   "k": "태국 대기 오염으로 인한 연간 의료비 3천억 바트 추정"
+   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
   },
   {
    "s": "Euronews",
@@ -120,13 +120,13 @@
    "s": "Economic Times",
    "t": "Cong opposes raising foreign investment cap in PSBs",
    "u": "https://economictimes.indiatimes.com/news/politics-and-nation/congress-to-oppose-bill-raising-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/136893328.cms",
-   "k": "공공부문 은행(PSB)에 대한 외국인 투자 한도 상향에 반대하는 의회"
+   "k": "공공부문은행(PSB)의 외국인 투자 한도 상향에 반대하는 의회"
   },
   {
    "s": "CNN",
    "t": "Grizzly country is growing. Can humans adapt?",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUxhb3IyR2Q4b29ablpUUnZ0XzdQeG1wbEJHWWlNOC1BSmdSVTFwMFh0ZktZd2xnOEhsRWxzX1c4MUctaXR2LWtkSnBDY0hib2xxQ0lGelFGRVYtb2Q1WmdrTjZGWHY4Q2s2MG5wV1lmRGlIVHZLVElrMTYtR2ZkcjU5UUhhMnEwaEJn?oc=5",
-   "k": "그리즐리곰의 서식지가 확대되고 있습니다. 인간은 적응할 수 있을까요?"
+   "k": "그리즐리곰의 서식지가 확대되고 있습니다. 인간은 이에 적응할 수 있을까요?"
   },
   {
    "s": "BBC",
@@ -144,7 +144,7 @@
    "s": "CNBC",
    "t": "Airlines bet on the rich like never before to fuel profits for years to come",
    "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "k": "항공사들이 향후 몇 년간의 수익을 창출하기 위해 그 어느 때보다 부유층에 집중하고 있습니다."
+   "k": "항공사들이 향후 수년간의 수익을 창출하기 위해 그 어느 때보다 부유층에 집중하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -153,16 +153,10 @@
    "k": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락"
   },
   {
-   "s": "Guardian",
-   "t": "How long can organisations keep your data, and should you be concerned?",
-   "u": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-   "k": "조직은 내 데이터를 얼마나 오래 보관할 수 있으며, 이에 대해 우려해야 할까요?"
-  },
-  {
    "s": "MarketWatch",
-   "t": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-   "u": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-   "k": "주가가 조정 국면을 벗어났습니다. 하지만 이는 사실상 강세론자들에게 나쁜 소식입니다. 그 이유는 무엇일까요?"
+   "t": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?",
+   "u": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+   "k": "주식 시장이 18년 만에 볼 수 없었던 크리스마스 기적을 이룰 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Ukrainian forces attack LPR energy infrastructure again, around 40,000 without power",
-   "u": "https://tass.com/emergencies/2238481",
-   "k": "우크라이나군, 루간스크 인민공화국(LPR) 에너지 인프라를 다시 공격, 약 4만 명 정전 피해"
+   "t": "Russia leads world in AI-powered robotic systems — expert",
+   "u": "https://tass.com/economy/2238487",
+   "k": "러시아, AI 기반 로봇 시스템 분야에서 세계 선도 — 전문가 의견"
   },
   {
    "s": "Al Jazeera",
    "t": "How severe is Iran’s energy crisis as winter sets in?",
    "u": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
    "k": "겨울이 다가오면서 이란의 에너지 위기는 얼마나 심각한가요?"
+  },
+  {
+   "s": "Arab News",
+   "t": "Two oil tankers targeted by drones at Iraq’s Basra ports, say sources",
+   "u": "https://www.arabnews.com/middle-east/two-oil-tankers-targeted-by-drones-at-iraqs-basra-ports-say-sources-3017176",
+   "k": "정보통에 따르면 이라크 바스라 항구에서 드론이 두 대의 유조선을 공격했다고 합니다."
   }
  ]
 }
