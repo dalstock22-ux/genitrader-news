@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T19:08+09:00",
+ "updated": "2026-12-20T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
-   "k": "A'ja Wilson과 Bam Adebayo가 첫 아이를 기다리고 있다고 발표했습니다."
+   "t": "Netanyahu takes campaign against Eisenkot’s new government to the streets",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0hIaW15dWlvY1I0VnNFeGtIeTNNbUdWSjNsX1JoR3RrbURkcVB5LUpkcWlNMzZHOTVKeGJ5dkE0NDFzenJ4ckdxVzJXWWFXRjVpVW1jNTJaSU4tRm81V3FET0d6Ui0xVE9SNXlxZm5tc2R6UzJ6Qm9OLXRSX0ozX3hFSjVqcUZYTllzc3VJMnhNcW9FRmFxWVo4eGs3WEpfT0R0M291ZWw?oc=5",
+   "k": "네타냐후, 아이젠코트의 새 정부에 대한 반대 캠페인을 거리로 가져가다"
   },
   {
    "s": "BBC",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian oil supplies to China rise by 17.5% in January-November",
-   "u": "https://tass.com/economy/2238435",
-   "k": "1~11월 러시아의 중국산 석유 공급량 17.5% 증가"
+   "t": "Ukraine’s public debt situation has passed point of no return",
+   "u": "https://tass.com/economy/2238469",
+   "k": "우크라이나의 공공 부채 상황은 돌이킬 수 없는 지점을 넘어섰다."
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Iranian lawmakers approve new oil minister",
-   "u": "https://www.arabnews.com/middle-east/iranian-lawmakers-approve-new-oil-minister-3017143",
-   "k": "이란 의회, 새 석유부 장관 인준"
+   "t": "Saudi business revenues jump 18.2% in October on mining gains",
+   "u": "https://www.arabnews.com/business/saudi-business-revenues-jump-182-in-october-on-mining-gains-3017146",
+   "k": "사우디아라비아 기업 매출, 광업 부문 호조에 힘입어 10월 18.2% 급증"
   },
   {
    "s": "CNA",
@@ -118,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Bans, more security appear to stifle French demonstrations",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGo2MXVUbTJqVDFkZlF5TzhteFY0WDFUOUxvdkJKMnlTaFpXX2Jia25kekF3MUJkbU9oaThPSDVCYzJIbmprUVB5RnY3UWlxdmlabHFzd0VNcF91Y0ZfdFdFNnJRWTdBYVFDdktoMEU1eV9EQmJuaGozTUctNk9jYm4wM29GZlBaNThLZlJMZU02WGRsZEZjS005dVh6ZUFjbTg0MXFnbw?oc=5",
-   "k": "시위 금지령과 보안 강화로 프랑스 시위가 진정되는 듯"
+   "t": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PaDBRVXpid0tlNWFkSUdhbE9iNjB6b0xnYXVOaWVjYi00RVlmdHZ6NFM4eS1PbzJheGlVb2VHd1cyZ0NwUUlzM2dNV0lmQnI0Q3hkN1B6X0dEbXBuc190UDdsQkl5MHpUNUlOQVczUjFfdUtsNDNfQXR0U18?oc=5",
+   "k": "A'ja Wilson과 Bam Adebayo가 첫 아이를 기다리고 있다고 발표했습니다."
   },
   {
    "s": "BBC",
@@ -166,21 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Russia remains major global economy, says US Secretary of State Rubio",
-   "u": "https://tass.com/economy/2238413",
-   "k": "미국 국무장관 루비오, \"러시아는 여전히 세계 주요 경제국\"이라고 밝혀"
+   "t": "Gas reserves in European storage facilities fall below 56%",
+   "u": "https://tass.com/economy/2238467",
+   "k": "유럽 가스 저장 시설의 가스 비축량, 56% 미만으로 하락"
+  },
+  {
+   "s": "Arab News",
+   "t": "Iranian lawmakers approve new oil minister",
+   "u": "https://www.arabnews.com/middle-east/iranian-lawmakers-approve-new-oil-minister-3017143",
+   "k": "이란 의회, 새 석유부 장관 인준"
   },
   {
    "s": "CNA",
    "t": "China taps more copper concentrate from Russia even as total imports fall",
    "u": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
    "k": "중국, 총 수입량 감소에도 불구하고 러시아산 동 정광 수입량 확대"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
-   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
-   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
   }
  ]
 }
