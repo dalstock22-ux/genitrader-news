@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-20T22:13+09:00",
+ "updated": "2026-12-20T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "‘Is this even a real company?’: The little-known shippers behind your late packages",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5",
-   "k": "‘이게 진짜 회사이긴 한가요?’: 늦게 배송되는 택배와 알쏭달쏫한 알림의 배후에 있는 잘 알려지지 않은 배송업체"
-  },
   {
    "s": "CNN",
    "t": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "k": "항공사들이 향후 수년간의 수익을 창출하기 위해 그 어느 때보다 부유층에 집중하고 있습니다."
+   "t": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+   "u": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+   "k": "사우디아라비아 주도 연합군, 이란이 지원하는 후티 반군이 제다 가스 회사 공격했다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-   "u": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-   "k": "주가가 조정 국면을 벗어났습니다. 하지만 이것이 실제로 강세론자들에게 나쁜 소식인 이유는 무엇일까요?"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Ukrainian forces attack LPR energy infrastructure again, around 40,000 without power",
-   "u": "https://tass.com/emergencies/2238481",
-   "k": "우크라이나군, 루간스크 인민공화국(LPR) 에너지 인프라를 다시 공격, 약 4만 명 정전 피해"
+   "t": "Russia leads world in AI-powered robotic systems — expert",
+   "u": "https://tass.com/economy/2238487",
+   "k": "러시아, AI 기반 로봇 시스템 분야에서 세계 선도 — 전문가 의견"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia leads GCC with $232.6bn in debt maturities through 2031",
-   "u": "https://www.arabnews.com/business/saudi-arabia-leads-gcc-with-2326bn-in-debt-maturities-through-2031-3017165",
-   "k": "사우디아라비아, 2031년까지 만기가 도래하는 채무가 2,326억 달러로 GCC 국가 중 1위"
+   "t": "Two oil tankers targeted by drones at Iraq’s Basra ports, say sources",
+   "u": "https://www.arabnews.com/middle-east/two-oil-tankers-targeted-by-drones-at-iraqs-basra-ports-say-sources-3017176",
+   "k": "정보통에 따르면 이라크 바스라 항구에서 드론이 두 대의 유조선을 공격했다고 합니다."
   },
   {
    "s": "CNA",
@@ -106,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Argentina’s unemployment rate hits 8.3%, highest since 2021",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml",
-   "k": "아르헨티나 실업률 8.3%로 2021년 이후 최고치 기록"
+   "t": "Carmignac eyes adding to Argentina bond bet that paid off big",
+   "u": "https://www.batimes.com.ar/news/economy/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big.phtml",
+   "k": "Carmignac, 큰 수익을 낸 아르헨티나 채권 투자 확대 검토"
   },
   {
    "s": "SCMP",
@@ -124,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Grizzly country is growing. Can humans adapt?",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONHY1d3d4cC12QkwxaVpFUzJabTBUT21pWEZiSGpPTk1wSlNrWlVwbVNQX2wwU0tlRm41Q2hJNkltUTFVOXNYM3JGcTQ1NnFObWtvQ2kwRndzOE0xSEttVTVPSkQwMTZ3cDhCTDhXZTdjMnJWdjh6Q1Nab3FCbzlFSFpzSWJ0dw?oc=5",
-   "k": "그리즐리곰의 서식지가 확대되고 있습니다. 인간은 이에 적응할 수 있을까요?"
+   "t": "‘Is this even a real company?’: The little-known shippers behind your late packages",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5",
+   "k": "‘이게 진짜 회사이긴 한가요?’: 늦게 배송되는 택배와 알쏭달쏫한 알림의 배후에 있는 잘 알려지지 않은 배송업체"
   },
   {
    "s": "BBC",
@@ -142,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Running shoes are booming. Wall Street isn't sold",
-   "u": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-   "k": "러닝화 시장이 호황을 누리고 있습니다. 월스트리트는 이에 동의하지 않습니다."
+   "t": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "k": "항공사들이 향후 수년간의 수익을 창출하기 위해 그 어느 때보다 부유층에 집중하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
+   "t": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+   "u": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+   "k": "주가가 조정 국면을 벗어났습니다. 하지만 이것이 실제로 강세론자들에게 나쁜 소식인 이유는 무엇일까요?"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Houthis launch drone attack on gas company in Saudi city of Jeddah",
-   "u": "https://tass.com/world/2238479",
-   "k": "후티 반군, 사우디아라비아 제다시에 위치한 가스 회사에 드론 공격 가해"
+   "t": "Ukrainian forces attack LPR energy infrastructure again, around 40,000 without power",
+   "u": "https://tass.com/emergencies/2238481",
+   "k": "우크라이나군, 루간스크 인민공화국(LPR) 에너지 인프라를 다시 공격, 약 4만 명 정전 피해"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Qatar sets 50% national employment target for banking sector by 2030",
-   "u": "https://www.arabnews.com/business/qatar-sets-50-national-employment-target-for-banking-sector-by-2030-3017152",
-   "k": "카타르, 2030년까지 은행 부문 국민 고용률 50% 목표 설정"
+   "t": "Saudi Arabia leads GCC with $232.6bn in debt maturities through 2031",
+   "u": "https://www.arabnews.com/business/saudi-arabia-leads-gcc-with-2326bn-in-debt-maturities-through-2031-3017165",
+   "k": "사우디아라비아, 2031년까지 만기가 도래하는 채무가 2,326억 달러로 GCC 국가 중 1위"
+  },
+  {
+   "s": "CNA",
+   "t": "China taps more copper concentrate from Russia even as total imports fall",
+   "u": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
+   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 동 정광 수입량 확대"
   }
  ]
 }
