@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-20T23:08+09:00",
+ "updated": "2026-12-20T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "‘Is this even a real company?’: The little-known shippers behind your late packages",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5",
-   "k": "‘이게 진짜 회사이긴 한가요?’: 늦게 배송되는 택배와 알쏭달쏫한 알림의 배후에 있는 잘 알려지지 않은 배송업체"
-  },
-  {
-   "s": "CNN",
-   "t": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
-   "k": "세르비아, 러시아 개입설 속 공장 폭발 사고 조사에 국제적 지원 요청"
+   "t": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UM01FcERhOGRHN1JYMUwxbjA5TUpjZlRMSktzZXJndGJDb2JDTDFFUU4zbUhDdnlXQTEtOEUwNUdQM3NacDg2Z2VOMW90cVZUekNSSlduOUVLWU9mTzQ5QTVxQ0tNTGY4V2k5c2VnRQ?oc=5",
+   "k": "이란, 마약 사용, 성적 콘텐츠 및 '비전통적 관계'를 이유로 GTA VI 금지"
   },
   {
    "s": "BBC",
@@ -40,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
+   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
   },
   {
    "s": "MarketWatch",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "India cricket board says funds recovered after bank cyberattack",
-   "u": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-   "k": "인도 크리켓 위원회, 은행 사이버 공격 후 자금 회수했다고 밝혀"
+   "t": "Fire kills furniture factory workers in India",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+   "k": "인도 가구 공장 화재로 근로자 사망"
   },
   {
    "s": "Arab News",
@@ -76,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Police investigating suspected AI-generated image of cyclists protesting along Tanah Merah Coast Road",
-   "u": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851",
-   "k": "경찰, 타나 메라 해안 도로에서 시위하는 자전거 이용자들의 AI 생성 의심 이미지를 조사 중"
+   "t": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says",
+   "u": "https://www.channelnewsasia.com/sport/indian-federation-owes-561-million-in-unpaid-dues-international-friendlies-president-says-6728051",
+   "k": "인도 축구협회 회장은 국제 친선경기 관련 미지급금으로 561만 달러의 채무가 있다고 밝혔다."
   },
   {
    "s": "Straits Times",
@@ -99,12 +93,6 @@
    "k": "이집트, 유럽과 요르단, 이라크, 시리아를 연결하는 시나이 반도 횡단 신규 무역로 건설"
   },
   {
-   "s": "MercoPress",
-   "t": "US renews $20 billion swap line with Argentina through 2027 election",
-   "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "미국, 2027년 선거까지 아르헨티나와의 200억 달러 규모 스왑 라인 연장"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "Carmignac eyes adding to Argentina bond bet that paid off big",
    "u": "https://www.batimes.com.ar/news/economy/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big.phtml",
@@ -118,15 +106,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Cong opposes raising foreign investment cap in PSBs",
-   "u": "https://economictimes.indiatimes.com/news/politics-and-nation/congress-to-oppose-bill-raising-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/136893328.cms",
-   "k": "공공부문은행(PSB)의 외국인 투자 한도 상향에 반대하는 의회"
+   "t": "Grocery Shopping: Check unit price before buying",
+   "u": "https://economictimes.indiatimes.com/news/how-to/buying-grocery-packets-check-the-unit-price-printed-on-the-label-to-find-which-pack-is-actually-cheaper/articleshow/136897116.cms",
+   "k": "식료품 쇼핑: 구매 전에 단가를 확인하세요."
   },
   {
    "s": "CNN",
-   "t": "Grizzly country is growing. Can humans adapt?",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUxhb3IyR2Q4b29ablpUUnZ0XzdQeG1wbEJHWWlNOC1BSmdSVTFwMFh0ZktZd2xnOEhsRWxzX1c4MUctaXR2LWtkSnBDY0hib2xxQ0lGelFGRVYtb2Q1WmdrTjZGWHY4Q2s2MG5wV1lmRGlIVHZLVElrMTYtR2ZkcjU5UUhhMnEwaEJn?oc=5",
-   "k": "그리즐리곰의 서식지가 확대되고 있습니다. 인간은 이에 적응할 수 있을까요?"
+   "t": "‘Is this even a real company?’: The little-known shippers behind your late packages",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5",
+   "k": "‘이게 진짜 회사이긴 한가요?’: 늦게 배송되는 택배와 알쏭달쏫한 알림의 배후에 있는 잘 알려지지 않은 배송업체"
+  },
+  {
+   "s": "CNN",
+   "t": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
+   "k": "세르비아, 러시아 개입설 속 공장 폭발 사고 조사에 국제적 지원 요청"
   },
   {
    "s": "BBC",
@@ -153,6 +147,12 @@
    "k": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락"
   },
   {
+   "s": "Guardian",
+   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
+  },
+  {
    "s": "MarketWatch",
    "t": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?",
    "u": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
@@ -172,15 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "How severe is Iran’s energy crisis as winter sets in?",
-   "u": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-   "k": "겨울이 다가오면서 이란의 에너지 위기는 얼마나 심각한가요?"
+   "t": "India cricket board says funds recovered after bank cyberattack",
+   "u": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+   "k": "인도 크리켓 위원회, 은행 사이버 공격 후 자금 회수했다고 밝혀"
   },
   {
    "s": "Arab News",
-   "t": "Two oil tankers targeted by drones at Iraq’s Basra ports, say sources",
-   "u": "https://www.arabnews.com/middle-east/two-oil-tankers-targeted-by-drones-at-iraqs-basra-ports-say-sources-3017176",
-   "k": "정보통에 따르면 이라크 바스라 항구에서 드론이 두 대의 유조선을 공격했다고 합니다."
+   "t": "Saudi Arabia leads GCC with $232.6bn in debt maturities through 2031",
+   "u": "https://www.arabnews.com/business/saudi-arabia-leads-gcc-with-2326bn-in-debt-maturities-through-2031-3017165",
+   "k": "사우디아라비아, 2031년까지 만기가 도래하는 채무가 2,326억 달러로 GCC 국가 중 1위"
   }
  ]
 }
