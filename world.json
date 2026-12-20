@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:08+09:00",
+ "updated": "2026-12-21T04:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "k": "상원이 엔비디아 스캔들 속에서 반도체 수출 통제 법안을 승인하고 하원으로 이송"
+   "t": "Anthropic to block Claude from being used to pretrain new AI models",
+   "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "k": "Anthropic, Claude가 새로운 AI 모델 사전 학습에 사용되는 것을 차단"
   },
   {
    "s": "CNBC",
@@ -64,15 +64,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Riyadh’s independent path to credible crisis mediation",
-   "u": "https://www.arabnews.com/opinion/riyadhs-independent-path-to-credible-crisis-mediation-3016652",
-   "k": "신뢰할 수 있는 위기 중재를 위한 리야드의 독립적 행보"
+   "t": "Israel grants final approval for 560 new settler homes near West Bank village",
+   "u": "https://www.arabnews.com/middle-east/israel-grants-final-approval-for-560-new-settler-homes-near-west-bank-village-3017204",
+   "k": "이스라엘, 요르단강 서안 지구 마을 인근에 신규 정착촌 주택 560채 건설 최종 승인"
   },
   {
    "s": "CNA",
-   "t": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says",
-   "u": "https://www.channelnewsasia.com/sport/indian-federation-owes-561-million-in-unpaid-dues-international-friendlies-president-says-6728051",
-   "k": "인도 축구협회 회장은 국제 친선경기 관련 미지급금으로 561만 달러의 채무가 있다고 밝혔다."
+   "t": "Yemen's Houthis hit Saudi gas company with drone",
+   "u": "https://www.channelnewsasia.com/world/yemen-houthi-hit-saudi-gas-company-6728281",
+   "k": "예멘 후티족, 드론으로 사우디아라비아 가스 회사 공격"
   },
   {
    "s": "Straits Times",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic to block Claude from being used to pretrain new AI models",
-   "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "k": "Anthropic, Claude가 새로운 AI 모델 사전 학습에 사용되는 것을 차단"
+   "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "k": "상원이 엔비디아 스캔들 속에서 반도체 수출 통제 법안을 승인하고 하원으로 이송"
   },
   {
    "s": "CNBC",
@@ -166,15 +166,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Israeli army arrests 63 Palestinians in West Bank raids",
-   "u": "https://www.arabnews.com/middle-east/israeli-army-arrests-63-palestinians-in-west-bank-raids-3017199",
-   "k": "이스라엘군, 요르단강 서안지구 급습에서 팔레스타인인 63명 체포"
+   "t": "Riyadh’s independent path to credible crisis mediation",
+   "u": "https://www.arabnews.com/opinion/riyadhs-independent-path-to-credible-crisis-mediation-3016652",
+   "k": "신뢰할 수 있는 위기 중재를 위한 리야드의 독립적 행보"
   },
   {
    "s": "CNA",
-   "t": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-   "u": "https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046",
-   "k": "Alphabet, 유럽 매출 1,000억 달러에도 불구하고 아일랜드 이외의 EU 세금으로 3억 6,200만 달러 납부"
+   "t": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says",
+   "u": "https://www.channelnewsasia.com/sport/indian-federation-owes-561-million-in-unpaid-dues-international-friendlies-president-says-6728051",
+   "k": "인도 축구협회 회장은 국제 친선경기 관련 미지급금으로 561만 달러의 채무가 있다고 밝혔다."
   },
   {
    "s": "Straits Times",
