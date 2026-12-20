@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:08+09:00",
+ "updated": "2026-12-21T01:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Grand Mosque mobility system wins gold award",
-   "u": "https://www.arabnews.com/saudi-arabia/grand-mosque-mobility-system-wins-gold-award-3017157",
-   "k": "그랜드 모스크 이동성 시스템이 금상 수상"
+   "t": "Lebanon opens northern airport, reopens Syria border crossing to boost trade and travel",
+   "u": "https://www.arabnews.com/middle-east/lebanon-opens-northern-airport-reopens-syria-border-crossing-to-boost-trade-and-travel-3017189",
+   "k": "레바논, 무역 및 여행 활성화를 위해 북부 공항 개항 및 시리아 국경 검문소 재개장"
   },
   {
    "s": "CNA",
@@ -79,6 +79,12 @@
    "t": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
    "u": "https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
    "k": "한때 외면받았던 중국 브랜드가 상하이의 명품 쇼핑몰에서 인기 있는 입점 브랜드로 거듭나다"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Annual healthcare cost of Thai air pollution put at B300bn",
+   "u": "https://www.bangkokpost.com/business/general/3375286/annual-healthcare-cost-of-thai-air-pollution-put-at-b300bn",
+   "k": "태국 대기 오염으로 인한 연간 의료 비용 3천억 바트 추정"
   },
   {
    "s": "Euronews",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia leads GCC with $232.6bn in debt maturities through 2031",
-   "u": "https://www.arabnews.com/business/saudi-arabia-leads-gcc-with-2326bn-in-debt-maturities-through-2031-3017165",
-   "k": "사우디아라비아, 2031년까지 만기가 도래하는 채무가 2,326억 달러로 GCC 국가 중 1위"
+   "t": "Grand Mosque mobility system wins gold award",
+   "u": "https://www.arabnews.com/saudi-arabia/grand-mosque-mobility-system-wins-gold-award-3017157",
+   "k": "그랜드 모스크 이동성 시스템이 금상 수상"
   },
   {
    "s": "CNA",
    "t": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
    "u": "https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046",
    "k": "Alphabet, 유럽 매출 1,000억 달러에도 불구하고 아일랜드 이외의 EU 세금으로 3억 6,200만 달러 납부"
-  },
-  {
-   "s": "Straits Times",
-   "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
-   "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
-   "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
   }
  ]
 }
