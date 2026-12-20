@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-21T04:37+09:00",
+ "updated": "2026-12-21T05:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "He lost everything betting on sports — except for VIP perks at DraftKings",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZF9qUUJsMTBHV0Y2NEhVUzZoejE2emdMOVJNYUdibHoyZkhxcTBkOFN0UFl1NXFpMk1YTmRITWFBdEJjQ29ZRER3RnpTcXB0WDR6OEdGOXZMVjlta1BKS1Zoc1llTEZoQVM4aGRzU2lvYTBRYkpPSkdSU0xhUQ?oc=5",
+   "k": "그는 DraftKings의 VIP 혜택을 제외하고 스포츠 베팅으로 모든 것을 잃었습니다."
+  },
   {
    "s": "CNN",
    "t": "Benihana is betting people want its food — without the show",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic to block Claude from being used to pretrain new AI models",
-   "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "k": "Anthropic, Claude가 새로운 AI 모델 사전 학습에 사용되는 것을 차단"
+   "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "k": "상원이 엔비디아 스캔들 속에서 반도체 수출 통제 법안을 승인하고 하원으로 이송"
   },
   {
    "s": "CNBC",
@@ -130,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "k": "상원이 엔비디아 스캔들 속에서 반도체 수출 통제 법안을 승인하고 하원으로 이송"
+   "t": "Anthropic to block Claude from being used to pretrain new AI models",
+   "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "k": "Anthropic, Claude가 새로운 AI 모델 사전 학습에 사용되는 것을 차단"
   },
   {
    "s": "CNBC",
@@ -171,16 +177,10 @@
    "k": "신뢰할 수 있는 위기 중재를 위한 리야드의 독립적 행보"
   },
   {
-   "s": "CNA",
-   "t": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says",
-   "u": "https://www.channelnewsasia.com/sport/indian-federation-owes-561-million-in-unpaid-dues-international-friendlies-president-says-6728051",
-   "k": "인도 축구협회 회장은 국제 친선경기 관련 미지급금으로 561만 달러의 채무가 있다고 밝혔다."
-  },
-  {
    "s": "Straits Times",
-   "t": "Beware stock tips on social media: Besides unqualified advice, some may be scams",
-   "u": "https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
-   "k": "소셜 미디어의 주식 투자 팁에 주의하세요. 자격을 갖추지 않은 조언 외에도 사기일 수 있습니다."
+   "t": "He gave up university to save his mum’s money, but got paid to learn in the start-up world",
+   "u": "https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
+   "k": "그는 어머니의 돈을 아끼기 위해 대학을 포기했지만, 스타트업 세계에서 공부하며 돈을 벌었습니다."
   }
  ]
 }
