@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:11:16+09:00",
+  "updated": "2026-12-21T22:08:15+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612213929i",
+      "published": "2026-12-21T21:25:06+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212738g",
+      "published": "2026-12-21T21:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"시위 폭력 피하자\"…프랑스 대선 투표 일주일 당긴다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122137997",
+      "published": "2026-12-21T20:53:53+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "청소하던 미중년, 55세 퇴사 후 첫 생방송에 2만명 몰려",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122138477",
+      "published": "2026-12-21T20:29:35+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울시, 건축안전 유공자 20명 표창",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122136441",
+      "published": "2026-12-21T18:21:13+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "더샵·자이 성공 공식 이어갈까…연말·연초 눈여겨볼 '이곳'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612213404i",
+      "published": "2026-12-21T18:11:14+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "두산에너빌리티 들썩…美 텍사스 발전소 수혜 기대감",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122013141",
       "published": "2026-12-20T19:02:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "14년 만에 캄코시티 2천132억 회수…저축은행 피해구제 길 열려",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220048300002",
-      "published": "2026-12-20T18:53:33+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "9세 소년이 뽑은 카드 한 장…28년 뒤 '75억'에 팔렸다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013417",
-      "published": "2026-12-20T18:47:22+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'명품 제국' 구찌에 무슨 일이 [한경 프리미엄9 TODAY]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012351",
-      "published": "2026-12-20T18:31:20+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "비대면진료 횟수 제한 풀고, 연 1회 '한달치 처방' 허용",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012341",
-      "published": "2026-12-20T18:30:12+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "양양공항 국제선 3년여 만에 재개…\"강원에 유커 몰려온다\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012361",
-      "published": "2026-12-20T18:29:31+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"차라리 일본 간다\"…한국행 기다리던 외국인들 '돌변' 무슨 일이",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012981",
-      "published": "2026-12-20T18:28:25+09:00"
     }
   ]
 }
