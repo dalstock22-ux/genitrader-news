@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:38+09:00",
+ "updated": "2026-12-22T02:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,6 +22,12 @@
   },
   {
    "s": "CNBC",
+   "t": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
+  },
+  {
+   "s": "CNBC",
    "t": "Capital One to buy Cars.com for about $993 million",
    "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
    "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-   "u": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-   "k": "AST SpaceMobile의 주가가 미국 최대 무선 통신사들로부터 큰 상승세를 보였습니다."
+   "t": "I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Democrats block US defense budget draft and drag out conflict with Iran — Trump",
-   "u": "https://tass.com/world/2238927",
-   "k": "민주당, 미국 국방 예산안을 가로막고 이란과의 갈등을 지연시키고 있다 — 트럼프"
+   "t": "CIS countries are expanding cooperation in nuclear industry — Putin",
+   "u": "https://tass.com/politics/2238951",
+   "k": "CIS 국가들이 원자력 산업 협력을 확대하고 있다 — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "India to make Air India crash investigation report public: minister",
-   "u": "https://www.channelnewsasia.com/world/air-india-plane-crash-investigation-report-public-6730276",
-   "k": "인도, 에어인디아 추락 사고 조사 보고서 공개 예정: 장관"
+   "t": "AT&T to invest $75 million in cybersecurity efforts to resolve US probe",
+   "u": "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356",
+   "k": "AT&T, 미국 정부의 조사에 대응하기 위해 사이버 보안 강화에 7,500만 달러 투자"
   },
   {
    "s": "Straits Times",
@@ -106,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Nvidia stock rebounds as AI rental bet gains traction",
-   "u": "https://economictimes.indiatimes.com/world/us/why-are-nvda-shares-rising-today-nvidia-stock-rebounds-23-in-six-days-adds-700-billion-in-market-value-how-ai-chip-rentals-could-fuel-its-next-growth-phase/articleshow/136925317.cms",
-   "k": "AI 렌탈 비즈니스에 대한 기대감으로 엔비디아 주가 반등"
+   "t": "Why is Palantir stock rising today?",
+   "u": "https://economictimes.indiatimes.com/world/business/why-is-palantir-stock-rising-today-alex-karps-comments-faa-contract-news-and-jpmorgans-pltr-price-target-explained/articleshow/136927674.cms",
+   "k": "오늘 Palantir 주가가 상승하는 이유는 무엇인가요?"
   },
   {
    "s": "CNN",
@@ -123,12 +129,6 @@
    "k": "OpenAI, '결혼식'을 위한 가상 세계를 만든 후 AI 모델을 종료하다"
   },
   {
-   "s": "CNBC",
-   "t": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "u": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "k": "SpaceX 주식, 예상보다 이른 월요일에 트럼프 계좌에 입금됨"
-  },
-  {
    "s": "Guardian",
    "t": "US Senate passes export-control bill amid Nvidia concerns",
    "u": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
@@ -136,9 +136,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "u": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "k": "워싱턴은 AI 칩에 대한 외국 기업의 접근을 제한하는 방향으로 나아가고 있습니다. 이것이 엔비디아와 미중 무역 휴전에 미치는 영향."
+   "t": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "u": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "k": "AST SpaceMobile의 주가가 미국 최대 무선 통신사들로부터 큰 상승세를 보였습니다."
   },
   {
    "s": "Moscow Times",
@@ -148,9 +148,9 @@
   },
   {
    "s": "TASS",
-   "t": "US presidency of G20 provided impetus to restore economic ties, Russian diplomat says",
-   "u": "https://tass.com/politics/2238923",
-   "k": "러시아 외교관, \"미국의 G20 의장국 수임이 경제 관계 회복에 동력을 제공했다\"고 밝혀"
+   "t": "Democrats block US defense budget draft and drag out conflict with Iran — Trump",
+   "u": "https://tass.com/world/2238927",
+   "k": "민주당, 미국 국방 예산안을 가로막고 이란과의 갈등을 지연시키고 있다 — 트럼프"
   },
   {
    "s": "Al Jazeera",
@@ -166,9 +166,9 @@
   },
   {
    "s": "CNA",
-   "t": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
-   "u": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161",
-   "k": "아마존, 외부 에이전트와의 드문 협력으로 AI 어시스턴트 Instinct와 파트너십 체결"
+   "t": "India to make Air India crash investigation report public: minister",
+   "u": "https://www.channelnewsasia.com/world/air-india-plane-crash-investigation-report-public-6730276",
+   "k": "인도, 에어인디아 추락 사고 조사 보고서 공개 예정: 장관"
   },
   {
    "s": "Straits Times",
