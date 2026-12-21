@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:08:05+09:00",
+  "updated": "2026-12-22T05:38:09+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -117,6 +117,20 @@
       "published": "2026-12-21T20:53:53+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221161300008",
+      "published": "2026-12-21T20:31:41+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "비트맥스, 460억원 제3자배정 유상증자",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221160700008",
+      "published": "2026-12-21T20:31:27+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "청소하던 미중년, 55세 퇴사 후 첫 생방송에 2만명 몰려",
       "source": "한국경제",
@@ -129,6 +143,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122138547",
       "published": "2026-12-21T20:27:19+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "헐값에 팔릴 뻔한 14세기 명작…'예상가 13억원' 경매 나온다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122138077",
+      "published": "2026-12-21T19:42:23+09:00"
     },
     {
       "category": "부동산",
@@ -150,6 +171,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122136671",
       "published": "2026-12-21T18:08:05+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 고금리 충격파…제록스도 자금난에 '휘청'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122136331",
+      "published": "2026-12-21T17:57:58+09:00"
     },
     {
       "category": "경제·증시",
@@ -206,6 +234,20 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221092851002",
       "published": "2026-12-21T17:14:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "장위13-1·2구역 12년 만에 '본궤도'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122134751",
+      "published": "2026-12-21T17:13:46+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "검단에 박물관·도서관 복합시설…iH, 2029년 하반기 준공 목표",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122134781",
+      "published": "2026-12-21T17:13:16+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612212215i",
       "published": "2026-12-21T10:09:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221029000017",
-      "published": "2026-12-21T10:00:05+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "오세훈 \"한미동맹 마지막 골든타임 놓쳐…대통령 직접 설명해야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221041800004",
-      "published": "2026-12-21T09:58:58+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "[한경 매물마당] 인천 도화지구 독점 약국 상가 등 5건",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122011811",
-      "published": "2026-12-21T09:38:11+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "中, 3년 5개월만에 美에 갈륨 수출 재개…핵심 광물 빗장 푸나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212064i",
-      "published": "2026-12-21T09:36:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'87조' 쓴 손정의도 날벼락…'17년 만에 최악' 공포 덮쳤다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612211884i",
-      "published": "2026-12-21T09:03:23+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프, 리사 쿡 Fed 이사 해임 재추진…중앙은행 독립성 또 흔들",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612211757i",
-      "published": "2026-12-21T09:03:00+09:00"
     }
   ]
 }
