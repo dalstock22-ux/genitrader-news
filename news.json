@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:08:04+09:00",
+  "updated": "2026-12-21T10:08:03+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221029000017",
+      "published": "2026-12-21T10:00:05+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "오세훈 \"한미동맹 마지막 골든타임 놓쳐…대통령 직접 설명해야\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221041800004",
+      "published": "2026-12-21T09:58:58+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "[한경 매물마당] 인천 도화지구 독점 약국 상가 등 5건",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122011811",
+      "published": "2026-12-21T09:38:11+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프, 리사 쿡 Fed 이사 해임 재추진…중앙은행 독립성 또 흔들",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612211757i",
+      "published": "2026-12-21T09:03:36+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'87조' 쓴 손정의도 날벼락…'17년 만에 최악' 공포 덮쳤다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612211884i",
+      "published": "2026-12-21T09:03:23+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"3년간 1억 모았는데 전셋값 더 뛰었다\"…30대 직장인 '한숨' [시장톡]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121884866",
+      "published": "2026-12-21T06:30:05+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "공공부문 기간제근로자 절반은 60세 이상…단기계약·반복갱신도",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122013191",
       "published": "2026-12-20T18:19:33+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "현대건설, 파푸아뉴기니서 2.1조 LNG 프로젝트 수주",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012481",
-      "published": "2026-12-20T18:18:32+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] \"美상원, 국방수권법안 처리 제동\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013317",
-      "published": "2026-12-20T18:06:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220045900063",
-      "published": "2026-12-20T17:54:52+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 \"무역적자 해결하라\" 으름장…삼전닉스 투자 압박 세질 듯",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013081",
-      "published": "2026-12-20T17:48:47+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "노도강 집주인들 앞다퉈 집 파는데…강남은 '뜻밖의 선택'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012921",
-      "published": "2026-12-20T17:46:24+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "노·도·강은 팔고, 강남3구는 물려줬다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012881",
-      "published": "2026-12-20T17:45:14+09:00"
     }
   ]
 }
