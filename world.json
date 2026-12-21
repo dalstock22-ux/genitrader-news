@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T15:08+09:00",
+ "updated": "2026-12-21T15:30+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Singapore ramps up investigation of Megaspeed saying ‘further allegations’ have emerged",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1FmUDVHTUNGUkZ4MERYcDFHSEZadmF4ZGJMZHpPa0J5aHY4NmFKVkVZM0tLc1lBY1lLeENXR0l2SllTOC1EcE5feGdzQ3Z0LWlKd2NxOWFjZjZybkhsMmFxc1ZSQ2J4T3IyMGhYVWtBTk5PSmFRRHJrc013djNxaWo4SU5lY2JKODFDd0w4cm11SE0?oc=5",
-   "k": "싱가포르, '추가 혐의'가 제기되었다며 메가스피드에 대한 조사 강화"
+   "t": "OpenAI says it cut off an experimental AI model after agents held virtual wedding",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTROQmkxRy1kbE5iQnlDYkZkazhGM0ZxUjNOUk8yZFVXcjZRc1pSOF9MMnZvZ19Bc09qa1g5dFdkc0F1akVmVlhWV01oa2Q4bXJaNGJyY2JZUURGRE5GOXZjZXVMYUNfc2hGT3padWlTSm5mVlFsOUhtNGM5MC1iZi1R?oc=5",
+   "k": "OpenAI, 에이전트들이 가상 결혼식을 올린 후 실험적 AI 모델을 중단했다고 밝힘"
   },
   {
    "s": "BBC",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Gold muted as markets await inflation data for Fed rate clues",
-   "u": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues",
-   "k": "연준의 금리 인상 단서를 위한 인플레이션 데이터를 기다리는 시장, 금값은 보합세"
+   "t": "Another record wave of borrowing could shake global markets in 2027",
+   "u": "https://www.straitstimes.com/business/another-record-wave-of-borrowing-could-shake-global-markets-in-2027",
+   "k": "2027년, 또 다른 기록적인 차입 물결이 글로벌 시장을 뒤흔들 수 있습니다."
   },
   {
    "s": "Bangkok Post",
@@ -79,6 +79,12 @@
    "t": "Europe got tough on China in 2026. But is it ready to pay the price?",
    "u": "https://www.euronews.com/2026/12/21/europe-got-tough-on-china-in-2026-but-is-it-ready-to-pay-the-price",
    "k": "2026년, 유럽은 중국에 대해 강경한 입장을 취했습니다. 하지만 그 대가를 치를 준비가 되어 있을까요?"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Falklands ship row derails Chile-Argentina energy summit",
+   "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
   },
   {
    "s": "Buenos Aires Times",
@@ -100,9 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "Ukraine attacks Putin’s bridge to occupied Crimea, suspending rail traffic",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdFhRNmFCRHZMdThGSUZDb1k4YlVwZE5pczRUeXRWbF9EVEtlaDUwUnE2OVNScUxKc3JqZGRFLXl0c09tTW5Id0MwOVFCMXlBd2VOS09WeDk0TVF2OW9fQXBwMEFCekNZUjhETFhaTTBncEp3bGZadjhpTUFDQmZrQnNmSWFYVUIwTzdVa3ZZWkxkOE5vVVNYcnJB?oc=5",
-   "k": "우크라이나, 푸틴의 점령지 크림반도 연결 다리 공격으로 철도 운행 중단"
+   "t": "Frankie Valli, The Four Seasons frontman, dies at 92",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNjd2M1BrTUVzM3RhWWtKcHd5QTZTNDkzdGR0QU4zR3d6RDdvOGswOWxHSzJRTkVwOU5hU3Q5SW43WFBFdkpfeTN2bkFpNGNJR05rLV9WUk1RWEY3MjdNZ1ZJN2Z0MlpzZ3VJRWR0aWpkamdGc1lVQmtxZ0l0TGNYLWROd3BaQ2Fo?oc=5",
+   "k": "포시즌스의 프런트맨인 프랭키 발리, 92세의 나이로 사망"
   },
   {
    "s": "BBC",
@@ -154,9 +160,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Oil prices up as Middle East attacks stoke supply uncertainty",
-   "u": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
-   "k": "중동 지역의 공격으로 공급 불확실성이 고조되면서 유가 상승"
+   "t": "Gold muted as markets await inflation data for Fed rate clues",
+   "u": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues",
+   "k": "연준의 금리 인상 단서를 위한 인플레이션 데이터를 기다리는 시장, 금값은 보합세"
   },
   {
    "s": "Bangkok Post",
@@ -171,16 +177,10 @@
    "k": "크리스마스 쇼핑: 올해 지출이 가장 많을 것으로 예상되는 유럽 국가는 어디인가요?"
   },
   {
-   "s": "SCMP",
-   "t": "Southeast Asian investors looking to cash in on Hong Kong property: RealVantage",
-   "u": "https://www.scmp.com/business/money/article/3378673/southeast-asian-investors-looking-cash-hong-kong-property-realvantage",
-   "k": "홍콩 부동산으로 수익을 내고자 하는 동남아시아 투자자: RealVantage"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Gold rates today: Check prices across cities",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-21-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136910932.cms",
-   "k": "오늘의 금 시세: 여러 도시의 가격 확인"
+   "s": "MercoPress",
+   "t": "US Senate passes new chip export controls in wake of Nvidia scandal",
+   "u": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "미 상원, 엔비디아 스캔들 여파로 새로운 칩 수출 통제안 통과"
   }
  ]
 }
