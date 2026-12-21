@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:38:09+09:00",
+  "updated": "2026-12-22T06:08:21+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "올해 제약바이오 기술수출 23조원…건수·규모 작년보다 줄어",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221119600017",
+      "published": "2026-12-22T06:01:01+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "11월 서울 아파트 거래 27% 급감…강남 상승세 둔화·동북권 강세",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221165100004",
+      "published": "2026-12-22T06:00:02+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
@@ -180,6 +194,20 @@
       "published": "2026-12-21T17:57:58+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "'듄3' 시사회 취소한 중국…\"달라이 라마 의상서 영감\" 문제 됐나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122137107",
+      "published": "2026-12-21T17:57:41+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 의회 65년 관행 깨졌다…국방수권법 연내 처리 불발",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122136341",
+      "published": "2026-12-21T17:57:03+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "두산에너빌리티 들썩…美 텍사스 발전소 수혜 기대감",
       "source": "한국경제",
@@ -272,6 +300,13 @@
     },
     {
       "category": "부동산",
+      "title": "IPARK현대산업개발, 숙대입구역세권 수주…도시정비 7조원 눈앞",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612213297i",
+      "published": "2026-12-21T16:04:06+09:00"
+    },
+    {
+      "category": "부동산",
       "title": "서울은 줄고 경기는 늘고…내년 새 아파트 입주 '극과 극'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612212942i",
@@ -290,41 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221038600030",
       "published": "2026-12-21T14:01:35+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "팬데믹 때 팔았던 항공주 다시 담는 버크셔…델타항공 지분 10% 돌파",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212667i",
-      "published": "2026-12-21T13:54:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美, 한국산 반도체 장비까지 中 수출 옥죈다… 한미반도체·주성엔지니어링 영향권",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212545i",
-      "published": "2026-12-21T12:41:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "LH, 3기 신도시 6곳 '도시조명계획' 세운다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212533i",
-      "published": "2026-12-21T11:27:24+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "회사가 직원 상대 '노조 반대' 설명회 열어도 괜찮다?…뒤집힌 美 판단 [김대영의 노무스쿨]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612201461g",
-      "published": "2026-12-21T11:21:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "엔비디아·ASML, 中 매출 막힌다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212215i",
-      "published": "2026-12-21T10:09:00+09:00"
     }
   ]
 }
