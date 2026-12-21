@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:00+09:00",
+ "updated": "2026-12-21T13:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -64,15 +64,15 @@
   },
   {
    "s": "CNA",
-   "t": "Substantial increase in Megaspeed's revenue, assets raises questions about its activities: MOF",
-   "u": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-mof-inspector-6728741",
-   "k": "메가스피드의 매출 및 자산이 대폭 증가하면서 그 활동에 대한 의문 제기: MOF"
+   "t": "South Korea says central bank move will not undermine BOK's creditworthiness or independence",
+   "u": "https://www.channelnewsasia.com/business/south-korea-says-central-bank-move-will-not-undermine-boks-creditworthiness-or-independence-6728931",
+   "k": "한국 정부, 중앙은행의 이번 조치가 한국은행의 신용도나 독립성을 훼손하지 않을 것이라고 밝혀"
   },
   {
    "s": "Straits Times",
-   "t": "Employment rises in Q3; retrenchment climbs and job vacancies for PMETs and fresh grads fall",
-   "u": "https://www.straitstimes.com/business/singapore-employment-rises-in-q3-as-retrenchment-climbs-and-job-vacancies-for-pmets-and-fresh-grads",
-   "k": "3분기 고용 증가, PMET 및 신입 졸업생 대상의 감원 증가 및 구인 감소"
+   "t": "More than shopping: How Singapore malls are set to transform after investors bet billions in 2026",
+   "u": "https://www.straitstimes.com/business/investors-bet-billions-on-singapore-malls-even-as-landlords-rethink-their-appeal-to-shoppers",
+   "k": "쇼핑 그 이상: 2026년 투자자들이 수십억 달러를 투자한 후 싱가포르 쇼핑몰이 어떻게 변화할 것인가"
   },
   {
    "s": "Bangkok Post",
@@ -85,12 +85,6 @@
    "t": "Egypt builds new trade route across Sinai to link Europe with Jordan, Iraq and Syria",
    "u": "https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria",
    "k": "이집트, 유럽과 요르단, 이라크, 시리아를 연결하는 시나이 반도 횡단 신규 무역로 건설"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Falklands ship row derails Chile-Argentina energy summit",
-   "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
   },
   {
    "s": "Buenos Aires Times",
@@ -166,21 +160,27 @@
   },
   {
    "s": "CNA",
-   "t": "Singapore’s labour market grows in Q3, but more AI-adopting firms report job cuts, reduced hiring",
-   "u": "https://www.channelnewsasia.com/singapore/labour-market-q3-2026-retrenchments-ai-jobs-mom-6728691",
-   "k": "싱가포르의 노동 시장은 3분기에 성장했지만, AI를 도입하는 기업일수록 일자리를 줄이고 채용을 축소했습니다."
+   "t": "Substantial increase in Megaspeed's revenue, assets raises questions about its activities: MOF",
+   "u": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-mof-inspector-6728741",
+   "k": "메가스피드의 매출 및 자산이 대폭 증가하면서 그 활동에 대한 의문 제기: MOF"
   },
   {
    "s": "Straits Times",
-   "t": "Should you reveal your last drawn salary to a new employer and will saying no hurt you?",
-   "u": "https://www.straitstimes.com/business/should-you-reveal-your-last-drawn-salary-to-a-new-employer-and-will-saying-no-hurt-you",
-   "k": "새로운 고용주에게 마지막으로 받은 급여를 공개해야 할까요? 아니요라고 답하면 불이익을 당할까요?"
+   "t": "Employment rises in Q3; retrenchment climbs and job vacancies for PMETs and fresh grads fall",
+   "u": "https://www.straitstimes.com/business/singapore-employment-rises-in-q3-as-retrenchment-climbs-and-job-vacancies-for-pmets-and-fresh-grads",
+   "k": "3분기 고용 증가, PMET 및 신입 졸업생 대상의 감원 증가 및 구인 감소"
   },
   {
    "s": "Bangkok Post",
    "t": "Hazardous waste imports face scrutiny",
    "u": "https://www.bangkokpost.com/business/general/3376095/hazardous-waste-imports-face-scrutiny",
    "k": "유해 폐기물 수입에 대한 철저한 조사"
+  },
+  {
+   "s": "Euronews",
+   "t": "Global gambling industry nears $1 trillion as AI and online betting reshape the market",
+   "u": "https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market",
+   "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
   }
  ]
 }
