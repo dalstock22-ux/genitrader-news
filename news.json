@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:53:41+09:00",
+  "updated": "2026-12-21T18:11:16+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,10 +48,31 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "두산에너빌리티 들썩…美 텍사스 발전소 수혜 기대감",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122135561",
+      "published": "2026-12-21T17:47:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "회사채 이어 CP 금리까지 치솟아",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122135771",
       "published": "2026-12-21T17:42:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "1기 신도시 재정비 '탄력'…특별구역 9.9만가구",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122134821",
+      "published": "2026-12-21T17:16:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "내년 아파트 입주 18.7만가구…경기·대전 늘고 대구·경남 '뚝'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122134851",
+      "published": "2026-12-21T17:15:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -75,6 +96,13 @@
       "published": "2026-12-21T16:44:00+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221137800002",
+      "published": "2026-12-21T16:44:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "서울은 줄고 경기는 늘고…내년 새 아파트 입주 '극과 극'",
       "source": "한국경제",
@@ -94,6 +122,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221038600030",
       "published": "2026-12-21T14:01:35+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "팬데믹 때 팔았던 항공주 다시 담는 버크셔…델타항공 지분 10% 돌파",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212667i",
+      "published": "2026-12-21T13:54:00+09:00"
     },
     {
       "category": "해외시장",
@@ -143,6 +178,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122011811",
       "published": "2026-12-21T09:38:11+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "中, 3년 5개월만에 美에 갈륨 수출 재개…핵심 광물 빗장 푸나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212064i",
+      "published": "2026-12-21T09:36:00+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122012981",
       "published": "2026-12-20T18:28:25+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "올해 서울에 집 산 사람 48%는 '생애 첫 집'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012951",
-      "published": "2026-12-20T18:28:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "전셋집 줄고 대출 막히자 '서울 외곽' 몰렸다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012941",
-      "published": "2026-12-20T18:28:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "이 대통령, 한은 이전 공식화…\"지방서도 독립적 업무 가능\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012991",
-      "published": "2026-12-20T18:27:47+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "기업 60% \"회사채 발행 어려워졌다\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012971",
-      "published": "2026-12-20T18:27:23+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "주요 상장사 4곳 중 1곳, 감사위원 물갈이 되나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013031",
-      "published": "2026-12-20T18:27:07+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "내년 실손보험료 8~9% 뛸듯…4세대 상품은 두자릿수 전망",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013001",
-      "published": "2026-12-20T18:27:00+09:00"
     }
   ]
 }
