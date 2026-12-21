@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-21T19:08+09:00",
+ "updated": "2026-12-21T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "The places you can’t visit in 2027",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSdmU5cmE5eFdNVERUVnBWR2FTVmw5TkR4M3FRVklucVFXMVRreGpDT1o5RjNONjVDUVh4Z0hEVmE3U0ZKWUo2Q25nbmN3NnhPRVFSS1VkN1A4cVBkNEFERVdXUV82cmthM3c?oc=5",
-   "k": "2027년에 방문할 수 없는 장소"
-  },
-  {
-   "s": "CNN",
-   "t": "Inside the rough and tumble world of the Supreme Court bar",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTU14NFJ4US1NZUgyTTA4OUNMZG5zanV3NnFuUWU3cVEzS2NIMS1yTWxKcGR1bjg5dUI2Rmtjb2Y4R3hhNHZXSk9Rc25ZUTY4RF8tWHo4U3RKVU0wNTZGdjM4VjZiOFhBUjMyUmlvaEhpaWpIU0pFLTdpNENaTmJjS2I2MGtMOE94VnlR?oc=5",
-   "k": "대법원 변호사 단체의 격렬하고 혼란스러운 세계 속으로"
+   "t": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2RaMm96N3ByNzl1Ql9TWWFvYzY1czl6WmhRY2NjTzJiaVNLeFpkRXFjaGlISmVmWkphek1vWHRrb0d2TWpJQTlCZVl3VWwzY3hHV2o0WEE3YmRiMmFidzdyc3dEOG03b0FiQ1pBZk5KNThWZFlNclFuZ0x5SkhyV1pB?oc=5",
+   "k": "'밀레니엄'과 '에일리언'의 주연 배우 랜스 헨릭슨, 86세의 나이로 별세"
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields hold steady as holiday-shortened week begins",
-   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
+   "t": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+   "u": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "k": "투자자들이 2027년 채권 반등에 베팅하는 이유"
   },
   {
    "s": "Guardian",
@@ -40,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
-   "u": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
-   "k": "니콜라스 케이지의 말리부 해변가 저택이 거대한 싱크홀로 인해 여전히 위협을 받고 있어 판자로 막혀 있음"
+   "t": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+   "u": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+   "k": "모건 스탠리는 주가를 억제하던 세 가지 장애물이 사라졌다고 말합니다. 다음으로 자금을 투자할 곳은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Partex.AI acquires Altibbi to expand AI-driven Arabic healthcare",
-   "u": "https://www.arabnews.com/business/partexai-acquires-altibbi-to-expand-ai-driven-arabic-healthcare-3016959",
-   "k": "Partex.AI, AI 기반 아랍어 의료 서비스 확장을 위해 Altibbi 인수"
+   "t": "Saudi Arabia’s non-oil economy accounts for record 58% of GDP",
+   "u": "https://www.arabnews.com/business/saudi-arabias-non-oil-economy-accounts-for-record-58-of-gdp-3017246",
+   "k": "사우디아라비아의 비석유 경제가 GDP의 58%를 차지하며 사상 최고치를 기록했습니다."
   },
   {
    "s": "CNA",
@@ -76,7 +70,7 @@
   },
   {
    "s": "Straits Times",
-   "t": "Malaysian stocks, ringgit hit over 1-year lows as key bloc withdraws support",
+   "t": "Malaysian stocks, ringgit hit over one-year lows as key bloc withdraws support",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
    "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
@@ -118,9 +112,15 @@
   },
   {
    "s": "CNN",
-   "t": "OpenAI says it cut off an experimental AI model after agents held virtual wedding",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTROQmkxRy1kbE5iQnlDYkZkazhGM0ZxUjNOUk8yZFVXcjZRc1pSOF9MMnZvZ19Bc09qa1g5dFdkc0F1akVmVlhWV01oa2Q4bXJaNGJyY2JZUURGRE5GOXZjZXVMYUNfc2hGT3padWlTSm5mVlFsOUhtNGM5MC1iZi1R?oc=5",
-   "k": "OpenAI, 에이전트들이 가상 결혼식을 올린 후 실험적 AI 모델을 중단했다고 밝힘"
+   "t": "The places you can’t visit in 2027",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSdmU5cmE5eFdNVERUVnBWR2FTVmw5TkR4M3FRVklucVFXMVRreGpDT1o5RjNONjVDUVh4Z0hEVmE3U0ZKWUo2Q25nbmN3NnhPRVFSS1VkN1A4cVBkNEFERVdXUV82cmthM3c?oc=5",
+   "k": "2027년에 방문할 수 없는 장소"
+  },
+  {
+   "s": "CNN",
+   "t": "In Puerto Rico’s dry southwest, a $2 billion resort plan fuels a fight over water",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamd3ZkNTYTdGVXFqVXJ2OFlveHVnRjcxUUxkc0czYl9jRGhVa0pKYmpPQ3VJdjZ2eFhlVFlYY3czVFZXVGlrSHhPSzk5VERGWnNCTXFPNlloR25QeWRjMU1qeXEyX01GcjBCTHZDeXdwQktQWi1Yckp3c1JCMGdLLWhHc0hEdw?oc=5",
+   "k": "푸에르토리코의 건조한 남서부 지역에서 20억 달러 규모의 리조트 건설 계획이 수자원 분쟁을 촉발하다"
   },
   {
    "s": "BBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
-   "u": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
-   "k": "산타는 정말 존재할까요? 골드만삭스는 이러한 요인들이 연말까지 주식 시장의 상승세를 이끌 수 있다고 말합니다."
+   "t": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
   },
   {
    "s": "TASS",
@@ -159,16 +159,10 @@
    "k": "MOEX 지수, 1.5% 하락폭 확대"
   },
   {
-   "s": "Al Jazeera",
-   "t": "US Senate passes chip export controls amid Nvidia scandal",
-   "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-   "k": "미 상원, 엔비디아 스캔들 속 반도체 수출 통제안 통과"
-  },
-  {
    "s": "Arab News",
-   "t": "Oil prices up as Middle East attacks stoke supply uncertainty",
-   "u": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233",
-   "k": "중동 지역의 공격으로 공급 불확실성이 고조되면서 유가 상승"
+   "t": "Partex.AI acquires Altibbi to expand AI-driven Arabic healthcare",
+   "u": "https://www.arabnews.com/business/partexai-acquires-altibbi-to-expand-ai-driven-arabic-healthcare-3016959",
+   "k": "Partex.AI, AI 기반 아랍어 의료 서비스 확장을 위해 Altibbi 인수"
   },
   {
    "s": "CNA",
@@ -181,6 +175,12 @@
    "t": "Bank of Japan to likely raise rates to 2% in 2027 then pause, ex-central bank policymaker says",
    "u": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
    "k": "일본은행 전 정책 입안자, 2027년 금리 2% 인상 후 동결 가능성 언급"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Air India accuses staff of theft of safety-critical plane parts",
+   "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   }
  ]
 }
