@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T14:40+09:00",
+ "updated": "2026-12-21T15:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Singapore ramps up investigation of Megaspeed saying ‘further allegations’ have emerged",
    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1FmUDVHTUNGUkZ4MERYcDFHSEZadmF4ZGJMZHpPa0J5aHY4NmFKVkVZM0tLc1lBY1lLeENXR0l2SllTOC1EcE5feGdzQ3Z0LWlKd2NxOWFjZjZybkhsMmFxc1ZSQ2J4T3IyMGhYVWtBTk5PSmFRRHJrc013djNxaWo4SU5lY2JKODFDd0w4cm11SE0?oc=5",
-   "k": "싱가포르, '추가 혐의'가 제기됐다며 메가스피드에 대한 조사 강화"
+   "k": "싱가포르, '추가 혐의'가 제기되었다며 메가스피드에 대한 조사 강화"
   },
   {
    "s": "BBC",
@@ -22,21 +22,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "u": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "k": "루비오 상원의원, 호르무즈 해협에서 공격이 계속되는 가운데 미국이 이란 전쟁 해결에 가까워지지 않았다고 확인"
+   "t": "Investors are betting on a bond bounce in 2027. Here's why",
+   "u": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "k": "투자자들이 2027년 채권 반등에 베팅하는 이유"
   },
   {
    "s": "Guardian",
-   "t": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
-   "u": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
-   "k": "배터리 화재 우려로 수천 명의 재규어 소유주가 전기차 충전 제한에 직면"
+   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 돈을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -54,19 +54,19 @@
    "s": "Arab News",
    "t": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
    "u": "https://www.arabnews.com/world/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-3017222",
-   "k": "마이크로소프트 CEO 사티아 나델라, AI 랩의 사이버 방어 가격 책정 비판"
+   "k": "마이크로소프트 CEO 사티아 나델라, AI 랩의 사이버 방어 가격 책정에 대해 비판"
   },
   {
    "s": "CNA",
-   "t": "South Korea says central bank move will not undermine BOK's creditworthiness or independence",
-   "u": "https://www.channelnewsasia.com/business/south-korea-says-central-bank-move-will-not-undermine-boks-creditworthiness-or-independence-6728931",
-   "k": "한국 정부, 중앙은행의 이번 조치가 한국은행의 신용도나 독립성을 훼손하지 않을 것이라고 밝혀"
+   "t": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "u": "https://www.channelnewsasia.com/business/microsofts-nadella-warns-ai-making-cyberattacks-easier-urges-cheaper-defences-6729046",
+   "k": "마이크로소프트의 나델라 CEO, AI가 사이버 공격을 더 쉽게 만들고 있다며 저렴한 방어 수단을 촉구"
   },
   {
    "s": "Straits Times",
-   "t": "More than shopping: How Singapore malls are set to transform after investors bet billions in 2026",
-   "u": "https://www.straitstimes.com/business/investors-bet-billions-on-singapore-malls-even-as-landlords-rethink-their-appeal-to-shoppers",
-   "k": "쇼핑 그 이상: 2026년 투자자들이 수십억 달러를 투자하면서 싱가포르 쇼핑몰이 어떻게 변화할 것인가"
+   "t": "Gold muted as markets await inflation data for Fed rate clues",
+   "u": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues",
+   "k": "연준의 금리 인상 단서를 위한 인플레이션 데이터를 기다리는 시장, 금값은 보합세"
   },
   {
    "s": "Bangkok Post",
@@ -76,15 +76,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Christmas shopping: Which European countries are set to spend more this year?",
-   "u": "https://www.euronews.com/2026/12/21/christmas-shopping-which-european-countries-are-set-to-spend-more-this-year",
-   "k": "크리스마스 쇼핑: 올해 지출이 가장 많을 것으로 예상되는 유럽 국가는 어디인가요?"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Falklands ship row derails Chile-Argentina energy summit",
-   "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 분쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+   "t": "Europe got tough on China in 2026. But is it ready to pay the price?",
+   "u": "https://www.euronews.com/2026/12/21/europe-got-tough-on-china-in-2026-but-is-it-ready-to-pay-the-price",
+   "k": "2026년, 유럽은 중국에 대해 강경한 입장을 취했습니다. 하지만 그 대가를 치를 준비가 되어 있을까요?"
   },
   {
    "s": "Buenos Aires Times",
@@ -94,15 +88,15 @@
   },
   {
    "s": "SCMP",
-   "t": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
-   "k": "텐센트가 지원하는 위닥터, 홍콩 IPO 계획 재개로 10억 달러 조달 가능: 소식통"
+   "t": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
+   "k": "금융 부문이 2027년 위험을 예측하는 가운데, AI 해킹이 가장 큰 우려 사항으로 부상"
   },
   {
    "s": "Economic Times",
-   "t": "Gold rates today: Check prices across cities",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-21-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136910932.cms",
-   "k": "오늘의 금 시세: 여러 도시의 가격 확인"
+   "t": "Lottery agent gets Rs 95L commission, wins tax case",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/lottery-agent-earns-rs-95-09-lakh-gross-commission-but-declares-rs-10-19-lakh-net-income-gets-income-tax-notice-he-wins-case-in-itat-cochin-for-this-reason/articleshow/136910790.cms",
+   "k": "복권 판매점, 950만 루피의 수수료를 받고 세금 소송에서 승소"
   },
   {
    "s": "CNN",
@@ -124,15 +118,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia customer Megaspeed could face further action in Singapore",
-   "u": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-   "k": "Nvidia 고객사인 Megaspeed가 싱가포르에서 추가 조치를 받을 수 있음"
+   "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "u": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "k": "루비오 상원의원, 호르무즈 해협에서 공격이 계속되는 가운데 미국이 이란 전쟁 해결에 가까워지지 않았다고 확인"
   },
   {
    "s": "Guardian",
-   "t": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
-   "u": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
-   "k": "파운드랜드(Poundland)의 구원자, 블랙번 부동산 재벌은 누구인가?"
+   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
   },
   {
    "s": "MarketWatch",
@@ -144,7 +138,7 @@
    "s": "Al Jazeera",
    "t": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "k": "이란 전쟁 실시간 속보: 아락치 부장관, 미국 제재에도 불구하고 이란인들은 무릎 꿇지 않을 것이라고 밝혀"
+   "k": "이란 전쟁 실시간 속보: 아라그치 부장관, 미국 제재에도 불구하고 이란인들은 무릎 꿇지 않을 것이라고 밝혀"
   },
   {
    "s": "Arab News",
@@ -154,15 +148,15 @@
   },
   {
    "s": "CNA",
-   "t": "Megaspeed's sharp rise in revenue, assets raises questions over its activities: Singapore's finance ministry",
-   "u": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-inspector-nicky-tan-6728741",
-   "k": "메가스피드의 매출과 자산이 급격히 증가하면서 그 활동에 의문이 제기됨: 싱가포르 재무부"
+   "t": "Analysis:Another record wave of borrowing could shake global markets in 2027",
+   "u": "https://www.channelnewsasia.com/business/analysisanother-record-wave-borrowing-could-shake-global-markets-in-2027-6729051",
+   "k": "분석: 2027년, 또 다른 기록적인 차입 물결이 글로벌 시장을 뒤흔들 수 있음"
   },
   {
    "s": "Straits Times",
-   "t": "Employment rises in Q3; retrenchment climbs and job vacancies for PMETs and fresh grads fall",
-   "u": "https://www.straitstimes.com/business/singapore-employment-rises-in-q3-as-retrenchment-climbs-and-job-vacancies-for-pmets-and-fresh-grads",
-   "k": "3분기 고용 증가; PMET 및 신입 졸업생의 감원 증가 및 구인 감소"
+   "t": "Oil prices up as Middle East attacks stoke supply uncertainty",
+   "u": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "k": "중동 지역의 공격으로 공급 불확실성이 고조되면서 유가 상승"
   },
   {
    "s": "Bangkok Post",
@@ -172,15 +166,21 @@
   },
   {
    "s": "Euronews",
-   "t": "Egypt builds new trade route across Sinai to link Europe with Jordan, Iraq and Syria",
-   "u": "https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria",
-   "k": "이집트, 유럽과 요르단, 이라크, 시리아를 연결하는 시나이 반도 횡단 신규 무역로 건설"
+   "t": "Christmas shopping: Which European countries are set to spend more this year?",
+   "u": "https://www.euronews.com/2026/12/21/christmas-shopping-which-european-countries-are-set-to-spend-more-this-year",
+   "k": "크리스마스 쇼핑: 올해 지출이 가장 많을 것으로 예상되는 유럽 국가는 어디인가요?"
   },
   {
-   "s": "MercoPress",
-   "t": "US Senate passes new chip export controls in wake of Nvidia scandal",
-   "u": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "미 상원, 엔비디아 스캔들 여파로 새로운 칩 수출 통제안 통과"
+   "s": "SCMP",
+   "t": "Southeast Asian investors looking to cash in on Hong Kong property: RealVantage",
+   "u": "https://www.scmp.com/business/money/article/3378673/southeast-asian-investors-looking-cash-hong-kong-property-realvantage",
+   "k": "홍콩 부동산으로 수익을 내고자 하는 동남아시아 투자자: RealVantage"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Gold rates today: Check prices across cities",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-21-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136910932.cms",
+   "k": "오늘의 금 시세: 여러 도시의 가격 확인"
   }
  ]
 }
