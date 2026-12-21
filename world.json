@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-21T23:40+09:00",
+ "updated": "2026-12-22T00:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "JPM Stock Quote Price and Forecast",
    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1aWp3QkNGcnZrLWNLMmhtOV9CUnpqNGF5WlFDMTV2VEt2bmtYd2hSUXhONFZlaWluY1NrenVST2lTZ3gzU1dNek05anp0MGc?oc=5",
-   "k": "JPM 주가 시세 및 전망"
+   "k": "JPM 주가 및 전망"
   },
   {
    "s": "BBC",
-   "t": "China threatens measures against US laws to restrict AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "k": "중국, AI 칩 수출을 제한하는 미국 법에 대해 '조치'를 취하겠다고 위협"
+   "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+   "k": "OpenAI, '결혼식'을 위한 가상 세계를 만든 후 AI 모델을 종료하다"
   },
   {
    "s": "CNBC",
-   "t": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-   "u": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-   "k": "OpenAI, 고급 모델과 기능을 일부 기업에 제공하는 Voyager 출시"
+   "t": "Capital One to buy Cars.com for about $993 million",
+   "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
   },
   {
    "s": "Guardian",
-   "t": "Anglo American shares fall after suspending operations at Chilean copper mine amid pollution crisis – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "k": "중국 반도체 판매에 대한 미국 수출 통제법에 대해 시장은 무관심한 반응을 보임 – 비즈니스 라이브"
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-   "u": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-   "k": "마이크론이 미국 최대의 수익 창출 기업 중 하나로 변모한 과정 — 차트 3개로 살펴보기"
+   "t": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
+   "u": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
+   "k": "닷컴 버블은 잊으세요. AI 붐은 1969년과 묘하게 닮았으며, S&P 500 지수가 35% 하락하는 것이 다음 단계가 될 수 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -42,43 +42,43 @@
    "s": "TASS",
    "t": "Putin launches operations at Kharasaveyskoye gas condensate field via video link",
    "u": "https://tass.com/economy/2238891",
-   "k": "푸틴 대통령, 화상 연결을 통해 하라사베이스코예 가스 콘덴세이트전(田) 운영 개시"
+   "k": "푸틴 대통령, 화상 연결을 통해 하라사베이스코예 가스 콘덴세이트전(田) 가동 개시"
   },
   {
    "s": "Al Jazeera",
-   "t": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "u": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-   "k": "러시아의 크림반도 위기: 우크라이나는 어떻게 다시 케르치 다리를 공격하고 있나요?"
+   "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+   "k": "EU 수사관들이 수사를 개시하자 러시아는 세르비아 폭발 사건과의 연관성을 부인"
   },
   {
    "s": "Arab News",
    "t": "China vows ‘resolute measures’ after US Senate passes chip restriction bills",
    "u": "https://www.arabnews.com/world/china-vows-resolute-measures-after-us-senate-passes-chip-restriction-bills-3017297",
-   "k": "미 상원이 반도체 규제 법안을 통과시키자 중국이 '강력한 조치'를 약속하다"
+   "k": "미 상원이 반도체 규제 법안을 통과시키자 중국이 '강력한 조치'를 약속했습니다."
   },
   {
    "s": "CNA",
-   "t": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "u": "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
-   "k": "OpenAI, 에이전트가 스크립트를 벗어난 지 며칠 만에 일부 기업에 강력한 내부 AI 모델 액세스 제공"
+   "t": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "u": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161",
+   "k": "아마존, 외부 에이전트와의 드문 협력으로 AI 어시스턴트 Instinct와 파트너십 체결"
+  },
+  {
+   "s": "Straits Times",
+   "t": "OpenAI offers some firms access to powerful internal AI models days after agents go off-script",
+   "u": "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script",
+   "k": "OpenAI, 에이전트가 스크립트를 벗어난 지 며칠 만에 일부 기업에 강력한 내부 AI 모델에 대한 액세스 제공"
   },
   {
    "s": "Bangkok Post",
    "t": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
    "u": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
-   "k": "중국, 향후 10년간 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
+   "k": "중국, 향후 10년 내 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
   },
   {
    "s": "Euronews",
    "t": "Slovenia tops The Economist's ranking of best-performing economies in 2026",
    "u": "https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026",
-   "k": "슬로베니아, 2026년 경제 성과가 가장 우수한 국가 순위에서 1위 차지"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Falklands ship row derails Chile-Argentina energy summit",
-   "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 분쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+   "k": "슬로베니아, 2026년 경제 성과가 가장 우수한 국가 순위에서 이코노미스트가 선정한 1위 국가"
   },
   {
    "s": "Buenos Aires Times",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Fed's Christmas inflation test",
-   "u": "https://economictimes.indiatimes.com/world/money/the-feds-favorite-inflation-number-comes-out-two-days-before-christmas-what-a-3-3-reading-would-mean-for-your-loans-and-savings/articleshow/136920783.cms",
-   "k": "연준의 크리스마스 인플레이션 테스트"
+   "t": "Gold price crashes today",
+   "u": "https://economictimes.indiatimes.com/world/business/gold-price-today-crashes-bullion-experts-make-projections-for-2027/articleshow/136925652.cms",
+   "k": "오늘 금값 폭락"
   },
   {
    "s": "CNN",
@@ -106,39 +106,33 @@
   },
   {
    "s": "CNN",
-   "t": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2RaMm96N3ByNzl1Ql9TWWFvYzY1czl6WmhRY2NjTzJiaVNLeFpkRXFjaGlISmVmWkphek1vWHRrb0d2TWpJQTlCZVl3VWwzY3hHV2o0WEE3YmRiMmFidzdyc3dEOG03b0FiQ1pBZk5KNThWZFlNclFuZ0x5SkhyV1pB?oc=5",
-   "k": "'밀레니엄'과 '에일리언'의 주연 배우 랜스 헨릭슨, 86세의 나이로 별세"
+   "t": "Inside the rough and tumble world of the Supreme Court bar",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTU14NFJ4US1NZUgyTTA4OUNMZG5zanV3NnFuUWU3cVEzS2NIMS1yTWxKcGR1bjg5dUI2Rmtjb2Y4R3hhNHZXSk9Rc25ZUTY4RF8tWHo4U3RKVU0wNTZGdjM4VjZiOFhBUjMyUmlvaEhpaWpIU0pFLTdpNENaTmJjS2I2MGtMOE94VnlR?oc=5",
+   "k": "대법원 변호사 단체의 격렬하고 혼란스러운 세계 속으로"
   },
   {
    "s": "BBC",
-   "t": "South East Water shareholders exploring possible sale",
-   "u": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo",
-   "k": "South East Water 주주들이 매각 가능성 모색"
-  },
-  {
-   "s": "BBC",
-   "t": "European investigators to help Serbia establish cause of deadly explosion",
-   "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-   "k": "유럽 수사관들이 세르비아의 치명적인 폭발 원인 규명을 돕다"
+   "t": "China threatens measures against US laws to restrict AI chip exports",
+   "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "k": "중국, AI 칩 수출을 제한하는 미국 법률에 대해 '조치'를 취하겠다고 위협"
   },
   {
    "s": "CNBC",
-   "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "u": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "k": "루비오 상원의원, 호르무즈 해협에서 공격이 계속되는 가운데 미국이 이란 전쟁 해결에 가까워지지 않았다고 확인"
+   "t": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+   "u": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+   "k": "OpenAI, 일부 기업에 고급 모델과 기능을 제공하는 Voyager 출시"
   },
   {
    "s": "Guardian",
-   "t": "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
-   "u": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
-   "k": "그다지 즐겁지 않은 성탄절: 영국 연말연시 시즌이 사상 가장 술이 적게 소비되는 시기가 될 것으로 예상됩니다."
+   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-   "u": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-   "k": "스페이스X, 로켓 기술의 가장 큰 성과를 이룰 수 있는 어려운 도전에 다시 나섭니다"
+   "t": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+   "u": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "k": "'지금 구매하고 나중에 결제하기'는 돈을 사용하는 법을 배우는 청소년에게 '위험한 길'입니다."
   },
   {
    "s": "Moscow Times",
@@ -153,34 +147,40 @@
    "k": "1~11월 조지아와 러시아 간 무역액 9.3% 증가"
   },
   {
+   "s": "Al Jazeera",
+   "t": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "u": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "k": "러시아의 크림반도 위기: 우크라이나는 어떻게 다시 케르치 다리를 공격하고 있나요?"
+  },
+  {
    "s": "Arab News",
    "t": "Saudi AI startups secure record $232m in 2025: report",
    "u": "https://www.arabnews.com/business/saudi-ai-startups-secure-record-232m-in-2025-report-3017257",
-   "k": "사우디아라비아 AI 스타트업, 2025년 사상 최대 규모인 2억 3,200만 달러 투자 유치: 보고서"
+   "k": "사우디아라비아 AI 스타트업, 2025년 사상 최대인 2억 3,200만 달러 투자 유치: 보고서"
   },
   {
    "s": "CNA",
-   "t": "From international banking scandals to Megaspeed: Who is veteran investigator Nicky Tan?",
-   "u": "https://www.channelnewsasia.com/singapore/megaspeed-investigator-nicky-tan-nvidia-barings-bank-6729901",
-   "k": "국제 은행 스캔들부터 메가스피드까지: 베테랑 수사관 니키 탄은 누구인가?"
+   "t": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "u": "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
+   "k": "OpenAI, 에이전트가 스크립트를 벗어난 지 며칠 후 일부 기업에 강력한 내부 AI 모델 액세스 제공"
   },
   {
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
-   "k": "주요 연합이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
+   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
    "t": "Air India accuses staff of theft of safety-critical plane parts",
    "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 고발"
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   },
   {
    "s": "Euronews",
    "t": "Altria and Japan Tobacco raise Imperial Brands bid before Christmas deadline",
    "u": "https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline",
-   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 제안가 상향 조정"
+   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 입찰가 상향 조정"
   }
  ]
 }
