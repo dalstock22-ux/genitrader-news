@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:19+09:00",
+ "updated": "2026-12-22T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,12 +22,6 @@
   },
   {
    "s": "CNBC",
-   "t": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
-   "u": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
-   "k": "짐 크레이머가 마이크론 주가 하락을 매수 기회로 보는 이유"
-  },
-  {
-   "s": "CNBC",
    "t": "Capital One to buy Cars.com for about $993 million",
    "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
    "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
@@ -40,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "u": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "k": "워싱턴은 AI 칩에 대한 외국 기업의 접근을 제한하는 방향으로 나아가고 있습니다. 이것이 엔비디아와 미중 무역 휴전에 미치는 영향."
+   "t": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "u": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "k": "AST SpaceMobile의 주가가 미국 최대 무선 통신사들로부터 큰 상승세를 보였습니다."
   },
   {
    "s": "Moscow Times",
@@ -70,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
-   "u": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161",
-   "k": "아마존, 외부 에이전트와의 드문 협력으로 AI 어시스턴트 Instinct와 파트너십 체결"
+   "t": "India to make Air India crash investigation report public: minister",
+   "u": "https://www.channelnewsasia.com/world/air-india-plane-crash-investigation-report-public-6730276",
+   "k": "인도, 에어인디아 추락 사고 조사 보고서 공개 예정: 장관"
   },
   {
    "s": "Straits Times",
@@ -118,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "Inside the rough and tumble world of the Supreme Court bar",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTU14NFJ4US1NZUgyTTA4OUNMZG5zanV3NnFuUWU3cVEzS2NIMS1yTWxKcGR1bjg5dUI2Rmtjb2Y4R3hhNHZXSk9Rc25ZUTY4RF8tWHo4U3RKVU0wNTZGdjM4VjZiOFhBUjMyUmlvaEhpaWpIU0pFLTdpNENaTmJjS2I2MGtMOE94VnlR?oc=5",
-   "k": "대법원 변호사 단체의 격렬하고 혼란스러운 세계 속으로"
+   "t": "Advent everything: The countdown calendar moves far, far beyond chocolate",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OdE1ULXlfYlR2RDRBRXdEYTdXZEdmRWR0NVU0VFFMT25PSmRpRXpMNFdBVEZ3ak9IaUZvZ3lGblN2RlJIamtiRjNkZDU4SWJ5TGtmR0pPRURmQThUY3FuUm8zR05xVlZ1ZGNsd3FOaWJha3ZGaEE?oc=5",
+   "k": "모든 것이 있는 어드벤트: 초콜릿을 훨씬 뛰어넘는 카운트다운 캘린더"
   },
   {
    "s": "BBC",
@@ -130,9 +124,9 @@
   },
   {
    "s": "CNBC",
-   "t": "How wealthy investors use stock-market volatility to save on taxes",
-   "u": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-   "k": "부유한 투자자들이 주식 시장의 변동성을 활용해 세금을 절약하는 방법"
+   "t": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "u": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "k": "SpaceX 주식, 예상보다 이른 월요일에 트럼프 계좌에 입금됨"
   },
   {
    "s": "Guardian",
@@ -142,9 +136,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "u": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "k": "은퇴할 준비가 되셨나요? 은퇴 후 행복한 삶을 누릴 수 있도록 다음 5가지 질문에 답해 보세요."
+   "t": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "u": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "k": "워싱턴은 AI 칩에 대한 외국 기업의 접근을 제한하는 방향으로 나아가고 있습니다. 이것이 엔비디아와 미중 무역 휴전에 미치는 영향."
   },
   {
    "s": "Moscow Times",
@@ -172,15 +166,21 @@
   },
   {
    "s": "CNA",
-   "t": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "u": "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
-   "k": "OpenAI, 에이전트가 스크립트를 벗어난 지 며칠 후 일부 기업에 강력한 내부 AI 모델 액세스 제공"
+   "t": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "u": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161",
+   "k": "아마존, 외부 에이전트와의 드문 협력으로 AI 어시스턴트 Instinct와 파트너십 체결"
   },
   {
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
    "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Air India accuses staff of theft of safety-critical plane parts",
+   "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   }
  ]
 }
