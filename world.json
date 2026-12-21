@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:08+09:00",
+ "updated": "2026-12-21T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,15 +58,13 @@
   },
   {
    "s": "Arab News",
-   "t": "Oil prices up as Middle East attacks stoke supply uncertainty",
-   "u": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233",
-   "k": "중동 지역의 공격으로 공급 불확실성이 고조되면서 유가 상승"
+   "t": "Partex.AI acquires Altibbi to expand AI-driven Arabic healthcare",
+   "u": "https://www.arabnews.com/business/partexai-acquires-altibbi-to-expand-ai-driven-arabic-healthcare-3016959"
   },
   {
    "s": "CNA",
-   "t": "Vietnam's EVN to raise investment by 6.5% to $5.6 billion in 2027 as power demand surges",
-   "u": "https://www.channelnewsasia.com/business/vietnams-evn-raise-investment-65-56-billion-in-2027-power-demand-surges-6729326",
-   "k": "베트남 EVN, 전력 수요 급증에 따라 2027년 투자액 6.5% 증가한 56억 달러로 상향 조정"
+   "t": "US Senate passes export-control legislation amid Nvidia concerns",
+   "u": "https://www.channelnewsasia.com/world/us-senate-passes-ai-chip-export-control-legislation-6728331"
   },
   {
    "s": "Straits Times",
@@ -106,9 +104,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "PNB revises FD rates: 680-day FD pays up to 7.50%",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/pnb-revises-fd-interest-rates-new-680-day-fd-offers-up-to-7-5-interest-check-latest-rates/articleshow/136914388.cms",
-   "k": "PNB, 정기예금 금리 조정: 680일 정기예금 금리 최대 7.50%"
+   "t": "'Airport slot changes to open market to new airlines'",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/jefferies-says-proposed-airport-slot-changes-may-open-aviation-market-to-new-airlines-challenge-incumbents/articleshow/136910867.cms"
   },
   {
    "s": "CNN",
@@ -160,15 +157,14 @@
   },
   {
    "s": "Arab News",
-   "t": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
-   "u": "https://www.arabnews.com/world/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-3017222",
-   "k": "마이크로소프트 CEO 사티아 나델라, AI 랩의 사이버 방어 가격 책정에 대해 비판"
+   "t": "Oil prices up as Middle East attacks stoke supply uncertainty",
+   "u": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233",
+   "k": "중동 지역의 공격으로 공급 불확실성이 고조되면서 유가 상승"
   },
   {
    "s": "CNA",
-   "t": "Hong Kong banking regulator forms group to tackle quantum computing risks",
-   "u": "https://www.channelnewsasia.com/business/hong-kong-banking-regulator-forms-group-tackle-quantum-computing-risks-6729281",
-   "k": "홍콩 금융감독원, 양자 컴퓨팅 위험 대응을 위한 그룹 구성"
+   "t": "SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says",
+   "u": "https://www.channelnewsasia.com/business/smfg-increase-jgb-buying-in-2027-sees-one-more-rate-hike-summer-ceo-says-6729396"
   },
   {
    "s": "Straits Times",
