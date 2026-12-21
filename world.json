@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:38+09:00",
+ "updated": "2026-12-21T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "Benihana is betting people want its food — without the show",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOdUhwNEZ5cXlMVkxaY0ZHWmV5alV1UVFUNzhRdk8wTUtfZGVIeGVuamFYcE9yWGpYbGg4VzdTUXd3Z0Q4U1VwQVJjUm5ERUEwMVVaYUU4UHNNZGVlNHZGVk1URUhIZXVOOThN?oc=5",
    "k": "베니하나, 손님들이 쇼 없이도 음식을 원한다고 판단"
+  },
+  {
+   "s": "CNN",
+   "t": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
+   "k": "헤즈볼라가 베이루트에서 역대 최대 규모의 반정부 시위를 벌인 후 2명이 사망했습니다."
   },
   {
    "s": "BBC",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "SpaceX aborts Starship test flight due to fuel leak",
-   "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "k": "SpaceX, 역대 최대 규모의 로켓인 스타십의 새로운 시험 비행 준비"
+   "t": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "u": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "k": "데드크로스(death cross)와 같은 터무니없는 지표는 무시하세요. 시장의 회복력은 곳곳에서 나타나고 있습니다."
   },
   {
    "s": "CNBC",
@@ -51,6 +57,12 @@
    "k": "우크라이나, 러시아 남부 크라스노다르 지역 정유소 공격했다고 밝혀"
   },
   {
+   "s": "TASS",
+   "t": "Two oil tankers strike mines in Strait of Hormuz — IRGC",
+   "u": "https://tass.com/world/2238529",
+   "k": "호르무즈 해협에서 유조선 2척이 기뢰에 부딪힘 — 이란혁명수비대(IRGC)"
+  },
+  {
    "s": "Al Jazeera",
    "t": "Who is Iran’s new oil minister, Hamid Bovard?",
    "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
@@ -58,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Israel grants final approval for 560 new settler homes near West Bank village",
-   "u": "https://www.arabnews.com/middle-east/israel-grants-final-approval-for-560-new-settler-homes-near-west-bank-village-3017204",
-   "k": "이스라엘, 요르단강 서안 지구 마을 인근에 신규 정착촌 주택 560채 건설 최종 승인"
+   "t": "US Senate passes export-control legislation amid Nvidia concerns",
+   "u": "https://www.arabnews.com/world/us-senate-passes-export-control-legislation-amid-nvidia-concerns-3017219",
+   "k": "미 상원, 엔비디아 우려 속 수출 통제 법안 통과"
   },
   {
    "s": "CNA",
@@ -76,9 +88,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Growing with Thailand, and with the region",
-   "u": "https://www.bangkokpost.com/business/general/3376110/growing-with-thailand-and-with-the-region",
-   "k": "태국 및 아시아 지역과 함께 성장하기"
+   "t": "Hazardous waste imports face scrutiny",
+   "u": "https://www.bangkokpost.com/business/general/3376095/hazardous-waste-imports-face-scrutiny",
+   "k": "유해 폐기물 수입에 대한 철저한 조사"
   },
   {
    "s": "Euronews",
@@ -124,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "k": "상원이 엔비디아 스캔들 속에서 반도체 수출 통제 법안을 승인하고 하원으로 이송"
+   "t": "SpaceX aborts Starship test flight due to fuel leak",
+   "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "k": "SpaceX, 역대 최대 규모의 로켓인 스타십의 새로운 시험 비행 준비"
   },
   {
    "s": "Guardian",
@@ -141,6 +153,12 @@
    "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
   },
   {
+   "s": "TASS",
+   "t": "US Senate fails to pass defense budget bill at its last session in 2026",
+   "u": "https://tass.com/world/2238505",
+   "k": "미 상원, 2026년 마지막 회기에서 국방 예산안 통과 실패"
+  },
+  {
    "s": "Al Jazeera",
    "t": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
    "u": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
@@ -148,9 +166,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Riyadh’s independent path to credible crisis mediation",
-   "u": "https://www.arabnews.com/opinion/riyadhs-independent-path-to-credible-crisis-mediation-3016652",
-   "k": "신뢰할 수 있는 위기 중재를 위한 리야드의 독립적 행보"
+   "t": "Israel grants final approval for 560 new settler homes near West Bank village",
+   "u": "https://www.arabnews.com/middle-east/israel-grants-final-approval-for-560-new-settler-homes-near-west-bank-village-3017204",
+   "k": "이스라엘, 요르단강 서안 지구 마을 인근에 신규 정착촌 주택 560채 건설 최종 승인"
   },
   {
    "s": "Straits Times",
@@ -160,27 +178,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Medical AI emerges as new growth engine",
-   "u": "https://www.bangkokpost.com/business/general/3376100/medical-ai-emerges-as-new-growth-engine",
-   "k": "의료 AI, 새로운 성장 동력으로 부상"
-  },
-  {
-   "s": "Euronews",
-   "t": "Global gambling industry nears $1 trillion as AI and online betting reshape the market",
-   "u": "https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market",
-   "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
-  },
-  {
-   "s": "SCMP",
-   "t": "Southeast Asian investors looking to cash in on Hong Kong property: RealVantage",
-   "u": "https://www.scmp.com/business/money/article/3378673/southeast-asian-investors-looking-cash-hong-kong-property-realvantage",
-   "k": "홍콩 부동산으로 수익을 내고자 하는 동남아시아 투자자: RealVantage"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Banks seek RBI relief as liquidity crunch bites",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/amid-liquidity-crunch-banks-want-rbi-to-free-up-funds-under-ferr/articleshow/136902961.cms",
-   "k": "유동성 위기로 인해 은행들이 인도중앙은행(RBI)에 구제 조치를 요청하다"
+   "t": "Growing with Thailand, and with the region",
+   "u": "https://www.bangkokpost.com/business/general/3376110/growing-with-thailand-and-with-the-region",
+   "k": "태국 및 아시아 지역과 함께 성장하기"
   }
  ]
 }
