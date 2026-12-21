@@ -1,30 +1,23 @@
 {
- "updated": "2026-12-21T23:08+09:00",
+ "updated": "2026-12-21T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Trump made it easier for staffers to cash in as lobbyists in second term",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVVQX2V2Rmo3a1ctRXRxSWRXTklVYW5lOXM0SUZsTUV4T19tZzJ4eXZqSXU3aEFHYWtsVHRLYllqdnJZQnhNTHZwaWhSNHBDUnpSUHZadVNLQXlDclExU1h3QW81MkF0S0JnS0laT1NNN1ctZS1pZWdlQk1vT0dZYWhmSHUtaHV3LVJZTA?oc=5",
-   "k": "트럼프, 두 번째 임기 동안 참모들이 로비스트로 활동하며 돈을 벌 수 있도록 편의 제공"
-  },
-  {
-   "s": "CNN",
-   "t": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2RaMm96N3ByNzl1Ql9TWWFvYzY1czl6WmhRY2NjTzJiaVNLeFpkRXFjaGlISmVmWkphek1vWHRrb0d2TWpJQTlCZVl3VWwzY3hHV2o0WEE3YmRiMmFidzdyc3dEOG03b0FiQ1pBZk5KNThWZFlNclFuZ0x5SkhyV1pB?oc=5",
-   "k": "'밀레니엄'과 '에일리언'의 주연 배우 랜스 헨릭슨, 86세의 나이로 별세"
+   "t": "JPM Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1aWp3QkNGcnZrLWNLMmhtOV9CUnpqNGF5WlFDMTV2VEt2bmtYd2hSUXhONFZlaWluY1NrenVST2lTZ3gzU1dNek05anp0MGc?oc=5",
+   "k": "JPM 주가 및 전망"
   },
   {
    "s": "BBC",
-   "t": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "t": "China threatens measures against US laws to restrict AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
    "k": "중국, AI 칩 수출을 제한하는 미국 법률에 대해 '조치'를 취하겠다고 위협"
   },
   {
    "s": "CNBC",
-   "t": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
-   "u": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-   "k": "부유한 투자자들이 주식 시장의 변동성을 활용해 세금을 절약하는 방법"
+   "t": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+   "u": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
   },
   {
    "s": "Guardian",
@@ -34,21 +27,19 @@
   },
   {
    "s": "MarketWatch",
-   "t": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-   "u": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-   "k": "SpaceX, 로켓 기술의 최대 성과를 달성할 수 있는 어려운 도전에 다시 나섭니다."
+   "t": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+   "u": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "k": "마이크론이 미국 최대의 수익 창출 기업 중 하나로 거듭난 과정 — 차트 3개로 알아보는 이야기"
   },
   {
    "s": "Moscow Times",
-   "t": "Ukraine Says It Hit Oil Refinery in Southern Russia’s Krasnodar Region",
-   "u": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
-   "k": "우크라이나, 러시아 남부 크라스노다르 지역 정유소 공격했다고 밝혀"
+   "t": "Russia Demands Role in Investigation Into Serbia Plant Blast",
+   "u": "https://www.themoscowtimes.com/2026/12/21/russia-demands-role-in-investigation-into-serbia-plant-blast-a812586"
   },
   {
    "s": "TASS",
-   "t": "Russia-Vietnam trade up 4.8% year-on-year in January-November to $5 bln — ambassador",
-   "u": "https://tass.com/politics/2238857",
-   "k": "러시아-베트남 교역액, 1~11월 전년 동기 대비 4.8% 증가한 50억 달러 기록 — 대사"
+   "t": "Trade turnover between Georgia, Russia up 9.3% in January-November",
+   "u": "https://tass.com/economy/2238881"
   },
   {
    "s": "Al Jazeera",
@@ -58,21 +49,14 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi AI startups secure record $232m in 2025: report",
-   "u": "https://www.arabnews.com/business/saudi-ai-startups-secure-record-232m-in-2025-report-3017257",
-   "k": "사우디아라비아 AI 스타트업, 2025년 사상 최대인 2억 3,200만 달러 투자 유치: 보고서"
+   "t": "China vows ‘resolute measures’ after US Senate passes chip restriction bills",
+   "u": "https://www.arabnews.com/world/china-vows-resolute-measures-after-us-senate-passes-chip-restriction-bills-3017297"
   },
   {
    "s": "CNA",
    "t": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
    "u": "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
    "k": "OpenAI, 에이전트가 스크립트를 벗어난 지 며칠 후 일부 기업에 강력한 내부 AI 모델 액세스 제공"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
-   "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
-   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
@@ -112,9 +96,15 @@
   },
   {
    "s": "CNN",
-   "t": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn?oc=5",
-   "k": "은행들은 AI 기반 사이버 공격으로부터 고객의 자금을 안전하게 지키기 위해 '시간과의 싸움'을 벌이고 있습니다."
+   "t": "Trump made it easier for staffers to cash in as lobbyists in second term",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVVQX2V2Rmo3a1ctRXRxSWRXTklVYW5lOXM0SUZsTUV4T19tZzJ4eXZqSXU3aEFHYWtsVHRLYllqdnJZQnhNTHZwaWhSNHBDUnpSUHZadVNLQXlDclExU1h3QW81MkF0S0JnS0laT1NNN1ctZS1pZWdlQk1vT0dZYWhmSHUtaHV3LVJZTA?oc=5",
+   "k": "트럼프, 두 번째 임기 동안 참모들이 로비스트로 활동하며 돈을 벌 수 있도록 편의 제공"
+  },
+  {
+   "s": "CNN",
+   "t": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2RaMm96N3ByNzl1Ql9TWWFvYzY1czl6WmhRY2NjTzJiaVNLeFpkRXFjaGlISmVmWkphek1vWHRrb0d2TWpJQTlCZVl3VWwzY3hHV2o0WEE3YmRiMmFidzdyc3dEOG03b0FiQ1pBZk5KNThWZFlNclFuZ0x5SkhyV1pB?oc=5",
+   "k": "'밀레니엄'과 '에일리언'의 주연 배우 랜스 헨릭슨, 86세의 나이로 별세"
   },
   {
    "s": "BBC",
@@ -130,27 +120,32 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields rise as holiday-shortened week begins",
-   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
+   "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "u": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "k": "루비오 상원의원, 호르무즈 해협에서 공격이 계속되는 가운데 미국이 이란 전쟁 해결에 가까워지지 않았다고 확인"
   },
   {
    "s": "MarketWatch",
-   "t": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-   "u": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
-   "k": "산타 랠리를 넘어 보세요. 다음은 두 명의 월스트리트 전략가가 2027년 매수 기회를 포착한 분야입니다."
+   "t": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+   "u": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
+   "k": "SpaceX, 로켓 기술의 최대 성과를 달성할 수 있는 어려운 도전에 다시 나섭니다."
+  },
+  {
+   "s": "Moscow Times",
+   "t": "Ukraine Says It Hit Oil Refinery in Southern Russia’s Krasnodar Region",
+   "u": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
+   "k": "우크라이나, 러시아 남부 크라스노다르 지역 정유소 공격했다고 밝혀"
   },
   {
    "s": "TASS",
-   "t": "Global LNG exports lose 2.2% in first 11 months of 2026 — GECF",
-   "u": "https://tass.com/economy/2238841",
-   "k": "2026년 1~11월 글로벌 LNG 수출 2.2% 감소 — GECF"
+   "t": "Putin participates in the opening of transport and gas infrastructure facilities",
+   "u": "https://tass.com/economy/2238877"
   },
   {
    "s": "Arab News",
-   "t": "Oman hotel revenue climbs 21% in Q3 as Khareef season lifts occupancy",
-   "u": "https://www.arabnews.com/business/oman-hotel-revenue-climbs-21-in-q3-as-khareef-season-lifts-occupancy-3017263",
-   "k": "카리프 시즌에 따른 객실 점유율 상승으로 오만 호텔 매출이 3분기에 21% 증가"
+   "t": "Saudi AI startups secure record $232m in 2025: report",
+   "u": "https://www.arabnews.com/business/saudi-ai-startups-secure-record-232m-in-2025-report-3017257",
+   "k": "사우디아라비아 AI 스타트업, 2025년 사상 최대인 2억 3,200만 달러 투자 유치: 보고서"
   },
   {
    "s": "CNA",
@@ -160,9 +155,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Bank of Japan likely to raise rates to 2% in 2027, says ex-central bank policymaker",
-   "u": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
-   "k": "일본은행 전 정책 입안자, 2027년 금리 2% 인상 후 동결 가능성 언급"
+   "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
+   "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
+   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
