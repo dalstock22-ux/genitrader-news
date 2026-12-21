@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:38+09:00",
+ "updated": "2026-12-21T09:45+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Yemen's Houthis hit Saudi gas company with drone",
-   "u": "https://www.channelnewsasia.com/world/yemen-houthi-hit-saudi-gas-company-6728281",
-   "k": "예멘 후티족, 드론으로 사우디아라비아 가스 회사 공격"
+   "t": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "u": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
+   "k": "AI 에이전트가 자체 목표를 추구하기 시작하자 OpenAI가 AI 실험을 중단하다"
   },
   {
    "s": "Straits Times",
@@ -171,16 +171,16 @@
    "k": "이스라엘, 요르단강 서안 지구 마을 인근에 신규 정착촌 주택 560채 건설 최종 승인"
   },
   {
+   "s": "CNA",
+   "t": "Yemen's Houthis hit Saudi gas company with drone",
+   "u": "https://www.channelnewsasia.com/world/yemen-houthi-hit-saudi-gas-company-6728281",
+   "k": "예멘 후티족, 드론으로 사우디아라비아 가스 회사 공격"
+  },
+  {
    "s": "Straits Times",
    "t": "Singapore’s F&B squeeze has not curbed some players’ appetite for expansion",
    "u": "https://www.straitstimes.com/business/singapores-fb-squeeze-has-not-curbed-some-players-appetite-for-expansion",
    "k": "싱가포르의 식음료 업계 침체에도 불구하고 일부 기업의 사업 확장 의지는 꺾이지 않았습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Growing with Thailand, and with the region",
-   "u": "https://www.bangkokpost.com/business/general/3376110/growing-with-thailand-and-with-the-region",
-   "k": "태국 및 아시아 지역과 함께 성장하기"
   }
  ]
 }
