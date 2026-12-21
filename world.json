@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:08+09:00",
+ "updated": "2026-12-22T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,10 +9,22 @@
    "k": "JPM 주가 및 전망"
   },
   {
+   "s": "CNN",
+   "t": "Klobuchar names Kelly Morrison to replace her in US Senate",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeE1remJzVEtGU1lyRm9iNDhWNVNEQmFhZXFpWGhzN2hDX043YUJkekJMUkZHTmZ5Y1RGeEh0X2hRa2huZzhYOVZIcUZiWnlkdGVYNVRMMEk3TmJ4Zk9sU2VpaV9FbjFXZlRmN2hiY1pUNlgxcERiamx0NC1xU1JIZXNxMnA5dDladEUyN0FQbkFYYzk4ZmlfQlZudU9paG8?oc=5",
+   "k": "클로버처 상원의원, 자신의 후임으로 켈리 모리슨 지명"
+  },
+  {
    "s": "BBC",
    "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
    "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
    "k": "OpenAI, '결혼식'을 위한 가상 세계를 만든 후 AI 모델을 종료하다"
+  },
+  {
+   "s": "CNBC",
+   "t": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "u": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+   "k": "3월 저점을 정확히 예측하여 3억 달러를 번 트레이더, S&P 500 지수 상승에 또 베팅"
   },
   {
    "s": "CNBC",
@@ -28,15 +40,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
-   "u": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
-   "k": "닷컴 버블은 잊으세요. AI 붐은 1969년과 묘하게 닮았으며, S&P 500 지수가 35% 하락하는 것이 다음 단계가 될 수 있습니다."
+   "t": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+   "u": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "k": "나스닥 100 지수에 편입되었음에도 주가가 오르지 않으면서 앤트로픽의 주가가 상장 이후 최악의 하루를 맞이하고 있습니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Russia Demands Role in Investigation Into Serbia Plant Blast",
-   "u": "https://www.themoscowtimes.com/2026/12/21/russia-demands-role-in-investigation-into-serbia-plant-blast-a812586",
-   "k": "러시아, 세르비아 공장 폭발 사고 조사에 참여 요구"
+   "t": "Russian Stocks Fall After Central Bank Signals Possible Rate Hike",
+   "u": "https://www.themoscowtimes.com/2026/12/21/russian-stocks-fall-after-central-bank-signals-possible-rate-hike-a812587",
+   "k": "러시아 중앙은행이 금리 인상 가능성을 시사하자 러시아 주식 하락"
   },
   {
    "s": "TASS",
@@ -81,6 +93,12 @@
    "k": "슬로베니아, 2026년 경제 성과가 가장 우수한 국가 순위에서 이코노미스트가 선정한 1위 국가"
   },
   {
+   "s": "MercoPress",
+   "t": "Falklands ship row derails Chile-Argentina energy summit",
+   "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "Carmignac eyes adding to Argentina bond bet that paid off big",
    "u": "https://www.batimes.com.ar/news/economy/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big.phtml",
@@ -94,51 +112,39 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold price crashes today",
-   "u": "https://economictimes.indiatimes.com/world/business/gold-price-today-crashes-bullion-experts-make-projections-for-2027/articleshow/136925652.cms",
-   "k": "오늘 금값 폭락"
+   "t": "Nvidia stock rebounds as AI rental bet gains traction",
+   "u": "https://economictimes.indiatimes.com/world/us/why-are-nvda-shares-rising-today-nvidia-stock-rebounds-23-in-six-days-adds-700-billion-in-market-value-how-ai-chip-rentals-could-fuel-its-next-growth-phase/articleshow/136925317.cms",
+   "k": "AI 렌탈 비즈니스에 대한 기대감으로 엔비디아 주가 반등"
   },
   {
    "s": "CNN",
-   "t": "Trump made it easier for staffers to cash in as lobbyists in second term",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVVQX2V2Rmo3a1ctRXRxSWRXTklVYW5lOXM0SUZsTUV4T19tZzJ4eXZqSXU3aEFHYWtsVHRLYllqdnJZQnhNTHZwaWhSNHBDUnpSUHZadVNLQXlDclExU1h3QW81MkF0S0JnS0laT1NNN1ctZS1pZWdlQk1vT0dZYWhmSHUtaHV3LVJZTA?oc=5",
-   "k": "트럼프, 두 번째 임기 동안 참모들이 로비스트로 활동하며 돈을 벌 수 있도록 편의 제공"
-  },
-  {
-   "s": "CNN",
-   "t": "Inside the rough and tumble world of the Supreme Court bar",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTU14NFJ4US1NZUgyTTA4OUNMZG5zanV3NnFuUWU3cVEzS2NIMS1yTWxKcGR1bjg5dUI2Rmtjb2Y4R3hhNHZXSk9Rc25ZUTY4RF8tWHo4U3RKVU0wNTZGdjM4VjZiOFhBUjMyUmlvaEhpaWpIU0pFLTdpNENaTmJjS2I2MGtMOE94VnlR?oc=5",
-   "k": "대법원 변호사 단체의 격렬하고 혼란스러운 세계 속으로"
+   "t": "Passengers stuck on tarmac at Seattle airport for over 8 hours",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnIxRkpqSHNDeWRyMHFQMW1uTzhmdURXWnY0MG93bVlrc2NnTUdibjZqSHRPczhQNVJUS01ES2I2NUlhUG5YVTV2YkljNHZPRmVib0kzcy1PNHU0cHR6MkdLZW5LYlMyQlZvOUIyTnhEMTJnXzFFRzJhS0g3OWZhRGVQdTA5WnZVZkozMFo1cV96d25mMTl6Q3JMU1FmUDRJV1F1WUFRTG1mNUxrblE?oc=5",
+   "k": "시애틀 공항 활주로에서 8시간 이상 발이 묶인 승객들"
   },
   {
    "s": "BBC",
-   "t": "China threatens measures against US laws to restrict AI chip exports",
+   "t": "China vows measures against US laws to restrict AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
    "k": "중국, AI 칩 수출을 제한하는 미국 법률에 대해 '조치'를 취하겠다고 위협"
   },
   {
-   "s": "CNBC",
-   "t": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-   "u": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-   "k": "OpenAI, 일부 기업에 고급 모델과 기능을 제공하는 Voyager 출시"
-  },
-  {
    "s": "Guardian",
-   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
+   "t": "US Senate passes export-control bill amid Nvidia concerns",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "k": "미 상원, 엔비디아 우려 속 수출 통제 법안 통과"
   },
   {
    "s": "MarketWatch",
-   "t": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-   "u": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-   "k": "'지금 구매하고 나중에 결제하기'는 돈을 사용하는 법을 배우는 청소년에게 '위험한 길'입니다."
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
-   "t": "Ukraine Says It Hit Oil Refinery in Southern Russia’s Krasnodar Region",
-   "u": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
-   "k": "우크라이나, 러시아 남부 크라스노다르 지역 정유소 공격했다고 밝혀"
+   "t": "Russia Demands Role in Investigation Into Serbia Plant Blast",
+   "u": "https://www.themoscowtimes.com/2026/12/21/russia-demands-role-in-investigation-into-serbia-plant-blast-a812586",
+   "k": "러시아, 세르비아 공장 폭발 사고 조사에 참여 요구"
   },
   {
    "s": "TASS",
@@ -175,12 +181,6 @@
    "t": "Air India accuses staff of theft of safety-critical plane parts",
    "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
    "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
-  },
-  {
-   "s": "Euronews",
-   "t": "Altria and Japan Tobacco raise Imperial Brands bid before Christmas deadline",
-   "u": "https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline",
-   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 입찰가 상향 조정"
   }
  ]
 }
