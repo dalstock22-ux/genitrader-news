@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:38:14+09:00",
+  "updated": "2026-12-22T05:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,13 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612224026i",
+      "published": "2026-12-22T01:11:44+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "中, '전략광물' 갈륨 3년반 만에 美 수출",
       "source": "한국경제",
@@ -76,6 +83,20 @@
     },
     {
       "category": "경제·증시",
+      "title": "\"현대차가 돌아왔다\"…이재용 GV90·아틀라스 쌍끌이 주가 폭발 [분석+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122133256",
+      "published": "2026-12-21T22:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"즉시 대피 준비\"…日 홋카이도 강진에 182개 지자체 경계",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122139357",
+      "published": "2026-12-21T21:34:17+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612213929i",
@@ -101,6 +122,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122138477",
       "published": "2026-12-21T20:29:35+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'별별 기네스'…해발 5895m 킬리만자로 정상서 스탠드업 코미디 공연",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122138547",
+      "published": "2026-12-21T20:27:19+09:00"
     },
     {
       "category": "부동산",
@@ -153,10 +181,24 @@
     },
     {
       "category": "부동산",
+      "title": "방배·마곡까지…신혼부부 '미리내집' 823가구 공급",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122134801",
+      "published": "2026-12-21T17:15:09+09:00"
+    },
+    {
+      "category": "부동산",
       "title": "내년 아파트 입주 18.7만가구…경기·대전 늘고 대구·경남 '뚝'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122134851",
       "published": "2026-12-21T17:15:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "대우건설 재건축 수주 8조 돌파",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122134811",
+      "published": "2026-12-21T17:14:27+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612211757i",
       "published": "2026-12-21T09:03:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"3년간 1억 모았는데 전셋값 더 뛰었다\"…30대 직장인 '한숨' [시장톡]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121884866",
-      "published": "2026-12-21T06:30:05+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "공공부문 기간제근로자 절반은 60세 이상…단기계약·반복갱신도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220028000530",
-      "published": "2026-12-21T06:01:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220035300003",
-      "published": "2026-12-21T06:01:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122014467",
-      "published": "2026-12-20T21:23:14+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "건설경기 죽을 판인데…또다른 '반도체 잭팟' 삼성 E&A '훨훨' [분석+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122010427",
-      "published": "2026-12-20T21:00:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612201437i",
-      "published": "2026-12-20T20:55:22+09:00"
     }
   ]
 }
