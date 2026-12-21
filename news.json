@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:08:15+09:00",
+  "updated": "2026-12-22T01:38:14+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,34 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "中, '전략광물' 갈륨 3년반 만에 美 수출",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122139841",
+      "published": "2026-12-22T00:59:52+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612214003i",
+      "published": "2026-12-22T00:07:31+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612213983i",
+      "published": "2026-12-21T23:21:56+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "급식 밥 두 그릇 먹었다가…질책에 촬영까지 당한 고교생들",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122139677",
+      "published": "2026-12-21T22:29:22+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
       "source": "한국경제",
@@ -89,6 +117,13 @@
       "published": "2026-12-21T18:11:14+09:00"
     },
     {
+      "category": "부동산",
+      "title": "'철근 누락' 삼성역 GTX, 내년 5월께 무정차 통과",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122136671",
+      "published": "2026-12-21T18:08:05+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "두산에너빌리티 들썩…美 텍사스 발전소 수혜 기대감",
       "source": "한국경제",
@@ -101,6 +136,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122135771",
       "published": "2026-12-21T17:42:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "LH, 서울 도심복합 신규 후보지 5곳 주민과 첫 간담회",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612213596i",
+      "published": "2026-12-21T17:31:01+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612201437i",
       "published": "2026-12-20T20:55:22+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "우산 든 사람한테 수갑까지…한국계 교사에 총 쏜 美 요원",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122014117",
-      "published": "2026-12-20T20:43:44+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"의원·보좌진 성적 관계 금지\"…美의회 칼 빼들었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122014237",
-      "published": "2026-12-20T20:21:55+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "정부, 초광역특구 추진 논의…주 52시간제 특례 등 쟁점",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220053000002",
-      "published": "2026-12-20T20:15:54+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'7% 빠졌다고? 지금 사야지'…개미들 1136억 쓸어담은 종목 [한경우의 돈 되는 데이터]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121892736",
-      "published": "2026-12-20T20:00:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220020051001",
-      "published": "2026-12-20T19:25:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "유럽, 내달 러 LNG 수입 차단…한겨울 가스값 더 뛰나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013141",
-      "published": "2026-12-20T19:02:00+09:00"
     }
   ]
 }
