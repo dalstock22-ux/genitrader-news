@@ -1,36 +1,42 @@
 {
- "updated": "2026-12-21T22:40+09:00",
+ "updated": "2026-12-21T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "JPM Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1aWp3QkNGcnZrLWNLMmhtOV9CUnpqNGF5WlFDMTV2VEt2bmtYd2hSUXhONFZlaWluY1NrenVST2lTZ3gzU1dNek05anp0MGc?oc=5",
-   "k": "JPM 주가 시세 및 전망"
+   "t": "Trump made it easier for staffers to cash in as lobbyists in second term",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVVQX2V2Rmo3a1ctRXRxSWRXTklVYW5lOXM0SUZsTUV4T19tZzJ4eXZqSXU3aEFHYWtsVHRLYllqdnJZQnhNTHZwaWhSNHBDUnpSUHZadVNLQXlDclExU1h3QW81MkF0S0JnS0laT1NNN1ctZS1pZWdlQk1vT0dZYWhmSHUtaHV3LVJZTA?oc=5",
+   "k": "트럼프, 두 번째 임기 동안 참모들이 로비스트로 활동하며 돈을 벌 수 있도록 편의 제공"
+  },
+  {
+   "s": "CNN",
+   "t": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2RaMm96N3ByNzl1Ql9TWWFvYzY1czl6WmhRY2NjTzJiaVNLeFpkRXFjaGlISmVmWkphek1vWHRrb0d2TWpJQTlCZVl3VWwzY3hHV2o0WEE3YmRiMmFidzdyc3dEOG03b0FiQ1pBZk5KNThWZFlNclFuZ0x5SkhyV1pB?oc=5",
+   "k": "'밀레니엄'과 '에일리언'의 주연 배우 랜스 헨릭슨, 86세의 나이로 별세"
   },
   {
    "s": "BBC",
    "t": "China threatens 'measures' against US laws to restrict AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "k": "중국, AI 칩 수출을 제한하는 미국 법에 대해 '조치'를 취하겠다고 위협"
+   "k": "중국, AI 칩 수출을 제한하는 미국 법률에 대해 '조치'를 취하겠다고 위협"
   },
   {
    "s": "CNBC",
-   "t": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-   "u": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-   "k": "Anthropic이 나스닥 100에 편입됩니다. 지수 펀드 투자자에게 미치는 영향"
+   "t": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
+   "u": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+   "k": "부유한 투자자들이 주식 시장의 변동성을 활용해 세금을 절약하는 방법"
   },
   {
    "s": "Guardian",
-   "t": "Markets shrug off US export control legislation on chip sales to China – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "k": "중국 반도체 판매에 대한 미국 수출 통제법에 대해 시장은 무관심한 반응을 보임 – 비즈니스 라이브"
+   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
   },
   {
    "s": "MarketWatch",
    "t": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
    "u": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-   "k": "스페이스X, 로켓 기술의 가장 큰 성과를 이룰 수 있는 어려운 도전에 다시 나섭니다"
+   "k": "SpaceX, 로켓 기술의 최대 성과를 달성할 수 있는 어려운 도전에 다시 나섭니다."
   },
   {
    "s": "Moscow Times",
@@ -40,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Global LNG exports lose 2.2% in first 11 months of 2026 — GECF",
-   "u": "https://tass.com/economy/2238841",
-   "k": "2026년 1~11월 전 세계 LNG 수출량 2.2% 감소 — GECF"
+   "t": "Russia-Vietnam trade up 4.8% year-on-year in January-November to $5 bln — ambassador",
+   "u": "https://tass.com/politics/2238857",
+   "k": "러시아-베트남 교역액, 1~11월 전년 동기 대비 4.8% 증가한 50억 달러 기록 — 대사"
   },
   {
    "s": "Al Jazeera",
@@ -54,37 +60,37 @@
    "s": "Arab News",
    "t": "Saudi AI startups secure record $232m in 2025: report",
    "u": "https://www.arabnews.com/business/saudi-ai-startups-secure-record-232m-in-2025-report-3017257",
-   "k": "사우디아라비아 AI 스타트업, 2025년 사상 최대 규모인 2억 3,200만 달러 투자 유치: 보고서"
+   "k": "사우디아라비아 AI 스타트업, 2025년 사상 최대인 2억 3,200만 달러 투자 유치: 보고서"
   },
   {
    "s": "CNA",
-   "t": "From international banking scandals to Megaspeed: Who is veteran investigator Nicky Tan?",
-   "u": "https://www.channelnewsasia.com/singapore/megaspeed-investigator-nicky-tan-nvidia-barings-bank-6729901",
-   "k": "국제 은행 스캔들부터 메가스피드까지: 베테랑 수사관 니키 탄은 누구인가?"
+   "t": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "u": "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
+   "k": "OpenAI, 에이전트가 스크립트를 벗어난 지 며칠 후 일부 기업에 강력한 내부 AI 모델 액세스 제공"
   },
   {
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
-   "k": "주요 연합이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
+   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
    "t": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
    "u": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
-   "k": "중국, 향후 10년간 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
+   "k": "중국, 향후 10년 내 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
   },
   {
    "s": "Euronews",
    "t": "Slovenia tops The Economist's ranking of best-performing economies in 2026",
    "u": "https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026",
-   "k": "슬로베니아, 2026년 경제 성과가 가장 우수한 국가 순위에서 1위 차지"
+   "k": "슬로베니아, 2026년 경제 성과가 가장 우수한 국가 순위에서 이코노미스트가 선정한 1위 국가"
   },
   {
    "s": "MercoPress",
    "t": "Falklands ship row derails Chile-Argentina energy summit",
    "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 분쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
   },
   {
    "s": "Buenos Aires Times",
@@ -100,21 +106,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "US stocks to watch: Wall Street eyes fourth day of gains",
-   "u": "https://economictimes.indiatimes.com/world/business/us-stocks-to-watch-today-december-21-wall-street-eyes-fourth-day-of-gains-as-dow-sp-500-and-nasdaq-futures-rise-nvidia-alphabet-micron-and-anthropic-in-focus/articleshow/136921294.cms",
-   "k": "주목할 만한 미국 주식: 월스트리트, 4일 연속 상승세"
+   "t": "Fed's Christmas inflation test",
+   "u": "https://economictimes.indiatimes.com/world/money/the-feds-favorite-inflation-number-comes-out-two-days-before-christmas-what-a-3-3-reading-would-mean-for-your-loans-and-savings/articleshow/136920783.cms",
+   "k": "연준의 크리스마스 인플레이션 테스트"
   },
   {
    "s": "CNN",
-   "t": "Trump made it easier for staffers to cash in as lobbyists in second term",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVVQX2V2Rmo3a1ctRXRxSWRXTklVYW5lOXM0SUZsTUV4T19tZzJ4eXZqSXU3aEFHYWtsVHRLYllqdnJZQnhNTHZwaWhSNHBDUnpSUHZadVNLQXlDclExU1h3QW81MkF0S0JnS0laT1NNN1ctZS1pZWdlQk1vT0dZYWhmSHUtaHV3LVJZTA?oc=5",
-   "k": "트럼프, 두 번째 임기 동안 참모들이 로비스트로 활동하며 돈을 벌 수 있도록 편의 제공"
-  },
-  {
-   "s": "CNN",
-   "t": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2RaMm96N3ByNzl1Ql9TWWFvYzY1czl6WmhRY2NjTzJiaVNLeFpkRXFjaGlISmVmWkphek1vWHRrb0d2TWpJQTlCZVl3VWwzY3hHV2o0WEE3YmRiMmFidzdyc3dEOG03b0FiQ1pBZk5KNThWZFlNclFuZ0x5SkhyV1pB?oc=5",
-   "k": "'밀레니엄'과 '에일리언'의 주연 배우 랜스 헨릭슨, 86세의 나이로 별세"
+   "t": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn?oc=5",
+   "k": "은행들은 AI 기반 사이버 공격으로부터 고객의 자금을 안전하게 지키기 위해 '시간과의 싸움'을 벌이고 있습니다."
   },
   {
    "s": "BBC",
@@ -130,27 +130,21 @@
   },
   {
    "s": "CNBC",
-   "t": "How wealthy investors use stock-market volatility to save on taxes",
-   "u": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-   "k": "부유한 투자자들이 주식 시장의 변동성을 활용해 세금을 절감하는 방법"
-  },
-  {
-   "s": "Guardian",
-   "t": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
-   "u": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-   "k": "담배 회사 임페리얼 브랜즈, 미국 및 일본 경쟁사로부터 290억 파운드의 새로운 인수 제안을 받다"
+   "t": "Treasury yields rise as holiday-shortened week begins",
+   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
   },
   {
    "s": "MarketWatch",
    "t": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
    "u": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
-   "k": "산타 랠리를 넘어보세요. 다음은 두 명의 월스트리트 전략가가 2027년 매수 기회를 포착한 분야입니다."
+   "k": "산타 랠리를 넘어 보세요. 다음은 두 명의 월스트리트 전략가가 2027년 매수 기회를 포착한 분야입니다."
   },
   {
    "s": "TASS",
-   "t": "Russia expects objective investigation into blast at Serb plant, ready to help — minister",
-   "u": "https://tass.com/politics/2238837",
-   "k": "러시아, 세르비아 공장 폭발에 대한 객관적인 조사를 기대하며 지원 준비 — 장관"
+   "t": "Global LNG exports lose 2.2% in first 11 months of 2026 — GECF",
+   "u": "https://tass.com/economy/2238841",
+   "k": "2026년 1~11월 글로벌 LNG 수출 2.2% 감소 — GECF"
   },
   {
    "s": "Arab News",
@@ -160,27 +154,33 @@
   },
   {
    "s": "CNA",
-   "t": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
-   "u": "https://www.channelnewsasia.com/east-asia/trump-taiwan-chips-made-in-china-remarks-6729961",
-   "k": "트럼프 대통령의 대만 칩에 대한 '메이드 인 차이나' 발언, 미국 정책에 대한 의문 제기"
+   "t": "From international banking scandals to Megaspeed: Who is veteran investigator Nicky Tan?",
+   "u": "https://www.channelnewsasia.com/singapore/megaspeed-investigator-nicky-tan-nvidia-barings-bank-6729901",
+   "k": "국제 은행 스캔들부터 메가스피드까지: 베테랑 수사관 니키 탄은 누구인가?"
   },
   {
    "s": "Straits Times",
    "t": "Bank of Japan likely to raise rates to 2% in 2027, says ex-central bank policymaker",
    "u": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
-   "k": "전 일본은행 정책 입안자, 일본은행이 2027년에 금리를 2%로 인상한 후 동결할 가능성이 높다고 밝혀"
+   "k": "일본은행 전 정책 입안자, 2027년 금리 2% 인상 후 동결 가능성 언급"
   },
   {
    "s": "Bangkok Post",
    "t": "Air India accuses staff of theft of safety-critical plane parts",
    "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 고발"
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   },
   {
    "s": "Euronews",
    "t": "Altria and Japan Tobacco raise Imperial Brands bid before Christmas deadline",
    "u": "https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline",
-   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 제안가 상향 조정"
+   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 입찰가 상향 조정"
+  },
+  {
+   "s": "MercoPress",
+   "t": "US Senate passes new chip export controls in wake of Nvidia scandal",
+   "u": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "미 상원, 엔비디아 스캔들 여파로 새로운 칩 수출 통제안 통과"
   }
  ]
 }
