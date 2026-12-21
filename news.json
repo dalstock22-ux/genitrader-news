@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:08:03+09:00",
+  "updated": "2026-12-21T14:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,41 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "\"세금 안 내면 못 나간다\"…전주시, 141명 출국금지 추진",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221084400055",
+      "published": "2026-12-21T14:03:04+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "CJ푸드빌·농식품부 \"미국 뚜레쥬르 K-포도 한정 메뉴 3종 완판\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221038600030",
+      "published": "2026-12-21T14:01:35+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美, 한국산 반도체 장비까지 中 수출 옥죈다… 한미반도체·주성엔지니어링 영향권",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212545i",
+      "published": "2026-12-21T12:41:06+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "LH, 3기 신도시 6곳 '도시조명계획' 세운다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212533i",
+      "published": "2026-12-21T11:27:24+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "회사가 직원 상대 '노조 반대' 설명회 열어도 괜찮다?…뒤집힌 美 판단 [김대영의 노무스쿨]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612201461g",
+      "published": "2026-12-21T11:21:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122013201",
       "published": "2026-12-20T18:20:18+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "글로벌 D램 시장 규모 내년 첫 1조달러 돌파하나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013171",
-      "published": "2026-12-20T18:20:11+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日 금리 뛰자 뒤집힌 '엔캐리'…달러 빌려 엔화로 바꾼다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013121",
-      "published": "2026-12-20T18:20:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'내 삼전닉스 어쩌나'…중국 잡겠다며 美서 나온 초강수",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013181",
-      "published": "2026-12-20T18:19:59+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "GPU 금융, 여전히 대기업 신용 의존",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013161",
-      "published": "2026-12-20T18:19:44+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "화웨이, 내년 AI칩 생산 두 배로 늘린다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013191",
-      "published": "2026-12-20T18:19:33+09:00"
     }
   ]
 }
