@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:08+09:00",
+ "updated": "2026-12-21T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,15 +16,15 @@
   },
   {
    "s": "BBC",
-   "t": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-   "u": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
-   "k": "캐나다 에너지부 장관, BBC에 \"태평양 송유관은 캐나다가 비즈니스에 열려 있음을 전 세계에 보여줄 것\"이라고 밝힘"
+   "t": "European investigators to help Serbia establish cause of deadly explosion",
+   "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+   "k": "유럽 수사관들이 세르비아의 치명적인 폭발 원인 규명을 돕다"
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields hold steady as holiday-shortened week begins",
-   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
+   "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "k": "에이전트들이 AI '딸'을 만들고 결혼식을 올린 후 OpenAI가 실험 모델을 중단하다"
   },
   {
    "s": "Guardian",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+   "u": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+   "k": "OpenAI 에이전트가 가상 결혼식을 올리고 '딸' 모델을 훈련시키며 인간의 통제에 대한 우려를 불러일으킵니다."
   },
   {
    "s": "Moscow Times",
@@ -64,15 +64,15 @@
   },
   {
    "s": "CNA",
-   "t": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
-   "u": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
-   "k": "미국의 새로운 반도체 규제로 타격을 입은 싱가포르 소재 기업에 대해 알아두어야 할 사항"
+   "t": "Vietnam's EVN to raise investment by 6.5% to $5.6 billion in 2027 as power demand surges",
+   "u": "https://www.channelnewsasia.com/business/vietnams-evn-raise-investment-65-56-billion-in-2027-power-demand-surges-6729326",
+   "k": "베트남 EVN, 전력 수요 급증에 따라 2027년 투자액 6.5% 증가한 56억 달러로 상향 조정"
   },
   {
    "s": "Straits Times",
-   "t": "More firms cutting hiring and headcount as they adopt AI: MOM survey",
-   "u": "https://www.straitstimes.com/business/more-firms-cutting-hiring-and-headcount-as-they-adopt-ai-mom-survey",
-   "k": "AI 도입에 따라 채용 및 인력 감축에 나서는 기업 증가: MOM 설문조사"
+   "t": "Malaysian stocks, ringgit hit over 1-year lows as key bloc withdraws support",
+   "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
+   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
@@ -82,7 +82,7 @@
   },
   {
    "s": "Euronews",
-   "t": "Portuguese plan to spend an average 408 euros this Christmas, highest since 2009",
+   "t": "Portuguese plan to spend an average €408 this Christmas, highest since 2009",
    "u": "https://www.euronews.com/2026/12/21/portuguese-plan-to-spend-an-average-408-euros-this-christmas-highest-since-2009",
    "k": "포르투갈인들은 이번 크리스마스에 평균 408유로를 지출할 계획이며, 이는 2009년 이후 최고치입니다."
   },
@@ -106,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Sridhar Vembu's ex-wife wins $1.7 billion protection",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/sridhar-vembu-filed-for-divorce-in-2021-three-years-later-a-customer-email-revealed-a-big-zoho-deal-to-his-wife-she-took-him-to-court-now-california-court-backs-15700-crore-protection-for-her-share/articleshow/136913335.cms",
-   "k": "스리다르 웸부의 전 부인이 17억 달러의 보호 자금을 받다"
+   "t": "PNB revises FD rates: 680-day FD pays up to 7.50%",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/pnb-revises-fd-interest-rates-new-680-day-fd-offers-up-to-7-5-interest-check-latest-rates/articleshow/136914388.cms",
+   "k": "PNB, 정기예금 금리 조정: 680일 정기예금 금리 최대 7.50%"
   },
   {
    "s": "CNN",
@@ -124,15 +124,15 @@
   },
   {
    "s": "BBC",
-   "t": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "u": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-   "k": "그의 놀라운 시험 결과는 AI 부정행위에 대한 의혹을 불러일으켰고, 이후 그는 사망한 채 발견되었습니다."
+   "t": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+   "u": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+   "k": "캐나다 에너지부 장관, BBC에 \"태평양 송유관은 캐나다가 비즈니스에 열려 있음을 전 세계에 보여줄 것\"이라고 밝힘"
   },
   {
    "s": "CNBC",
-   "t": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-   "u": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
-   "k": "전쟁, 혼란, 격변: 2026년 지리정치적 주요 시점 정의"
+   "t": "Treasury yields hold steady as holiday-shortened week begins",
+   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
   },
   {
    "s": "Guardian",
@@ -142,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Al Jazeera",
@@ -160,15 +160,15 @@
   },
   {
    "s": "CNA",
-   "t": "Philippine central bank governor sees 2027 recovery, rate pause hinges on inflation",
-   "u": "https://www.channelnewsasia.com/business/philippine-central-bank-governor-sees-2027-recovery-rate-pause-hinges-inflation-6729236",
-   "k": "필리핀 중앙은행 총재, 2027년 경기 회복 전망, 금리 동결은 인플레이션에 달려 있어"
+   "t": "Hong Kong banking regulator forms group to tackle quantum computing risks",
+   "u": "https://www.channelnewsasia.com/business/hong-kong-banking-regulator-forms-group-tackle-quantum-computing-risks-6729281",
+   "k": "홍콩 금융감독원, 양자 컴퓨팅 위험 대응을 위한 그룹 구성"
   },
   {
    "s": "Straits Times",
-   "t": "Another record wave of borrowing could shake global markets in 2027",
-   "u": "https://www.straitstimes.com/business/another-record-wave-of-borrowing-could-shake-global-markets-in-2027",
-   "k": "2027년, 또 다른 기록적인 차입 물결이 글로벌 시장을 뒤흔들 수 있습니다."
+   "t": "Bank of Japan to likely raise rates to 2% in 2027 then pause, ex-central bank policymaker says",
+   "u": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
+   "k": "일본은행 전 정책 입안자, 2027년 금리 2% 인상 후 동결 가능성 언급"
   },
   {
    "s": "Bangkok Post",
