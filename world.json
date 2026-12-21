@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T14:38+09:00",
+ "updated": "2026-12-21T14:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Singapore ramps up investigation of Megaspeed saying ‘further allegations’ have emerged",
    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1FmUDVHTUNGUkZ4MERYcDFHSEZadmF4ZGJMZHpPa0J5aHY4NmFKVkVZM0tLc1lBY1lLeENXR0l2SllTOC1EcE5feGdzQ3Z0LWlKd2NxOWFjZjZybkhsMmFxc1ZSQ2J4T3IyMGhYVWtBTk5PSmFRRHJrc013djNxaWo4SU5lY2JKODFDd0w4cm11SE0?oc=5",
-   "k": "싱가포르, '추가 혐의'가 제기되었다며 메가스피드에 대한 조사 강화"
+   "k": "싱가포르, '추가 혐의'가 제기됐다며 메가스피드에 대한 조사 강화"
   },
   {
    "s": "BBC",
@@ -28,15 +28,15 @@
   },
   {
    "s": "Guardian",
-   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
+   "t": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+   "u": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+   "k": "배터리 화재 우려로 수천 명의 재규어 소유주가 전기차 충전 제한에 직면"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 돈을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -54,7 +54,7 @@
    "s": "Arab News",
    "t": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
    "u": "https://www.arabnews.com/world/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-3017222",
-   "k": "마이크로소프트 CEO 사티아 나델라, AI 랩의 사이버 방어 가격 책정에 대해 비판"
+   "k": "마이크로소프트 CEO 사티아 나델라, AI 랩의 사이버 방어 가격 책정 비판"
   },
   {
    "s": "CNA",
@@ -66,7 +66,7 @@
    "s": "Straits Times",
    "t": "More than shopping: How Singapore malls are set to transform after investors bet billions in 2026",
    "u": "https://www.straitstimes.com/business/investors-bet-billions-on-singapore-malls-even-as-landlords-rethink-their-appeal-to-shoppers",
-   "k": "쇼핑 그 이상: 2026년 투자자들이 수십억 달러를 투자한 후 싱가포르 쇼핑몰이 어떻게 변화할 것인가"
+   "k": "쇼핑 그 이상: 2026년 투자자들이 수십억 달러를 투자하면서 싱가포르 쇼핑몰이 어떻게 변화할 것인가"
   },
   {
    "s": "Bangkok Post",
@@ -84,7 +84,7 @@
    "s": "MercoPress",
    "t": "Falklands ship row derails Chile-Argentina energy summit",
    "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+   "k": "포클랜드 선박 분쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
   },
   {
    "s": "Buenos Aires Times",
@@ -130,9 +130,9 @@
   },
   {
    "s": "Guardian",
-   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
+   "t": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
+   "u": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+   "k": "파운드랜드(Poundland)의 구원자, 블랙번 부동산 재벌은 누구인가?"
   },
   {
    "s": "MarketWatch",
@@ -144,7 +144,7 @@
    "s": "Al Jazeera",
    "t": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "k": "이란 전쟁 실시간 속보: 아라그치 부장관, 미국 제재에도 불구하고 이란인들은 무릎 꿇지 않을 것이라고 밝혀"
+   "k": "이란 전쟁 실시간 속보: 아락치 부장관, 미국 제재에도 불구하고 이란인들은 무릎 꿇지 않을 것이라고 밝혀"
   },
   {
    "s": "Arab News",
@@ -156,13 +156,13 @@
    "s": "CNA",
    "t": "Megaspeed's sharp rise in revenue, assets raises questions over its activities: Singapore's finance ministry",
    "u": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-inspector-nicky-tan-6728741",
-   "k": "메가스피드의 매출 및 자산 급증으로 사업 활동에 대한 의문 제기: 싱가포르 재무부"
+   "k": "메가스피드의 매출과 자산이 급격히 증가하면서 그 활동에 의문이 제기됨: 싱가포르 재무부"
   },
   {
    "s": "Straits Times",
    "t": "Employment rises in Q3; retrenchment climbs and job vacancies for PMETs and fresh grads fall",
    "u": "https://www.straitstimes.com/business/singapore-employment-rises-in-q3-as-retrenchment-climbs-and-job-vacancies-for-pmets-and-fresh-grads",
-   "k": "3분기 고용 증가, PMET 및 신입 졸업생 대상의 감원 증가 및 구인 감소"
+   "k": "3분기 고용 증가; PMET 및 신입 졸업생의 감원 증가 및 구인 감소"
   },
   {
    "s": "Bangkok Post",
