@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-21T13:08+09:00",
+ "updated": "2026-12-21T13:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "China confirms first MERS cases since 2015, with one death",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ?oc=5",
-   "k": "중국, 2015년 이후 첫 MERS 확진 사례 확인, 사망자 1명 발생"
-  },
   {
    "s": "BBC",
    "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -25,12 +19,6 @@
    "t": "Nvidia customer Megaspeed could face further action in Singapore",
    "u": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
    "k": "Nvidia 고객사인 Megaspeed가 싱가포르에서 추가 조치를 받을 수 있음"
-  },
-  {
-   "s": "CNBC",
-   "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "k": "마두로 대통령 체포 시도 사건과 관련한 Polymarket 베팅 사안에서 전자 통신 사기 혐의로 유죄 판결을 받은 미국 군인"
   },
   {
    "s": "Guardian",
@@ -87,6 +75,12 @@
    "k": "이집트, 유럽과 요르단, 이라크, 시리아를 연결하는 시나이 반도 횡단 신규 무역로 건설"
   },
   {
+   "s": "MercoPress",
+   "t": "Falklands ship row derails Chile-Argentina energy summit",
+   "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "Carmignac eyes adding to Argentina bond bet that paid off big",
    "u": "https://www.batimes.com.ar/news/economy/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big.phtml",
@@ -103,18 +97,6 @@
    "t": "Top tech and startup stories to start your day with",
    "u": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/amazon-indias-leadership-churn-unbound-bets-on-india/articleshow/136907950.cms",
    "k": "하루를 시작하기에 좋은 최고의 기술 및 스타트업 이야기"
-  },
-  {
-   "s": "CNN",
-   "t": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
-   "k": "크리스마스 주간에 눈보라부터 토네이도까지 다양한 기상 이변을 동반한 폭풍이 수백만 명의 여행객을 위협하고 있습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM?oc=5",
-   "k": "상원 군사위원회 신임 위원장, 트럼프 대통령이 쿠바에 대한 군사 행동을 취하기 전에 의회와 협의해야 한다고 밝혀"
   },
   {
    "s": "BBC",
@@ -160,9 +142,8 @@
   },
   {
    "s": "CNA",
-   "t": "Substantial increase in Megaspeed's revenue, assets raises questions about its activities: MOF",
-   "u": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-mof-inspector-6728741",
-   "k": "메가스피드의 매출 및 자산이 대폭 증가하면서 그 활동에 대한 의문 제기: MOF"
+   "t": "Megaspeed's sharp rise in revenue, assets raises questions over its activities: Singapore's finance ministry",
+   "u": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-inspector-nicky-tan-6728741"
   },
   {
    "s": "Straits Times",
@@ -181,6 +162,22 @@
    "t": "Global gambling industry nears $1 trillion as AI and online betting reshape the market",
    "u": "https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market",
    "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
+  },
+  {
+   "s": "MercoPress",
+   "t": "US Senate passes new chip export controls in wake of Nvidia scandal",
+   "u": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+  },
+  {
+   "s": "SCMP",
+   "t": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
+   "k": "금융 부문이 2027년 위험을 예측하는 가운데, AI 해킹이 가장 큰 우려 사항으로 부상"
+  },
+  {
+   "s": "Economic Times",
+   "t": "AI push threatens $2.2 billion in IT revenue",
+   "u": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-push-by-banks-threatens-up-to-2-2-billion-in-indian-it-services-revenue/articleshow/136898415.cms"
   }
  ]
 }
