@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:08+09:00",
+ "updated": "2026-12-22T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-   "u": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-   "k": "시장은 4연속 상승을 기대하고 있습니다. 또한, 아마존은 외부 AI 에이전트를 허용합니다."
+   "t": "Anthropic and OpenAI announce new models as safety debate intensifies",
+   "u": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "k": "안트로픽과 OpenAI, 안전성 논쟁이 격화되는 가운데 새로운 모델 발표"
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "u": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "k": "저는 항공 마일리지를 사용해 파트너와 제 항공권을 구매했습니다. 그는 그게 공짜 돈이라고 주장합니다. 누가 맞는 걸까요?"
+   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,15 +58,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
-   "u": "https://www.arabnews.com/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages-3017323",
-   "k": "파키스탄, 인질 8명이 사망한 광산 캠프 공격 사건과 인도 및 아프가니스탄의 연관성을 시사하는 수사 결과 발표"
+   "t": "Media body issues guide on AI ethics",
+   "u": "https://www.arabnews.com/saudi-arabia/media-body-issues-guide-on-ai-ethics-3017292",
+   "k": "미디어 단체가 AI 윤리에 관한 가이드라인 발표"
   },
   {
    "s": "CNA",
-   "t": "Anthropic revises Claude Constitution to curb AI agent misuse",
-   "u": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
-   "k": "Anthropic, AI 에이전트 오용을 방지하기 위해 Claude Constitution 개정"
+   "t": "New Zealand's Trade Window says cyber incident exposed 2,443 user records",
+   "u": "https://www.channelnewsasia.com/business/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-6730611",
+   "k": "뉴질랜드의 트레이드 윈도우(Trade Window), 사이버 사고로 2,443건의 사용자 기록 유출됐다고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -124,6 +124,12 @@
   },
   {
    "s": "CNBC",
+   "t": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "u": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "k": "Nvidia의 CEO 젠슨 황은 신뢰를 회복하기 위해 '쉼 없이' 노력하겠다고 다짐합니다. 다음은 임직원들에게 보낸 연말연시 서한입니다."
+  },
+  {
+   "s": "CNBC",
    "t": "Capital One to buy Cars.com for about $993 million",
    "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
    "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
@@ -136,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "u": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "k": "저는 항공 마일리지를 사용해 파트너와 제 항공권을 구매했습니다. 그는 그게 공짜 돈이라고 주장합니다. 누가 맞는 걸까요?"
   },
   {
    "s": "Moscow Times",
@@ -160,27 +166,21 @@
   },
   {
    "s": "Arab News",
-   "t": "Nomura says some Saudi stocks trade at discounts that rarely last",
-   "u": "https://www.arabnews.com/business/nomura-says-some-saudi-stocks-trade-at-discounts-that-rarely-last-3017317",
-   "k": "노무라, 일부 사우디 주식은 드물게 지속되는 할인 가격으로 거래된다고 밝혀"
+   "t": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+   "u": "https://www.arabnews.com/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages-3017323",
+   "k": "파키스탄, 인질 8명이 사망한 광산 캠프 공격 사건과 인도 및 아프가니스탄의 연관성을 시사하는 수사 결과 발표"
   },
   {
    "s": "CNA",
-   "t": "Wall Street rises as megacaps extend rally, offset chip weakness",
-   "u": "https://www.channelnewsasia.com/world/wall-street-stocks-megacaps-ai-chip-nvidia-huang-6730376",
-   "k": "메가캡 주식이 상승세를 이어가며 반도체 약세를 상쇄하면서 월스트리트 주가 상승"
+   "t": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "u": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
+   "k": "Anthropic, AI 에이전트 오용을 방지하기 위해 Claude Constitution 개정"
   },
   {
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
    "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Air India accuses staff of theft of safety-critical plane parts",
-   "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   }
  ]
 }
