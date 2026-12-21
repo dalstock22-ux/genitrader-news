@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:38+09:00",
+ "updated": "2026-12-21T20:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "China threatens 'measures' against US laws to restrict AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "k": "중국, AI 칩 수출을 제한하는 미국 법률에 대해 '조치'를 취하겠다고 위협"
+   "k": "중국, AI 칩 수출을 제한하는 미국 법에 대해 '조치'를 취하겠다고 위협"
   },
   {
    "s": "CNBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "Guardian",
-   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
+   "t": "Markets shrug off US export control legislation on chip sales to China – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+   "k": "중국 반도체 판매에 대한 미국 수출 통제법에 대해 시장은 무관심한 반응을 보임 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -40,9 +40,9 @@
   },
   {
    "s": "TASS",
-   "t": "Rate of gas withdrawal from European UGS facilities down to lowest level since November",
-   "u": "https://tass.com/economy/2238769",
-   "k": "유럽 UGS 시설의 가스 인출률이 11월 이후 최저 수준으로 하락"
+   "t": "Europe’s gas demand remains at last year’s level in first 11 months of 2026 — GECF",
+   "u": "https://tass.com/economy/2238775",
+   "k": "유럽의 가스 수요, 2026년 첫 11개월 동안 작년 수준 유지 — GECF"
   },
   {
    "s": "Al Jazeera",
@@ -54,37 +54,37 @@
    "s": "Arab News",
    "t": "Saudi Arabia’s non-oil economy accounts for record 58% of GDP",
    "u": "https://www.arabnews.com/business/saudi-arabias-non-oil-economy-accounts-for-record-58-of-gdp-3017246",
-   "k": "사우디아라비아의 비석유 경제가 GDP의 58%를 차지하며 사상 최고치를 기록했습니다."
+   "k": "사우디아라비아의 비석유 경제, GDP의 58%를 차지하며 사상 최고치 기록"
   },
   {
    "s": "CNA",
    "t": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
    "u": "https://www.channelnewsasia.com/business/metas-168-billion-settlement-spurs-scramble-ensure-money-helps-teens-6729726",
-   "k": "Meta의 168억 달러 합의금은 청소년 지원을 위한 자금 확보 경쟁을 촉발"
+   "k": "Meta의 168억 달러 합의금은 청소년 지원을 위한 자금 확보 경쟁을 촉발시켰습니다."
   },
   {
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over one-year lows as key bloc withdraws support",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
-   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
+   "k": "주요 연합이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
    "t": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
    "u": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
-   "k": "중국, 향후 10년 내 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
+   "k": "중국, 향후 10년간 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
   },
   {
    "s": "Euronews",
    "t": "Altria and Japan Tobacco raise Imperial Brands bid before Christmas deadline",
    "u": "https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline",
-   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 입찰가 상향 조정"
+   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 제안가 상향 조정"
   },
   {
    "s": "MercoPress",
    "t": "Falklands ship row derails Chile-Argentina energy summit",
    "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+   "k": "포클랜드 선박 분쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
   },
   {
    "s": "Buenos Aires Times",
@@ -100,9 +100,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "FM tables GST bills to make following tax rules easier",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms",
-   "k": "재무장관, 세금 규정 준수를 용이하게 하기 위해 GST 청구서에 표를 도입"
+   "t": "From $1 to $21/ barrel: Oil cos eye profit revival",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/from-1-to-21-a-barrel-indias-oil-cos-may-see-a-sharp-profit-revival-in-fy28/articleshow/136920397.cms",
+   "k": "배럴당 1달러에서 21달러로: 석유 기업, 수익 회복 기대"
   },
   {
    "s": "CNN",
@@ -114,7 +114,7 @@
    "s": "CNN",
    "t": "Inside the rough and tumble world of the Supreme Court bar",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTU14NFJ4US1NZUgyTTA4OUNMZG5zanV3NnFuUWU3cVEzS2NIMS1yTWxKcGR1bjg5dUI2Rmtjb2Y4R3hhNHZXSk9Rc25ZUTY4RF8tWHo4U3RKVU0wNTZGdjM4VjZiOFhBUjMyUmlvaEhpaWpIU0pFLTdpNENaTmJjS2I2MGtMOE94VnlR?oc=5",
-   "k": "대법원 변호사 단체의 격렬하고 혼란스러운 세계 속으로"
+   "k": "대법원 변호사 세계의 치열한 경쟁 속으로"
   },
   {
    "s": "BBC",
@@ -136,9 +136,9 @@
   },
   {
    "s": "Guardian",
-   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
+   "t": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
+   "u": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+   "k": "담배 회사 임페리얼 브랜즈, 미국 및 일본 경쟁사로부터 290억 파운드의 새로운 인수 제안을 받다"
   },
   {
    "s": "MarketWatch",
@@ -148,9 +148,9 @@
   },
   {
    "s": "TASS",
-   "t": "Kushner proposed resuming Russian gas supplies to Europe via Ukraine — WSJ",
-   "u": "https://tass.com/world/2238743",
-   "k": "쿠슈너, 우크라이나를 경유한 유럽행 러시아 가스 공급 재개 제안 — WSJ"
+   "t": "Rate of gas withdrawal from European UGS facilities down to lowest level since November",
+   "u": "https://tass.com/economy/2238769",
+   "k": "유럽 UGS 시설의 가스 인출률이 11월 이후 최저 수준으로 하락"
   },
   {
    "s": "Al Jazeera",
@@ -174,13 +174,13 @@
    "s": "Straits Times",
    "t": "Bank of Japan to likely raise rates to 2% in 2027 then pause, ex-central bank policymaker says",
    "u": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
-   "k": "일본은행 전 정책 입안자, 2027년 금리 2% 인상 후 동결 가능성 언급"
+   "k": "전 일본은행 정책 입안자, 일본은행이 2027년에 금리를 2%로 인상한 후 동결할 가능성이 높다고 밝혀"
   },
   {
    "s": "Bangkok Post",
    "t": "Air India accuses staff of theft of safety-critical plane parts",
    "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 고발"
   }
  ]
 }
