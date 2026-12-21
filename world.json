@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:38+09:00",
+ "updated": "2026-12-22T07:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "u": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
-   "k": "마이크로소프트 사장, 새로운 AI 모델로 인해 '지속적으로 증가하는 세금'을 지적"
+   "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
   },
   {
    "s": "BBC",
@@ -28,21 +28,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Capital One to buy Cars.com for about $993 million",
-   "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
+   "t": "Christmas tree indicator points to cautious consumer spending",
+   "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
   },
   {
    "s": "Guardian",
-   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
+   "t": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
+   "u": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+   "k": "흔한 광물이 유럽의 스키 리조트가 기후 위기를 극복하는 데 어떻게 도움이 될 수 있을까요?"
   },
   {
    "s": "MarketWatch",
-   "t": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-   "u": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-   "k": "AST SpaceMobile의 주가가 미국 최대 무선 통신사들로부터 큰 상승세를 보였습니다."
+   "t": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+   "u": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "k": "나스닥 100 지수에 편입되었음에도 주가가 오르지 않으면서 앤트로픽의 주가가 상장 이후 최악의 하루를 맞이하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -70,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "New Zealand's Trade Window says cyber incident exposed 2,443 user records",
-   "u": "https://www.channelnewsasia.com/business/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-6730611",
-   "k": "뉴질랜드의 트레이드 윈도우(Trade Window), 사이버 사고로 2,443건의 사용자 기록 유출됐다고 밝혀"
+   "t": "30 years of snowfall at Tanglin Mall: The business behind Christmas attractions",
+   "u": "https://www.channelnewsasia.com/singapore/christmas-attractions-shopping-mall-business-tanglin-6724806",
+   "k": "탱글린 몰에서 30년 동안 이어진 눈 내리는 풍경: 크리스마스 명소 뒤에 숨겨진 비즈니스"
   },
   {
    "s": "Straits Times",
-   "t": "OpenAI offers some firms access to powerful internal AI models days after agents go off-script",
-   "u": "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script",
-   "k": "OpenAI, 에이전트가 스크립트를 벗어난 지 며칠 만에 일부 기업에 강력한 내부 AI 모델에 대한 액세스 제공"
+   "t": "Wall Street closes higher for fourth straight day as Alphabet, Meta climb",
+   "u": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb",
+   "k": "알파벳, 메타 상승에 힘입어 월스트리트 4일 연속 상승 마감"
   },
   {
    "s": "Bangkok Post",
@@ -100,9 +100,9 @@
   },
   {
    "s": "Buenos Aires Times",
-   "t": "Argentina's economy flatlines ahead of Milei’s re-election bid",
-   "u": "https://www.batimes.com.ar/news/economy/argentinas-economy-flatlines-ahead-of-mileis-re-election-bid.phtml",
-   "k": "밀레이 대통령의 재선 출마를 앞두고 아르헨티나 경제가 정체되고 있음"
+   "t": "China in talks to help US$20-billion financing for Argentina LNG",
+   "u": "https://www.batimes.com.ar/news/economy/china-in-talks-to-help-us20-billion-financing-for-argentina-lng.phtml",
+   "k": "중국, 아르헨티나 LNG 프로젝트에 200억 달러 규모의 자금 지원을 위한 협상 중"
   },
   {
    "s": "SCMP",
@@ -124,33 +124,33 @@
   },
   {
    "s": "BBC",
+   "t": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "u": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+   "k": "마이크로소프트 사장, 새로운 AI 모델로 인해 '지속적으로 증가하는 세금'을 지적"
+  },
+  {
+   "s": "BBC",
    "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
    "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
    "k": "OpenAI, '결혼식'을 위한 가상 세계를 만든 후 AI 모델을 종료하다"
   },
   {
    "s": "CNBC",
-   "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-   "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "k": "의회가 테러, 사망, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Christmas tree indicator points to cautious consumer spending",
-   "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
+   "t": "Capital One to buy Cars.com for about $993 million",
+   "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
   },
   {
    "s": "Guardian",
-   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
+   "t": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+   "k": "가디언의 AI의 숨겨진 생각에 대한 견해: 기계는 우리에 대해 우리가 기계에 대해 아는 것보다 더 많이 알고 있다 | 사설"
   },
   {
    "s": "MarketWatch",
-   "t": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-   "u": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-   "k": "Alphabet의 주가는 급속한 AI 출시로 인해 절실히 필요한 자극을 받았습니다."
+   "t": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "u": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "k": "AST SpaceMobile의 주가가 미국 최대 무선 통신사들로부터 큰 상승세를 보였습니다."
   },
   {
    "s": "Moscow Times",
@@ -178,9 +178,9 @@
   },
   {
    "s": "CNA",
-   "t": "Anthropic revises Claude Constitution to curb AI agent misuse",
-   "u": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
-   "k": "Anthropic, AI 에이전트 오용을 방지하기 위해 Claude Constitution 개정"
+   "t": "Bank of Japan's rate-hike push faces political test in 2027",
+   "u": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+   "k": "일본은행의 금리 인상 추진, 2027년 정치적 시험대에 직면"
   }
  ]
 }
