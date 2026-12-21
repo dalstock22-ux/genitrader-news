@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:08+09:00",
+ "updated": "2026-12-21T10:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-   "u": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-   "k": "데드크로스(death cross)와 같은 터무니없는 지표는 무시하세요. 시장의 회복력은 곳곳에서 나타나고 있습니다."
+   "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "k": "에이전트들이 AI '딸'을 만들고 결혼식을 올린 후 OpenAI가 실험 모델을 중단하다"
   },
   {
    "s": "CNBC",
@@ -64,15 +64,15 @@
   },
   {
    "s": "Arab News",
-   "t": "US Senate passes export-control legislation amid Nvidia concerns",
-   "u": "https://www.arabnews.com/world/us-senate-passes-export-control-legislation-amid-nvidia-concerns-3017219",
-   "k": "미 상원, 엔비디아 우려 속 수출 통제 법안 통과"
+   "t": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+   "u": "https://www.arabnews.com/world/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-3017222",
+   "k": "마이크로소프트 CEO 사티아 나델라, AI 랩의 사이버 방어 가격 책정에 대해 비판"
   },
   {
    "s": "CNA",
-   "t": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
-   "u": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176",
-   "k": "조지핀 테오 장관, \"미국 정부의 새로운 규제에도 불구하고 싱가포르는 칩 이외의 AI 역량 구축을 계속할 것\""
+   "t": "From pilot to P&L: Making every AI token count",
+   "u": "https://www.channelnewsasia.com/advertorial/pilot-pl-making-every-ai-token-count-6715146",
+   "k": "파일럿 단계에서 손익(P&L)까지: 모든 AI 토큰을 최대한 활용하기"
   },
   {
    "s": "Straits Times",
@@ -112,12 +112,6 @@
   },
   {
    "s": "CNN",
-   "t": "Benihana is betting people want its food — without the show",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOdUhwNEZ5cXlMVkxaY0ZHWmV5alV1UVFUNzhRdk8wTUtfZGVIeGVuamFYcE9yWGpYbGg4VzdTUXd3Z0Q4U1VwQVJjUm5ERUEwMVVaYUU4UHNNZGVlNHZGVk1URUhIZXVOOThN?oc=5",
-   "k": "베니하나, 손님들이 쇼 없이도 음식을 원한다고 판단"
-  },
-  {
-   "s": "CNN",
    "t": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM?oc=5",
    "k": "상원 군사위원회 신임 위원장, 트럼프 대통령이 쿠바에 대한 군사 행동을 취하기 전에 의회와 협의해야 한다고 밝혀"
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "SpaceX aborts Starship test flight due to fuel leak",
-   "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "k": "SpaceX, 역대 최대 규모의 로켓인 스타십의 새로운 시험 비행 준비"
+   "t": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "u": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "k": "데드크로스(death cross)와 같은 터무니없는 지표는 무시하세요. 시장의 회복력은 곳곳에서 나타나고 있습니다."
   },
   {
    "s": "Guardian",
@@ -160,15 +154,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Israel grants final approval for 560 new settler homes near West Bank village",
-   "u": "https://www.arabnews.com/middle-east/israel-grants-final-approval-for-560-new-settler-homes-near-west-bank-village-3017204",
-   "k": "이스라엘, 요르단강 서안 지구 마을 인근에 신규 정착촌 주택 560채 건설 최종 승인"
+   "t": "US Senate passes export-control legislation amid Nvidia concerns",
+   "u": "https://www.arabnews.com/world/us-senate-passes-export-control-legislation-amid-nvidia-concerns-3017219",
+   "k": "미 상원, 엔비디아 우려 속 수출 통제 법안 통과"
   },
   {
    "s": "CNA",
-   "t": "Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam",
-   "u": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
-   "k": "싱가포르 당국, 메가스피드에 대한 추가 조치 취할 예정, 회사 감사관 임명 예정: 샨무감 장관"
+   "t": "Oil prices rise on supply worries stoked by Middle East attacks",
+   "u": "https://www.channelnewsasia.com/business/oil-prices-rise-supply-worries-stoked-middle-east-attacks-6728671",
+   "k": "중동 지역의 공격으로 인한 공급 우려로 유가 상승"
   },
   {
    "s": "Straits Times",
@@ -181,6 +175,12 @@
    "t": "Growing with Thailand, and with the region",
    "u": "https://www.bangkokpost.com/business/general/3376110/growing-with-thailand-and-with-the-region",
    "k": "태국 및 아시아 지역과 함께 성장하기"
+  },
+  {
+   "s": "Euronews",
+   "t": "Global gambling industry nears $1 trillion as AI and online betting reshape the market",
+   "u": "https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market",
+   "k": "AI와 온라인 베팅이 시장을 재편함에 따라 글로벌 도박 산업 규모가 1조 달러에 육박"
   }
  ]
 }
