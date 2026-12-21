@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:08+09:00",
+ "updated": "2026-12-22T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
+   "t": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "u": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "k": "SpaceX 주식, 예상보다 이른 월요일에 트럼프 계좌에 입금됨"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
+   "t": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
+   "u": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
+   "k": "베테랑 가치 투자자에 따르면, AI 구축에 있어 최고의 투자처인 13개의 저렴한 주식"
   },
   {
    "s": "Moscow Times",
@@ -52,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "CIS countries are expanding cooperation in nuclear industry — Putin",
-   "u": "https://tass.com/politics/2238951",
-   "k": "CIS 국가들이 원자력 산업 협력을 확대하고 있다 — 푸틴 대통령"
+   "t": "Gazprom Neft to start production at Yamal’s largest oil field in 30 years in 2027",
+   "u": "https://tass.com/economy/2238971",
+   "k": "가즈프롬네프트, 2027년 야말에서 30년 만에 최대 유전 생산 개시 예정"
   },
   {
    "s": "Al Jazeera",
-   "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
-   "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-   "k": "EU 수사관들이 수사를 개시하자 러시아는 세르비아 폭발 사건과의 연관성을 부인"
+   "t": "Russia accused of involvement in deadly Serbia factory blasts",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+   "k": "러시아, 세르비아 공장 폭발 사고 연루 혐의로 비난받아"
   },
   {
    "s": "Arab News",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "AT&T to invest $75 million in cybersecurity efforts to resolve US probe",
-   "u": "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356",
-   "k": "AT&T, 미국 정부의 조사에 대응하기 위해 사이버 보안 강화에 7,500만 달러 투자"
+   "t": "Wall Street rises as megacaps extend rally, offset chip weakness",
+   "u": "https://www.channelnewsasia.com/world/wall-street-stocks-megacaps-ai-chip-nvidia-huang-6730376",
+   "k": "메가캡 주식이 상승세를 이어가며 반도체 약세를 상쇄하면서 월스트리트 주가 상승"
   },
   {
    "s": "Straits Times",
@@ -129,6 +129,12 @@
    "k": "OpenAI, '결혼식'을 위한 가상 세계를 만든 후 AI 모델을 종료하다"
   },
   {
+   "s": "CNBC",
+   "t": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
+  },
+  {
    "s": "Guardian",
    "t": "US Senate passes export-control bill amid Nvidia concerns",
    "u": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
@@ -136,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-   "u": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-   "k": "AST SpaceMobile의 주가가 미국 최대 무선 통신사들로부터 큰 상승세를 보였습니다."
+   "t": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+   "u": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+   "k": "유선 헤드폰과 디지털 카메라가 다시 위시리스트 상단에 오르고 있습니다. 레트로 테크의 부활이 이제 막 시작되는 이유."
   },
   {
    "s": "Moscow Times",
@@ -148,15 +154,15 @@
   },
   {
    "s": "TASS",
-   "t": "Democrats block US defense budget draft and drag out conflict with Iran — Trump",
-   "u": "https://tass.com/world/2238927",
-   "k": "민주당, 미국 국방 예산안을 가로막고 이란과의 갈등을 지연시키고 있다 — 트럼프"
+   "t": "Wealth of world’s richest family rises to $576 billion — Bloomberg",
+   "u": "https://tass.com/economy/2238967",
+   "k": "세계에서 가장 부유한 가문의 자산이 5,760억 달러로 증가 — 블룸버그"
   },
   {
    "s": "Al Jazeera",
-   "t": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "u": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-   "k": "러시아의 크림반도 위기: 우크라이나는 어떻게 다시 케르치 다리를 공격하고 있나요?"
+   "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+   "k": "EU 수사관들이 수사를 개시하자 러시아는 세르비아 폭발 사건과의 연관성을 부인"
   },
   {
    "s": "Arab News",
@@ -166,21 +172,15 @@
   },
   {
    "s": "CNA",
-   "t": "India to make Air India crash investigation report public: minister",
-   "u": "https://www.channelnewsasia.com/world/air-india-plane-crash-investigation-report-public-6730276",
-   "k": "인도, 에어인디아 추락 사고 조사 보고서 공개 예정: 장관"
+   "t": "AT&T to invest $75 million in cybersecurity efforts to resolve US probe",
+   "u": "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356",
+   "k": "AT&T, 미국 정부의 조사에 대응하기 위해 사이버 보안 강화에 7,500만 달러 투자"
   },
   {
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
    "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Air India accuses staff of theft of safety-critical plane parts",
-   "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   }
  ]
 }
