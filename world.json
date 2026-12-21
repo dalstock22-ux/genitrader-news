@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:38+09:00",
+ "updated": "2026-12-21T17:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -24,19 +24,19 @@
    "s": "CNBC",
    "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "k": "에이전트들이 AI '딸'을 만들고 결혼식을 올린 후 OpenAI가 실험 모델을 중단하다"
+   "k": "에이전트들이 AI '딸'을 만들고 결혼식을 올리자 OpenAI가 실험 모델을 중단하다"
   },
   {
    "s": "Guardian",
-   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
+   "t": "Markets shrug off US export control legislation on chip sales to China – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+   "k": "중국 반도체 판매에 대한 미국 수출 통제법에 대해 시장은 무관심한 반응을 보임 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
    "t": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
    "u": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-   "k": "OpenAI 에이전트가 가상 결혼식을 올리고 '딸' 모델을 훈련시키며 인간의 통제에 대한 우려를 불러일으킵니다."
+   "k": "OpenAI 에이전트가 가상 결혼식을 올리고 '딸' 모델을 훈련시키면서 인간의 통제에 대한 우려를 불러일킵니다."
   },
   {
    "s": "Moscow Times",
@@ -48,7 +48,7 @@
    "s": "TASS",
    "t": "Russian stocks down as main trading session opens",
    "u": "https://tass.com/economy/2238627",
-   "k": "러시아 주식, 주요 거래 세션 개장과 함께 하락"
+   "k": "주요 거래 세션 개장과 함께 러시아 주식 하락"
   },
   {
    "s": "Al Jazeera",
@@ -72,25 +72,25 @@
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over 1-year lows as key bloc withdraws support",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
-   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
+   "k": "주요 연합이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
    "t": "Air India accuses staff of theft of safety-critical plane parts",
    "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 고발"
   },
   {
    "s": "Euronews",
    "t": "Portuguese plan to spend an average €408 this Christmas, highest since 2009",
    "u": "https://www.euronews.com/2026/12/21/portuguese-plan-to-spend-an-average-408-euros-this-christmas-highest-since-2009",
-   "k": "포르투갈인들은 이번 크리스마스에 평균 408유로를 지출할 계획이며, 이는 2009년 이후 최고치입니다."
+   "k": "포르투갈인들, 이번 크리스마스에 평균 408유로 지출 계획... 2009년 이후 최고액"
   },
   {
    "s": "MercoPress",
    "t": "Falklands ship row derails Chile-Argentina energy summit",
    "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+   "k": "포클랜드 선박 분쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
   },
   {
    "s": "Buenos Aires Times",
@@ -102,7 +102,7 @@
    "s": "SCMP",
    "t": "China vows all-out support for stocks amid calls to refine ‘national team’ interventions",
    "u": "https://www.scmp.com/business/china-business/article/3378829/china-vows-all-out-support-stocks-amid-calls-refine-national-team-interventions",
-   "k": "중국, '국가대표팀' 개입 정교화 촉구 속 주식 시장에 전폭적 지원 약속"
+   "k": "중국, '국가대표팀' 개입 개선 촉구 속 주식 시장에 대한 전폭적 지원 약속"
   },
   {
    "s": "Economic Times",
@@ -114,7 +114,7 @@
    "s": "CNN",
    "t": "Frankie Valli, The Four Seasons frontman, dies at 92",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNjd2M1BrTUVzM3RhWWtKcHd5QTZTNDkzdGR0QU4zR3d6RDdvOGswOWxHSzJRTkVwOU5hU3Q5SW43WFBFdkpfeTN2bkFpNGNJR05rLV9WUk1RWEY3MjdNZ1ZJN2Z0MlpzZ3VJRWR0aWpkamdGc1lVQmtxZ0l0TGNYLWROd3BaQ2Fo?oc=5",
-   "k": "포시즌스의 프런트맨인 프랭키 발리, 92세의 나이로 사망"
+   "k": "포시즌스의 프런트맨 프랭키 발리, 92세의 나이로 별세"
   },
   {
    "s": "BBC",
@@ -136,15 +136,15 @@
   },
   {
    "s": "Guardian",
-   "t": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "u": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "k": "AI는 수백만 명의 노동자를 대체할 것으로 예상됩니다. 아직도 프린터를 작동시킬 수 없습니다 | 진 마크스"
+   "t": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+   "u": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+   "k": "템스 워터의 채권자들은 홍보를 위해 소셜 미디어 광고에 10만 파운드 이상을 지출합니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 돈을 탕진할 수 있을까요?"
   },
   {
    "s": "Al Jazeera",
@@ -156,7 +156,7 @@
    "s": "Arab News",
    "t": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
    "u": "https://www.arabnews.com/world/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-3017222",
-   "k": "마이크로소프트 CEO 사티아 나델라, AI 랩의 사이버 방어 가격 책정에 대해 비판"
+   "k": "마이크로소프트 CEO 사티아 나델라, AI 랩의 사이버 방어 가격 책정 비판"
   },
   {
    "s": "CNA",
@@ -168,7 +168,7 @@
    "s": "Straits Times",
    "t": "Bank of Japan to likely raise rates to 2% in 2027 then pause, ex-central bank policymaker says",
    "u": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
-   "k": "일본은행 전 정책 입안자, 2027년 금리 2% 인상 후 동결 가능성 언급"
+   "k": "전 일본은행 정책 입안자, 일본은행이 2027년에 금리를 2%로 인상한 후 동결할 가능성이 높다고 밝혀"
   },
   {
    "s": "Bangkok Post",
@@ -180,7 +180,7 @@
    "s": "Euronews",
    "t": "Europe got tough on China in 2026. But is it ready to pay the price?",
    "u": "https://www.euronews.com/2026/12/21/europe-got-tough-on-china-in-2026-but-is-it-ready-to-pay-the-price",
-   "k": "2026년, 유럽은 중국에 대해 강경한 입장을 취했습니다. 하지만 그 대가를 치를 준비가 되어 있을까요?"
+   "k": "2026년, 유럽은 중국에 강경한 입장을 취했습니다. 하지만 그 대가를 치를 준비가 되어 있을까요?"
   }
  ]
 }
