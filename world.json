@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:40+09:00",
+ "updated": "2026-12-21T22:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,10 +9,16 @@
    "k": "트럼프, 두 번째 임기 동안 참모들이 로비스트로 활동하며 돈을 벌 수 있도록 편의 제공"
   },
   {
+   "s": "CNN",
+   "t": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2RaMm96N3ByNzl1Ql9TWWFvYzY1czl6WmhRY2NjTzJiaVNLeFpkRXFjaGlISmVmWkphek1vWHRrb0d2TWpJQTlCZVl3VWwzY3hHV2o0WEE3YmRiMmFidzdyc3dEOG03b0FiQ1pBZk5KNThWZFlNclFuZ0x5SkhyV1pB?oc=5",
+   "k": "'밀레니엄'과 '에일리언'의 주연 배우 랜스 헨릭슨, 86세의 나이로 별세"
+  },
+  {
    "s": "BBC",
    "t": "China threatens 'measures' against US laws to restrict AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "k": "중국, AI 칩 수출을 제한하는 미국 법에 대해 '조치'를 취하겠다고 위협"
+   "k": "중국, AI 칩 수출을 제한하는 미국 법률에 대해 '조치'를 취하겠다고 위협"
   },
   {
    "s": "BBC",
@@ -22,21 +28,21 @@
   },
   {
    "s": "CNBC",
-   "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "k": "에이전트들이 AI '딸'을 만들고 결혼식을 올리자 OpenAI가 실험 모델을 중단하다"
+   "t": "How wealthy investors use stock-market volatility to save on taxes",
+   "u": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+   "k": "부유한 투자자들이 주식 시장의 변동성을 활용해 세금을 절약하는 방법"
   },
   {
    "s": "Guardian",
-   "t": "Markets shrug off US export control legislation on chip sales to China – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "k": "중국 반도체 판매에 대한 미국 수출 통제법에 대해 시장은 무관심한 반응을 보임 – 비즈니스 라이브"
+   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-   "u": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
-   "k": "산타 랠리를 넘어보세요. 다음은 두 명의 월스트리트 전략가가 2027년 매수 기회를 포착한 분야입니다."
+   "t": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+   "u": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
+   "k": "SpaceX, 로켓 기술의 최대 성과를 달성할 수 있는 어려운 도전에 다시 나섭니다."
   },
   {
    "s": "Moscow Times",
@@ -46,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Participants in informal CIS summit to be able to discuss EU sanctions — Kremlin",
-   "u": "https://tass.com/politics/2238819",
-   "k": "비공식 CIS 정상회의 참가자들이 EU 제재에 대해 논의할 수 있게 될 것 — 크렘린"
+   "t": "Bank of Russia purchases yuan worth $89 mln with settlements on December 18",
+   "u": "https://tass.com/economy/2238827",
+   "k": "러시아 중앙은행, 12월 18일 결제 예정으로 8,900만 달러 상당의 위안화 매입"
   },
   {
    "s": "Al Jazeera",
@@ -60,37 +66,37 @@
    "s": "Arab News",
    "t": "Saudi AI startups secure record $232m in 2025: report",
    "u": "https://www.arabnews.com/business/saudi-ai-startups-secure-record-232m-in-2025-report-3017257",
-   "k": "사우디아라비아 AI 스타트업, 2025년 사상 최대 규모인 2억 3,200만 달러 투자 유치: 보고서"
+   "k": "사우디아라비아 AI 스타트업, 2025년 사상 최대인 2억 3,200만 달러 투자 유치: 보고서"
   },
   {
    "s": "CNA",
-   "t": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
-   "u": "https://www.channelnewsasia.com/business/metas-168-billion-settlement-spurs-scramble-ensure-money-helps-teens-6729726",
-   "k": "Meta의 168억 달러 합의금은 청소년 지원을 위한 자금 확보 경쟁을 촉발시켰습니다."
+   "t": "Car firm owner pleads guilty to cheating, criminal breach of trust; 30 victims lost about S$1.16 million",
+   "u": "https://www.channelnewsasia.com/singapore/car-firm-owner-pleads-guilty-cheating-criminal-breach-trust-30-victims-lost-about-s116-million-6729776",
+   "k": "자동차 회사 소유주, 사기 및 신의성실의 의무 위반 혐의로 유죄 인정. 피해자 30명이 약 116만 싱가포르 달러를 손실"
   },
   {
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
-   "k": "주요 연합이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
+   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
    "t": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
    "u": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
-   "k": "중국, 향후 10년간 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
+   "k": "중국, 향후 10년 내 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
   },
   {
    "s": "Euronews",
    "t": "Slovenia tops The Economist's ranking of best-performing economies in 2026",
    "u": "https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026",
-   "k": "슬로베니아, 2026년 경제 성과가 가장 우수한 국가 순위에서 1위 차지"
+   "k": "슬로베니아, 2026년 경제 성과가 가장 우수한 국가 순위에서 이코노미스트가 선정한 1위 국가"
   },
   {
    "s": "MercoPress",
    "t": "Falklands ship row derails Chile-Argentina energy summit",
    "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 분쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
   },
   {
    "s": "Buenos Aires Times",
@@ -106,15 +112,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "From $1 to $21/ barrel: Oil cos eye profit revival",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/from-1-to-21-a-barrel-indias-oil-cos-may-see-a-sharp-profit-revival-in-fy28/articleshow/136920397.cms",
-   "k": "배럴당 1달러에서 21달러로: 석유 기업, 수익 회복 기대"
+   "t": "Gold price fall: Can banks auction your jewellery?",
+   "u": "https://economictimes.indiatimes.com/wealth/borrow/will-lenders-auction-your-gold-jewellery-as-gold-prices-have-fallen-know-why-fm-urged-lenders-to-give-borrowers-more-time/articleshow/136921797.cms",
+   "k": "금값 하락: 은행이 귀하의 귀금속을 경매에 부칠 수 있나요?"
   },
   {
    "s": "CNN",
-   "t": "Advent everything: The countdown calendar moves far, far beyond chocolate",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OdE1ULXlfYlR2RDRBRXdEYTdXZEdmRWR0NVU0VFFMT25PSmRpRXpMNFdBVEZ3ak9IaUZvZ3lGblN2RlJIamtiRjNkZDU4SWJ5TGtmR0pPRURmQThUY3FuUm8zR05xVlZ1ZGNsd3FOaWJha3ZGaEE?oc=5",
-   "k": "어드벤트 캘린더의 모든 것: 초콜릿을 훨씬 뛰어넘는 어드벤트 캘린더"
+   "t": "OpenAI says it cut off an experimental AI model after agents held virtual wedding",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVNmMEkyRzd3LWs3RWpJZl9FWGVqTXNKODBPMkh1SVZNaFY4Uk9ZdDFtOFF6cW9oNjBBRUFkb3BNdlJUSUlMcUhocUhMN1RZTFZEZThUeHB2cEd3N2Fqb002Ny1WckFRVmZvSzdhRmNDYS05dWt4ajBLTHhqcEdTZGNKeXZzQlJEOUpsMDRMZHpkZFkxdU0yWEpoVm1oX29RT25KSFliRjcxckYzX09EM1FBQUVWVTlqY2dNaDNYY0JJOU9QY0tndnBVcTRGWkpkV2lCdWpmOC12SzRJMmxNQ3d4RGRQQjFFQ0VqNXkwcmkxd2s5UWQ0UnF4RQ?oc=5",
+   "k": "OpenAI, 에이전트들이 가상 결혼식을 올린 후 실험적 AI 모델을 중단했다고 밝힘"
+  },
+  {
+   "s": "CNN",
+   "t": "Inside the rough and tumble world of the Supreme Court bar",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTU14NFJ4US1NZUgyTTA4OUNMZG5zanV3NnFuUWU3cVEzS2NIMS1yTWxKcGR1bjg5dUI2Rmtjb2Y4R3hhNHZXSk9Rc25ZUTY4RF8tWHo4U3RKVU0wNTZGdjM4VjZiOFhBUjMyUmlvaEhpaWpIU0pFLTdpNENaTmJjS2I2MGtMOE94VnlR?oc=5",
+   "k": "대법원 변호사 단체의 격렬하고 혼란스러운 세계 속으로"
   },
   {
    "s": "BBC",
@@ -124,27 +136,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-   "u": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-   "k": "마이크로소프트 CEO, 사이버 공격에 대응하는 기업에 AI가 '영구적인 부담'을 가할 수 있다고 경고"
-  },
-  {
-   "s": "Guardian",
-   "t": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
-   "u": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-   "k": "담배 회사 임페리얼 브랜즈, 미국 및 일본 경쟁사로부터 290억 파운드의 새로운 인수 제안을 받다"
+   "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "k": "에이전트들이 AI '딸'을 만들고 결혼식을 올린 후 OpenAI가 실험 모델을 중단하다"
   },
   {
    "s": "MarketWatch",
-   "t": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-   "u": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-   "k": "AI 침체가 끝났나요? Citadel Securities가 여름 이후 처음으로 강세로 전환했습니다."
+   "t": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
+   "u": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
+   "k": "산타 랠리를 넘어 보세요. 다음은 두 명의 월스트리트 전략가가 2027년 매수 기회를 포착한 분야입니다."
   },
   {
    "s": "TASS",
-   "t": "Defensive AI to exhaust attacking AI’s resources in 2027 — forecast",
-   "u": "https://tass.com/economy/2238815",
-   "k": "2027년 공격형 AI의 자원을 소진시킬 방어형 AI — 예측"
+   "t": "Participants in informal CIS summit to be able to discuss EU sanctions — Kremlin",
+   "u": "https://tass.com/politics/2238819",
+   "k": "비공식 CIS 정상회의 참가자들이 EU 제재에 대해 논의할 수 있게 될 것 — 크렘린"
   },
   {
    "s": "Arab News",
@@ -154,33 +160,27 @@
   },
   {
    "s": "CNA",
-   "t": "AI poses harder-to-predict risks for insurers in 2027",
-   "u": "https://www.channelnewsasia.com/business/ai-poses-harder-predict-risks-insurers-in-2027-6729706",
-   "k": "2027년, 보험사에게 예측하기 어려운 위험을 초래하는 AI"
+   "t": "Dollar falls as market awaits inflation data, minutes later this week",
+   "u": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
+   "k": "시장이 이번 주 후반에 발표될 인플레이션 데이터와 의사록을 기다리는 가운데 달러화 가치 하락"
   },
   {
    "s": "Straits Times",
    "t": "Bank of Japan likely to raise rates to 2% in 2027, says ex-central bank policymaker",
    "u": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
-   "k": "전 일본은행 정책 입안자, 일본은행이 2027년에 금리를 2%로 인상한 후 동결할 가능성이 높다고 밝혀"
+   "k": "일본은행 전 정책 입안자, 2027년 금리 2% 인상 후 동결 가능성 언급"
   },
   {
    "s": "Bangkok Post",
    "t": "Air India accuses staff of theft of safety-critical plane parts",
    "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 고발"
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   },
   {
    "s": "Euronews",
    "t": "Altria and Japan Tobacco raise Imperial Brands bid before Christmas deadline",
    "u": "https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline",
-   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 제안가 상향 조정"
-  },
-  {
-   "s": "MercoPress",
-   "t": "US Senate passes new chip export controls in wake of Nvidia scandal",
-   "u": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "미 상원, 엔비디아 스캔들 여파로 새로운 칩 수출 통제안 통과"
+   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 입찰가 상향 조정"
   }
  ]
 }
