@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-21T20:40+09:00",
+ "updated": "2026-12-21T21:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Trump made it easier for staffers to cash in as lobbyists in second term",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVVQX2V2Rmo3a1ctRXRxSWRXTklVYW5lOXM0SUZsTUV4T19tZzJ4eXZqSXU3aEFHYWtsVHRLYllqdnJZQnhNTHZwaWhSNHBDUnpSUHZadVNLQXlDclExU1h3QW81MkF0S0JnS0laT1NNN1ctZS1pZWdlQk1vT0dZYWhmSHUtaHV3LVJZTA?oc=5",
+   "k": "트럼프, 두 번째 임기 동안 참모들이 로비스트로 활동하며 돈을 벌 수 있도록 편의 제공"
+  },
   {
    "s": "CNN",
    "t": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
@@ -12,7 +18,13 @@
    "s": "BBC",
    "t": "China threatens 'measures' against US laws to restrict AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "k": "중국, AI 칩 수출을 제한하는 미국 법에 대해 '조치'를 취하겠다고 위협"
+   "k": "중국, AI 칩 수출을 제한하는 미국 법률에 대해 '조치'를 취하겠다고 위협"
+  },
+  {
+   "s": "BBC",
+   "t": "European investigators to help Serbia establish cause of deadly explosion",
+   "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+   "k": "유럽 수사관들이 세르비아의 치명적인 폭발 원인 규명을 돕다"
   },
   {
    "s": "CNBC",
@@ -22,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Markets shrug off US export control legislation on chip sales to China – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "k": "중국 반도체 판매에 대한 미국 수출 통제법에 대해 시장은 무관심한 반응을 보임 – 비즈니스 라이브"
+   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "k": "AI가 사이버 보안을 뒤집어 놓으면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
+   "t": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
+   "u": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
+   "k": "워런 버핏의 조언을 받아들이고 자녀에게 평생 동안 재정적 스트레스를 줄일 수 있는 선물을 주는 방법"
   },
   {
    "s": "Moscow Times",
@@ -52,39 +64,39 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia’s non-oil economy accounts for record 58% of GDP",
-   "u": "https://www.arabnews.com/business/saudi-arabias-non-oil-economy-accounts-for-record-58-of-gdp-3017246",
-   "k": "사우디아라비아의 비석유 경제, GDP의 58%를 차지하며 사상 최고치 기록"
+   "t": "Oman hotel revenue climbs 21% in Q3 as Khareef season lifts occupancy",
+   "u": "https://www.arabnews.com/business/oman-hotel-revenue-climbs-21-in-q3-as-khareef-season-lifts-occupancy-3017263",
+   "k": "카리프 시즌에 따른 객실 점유율 상승으로 오만 호텔 매출이 3분기에 21% 증가"
   },
   {
    "s": "CNA",
    "t": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
    "u": "https://www.channelnewsasia.com/business/metas-168-billion-settlement-spurs-scramble-ensure-money-helps-teens-6729726",
-   "k": "Meta의 168억 달러 합의금은 청소년 지원을 위한 자금 확보 경쟁을 촉발시켰습니다."
+   "k": "Meta의 168억 달러 합의금은 청소년 지원을 위한 자금 확보 경쟁을 촉발"
   },
   {
    "s": "Straits Times",
-   "t": "Malaysian stocks, ringgit hit over one-year lows as key bloc withdraws support",
+   "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
-   "k": "주요 연합이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
+   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
    "t": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
    "u": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
-   "k": "중국, 향후 10년간 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
+   "k": "중국, 향후 10년 내 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
   },
   {
    "s": "Euronews",
-   "t": "Altria and Japan Tobacco raise Imperial Brands bid before Christmas deadline",
-   "u": "https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline",
-   "k": "알트리아와 일본담배산업, 크리스마스 마감일 이전에 임페리얼 브랜즈 인수 제안가 상향 조정"
+   "t": "Slovenia tops The Economist's ranking of best-performing economies in 2026",
+   "u": "https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026",
+   "k": "슬로베니아, 2026년 경제 성과가 가장 우수한 국가 순위에서 이코노미스트가 선정한 1위 국가"
   },
   {
    "s": "MercoPress",
    "t": "Falklands ship row derails Chile-Argentina energy summit",
    "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 분쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
   },
   {
    "s": "Buenos Aires Times",
@@ -102,19 +114,19 @@
    "s": "Economic Times",
    "t": "From $1 to $21/ barrel: Oil cos eye profit revival",
    "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/from-1-to-21-a-barrel-indias-oil-cos-may-see-a-sharp-profit-revival-in-fy28/articleshow/136920397.cms",
-   "k": "배럴당 1달러에서 21달러로: 석유 기업, 수익 회복 기대"
+   "k": "배럴당 1달러에서 21달러로: 석유 기업, 이익 회복 기대"
   },
   {
    "s": "CNN",
-   "t": "The places you can’t visit in 2027",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSdmU5cmE5eFdNVERUVnBWR2FTVmw5TkR4M3FRVklucVFXMVRreGpDT1o5RjNONjVDUVh4Z0hEVmE3U0ZKWUo2Q25nbmN3NnhPRVFSS1VkN1A4cVBkNEFERVdXUV82cmthM3c?oc=5",
-   "k": "2027년에 방문할 수 없는 장소"
+   "t": "OpenAI says it cut off an experimental AI model after agents held virtual wedding",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVNmMEkyRzd3LWs3RWpJZl9FWGVqTXNKODBPMkh1SVZNaFY4Uk9ZdDFtOFF6cW9oNjBBRUFkb3BNdlJUSUlMcUhocUhMN1RZTFZEZThUeHB2cEd3N2Fqb002Ny1WckFRVmZvSzdhRmNDYS05dWt4ajBLTHhqcEdTZGNKeXZzQlJEOUpsMDRMZHpkZFkxdU0yWEpoVm1oX29RT25KSFliRjcxckYzX09EM1FBQUVWVTlqY2dNaDNYY0JJOU9QY0tndnBVcTRGWkpkV2lCdWpmOC12SzRJMmxNQ3d4RGRQQjFFQ0VqNXkwcmkxd2s5UWQ0UnF4RQ?oc=5",
+   "k": "OpenAI, 에이전트들이 가상 결혼식을 올린 후 실험적 AI 모델을 중단했다고 밝힘"
   },
   {
    "s": "CNN",
    "t": "Inside the rough and tumble world of the Supreme Court bar",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTU14NFJ4US1NZUgyTTA4OUNMZG5zanV3NnFuUWU3cVEzS2NIMS1yTWxKcGR1bjg5dUI2Rmtjb2Y4R3hhNHZXSk9Rc25ZUTY4RF8tWHo4U3RKVU0wNTZGdjM4VjZiOFhBUjMyUmlvaEhpaWpIU0pFLTdpNENaTmJjS2I2MGtMOE94VnlR?oc=5",
-   "k": "대법원 변호사 세계의 치열한 경쟁 속으로"
+   "k": "대법원 변호사 단체의 격렬하고 혼란스러운 세계 속으로"
   },
   {
    "s": "BBC",
@@ -123,28 +135,16 @@
    "k": "South East Water 주주들이 매각 가능성 모색"
   },
   {
-   "s": "BBC",
-   "t": "European investigators to help Serbia establish cause of deadly explosion",
-   "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-   "k": "유럽 수사관들이 세르비아의 치명적인 폭발 원인 규명을 돕다"
-  },
-  {
    "s": "CNBC",
    "t": "Higher yields are only half the story. Why bond pros see more upside in 2027",
    "u": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
    "k": "투자자들이 2027년 채권 반등에 베팅하는 이유"
   },
   {
-   "s": "Guardian",
-   "t": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
-   "u": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-   "k": "담배 회사 임페리얼 브랜즈, 미국 및 일본 경쟁사로부터 290억 파운드의 새로운 인수 제안을 받다"
-  },
-  {
    "s": "MarketWatch",
-   "t": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
-   "u": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-   "k": "AI 침체가 끝났나요? Citadel Securities가 여름 이후 처음으로 강세로 전환했습니다."
+   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
   },
   {
    "s": "TASS",
@@ -160,9 +160,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Partex.AI acquires Altibbi to expand AI-driven Arabic healthcare",
-   "u": "https://www.arabnews.com/business/partexai-acquires-altibbi-to-expand-ai-driven-arabic-healthcare-3016959",
-   "k": "Partex.AI, AI 기반 아랍어 의료 서비스 확장을 위해 Altibbi 인수"
+   "t": "Saudi Arabia’s non-oil economy accounts for record 58% of GDP",
+   "u": "https://www.arabnews.com/business/saudi-arabias-non-oil-economy-accounts-for-record-58-of-gdp-3017246",
+   "k": "사우디아라비아의 비석유 경제가 GDP의 58%를 차지하며 사상 최고치를 기록했습니다."
   },
   {
    "s": "CNA",
@@ -172,15 +172,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Bank of Japan to likely raise rates to 2% in 2027 then pause, ex-central bank policymaker says",
+   "t": "Bank of Japan likely to raise rates to 2% in 2027, says ex-central bank policymaker",
    "u": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
-   "k": "전 일본은행 정책 입안자, 일본은행이 2027년에 금리를 2%로 인상한 후 동결할 가능성이 높다고 밝혀"
+   "k": "일본은행 전 정책 입안자, 2027년 금리 2% 인상 후 동결 가능성 언급"
   },
   {
    "s": "Bangkok Post",
    "t": "Air India accuses staff of theft of safety-critical plane parts",
    "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 고발"
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   }
  ]
 }
