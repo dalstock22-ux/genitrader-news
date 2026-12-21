@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:08+09:00",
+ "updated": "2026-12-22T06:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
+   "t": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "u": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "k": "하원이 AI 수출 통제 법안을 통과시키고, 엔비디아 스캔들 여파 속에서 트럼프에게 법안을 송부"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
+   "t": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "u": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "k": "AST SpaceMobile의 주가가 미국 최대 무선 통신사들로부터 큰 상승세를 보였습니다."
   },
   {
    "s": "Moscow Times",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
-   "u": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
-   "k": "중국, 향후 10년 내 20개 이상의 공항을 대체하여 지역 허브 건설 및 도시 토지 활용 계획"
+   "t": "Hotels call for state help with cyber-threats",
+   "u": "https://www.bangkokpost.com/business/general/3376579/hotels-call-for-state-help-with-cyberthreats",
+   "k": "호텔, 사이버 위협에 대한 정부 지원 요청"
   },
   {
    "s": "Euronews",
@@ -93,10 +93,16 @@
    "k": "미국 농업법(Farm Bill)에 따라 미국 생산자가 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있음"
   },
   {
+   "s": "MercoPress",
+   "t": "Falklands ship row derails Chile-Argentina energy summit",
+   "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+  },
+  {
    "s": "Buenos Aires Times",
-   "t": "Carmignac eyes adding to Argentina bond bet that paid off big",
-   "u": "https://www.batimes.com.ar/news/economy/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big.phtml",
-   "k": "Carmignac, 큰 수익을 낸 아르헨티나 채권 투자 확대 검토"
+   "t": "Argentina's economy flatlines ahead of Milei’s re-election bid",
+   "u": "https://www.batimes.com.ar/news/economy/argentinas-economy-flatlines-ahead-of-mileis-re-election-bid.phtml",
+   "k": "밀레이 대통령의 재선 출마를 앞두고 아르헨티나 경제가 정체되고 있음"
   },
   {
    "s": "SCMP",
@@ -124,6 +130,12 @@
   },
   {
    "s": "CNBC",
+   "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "k": "의회가 테러, 사망, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다."
+  },
+  {
+   "s": "CNBC",
    "t": "Christmas tree indicator points to cautious consumer spending",
    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
    "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
@@ -136,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "u": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "k": "저는 항공 마일리지를 사용해 파트너와 제 항공권을 구매했습니다. 그는 그게 공짜 돈이라고 주장합니다. 누가 맞는 걸까요?"
+   "t": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "u": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "k": "Alphabet의 주가는 급속한 AI 출시로 인해 절실히 필요한 자극을 받았습니다."
   },
   {
    "s": "Moscow Times",
@@ -169,18 +181,6 @@
    "t": "Anthropic revises Claude Constitution to curb AI agent misuse",
    "u": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
    "k": "Anthropic, AI 에이전트 오용을 방지하기 위해 Claude Constitution 개정"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
-   "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
-   "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Air India accuses staff of theft of safety-critical plane parts",
-   "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   }
  ]
 }
