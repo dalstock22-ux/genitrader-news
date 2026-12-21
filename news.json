@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:53:02+09:00",
+  "updated": "2026-12-21T17:53:41+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -55,10 +55,24 @@
     },
     {
       "category": "경제·증시",
+      "title": "이찬진 \"단일종목 레버리지 ETF 도입 후회…일부 상폐 논의\"(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221092851002",
+      "published": "2026-12-21T17:14:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "증시 상승에도 국고채 금리 일제히 하락…3년물 연 3.528%(종합)",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221139351008",
       "published": "2026-12-21T17:02:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'대출 옥죄기' 계속…이찬진 금감원장 \"내년에도 가계대출 총량규제 유효\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212976i",
+      "published": "2026-12-21T16:44:00+09:00"
     },
     {
       "category": "부동산",
@@ -101,6 +115,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612201461g",
       "published": "2026-12-21T11:21:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "엔비디아·ASML, 中 매출 막힌다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212215i",
+      "published": "2026-12-21T10:09:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -304,27 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122013001",
       "published": "2026-12-20T18:27:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "쪼그라든 대주주 의결권…국민연금 입김 더 세질 수도",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013041",
-      "published": "2026-12-20T18:26:56+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국힘 필리버스터 예고…일몰 법안 비상",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012401",
-      "published": "2026-12-20T18:24:06+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "유엔 사무총장 공석…65년만에 대행 체제",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013111",
-      "published": "2026-12-20T18:21:03+09:00"
     }
   ]
 }
