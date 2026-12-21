@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:11+09:00",
+ "updated": "2026-12-22T08:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "u": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "k": "하원이 AI 수출 통제 법안을 통과시키고, 엔비디아 스캔들 여파 속에서 트럼프에게 법안을 송부"
+   "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "k": "의회가 테러, 사망, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다."
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-   "u": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-   "k": "'지금 구매하고 나중에 결제하기'는 돈을 사용하는 법을 배우는 청소년에게 '위험한 길'입니다."
+   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "SAB first bank in MENA to win EIPM-Peter Kraljic Award",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/sab-first-bank-in-mena-to-win-eipm-peter-kraljic-award-3017338",
-   "k": "SAB, MENA 지역 최초로 EIPM-Peter Kraljic Award 수상"
+   "t": "AI’s growing role in finance",
+   "u": "https://www.arabnews.com/eye-on-ai/ais-growing-role-in-finance-3017344",
+   "k": "금융 분야에서 AI의 역할 확대"
   },
   {
    "s": "CNA",
@@ -124,6 +124,12 @@
   },
   {
    "s": "CNBC",
+   "t": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "u": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "k": "짐 크레이머가 월스트리트의 놀라운 반전 뒤에 숨겨진 촉매 요인을 분석합니다."
+  },
+  {
+   "s": "CNBC",
    "t": "Capital One to buy Cars.com for about $993 million",
    "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
    "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
@@ -136,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "u": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "k": "워싱턴은 AI 칩에 대한 외국 기업의 접근을 제한하는 방향으로 나아가고 있습니다. 이것이 엔비디아와 미중 무역 휴전에 미치는 영향."
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -160,9 +166,9 @@
   },
   {
    "s": "Arab News",
-   "t": "US Congress passes chip export restrictions aimed at China",
-   "u": "https://www.arabnews.com/world/us-congress-passes-chip-export-restrictions-aimed-at-china-3017334",
-   "k": "미국 의회, 중국을 겨냥한 반도체 수출 제한안 통과"
+   "t": "AI in healthcare — from consumers to clinicians",
+   "u": "https://www.arabnews.com/eye-on-ai/ai-in-healthcare-from-consumers-to-clinicians-3017343",
+   "k": "의료 분야의 AI — 소비자부터 임상의까지"
   },
   {
    "s": "CNA",
@@ -175,12 +181,6 @@
    "t": "OpenAI offers some firms access to powerful internal AI models days after agents go off-script",
    "u": "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script",
    "k": "OpenAI, 에이전트가 스크립트를 벗어난 지 며칠 만에 일부 기업에 강력한 내부 AI 모델에 대한 액세스 제공"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Berli Jucker to spend B12bn on expansion",
-   "u": "https://www.bangkokpost.com/business/general/3376679/berli-jucker-to-spend-b12bn-on-expansion",
-   "k": "베를리 주커, 사업 확장에 120억 바트 지출 예정"
   }
  ]
 }
