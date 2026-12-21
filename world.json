@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-22T02:38+09:00",
+ "updated": "2026-12-22T03:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "US military acquired Chinese-made software with serious security flaw, researchers say",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX3pROWg0TDViYm1FX3NWS2xrb3VQUW9LdTdjYkNFRExtbzJUTGFyNjB1dVA3ckd4ckZiQndEOUxqa1JFenZlU1l2NU85NV9CLURBMXV1MklLREhzemNXZ21NbzhMVmtBLXVMOUhlTkNxTjNDRlRTbEFNdjA5Ry1JNnlGZFBxUTUxRFdZakZxbWU?oc=5",
-   "k": "연구원들에 따르면, 미군이 심각한 보안 결함이 있는 중국산 소프트웨어를 구매했다고 합니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Passengers stuck on tarmac at Seattle airport for over 8 hours",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnIxRkpqSHNDeWRyMHFQMW1uTzhmdURXWnY0MG93bVlrc2NnTUdibjZqSHRPczhQNVJUS01ES2I2NUlhUG5YVTV2YkljNHZPRmVib0kzcy1PNHU0cHR6MkdLZW5LYlMyQlZvOUIyTnhEMTJnXzFFRzJhS0g3OWZhRGVQdTA5WnZVZkozMFo1cV96d25mMTl6Q3JMU1FmUDRJV1F1WUFRTG1mNUxrblE?oc=5",
-   "k": "시애틀 공항 활주로에서 8시간 이상 발이 묶인 승객들"
+   "t": "Open AI’s experimental agents held a virtual wedding",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ29QOXdXVzdUTlB2UDhvTDB1ZEZucDJrYzY4TDRPdHN1VGMxX2NzX3JsOWJKcmE4aEttMXByQnpJSkpUUDFDQWc5TWo0X0FWRWxBejN1Z1lWZzN3dzJTNExtZVlrRFhCR3lUNFpwNE1hbmdDc3RJckVPVHluRXNLVzJwVDNGRFpic0pFVQ?oc=5",
+   "k": "Open AI의 실험적 에이전트가 가상 결혼식을 올렸습니다."
   },
   {
    "s": "BBC",
@@ -40,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
-   "u": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
-   "k": "베테랑 가치 투자자에 따르면, AI 구축에 있어 최고의 투자처인 13개의 저렴한 주식"
+   "t": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money",
+   "u": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
+   "k": "크리스마스 전의 상승세는 '산타 랠리'가 아닙니다. 이 차이가 여러분의 자금에 중요한 이유를 알아보세요."
   },
   {
    "s": "Moscow Times",
@@ -52,15 +46,15 @@
   },
   {
    "s": "TASS",
-   "t": "Gazprom Neft to start production at Yamal’s largest oil field in 30 years in 2027",
-   "u": "https://tass.com/economy/2238971",
-   "k": "가즈프롬네프트, 2027년 야말에서 30년 만에 최대 유전 생산 개시 예정"
+   "t": "Russian stock market closes with major indices down",
+   "u": "https://tass.com/economy/2238977",
+   "k": "러시아 주식 시장, 주요 지수 하락하며 마감"
   },
   {
    "s": "Al Jazeera",
-   "t": "Russia accused of involvement in deadly Serbia factory blasts",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-   "k": "러시아, 세르비아 공장 폭발 사고 연루 혐의로 비난받아"
+   "t": "Sudan gold mine collapse kills at least 30 people",
+   "u": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+   "k": "수단 금광 붕괴로 최소 30명 사망"
   },
   {
    "s": "Arab News",
@@ -112,15 +106,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Why is Palantir stock rising today?",
-   "u": "https://economictimes.indiatimes.com/world/business/why-is-palantir-stock-rising-today-alex-karps-comments-faa-contract-news-and-jpmorgans-pltr-price-target-explained/articleshow/136927674.cms",
-   "k": "오늘 Palantir 주가가 상승하는 이유는 무엇인가요?"
+   "t": "US stock market rises today as Alphabet jumps 4%",
+   "u": "https://economictimes.indiatimes.com/world/us/why-is-the-us-stock-market-rising-today-5-reasons-wall-street-rallies-before-christmas-as-dow-sp-500-and-nasdaq-gain-alphabet-jumps-4-and-nvidia-rebounds/articleshow/136927926.cms",
+   "k": "알파벳 주가가 4% 급등하며 오늘 미국 주식 시장 상승"
   },
   {
    "s": "CNN",
-   "t": "Advent everything: The countdown calendar moves far, far beyond chocolate",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OdE1ULXlfYlR2RDRBRXdEYTdXZEdmRWR0NVU0VFFMT25PSmRpRXpMNFdBVEZ3ak9IaUZvZ3lGblN2RlJIamtiRjNkZDU4SWJ5TGtmR0pPRURmQThUY3FuUm8zR05xVlZ1ZGNsd3FOaWJha3ZGaEE?oc=5",
-   "k": "모든 것이 있는 어드벤트: 초콜릿을 훨씬 뛰어넘는 카운트다운 캘린더"
+   "t": "US military acquired Chinese-made software with serious security flaw, researchers say",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX3pROWg0TDViYm1FX3NWS2xrb3VQUW9LdTdjYkNFRExtbzJUTGFyNjB1dVA3ckd4ckZiQndEOUxqa1JFenZlU1l2NU85NV9CLURBMXV1MklLREhzemNXZ21NbzhMVmtBLXVMOUhlTkNxTjNDRlRTbEFNdjA5Ry1JNnlGZFBxUTUxRFdZakZxbWU?oc=5",
+   "k": "연구원들에 따르면, 미군이 심각한 보안 결함이 있는 중국산 소프트웨어를 구매했다고 합니다."
   },
   {
    "s": "BBC",
@@ -142,9 +136,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
-   "u": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-   "k": "유선 헤드폰과 디지털 카메라가 다시 위시리스트 상단에 오르고 있습니다. 레트로 테크의 부활이 이제 막 시작되는 이유."
+   "t": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "u": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "k": "Alphabet의 주가는 급속한 AI 출시로 인해 절실히 필요한 자극을 받았습니다."
   },
   {
    "s": "Moscow Times",
@@ -154,15 +148,15 @@
   },
   {
    "s": "TASS",
-   "t": "Wealth of world’s richest family rises to $576 billion — Bloomberg",
-   "u": "https://tass.com/economy/2238967",
-   "k": "세계에서 가장 부유한 가문의 자산이 5,760억 달러로 증가 — 블룸버그"
+   "t": "Gazprom Neft to start production at Yamal’s largest oil field in 30 years in 2027",
+   "u": "https://tass.com/economy/2238971",
+   "k": "가즈프롬네프트, 2027년 야말에서 30년 만에 최대 유전 생산 개시 예정"
   },
   {
    "s": "Al Jazeera",
-   "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
-   "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-   "k": "EU 수사관들이 수사를 개시하자 러시아는 세르비아 폭발 사건과의 연관성을 부인"
+   "t": "Russia accused of involvement in deadly Serbia factory blasts",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+   "k": "러시아, 세르비아 공장 폭발 사고 연루 혐의로 비난받아"
   },
   {
    "s": "Arab News",
@@ -172,15 +166,21 @@
   },
   {
    "s": "CNA",
-   "t": "AT&T to invest $75 million in cybersecurity efforts to resolve US probe",
-   "u": "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356",
-   "k": "AT&T, 미국 정부의 조사에 대응하기 위해 사이버 보안 강화에 7,500만 달러 투자"
+   "t": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+   "u": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406",
+   "k": "이탈리아 규제 당국, AI 및 Xbox 게임과 관련해 Google 및 Microsoft 조사"
   },
   {
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
    "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Air India accuses staff of theft of safety-critical plane parts",
+   "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   }
  ]
 }
