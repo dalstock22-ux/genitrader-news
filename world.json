@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:08+09:00",
+ "updated": "2026-12-22T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money",
-   "u": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
-   "k": "크리스마스 전의 상승세는 '산타 랠리'가 아닙니다. 이 차이가 여러분의 자금에 중요한 이유를 알아보세요."
+   "t": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+   "u": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+   "k": "며칠 내에 더 많은 에프스타인 관련 문서가 공개될 수 있습니다. 이것이 주식에 어떤 영향을 미칠 수 있는지 알아보겠습니다."
   },
   {
    "s": "Moscow Times",
@@ -46,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock market closes with major indices down",
-   "u": "https://tass.com/economy/2238977",
-   "k": "러시아 주식 시장, 주요 지수 하락하며 마감"
+   "t": "Uzbek President notes growth in trade turnover between Uzbekistan and Russia",
+   "u": "https://tass.com/world/2239021",
+   "k": "우즈베키스탄 대통령, 우즈베키스탄과 러시아 간 무역액 증가 언급"
   },
   {
    "s": "Al Jazeera",
@@ -58,15 +58,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Keep cash at home, ECB warns as cyberattacks double",
-   "u": "https://www.arabnews.com/world/keep-cash-at-home-ecb-warns-as-cyberattacks-double-3017307",
-   "k": "사이버 공격이 두 배로 증가하자 ECB가 가정에 현금을 보관하라고 경고"
+   "t": "Iraq investigates car fire that killed 4 amid reports of drone strike",
+   "u": "https://www.arabnews.com/middle-east/iraq-investigates-car-fire-that-killed-4-amid-reports-of-drone-strike-3017316",
+   "k": "이라크, 드론 공격 보도 속 4명 사망한 차량 화재 조사"
   },
   {
    "s": "CNA",
-   "t": "Wall Street rises as megacaps extend rally, offset chip weakness",
-   "u": "https://www.channelnewsasia.com/world/wall-street-stocks-megacaps-ai-chip-nvidia-huang-6730376",
-   "k": "메가캡 주식이 상승세를 이어가며 반도체 약세를 상쇄하면서 월스트리트 주가 상승"
+   "t": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "u": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
+   "k": "Anthropic, AI 에이전트 오용을 방지하기 위해 Claude Constitution 개정"
   },
   {
    "s": "Straits Times",
@@ -117,6 +117,12 @@
    "k": "연구원들에 따르면, 미군이 심각한 보안 결함이 있는 중국산 소프트웨어를 구매했다고 합니다."
   },
   {
+   "s": "CNN",
+   "t": "US pressure on Cuba is mounting",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGxJb3VuMzlTeFcwODJYUGpfdzlKTTBocEhGU245MUxwc3NYbUxsR3JObEJyZWh5Q0dfdzhESVdDWjg4bGRPR2RaZGRaVHlXTkhHVGxOZXlsMnl4bGJTZlhVNWhweXpnWXU1WjliODZNN0FVYXVYSEpjWUlYNlNzUFJFTzJGdnJNUXZYYXVkXzRxTDA?oc=5",
+   "k": "쿠바에 대한 미국의 압박이 가중되고 있다"
+  },
+  {
    "s": "BBC",
    "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
    "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
@@ -124,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
+   "t": "Timothée Chalamet draws praise from Democrats after his SNL call for AI guardrails",
+   "u": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "k": "티모시 샬라메, AI 가드레일에 대한 SNL 발언 후 민주당으로부터 찬사 받아"
   },
   {
    "s": "Guardian",
@@ -136,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-   "u": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-   "k": "Alphabet의 주가는 급속한 AI 출시로 인해 절실히 필요한 자극을 받았습니다."
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -148,9 +154,9 @@
   },
   {
    "s": "TASS",
-   "t": "Gazprom Neft to start production at Yamal’s largest oil field in 30 years in 2027",
-   "u": "https://tass.com/economy/2238971",
-   "k": "가즈프롬네프트, 2027년 야말에서 30년 만에 최대 유전 생산 개시 예정"
+   "t": "Russian consumers to receive gas from Kharasavey field until 2131",
+   "u": "https://tass.com/economy/2239009",
+   "k": "러시아 소비자들은 2131년까지 하라사베이 유전에서 생산된 가스를 공급받게 된다."
   },
   {
    "s": "Al Jazeera",
@@ -160,27 +166,21 @@
   },
   {
    "s": "Arab News",
-   "t": "China vows ‘resolute measures’ after US Senate passes chip restriction bills",
-   "u": "https://www.arabnews.com/world/china-vows-resolute-measures-after-us-senate-passes-chip-restriction-bills-3017297",
-   "k": "미 상원이 반도체 규제 법안을 통과시키자 중국이 '강력한 조치'를 약속했습니다."
+   "t": "Keep cash at home, ECB warns as cyberattacks double",
+   "u": "https://www.arabnews.com/world/keep-cash-at-home-ecb-warns-as-cyberattacks-double-3017307",
+   "k": "사이버 공격이 두 배로 증가하자 ECB가 가정에 현금을 보관하라고 경고"
   },
   {
    "s": "CNA",
-   "t": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-   "u": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406",
-   "k": "이탈리아 규제 당국, AI 및 Xbox 게임과 관련해 Google 및 Microsoft 조사"
+   "t": "Wall Street rises as megacaps extend rally, offset chip weakness",
+   "u": "https://www.channelnewsasia.com/world/wall-street-stocks-megacaps-ai-chip-nvidia-huang-6730376",
+   "k": "메가캡 주식이 상승세를 이어가며 반도체 약세를 상쇄하면서 월스트리트 주가 상승"
   },
   {
    "s": "Straits Times",
    "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
    "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Air India accuses staff of theft of safety-critical plane parts",
-   "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
-   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   }
  ]
 }
