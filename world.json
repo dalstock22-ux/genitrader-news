@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-21T09:08+09:00",
+ "updated": "2026-12-21T09:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Benihana is betting people want its food — without the show",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOdUhwNEZ5cXlMVkxaY0ZHWmV5alV1UVFUNzhRdk8wTUtfZGVIeGVuamFYcE9yWGpYbGg4VzdTUXd3Z0Q4U1VwQVJjUm5ERUEwMVVaYUU4UHNNZGVlNHZGVk1URUhIZXVOOThN?oc=5",
-   "k": "베니하나, 손님들이 쇼 없이도 음식을 원한다고 판단"
-  },
-  {
-   "s": "CNN",
-   "t": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
-   "k": "헤즈볼라가 베이루트에서 역대 최대 규모의 반정부 시위를 벌인 후 2명이 사망했습니다."
+   "t": "China confirms first MERS cases since 2015, with one death",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ?oc=5",
+   "k": "중국, 2015년 이후 첫 MERS 확진 사례 확인, 사망자 1명 발생"
   },
   {
    "s": "BBC",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Who is Iran’s new oil minister, Hamid Bovard?",
-   "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-   "k": "이란의 새로운 석유부 장관 하미드 보바르드는 누구인가?"
+   "t": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "k": "이란 전쟁 실시간 속보: 아라그치 부장관, 미국 제재에도 불구하고 이란인들은 무릎 꿇지 않을 것이라고 밝혀"
   },
   {
    "s": "Arab News",
@@ -106,9 +100,9 @@
   },
   {
    "s": "SCMP",
-   "t": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
-   "k": "금융 부문이 2027년 위험을 예측하는 가운데, AI 해킹이 가장 큰 우려 사항으로 부상"
+   "t": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+   "k": "텐센트가 지원하는 위닥터, 홍콩 IPO 계획 재개로 10억 달러 조달 가능: 소식통"
   },
   {
    "s": "Economic Times",
@@ -118,9 +112,15 @@
   },
   {
    "s": "CNN",
-   "t": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ?oc=5",
-   "k": "‘SNL’ 진행자 티모시 샬라메, 클로징 세그먼트에서 AI 가드레일 도입 촉구"
+   "t": "Benihana is betting people want its food — without the show",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOdUhwNEZ5cXlMVkxaY0ZHWmV5alV1UVFUNzhRdk8wTUtfZGVIeGVuamFYcE9yWGpYbGg4VzdTUXd3Z0Q4U1VwQVJjUm5ERUEwMVVaYUU4UHNNZGVlNHZGVk1URUhIZXVOOThN?oc=5",
+   "k": "베니하나, 손님들이 쇼 없이도 음식을 원한다고 판단"
+  },
+  {
+   "s": "CNN",
+   "t": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM?oc=5",
+   "k": "상원 군사위원회 신임 위원장, 트럼프 대통령이 쿠바에 대한 군사 행동을 취하기 전에 의회와 협의해야 한다고 밝혀"
   },
   {
    "s": "BBC",
@@ -160,9 +160,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-   "u": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-   "k": "미 상원, 국방 정책 예산안 통과 실패로 65년 연속 통과 기록 중단 가능성"
+   "t": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "k": "이란의 새로운 석유부 장관 하미드 보바르드는 누구인가?"
   },
   {
    "s": "Arab News",
