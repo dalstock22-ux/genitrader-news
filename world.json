@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:38+09:00",
+ "updated": "2026-12-22T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,27 +10,33 @@
   },
   {
    "s": "BBC",
+   "t": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "u": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+   "k": "마이크로소프트 사장, 새로운 AI 모델로 인해 '지속적으로 증가하는 세금'을 지적"
+  },
+  {
+   "s": "BBC",
    "t": "China vows measures against US laws to restrict AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
    "k": "중국, AI 칩 수출을 제한하는 미국 법률에 대해 '조치'를 취하겠다고 위협"
   },
   {
    "s": "CNBC",
-   "t": "Anthropic and OpenAI announce new models as safety debate intensifies",
-   "u": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-   "k": "안트로픽과 OpenAI, 안전성 논쟁이 격화되는 가운데 새로운 모델 발표"
+   "t": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "k": "휴일로 인해 단축된 한 주가 시작되면서 국채 수익률은 안정세를 유지하고 있다."
   },
   {
    "s": "CNBC",
-   "t": "Christmas tree indicator points to cautious consumer spending",
-   "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
+   "t": "Capital One to buy Cars.com for about $993 million",
+   "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
   },
   {
    "s": "Guardian",
-   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
   },
   {
    "s": "MarketWatch",
@@ -46,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "CIS leaders discuss prospects for expanding ties, including AI cooperation",
-   "u": "https://tass.com/world/2239047",
-   "k": "CIS 정상들, AI 협력을 포함한 관계 확대 전망 논의"
+   "t": "Sunday's car explosion near Tehran kills two tech company employees",
+   "u": "https://tass.com/emergencies/2239055",
+   "k": "일요일 테헤란 인근에서 발생한 차량 폭발로 기술 기업 직원 2명 사망"
   },
   {
    "s": "Al Jazeera",
@@ -87,12 +93,6 @@
    "k": "미국 농업법(Farm Bill)에 따라 미국 생산자가 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있음"
   },
   {
-   "s": "MercoPress",
-   "t": "Falklands ship row derails Chile-Argentina energy summit",
-   "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "Carmignac eyes adding to Argentina bond bet that paid off big",
    "u": "https://www.batimes.com.ar/news/economy/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big.phtml",
@@ -124,21 +124,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "u": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-   "k": "Nvidia의 CEO 젠슨 황은 신뢰를 회복하기 위해 '쉼 없이' 노력하겠다고 다짐합니다. 다음은 임직원들에게 보낸 연말연시 서한입니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Capital One to buy Cars.com for about $993 million",
-   "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
+   "t": "Christmas tree indicator points to cautious consumer spending",
+   "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
   },
   {
    "s": "Guardian",
-   "t": "US Senate passes export-control bill amid Nvidia concerns",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-   "k": "미 상원, 엔비디아 우려 속 수출 통제 법안 통과"
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
@@ -154,9 +148,9 @@
   },
   {
    "s": "TASS",
-   "t": "Uzbek President notes growth in trade turnover between Uzbekistan and Russia",
-   "u": "https://tass.com/world/2239021",
-   "k": "우즈베키스탄 대통령, 우즈베키스탄과 러시아 간 무역액 증가 언급"
+   "t": "CIS leaders discuss prospects for expanding ties, including AI cooperation",
+   "u": "https://tass.com/world/2239047",
+   "k": "CIS 정상들, AI 협력을 포함한 관계 확대 전망 논의"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +175,12 @@
    "t": "Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar",
    "u": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
    "k": "주요 블록이 지지를 철회하면서 말레이시아 주식, 링깃이 1년 만에 최저치를 기록했습니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Air India accuses staff of theft of safety-critical plane parts",
+   "u": "https://www.bangkokpost.com/business/general/3376239/air-india-accuses-staff-of-theft-of-safetycritical-plane-parts",
+   "k": "에어 인디아, 직원들이 안전에 중요한 항공기 부품을 도난했다고 비난"
   }
  ]
 }
