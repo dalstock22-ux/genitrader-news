@@ -1,24 +1,17 @@
 {
- "updated": "2026-12-22T07:08+09:00",
+ "updated": "2026-12-22T07:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Dunesday’s $445 million box office weekend was a gift that malls needed",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlBGczlIVTVycnF3SFU1YzNvc0JsWWFpeFAtTjhXQjVOdW1ZNFBoZ002eXoxbG1MVXZGeGYxc2JKZ25wdU04dVl3UGF2TE01VzI2dUs1MW5wUU9oQXFsOFVtVFpNZGhEZ3UtRk9YcjR2eS1oWnFWdU9WTW41b2JYcmpjYVZ3LVh6NUhLbHpQVS1wd0EwLWEySlhYMGpwbDJOWWk3MkRn?oc=5",
-   "k": "듄스데이의 주말 박스오피스 매출 4억 4,500만 달러는 쇼핑몰에 필요한 선물이었다."
+   "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5"
   },
   {
    "s": "BBC",
    "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
-  },
-  {
-   "s": "BBC",
-   "t": "China vows measures against US laws to restrict AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "k": "중국, AI 칩 수출을 제한하는 미국 법률에 대해 '조치'를 취하겠다고 위협"
   },
   {
    "s": "CNBC",
@@ -34,15 +27,15 @@
   },
   {
    "s": "Guardian",
-   "t": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
-   "u": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
-   "k": "흔한 광물이 유럽의 스키 리조트가 기후 위기를 극복하는 데 어떻게 도움이 될 수 있을까요?"
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
   },
   {
    "s": "MarketWatch",
-   "t": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-   "u": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-   "k": "나스닥 100 지수에 편입되었음에도 주가가 오르지 않으면서 앤트로픽의 주가가 상장 이후 최악의 하루를 맞이하고 있습니다."
+   "t": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "u": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "k": "워싱턴은 AI 칩에 대한 외국 기업의 접근을 제한하는 방향으로 나아가고 있습니다. 이것이 엔비디아와 미중 무역 휴전에 미치는 영향."
   },
   {
    "s": "Moscow Times",
@@ -52,27 +45,23 @@
   },
   {
    "s": "TASS",
-   "t": "Sunday's car explosion near Tehran kills two tech company employees",
-   "u": "https://tass.com/emergencies/2239055",
-   "k": "일요일 테헤란 인근에서 발생한 차량 폭발로 기술 기업 직원 2명 사망"
+   "t": "Putin to take part in activities of Supreme Eurasian Economic Council",
+   "u": "https://tass.com/politics/2239071"
   },
   {
    "s": "Al Jazeera",
-   "t": "Sudan gold mine collapse kills at least 30 people",
-   "u": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-   "k": "수단 금광 붕괴로 최소 30명 사망"
+   "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "u": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "Media body issues guide on AI ethics",
-   "u": "https://www.arabnews.com/saudi-arabia/media-body-issues-guide-on-ai-ethics-3017292",
-   "k": "미디어 단체가 AI 윤리에 관한 가이드라인 발표"
+   "t": "US Congress passes chip export restrictions aimed at China",
+   "u": "https://www.arabnews.com/world/us-congress-passes-chip-export-restrictions-aimed-at-china-3017334"
   },
   {
    "s": "CNA",
-   "t": "30 years of snowfall at Tanglin Mall: The business behind Christmas attractions",
-   "u": "https://www.channelnewsasia.com/singapore/christmas-attractions-shopping-mall-business-tanglin-6724806",
-   "k": "탱글린 몰에서 30년 동안 이어진 눈 내리는 풍경: 크리스마스 명소 뒤에 숨겨진 비즈니스"
+   "t": "US lawmakers pass chip export restrictions aimed at China",
+   "u": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
   },
   {
    "s": "Straits Times",
@@ -82,9 +71,8 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Hotels call for state help with cyber-threats",
-   "u": "https://www.bangkokpost.com/business/general/3376579/hotels-call-for-state-help-with-cyberthreats",
-   "k": "호텔, 사이버 위협에 대한 정부 지원 요청"
+   "t": "Thai bourse preps new investment landscape",
+   "u": "https://www.bangkokpost.com/business/general/3376704/thai-bourse-preps-new-investment-landscape"
   },
   {
    "s": "Euronews",
@@ -118,9 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "Open AI’s experimental agents held a virtual wedding",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ29QOXdXVzdUTlB2UDhvTDB1ZEZucDJrYzY4TDRPdHN1VGMxX2NzX3JsOWJKcmE4aEttMXByQnpJSkpUUDFDQWc5TWo0X0FWRWxBejN1Z1lWZzN3dzJTNExtZVlrRFhCR3lUNFpwNE1hbmdDc3RJckVPVHluRXNLVzJwVDNGRFpic0pFVQ?oc=5",
-   "k": "Open AI의 실험적 에이전트가 가상 결혼식을 올렸습니다."
+   "t": "Dunesday’s $445 million box office weekend was a gift that malls needed",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlBGczlIVTVycnF3SFU1YzNvc0JsWWFpeFAtTjhXQjVOdW1ZNFBoZ002eXoxbG1MVXZGeGYxc2JKZ25wdU04dVl3UGF2TE01VzI2dUs1MW5wUU9oQXFsOFVtVFpNZGhEZ3UtRk9YcjR2eS1oWnFWdU9WTW41b2JYcmpjYVZ3LVh6NUhLbHpQVS1wd0EwLWEySlhYMGpwbDJOWWk3MkRn?oc=5",
+   "k": "듄스데이의 주말 박스오피스 매출 4억 4,500만 달러는 쇼핑몰에 필요한 선물이었다."
   },
   {
    "s": "BBC",
@@ -142,15 +130,15 @@
   },
   {
    "s": "Guardian",
-   "t": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
-   "k": "가디언의 AI의 숨겨진 생각에 대한 견해: 기계는 우리에 대해 우리가 기계에 대해 아는 것보다 더 많이 알고 있다 | 사설"
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-   "u": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-   "k": "AST SpaceMobile의 주가가 미국 최대 무선 통신사들로부터 큰 상승세를 보였습니다."
+   "t": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+   "u": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "k": "나스닥 100 지수에 편입되었음에도 주가가 오르지 않으면서 앤트로픽의 주가가 상장 이후 최악의 하루를 맞이하고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -160,27 +148,33 @@
   },
   {
    "s": "TASS",
-   "t": "CIS leaders discuss prospects for expanding ties, including AI cooperation",
-   "u": "https://tass.com/world/2239047",
-   "k": "CIS 정상들, AI 협력을 포함한 관계 확대 전망 논의"
+   "t": "Sunday's car explosion near Tehran kills two tech company employees",
+   "u": "https://tass.com/emergencies/2239055",
+   "k": "일요일 테헤란 인근에서 발생한 차량 폭발로 기술 기업 직원 2명 사망"
   },
   {
    "s": "Al Jazeera",
-   "t": "Russia accused of involvement in deadly Serbia factory blasts",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-   "k": "러시아, 세르비아 공장 폭발 사고 연루 혐의로 비난받아"
+   "t": "Sudan gold mine collapse kills at least 30 people",
+   "u": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+   "k": "수단 금광 붕괴로 최소 30명 사망"
   },
   {
    "s": "Arab News",
-   "t": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
-   "u": "https://www.arabnews.com/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages-3017323",
-   "k": "파키스탄, 인질 8명이 사망한 광산 캠프 공격 사건과 인도 및 아프가니스탄의 연관성을 시사하는 수사 결과 발표"
+   "t": "Media body issues guide on AI ethics",
+   "u": "https://www.arabnews.com/saudi-arabia/media-body-issues-guide-on-ai-ethics-3017292",
+   "k": "미디어 단체가 AI 윤리에 관한 가이드라인 발표"
   },
   {
    "s": "CNA",
-   "t": "Bank of Japan's rate-hike push faces political test in 2027",
-   "u": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
-   "k": "일본은행의 금리 인상 추진, 2027년 정치적 시험대에 직면"
+   "t": "30 years of snowfall at Tanglin Mall: The business behind Christmas attractions",
+   "u": "https://www.channelnewsasia.com/singapore/christmas-attractions-shopping-mall-business-tanglin-6724806",
+   "k": "탱글린 몰에서 30년 동안 이어진 눈 내리는 풍경: 크리스마스 명소 뒤에 숨겨진 비즈니스"
+  },
+  {
+   "s": "Straits Times",
+   "t": "OpenAI offers some firms access to powerful internal AI models days after agents go off-script",
+   "u": "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script",
+   "k": "OpenAI, 에이전트가 스크립트를 벗어난 지 며칠 만에 일부 기업에 강력한 내부 AI 모델에 대한 액세스 제공"
   }
  ]
 }
