@@ -1,18 +1,22 @@
 {
- "updated": "2026-12-22T11:40+09:00",
+ "updated": "2026-12-22T12:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "New heartworm treatment approach could help shelter dogs find homes faster",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUF4aFJJck1SbGtvR0NYY1haN3FZOXhhS3NwcTlIemZpWVFrVktBeUVqbHFlLVZIdkhzbnNUU2NBRmt3MHdGMlF2QzNELU1FMDJ0WlBwQ3g2aEJWT1JvU1JGRXVoenBWalJzUGltd3RmOXBYRzNFZ1o5M3FTMW5FMjktQ051MnpNakU2MHNQdHJMLV9mOVBDRDVlRWRfY2lzMVA0R29nLW5JZG54MERlUUVGMFMzQXdSZVVMQ2lOLVpKdjli?oc=5",
-   "k": "새로운 심장사상충 치료 접근법이 유기견이 더 빨리 입양될 수 있도록 도울 수 있습니다."
+   "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
+   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
+  },
+  {
+   "s": "CNN",
+   "t": "House Foreign Relations Chair on whether the U.S. faces an imminent threat from Cuba",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDZlemJONFA2NEpIdExkMFlITm9uTVlrWmpSdmhsS2xocXI5MXozY1d3blJVNklaNXRuenJvem9oTFlUSklONmVtLVJzNzl2WUJnZEF2bUo0Wm1sU25QR2dFWnhJZFZLN19JS0hqMGxvSFNjcC1wUTdoZXQ2OW8xejRDWFNSQXRnVnZkR1RxQ3VmdmNxcDNoZ1lwdUNXMzhwT3RSdG5XMVh4MjhKQ3dzTnptZkRnMjczNXNwVTkzOGVPUnFuOEpWSA?oc=5"
   },
   {
    "s": "BBC",
    "t": "US passes bill to ban prediction market bets on death and war",
-   "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-   "k": "미국, 사망 및 전쟁에 대한 예측 시장 베팅을 금지하는 법안 통과"
+   "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo"
   },
   {
    "s": "BBC",
@@ -22,21 +26,27 @@
   },
   {
    "s": "CNBC",
+   "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "k": "의회가 테러, 사망, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다."
+  },
+  {
+   "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-   "u": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-   "k": "영향 연구에 따르면 AI가 2036년까지 영국 공공 재정에 '1,100억 파운드의 구멍'을 낼 수 있다고 합니다."
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
   },
   {
    "s": "MarketWatch",
    "t": "Is it fair to ask a family member for a loan right before Christmas?",
    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -48,7 +58,7 @@
    "s": "TASS",
    "t": "Code to hack old iPhones found on website of Lavazza coffee company",
    "u": "https://tass.com/economy/2239097",
-   "k": "라바짜(Lavazza) 커피 회사 웹사이트에서 구형 아이폰을 해킹하는 코드 발견"
+   "k": "라바짜(Lavazza) 커피 회사 웹사이트에서 구형 iPhone을 해킹하는 코드 발견"
   },
   {
    "s": "Al Jazeera",
@@ -71,8 +81,7 @@
   {
    "s": "Straits Times",
    "t": "Ringgit opens higher on sustained demand, domestic developments in focus",
-   "u": "https://www.straitstimes.com/business/ringgit-opens-higher-on-sustained-demand-domestic-developments-in-focus",
-   "k": "지속적인 수요로 링깃 환율 상승 출발, 국내 동향에 관심 집중"
+   "u": "https://www.straitstimes.com/business/ringgit-opens-higher-on-sustained-demand-domestic-developments-in-focus"
   },
   {
    "s": "Bangkok Post",
@@ -84,13 +93,12 @@
    "s": "Euronews",
    "t": "US Farm Bill lets American producers use Italian DOP names as generic brands",
    "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands",
-   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자는 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있습니다."
+   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자가 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있음"
   },
   {
    "s": "MercoPress",
    "t": "Falklands MLA says Argentina seeks to undermine islands' trade links with Chile",
-   "u": "https://en.mercopress.com/2026/12/22/falklands-mla-says-argentina-seeks-to-undermine-islands-trade-links-with-chile?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 MLA, 아르헨티나가 포클랜드 제도의 칠레와의 무역 관계를 약화시키려 한다고 밝혀"
+   "u": "https://en.mercopress.com/2026/12/22/falklands-mla-says-argentina-seeks-to-undermine-islands-trade-links-with-chile?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
@@ -106,21 +114,19 @@
   },
   {
    "s": "Economic Times",
-   "t": "Top tech and startup stories to start your day with",
-   "u": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/ai-firms-eye-fintech-data-2026s-vc-churn/articleshow/136936364.cms",
-   "k": "하루를 시작하기에 좋은 최고의 기술 및 스타트업 이야기"
+   "t": "US imposes 100% tariff on anthracite coal imports",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-imposes-100-tariff-on-anthracite-coal-imports/articleshow/136936733.cms"
   },
   {
    "s": "CNN",
-   "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
-   "k": "‘여러분을 실망시켰습니다’: Nvidia CEO, 이사회 및 규정 준수 감독 약속"
+   "t": "Dunesday’s $445 million box office weekend was a gift that malls needed",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlBGczlIVTVycnF3SFU1YzNvc0JsWWFpeFAtTjhXQjVOdW1ZNFBoZ002eXoxbG1MVXZGeGYxc2JKZ25wdU04dVl3UGF2TE01VzI2dUs1MW5wUU9oQXFsOFVtVFpNZGhEZ3UtRk9YcjR2eS1oWnFWdU9WTW41b2JYcmpjYVZ3LVh6NUhLbHpQVS1wd0EwLWEySlhYMGpwbDJOWWk3MkRn?oc=5",
+   "k": "듄스데이의 주말 박스오피스 매출 4억 4,500만 달러는 쇼핑몰에 필요한 선물이었다."
   },
   {
    "s": "CNN",
    "t": "Speaker Mike Johnson on the ‘marquee achievement’ under his leadership",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5",
-   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대한 그의 소감"
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5"
   },
   {
    "s": "BBC",
@@ -130,21 +136,20 @@
   },
   {
    "s": "CNBC",
-   "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "k": "의회가 테러, 사망, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다."
+   "t": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "u": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
   },
   {
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
-   "u": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
-   "k": "흔한 광물이 유럽의 스키 리조트가 기후 위기를 극복하는 데 어떻게 도움이 될 수 있을까요?"
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
@@ -162,25 +167,13 @@
    "s": "TASS",
    "t": "Russia has grounds for counterclaims against Romania on gold — Russian Embassy",
    "u": "https://tass.com/politics/2239095",
-   "k": "러시아, 루마니아에 대한 금 관련 반소 근거 확보 — 러시아 대사관"
+   "k": "러시아, 루마니아에 대한 금 관련 반소 근거 있음 — 러시아 대사관"
   },
   {
    "s": "Arab News",
    "t": "AI’s growing role in finance",
    "u": "https://www.arabnews.com/eye-on-ai/ais-growing-role-in-finance-3017344",
    "k": "금융 분야에서 AI의 역할 확대"
-  },
-  {
-   "s": "CNA",
-   "t": "Asian shares drift as US chip curb sours AI mood",
-   "u": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996",
-   "k": "미국 반도체 규제로 AI 관련 주식에 대한 투자 심리가 악화되면서 아시아 증시가 하락세를 보임"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Planning a holiday? How major currencies fared against the Singdollar in 2026 and what lies ahead",
-   "u": "https://www.straitstimes.com/business/how-major-currencies-fared-against-the-singdollar-in-2026-and-what-lies-ahead",
-   "k": "휴가를 계획하고 계신가요? 2026년 주요 통화의 싱가포르 달러 대비 환율 동향과 향후 전망"
   }
  ]
 }
