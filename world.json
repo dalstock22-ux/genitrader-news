@@ -1,18 +1,22 @@
 {
- "updated": "2026-12-22T20:40+09:00",
+ "updated": "2026-12-22T21:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "A very human problem is supercharging AI cyberattacks",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaEV0dlpGOE91UE16aGxMcDRzaVJhc3ZQRHp1cEhMV2Fyem04bENhTFJEQ3ZwdUpUdDViLW03VmUwYlR2eUxfSDJXRmxkV3BHVWJEWElmeG5PYXowVWx5SGZ5NEFNSmhPVFJsRXF5ajJ6OXhmU2ptQmh1amVqbG8?oc=5",
-   "k": "AI 사이버 공격을 더욱 강력하게 만드는 매우 인간적인 문제"
+   "t": "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDJVbXBhMUhJeUtmNk1WT01iRVB5TFlwazYzNzVQdEk5anJYdTg3VUMxYzMzaDBITUxxRXZ5bm90WUZEZDlKbjdGbzV0UnhVSXhSc3lfellRY1k4N3haQkRNQUxQZ2hscmhxeFVSMnpoTmlRdkJxZzk0YXNJdnM2U1JHMXdMUzg?oc=5",
+   "k": "식스 플래그(Six Flags)가 X2 롤러코스터와 관련된 부상에 대해 규제 당국에 통보하지 않음"
+  },
+  {
+   "s": "CNN",
+   "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5"
   },
   {
    "s": "BBC",
-   "t": "UK government borrows less than expected in November",
-   "u": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-   "k": "정부, 11월 차입액 예상보다 적어"
+   "t": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
   },
   {
    "s": "BBC",
@@ -24,25 +28,25 @@
    "s": "CNBC",
    "t": "Chip stocks fall after House passes bill tightening AI export controls",
    "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "k": "ASML 주가, 하원이 AI 수출 통제 강화 법안을 통과시킨 후 3% 하락"
+   "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "UK living standards stagnated in last quarter as growth downgraded – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
-   "k": "영국 생활 수준, 성장률 하락으로 인해 지난 분기에 정체 – 비즈니스 라이브"
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
   },
   {
    "s": "MarketWatch",
    "t": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
    "u": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
-   "k": "역사적 데이터를 바탕으로 볼 때 S&P 500 지수가 5월까지 8,500에 도달할 수 있는 이유(톰 리 의견)"
+   "k": "역사적 데이터를 통해 S&P 500 지수가 5월까지 8,500에 도달할 수 있다고 시사하는 이유, 톰 리(Tom Lee)의 분석"
   },
   {
    "s": "Moscow Times",
@@ -52,15 +56,8 @@
   },
   {
    "s": "TASS",
-   "t": "Gold price down below $3,600 per troy ounce on Comex first since December 1",
-   "u": "https://tass.com/economy/2239269",
-   "k": "12월 1일 이후 처음으로 코멕스(Comex)에서 금 가격이 트로이 온스당 $3,600 미만으로 하락했습니다."
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-   "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-   "k": "Anthropic, AI 오용을 방지하기 위해 Claude ‘헌장’ 업데이트"
+   "t": "Russian Skating Union holds talks with ISU over EU sanctions — sports official",
+   "u": "https://tass.com/sports/2239311"
   },
   {
    "s": "Arab News",
@@ -72,7 +69,7 @@
    "s": "CNA",
    "t": "Analysis:Chastened by the US midterms, data center industry tries to win over wary Americans",
    "u": "https://www.channelnewsasia.com/business/analysischastened-us-midterms-data-center-industry-tries-win-over-wary-americans-6731951",
-   "k": "분석: 미국 중간선거의 결과에 충격을 받은 데이터 센터 업계, 경계심을 가진 미국인들의 마음을 얻기 위해 노력"
+   "k": "분석: 미국 중간선거의 여파로 데이터 센터 업계가 경계심을 가진 미국인들의 마음을 사로잡기 위해 노력하고 있습니다."
   },
   {
    "s": "Straits Times",
@@ -88,9 +85,8 @@
   },
   {
    "s": "Euronews",
-   "t": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
-   "u": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-   "k": "독일 경제부 장관, \"독일 경제는 '훈련이 조금 부족한' 상태이지만 구조조정은 필요하지 않다\"고 밝힘"
+   "t": "Ageing population and shrinking workforce pose growing threat to Greek economy",
+   "u": "https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy"
   },
   {
    "s": "MercoPress",
@@ -108,31 +104,18 @@
    "s": "SCMP",
    "t": "Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom",
    "u": "https://www.scmp.com/business/china-business/article/3379017/hong-kongs-infrastructure-bond-issuance-rises-18-amid-northern-metropolis-boom",
-   "k": "북부 메트로폴리스 붐 속 홍콩의 인프라 채권 발행 18% 증가"
+   "k": "노던 메트로폴리스 개발 호황에 힘입어 홍콩의 인프라 채권 발행액 18% 증가"
   },
   {
    "s": "Economic Times",
-   "t": "BKC plans business hub above bullet train station",
-   "u": "https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-below-money-above-mumbai-plans-a-global-financial-hub-over-bkcs-underground-station/articleshow/136947918.cms",
-   "k": "BKC, 고속철도역 위에 비즈니스 허브 건설 계획"
+   "t": "Golden egg man in Dhaka: 6 gold capsules seized",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/golden-egg-laying-man-found-in-dhaka-6-gold-capsules-worth-tk-2-41-crore-recovered-from-2-passengers-arriving-from-dubai/articleshow/136949215.cms"
   },
   {
    "s": "CNN",
-   "t": "Buffalo grocery store shooter convicted in federal racial hate crimes",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMTBLRVdYM0xYRVg1ZUxrRU9kM3BOSXhTeGtqY1ZpdmJ4b1NoeEZOTHQwUW5vY3VpNUVENmNjZHYtMmItODhNVERQMkdpdkRsWWtjbko1c3JyR0pVX056SnRiTE1IeXRfb1czYWQzZndCVEVLWTVoQnhzcFlmd3ZVQzIwUDVnVTVId3ZSQlFvbGZydVFqV09LVmE1UXc1MHpKN1JaYWIxT2l4eTlWR2JvMEEyS2t4ZjQ?oc=5",
-   "k": "버펄로 식료품점 총격범, 연방 인종 혐오 범죄로 유죄 판결"
-  },
-  {
-   "s": "CNN",
-   "t": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
-   "k": "분석: 러시아의 전투 손실은 충격적일 수 있습니다. 5년 간의 전쟁 끝에 푸틴이 흔들릴 거라고 기대하지 마라"
-  },
-  {
-   "s": "BBC",
-   "t": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
-   "k": "영국 국세청(HMRC), 850만 명의 개인정보를 유출한 해킹 사건 '은폐' 의혹 부인"
+   "t": "A very human problem is supercharging AI cyberattacks",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaEV0dlpGOE91UE16aGxMcDRzaVJhc3ZQRHp1cEhMV2Fyem04bENhTFJEQ3ZwdUpUdDViLW03VmUwYlR2eUxfSDJXRmxkV3BHVWJEWElmeG5PYXowVWx5SGZ5NEFNSmhPVFJsRXF5ajJ6OXhmU2ptQmh1amVqbG8?oc=5",
+   "k": "AI 사이버 공격을 더욱 강력하게 만드는 매우 인간적인 문제"
   },
   {
    "s": "BBC",
@@ -144,25 +127,25 @@
    "s": "CNBC",
    "t": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
    "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "k": "북유럽 국가들의 '총력 방위' 모델 내부, 전 세계의 주목을 받다"
+   "k": "북유럽 국가들의 '총체적 방위' 모델 내부, 전 세계의 주목을 받으며"
   },
   {
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-   "u": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-   "k": "HMRC, 해커가 납세자 850만 명의 데이터를 훔친 사실을 알리지 못함"
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
    "u": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "k": "미 의회가 매치법(Match Act)을 통과시킨 후 엔비디아와 ASML의 주가가 하락했습니다. 중국 정부가 공격을 자제할 수 있는 이유."
+   "k": "미국 의회가 '매치법(Match Act)'을 통과시킨 후 엔비디아와 ASML의 주가가 하락했습니다. 베이징이 공격을 자제할 수 있는 이유."
   },
   {
    "s": "Moscow Times",
@@ -172,15 +155,27 @@
   },
   {
    "s": "TASS",
-   "t": "Meeting of Supreme Eurasian Economic Council to be held in narrow, extended formats",
-   "u": "https://tass.com/economy/2239265",
-   "k": "유라시아경제연합 최고위원회 회의, 소규모 및 확대 형식으로 개최 예정"
+   "t": "Gold price down below $3,600 per troy ounce on Comex first since December 1",
+   "u": "https://tass.com/economy/2239269",
+   "k": "12월 1일 이후 처음으로 코멕스(Comex)에서 금 가격이 트로이 온스당 3,600달러 아래로 하락했습니다."
   },
   {
    "s": "Arab News",
    "t": "AI could reshape where banks make money; market leadership positions will decide who keeps it: Bain & Company",
    "u": "https://www.arabnews.com/corporate-and-sponsored-content/ai-could-reshape-where-banks-make-money-market-leadership-positions-will-decide-who-keeps-it-bain-company-3017376",
-   "k": "AI는 은행이 수익을 창출하는 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지를 결정할 것입니다. - Bain & Company"
+   "k": "AI가 은행의 수익 창출 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지 결정할 것입니다. - Bain & Company"
+  },
+  {
+   "s": "CNA",
+   "t": "Indonesian court okays military officials in government jobs",
+   "u": "https://www.channelnewsasia.com/asia/indonesia-court-okays-military-officials-in-government-jobs-6731766",
+   "k": "인도네시아 법원, 군 장교의 정부 기관 취업 허용"
+  },
+  {
+   "s": "Straits Times",
+   "t": "ST Headstart: Should you reveal your last drawn salary to a new employer?",
+   "u": "https://www.straitstimes.com/business/st-headstart-should-you-reveal-your-last-drawn-salary-to-a-new-employer",
+   "k": "ST 헤드스타트: 새로운 고용주에게 마지막으로 받은 급여를 공개해야 할까요?"
   }
  ]
 }
