@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:07+09:00",
+ "updated": "2026-12-22T10:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,27 +10,15 @@
   },
   {
    "s": "BBC",
-   "t": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "u": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
-   "k": "'그 사람이 당신의 상사가 될 수도 있습니다': 직장 내 연애의 위험과 보상"
-  },
-  {
-   "s": "BBC",
    "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
   },
   {
    "s": "CNBC",
-   "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "k": "의회가 테러, 사망, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Christmas tree indicator points to cautious consumer spending",
-   "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
+   "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
@@ -40,9 +28,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -64,15 +52,15 @@
   },
   {
    "s": "Arab News",
-   "t": "AI’s growing role in finance",
-   "u": "https://www.arabnews.com/eye-on-ai/ais-growing-role-in-finance-3017344",
-   "k": "금융 분야에서 AI의 역할 확대"
+   "t": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "u": "https://www.arabnews.com/world/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children-3017355",
+   "k": "SpaceX 주식 2주가 트럼프 자녀들의 계좌에 수백만 달러로 입금되었습니다."
   },
   {
    "s": "CNA",
-   "t": "US lawmakers pass chip export restrictions aimed at China",
-   "u": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
-   "k": "미국 의회, 중국을 겨냥한 반도체 수출 제한안 통과"
+   "t": "Asian shares drift as US chip curb sours AI mood",
+   "u": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996",
+   "k": "미국 반도체 규제로 AI 투자 심리 악화, 아시아 증시 하락세"
   },
   {
    "s": "Straits Times",
@@ -130,21 +118,27 @@
   },
   {
    "s": "BBC",
+   "t": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "u": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
+   "k": "'그 사람이 당신의 상사가 될 수도 있습니다': 직장 내 연애의 위험과 보상"
+  },
+  {
+   "s": "BBC",
    "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
    "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
    "k": "OpenAI, '결혼식'을 위한 가상 세계를 만든 후 AI 모델을 종료하다"
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "u": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "k": "짐 크레이머가 월스트리트의 놀라운 반전 뒤에 숨겨진 촉매 요인을 분석합니다."
+   "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "k": "의회가 테러, 사망, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다."
   },
   {
    "s": "CNBC",
-   "t": "Capital One to buy Cars.com for about $993 million",
-   "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "k": "Capital One, 약 9억 9,300만 달러에 Cars.com 인수"
+   "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
+   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "AI in healthcare — from consumers to clinicians",
-   "u": "https://www.arabnews.com/eye-on-ai/ai-in-healthcare-from-consumers-to-clinicians-3017343",
-   "k": "의료 분야의 AI — 소비자부터 임상의까지"
+   "t": "AI’s growing role in finance",
+   "u": "https://www.arabnews.com/eye-on-ai/ais-growing-role-in-finance-3017344",
+   "k": "금융 분야에서 AI의 역할 확대"
+  },
+  {
+   "s": "CNA",
+   "t": "US lawmakers pass chip export restrictions aimed at China",
+   "u": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
+   "k": "미국 의회, 중국을 겨냥한 반도체 수출 제한안 통과"
   }
  ]
 }
