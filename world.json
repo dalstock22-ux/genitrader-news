@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:08+09:00",
+ "updated": "2026-12-23T04:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "s": "CNBC",
-   "t": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
+   "t": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
    "u": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
    "k": "기고문: 중국의 보복을 촉발할 가능성이 가장 높은 미국 반도체 수출 통제 법안의 일부"
   },
@@ -40,9 +40,9 @@
   },
   {
    "s": "Guardian",
-   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
+   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
   },
   {
    "s": "MarketWatch",
@@ -70,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Bessent mocks Iran's power shortages amid national holiday to save energy",
+   "t": "Bessent mocks Iran’s power shortages amid national holiday to save energy",
    "u": "https://www.arabnews.com/middle-east/bessent-mocks-irans-power-shortages-amid-national-holiday-to-save-energy-3017443",
    "k": "베센트, 에너지 절약을 위해 국경일에 전력 부족 사태를 겪은 이란을 조롱하다"
   },
   {
    "s": "CNA",
-   "t": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
-   "u": "https://www.channelnewsasia.com/world/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-6732626",
-   "k": "Nvidia CEO 황, 신뢰 회복 및 수출 유출 방지를 위한 규정 준수 개편 세부 사항 설명"
+   "t": "Brighton part company with women's coach Ruiz after less than four months",
+   "u": "https://www.channelnewsasia.com/sport/brighton-part-company-womens-coach-ruiz-after-less-four-months-6732721",
+   "k": "브라이턴, 4개월도 채 되지 않아 여자팀 감독 루이스와 결별"
   },
   {
    "s": "Straits Times",
@@ -118,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "US stocks lose $500B: Is Santa rally at risk?",
-   "u": "https://economictimes.indiatimes.com/world/business/500-billion-wiped-out-from-us-stock-market-today-why-are-nasdaq-dow-and-sp-500-falling-today-nvidia-amd-sandisk-and-intel-shares-tumble-after-china-chip-export-curbs-is-the-santa-claus-rally-now-at-risk/articleshow/136958465.cms",
-   "k": "미국 주식, 5천억 달러 손실: 산타 랠리 위험에 처했나?"
+   "t": "Nvidia stock crash after S&P downgrade: What's next?",
+   "u": "https://economictimes.indiatimes.com/world/business/why-did-nvidia-stock-crash-today-after-sp-downgrade-will-trumps-decision-on-the-us-china-chip-export-bill-trigger-another-nvda-sell-off/articleshow/136959870.cms",
+   "k": "S&P 신용등급 하향 조정 후 엔비디아 주가 폭락: 다음 단계는?"
   },
   {
    "s": "CNN",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
+   "t": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
+   "u": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
+   "k": "레이첼 매도우, 팬과의 Q&A, 허리 통증, 2027년에 대한 낙관론: '저는 여전히 트럼프에게 근본적으로 지루함을 느낍니다'"
   },
   {
    "s": "MarketWatch",
