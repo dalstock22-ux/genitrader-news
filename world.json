@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T22:38+09:00",
+ "updated": "2026-12-22T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Americans have a secret shopping weapon: AI agents",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
-   "k": "미국인들의 쇼핑 비밀 병기: AI 에이전트"
+   "k": "미국인들은 쇼핑의 비밀 무기를 가지고 있습니다. 바로 AI 에이전트입니다."
   },
   {
    "s": "BBC",
@@ -24,13 +24,13 @@
    "s": "CNBC",
    "t": "Christmas tree indicator points to cautious consumer spending",
    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
+   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
   },
   {
    "s": "Guardian",
-   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
+   "t": "Oil price jumps over 3% after latest Middle East tanker attacks – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+   "k": "영국 생활 수준, 성장률 하락으로 인해 지난 분기에 정체 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -84,7 +84,7 @@
    "s": "Euronews",
    "t": "Ageing population and shrinking workforce pose growing threat to Greek economy",
    "u": "https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy",
-   "k": "고령화 인구와 감소하는 노동 인구가 그리스 경제에 점점 더 큰 위협을 가하고 있습니다."
+   "k": "고령화 인구와 감소하는 노동력이 그리스 경제에 점점 더 큰 위협을 가하고 있습니다."
   },
   {
    "s": "MercoPress",
@@ -102,25 +102,19 @@
    "s": "SCMP",
    "t": "Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom",
    "u": "https://www.scmp.com/business/china-business/article/3379017/hong-kongs-infrastructure-bond-issuance-rises-18-amid-northern-metropolis-boom",
-   "k": "노던 메트로폴리스 개발 호황에 힘입어 홍콩의 인프라 채권 발행액 18% 증가"
+   "k": "북부 메트로폴리스 붐 속 홍콩의 인프라 채권 발행 18% 증가"
   },
   {
    "s": "Economic Times",
-   "t": "Gold and silver prices slide as US Treasury yields top 5%",
-   "u": "https://economictimes.indiatimes.com/world/business/gold-usually-shines-when-markets-are-nervous-so-why-is-it-falling-how-high-interest-rates-work-against-gold-owners-explained-simply/articleshow/136950528.cms",
-   "k": "미국 국채 수익률이 5%를 넘어서면서 금과 은 가격이 하락했습니다."
+   "t": "DPIIT cuts 48k rules; startups create 25 lakh jobs",
+   "u": "https://economictimes.indiatimes.com/news/india/47957-compliances-reduced-5255-decriminalised-dpiit/articleshow/136951020.cms",
+   "k": "DPIIT, 규제 48,000건 축소. 스타트업, 일자리 250만 개 창출"
   },
   {
    "s": "CNN",
    "t": "A very human problem is supercharging AI cyberattacks",
    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaEV0dlpGOE91UE16aGxMcDRzaVJhc3ZQRHp1cEhMV2Fyem04bENhTFJEQ3ZwdUpUdDViLW03VmUwYlR2eUxfSDJXRmxkV3BHVWJEWElmeG5PYXowVWx5SGZ5NEFNSmhPVFJsRXF5ajJ6OXhmU2ptQmh1amVqbG8?oc=5",
    "k": "AI 사이버 공격을 더욱 강력하게 만드는 매우 인간적인 문제"
-  },
-  {
-   "s": "CNN",
-   "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
-   "k": "세르비아 폭발물 공장 폭발 사고 사망자 수가 20명으로 증가"
   },
   {
    "s": "BBC",
@@ -132,19 +126,19 @@
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
+   "t": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
+   "u": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+   "k": "워터스톤스(Waterstones) 소유주, 뷰(Vue) 영화관 체인에 15억 파운드 인수 제안을 고려 중인 것으로 알려짐"
   },
   {
    "s": "MarketWatch",
    "t": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
    "u": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "k": "미국 의회가 '매치법(Match Act)'을 통과시킨 후 엔비디아와 ASML의 주가가 하락했습니다. 베이징이 공격을 자제할 수 있는 이유."
+   "k": "미 의회가 매치법(Match Act)을 통과시킨 후 엔비디아와 ASML의 주가가 하락했습니다. 중국 정부가 공격을 자제할 수 있는 이유."
   },
   {
    "s": "Moscow Times",
@@ -168,7 +162,7 @@
    "s": "CNA",
    "t": "Analysis:Chastened by the US midterms, data center industry tries to win over wary Americans",
    "u": "https://www.channelnewsasia.com/business/analysischastened-us-midterms-data-center-industry-tries-win-over-wary-americans-6731951",
-   "k": "분석: 미국 중간선거의 여파로 데이터 센터 업계가 경계심을 가진 미국인들의 마음을 사로잡기 위해 노력하고 있습니다."
+   "k": "분석: 미국 중간선거의 결과에 충격을 받은 데이터 센터 업계, 경계심을 가진 미국인들의 마음을 얻기 위해 노력"
   },
   {
    "s": "Straits Times",
@@ -181,6 +175,12 @@
    "t": "US lawmakers pass chip export restrictions aimed at China",
    "u": "https://www.bangkokpost.com/business/general/3376889/us-lawmakers-pass-chip-export-restrictions-aimed-at-china",
    "k": "미국 의회, 중국을 겨냥한 반도체 수출 제한안 통과"
+  },
+  {
+   "s": "Euronews",
+   "t": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
+   "u": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
+   "k": "독일 경제부 장관, \"독일 경제는 '훈련이 조금 부족한' 상태이지만 구조조정은 필요하지 않다\"고 밝힘"
   }
  ]
 }
