@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:08:01+09:00",
+  "updated": "2026-12-22T10:38:44+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,20 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "[2027 경제정책] 코스닥 승강제 상반기 윤곽…상폐 기준도 바뀐다",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221157300002",
+      "published": "2026-12-22T10:32:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[2027 경제정책] 정부, 내년 성장률 3.9% 전망…1.7%p 상향",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221126900002",
+      "published": "2026-12-22T10:29:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "中 연구원 \"AI로 암호 해독법 발견\"…비트코인·인터넷 보안 위협",
       "source": "한국경제",
@@ -73,6 +87,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122246257",
       "published": "2026-12-22T09:56:25+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 은행 유동성 규제 개편 '제동'…국채 수요 위축 우려도",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612224581i",
+      "published": "2026-12-22T09:37:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "1년 만에 최저 찍은 구리값 반등…칠레 광산 가동 중단에 공급 불안",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612224163i",
+      "published": "2026-12-22T07:16:00+09:00"
     },
     {
       "category": "부동산",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261221092851002",
       "published": "2026-12-21T17:14:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "장위13-1·2구역 12년 만에 '본궤도'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122134751",
-      "published": "2026-12-21T17:13:46+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "검단에 박물관·도서관 복합시설…iH, 2029년 하반기 준공 목표",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122134781",
-      "published": "2026-12-21T17:13:16+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "증시 상승에도 국고채 금리 일제히 하락…3년물 연 3.528%(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221139351008",
-      "published": "2026-12-21T17:02:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'대출 옥죄기' 계속…이찬진 금감원장 \"내년에도 가계대출 총량규제 유효\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212976i",
-      "published": "2026-12-21T16:44:00+09:00"
     }
   ]
 }
