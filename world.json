@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-22T09:37+09:00",
+ "updated": "2026-12-22T10:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
-   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
-  },
-  {
-   "s": "CNN",
-   "t": "Elon Musk and SpaceX deposit shares in Trump Accounts",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50QzU4SjdNTEwtZE9xcW1YcEN6bGxvRm5ETG1nMmk3Wkk5YXdiX2Z2VlIwcEthRi0tRWJGaVVRSzMtTGlFTmZoa0FJQlpfbFRndmo1WXFxblVlNUZ5S01HdXlVRlM4R1lLS3JJRV9ycGxXWDZLYVh1b2VwWQ?oc=5",
-   "k": "일론 머스크와 SpaceX가 트럼프 계좌에 주식을 예치하다"
+   "t": "New heartworm treatment approach could help shelter dogs find homes faster",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUF4aFJJck1SbGtvR0NYY1haN3FZOXhhS3NwcTlIemZpWVFrVktBeUVqbHFlLVZIdkhzbnNUU2NBRmt3MHdGMlF2QzNELU1FMDJ0WlBwQ3g2aEJWT1JvU1JGRXVoenBWalJzUGltd3RmOXBYRzNFZ1o5M3FTMW5FMjktQ051MnpNakU2MHNQdHJMLV9mOVBDRDVlRWRfY2lzMVA0R29nLW5JZG54MERlUUVGMFMzQXdSZVVMQ2lOLVpKdjli?oc=5",
+   "k": "새로운 심장사상충 치료 접근법이 유기견이 더 빨리 입양될 수 있도록 도울 수 있습니다."
   },
   {
    "s": "BBC",
@@ -94,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "US Farm Bill lets American food producers use Italian DOP names as generic terms",
-   "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-food-producers-use-italian-dop-names-as-generic-terms",
-   "k": "미국 농업법에 따라 미국 식품 생산자는 이탈리아 DOP 명칭을 일반 명칭으로 사용할 수 있습니다."
+   "t": "US Farm Bill lets American producers use Italian DOP names as generic brands",
+   "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands",
+   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자가 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있음"
   },
   {
    "s": "MercoPress",
@@ -124,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Dunesday’s $445 million box office weekend was a gift that malls needed",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlBGczlIVTVycnF3SFU1YzNvc0JsWWFpeFAtTjhXQjVOdW1ZNFBoZ002eXoxbG1MVXZGeGYxc2JKZ25wdU04dVl3UGF2TE01VzI2dUs1MW5wUU9oQXFsOFVtVFpNZGhEZ3UtRk9YcjR2eS1oWnFWdU9WTW41b2JYcmpjYVZ3LVh6NUhLbHpQVS1wd0EwLWEySlhYMGpwbDJOWWk3MkRn?oc=5",
-   "k": "듄스데이의 주말 박스오피스 매출 4억 4,500만 달러는 쇼핑몰에 필요한 선물이었다."
+   "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
+   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
   },
   {
    "s": "CNN",
@@ -181,6 +175,12 @@
    "t": "Sudan gold mine collapse kills at least 30 people",
    "u": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
    "k": "수단 금광 붕괴로 최소 30명 사망"
+  },
+  {
+   "s": "Arab News",
+   "t": "AI in healthcare — from consumers to clinicians",
+   "u": "https://www.arabnews.com/eye-on-ai/ai-in-healthcare-from-consumers-to-clinicians-3017343",
+   "k": "의료 분야의 AI — 소비자부터 임상의까지"
   }
  ]
 }
