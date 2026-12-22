@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:11+09:00",
+ "updated": "2026-12-23T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "What ‘Trump accounts’ can teach children about investing",
-   "u": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
-   "k": "'트럼프 계좌'가 아이들에게 투자에 대해 가르칠 수 있는 것"
+   "t": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+   "u": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+   "k": "합병이나 분사가 투자자에게 이익을 가져다줄 수 있는 저평가 배당주 3종목"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Zelensky reports discussing supply of air defense missiles with Trump",
-   "u": "https://tass.com/world/2239621",
-   "k": "젤렌스키 대통령, 트럼프 대통령과 대공 미사일 공급 논의했다고 밝혀"
+   "t": "Russia is Kazakhstan’s leading investor, second-largest trading partner — Tokayev",
+   "u": "https://tass.com/economy/2239627",
+   "k": "러시아는 카자흐스탄의 최대 투자국이자 두 번째로 큰 교역 상대국 — 토카예프 대통령"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Why professional cleaning is becoming essential to Saudi Arabia’s growing business sector",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/why-professional-cleaning-is-becoming-essential-to-saudi-arabias-growing-business-sector-3017434",
-   "k": "사우디아라비아의 성장하는 비즈니스 부문에 전문 청소가 필수적인 이유"
+   "t": "2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy",
+   "u": "https://www.arabnews.com/middle-east/2026-year-in-review-how-closure-of-the-strait-of-hormuz-disrupted-the-global-economy-3017383",
+   "k": "2026년 결산: 호르무즈 해협 폐쇄가 세계 경제에 미친 영향"
   },
   {
    "s": "CNA",
@@ -79,6 +79,12 @@
    "t": "UOB Kay Hian says around 10,000 more clients affected in Nov 30 data breach",
    "u": "https://www.straitstimes.com/business/uob-kay-hian-says-around-10000-more-clients-affected-in-nov-30-data-breach",
    "k": "UOB 케이히안, 11월 30일 데이터 유출로 인해 약 10,000명의 고객이 추가로 피해를 입었다고 밝힘"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "UOB-Kay Hian says cyber breach bigger than first thought",
+   "u": "https://www.bangkokpost.com/business/general/3376979/uobkay-hian-says-cyber-breach-bigger-than-first-thought",
+   "k": "UOB-Kay Hian, 사이버 침해 사건이 당초 예상보다 더 심각하다고 밝혀"
   },
   {
    "s": "Euronews",
@@ -112,7 +118,7 @@
   },
   {
    "s": "CNN",
-   "t": "AI is altering human-made designs — and it’s making people mad",
+   "t": "Humans designed their work with a personal touch. Then AI stepped in",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5",
    "k": "AI가 인간이 만든 디자인을 바꾸고 있으며, 이는 사람들을 화나게 하고 있습니다."
   },
@@ -124,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-   "u": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-   "k": "상원 민주당 의원, 헤그세스에게 이란 전쟁에 대해 의회에서 증언할 것을 요청"
+   "t": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "u": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+   "k": "미국 국세청(IRS)과 재무부가 일부 이민자에 대한 세액공제 환급을 제한합니다. 최대 70만 명의 신고자가 영향을 받을 수 있음"
   },
   {
    "s": "CNBC",
@@ -154,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock market closes with gains in key indices",
-   "u": "https://tass.com/economy/2239619",
-   "k": "러시아 증시, 주요 지수 상승세로 장 마감"
+   "t": "Zelensky reports discussing supply of air defense missiles with Trump",
+   "u": "https://tass.com/world/2239621",
+   "k": "젤렌스키 대통령, 트럼프 대통령과 대공 미사일 공급 논의했다고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi, Uzbek investors explore new opportunities",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-uzbek-investors-explore-new-opportunities-3017400",
-   "k": "사우디아라비아, 우즈베키스탄 투자자들이 새로운 기회를 모색하다"
+   "t": "Why professional cleaning is becoming essential to Saudi Arabia’s growing business sector",
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/why-professional-cleaning-is-becoming-essential-to-saudi-arabias-growing-business-sector-3017434",
+   "k": "사우디아라비아의 성장하는 비즈니스 부문에 전문 청소가 필수적인 이유"
   },
   {
    "s": "CNA",
    "t": "White House AI task force says US already has laws to protect Americans",
    "u": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
    "k": "백악관 AI 태스크포스, 미국은 이미 미국인을 보호하기 위한 법률을 갖추고 있다고 밝혀"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Firm uses AI to enhance diamond photo in legal dispute, but court gives image no weight",
-   "u": "https://www.straitstimes.com/business/firm-uses-ai-to-enhance-diamond-photo-in-legal-dispute-but-court-gives-image-no-weight",
-   "k": "한 기업이 법적 분쟁에서 다이아몬드 사진을 보정하기 위해 AI를 사용했지만, 법원은 해당 사진에 아무런 비중을 두지 않았습니다."
   }
  ]
 }
