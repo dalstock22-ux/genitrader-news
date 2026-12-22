@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:08+09:00",
+ "updated": "2026-12-22T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,13 +10,15 @@
   },
   {
    "s": "CNN",
-   "t": "House Foreign Relations Chair on whether the U.S. faces an imminent threat from Cuba",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDZlemJONFA2NEpIdExkMFlITm9uTVlrWmpSdmhsS2xocXI5MXozY1d3blJVNklaNXRuenJvem9oTFlUSklONmVtLVJzNzl2WUJnZEF2bUo0Wm1sU25QR2dFWnhJZFZLN19JS0hqMGxvSFNjcC1wUTdoZXQ2OW8xejRDWFNSQXRnVnZkR1RxQ3VmdmNxcDNoZ1lwdUNXMzhwT3RSdG5XMVh4MjhKQ3dzTnptZkRnMjczNXNwVTkzOGVPUnFuOEpWSA?oc=5"
+   "t": "Speaker Johnson takes Jake Tapper on historic Capitol tour",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHBMbXVpak1NM1hsZ3ZIQjA0ZlcwYnVoU28wY0lIaVZnMEFtV0NxMktUR0QwQlRWQThvbnM0cTg3dnBucGVqN19Ea0RJZmtuay15SVl4RTBBQURGVzVuc3B3NHR6QTlwUWlHQWpaNktzRERSVmoyMXlUU2E3cjhCVm9BQTBYaE9IOFdQeHV2TUNRR00xblBvUmVwOA?oc=5",
+   "k": "존슨 하원의장이 제이크 태퍼를 역사적인 국회의사당 투어에 초대하다"
   },
   {
    "s": "BBC",
    "t": "US passes bill to ban prediction market bets on death and war",
-   "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo"
+   "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+   "k": "미국, 사망 및 전쟁에 대한 예측 시장 베팅을 금지하는 법안 통과"
   },
   {
    "s": "BBC",
@@ -74,14 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "South Korea sees stronger economic growth next year, aims to target inequality",
-   "u": "https://www.channelnewsasia.com/business/south-korea-sees-stronger-economic-growth-next-year-aims-target-inequality-6731001",
-   "k": "한국, 내년 경제 성장률 상승 전망... 불평등 해소 목표"
+   "t": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "u": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011",
+   "k": "호주의 앨버니지 총리, 사이버 공격 물결 속에서 공급망 보호를 약속하다"
   },
   {
    "s": "Straits Times",
    "t": "Ringgit opens higher on sustained demand, domestic developments in focus",
-   "u": "https://www.straitstimes.com/business/ringgit-opens-higher-on-sustained-demand-domestic-developments-in-focus"
+   "u": "https://www.straitstimes.com/business/ringgit-opens-higher-on-sustained-demand-domestic-developments-in-focus",
+   "k": "지속적인 수요로 링깃 가치 상승세로 개장, 국내 동향에 관심 집중"
   },
   {
    "s": "Bangkok Post",
@@ -94,11 +97,6 @@
    "t": "US Farm Bill lets American producers use Italian DOP names as generic brands",
    "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands",
    "k": "미국 농업법(Farm Bill)에 따라 미국 생산자가 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있음"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Falklands MLA says Argentina seeks to undermine islands' trade links with Chile",
-   "u": "https://en.mercopress.com/2026/12/22/falklands-mla-says-argentina-seeks-to-undermine-islands-trade-links-with-chile?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
   },
   {
    "s": "Buenos Aires Times",
@@ -115,7 +113,8 @@
   {
    "s": "Economic Times",
    "t": "US imposes 100% tariff on anthracite coal imports",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-imposes-100-tariff-on-anthracite-coal-imports/articleshow/136936733.cms"
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-imposes-100-tariff-on-anthracite-coal-imports/articleshow/136936733.cms",
+   "k": "미국, 무연탄 수입에 100% 관세 부과"
   },
   {
    "s": "CNN",
@@ -126,7 +125,8 @@
   {
    "s": "CNN",
    "t": "Speaker Mike Johnson on the ‘marquee achievement’ under his leadership",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5",
+   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대해 이야기합니다."
   },
   {
    "s": "BBC",
@@ -137,7 +137,8 @@
   {
    "s": "CNBC",
    "t": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "u": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+   "u": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "k": "트럼프 대통령, 상원 국방 예산안 표결 후 민주당이 이란에 '희망 증서'를 주었다고 말해"
   },
   {
    "s": "CNBC",
@@ -174,6 +175,12 @@
    "t": "AI’s growing role in finance",
    "u": "https://www.arabnews.com/eye-on-ai/ais-growing-role-in-finance-3017344",
    "k": "금융 분야에서 AI의 역할 확대"
+  },
+  {
+   "s": "CNA",
+   "t": "South Korea sees stronger economic growth next year, aims to target inequality",
+   "u": "https://www.channelnewsasia.com/business/south-korea-sees-stronger-economic-growth-next-year-aims-target-inequality-6731001",
+   "k": "한국, 내년 경제 성장률 상승 전망... 불평등 해소 목표"
   }
  ]
 }
