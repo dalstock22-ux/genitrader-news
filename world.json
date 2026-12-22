@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:38+09:00",
+ "updated": "2026-12-22T21:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "CNN",
    "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
-   "k": "세르비아 폭발물 공장 폭발 사고 사망자 수가 20명으로 증가"
+   "k": "세르비아 폭발물 공장 폭발로 인한 사망자 수가 20명으로 증가"
   },
   {
    "s": "BBC",
@@ -24,19 +24,19 @@
    "s": "CNBC",
    "t": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
    "u": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "k": "티모시 샬라메, AI 가드레일에 대한 SNL 발언 후 민주당으로부터 찬사 받아"
+   "k": "티모시 샬라메, 'SNL'에서 AI 안전 장치 촉구 후 민주당으로부터 찬사 받아"
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
+   "t": "UK living standards stagnated in last quarter as growth downgraded – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+   "k": "영국 생활 수준, 성장률 하락으로 인해 지난 분기에 정체 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -54,7 +54,7 @@
    "s": "TASS",
    "t": "Share of Russian cloud solutions in domestic market reaches 40% — PM",
    "u": "https://tass.com/economy/2239341",
-   "k": "러시아 클라우드 솔루션의 국내 시장 점유율 40%에 달해 — 총리"
+   "k": "러시아 클라우드 솔루션의 국내 시장 점유율이 40%에 달함 — 총리"
   },
   {
    "s": "Al Jazeera",
@@ -72,7 +72,7 @@
    "s": "CNA",
    "t": "Analysis:Chastened by the US midterms, data center industry tries to win over wary Americans",
    "u": "https://www.channelnewsasia.com/business/analysischastened-us-midterms-data-center-industry-tries-win-over-wary-americans-6731951",
-   "k": "분석: 미국 중간선거의 여파로 데이터 센터 업계가 경계심을 가진 미국인들의 마음을 사로잡기 위해 노력하고 있습니다."
+   "k": "분석: 미국 중간선거의 결과에 충격을 받은 데이터 센터 업계, 경계심을 가진 미국인들의 마음을 얻기 위해 노력"
   },
   {
    "s": "Straits Times",
@@ -90,7 +90,7 @@
    "s": "Euronews",
    "t": "Ageing population and shrinking workforce pose growing threat to Greek economy",
    "u": "https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy",
-   "k": "고령화 인구와 감소하는 노동 인구가 그리스 경제에 점점 더 큰 위협을 가하고 있습니다."
+   "k": "고령화 인구와 감소하는 노동력이 그리스 경제에 점점 더 큰 위협을 가하고 있습니다."
   },
   {
    "s": "MercoPress",
@@ -108,13 +108,13 @@
    "s": "SCMP",
    "t": "Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom",
    "u": "https://www.scmp.com/business/china-business/article/3379017/hong-kongs-infrastructure-bond-issuance-rises-18-amid-northern-metropolis-boom",
-   "k": "노던 메트로폴리스 개발 호황에 힘입어 홍콩의 인프라 채권 발행액 18% 증가"
+   "k": "북부 메트로폴리스 붐 속 홍콩의 인프라 채권 발행 18% 증가"
   },
   {
    "s": "Economic Times",
-   "t": "RBI bars lenders linking risk staff pay to profits",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-bars-lenders-from-linking-risk-compliance-officers-pay-to-profitability/articleshow/136950323.cms",
-   "k": "인도중앙은행(RBI), 대출 기관의 위험 담당 직원 급여를 이익과 연동시키는 것 금지"
+   "t": "DPIIT cuts 48k rules; startups create 25 lakh jobs",
+   "u": "https://economictimes.indiatimes.com/news/india/47957-compliances-reduced-5255-decriminalised-dpiit/articleshow/136951020.cms",
+   "k": "DPIIT, 규제 48,000건 축소. 스타트업, 일자리 250만 개 창출"
   },
   {
    "s": "CNN",
@@ -132,19 +132,19 @@
    "s": "CNBC",
    "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "k": "투자자들이 주요 인플레이션 지표를 주시하는 가운데 10년물 수익률은 5%를 상회하는 수준을 유지"
+   "k": "투자자들이 주요 인플레이션 지표를 주시하는 가운데 10년물 국채 수익률은 5%를 상회하는 수준을 유지"
   },
   {
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
+   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
   },
   {
    "s": "MarketWatch",
@@ -168,13 +168,13 @@
    "s": "Arab News",
    "t": "AI could reshape where banks make money; market leadership positions will decide who keeps it: Bain & Company",
    "u": "https://www.arabnews.com/corporate-and-sponsored-content/ai-could-reshape-where-banks-make-money-market-leadership-positions-will-decide-who-keeps-it-bain-company-3017376",
-   "k": "AI가 은행의 수익 창출 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지 결정할 것입니다. - Bain & Company"
+   "k": "AI는 은행이 수익을 창출하는 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지를 결정할 것입니다. - Bain & Company"
   },
   {
    "s": "CNA",
    "t": "Indonesian court okays military officials in government jobs",
    "u": "https://www.channelnewsasia.com/asia/indonesia-court-okays-military-officials-in-government-jobs-6731766",
-   "k": "인도네시아 법원, 군 장교의 정부 기관 취업 허용"
+   "k": "인도네시아 법원, 군 관계자의 정부 기관 취업 허용"
   },
   {
    "s": "Straits Times",
