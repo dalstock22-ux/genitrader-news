@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-22T20:08+09:00",
+ "updated": "2026-12-22T20:26+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDJVbXBhMUhJeUtmNk1WT01iRVB5TFlwazYzNzVQdEk5anJYdTg3VUMxYzMzaDBITUxxRXZ5bm90WUZEZDlKbjdGbzV0UnhVSXhSc3lfellRY1k4N3haQkRNQUxQZ2hscmhxeFVSMnpoTmlRdkJxZzk0YXNJdnM2U1JHMXdMUzg?oc=5",
+   "k": "식스 플래그(Six Flags)가 X2 롤러코스터와 관련된 부상에 대해 규제 당국에 통보하지 않음"
+  },
   {
    "s": "CNN",
    "t": "A very human problem is supercharging AI cyberattacks",
@@ -70,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "Indonesian court okays military officials in government jobs",
-   "u": "https://www.channelnewsasia.com/asia/indonesia-court-okays-military-officials-in-government-jobs-6731766",
-   "k": "인도네시아 법원, 군 장교의 정부 기관 취업 허용"
+   "t": "Analysis:Chastened by the US midterms, data center industry tries to win over wary Americans",
+   "u": "https://www.channelnewsasia.com/business/analysischastened-us-midterms-data-center-industry-tries-win-over-wary-americans-6731951",
+   "k": "분석: 미국 중간선거의 여파로 데이터 센터 업계가 경계심을 가진 미국인들의 마음을 사로잡기 위해 노력하고 있습니다."
   },
   {
    "s": "Straits Times",
@@ -115,12 +121,6 @@
    "t": "BKC plans business hub above bullet train station",
    "u": "https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-below-money-above-mumbai-plans-a-global-financial-hub-over-bkcs-underground-station/articleshow/136947918.cms",
    "k": "BKC, 고속철도역 위에 비즈니스 허브 건설 계획"
-  },
-  {
-   "s": "CNN",
-   "t": "Top Google A.I. researcher on why he resigned: ‘A.I. Is going way too fast’",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2tvUmlLLUUwbDBQd01lNVdXemVhUHhzWURyWFRvczNpZWFJUGVBallLb0tFQnV1dW9OYkhldzJNSXBvRmRUTkFvQWppeF9DTTdjbFpsWUVfMDE0enFXbnVBY1VVZUwxdHhKbHljMG4yR2lNc3BoUE5RNnRFUXcxb2hyclg1MVRHU1lMSk9pcnRCY1BmRXpURDlTd0Npc2RZV2pDdVZabXJfRjNzdE5aWFc0bDRwb0NJQnhXVmhEUy0?oc=5",
-   "k": "구글의 최고 AI 연구원이 사임한 이유: ‘AI가 너무 빠르게 발전하고 있다’"
   },
   {
    "s": "CNN",
