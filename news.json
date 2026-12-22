@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:11:36+09:00",
+  "updated": "2026-12-22T22:08:09+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "美반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612226420i",
+      "published": "2026-12-22T21:47:19+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "제2의 이삭토스트?…\"사라지지 마\" SNS 난리나더니 '반전' [트렌드+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612224968g",
+      "published": "2026-12-22T21:03:27+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "외부 작업 나간 '교도소 수감자' 3인…불난 집 뛰어들어 가족 구했다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122264287",
+      "published": "2026-12-22T20:38:28+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "75일 만에 탈출…태국 무인도서 240명 인신매매 피해자 발견",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122263757",
+      "published": "2026-12-22T19:42:05+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "만 39세도 청년 버팀목대출…수도권 전셋집 4억까지 가능",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122261081",
+      "published": "2026-12-22T18:05:40+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "혼자 살아도 비좁은 원룸…최대 19㎡로 넓어진다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122261091",
+      "published": "2026-12-22T18:05:05+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "내년 공적채권 발행 확대 전망…정부 \"시기·물량 조율\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612212738g",
       "published": "2026-12-21T21:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"시위 폭력 피하자\"…프랑스 대선 투표 일주일 당긴다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122137997",
-      "published": "2026-12-21T20:53:53+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221161300008",
-      "published": "2026-12-21T20:31:41+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "비트맥스, 460억원 제3자배정 유상증자",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221160700008",
-      "published": "2026-12-21T20:31:27+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "청소하던 미중년, 55세 퇴사 후 첫 생방송에 2만명 몰려",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122138477",
-      "published": "2026-12-21T20:29:35+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'별별 기네스'…해발 5895m 킬리만자로 정상서 스탠드업 코미디 공연",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122138547",
-      "published": "2026-12-21T20:27:19+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "헐값에 팔릴 뻔한 14세기 명작…'예상가 13억원' 경매 나온다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122138077",
-      "published": "2026-12-21T19:42:23+09:00"
     }
   ]
 }
