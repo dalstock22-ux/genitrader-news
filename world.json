@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:41+09:00",
+ "updated": "2026-12-22T11:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -18,19 +18,19 @@
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-   "u": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-   "k": "영향 연구에 따르면 AI가 2036년까지 영국 공공 재정에 '1,100억 파운드의 구멍'을 낼 수 있다고 합니다."
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
   },
   {
    "s": "MarketWatch",
    "t": "Is it fair to ask a family member for a loan right before Christmas?",
    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -40,9 +40,9 @@
   },
   {
    "s": "TASS",
-   "t": "Putin congratulated energy industry workers on professional holiday",
-   "u": "https://tass.com/society/2239087",
-   "k": "푸틴 대통령, 에너지 산업 종사자들의 직업의 날을 축하하다"
+   "t": "Code to hack old iPhones found on website of Lavazza coffee company",
+   "u": "https://tass.com/economy/2239097",
+   "k": "라바짜(Lavazza) 커피 회사 웹사이트에서 구형 iPhone을 해킹하는 코드 발견"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Wall Street closes higher for fourth straight day as Alphabet, Meta climb",
-   "u": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb",
-   "k": "알파벳, 메타 상승에 힘입어 월스트리트 4일 연속 상승 마감"
+   "t": "Planning a holiday? How major currencies fared against the Singdollar in 2026 and what lies ahead",
+   "u": "https://www.straitstimes.com/business/how-major-currencies-fared-against-the-singdollar-in-2026-and-what-lies-ahead",
+   "k": "휴가를 계획하고 계신가요? 2026년 주요 통화의 싱가포르 달러 대비 환율 동향과 향후 전망"
   },
   {
    "s": "Bangkok Post",
@@ -78,13 +78,13 @@
    "s": "Euronews",
    "t": "US Farm Bill lets American producers use Italian DOP names as generic brands",
    "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands",
-   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자는 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있습니다."
+   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자가 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있음"
   },
   {
    "s": "MercoPress",
    "t": "Falklands ship row derails Chile-Argentina energy summit",
    "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 선박 분쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
+   "k": "포클랜드 선박 논쟁으로 칠레-아르헨티나 에너지 정상회담 중단"
   },
   {
    "s": "Buenos Aires Times",
@@ -100,21 +100,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "'Global drug companies ready for India R&D'",
-   "u": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/global-drug-companies-ready-for-india-rd-want-clarity-on-rights-anil-matai-oppi/articleshow/136932598.cms",
-   "k": "'인도 R&D에 대비한 글로벌 제약사들'"
+   "t": "Mankind Pharma looks beyond pills for growth",
+   "u": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/we-want-to-get-into-areas-that-have-high-barriers-to-entry-ceo-arjun-juneja-mankind-pharma/articleshow/136932690.cms",
+   "k": "Mankind Pharma, 성장을 위해 알약 이상의 것을 추구하다"
   },
   {
    "s": "CNN",
    "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
-   "k": "‘여러분을 실망시켰습니다’: Nvidia CEO, 이사회 및 규정 준수 감독 약속"
+   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
   },
   {
    "s": "CNN",
    "t": "House approves bill to crack down on chip smuggling amid Nvidia probe",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZaEZnLUhJcEl3N1pNREJURXlyeUVxZWk0eENjUzBpeTY5YUxpNHR0a1hJWWU4MHVQcnhXUC01YkpTQWtvYnhDdmwxT1pkX3FLdVBuR21XX095dlZ5VUFrbnFpcmoySUY1NHFZOS1fai1lUFVf?oc=5",
-   "k": "미 하원, 엔비디아 조사 속 반도체 밀수 단속 법안 통과"
+   "k": "미 하원, 엔비디아 조사 와중에 반도체 밀수 단속을 위한 법안을 승인하다"
   },
   {
    "s": "BBC",
@@ -138,13 +138,13 @@
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
-   "u": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
-   "k": "흔한 광물이 유럽의 스키 리조트가 기후 위기를 극복하는 데 어떻게 도움이 될 수 있을까요?"
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
@@ -160,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Putin to take part in activities of Supreme Eurasian Economic Council",
-   "u": "https://tass.com/politics/2239071",
-   "k": "푸틴 대통령, 유라시아경제연합 최고위원회 활동에 참여 예정"
+   "t": "Russia has grounds for counterclaims against Romania on gold — Russian Embassy",
+   "u": "https://tass.com/politics/2239095",
+   "k": "러시아, 루마니아에 대한 금 관련 반소 근거 있음 — 러시아 대사관"
   },
   {
    "s": "Al Jazeera",
@@ -180,7 +180,7 @@
    "s": "CNA",
    "t": "Asian shares drift as US chip curb sours AI mood",
    "u": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996",
-   "k": "미국 반도체 규제로 AI 관련 주식에 대한 투자 심리가 악화되면서 아시아 증시가 하락세를 보임"
+   "k": "미국 반도체 규제로 AI 투자 심리 악화, 아시아 증시 하락세"
   }
  ]
 }
