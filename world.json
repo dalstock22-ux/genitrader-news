@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:07+09:00",
+ "updated": "2026-12-22T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -11,24 +11,20 @@
   {
    "s": "CNN",
    "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
+   "k": "세르비아 폭발물 공장 폭발 사고 사망자 수가 20명으로 증가"
   },
   {
    "s": "BBC",
    "t": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
-  },
-  {
-   "s": "BBC",
-   "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
+   "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+   "k": "연방거래위원회(FTC), 아동 안전 관련 주장에 대한 '공허한 약속'을 이유로 Roblox와 CEO를 고소"
   },
   {
    "s": "CNBC",
-   "t": "Chip stocks fall after House passes bill tightening AI export controls",
-   "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
+   "t": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "u": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "k": "티모시 샬라메, AI 가드레일에 대한 SNL 발언 후 민주당으로부터 찬사 받아"
   },
   {
    "s": "CNBC",
@@ -44,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
-   "u": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
-   "k": "역사적 데이터를 통해 S&P 500 지수가 5월까지 8,500에 도달할 수 있다고 시사하는 이유, 톰 리(Tom Lee)의 분석"
+   "t": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+   "u": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+   "k": "2027년 중반까지 S&P 500 지수가 8,500포인트에 도달할 수 있는 4가지 거래일 요인"
   },
   {
    "s": "Moscow Times",
@@ -56,8 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russian Skating Union holds talks with ISU over EU sanctions — sports official",
-   "u": "https://tass.com/sports/2239311"
+   "t": "Share of Russian cloud solutions in domestic market reaches 40% — PM",
+   "u": "https://tass.com/economy/2239341",
+   "k": "러시아 클라우드 솔루션의 국내 시장 점유율 40%에 달해 — 총리"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+   "u": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+   "k": "이스라엘군, 발라타 난민촌 포위 및 요르단강 서안지구 급습으로 수십 명 체포"
   },
   {
    "s": "Arab News",
@@ -86,7 +89,8 @@
   {
    "s": "Euronews",
    "t": "Ageing population and shrinking workforce pose growing threat to Greek economy",
-   "u": "https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy"
+   "u": "https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy",
+   "k": "고령화 인구와 감소하는 노동 인구가 그리스 경제에 점점 더 큰 위협을 가하고 있습니다."
   },
   {
    "s": "MercoPress",
@@ -108,8 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Golden egg man in Dhaka: 6 gold capsules seized",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/golden-egg-laying-man-found-in-dhaka-6-gold-capsules-worth-tk-2-41-crore-recovered-from-2-passengers-arriving-from-dubai/articleshow/136949215.cms"
+   "t": "RBI bars lenders linking risk staff pay to profits",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-bars-lenders-from-linking-risk-compliance-officers-pay-to-profitability/articleshow/136950323.cms",
+   "k": "인도중앙은행(RBI), 대출 기관의 위험 담당 직원 급여를 이익과 연동시키는 것 금지"
   },
   {
    "s": "CNN",
@@ -119,15 +124,15 @@
   },
   {
    "s": "BBC",
-   "t": "US passes bill to ban prediction market bets on death and war",
-   "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-   "k": "미국, 사망 및 전쟁에 대한 예측 시장 베팅을 금지하는 법안 통과"
+   "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
   },
   {
    "s": "CNBC",
-   "t": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-   "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "k": "북유럽 국가들의 '총체적 방위' 모델 내부, 전 세계의 주목을 받으며"
+   "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "k": "투자자들이 주요 인플레이션 지표를 주시하는 가운데 10년물 수익률은 5%를 상회하는 수준을 유지"
   },
   {
    "s": "CNBC",
@@ -143,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-   "u": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "k": "미국 의회가 '매치법(Match Act)'을 통과시킨 후 엔비디아와 ASML의 주가가 하락했습니다. 베이징이 공격을 자제할 수 있는 이유."
+   "t": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
+   "u": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+   "k": "투자자들은 AI 수익에 대해 낙관적이지만, 73%는 2년 내에 지출이 정점에 달할 것으로 생각합니다."
   },
   {
    "s": "Moscow Times",
@@ -155,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Gold price down below $3,600 per troy ounce on Comex first since December 1",
-   "u": "https://tass.com/economy/2239269",
-   "k": "12월 1일 이후 처음으로 코멕스(Comex)에서 금 가격이 트로이 온스당 3,600달러 아래로 하락했습니다."
+   "t": "Russian Skating Union holds talks with ISU over EU sanctions — sports official",
+   "u": "https://tass.com/sports/2239311",
+   "k": "러시아 스케이팅 연맹, EU 제재와 관련해 ISU와 협의 중 — 스포츠 관계자"
   },
   {
    "s": "Arab News",
