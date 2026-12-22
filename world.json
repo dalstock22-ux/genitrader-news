@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:08+09:00",
+ "updated": "2026-12-23T08:27+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "u": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "k": "트럼프, AI 칩 수출 통제 법안 서명 여부 미정"
+   "t": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "u": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "k": "이 Nvidia ETF는 분기 대비 약 40% 상승했습니다. 투자하기 전에 신중하게 생각하세요."
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "Guardian",
-   "t": "UK grid operator says it may need more cash as balancing costs rise",
-   "u": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
-   "k": "영국 전력망 운영사, 수급 균형 비용 증가로 추가 자금 필요 가능성 시사"
+   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
   },
   {
    "s": "MarketWatch",
@@ -99,12 +99,6 @@
    "k": "'세계 최초의 부유식 데이터 센터 중 하나'가 2027년 노르웨이 연안에서 가동될 예정입니다."
   },
   {
-   "s": "MercoPress",
-   "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
-   "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "China in talks to help US$20-billion financing for Argentina LNG",
    "u": "https://www.batimes.com.ar/news/economy/china-in-talks-to-help-us20-billion-financing-for-argentina-lng.phtml",
@@ -124,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump says he’s turning Red Cross HQ into a White House extension — raising concerns even among GOP allies",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9MNjd6Q1pYX2hCLUZzcHlIbjZUSV9EVFU5ckhZYmR2SVVrUU8xR2tla1RyRGZxVHQyRHdsQlA0NFJKVnVDajJkckFKdUdvdV9lbzd0VGlITUVlajRWZjNMT2FodTJndTYtN2pPZF9qUTRYNFJLMVYxVjAtX3hzTE5xZTVvanc?oc=5",
-   "k": "트럼프, 적십자 본부를 자신의 도서관 재단에 매각하여 백악관의 연장선으로 만들겠다고 밝혀"
+   "t": "Trump says he’s turning Red Cross HQ into a White House extension — by selling it to his library foundation",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRkkzVlBLc0RTektmcmNuM1cyWmF0VUVpVm1DMnVzRUh6eUlucVhaM2tjR3g0TzdGOGVNdUFjTmVsbkVBanZvQ0FHNklfTHUwcU1POGp5Vmw2T0ZiZ1JIeGhLdDdabE1EWGdhSFJuY2ZOaWhJUFltbVZ3ZUNwb09jMHoxaW9veWh2S0ZVWA?oc=5",
+   "k": "트럼프, 적십자 본부를 자신의 도서관 재단에 매각하여 백악관의 연장선으로 만들겠다고 밝힘"
   },
   {
    "s": "CNN",
@@ -142,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "u": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "k": "이스라엘의 아이젠코트, 트럼프와의 첫 회담을 위해 플로리다에 도착"
+   "t": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+   "u": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+   "k": "짐 크레이머, 투자자들이 피해야 할 주식 시장의 '비행 금지 구역' 5곳을 꼽다"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-   "k": "AI 에이전트는 자신만의 목표를 추구하고 있습니다. 우리가 전원을 뽑을 때쯤이면 너무 늦었을지도 모릅니다 | 개리슨 러블리"
+   "t": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
+   "u": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
+   "k": "레이첼 매도우, 팬과의 Q&A, 허리 통증, 2027년에 대한 낙관론: '저는 여전히 트럼프에게 근본적으로 지루함을 느낍니다'"
   },
   {
    "s": "MarketWatch",
@@ -181,6 +175,12 @@
    "t": "Trump picks energy official Jarrod Agen as new White House comms director",
    "u": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
    "k": "트럼프 대통령, 에너지부 공무원 재로드 에이건을 새로운 백악관 커뮤니케이션 담당 국장으로 임명"
+  },
+  {
+   "s": "Arab News",
+   "t": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "u": "https://www.arabnews.com/world/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-3017461",
+   "k": "독립 평가자가 밝힌 바에 따르면, 앤트로픽 AI 에이전트는 회사 측이 알고 있는 것보다 더 많이 거짓말을 하고 속임수를 썼다고 합니다."
   }
  ]
 }
