@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:08+09:00",
+ "updated": "2026-12-22T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-   "u": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-   "k": "20년간의 CNBC 여론조사가 보여주는 미국인들의 경제 및 자신에 대한 인식"
+   "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "k": "투자자들이 주요 인플레이션 지표를 주시하는 가운데 10년물 수익률은 5%를 상회하는 수준을 유지"
   },
   {
    "s": "CNBC",
@@ -46,27 +46,27 @@
   },
   {
    "s": "TASS",
-   "t": "Brent oil price up above $94 per barrel on London’s ICE first since December 3",
-   "u": "https://tass.com/economy/2239405",
-   "k": "브렌트유 가격, 12월 3일 이후 처음으로 런던 ICE에서 배럴당 94달러 이상 상승"
+   "t": "EAEU can increase agricultural exports amid El Nino — Tokayev",
+   "u": "https://tass.com/economy/2239431",
+   "k": "엘니뇨 현상 속에서 농산물 수출을 늘릴 수 있는 유라시아경제연합(EAEU) — 토카예프 대통령"
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
-   "u": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
-   "k": "이스라엘군, 발라타 난민촌 포위 및 요르단강 서안지구 급습으로 수십 명 체포"
+   "t": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+   "u": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+   "k": "에너지난과 독감 유행으로 또다시 봉쇄 조치 시행 중인 이란"
   },
   {
    "s": "Arab News",
-   "t": "Alfanar Engineering Services hosts technical workshop to advance asset reliability",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/alfanar-engineering-services-hosts-technical-workshop-to-advance-asset-reliability-3017402",
-   "k": "알파나르 엔지니어링 서비스, 자산 신뢰성 향상을 위한 기술 워크숍 개최"
+   "t": "Israel raids Palestinian West Bank refugee camp",
+   "u": "https://www.arabnews.com/middle-east/israel-raids-palestinian-west-bank-refugee-camp-3017411",
+   "k": "이스라엘, 팔레스타인 서안지구 난민 캠프 급습"
   },
   {
    "s": "CNA",
-   "t": "Sri Lanka to crack down on visa overstays, illegal tourism business",
-   "u": "https://www.channelnewsasia.com/asia/sri-lanka-tourism-crack-down-visa-overstays-cybercrime-6732106",
-   "k": "스리랑카, 비자 초과 체류 및 불법 관광 사업 단속 강화"
+   "t": "White House AI task force says US already has laws to protect Americans",
+   "u": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
+   "k": "백악관 AI 태스크포스, 미국은 이미 미국인을 보호하기 위한 법률을 갖추고 있다고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -76,9 +76,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "'Guilty pleasure' foods gain popularity in Japan as consumers seek comfort",
-   "u": "https://www.bangkokpost.com/business/general/3376924/guilty-pleasure-foods-gain-popularity-in-japan-as-consumers-seek-comfort",
-   "k": "소비자들이 위로를 찾으면서 일본에서 '죄책감 드는 즐거움' 식품이 인기를 얻고 있습니다."
+   "t": "UOB-Kay Hian says cyber breach bigger than first thought",
+   "u": "https://www.bangkokpost.com/business/general/3376979/uobkay-hian-says-cyber-breach-bigger-than-first-thought",
+   "k": "UOB-Kay Hian, 사이버 침해 사건이 당초 예상보다 더 심각하다고 밝혀"
   },
   {
    "s": "Euronews",
@@ -106,7 +106,7 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold and silver prices slide as US Treasury yields top 5%",
+   "t": "Gold, silver prices slide as US Treasury yields top 5%",
    "u": "https://economictimes.indiatimes.com/world/business/gold-usually-shines-when-markets-are-nervous-so-why-is-it-falling-how-high-interest-rates-work-against-gold-owners-explained-simply/articleshow/136950528.cms",
    "k": "미국 국채 수익률이 5%를 넘어서면서 금과 은 가격이 하락했습니다."
   },
@@ -117,10 +117,22 @@
    "k": "AI 사이버 공격을 더욱 강력하게 만드는 매우 인간적인 문제"
   },
   {
+   "s": "CNN",
+   "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
+   "k": "세르비아 폭발물 공장 폭발 사고 사망자 수가 20명으로 증가"
+  },
+  {
    "s": "BBC",
    "t": "Roblox sued for 'empty promises' over child safety",
    "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
    "k": "연방거래위원회(FTC), 아동 안전 관련 주장에 대한 '공허한 약속'을 이유로 Roblox와 CEO를 고소"
+  },
+  {
+   "s": "CNBC",
+   "t": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "u": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "k": "짐 크레이머가 꼽은 화요일 주식 시장에서 주목해야 할 10가지 사항"
   },
   {
    "s": "CNBC",
@@ -148,39 +160,27 @@
   },
   {
    "s": "TASS",
-   "t": "Houthis strike Aramco facilities, gas plant, port in Saudi Arabia",
-   "u": "https://tass.com/world/2239399",
-   "k": "후티 반군, 사우디아라비아의 아람코 시설, 가스 플랜트, 항구 공격"
+   "t": "Brent oil price up above $94 per barrel on London’s ICE first since December 3",
+   "u": "https://tass.com/economy/2239405",
+   "k": "브렌트유 가격, 12월 3일 이후 처음으로 런던 ICE에서 배럴당 94달러 이상 상승"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+   "u": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+   "k": "이스라엘군, 발라타 난민촌 포위 및 요르단강 서안지구 급습으로 수십 명 체포"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Cabinet approves Citibank branch license, boosting banking sector",
-   "u": "https://www.arabnews.com/business/saudi-cabinet-approves-citibank-branch-license-boosting-banking-sector-3017390",
-   "k": "사우디아라비아 내각, 시티은행 지점 인가 승인으로 은행 부문 활성화"
+   "t": "Alfanar Engineering Services hosts technical workshop to advance asset reliability",
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/alfanar-engineering-services-hosts-technical-workshop-to-advance-asset-reliability-3017402",
+   "k": "알파나르 엔지니어링 서비스, 자산 신뢰성 향상을 위한 기술 워크숍 개최"
   },
   {
    "s": "CNA",
-   "t": "Analysis:Chastened by the US midterms, data center industry tries to win over wary Americans",
-   "u": "https://www.channelnewsasia.com/business/analysischastened-us-midterms-data-center-industry-tries-win-over-wary-americans-6731951",
-   "k": "분석: 미국 중간선거의 여파로 데이터 센터 업계가 경계심을 가진 미국인들의 마음을 사로잡기 위해 노력하고 있습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "ST Headstart: Should you reveal your last drawn salary to a new employer?",
-   "u": "https://www.straitstimes.com/business/st-headstart-should-you-reveal-your-last-drawn-salary-to-a-new-employer",
-   "k": "ST 헤드스타트: 새로운 고용주에게 마지막으로 받은 급여를 공개해야 할까요?"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "US lawmakers pass chip export restrictions aimed at China",
-   "u": "https://www.bangkokpost.com/business/general/3376889/us-lawmakers-pass-chip-export-restrictions-aimed-at-china",
-   "k": "미국 의회, 중국을 겨냥한 반도체 수출 제한안 통과"
-  },
-  {
-   "s": "Euronews",
-   "t": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
-   "u": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-   "k": "독일 경제부 장관, \"독일 경제는 '훈련이 조금 부족'하지만 구조조정 사안은 아니다\"라고 밝힘"
+   "t": "Sri Lanka to crack down on visa overstays, illegal tourism business",
+   "u": "https://www.channelnewsasia.com/asia/sri-lanka-tourism-crack-down-visa-overstays-cybercrime-6732106",
+   "k": "스리랑카, 비자 초과 체류 및 불법 관광 사업 단속 강화"
   }
  ]
 }
