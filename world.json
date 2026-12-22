@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T01:08+09:00",
+ "updated": "2026-12-23T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Americans have a secret shopping weapon: AI agents",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
-   "k": "미국인들의 쇼핑 비밀 병기: AI 에이전트"
+   "t": "AI is altering human-made designs — and it’s making people mad",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5",
+   "k": "AI가 인간이 만든 디자인을 바꾸고 있으며, 이는 사람들을 화나게 하고 있습니다."
   },
   {
    "s": "BBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-   "u": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-   "k": "내년에는 주택 구매자들이 7%의 주택담보대출 금리에 발이 묶일 수 있습니다. AI 대출 열풍을 탓하십시오."
+   "t": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+   "u": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+   "k": "젠슨 황이 '버스에 치이면' 어떻게 될까요? Nvidia는 이제 후계 문제에 대한 부분적인 답을 갖고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Launch of establishing free trade zone with Pakistan to be greenlighted at EAEU summit",
-   "u": "https://tass.com/economy/2239533",
-   "k": "파키스탄과의 자유무역지대 설립 개시, 유라시아경제연합(EAEU) 정상회의에서 승인될 예정"
+   "t": "Bank of Russia lowers dollar exchange rate to 82.76 rubles for December 23",
+   "u": "https://tass.com/economy/2239607",
+   "k": "러시아 중앙은행, 12월 23일 달러 환율을 82.76루블로 하향 조정"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "What the headlines miss about the Saudi economy",
-   "u": "https://www.arabnews.com/opinion/what-the-headlines-miss-about-the-saudi-economy-3017407",
-   "k": "헤드라인에서 놓치고 있는 사우디아라비아 경제에 대한 이야기"
+   "t": "Troubled UN faces uncertain future after succession crisis",
+   "u": "https://www.arabnews.com/world/troubled-un-faces-uncertain-future-after-succession-crisis-3017422",
+   "k": "승계 위기 이후 불확실한 미래에 직면한 유엔"
   },
   {
    "s": "CNA",
@@ -118,15 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDJVbXBhMUhJeUtmNk1WT01iRVB5TFlwazYzNzVQdEk5anJYdTg3VUMxYzMzaDBITUxxRXZ5bm90WUZEZDlKbjdGbzV0UnhVSXhSc3lfellRY1k4N3haQkRNQUxQZ2hscmhxeFVSMnpoTmlRdkJxZzk0YXNJdnM2U1JHMXdMUzg?oc=5",
-   "k": "식스 플래그(Six Flags)가 X2 롤러코스터와 관련된 부상에 대해 규제 당국에 통보하지 않음"
-  },
-  {
-   "s": "CNN",
-   "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
-   "k": "세르비아 폭발물 공장 폭발 사고 사망자 수가 20명으로 증가"
+   "t": "Americans have a secret shopping weapon: AI agents",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
+   "k": "미국인들의 쇼핑 비밀 병기: AI 에이전트"
   },
   {
    "s": "BBC",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Chip stocks fall after House passes bill tightening AI export controls",
-   "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
+   "t": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+   "u": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
+   "k": "짐 크레이머, 중국 반도체 규제로 시장이 요동치는 가운데 이 5개 주식을 매수하라고 조언"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "u": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "k": "은퇴할 준비가 되셨나요? 은퇴 후 행복한 삶을 누릴 수 있도록 다음 5가지 질문에 답해 보세요."
+   "t": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+   "u": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+   "k": "저는 32세이며 예측 시장에 투자하고 싶습니다. 이것은 포트폴리오를 다각화하는 데 좋지 않은 방법인가요?"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Development plan for common gas market to be adopted at Tuesday’s EAEU summit — Putin",
-   "u": "https://tass.com/economy/2239513",
-   "k": "화요일 EAEU 정상회담에서 공동 가스 시장 개발 계획 채택 예정 — 푸틴 대통령"
+   "t": "EAEU countries aim to surpass landmark $100 bln trade threshold this year — Tokayev",
+   "u": "https://tass.com/economy/2239603",
+   "k": "EAEU 회원국, 올해 무역액 1,000억 달러라는 중요한 기준선을 넘어서는 것을 목표로 함 — 토카예프 대통령"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "The future of the AI race is unwritten",
-   "u": "https://www.arabnews.com/opinion/the-future-of-the-ai-race-is-unwritten-3014867",
-   "k": "AI 경쟁의 미래는 아직 쓰여지지 않았습니다."
+   "t": "What the headlines miss about the Saudi economy",
+   "u": "https://www.arabnews.com/opinion/what-the-headlines-miss-about-the-saudi-economy-3017407",
+   "k": "헤드라인에서 놓치고 있는 사우디아라비아 경제에 대한 이야기"
+  },
+  {
+   "s": "CNA",
+   "t": "Sri Lanka to crack down on visa overstays, illegal tourism business",
+   "u": "https://www.channelnewsasia.com/asia/sri-lanka-tourism-crack-down-visa-overstays-cybercrime-6732106",
+   "k": "스리랑카, 비자 초과 체류 및 불법 관광 사업 단속 강화"
   }
  ]
 }
