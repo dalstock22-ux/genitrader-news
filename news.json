@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:08:13+09:00",
+  "updated": "2026-12-23T04:38:13+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,20 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "젠슨 황 \"내가 버스에 치인다면\"…엔비디아, CEO 공백 대비 임시 경영팀 구상",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612236546i",
+      "published": "2026-12-23T03:51:09+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日 1인당 GDP, 3년만에 韓추월",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122365241",
+      "published": "2026-12-23T01:49:35+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "\"위험한 AI출시 막아야\"…빅테크가 먼저 AI규제 요구하고 나섰다",
       "source": "한국경제",
@@ -66,6 +80,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122264947",
       "published": "2026-12-22T23:35:21+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "AI '대해킹시대' 열렸다…두 달 새 공격 11배, 보안업체도 한계",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612226466i",
+      "published": "2026-12-22T22:40:45+09:00"
     },
     {
       "category": "해외시장",
@@ -94,6 +115,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122264287",
       "published": "2026-12-22T20:38:28+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"포르쉐까지 제쳤다\"…중국이 만든 2억짜리 전기車 정체",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122263897",
+      "published": "2026-12-22T20:03:58+09:00"
     },
     {
       "category": "해외시장",
@@ -143,6 +171,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122261101",
       "published": "2026-12-22T17:47:04+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "20년 만에 층수 제한 풀렸다…고려대 옆 동네의 '대변신'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122260111",
+      "published": "2026-12-22T17:31:43+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "11월 서울 아파트 실거래, 매매·전월세 '동반 감소'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122260081",
+      "published": "2026-12-22T17:31:07+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612224163i",
       "published": "2026-12-22T07:16:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"3000만원부터 내세요\"…반포 부동산 '수상한 관행' 정체",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122134761",
-      "published": "2026-12-22T07:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "올해 제약바이오 기술수출 23조원…건수·규모 작년보다 줄어",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221119600017",
-      "published": "2026-12-22T06:01:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "11월 서울 아파트 거래 27% 급감…강남 상승세 둔화·동북권 강세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221165100004",
-      "published": "2026-12-22T06:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612224026i",
-      "published": "2026-12-22T01:11:44+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "中, '전략광물' 갈륨 3년반 만에 美 수출",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122139841",
-      "published": "2026-12-22T00:59:52+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612214003i",
-      "published": "2026-12-22T00:07:31+09:00"
     }
   ]
 }
