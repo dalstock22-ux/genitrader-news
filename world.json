@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-22T22:08+09:00",
+ "updated": "2026-12-22T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDJVbXBhMUhJeUtmNk1WT01iRVB5TFlwazYzNzVQdEk5anJYdTg3VUMxYzMzaDBITUxxRXZ5bm90WUZEZDlKbjdGbzV0UnhVSXhSc3lfellRY1k4N3haQkRNQUxQZ2hscmhxeFVSMnpoTmlRdkJxZzk0YXNJdnM2U1JHMXdMUzg?oc=5",
-   "k": "식스 플래그(Six Flags)가 X2 롤러코스터와 관련된 부상에 대해 규제 당국에 통보하지 않음"
-  },
-  {
-   "s": "CNN",
-   "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
-   "k": "세르비아 폭발물 공장 폭발 사고 사망자 수가 20명으로 증가"
+   "t": "Americans have a secret shopping weapon: AI agents",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
+   "k": "미국인들의 쇼핑 비밀 병기: AI 에이전트"
   },
   {
    "s": "BBC",
    "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
+  },
+  {
+   "s": "CNBC",
+   "t": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+   "u": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+   "k": "20년간의 CNBC 여론조사가 보여주는 미국인들의 경제 및 자신에 대한 인식"
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
-   "u": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
-   "k": "S&P 500 지수가 12% 하락하면 일반적으로 자금 유출이 발생합니다. 이번에는 어떤 이유로 투자자들이 움찔하지 않았는지 알아보겠습니다."
+   "t": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+   "u": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "k": "SpaceX 주식이 '트럼프 계좌'에 입금되고 있습니다. 이것이 해당 투자를 활용하는 가장 좋은 방법입니다."
   },
   {
    "s": "Moscow Times",
@@ -46,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s State Duma passes law on fines for violating crypto mining rules",
-   "u": "https://tass.com/economy/2239369",
-   "k": "러시아 하원, 암호화폐 채굴 규정 위반에 대한 벌금 부과 법안 통과"
+   "t": "Houthis strike Aramco facilities, gas plant, port in Saudi Arabia",
+   "u": "https://tass.com/world/2239399",
+   "k": "후티 반군, 사우디아라비아의 아람코 시설, 가스 플랜트, 항구 공격"
   },
   {
    "s": "Al Jazeera",
@@ -106,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "DPIIT cuts 48k rules; startups create 25 lakh jobs",
-   "u": "https://economictimes.indiatimes.com/news/india/47957-compliances-reduced-5255-decriminalised-dpiit/articleshow/136951020.cms",
-   "k": "DPIIT, 규정 48,000건 축소, 스타트업 250만 개 일자리 창출"
+   "t": "Gold and silver prices slide as US Treasury yields top 5%",
+   "u": "https://economictimes.indiatimes.com/world/business/gold-usually-shines-when-markets-are-nervous-so-why-is-it-falling-how-high-interest-rates-work-against-gold-owners-explained-simply/articleshow/136950528.cms",
+   "k": "미국 국채 수익률이 5%를 넘어서면서 금과 은 가격이 하락했습니다."
   },
   {
    "s": "CNN",
@@ -117,16 +117,16 @@
    "k": "AI 사이버 공격을 더욱 강력하게 만드는 매우 인간적인 문제"
   },
   {
+   "s": "CNN",
+   "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
+   "k": "세르비아 폭발물 공장 폭발 사고 사망자 수가 20명으로 증가"
+  },
+  {
    "s": "BBC",
    "t": "Roblox sued for 'empty promises' over child safety",
    "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
    "k": "연방거래위원회(FTC), 아동 안전 관련 주장에 대한 '공허한 약속'을 이유로 Roblox와 CEO를 고소"
-  },
-  {
-   "s": "CNBC",
-   "t": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-   "u": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "k": "OpenAI와 Anthropic은 어마어마한 수의 모델 출시로 한 해를 마무리하며 혼돈의 2027년을 위한 발판을 마련했습니다."
   },
   {
    "s": "CNBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-   "u": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-   "k": "지금이 주식을 매수하기에 좋은 시기인 3가지 이유 — 그리고 내부자들이 좋아하는 3가지 주식"
+   "t": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+   "u": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "k": "미국 의회가 '매치법(Match Act)'을 통과시킨 후 엔비디아와 ASML의 주가가 하락했습니다. 베이징이 공격을 자제할 수 있는 이유."
   },
   {
    "s": "Moscow Times",
@@ -154,9 +154,9 @@
   },
   {
    "s": "TASS",
-   "t": "Ukrainian parliament accepts resignation of central bank governor",
-   "u": "https://tass.com/world/2239367",
-   "k": "우크라이나 의회, 중앙은행 총재 사임 수락"
+   "t": "Four oil tankers catch fire after explosions in Strait of Hormuz — IRGC",
+   "u": "https://tass.com/world/2239397",
+   "k": "호르무즈 해협에서 폭발 후 유조선 4척 화재 발생 — 이란혁명수비대(IRGC)"
   },
   {
    "s": "Arab News",
