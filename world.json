@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:08+09:00",
+ "updated": "2026-12-22T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "UK government borrows less than expected in November",
-   "u": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-   "k": "정부, 11월 차입액 예상보다 적어"
+   "t": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+   "k": "영국 국세청(HMRC), 850만 명의 개인정보를 유출한 해킹 사건 '은폐' 의혹 부인"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "k": "투자자들이 주요 인플레이션 지표를 주시하는 가운데 10년물 수익률은 5%를 상회하는 수준을 유지"
+   "t": "Chip stocks fall after House passes bill tightening AI export controls",
+   "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
   },
   {
    "s": "CNBC",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia-China trade to hit new all-time high in 2026 — Chinese Foreign Ministry",
-   "u": "https://tass.com/economy/2239187",
-   "k": "러시아-중국 교역, 2026년 사상 최고치 달성 전망 — 중국 외교부"
+   "t": "Sber has developed system for AI agents to share experience with one another",
+   "u": "https://tass.com/economy/2239195",
+   "k": "Sber, AI 에이전트가 서로 경험을 공유할 수 있는 시스템 개발"
   },
   {
    "s": "Al Jazeera",
@@ -76,15 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "China threatens 'countermeasures' over new US chip restrictions",
-   "u": "https://www.channelnewsasia.com/world/china-threatens-countermeasures-us-chip-restrictions-6731631",
-   "k": "중국, 미국의 새로운 반도체 규제에 '맞대응 조치' 경고"
+   "t": "Indonesian court okays military officials in government jobs",
+   "u": "https://www.channelnewsasia.com/asia/indonesia-court-okays-military-officials-in-government-jobs-6731766",
+   "k": "인도네시아 법원, 군 장교의 정부 기관 취업 허용"
   },
   {
    "s": "Straits Times",
-   "t": "askST: Why is Singapore a booking and billing hub for global companies like Nvidia?",
-   "u": "https://www.straitstimes.com/business/askst-why-is-singapore-a-booking-and-billing-hub-for-global-companies-like-nvidia",
-   "k": "askST: 엔비디아(Nvidia)와 같은 글로벌 기업이 싱가포르를 예약 및 청구 허브로 삼는 이유는 무엇인가요?"
+   "t": "H&M to exit Nex, more than halving its Singapore store count since 2020",
+   "u": "https://www.straitstimes.com/business/hm-to-exit-nex-more-than-halving-its-singapore-store-count-since-2020",
+   "k": "H&M, 넥스(Nex) 철수 예정. 2020년 이후 싱가포르 매장 수 절반 이상 감소"
   },
   {
    "s": "Bangkok Post",
@@ -136,9 +136,9 @@
   },
   {
    "s": "BBC",
-   "t": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
-   "k": "영국 국세청(HMRC), 850만 명의 개인정보를 유출한 해킹 사건 '은폐' 의혹 부인"
+   "t": "UK government borrows less than expected in November",
+   "u": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+   "k": "정부, 11월 차입액 예상보다 적어"
   },
   {
    "s": "BBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "ASML shares fall 3% after House passes bill tightening AI export controls",
-   "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
+   "t": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+   "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+   "k": "북유럽 국가들의 '총체적 방위' 모델 내부, 전 세계의 주목을 받으며"
   },
   {
    "s": "CNBC",
@@ -178,9 +178,9 @@
   },
   {
    "s": "TASS",
-   "t": "Sber expects key rate to fall to single digits no earlier than end-2028",
-   "u": "https://tass.com/economy/2239177",
-   "k": "스베르은행, 기준금리가 2028년 말 이전에 한 자릿수로 하락할 것으로 예상"
+   "t": "Europe withdraws 24 bcm of gas from storage since start of heating season",
+   "u": "https://tass.com/economy/2239181",
+   "k": "유럽, 난방 시즌 시작 이후 저장 시설에서 240억㎥의 가스 인출"
   }
  ]
 }
