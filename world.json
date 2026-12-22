@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T23:40+09:00",
+ "updated": "2026-12-23T00:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Americans have a secret shopping weapon: AI agents",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
-   "k": "미국인들은 쇼핑의 비밀 무기를 가지고 있습니다. 바로 AI 에이전트입니다."
+   "k": "미국인들의 쇼핑 비밀 병기: AI 에이전트"
   },
   {
    "s": "BBC",
@@ -18,31 +18,31 @@
    "s": "CNBC",
    "t": "Chip stocks fall after House passes bill tightening AI export controls",
    "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "k": "ASML 주가, 하원이 AI 수출 통제 강화 법안을 통과시킨 후 3% 하락"
+   "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
   },
   {
    "s": "CNBC",
    "t": "Christmas tree indicator points to cautious consumer spending",
    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
+   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
   },
   {
    "s": "Guardian",
-   "t": "Oil price jumps over 3% after latest Middle East tanker attacks – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
-   "k": "영국 생활 수준, 성장률 하락으로 인해 지난 분기에 정체 – 비즈니스 라이브"
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
   },
   {
    "s": "MarketWatch",
-   "t": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
-   "u": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
-   "k": "Dell의 주가가 올해 S&P 500 지수에서 가장 큰 상승세를 보인 종목 중 하나가 되며 의구심을 불식시킨 방법"
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
-   "t": "Putin Approves Gasfield Once Slated for China Exports",
-   "u": "https://www.themoscowtimes.com/2026/12/22/putin-approves-gasfield-once-slated-for-china-exports-a812592",
-   "k": "푸틴 대통령, 중국 수출용으로 계획되었던 가스전 승인"
+   "t": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
+   "u": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
+   "k": "나비울리나 총재의 임기 논쟁에 앞서 중앙은행 부총재 사임"
   },
   {
    "s": "TASS",
@@ -54,7 +54,7 @@
    "s": "Al Jazeera",
    "t": "Iran undergoes another shutdown amid energy woes, flu outbreak",
    "u": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
-   "k": "이란, 에너지난과 독감 유행으로 또다시 봉쇄 조치 시행"
+   "k": "에너지난과 독감 유행으로 또다시 봉쇄 조치 시행 중인 이란"
   },
   {
    "s": "Arab News",
@@ -66,7 +66,7 @@
    "s": "CNA",
    "t": "White House AI task force says US already has laws to protect Americans",
    "u": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
-   "k": "백악관 AI 태스크포스, 미국은 이미 미국인을 보호하는 법률을 갖추고 있다고 밝혀"
+   "k": "백악관 AI 태스크포스, 미국은 이미 미국인을 보호하기 위한 법률을 갖추고 있다고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -84,7 +84,7 @@
    "s": "Euronews",
    "t": "Ageing population and shrinking workforce pose growing threat to Greek economy",
    "u": "https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy",
-   "k": "고령화 인구와 감소하는 노동력이 그리스 경제에 점점 더 큰 위협을 가하고 있습니다."
+   "k": "고령화 인구와 감소하는 노동 인구가 그리스 경제에 점점 더 큰 위협을 가하고 있습니다."
   },
   {
    "s": "MercoPress",
@@ -102,13 +102,13 @@
    "s": "SCMP",
    "t": "Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom",
    "u": "https://www.scmp.com/business/china-business/article/3379017/hong-kongs-infrastructure-bond-issuance-rises-18-amid-northern-metropolis-boom",
-   "k": "북부 메트로폴리스 붐 속 홍콩의 인프라 채권 발행 18% 증가"
+   "k": "노던 메트로폴리스 개발 호황에 힘입어 홍콩의 인프라 채권 발행액 18% 증가"
   },
   {
    "s": "Economic Times",
    "t": "Gold, silver prices slide as US Treasury yields top 5%",
    "u": "https://economictimes.indiatimes.com/world/business/gold-usually-shines-when-markets-are-nervous-so-why-is-it-falling-how-high-interest-rates-work-against-gold-owners-explained-simply/articleshow/136950528.cms",
-   "k": "미국 국채 수익률이 5%를 넘어서면서 금, 은 가격 하락"
+   "k": "미국 국채 수익률이 5%를 넘어서면서 금과 은 가격이 하락했습니다."
   },
   {
    "s": "CNN",
@@ -120,7 +120,7 @@
    "s": "CNN",
    "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
-   "k": "세르비아 폭발물 공장 폭발로 인한 사망자 수가 20명으로 증가"
+   "k": "세르비아 폭발물 공장 폭발 사고 사망자 수가 20명으로 증가"
   },
   {
    "s": "BBC",
@@ -130,33 +130,33 @@
   },
   {
    "s": "CNBC",
-   "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "k": "투자자들이 주요 인플레이션 지표를 주시하는 가운데 10년물 국채 수익률은 5%를 상회하는 수준을 유지"
+   "t": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "u": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "k": "트럼프 대통령, 상원 국방 예산안 표결 후 민주당이 이란에 '희망 증서'를 주었다고 말해"
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
-   "u": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
-   "k": "워터스톤스(Waterstones) 소유주, 뷰(Vue) 영화관 체인에 15억 파운드 인수 제안을 고려 중인 것으로 알려짐"
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-   "u": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "k": "SpaceX 주식이 '트럼프 계좌'에 입금되고 있습니다. 이것이 해당 투자를 활용하는 가장 좋은 방법입니다."
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
-   "t": "Russian Stocks Fall After Central Bank Signals Possible Rate Hike",
-   "u": "https://www.themoscowtimes.com/2026/12/21/russian-stocks-fall-after-central-bank-signals-possible-rate-hike-a812587",
-   "k": "러시아 중앙은행이 금리 인상 가능성을 시사하자 러시아 주식 하락"
+   "t": "Putin Approves Gasfield Once Slated for China Exports",
+   "u": "https://www.themoscowtimes.com/2026/12/22/putin-approves-gasfield-once-slated-for-china-exports-a812592",
+   "k": "푸틴 대통령, 중국 수출용으로 계획되었던 가스전 승인"
   },
   {
    "s": "TASS",
