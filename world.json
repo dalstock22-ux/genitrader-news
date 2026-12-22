@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:08+09:00",
+ "updated": "2026-12-23T03:11+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -79,12 +79,6 @@
    "t": "UOB Kay Hian says around 10,000 more clients affected in Nov 30 data breach",
    "u": "https://www.straitstimes.com/business/uob-kay-hian-says-around-10000-more-clients-affected-in-nov-30-data-breach",
    "k": "UOB 케이히안, 11월 30일 데이터 유출로 인해 약 10,000명의 고객이 추가로 피해를 입었다고 밝힘"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "UOB-Kay Hian says cyber breach bigger than first thought",
-   "u": "https://www.bangkokpost.com/business/general/3376979/uobkay-hian-says-cyber-breach-bigger-than-first-thought",
-   "k": "UOB-Kay Hian, 사이버 침해 사건이 당초 예상보다 더 심각하다고 밝혀"
   },
   {
    "s": "Euronews",
@@ -181,6 +175,12 @@
    "t": "White House AI task force says US already has laws to protect Americans",
    "u": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
    "k": "백악관 AI 태스크포스, 미국은 이미 미국인을 보호하기 위한 법률을 갖추고 있다고 밝혀"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Firm uses AI to enhance diamond photo in legal dispute, but court gives image no weight",
+   "u": "https://www.straitstimes.com/business/firm-uses-ai-to-enhance-diamond-photo-in-legal-dispute-but-court-gives-image-no-weight",
+   "k": "한 기업이 법적 분쟁에서 다이아몬드 사진을 보정하기 위해 AI를 사용했지만, 법원은 해당 사진에 아무런 비중을 두지 않았습니다."
   }
  ]
 }
