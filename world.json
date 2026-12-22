@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T14:37+09:00",
+ "updated": "2026-12-22T14:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
-   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
+   "k": "‘여러분을 실망시켰습니다’: Nvidia CEO, 이사회 및 규정 준수 감독 약속"
   },
   {
    "s": "CNN",
    "t": "Speaker Johnson takes Jake Tapper on historic Capitol tour",
    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHBMbXVpak1NM1hsZ3ZIQjA0ZlcwYnVoU28wY0lIaVZnMEFtV0NxMktUR0QwQlRWQThvbnM0cTg3dnBucGVqN19Ea0RJZmtuay15SVl4RTBBQURGVzVuc3B3NHR6QTlwUWlHQWpaNktzRERSVmoyMXlUU2E3cjhCVm9BQTBYaE9IOFdQeHV2TUNRR00xblBvUmVwOA?oc=5",
-   "k": "존슨 하원의장이 제이크 태퍼를 역사적인 국회의사당 투어에 초대하다"
+   "k": "존슨 하원의장이 제이크 태퍼를 데리고 역사적인 의사당 투어에 나섭니다."
   },
   {
    "s": "BBC",
@@ -36,19 +36,19 @@
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
+   "t": "What is Yotpo? The third-party company in so many cyber-attack email notices",
+   "u": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+   "k": "Yotpo란 무엇인가요? 수많은 사이버 공격 이메일 알림에 등장하는 제3자 회사"
   },
   {
    "s": "MarketWatch",
-   "t": "Is it fair to ask a family member for a loan right before Christmas?",
-   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
+   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
   },
   {
    "s": "Moscow Times",
@@ -66,7 +66,7 @@
    "s": "Al Jazeera",
    "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
    "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-   "k": "Anthropic, AI 오용을 방지하기 위해 Claude '헌장' 업데이트"
+   "k": "Anthropic, AI 오용을 방지하기 위해 Claude ‘헌장’ 업데이트"
   },
   {
    "s": "Arab News",
@@ -96,7 +96,7 @@
    "s": "Euronews",
    "t": "US Farm Bill lets American producers use Italian DOP names as generic brands",
    "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands",
-   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자가 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있음"
+   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자는 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있습니다."
   },
   {
    "s": "MercoPress",
@@ -114,13 +114,13 @@
    "s": "SCMP",
    "t": "Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back",
    "u": "https://www.scmp.com/business/china-business/article/3378933/chinese-stocks-turbulent-2026-ai-trade-deflates-defensive-plays-roar-back",
-   "k": "중국 주식의 격동의 2026년: AI 관련주 하락, 방어주 강세 재현"
+   "k": "중국 주식의 격동적인 2026년: AI 관련주 하락, 방어주 강세 재현"
   },
   {
    "s": "Economic Times",
-   "t": "US clears $1.3 billion Black Hawk sale to Canada",
-   "u": "https://economictimes.indiatimes.com/news/defence/us-approves-possible-1-3-billion-sale-of-16-black-hawk-helicopters-to-canada/articleshow/136938147.cms",
-   "k": "미국, 캐나다에 13억 달러 규모의 블랙호크 헬리콥터 판매 승인"
+   "t": "Goa taxi fares: Woman flags Rs 1,500 for 10 km",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/rs-300-for-2-km-rs-1500-for-10-km-woman-shares-goas-expensive-taxi-fares-says-lack-of-ola-and-uber-is-making-local-travel-difficult-for-tourists/articleshow/136939773.cms",
+   "k": "고아 택시 요금: 여성이 10km에 1,500루피를 지불했다고 신고"
   },
   {
    "s": "CNN",
@@ -132,7 +132,7 @@
    "s": "CNN",
    "t": "Speaker Mike Johnson on the ‘marquee achievement’ under his leadership",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5",
-   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대해 이야기합니다."
+   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대한 그의 소감"
   },
   {
    "s": "BBC",
@@ -150,19 +150,19 @@
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
+   "t": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+   "u": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+   "k": "영향 연구에 따르면 AI가 2036년까지 영국 공공 재정에 '1,100억 파운드의 구멍'을 낼 수 있다고 합니다."
   },
   {
    "s": "MarketWatch",
-   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
