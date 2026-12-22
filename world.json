@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-22T15:40+09:00",
+ "updated": "2026-12-22T16:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
-   "k": "‘여러분을 실망시켰습니다’: Nvidia CEO, 이사회 및 규정 준수 감독 약속"
+   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
+  },
+  {
+   "s": "CNN",
+   "t": "Speaker Johnson takes Jake Tapper on historic Capitol tour",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHBMbXVpak1NM1hsZ3ZIQjA0ZlcwYnVoU28wY0lIaVZnMEFtV0NxMktUR0QwQlRWQThvbnM0cTg3dnBucGVqN19Ea0RJZmtuay15SVl4RTBBQURGVzVuc3B3NHR6QTlwUWlHQWpaNktzRERSVmoyMXlUU2E3cjhCVm9BQTBYaE9IOFdQeHV2TUNRR00xblBvUmVwOA?oc=5",
+   "k": "존슨 하원의장이 제이크 태퍼를 역사적인 국회의사당 투어에 초대하다"
   },
   {
    "s": "BBC",
@@ -18,19 +24,19 @@
    "s": "CNBC",
    "t": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
    "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "k": "북유럽 국가들의 '총력 방위' 모델 내부, 전 세계의 주목을 받다"
+   "k": "북유럽 국가들의 '총체적 방위' 모델 내부, 전 세계의 주목을 받으며"
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "What is Yotpo? The third-party company in so many cyber-attack email notices",
-   "u": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
-   "k": "Yotpo란 무엇인가요? 수많은 사이버 공격 이메일 알림에 등장하는 제3자 회사"
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
   },
   {
    "s": "MarketWatch",
@@ -46,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Citibank reaches agreement to sell Russian companies’ stocks",
-   "u": "https://tass.com/economy/2239113",
-   "k": "시티은행, 러시아 기업 주식 매각 합의에 도달"
+   "t": "Russian stock market declines at the start of the main trading session",
+   "u": "https://tass.com/economy/2239145",
+   "k": "러시아 주식 시장, 주간 거래 시작과 함께 하락세"
   },
   {
    "s": "Al Jazeera",
    "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
    "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-   "k": "Anthropic, AI 오용을 방지하기 위해 Claude ‘헌장’ 업데이트"
+   "k": "Anthropic, AI 오용을 방지하기 위해 Claude '헌장' 업데이트"
   },
   {
    "s": "Arab News",
@@ -82,15 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "US Farm Bill lets American producers use Italian DOP names as generic brands",
-   "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands",
-   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자는 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있습니다."
-  },
-  {
-   "s": "MercoPress",
-   "t": "Falklands MLA says Argentina seeks to undermine islands' trade links with Chile",
-   "u": "https://en.mercopress.com/2026/12/22/falklands-mla-says-argentina-seeks-to-undermine-islands-trade-links-with-chile?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드 MLA, 아르헨티나가 포클랜드 제도의 칠레와의 무역 관계를 약화시키려 한다고 밝혀"
+   "t": "Europe's auto market grows, industry in competitiveness crisis",
+   "u": "https://www.euronews.com/2026/12/22/europes-auto-market-grows-industry-in-competitiveness-crisis",
+   "k": "유럽 자동차 시장 성장, 업계는 경쟁력 위기"
   },
   {
    "s": "Buenos Aires Times",
@@ -102,7 +102,7 @@
    "s": "SCMP",
    "t": "Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back",
    "u": "https://www.scmp.com/business/china-business/article/3378933/chinese-stocks-turbulent-2026-ai-trade-deflates-defensive-plays-roar-back",
-   "k": "중국 주식의 격동적인 2026년: AI 관련주 하락, 방어주 강세 재현"
+   "k": "중국 주식의 격동의 2026년: AI 관련주 하락, 방어주 강세 재현"
   },
   {
    "s": "Economic Times",
@@ -115,6 +115,12 @@
    "t": "Dunesday’s $445 million box office weekend was a gift that malls needed",
    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlBGczlIVTVycnF3SFU1YzNvc0JsWWFpeFAtTjhXQjVOdW1ZNFBoZ002eXoxbG1MVXZGeGYxc2JKZ25wdU04dVl3UGF2TE01VzI2dUs1MW5wUU9oQXFsOFVtVFpNZGhEZ3UtRk9YcjR2eS1oWnFWdU9WTW41b2JYcmpjYVZ3LVh6NUhLbHpQVS1wd0EwLWEySlhYMGpwbDJOWWk3MkRn?oc=5",
    "k": "듄스데이의 주말 박스오피스 매출 4억 4,500만 달러는 쇼핑몰에 필요한 선물이었다."
+  },
+  {
+   "s": "CNN",
+   "t": "Speaker Mike Johnson on the ‘marquee achievement’ under his leadership",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5",
+   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대해 이야기합니다."
   },
   {
    "s": "BBC",
@@ -132,19 +138,19 @@
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-   "u": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-   "k": "영향 연구에 따르면 AI가 2036년까지 영국 공공 재정에 '1,100억 파운드의 구멍'을 낼 수 있다고 합니다."
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Is it fair to ask a family member for a loan right before Christmas?",
    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -154,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Three popular AI networks used in cyberattacks against Russia in 2026",
-   "u": "https://tass.com/economy/2239105",
-   "k": "2026년 러시아를 상대로 한 사이버 공격에 사용된 3가지 인기 AI 네트워크"
+   "t": "US sanctions losing effectiveness as Russia, China, North Korea, Iran join forces — WSJ",
+   "u": "https://tass.com/world/2239143",
+   "k": "러시아, 중국, 북한, 이란이 힘을 합치면서 미국 제재의 효과가 약화되고 있다 — 월스트리트저널"
   },
   {
    "s": "Al Jazeera",
@@ -174,13 +180,7 @@
    "s": "CNA",
    "t": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
    "u": "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336",
-   "k": "FT 보도에 따르면, Anthropic은 내년 여름까지 자체 개선형 AI가 등장할 것으로 예상하고 있습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "Inflation, AI and debt will test central bankers' mettle in 2027",
-   "u": "https://www.straitstimes.com/business/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027",
-   "k": "2027년, 인플레이션, AI, 부채가 중앙은행 총재들의 역량을 시험할 것입니다."
+   "k": "FT 보도에 따르면, Anthropic은 내년 여름까지 자체 개선형 AI가 등장할 것으로 예상한다고 합니다."
   }
  ]
 }
