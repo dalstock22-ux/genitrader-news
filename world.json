@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T12:40+09:00",
+ "updated": "2026-12-22T13:03+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
-   "k": "‘여러분을 실망시켰습니다’: Nvidia CEO, 이사회 및 규정 준수 감독 약속"
+   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
   },
   {
    "s": "CNN",
-   "t": "Speaker Johnson takes Jake Tapper on historic Capitol tour",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHBMbXVpak1NM1hsZ3ZIQjA0ZlcwYnVoU28wY0lIaVZnMEFtV0NxMktUR0QwQlRWQThvbnM0cTg3dnBucGVqN19Ea0RJZmtuay15SVl4RTBBQURGVzVuc3B3NHR6QTlwUWlHQWpaNktzRERSVmoyMXlUU2E3cjhCVm9BQTBYaE9IOFdQeHV2TUNRR00xblBvUmVwOA?oc=5",
-   "k": "존슨 하원의장이 제이크 태퍼를 데리고 역사적인 의사당 투어에 나섭니다."
+   "t": "Speaker Mike Johnson on the ‘marquee achievement’ under his leadership",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5",
+   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대해 이야기합니다."
   },
   {
    "s": "BBC",
@@ -36,19 +36,19 @@
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-   "u": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-   "k": "영향 연구에 따르면 AI가 2036년까지 영국 공공 재정에 '1,100억 파운드의 구멍'을 낼 수 있다고 합니다."
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
   },
   {
    "s": "MarketWatch",
    "t": "Is it fair to ask a family member for a loan right before Christmas?",
    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -58,15 +58,15 @@
   },
   {
    "s": "TASS",
-   "t": "Code to hack old iPhones found on website of Lavazza coffee company",
-   "u": "https://tass.com/economy/2239097",
-   "k": "라바짜(Lavazza) 커피 회사 웹사이트에서 구형 아이폰을 해킹하는 코드 발견"
+   "t": "Three popular AI networks used in cyberattacks against Russia in 2026",
+   "u": "https://tass.com/economy/2239105",
+   "k": "2026년 러시아를 상대로 한 사이버 공격에 사용된 3가지 인기 AI 네트워크"
   },
   {
    "s": "Al Jazeera",
-   "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-   "u": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-   "k": "미 하원, 엔비디아 스캔들 속 중국으로의 AI 칩 수출 규제 강화에 찬성 투표"
+   "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+   "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+   "k": "Anthropic, AI 오용을 방지하기 위해 Claude '헌장' 업데이트"
   },
   {
    "s": "Arab News",
@@ -78,13 +78,13 @@
    "s": "CNA",
    "t": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
    "u": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011",
-   "k": "호주의 앨버니지 총리, 사이버 공격 물결 속에서 공급망 보호를 약속"
+   "k": "호주의 앨버니지 총리, 사이버 공격 물결 속에서 공급망 보호를 약속하다"
   },
   {
    "s": "Straits Times",
-   "t": "Ringgit opens higher on sustained demand, domestic developments in focus",
-   "u": "https://www.straitstimes.com/business/ringgit-opens-higher-on-sustained-demand-domestic-developments-in-focus",
-   "k": "지속적인 수요로 링깃 환율 상승 출발, 국내 동향에 관심 집중"
+   "t": "Crypto exchange Binance reports $3.9 billion profit in 2025",
+   "u": "https://www.straitstimes.com/business/crypto-exchange-binance-reports-3-9-billion-profit-in-2025",
+   "k": "암호화폐 거래소 바이낸스, 2025년 39억 달러의 수익을 기록할 것으로 전망"
   },
   {
    "s": "Bangkok Post",
@@ -96,7 +96,13 @@
    "s": "Euronews",
    "t": "US Farm Bill lets American producers use Italian DOP names as generic brands",
    "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands",
-   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자는 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있습니다."
+   "k": "미국 농업법(Farm Bill)에 따라 미국 생산자가 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있음"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Falklands MLA says Argentina seeks to undermine islands' trade links with Chile",
+   "u": "https://en.mercopress.com/2026/12/22/falklands-mla-says-argentina-seeks-to-undermine-islands-trade-links-with-chile?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "포클랜드 MLA, 아르헨티나가 포클랜드 제도의 칠레와의 무역 관계를 약화시키려 한다고 밝혀"
   },
   {
    "s": "Buenos Aires Times",
@@ -124,9 +130,9 @@
   },
   {
    "s": "CNN",
-   "t": "Speaker Mike Johnson on the ‘marquee achievement’ under his leadership",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5",
-   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대한 그의 소감"
+   "t": "Elon Musk and SpaceX deposit shares in Trump Accounts",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50QzU4SjdNTEwtZE9xcW1YcEN6bGxvRm5ETG1nMmk3Wkk5YXdiX2Z2VlIwcEthRi0tRWJGaVVRSzMtTGlFTmZoa0FJQlpfbFRndmo1WXFxblVlNUZ5S01HdXlVRlM4R1lLS3JJRV9ycGxXWDZLYVh1b2VwWQ?oc=5",
+   "k": "일론 머스크와 SpaceX가 트럼프 계좌에 주식을 예치하다"
   },
   {
    "s": "BBC",
@@ -144,13 +150,13 @@
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
-   "u": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
-   "k": "흔한 광물이 유럽의 스키 리조트가 기후 위기를 극복하는 데 어떻게 도움이 될 수 있을까요?"
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
@@ -166,21 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russia has grounds for counterclaims against Romania on gold — Russian Embassy",
-   "u": "https://tass.com/politics/2239095",
-   "k": "러시아, 루마니아에 대한 금 관련 반소 근거 확보 — 러시아 대사관"
+   "t": "Code to hack old iPhones found on website of Lavazza coffee company",
+   "u": "https://tass.com/economy/2239097",
+   "k": "라바짜(Lavazza) 커피 회사 웹사이트에서 구형 iPhone을 해킹하는 코드 발견"
   },
   {
-   "s": "Arab News",
-   "t": "AI’s growing role in finance",
-   "u": "https://www.arabnews.com/eye-on-ai/ais-growing-role-in-finance-3017344",
-   "k": "금융 분야에서 AI의 역할 확대"
-  },
-  {
-   "s": "CNA",
-   "t": "South Korea sees stronger economic growth next year, aims to target inequality",
-   "u": "https://www.channelnewsasia.com/business/south-korea-sees-stronger-economic-growth-next-year-aims-target-inequality-6731001",
-   "k": "한국, 내년 경제 성장률 상승 전망... 불평등 해소 목표"
+   "s": "Al Jazeera",
+   "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "u": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+   "k": "미 하원, 엔비디아 스캔들 속 중국으로의 AI 칩 수출 규제 강화에 찬성 투표"
   }
  ]
 }
