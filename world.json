@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T18:38+09:00",
+ "updated": "2026-12-22T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
-   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
+   "k": "‘여러분을 실망시켰습니다’: Nvidia CEO, 이사회 및 규정 준수 감독 약속"
   },
   {
    "s": "CNN",
    "t": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
-   "k": "분석: 러시아의 전투 손실은 충격적일 수 있습니다. 5년 간의 전쟁 후, 푸틴이 흔들릴 것이라고 기대하지 마십시오."
+   "k": "분석: 러시아의 전투 손실은 충격적일 수 있습니다. 5년 간의 전쟁 끝에 푸틴이 흔들릴 거라고 기대하지 마라"
   },
   {
    "s": "BBC",
@@ -30,19 +30,19 @@
    "s": "CNBC",
    "t": "Chip stocks fall after House passes bill tightening AI export controls",
    "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
+   "k": "ASML 주가, 하원이 AI 수출 통제 강화 법안을 통과시킨 후 3% 하락"
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
+   "t": "UK living standards stagnated in last quarter as growth downgraded – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+   "k": "영국 생활 수준, 성장률 하락으로 인해 지난 분기에 정체 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -66,19 +66,19 @@
    "s": "Al Jazeera",
    "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
    "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-   "k": "Anthropic, AI 오용을 방지하기 위해 Claude '헌장' 업데이트"
+   "k": "Anthropic, AI 오용을 방지하기 위해 Claude ‘헌장’ 업데이트"
   },
   {
    "s": "Arab News",
    "t": "AI could reshape where banks make money; market leadership positions will decide who keeps it: Bain & Company",
    "u": "https://www.arabnews.com/corporate-and-sponsored-content/ai-could-reshape-where-banks-make-money-market-leadership-positions-will-decide-who-keeps-it-bain-company-3017376",
-   "k": "AI가 은행의 수익 창출 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지 결정할 것입니다. - Bain & Company"
+   "k": "AI는 은행이 수익을 창출하는 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지를 결정할 것입니다. - Bain & Company"
   },
   {
    "s": "CNA",
    "t": "Indonesian court okays military officials in government jobs",
    "u": "https://www.channelnewsasia.com/asia/indonesia-court-okays-military-officials-in-government-jobs-6731766",
-   "k": "인도네시아 법원, 군 장교의 정부 기관 취업 허용"
+   "k": "인도네시아 법원, 군 관계자의 정부 기관 취업 허용"
   },
   {
    "s": "Straits Times",
@@ -96,7 +96,7 @@
    "s": "Euronews",
    "t": "Europe's auto market grows, industry in competitiveness crisis",
    "u": "https://www.euronews.com/2026/12/22/europes-auto-market-grows-industry-in-competitiveness-crisis",
-   "k": "유럽 자동차 시장 성장, 업계는 경쟁력 위기"
+   "k": "유럽 자동차 시장은 성장하고 있지만, 업계는 경쟁력 위기에 직면해 있습니다."
   },
   {
    "s": "MercoPress",
@@ -132,7 +132,7 @@
    "s": "CNN",
    "t": "Speaker Mike Johnson on the ‘marquee achievement’ under his leadership",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5",
-   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대해 이야기합니다."
+   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대한 그의 소감"
   },
   {
    "s": "BBC",
@@ -150,25 +150,25 @@
    "s": "CNBC",
    "t": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
    "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "k": "북유럽 국가들의 '총체적 방위' 모델 내부, 전 세계의 주목을 받으며"
+   "k": "북유럽 국가들의 '총력 방위' 모델 내부, 전 세계의 주목을 받다"
   },
   {
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
+   "t": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+   "u": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+   "k": "HMRC, 해커가 납세자 850만 명의 데이터를 훔친 사실을 알리지 못함"
   },
   {
    "s": "MarketWatch",
    "t": "Is it fair to ask a family member for a loan right before Christmas?",
    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
+   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -180,7 +180,7 @@
    "s": "TASS",
    "t": "Europe withdraws 24 bcm of gas from storage since start of heating season",
    "u": "https://tass.com/economy/2239181",
-   "k": "유럽, 난방 시즌 시작 이후 저장 시설에서 240억㎥의 가스 인출"
+   "k": "유럽, 난방 시즌 시작 이후 가스 저장량 240억㎥ 인출"
   }
  ]
 }
