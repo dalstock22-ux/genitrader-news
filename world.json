@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:38+09:00",
+ "updated": "2026-12-22T20:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -24,25 +24,25 @@
    "s": "CNBC",
    "t": "Chip stocks fall after House passes bill tightening AI export controls",
    "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
+   "k": "ASML 주가, 하원이 AI 수출 통제 강화 법안을 통과시킨 후 3% 하락"
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
+   "t": "UK living standards stagnated in last quarter as growth downgraded – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+   "k": "영국 생활 수준, 성장률 하락으로 인해 지난 분기에 정체 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
    "t": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
    "u": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
-   "k": "역사적 데이터를 통해 S&P 500 지수가 5월까지 8,500에 도달할 수 있다고 시사하는 이유, 톰 리(Tom Lee)의 분석"
+   "k": "역사적 데이터를 바탕으로 볼 때 S&P 500 지수가 5월까지 8,500에 도달할 수 있는 이유(톰 리 의견)"
   },
   {
    "s": "Moscow Times",
@@ -54,13 +54,13 @@
    "s": "TASS",
    "t": "Gold price down below $3,600 per troy ounce on Comex first since December 1",
    "u": "https://tass.com/economy/2239269",
-   "k": "12월 1일 이후 처음으로 코멕스(Comex)에서 금 가격이 트로이 온스당 3,600달러 아래로 하락했습니다."
+   "k": "12월 1일 이후 처음으로 코멕스(Comex)에서 금 가격이 트로이 온스당 $3,600 미만으로 하락했습니다."
   },
   {
    "s": "Al Jazeera",
    "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
    "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-   "k": "Anthropic, AI 오용을 방지하기 위해 Claude '헌장' 업데이트"
+   "k": "Anthropic, AI 오용을 방지하기 위해 Claude ‘헌장’ 업데이트"
   },
   {
    "s": "Arab News",
@@ -72,7 +72,7 @@
    "s": "CNA",
    "t": "Analysis:Chastened by the US midterms, data center industry tries to win over wary Americans",
    "u": "https://www.channelnewsasia.com/business/analysischastened-us-midterms-data-center-industry-tries-win-over-wary-americans-6731951",
-   "k": "분석: 미국 중간선거의 여파로 데이터 센터 업계가 경계심을 가진 미국인들의 마음을 사로잡기 위해 노력하고 있습니다."
+   "k": "분석: 미국 중간선거의 결과에 충격을 받은 데이터 센터 업계, 경계심을 가진 미국인들의 마음을 얻기 위해 노력"
   },
   {
    "s": "Straits Times",
@@ -90,7 +90,7 @@
    "s": "Euronews",
    "t": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
    "u": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-   "k": "독일 경제부 장관, \"독일 경제는 '훈련이 조금 부족'하지만 구조조정 사안은 아니다\"라고 밝힘"
+   "k": "독일 경제부 장관, \"독일 경제는 '훈련이 조금 부족한' 상태이지만 구조조정은 필요하지 않다\"고 밝힘"
   },
   {
    "s": "MercoPress",
@@ -108,7 +108,7 @@
    "s": "SCMP",
    "t": "Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom",
    "u": "https://www.scmp.com/business/china-business/article/3379017/hong-kongs-infrastructure-bond-issuance-rises-18-amid-northern-metropolis-boom",
-   "k": "노던 메트로폴리스 개발 호황에 힘입어 홍콩의 인프라 채권 발행액 18% 증가"
+   "k": "북부 메트로폴리스 붐 속 홍콩의 인프라 채권 발행 18% 증가"
   },
   {
    "s": "Economic Times",
@@ -126,7 +126,7 @@
    "s": "CNN",
    "t": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
-   "k": "분석: 러시아의 전투 손실은 충격적일 수 있습니다. 5년 간의 전쟁 후, 푸틴이 흔들릴 것이라고 기대하지 마십시오."
+   "k": "분석: 러시아의 전투 손실은 충격적일 수 있습니다. 5년 간의 전쟁 끝에 푸틴이 흔들릴 거라고 기대하지 마라"
   },
   {
    "s": "BBC",
@@ -144,25 +144,25 @@
    "s": "CNBC",
    "t": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
    "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "k": "북유럽 국가들의 '총체적 방위' 모델 내부, 전 세계의 주목을 받으며"
+   "k": "북유럽 국가들의 '총력 방위' 모델 내부, 전 세계의 주목을 받다"
   },
   {
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
+   "t": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+   "u": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+   "k": "HMRC, 해커가 납세자 850만 명의 데이터를 훔친 사실을 알리지 못함"
   },
   {
    "s": "MarketWatch",
    "t": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
    "u": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "k": "미국 의회가 '매치법(Match Act)'을 통과시킨 후 엔비디아와 ASML의 주가가 하락했습니다. 베이징이 공격을 자제할 수 있는 이유."
+   "k": "미 의회가 매치법(Match Act)을 통과시킨 후 엔비디아와 ASML의 주가가 하락했습니다. 중국 정부가 공격을 자제할 수 있는 이유."
   },
   {
    "s": "Moscow Times",
@@ -174,13 +174,13 @@
    "s": "TASS",
    "t": "Meeting of Supreme Eurasian Economic Council to be held in narrow, extended formats",
    "u": "https://tass.com/economy/2239265",
-   "k": "유라시아경제연합 최고위원회가 소규모, 확대 형식으로 개최될 예정"
+   "k": "유라시아경제연합 최고위원회 회의, 소규모 및 확대 형식으로 개최 예정"
   },
   {
    "s": "Arab News",
    "t": "AI could reshape where banks make money; market leadership positions will decide who keeps it: Bain & Company",
    "u": "https://www.arabnews.com/corporate-and-sponsored-content/ai-could-reshape-where-banks-make-money-market-leadership-positions-will-decide-who-keeps-it-bain-company-3017376",
-   "k": "AI가 은행의 수익 창출 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지 결정할 것입니다. - Bain & Company"
+   "k": "AI는 은행이 수익을 창출하는 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지를 결정할 것입니다. - Bain & Company"
   }
  ]
 }
