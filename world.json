@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T19:08+09:00",
+ "updated": "2026-12-22T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
-   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
+   "t": "Top Google A.I. researcher on why he resigned: ‘A.I. Is going way too fast’",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2tvUmlLLUUwbDBQd01lNVdXemVhUHhzWURyWFRvczNpZWFJUGVBallLb0tFQnV1dW9OYkhldzJNSXBvRmRUTkFvQWppeF9DTTdjbFpsWUVfMDE0enFXbnVBY1VVZUwxdHhKbHljMG4yR2lNc3BoUE5RNnRFUXcxb2hyclg1MVRHU1lMSk9pcnRCY1BmRXpURDlTd0Npc2RZV2pDdVZabXJfRjNzdE5aWFc0bDRwb0NJQnhXVmhEUy0?oc=5",
+   "k": "구글의 최고 AI 연구원이 사임한 이유: ‘AI가 너무 빠르게 발전하고 있다’"
   },
   {
    "s": "CNN",
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
-   "k": "영국 국세청(HMRC), 850만 명의 개인정보를 유출한 해킹 사건 '은폐' 의혹 부인"
+   "t": "UK government borrows less than expected in November",
+   "u": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+   "k": "정부, 11월 차입액 예상보다 적어"
   },
   {
    "s": "BBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
-   "u": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
-   "k": "마크 저커버그와 프리실라 챈의 5억 3,700만 달러 규모 개인 부동산 포트폴리오"
+   "t": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
+   "u": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+   "k": "골드만삭스의 경제학 팀은 대부분의 예측을 정확하게 맞혔습니다. 단, 고객의 지갑에 가장 중요한 부분은 제외하고 말이죠."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Uzbek president to speak at Supreme Eurasian Economic Council's expanded meeting — Kremlin",
-   "u": "https://tass.com/politics/2239241",
-   "k": "우즈베키스탄 대통령, 유라시아경제연합 최고위원회의 확대 회의에서 연설 예정 — 크렘린"
+   "t": "Meeting of Supreme Eurasian Economic Council to be held in narrow, extended formats",
+   "u": "https://tass.com/economy/2239265",
+   "k": "유라시아경제연합 최고위원회가 소규모, 확대 형식으로 개최될 예정"
   },
   {
    "s": "Al Jazeera",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "ST Headstart: Should you reveal your last drawn salary to a new employer?",
-   "u": "https://www.straitstimes.com/business/st-headstart-should-you-reveal-your-last-drawn-salary-to-a-new-employer",
-   "k": "ST 헤드스타트: 새로운 고용주에게 마지막으로 받은 급여를 공개해야 할까요?"
+   "t": "Firm uses AI to enhance diamond photo in legal dispute, but court gives image no weight",
+   "u": "https://www.straitstimes.com/business/firm-uses-ai-to-enhance-diamond-photo-in-legal-dispute-but-court-gives-image-no-weight",
+   "k": "한 기업이 법적 분쟁에서 다이아몬드 사진을 보정하기 위해 AI를 사용했지만, 법원은 해당 사진에 아무런 비중을 두지 않았습니다."
   },
   {
    "s": "Bangkok Post",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Commerzbank CEO to step down amid takeover by UniCredit",
-   "u": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
-   "k": "우니크레딧의 인수 과정에서 코메르츠방크 CEO 사임"
+   "t": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
+   "u": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
+   "k": "독일 경제부 장관, \"독일 경제는 '훈련이 조금 부족'하지만 구조조정 사안은 아니다\"라고 밝힘"
   },
   {
    "s": "MercoPress",
@@ -124,9 +124,9 @@
   },
   {
    "s": "CNN",
-   "t": "Dunesday’s $445 million box office weekend was a gift that malls needed",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlBGczlIVTVycnF3SFU1YzNvc0JsWWFpeFAtTjhXQjVOdW1ZNFBoZ002eXoxbG1MVXZGeGYxc2JKZ25wdU04dVl3UGF2TE01VzI2dUs1MW5wUU9oQXFsOFVtVFpNZGhEZ3UtRk9YcjR2eS1oWnFWdU9WTW41b2JYcmpjYVZ3LVh6NUhLbHpQVS1wd0EwLWEySlhYMGpwbDJOWWk3MkRn?oc=5",
-   "k": "듄스데이의 주말 박스오피스 매출 4억 4,500만 달러는 쇼핑몰에 필요한 선물이었다."
+   "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
+   "k": "‘여러분을 실망시켰습니다’: 엔비디아 CEO, 이사회 및 규정 준수 감독 약속"
   },
   {
    "s": "CNN",
@@ -136,9 +136,9 @@
   },
   {
    "s": "BBC",
-   "t": "UK government borrows less than expected in November",
-   "u": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-   "k": "정부, 11월 차입액 예상보다 적어"
+   "t": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+   "k": "영국 국세청(HMRC), 850만 명의 개인정보를 유출한 해킹 사건 '은폐' 의혹 부인"
   },
   {
    "s": "BBC",
@@ -166,9 +166,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
-   "u": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
-   "k": "'밀리언 달러 리스팅'의 스타 조시 플래그의 부동산 제국이 뉴욕에서 1,720만 달러 규모의 매입으로 성장하다"
+   "t": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
+   "u": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "k": "35년 지기가 다른 사람들의 주택담보대출과 주택 가격에 집착합니다. 이제 이 우정을 끝낼 때가 된 걸까요?"
   },
   {
    "s": "Moscow Times",
@@ -178,9 +178,9 @@
   },
   {
    "s": "TASS",
-   "t": "Sber has developed system for AI agents to share experience with one another",
-   "u": "https://tass.com/economy/2239195",
-   "k": "Sber, AI 에이전트가 서로 경험을 공유할 수 있는 시스템 개발"
+   "t": "Switzerland adds 125 more companies to Russia-related sanctions lists",
+   "u": "https://tass.com/economy/2239255",
+   "k": "스위스, 러시아 관련 제재 명단에 125개 기업 추가"
   }
  ]
 }
