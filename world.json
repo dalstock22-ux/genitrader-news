@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:08+09:00",
+ "updated": "2026-12-22T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "Speaker Johnson takes Jake Tapper on historic Capitol tour",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHBMbXVpak1NM1hsZ3ZIQjA0ZlcwYnVoU28wY0lIaVZnMEFtV0NxMktUR0QwQlRWQThvbnM0cTg3dnBucGVqN19Ea0RJZmtuay15SVl4RTBBQURGVzVuc3B3NHR6QTlwUWlHQWpaNktzRERSVmoyMXlUU2E3cjhCVm9BQTBYaE9IOFdQeHV2TUNRR00xblBvUmVwOA?oc=5",
-   "k": "존슨 하원의장이 제이크 태퍼를 역사적인 국회의사당 투어에 초대하다"
+   "t": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
+   "k": "분석: 러시아의 전투 손실은 충격적일 수 있습니다. 5년 간의 전쟁 후, 푸틴이 흔들릴 것이라고 기대하지 마십시오."
   },
   {
    "s": "BBC",
@@ -28,7 +28,7 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
+   "t": "ASML shares fall around 3% after House passes bill tightening AI export controls",
    "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
    "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
   },
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Ukrainian PM complains about 4,000 Russian military strikes on country’s energy sites",
-   "u": "https://tass.com/world/2239153",
-   "k": "우크라이나 총리, 우크라이나 에너지 시설에 대한 러시아의 4,000회 군사 공격에 대해 불만을 제기"
+   "t": "Anthropic expects AI to learn to train itself by summer 2027 — FT",
+   "u": "https://tass.com/economy/2239163",
+   "k": "Anthropic, 2027년 여름까지 AI가 스스로 학습하도록 기대 — FT"
   },
   {
    "s": "Al Jazeera",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Pop Mart ramps up global expansion with New York store",
-   "u": "https://www.straitstimes.com/business/pop-mart-ramps-up-global-expansion-with-new-york-store",
-   "k": "Pop Mart, 뉴욕 매장 개점으로 글로벌 확장 가속화"
+   "t": "askST: Why is Singapore a booking and billing hub for global companies like Nvidia?",
+   "u": "https://www.straitstimes.com/business/askst-why-is-singapore-a-booking-and-billing-hub-for-global-companies-like-nvidia",
+   "k": "askST: 엔비디아(Nvidia)와 같은 글로벌 기업이 싱가포르를 예약 및 청구 허브로 삼는 이유는 무엇인가요?"
   },
   {
    "s": "Bangkok Post",
@@ -118,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Sitharaman responds to faceless tax process issue",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/faceless-tax-assessment-issue-raised-in-parliament-fm-sitharaman-assures-to-look-into-suggestions/articleshow/136942758.cms",
-   "k": "시타라만 장관, 비대면 세금 처리 문제에 답변"
+   "t": "Will moonshots meet market in Gen Z factories?",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/india-budget-2027-expectations-drone-manufacturing-space-industry-biotechnology-robotics-deep-tech-will-the-moonshots-meet-the-market-in-indias-rising-gen-z-factories/articleshow/136943638.cms",
+   "k": "Z세대 공장에서 혁신적인 아이디어가 시장에 통할까요?"
   },
   {
    "s": "CNN",
@@ -178,9 +178,9 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s irrecoverable troop losses may top 901,000 since February 2022",
-   "u": "https://tass.com/politics/2239157",
-   "k": "우크라이나의 회복 불가능한 병력 손실은 2022년 2월 이후 90만 1,000명을 넘어설 수 있다."
+   "t": "Ukrainian PM complains about 4,000 Russian military strikes on country’s energy sites",
+   "u": "https://tass.com/world/2239153",
+   "k": "우크라이나 총리, 우크라이나 에너지 시설에 대한 러시아의 4,000회 군사 공격에 대해 불만을 제기"
   }
  ]
 }
