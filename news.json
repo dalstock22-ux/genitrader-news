@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:02:05+09:00",
+  "updated": "2026-12-22T16:08:16+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222059251008",
+      "published": "2026-12-22T16:01:40+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "경총 \"낡은 규제 없애야\"…규제 개선 6건 공개",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222094600003",
+      "published": "2026-12-22T16:00:03+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 Fed 소통 방식 대수술 임박…불붙는 점도표 존폐 논쟁",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612225432i",
+      "published": "2026-12-22T15:50:10+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "홍지선 국토장관 \"올해 공적주택 착공, 목표 94% 이상 달성\" 전망",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612225647i",
+      "published": "2026-12-22T15:28:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "하루 5억6000만건 쏟아진다…中 2000억번째 택배는 뭐길래",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122256327",
+      "published": "2026-12-22T15:25:06+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "관리비 빼도 1년 월세만 1140만원…'서울서 못 살겠다 ㅜㅜ'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122255487",
+      "published": "2026-12-22T15:06:59+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122136331",
       "published": "2026-12-21T17:57:58+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'듄3' 시사회 취소한 중국…\"달라이 라마 의상서 영감\" 문제 됐나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122137107",
-      "published": "2026-12-21T17:57:41+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 의회 65년 관행 깨졌다…국방수권법 연내 처리 불발",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122136341",
-      "published": "2026-12-21T17:57:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "두산에너빌리티 들썩…美 텍사스 발전소 수혜 기대감",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122135561",
-      "published": "2026-12-21T17:47:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "회사채 이어 CP 금리까지 치솟아",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122135771",
-      "published": "2026-12-21T17:42:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "LH, 서울 도심복합 신규 후보지 5곳 주민과 첫 간담회",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612213596i",
-      "published": "2026-12-21T17:31:01+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "1기 신도시 재정비 '탄력'…특별구역 9.9만가구",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122134821",
-      "published": "2026-12-21T17:16:00+09:00"
     }
   ]
 }
