@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-22T19:40+09:00",
+ "updated": "2026-12-22T20:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Top Google A.I. researcher on why he resigned: ‘A.I. Is going way too fast’",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2tvUmlLLUUwbDBQd01lNVdXemVhUHhzWURyWFRvczNpZWFJUGVBallLb0tFQnV1dW9OYkhldzJNSXBvRmRUTkFvQWppeF9DTTdjbFpsWUVfMDE0enFXbnVBY1VVZUwxdHhKbHljMG4yR2lNc3BoUE5RNnRFUXcxb2hyclg1MVRHU1lMSk9pcnRCY1BmRXpURDlTd0Npc2RZV2pDdVZabXJfRjNzdE5aWFc0bDRwb0NJQnhXVmhEUy0?oc=5",
-   "k": "구글의 최고 AI 연구원이 사임한 이유: 'AI가 너무 빠르게 발전하고 있다'"
-  },
-  {
-   "s": "CNN",
-   "t": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
-   "k": "분석: 러시아의 전투 손실은 충격적일 수 있습니다. 5년 간의 전쟁 끝에 푸틴이 흔들릴 거라고 기대하지 마라"
+   "t": "A very human problem is supercharging AI cyberattacks",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaEV0dlpGOE91UE16aGxMcDRzaVJhc3ZQRHp1cEhMV2Fyem04bENhTFJEQ3ZwdUpUdDViLW03VmUwYlR2eUxfSDJXRmxkV3BHVWJEWElmeG5PYXowVWx5SGZ5NEFNSmhPVFJsRXF5ajJ6OXhmU2ptQmh1amVqbG8?oc=5",
+   "k": "AI 사이버 공격을 더욱 강력하게 만드는 매우 인간적인 문제"
   },
   {
    "s": "BBC",
@@ -30,25 +24,25 @@
    "s": "CNBC",
    "t": "Chip stocks fall after House passes bill tightening AI export controls",
    "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "k": "ASML 주가, 하원이 AI 수출 통제 강화 법안을 통과시킨 후 3% 하락"
+   "k": "ASML, 미국 수출 규제로 반도체 부족 심화 및 중국의 자체 기계 생산 추진 가속화 우려"
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "UK living standards stagnated in last quarter as growth downgraded – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
-   "k": "영국 생활 수준, 성장률 하락으로 인해 지난 분기에 정체 – 비즈니스 라이브"
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
   },
   {
    "s": "MarketWatch",
-   "t": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
-   "u": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
-   "k": "골드만삭스의 경제팀은 대부분의 예측을 정확하게 맞췄지만, 고객의 지갑에 가장 중요한 부분은 틀렸습니다."
+   "t": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+   "u": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+   "k": "역사적 데이터를 통해 S&P 500 지수가 5월까지 8,500에 도달할 수 있다고 시사하는 이유, 톰 리(Tom Lee)의 분석"
   },
   {
    "s": "Moscow Times",
@@ -60,25 +54,25 @@
    "s": "TASS",
    "t": "Gold price down below $3,600 per troy ounce on Comex first since December 1",
    "u": "https://tass.com/economy/2239269",
-   "k": "12월 1일 이후 처음으로 코멕스(Comex)에서 금 가격이 트로이 온스당 $3,600 미만으로 하락했습니다."
+   "k": "12월 1일 이후 처음으로 코멕스(Comex)에서 금 가격이 트로이 온스당 3,600달러 아래로 하락했습니다."
   },
   {
    "s": "Al Jazeera",
    "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
    "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-   "k": "Anthropic, AI 오용을 방지하기 위해 Claude ‘헌장’ 업데이트"
+   "k": "Anthropic, AI 오용을 방지하기 위해 Claude '헌장' 업데이트"
   },
   {
    "s": "Arab News",
    "t": "AI could reshape where banks make money; market leadership positions will decide who keeps it: Bain & Company",
    "u": "https://www.arabnews.com/corporate-and-sponsored-content/ai-could-reshape-where-banks-make-money-market-leadership-positions-will-decide-who-keeps-it-bain-company-3017376",
-   "k": "AI는 은행이 수익을 창출하는 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지를 결정할 것입니다. - Bain & Company"
+   "k": "AI가 은행의 수익 창출 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지 결정할 것입니다. - Bain & Company"
   },
   {
    "s": "CNA",
    "t": "Indonesian court okays military officials in government jobs",
    "u": "https://www.channelnewsasia.com/asia/indonesia-court-okays-military-officials-in-government-jobs-6731766",
-   "k": "인도네시아 법원, 군 관계자의 정부 기관 취업 허용"
+   "k": "인도네시아 법원, 군 장교의 정부 기관 취업 허용"
   },
   {
    "s": "Straits Times",
@@ -96,7 +90,7 @@
    "s": "Euronews",
    "t": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
    "u": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-   "k": "독일 경제부 장관, \"독일 경제는 '훈련이 조금 부족한' 상태이지만 구조조정은 필요하지 않다\"고 밝힘"
+   "k": "독일 경제부 장관, \"독일 경제는 '훈련이 조금 부족'하지만 구조조정 사안은 아니다\"라고 밝힘"
   },
   {
    "s": "MercoPress",
@@ -112,27 +106,27 @@
   },
   {
    "s": "SCMP",
-   "t": "New World’s HK$24.9 billion debt rescue wins key backing – but shareholders face a dilemma",
-   "u": "https://www.scmp.com/business/companies/article/3378963/new-worlds-hk249-billion-debt-rescue-wins-key-backing-shareholders-face-dilemma",
-   "k": "뉴월드, 249억 홍콩달러 규모의 채무 구조조정 계획에 대한 핵심적인 지지 확보 – 하지만 주주들은 딜레마에 직면"
+   "t": "Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom",
+   "u": "https://www.scmp.com/business/china-business/article/3379017/hong-kongs-infrastructure-bond-issuance-rises-18-amid-northern-metropolis-boom",
+   "k": "노던 메트로폴리스 개발 호황에 힘입어 홍콩의 인프라 채권 발행액 18% 증가"
   },
   {
    "s": "Economic Times",
-   "t": "Gadkari's AI cameras to watch highways",
-   "u": "https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkaris-new-system-will-automatically-deduct-your-challan-as-rs-638-crore-plan-will-have-ai-cameras-to-monitor-traffic-across-2477-km-of-rajasthan-highways/articleshow/136946063.cms",
-   "k": "고속도로를 감시하는 가드카리의 AI 카메라"
+   "t": "BKC plans business hub above bullet train station",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-below-money-above-mumbai-plans-a-global-financial-hub-over-bkcs-underground-station/articleshow/136947918.cms",
+   "k": "BKC, 고속철도역 위에 비즈니스 허브 건설 계획"
   },
   {
    "s": "CNN",
-   "t": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
-   "k": "‘여러분을 실망시켰습니다’: Nvidia CEO, 이사회 및 규정 준수 감독 약속"
+   "t": "Top Google A.I. researcher on why he resigned: ‘A.I. Is going way too fast’",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2tvUmlLLUUwbDBQd01lNVdXemVhUHhzWURyWFRvczNpZWFJUGVBallLb0tFQnV1dW9OYkhldzJNSXBvRmRUTkFvQWppeF9DTTdjbFpsWUVfMDE0enFXbnVBY1VVZUwxdHhKbHljMG4yR2lNc3BoUE5RNnRFUXcxb2hyclg1MVRHU1lMSk9pcnRCY1BmRXpURDlTd0Npc2RZV2pDdVZabXJfRjNzdE5aWFc0bDRwb0NJQnhXVmhEUy0?oc=5",
+   "k": "구글의 최고 AI 연구원이 사임한 이유: ‘AI가 너무 빠르게 발전하고 있다’"
   },
   {
    "s": "CNN",
-   "t": "Speaker Johnson takes Jake Tapper on historic Capitol tour",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHBMbXVpak1NM1hsZ3ZIQjA0ZlcwYnVoU28wY0lIaVZnMEFtV0NxMktUR0QwQlRWQThvbnM0cTg3dnBucGVqN19Ea0RJZmtuay15SVl4RTBBQURGVzVuc3B3NHR6QTlwUWlHQWpaNktzRERSVmoyMXlUU2E3cjhCVm9BQTBYaE9IOFdQeHV2TUNRR00xblBvUmVwOA?oc=5",
-   "k": "존슨 하원의장이 제이크 태퍼를 데리고 역사적인 의사당 투어에 나섭니다."
+   "t": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
+   "k": "분석: 러시아의 전투 손실은 충격적일 수 있습니다. 5년 간의 전쟁 후, 푸틴이 흔들릴 것이라고 기대하지 마십시오."
   },
   {
    "s": "BBC",
@@ -150,25 +144,25 @@
    "s": "CNBC",
    "t": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
    "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "k": "북유럽 국가들의 '총력 방위' 모델 내부, 전 세계의 주목을 받다"
+   "k": "북유럽 국가들의 '총체적 방위' 모델 내부, 전 세계의 주목을 받으며"
   },
   {
    "s": "CNBC",
    "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "k": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
+   "k": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다."
   },
   {
    "s": "Guardian",
-   "t": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-   "u": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-   "k": "HMRC, 해커가 납세자 850만 명의 데이터를 훔친 사실을 알리지 못함"
+   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
-   "u": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "k": "35년 지기가 다른 사람들의 주택담보대출과 주택 가격에 집착하고 있습니다. 이제 이 우정을 끝낼 때가 된 걸까요?"
+   "t": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+   "u": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "k": "미국 의회가 '매치법(Match Act)'을 통과시킨 후 엔비디아와 ASML의 주가가 하락했습니다. 베이징이 공격을 자제할 수 있는 이유."
   },
   {
    "s": "Moscow Times",
@@ -180,7 +174,13 @@
    "s": "TASS",
    "t": "Meeting of Supreme Eurasian Economic Council to be held in narrow, extended formats",
    "u": "https://tass.com/economy/2239265",
-   "k": "유라시아경제연합 최고위원회 회의, 소규모 및 확대 형식으로 개최 예정"
+   "k": "유라시아경제연합 최고위원회가 소규모, 확대 형식으로 개최될 예정"
+  },
+  {
+   "s": "Arab News",
+   "t": "Saudi construction costs stabilize at 2.3% as monthly inflation eases",
+   "u": "https://www.arabnews.com/business/saudi-construction-costs-stabilize-at-23-as-monthly-inflation-eases-3017365",
+   "k": "월간 인플레이션이 완화되면서 사우디아라비아의 건설 비용이 2.3%로 안정화"
   }
  ]
 }
