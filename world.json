@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-22T20:26+09:00",
+ "updated": "2026-12-22T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDJVbXBhMUhJeUtmNk1WT01iRVB5TFlwazYzNzVQdEk5anJYdTg3VUMxYzMzaDBITUxxRXZ5bm90WUZEZDlKbjdGbzV0UnhVSXhSc3lfellRY1k4N3haQkRNQUxQZ2hscmhxeFVSMnpoTmlRdkJxZzk0YXNJdnM2U1JHMXdMUzg?oc=5",
-   "k": "식스 플래그(Six Flags)가 X2 롤러코스터와 관련된 부상에 대해 규제 당국에 통보하지 않음"
-  },
   {
    "s": "CNN",
    "t": "A very human problem is supercharging AI cyberattacks",
@@ -70,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "AI could reshape where banks make money; market leadership positions will decide who keeps it: Bain & Company",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/ai-could-reshape-where-banks-make-money-market-leadership-positions-will-decide-who-keeps-it-bain-company-3017376",
-   "k": "AI가 은행의 수익 창출 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지 결정할 것입니다. - Bain & Company"
+   "t": "Saudi Cabinet approves Citibank branch license, boosting banking sector",
+   "u": "https://www.arabnews.com/business/saudi-cabinet-approves-citibank-branch-license-boosting-banking-sector-3017390",
+   "k": "사우디아라비아 내각, 시티은행 지점 인가 승인으로 은행 부문 활성화"
   },
   {
    "s": "CNA",
@@ -121,6 +115,12 @@
    "t": "BKC plans business hub above bullet train station",
    "u": "https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-below-money-above-mumbai-plans-a-global-financial-hub-over-bkcs-underground-station/articleshow/136947918.cms",
    "k": "BKC, 고속철도역 위에 비즈니스 허브 건설 계획"
+  },
+  {
+   "s": "CNN",
+   "t": "Buffalo grocery store shooter convicted in federal racial hate crimes",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMTBLRVdYM0xYRVg1ZUxrRU9kM3BOSXhTeGtqY1ZpdmJ4b1NoeEZOTHQwUW5vY3VpNUVENmNjZHYtMmItODhNVERQMkdpdkRsWWtjbko1c3JyR0pVX056SnRiTE1IeXRfb1czYWQzZndCVEVLWTVoQnhzcFlmd3ZVQzIwUDVnVTVId3ZSQlFvbGZydVFqV09LVmE1UXc1MHpKN1JaYWIxT2l4eTlWR2JvMEEyS2t4ZjQ?oc=5",
+   "k": "버펄로 식료품점 총격범, 연방 인종 혐오 범죄로 유죄 판결"
   },
   {
    "s": "CNN",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi construction costs stabilize at 2.3% as monthly inflation eases",
-   "u": "https://www.arabnews.com/business/saudi-construction-costs-stabilize-at-23-as-monthly-inflation-eases-3017365",
-   "k": "월간 인플레이션이 완화되면서 사우디아라비아의 건설 비용이 2.3%로 안정화"
+   "t": "AI could reshape where banks make money; market leadership positions will decide who keeps it: Bain & Company",
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/ai-could-reshape-where-banks-make-money-market-leadership-positions-will-decide-who-keeps-it-bain-company-3017376",
+   "k": "AI가 은행의 수익 창출 방식을 바꿀 수 있습니다. 시장 선도적 지위가 누가 수익을 유지할지 결정할 것입니다. - Bain & Company"
   }
  ]
 }
