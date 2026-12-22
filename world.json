@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-23T00:38+09:00",
+ "updated": "2026-12-23T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Americans have a secret shopping weapon: AI agents",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
-   "k": "미국인들의 쇼핑 비밀 병기: AI 에이전트"
+   "k": "미국인들은 쇼핑의 비밀 무기를 가지고 있습니다. 바로 AI 에이전트입니다."
   },
   {
    "s": "BBC",
    "t": "Festive 1p supermarket veg sale causes farmer fury",
    "u": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
-   "k": "연말연시 슈퍼마켓 채소 1p 세일로 농민들 분노"
+   "k": "연말연시 1p 슈퍼마켓 채소 세일이 농민들의 분노를 불러일으키다"
   },
   {
    "s": "BBC",
@@ -24,19 +24,19 @@
    "s": "CNBC",
    "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "k": "투자자들이 주요 인플레이션 지표를 주시하는 가운데 10년물 수익률은 5%를 상회하는 수준을 유지"
+   "k": "투자자들이 주요 인플레이션 지표를 주시하는 가운데 10년물 국채 수익률은 5%를 상회하는 수준을 유지"
   },
   {
    "s": "CNBC",
    "t": "Christmas tree indicator points to cautious consumer spending",
    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
+   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
   },
   {
    "s": "Guardian",
-   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-   "k": "EU와 영국, 서로의 전기차 수출에 대한 관세 부과 중단에 합의"
+   "t": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+   "u": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+   "k": "미 하원, 트럼프 대통령을 강력히 비난하며 수출 통제 법안을 만장일치로 통과시켰다."
   },
   {
    "s": "MarketWatch",
@@ -48,19 +48,19 @@
    "s": "Moscow Times",
    "t": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
    "u": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
-   "k": "나비울리나 총재의 임기 논쟁에 앞서 중앙은행 부총재 사임"
+   "k": "나비울리나 총재 임기 논쟁에 앞서 중앙은행 부총재 사임"
   },
   {
    "s": "TASS",
    "t": "Launch of establishing free trade zone with Pakistan to be greenlighted at EAEU summit",
    "u": "https://tass.com/economy/2239533",
-   "k": "파키스탄과의 자유무역지대 설립 개시, 유라시아경제연합(EAEU) 정상회의에서 승인될 예정"
+   "k": "파키스탄과의 자유무역지대 설립 개시, 유라시아경제연합(EAEU) 정상회의에서 승인 예정"
   },
   {
    "s": "Al Jazeera",
    "t": "Iran undergoes another shutdown amid energy woes, flu outbreak",
    "u": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
-   "k": "에너지난과 독감 유행으로 또다시 봉쇄 조치 시행 중인 이란"
+   "k": "이란, 에너지난과 독감 유행으로 또다시 봉쇄 조치 시행"
   },
   {
    "s": "Arab News",
@@ -72,7 +72,7 @@
    "s": "CNA",
    "t": "White House AI task force says US already has laws to protect Americans",
    "u": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
-   "k": "백악관 AI 태스크포스, 미국은 이미 미국인을 보호하기 위한 법률을 갖추고 있다고 밝혀"
+   "k": "백악관 AI 태스크포스, 미국은 이미 미국인을 보호하는 법률을 갖추고 있다고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -93,12 +93,6 @@
    "k": "'세계 최초의 부유식 데이터 센터 중 하나'가 2027년 노르웨이 연안에서 가동될 예정입니다."
   },
   {
-   "s": "MercoPress",
-   "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
-   "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "China in talks to help US$20-billion financing for Argentina LNG",
    "u": "https://www.batimes.com.ar/news/economy/china-in-talks-to-help-us20-billion-financing-for-argentina-lng.phtml",
@@ -108,7 +102,7 @@
    "s": "SCMP",
    "t": "Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom",
    "u": "https://www.scmp.com/business/china-business/article/3379017/hong-kongs-infrastructure-bond-issuance-rises-18-amid-northern-metropolis-boom",
-   "k": "노던 메트로폴리스 개발 호황에 힘입어 홍콩의 인프라 채권 발행액 18% 증가"
+   "k": "북부 메트로폴리스 붐 속 홍콩의 인프라 채권 발행 18% 증가"
   },
   {
    "s": "Economic Times",
@@ -126,7 +120,7 @@
    "s": "CNN",
    "t": "Death toll from Serbia’s explosives factory blasts climbs to 20",
    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
-   "k": "세르비아 폭발물 공장 폭발 사고 사망자 수가 20명으로 증가"
+   "k": "세르비아 폭발물 공장 폭발로 인한 사망자 수가 20명으로 증가"
   },
   {
    "s": "BBC",
@@ -138,13 +132,13 @@
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "u": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "k": "듄스데이(Dunesday)가 도래했습니다. '어벤져스: 둠스데이'와 '듄: 파트 3'이 박스오피스 기록을 경신했습니다."
+   "t": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
+   "u": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+   "k": "워터스톤스(Waterstones) 소유주, 뷰(Vue) 영화관 체인에 15억 파운드 인수 제안을 고려 중인 것으로 알려짐"
   },
   {
    "s": "MarketWatch",
@@ -181,6 +175,12 @@
    "t": "Sri Lanka to crack down on visa overstays, illegal tourism business",
    "u": "https://www.channelnewsasia.com/asia/sri-lanka-tourism-crack-down-visa-overstays-cybercrime-6732106",
    "k": "스리랑카, 비자 초과 체류 및 불법 관광 사업 단속 강화"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Firm uses AI to enhance diamond photo in legal dispute, but court gives image no weight",
+   "u": "https://www.straitstimes.com/business/firm-uses-ai-to-enhance-diamond-photo-in-legal-dispute-but-court-gives-image-no-weight",
+   "k": "한 기업이 법적 분쟁에서 다이아몬드 사진을 보정하기 위해 AI를 사용했지만, 법원은 해당 사진에 아무런 비중을 두지 않았습니다."
   }
  ]
 }
