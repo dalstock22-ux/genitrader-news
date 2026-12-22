@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:07+09:00",
+ "updated": "2026-12-22T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "Speaker Johnson takes Jake Tapper on historic Capitol tour",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHBMbXVpak1NM1hsZ3ZIQjA0ZlcwYnVoU28wY0lIaVZnMEFtV0NxMktUR0QwQlRWQThvbnM0cTg3dnBucGVqN19Ea0RJZmtuay15SVl4RTBBQURGVzVuc3B3NHR6QTlwUWlHQWpaNktzRERSVmoyMXlUU2E3cjhCVm9BQTBYaE9IOFdQeHV2TUNRR00xblBvUmVwOA?oc=5",
-   "k": "존슨 하원의장이 제이크 태퍼를 역사적인 국회의사당 투어에 초대하다"
+   "t": "Speaker Mike Johnson on the ‘marquee achievement’ under his leadership",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5",
+   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대해 이야기합니다."
   },
   {
    "s": "BBC",
@@ -82,21 +82,27 @@
   },
   {
    "s": "Straits Times",
-   "t": "Inflation, AI and debt will test central bankers' mettle in 2027",
-   "u": "https://www.straitstimes.com/business/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027",
-   "k": "2027년, 인플레이션, AI, 부채가 중앙은행 총재들의 역량을 시험할 것입니다."
+   "t": "Pop Mart ramps up global expansion with New York store",
+   "u": "https://www.straitstimes.com/business/pop-mart-ramps-up-global-expansion-with-new-york-store",
+   "k": "Pop Mart, 뉴욕 매장 개점으로 글로벌 확장 가속화"
   },
   {
    "s": "Bangkok Post",
-   "t": "Dusit Central Park eyes sale of all units",
-   "u": "https://www.bangkokpost.com/business/general/3376519/dusit-central-park-eyes-sale-of-all-units",
-   "k": "두싯 센트럴 파크, 모든 유닛 매각 추진"
+   "t": "Hospital pioneers Continuum of Care model for 360° chronic disease management",
+   "u": "https://www.bangkokpost.com/business/general/3374751/hospital-pioneers-continuum-of-care-model-for-360-chronic-disease-management",
+   "k": "만성 질환 관리를 위한 360° 연속 치료 모델을 개척하는 병원"
   },
   {
    "s": "Euronews",
    "t": "US Farm Bill lets American producers use Italian DOP names as generic brands",
    "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands",
    "k": "미국 농업법(Farm Bill)에 따라 미국 생산자가 이탈리아 DOP 명칭을 일반 브랜드로 사용할 수 있음"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Falklands MLA says Argentina seeks to undermine islands' trade links with Chile",
+   "u": "https://en.mercopress.com/2026/12/22/falklands-mla-says-argentina-seeks-to-undermine-islands-trade-links-with-chile?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "포클랜드 MLA, 아르헨티나가 포클랜드 제도의 칠레와의 무역 관계를 약화시키려 한다고 밝혀"
   },
   {
    "s": "Buenos Aires Times",
@@ -124,9 +130,9 @@
   },
   {
    "s": "CNN",
-   "t": "Speaker Mike Johnson on the ‘marquee achievement’ under his leadership",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm85bzhFVHgwTEVNNmZKVWtTUHY1ZmRUS2RGMV9ENkpRaEw2UnUtakpxZFRBWFRHQXZkMnZBdnhYRnd1ZFZjNHItRHpMN1RhQklzcGJHTl93VTFpNHl6bHFJcGFxaXZnUi1sTUUwRlhmQzgwTnNwM2FnRThNd280NUdGNHJ4X29Nai1lT2liUFZQc0daZnNiYTN5dWRGQlNYbDBveWtUUkgxMUJMX1g5eGI5Y3NBLTFjMmw2aHNKRGpHWGdx?oc=5",
-   "k": "마이크 존슨 하원의장이 이끄는 하원에서 이룬 '획기적인 성과'에 대해 이야기합니다."
+   "t": "Top Google A.I. researcher on why he resigned: ‘A.I. Is going way too fast’",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2tvUmlLLUUwbDBQd01lNVdXemVhUHhzWURyWFRvczNpZWFJUGVBallLb0tFQnV1dW9OYkhldzJNSXBvRmRUTkFvQWppeF9DTTdjbFpsWUVfMDE0enFXbnVBY1VVZUwxdHhKbHljMG4yR2lNc3BoUE5RNnRFUXcxb2hyclg1MVRHU1lMSk9pcnRCY1BmRXpURDlTd0Npc2RZV2pDdVZabXJfRjNzdE5aWFc0bDRwb0NJQnhXVmhEUy0?oc=5",
+   "k": "구글의 최고 AI 연구원이 사임한 이유: ‘AI가 너무 빠르게 발전하고 있다’"
   },
   {
    "s": "BBC",
@@ -175,12 +181,6 @@
    "t": "2 SpaceX shares arrive in millions of Trump Accounts for children",
    "u": "https://www.arabnews.com/world/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children-3017355",
    "k": "SpaceX 주식 2주가 트럼프 자녀들의 계좌에 수백만 달러로 입금되었습니다."
-  },
-  {
-   "s": "CNA",
-   "t": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
-   "u": "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336",
-   "k": "FT 보도에 따르면, Anthropic은 내년 여름까지 자체 개선형 AI가 등장할 것으로 예상한다고 합니다."
   }
  ]
 }
