@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-23T20:40+09:00",
+ "updated": "2026-12-23T21:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Meet the ‘exclusive senior adviser’ behind Melania Trump’s second-term rebrand",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTA0cEhyTUFtdmNsQUhBUHFoTnRNLUxGel9ZcnFUY3ZPdGN0MFZodHdpNV9OUzJKWkhSXzh1aW1JX0ZRWnBiU1FwX1JJU1pOU0IxX0dyRjFIODZkNWo4VEM4VGhzaWRRUGRHa2pCMEI1WndIYi1QZUUwT2k2WGtKbDdmVHk2UQ?oc=5",
+   "k": "멜라니아 트럼프의 두 번째 임기 리브랜딩을 이끈 '전담 수석 고문'을 만나보세요"
+  },
   {
    "s": "CNN",
    "t": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
@@ -12,49 +18,49 @@
    "s": "BBC",
    "t": "Pet owners given more information on vet costs as reforms kick in",
    "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-   "k": "개혁이 시작되면서 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
+   "k": "개혁이 시행됨에 따라 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
   },
   {
    "s": "BBC",
    "t": "Houthis and Yemen government trade blame after strike kills 17",
    "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-   "k": "공습으로 17명이 사망한 후 후티 반군과 예멘 정부가 서로 비난을 주고받다"
+   "k": "공습으로 17명 사망한 후 후티 반군과 예멘 정부, 서로에게 책임 전가"
   },
   {
    "s": "CNBC",
-   "t": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "u": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "k": "올해 S&P 500의 최대 승자는 AI 기업이 아닙니다. 여기서부터 거래하는 방법"
+   "t": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "u": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+   "k": "새로운 계열의 약물이 흔한 혈액암 치료의 판도를 바꿀 수 있습니다. J&J가 선두를 달리고 있습니다."
   },
   {
    "s": "CNBC",
    "t": "Christmas tree indicator points to cautious consumer spending",
    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
+   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
   },
   {
    "s": "Guardian",
-   "t": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-   "k": "트럼프 대통령이 이란 공격에 대한 '즉각적인 계획은 없다'고 발언한 후 유가가 하락하고 싼타 랠리가 런던 증시의 주가를 상승시켰습니다 – 비즈니스 라이브"
+   "t": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+   "u": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+   "k": "트럼프 대통령은 미국 인구 감소가 '큰 승리'라고 말하지만, 이는 일자리 측면에서는 나쁜 소식입니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-   "u": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-   "k": "트럼프 전 대통령은 만장일치로 통과된 반도체 수출 법안이 '대규모 무역 전쟁'을 촉발할 수 있다고 경고합니다. 그가 여전히 법안 통과를 저지할 수 있는 방법은 다음과 같습니다."
+   "t": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+   "u": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+   "k": "S&P 500의 상승세가 꺾였습니다. 309개 종목이 다른 이야기를 들려주는 이유를 알아보겠습니다."
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia has recorded first attempts to steal citizens' funds in digital rubles",
-   "u": "https://tass.com/economy/2239977",
-   "k": "러시아 중앙은행, 시민들의 디지털 루블 자금을 탈취하려는 첫 시도 포착"
+   "t": "Moscow mayor reports city's birth rate above national average",
+   "u": "https://tass.com/politics/2240005",
+   "k": "모스크바 시장, 도시 출산율이 전국 평균을 웃돈다고 밝혀"
   },
   {
    "s": "Arab News",
@@ -64,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "China fines two Japanese firms over gallium exports",
-   "u": "https://www.channelnewsasia.com/east-asia/china-fines-two-japanese-firms-over-gallium-exports-6734076",
-   "k": "중국, 갈륨 수출과 관련해 일본 기업 2곳에 벌금 부과"
+   "t": "Cathay Pacific cuts fuel surcharges for second time in Dec as jet fuel prices ease",
+   "u": "https://www.channelnewsasia.com/east-asia/cathay-pacific-cuts-fuel-surcharges-second-time-in-dec-jet-fuel-prices-ease-6734156",
+   "k": "캐세이패시픽, 항공유 가격 하락에 따라 12월 들어 두 번째로 유류 할증료 인하"
   },
   {
    "s": "Straits Times",
@@ -84,37 +90,31 @@
    "s": "Euronews",
    "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
    "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈 해협을 장악하려고 할 것이라고 합니다."
+   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
   },
   {
    "s": "MercoPress",
    "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
    "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 이사로 임명"
+   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
    "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
-   "k": "의회, 주요 AI 및 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
+   "k": "의회, 주요 AI, 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
   },
   {
    "s": "SCMP",
    "t": "Citadel Securities CEO leads donors for US$25 million safety fund after Jacky Liang death",
    "u": "https://www.scmp.com/business/article/3379151/citadel-securities-ceo-leads-donors-us25-million-safety-fund-after-jacky-liang-death",
-   "k": "시타델 시큐리티스(Citadel Securities) CEO, 재키 리앙(Jacky Liang) 사망 후 2,500만 달러 규모의 안전 기금 마련을 위한 기부자 모금 주도"
+   "k": "시타델 시큐리티스 CEO, 재키 렁 사망 후 2,500만 달러 규모의 안전 기금 기부자 이끌어"
   },
   {
    "s": "Economic Times",
-   "t": "Bank of India, Canara Bank: January 2027 changes",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/bank-of-india-canara-bank-customers-check-new-changes-and-banking-rules-from-january-2027/articleshow/136973496.cms",
-   "k": "Bank of India, Canara Bank: 2027년 1월 변경 사항"
-  },
-  {
-   "s": "CNN",
-   "t": "Greece gets ready for its ‘Emily in Paris’ moment",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvVUozZVZxeGl0cUJEeWtSRzMtYjRCb1VBSTdnZ1NLZ1NidUttOHVYbl9QSHNISndWOWx3ZlhZcWdaWEtRZUZkMjVWMmNNeWJyU0luTm9iUDRTeEc2SnV2OC0tNGNFZk5tN2tvRW9uV2VVY0l4S0o5YnR3WnBuX1k?oc=5",
-   "k": "그리스, '에밀리, 파리에 가다'의 순간을 맞이할 준비를 하다"
+   "t": "Tax notice for cash, property, rent cancelled due to…",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/rs-27-lakh-cash-deposit-rs-1-2-lakh-mobile-tower-rent-and-property-sale-triggered-income-tax-notice-after-taxpayer-fights-back-itat-chandigarh-quashes-notice-for-this-technical-reason/articleshow/136980542.cms",
+   "k": "다음 사유로 현금, 부동산, 임대료에 대한 납세 고지서가 취소되었습니다."
   },
   {
    "s": "CNN",
@@ -126,61 +126,61 @@
    "s": "BBC",
    "t": "Why new US chip controls will be all but impossible to enforce",
    "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-   "k": "미국의 새로운 반도체 규제가 거의 불가능한 이유"
+   "k": "미국의 새로운 반도체 규제를 시행하기가 거의 불가능한 이유"
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields are little changed ahead of PCE inflation data",
-   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
+   "t": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "u": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "k": "OpenAI, Anthropic, Meta가 사용자 유치 경쟁을 벌이면서 AI가 음성 시대로 진입하다"
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-   "u": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-   "k": "트럼프 대통령은 미국 인구 감소가 '큰 승리'라고 말하지만, 이는 일자리 측면에서는 나쁜 소식입니다."
+   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
   },
   {
    "s": "MarketWatch",
-   "t": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-   "u": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-   "k": "연준의 모든 결정일을 제외하면 S&P 500 지수는 3,290에 거래될 것입니다."
+   "t": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+   "u": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+   "k": "미국 최대 전력망 운영사, AI 수요가 신규 공급을 2배 초과하면서 다시 전력 목표 달성 실패"
   },
   {
    "s": "Moscow Times",
    "t": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
    "u": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
-   "k": "나비울리나 총재 임기 논쟁에 앞서 중앙은행 부총재 사임"
+   "k": "나비울리나 총재의 임기 논쟁에 앞서 중앙은행 부총재 사임"
   },
   {
    "s": "TASS",
-   "t": "OPEC+ countries continue consultations on assessing production capacities — Novak",
-   "u": "https://tass.com/economy/2239929",
-   "k": "OPEC+ 회원국, 생산 능력 평가에 대한 협의 계속 — 노박 장관"
+   "t": "Bank of Russia has recorded first attempts to steal citizens' funds in digital rubles",
+   "u": "https://tass.com/economy/2239977",
+   "k": "러시아 중앙은행, 디지털 루블을 이용한 시민 자금 탈취 시도 최초 포착"
   },
   {
    "s": "Arab News",
    "t": "Oman’s economy grows 5.1% in Q3 as oil sector expands",
    "u": "https://www.arabnews.com/business/omans-economy-grows-51-in-q3-as-oil-sector-expands-3017500",
-   "k": "오만 경제, 석유 부문 확대에 힘입어 3분기 5.1% 성장"
+   "k": "오만 경제, 석유 부문 성장으로 3분기 5.1% 성장"
   },
   {
    "s": "CNA",
-   "t": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
-   "u": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116",
-   "k": "캐나다 정부가 소비자들에게 현금을 보유하라고 권고하는 가운데, 캐나다 은행들이 사이버 공격 방어에 힘을 쏟고 있습니다."
+   "t": "China fines two Japanese firms over gallium exports",
+   "u": "https://www.channelnewsasia.com/east-asia/china-fines-two-japanese-firms-over-gallium-exports-6734076",
+   "k": "중국, 갈륨 수출과 관련해 일본 기업 2곳에 과징금 부과"
   },
   {
    "s": "Straits Times",
    "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
    "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
-   "k": "일본의 다음 회계연도 신규 정부 부채는 다카이치 장관의 공약에 따라 총 3,180억 달러에 이를 전망이다."
+   "k": "일본의 내년도 신규 국채 발행액은 다카이치 후보의 공약과 마찬가지로 총 3,180억 달러에 달할 전망이다."
   }
  ]
 }
