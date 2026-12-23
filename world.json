@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:08+09:00",
+ "updated": "2026-12-23T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "Greece gets ready for its ‘Emily in Paris’ moment",
    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvVUozZVZxeGl0cUJEeWtSRzMtYjRCb1VBSTdnZ1NLZ1NidUttOHVYbl9QSHNISndWOWx3ZlhZcWdaWEtRZUZkMjVWMmNNeWJyU0luTm9iUDRTeEc2SnV2OC0tNGNFZk5tN2tvRW9uV2VVY0l4S0o5YnR3WnBuX1k?oc=5",
    "k": "그리스, '에밀리, 파리에 가다'의 순간을 맞이할 준비를 하다"
-  },
-  {
-   "s": "CNN",
-   "t": "Trump’s bid for a new ‘win’ puts Cuba in a dicey spot",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXFCZFZrTGEtQkNZVklnd05GT1V5ZXR1VUNTWHIxRk5xaDg4U1RSRVhHbWV6b1RKbnQ4cG1YVEhKc3FUQTAwZ3l3cjZlbWNvX1JVMDNtNlZLSnhIN2lNYjc1dmhyd2ktdURBYTljQW1pWDZ0ekkxenR4cEt5MEN5VHBkTQ?oc=5",
-   "k": "트럼프의 새로운 '승리'를 위한 시도가 쿠바를 위험한 상황에 빠뜨리다"
   },
   {
    "s": "BBC",
@@ -57,12 +51,6 @@
    "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
-   "s": "TASS",
-   "t": "Russian stocks up as main trading session opens",
-   "u": "https://tass.com/economy/2239749",
-   "k": "러시아 증시, 주식 거래 시간 개장과 함께 상승"
-  },
-  {
    "s": "Al Jazeera",
    "t": "Anthropic’s safety controls cannot stop rogue AI, report finds",
    "u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
@@ -76,13 +64,13 @@
   },
   {
    "s": "CNA",
-   "t": "Thai central bank keeps key interest rate unchanged",
-   "u": "https://www.channelnewsasia.com/business/thai-central-bank-keeps-key-interest-rate-unchanged-6733701",
-   "k": "태국 중앙은행, 기준금리 동결"
+   "t": "Category B COE premiums plunge 30% in last bidding exercise of 2026; prices fall across most categories",
+   "u": "https://www.channelnewsasia.com/singapore/coe-premiums-bidding-dec-23-6733026",
+   "k": "2026년 마지막 입찰에서 B등급 COE 보험료가 30% 급락했으며, 대부분의 등급에서 가격이 하락했습니다."
   },
   {
    "s": "Straits Times",
-   "t": "Japan’s new government debt for next fiscal year will total $318b, in line with Takaichi’s pledge",
+   "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
    "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
    "k": "일본의 내년도 신규 국채 발행액은 다카이치 후보의 공약과 마찬가지로 총 3,180억 달러에 달할 전망이다."
   },
@@ -129,6 +117,12 @@
    "k": "트럼프 대통령, 이스라엘 신임 총리와의 회담 후 \"이란에 대한 즉각적인 계획은 없다\"고 밝혀"
   },
   {
+   "s": "CNN",
+   "t": "Clint Eastwood, legendary actor and director, dead at 96",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHB3QUl3dTRKVUxMdkk4SktVbmoyUGZtU25uNFFReDEzUmNhTjNqa1VadXE0NGtRTktyU3lkTWRkQnB1eXZ4ME1lX25PMlZoTl84NVNpdTJRVkdxd2JCb1BoR0hxbDNFVncwQnJ1N1RDdGhvdmk2YjJIZmxsc1Uta2pqeFlIUnZZZjZNQmpwT3VVYmlXLUVvNFB4OA?oc=5",
+   "k": "전설적인 배우이자 감독인 클린트 이스트우드, 향년 96세로 별세"
+  },
+  {
    "s": "BBC",
    "t": "Why TV prices are beating inflation",
    "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
@@ -171,16 +165,22 @@
    "k": "나비울리나 총재의 임기 논쟁에 앞서 중앙은행 부총재 사임"
   },
   {
-   "s": "TASS",
-   "t": "IMF enables disbursement of $1.6 billion to Ukraine",
-   "u": "https://tass.com/economy/2239693",
-   "k": "IMF, 우크라이나에 16억 달러 지원 결정"
-  },
-  {
    "s": "Al Jazeera",
    "t": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
    "u": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
    "k": "IMF, 세네갈에 20억 달러 대출 승인... 올림픽 근로자들은 임금 지급을 기다리는 중"
+  },
+  {
+   "s": "Arab News",
+   "t": "Saudi Fashion Commission’s annual report highlights industry growth",
+   "u": "https://www.arabnews.com/lifestyle/saudi-fashion-commissions-annual-report-highlights-industry-growth-3017484",
+   "k": "사우디아라비아 패션 위원회의 연례 보고서, 업계 성장 강조"
+  },
+  {
+   "s": "CNA",
+   "t": "Thai central bank keeps key interest rate unchanged",
+   "u": "https://www.channelnewsasia.com/business/thai-central-bank-keeps-key-interest-rate-unchanged-6733701",
+   "k": "태국 중앙은행, 기준금리 동결"
   }
  ]
 }
