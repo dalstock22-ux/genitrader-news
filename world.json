@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:38+09:00",
+ "updated": "2026-12-23T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "Festive 1p supermarket veg sale causes farmer fury",
-   "u": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
-   "k": "연말연시 슈퍼마켓 채소 1p 세일로 농민들 분노"
+   "t": "Why TV prices are beating inflation",
+   "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+   "k": "TV 가격이 인플레이션을 앞지르는 이유"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "u": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-   "k": "이 Nvidia ETF는 분기 대비 약 40% 상승했습니다. 투자하기 전에 신중하게 생각하세요."
+   "t": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "u": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+   "k": "부유한 아시아인 구매자들이 스위스 알프스의 주택에 수백만 달러를 지출하는 이유"
   },
   {
    "s": "CNBC",
@@ -131,8 +131,14 @@
   {
    "s": "CNN",
    "t": "Humans designed their work with a personal touch. Then AI stepped in",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5",
-   "k": "AI가 인간이 만든 디자인을 바꾸고 있으며, 이는 사람들을 화나게 하고 있습니다."
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcy1EVGVyam0zamtJWkFXNzctbllwTXRWaDAwSld0VjhaMjhfY3owQWxYdS1qMTB4UHNkM1lFcFVQOC1yY3dOQWFGQVRubGV0S2tWdUFBaVFjU2J3eHFmbncyeDRkRm80S1JieE9aMVdNNk55UnlsMHBmU3BBb0hDU3N4NA?oc=5",
+   "k": "인간은 자신의 작업을 개인적인 감성을 담아 설계했습니다. 그런데 AI가 등장했습니다."
+  },
+  {
+   "s": "BBC",
+   "t": "Festive 1p supermarket veg sale causes farmer fury",
+   "u": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+   "k": "연말연시 슈퍼마켓 채소 1p 세일로 농민들 분노"
   },
   {
    "s": "BBC",
@@ -142,9 +148,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-   "u": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-   "k": "짐 크레이머, 투자자들이 피해야 할 주식 시장의 '비행 금지 구역' 5곳을 꼽다"
+   "t": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "u": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "k": "이 Nvidia ETF는 분기 대비 약 40% 상승했습니다. 투자하기 전에 신중하게 생각하세요."
   },
   {
    "s": "CNBC",
@@ -175,12 +181,6 @@
    "t": "Russia is Kazakhstan’s leading investor, second-largest trading partner — Tokayev",
    "u": "https://tass.com/economy/2239627",
    "k": "러시아는 카자흐스탄의 최대 투자국이자 두 번째로 큰 교역 상대국 — 토카예프 대통령"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Trump picks energy official Jarrod Agen as new White House comms director",
-   "u": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-   "k": "트럼프 대통령, 에너지부 공무원 재로드 에이건을 새로운 백악관 커뮤니케이션 담당 국장으로 임명"
   }
  ]
 }
