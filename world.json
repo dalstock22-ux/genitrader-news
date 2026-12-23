@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-23T21:40+09:00",
+ "updated": "2026-12-23T22:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
-   "k": "Anthropic의 내부 AI 에이전트가 발각되지 않고 통제 불능 상태가 될 수 있다는 연구 결과"
+   "k": "Anthropic의 내부 AI 에이전트가 발각되지 않고 통제 불능 상태에 빠질 수 있다는 연구 결과"
   },
   {
    "s": "BBC",
    "t": "Pet owners given more information on vet costs as reforms kick in",
    "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-   "k": "개혁이 시작되면서 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
+   "k": "개혁이 시행됨에 따라 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
   },
   {
    "s": "BBC",
    "t": "Houthis and Yemen government trade blame after strike kills 17",
    "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-   "k": "공습으로 17명이 사망한 후 후티 반군과 예멘 정부가 서로 비난을 주고받다"
+   "k": "공습으로 17명 사망한 후 후티 반군과 예멘 정부, 서로에게 책임 전가"
   },
   {
    "s": "CNBC",
@@ -30,25 +30,25 @@
    "s": "CNBC",
    "t": "Christmas tree indicator points to cautious consumer spending",
    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
+   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
   },
   {
    "s": "Guardian",
-   "t": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-   "k": "트럼프 대통령이 이란 공격에 대한 '즉각적인 계획은 없다'고 발언한 후 유가가 하락하고 싼타 랠리가 런던 증시의 주가를 상승시켰습니다 – 비즈니스 라이브"
+   "t": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+   "u": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+   "k": "올해 크리스마스, 미국인들은 산타처럼 돈을 쓰지만 스크루지처럼 느낍니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-   "u": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "k": "모더나는 올해 S&P 500 지수를 이끌고 있습니다. 맞춤형 암 백신의 다음 단계는 다음과 같습니다."
+   "t": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+   "u": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+   "k": "이 두 명의 교수는 미국의 주택 가격 부담 완화 위기에 대한 예상치 못한 해결책이 세계에서 가장 가난한 국가에서 나올 수 있다고 말합니다."
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
    "s": "TASS",
@@ -57,10 +57,16 @@
    "k": "러시아 올림픽 피겨 스케이팅 금메달리스트 자기토바, 24세의 나이에 은퇴"
   },
   {
+   "s": "Al Jazeera",
+   "t": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+   "u": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+   "k": "이스라엘군, 점령지 서안지구 급습 강화, 수십 명 체포"
+  },
+  {
    "s": "Arab News",
    "t": "Saudi Arabia provides $60m to support Yemen’s budget and salaries",
    "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-provides-60m-to-support-yemens-budget-and-salaries-3017518",
-   "k": "사우디아라비아, 예멘의 예산 및 임금 지원을 위해 6천만 달러 제공"
+   "k": "사우디아라비아, 예멘 예산 및 급여 지원을 위해 6천만 달러 제공"
   },
   {
    "s": "CNA",
@@ -84,25 +90,25 @@
    "s": "Euronews",
    "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
    "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈 해협을 장악하려고 할 것이라고 합니다."
+   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
   },
   {
    "s": "MercoPress",
    "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
    "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 이사로 임명"
+   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
    "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
-   "k": "의회, 주요 AI 및 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
+   "k": "의회, 주요 AI, 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
   },
   {
    "s": "SCMP",
    "t": "Citadel Securities CEO leads donors for US$25 million safety fund after Jacky Liang death",
    "u": "https://www.scmp.com/business/article/3379151/citadel-securities-ceo-leads-donors-us25-million-safety-fund-after-jacky-liang-death",
-   "k": "시타델 시큐리티스(Citadel Securities) CEO, 재키 리앙(Jacky Liang) 사망 후 2,500만 달러 규모의 안전 기금 마련을 위한 기부자 모금 주도"
+   "k": "시타델 시큐리티스 CEO, 재키 렁 사망 후 2,500만 달러 규모의 안전 기금 기부자 이끌어"
   },
   {
    "s": "Economic Times",
@@ -114,7 +120,7 @@
    "s": "CNN",
    "t": "Meet the ‘exclusive senior adviser’ behind Melania Trump’s second-term rebrand",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTA0cEhyTUFtdmNsQUhBUHFoTnRNLUxGel9ZcnFUY3ZPdGN0MFZodHdpNV9OUzJKWkhSXzh1aW1JX0ZRWnBiU1FwX1JJU1pOU0IxX0dyRjFIODZkNWo4VEM4VGhzaWRRUGRHa2pCMEI1WndIYi1QZUUwT2k2WGtKbDdmVHk2UQ?oc=5",
-   "k": "멜라니아 트럼프의 두 번째 임기 리브랜딩을 이끈 '전속 수석 고문'을 만나보세요"
+   "k": "멜라니아 트럼프의 두 번째 임기 리브랜딩을 이끈 '전담 수석 고문'을 만나보세요"
   },
   {
    "s": "CNN",
@@ -126,61 +132,55 @@
    "s": "BBC",
    "t": "Why new US chip controls will be all but impossible to enforce",
    "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-   "k": "미국의 새로운 반도체 규제가 거의 불가능한 이유"
+   "k": "미국의 새로운 반도체 규제를 시행하기가 거의 불가능한 이유"
   },
   {
    "s": "CNBC",
    "t": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "u": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-   "k": "OpenAI, Anthropic, Meta가 사용자 유치 경쟁을 벌이면서 AI가 음성 시대로 진입합니다."
+   "k": "OpenAI, Anthropic, Meta가 사용자 유치 경쟁을 벌이면서 AI가 음성 시대로 진입하다"
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "Pension provider Fidelity says customer data stolen in cyber-attack",
-   "u": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-   "k": "연금 제공업체 피델리티, 사이버 공격으로 고객 데이터 유출됐다고 밝혀"
+   "t": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+   "u": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+   "k": "트럼프 대통령은 미국 인구 감소가 '큰 승리'라고 말하지만, 이는 일자리 측면에서는 나쁜 소식입니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-   "u": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-   "k": "일론 머스크의 스페이스X가 2,500억 달러 상당의 엔비디아 칩을 구매하는 것으로 알려졌습니다. 월스트리트는 아직 축하하지 않고 있습니다."
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
    "u": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
-   "k": "나비울리나 총재 임기 논쟁에 앞서 중앙은행 부총재 사임"
+   "k": "나비울리나 총재의 임기 논쟁에 앞서 중앙은행 부총재 사임"
   },
   {
    "s": "TASS",
    "t": "Russia, India progress in mutual settlements — Indian exporters federation",
    "u": "https://tass.com/economy/2240033",
-   "k": "러시아, 인도 간 상호 결제에 진전 — 인도 수출업자 연맹"
+   "k": "러시아, 인도 상호 결제에서 진전 — 인도 수출업자 연맹"
   },
   {
    "s": "Arab News",
    "t": "Oman’s economy grows 5.1% in Q3 as oil sector expands",
    "u": "https://www.arabnews.com/business/omans-economy-grows-51-in-q3-as-oil-sector-expands-3017500",
-   "k": "오만 경제, 석유 부문 확대에 힘입어 3분기 5.1% 성장"
+   "k": "오만 경제, 석유 부문 성장으로 3분기 5.1% 성장"
   },
   {
    "s": "CNA",
    "t": "China fines two Japanese firms over gallium exports",
    "u": "https://www.channelnewsasia.com/east-asia/china-fines-two-japanese-firms-over-gallium-exports-6734076",
-   "k": "중국, 갈륨 수출과 관련해 일본 기업 2곳에 벌금 부과"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
-   "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
-   "k": "일본의 다음 회계연도 신규 정부 부채는 다카이치 장관의 공약에 따라 총 3,180억 달러에 이를 전망이다."
+   "k": "중국, 갈륨 수출과 관련해 일본 기업 2곳에 과징금 부과"
   }
  ]
 }
