@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-24T05:38+09:00",
+ "updated": "2026-12-24T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg?oc=5",
+   "k": "머스크의 스페이스X, 우크라이나가 러시아에 대한 공격 드론에 Starlink 네트워크를 사용했다며 사용 제한 조치"
+  },
   {
    "s": "CNN",
    "t": "Where UGA’s football uniforms end up after game day",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "u": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "k": "골든스테이트 워리어스의 모회사 지분이 약 110억 달러의 가치로 매각됨"
+   "t": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "u": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "k": "비트코인의 4년 주기가 2027년에 큰 시험대에 직면하게 됩니다. 금리 인상과 양자 컴퓨팅에 대한 우려가 기관 수요에 도전이 될 것이기 때문입니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
-   "u": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
-   "k": "소매업체들이 매장 내 가격을 책정하고 이를 온라인으로 확대 적용할 수 있는 기술을 특허 출원하고 있습니다."
+   "t": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+   "u": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+   "k": "더 이상 친구들과 연말연시 선물을 주고받고 싶지 않습니다. 어떻게 하면 이 상황에서 벗어날 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -64,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Techno night",
-   "u": "https://www.arabnews.com/ksa-today/techno-night-3017578",
-   "k": "테크노 나이트"
+   "t": "Saudi deputy FM highlights OPEC+ collaboration at Moscow conference",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-deputy-fm-highlights-opec-collaboration-at-moscow-conference-3017584",
+   "k": "사우디아라비아 외무부 차관, 모스크바 콘퍼런스에서 OPEC+ 협력 강조"
   },
   {
    "s": "CNA",
@@ -118,21 +124,15 @@
   },
   {
    "s": "CNN",
-   "t": "Few words, same agenda: How Eisenkot fared during his first meeting with Trump",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQankxdF9pd3F1OGNkU0ZiQjkzd1RkSHBaWUgwSlJfOFlNUklBVi1DUkJWckk4TDdoQUVUOGtHQ255NGpwNW9rNXlsTGZJcmljbDhqdHhpMjZlU25UcUFJZWJNcGdRdXFGWEZFU3NCUGdlVktTWWRlc0dacm9adDBBRFdQSlFNbGUzZk5LclVpclc?oc=5",
-   "k": "몇 마디 말, 동일한 의제: 트럼프 대통령과의 첫 회담에서 아이젠코트 장관이 어떻게 대처했는지"
-  },
-  {
-   "s": "CNN",
    "t": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnRYTjVEUi1EU0xocHE0WmI2VHRJMlFKQ01mcWZoRmdEVGt0OGN4TlZzaUswMWZVOUJsanF0R3l2SXd1V21hNDI4NHMyVkstSURuZEljWGRuYVYtOEdjTlVKeHRqSi1UTnhkT25idWVHbEZNaGo5aHpXWW13N2d5T1d6TkZndw?oc=5",
    "k": "남아프리카 공화국 경찰, 요하네스버그 서부에서 불법 채굴 용의자 9명이 총격으로 사망했다고 밝혀"
   },
   {
    "s": "CNBC",
-   "t": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-   "u": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
-   "k": "한때 인기가 높았던 골드만삭스의 주가가 하락했습니다. 2027년에 반등을 이끌 수 있는 요인은 무엇일까요?"
+   "t": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "u": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "k": "골든스테이트 워리어스의 모회사 지분이 약 110억 달러의 가치로 매각됨"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
-   "u": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
-   "k": "메타가 2027년 최고의 기술주 목록에서 선두를 차지 — 이들 주목받지 못한 주식과 함께"
+   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -172,9 +172,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Jeddah residents trade beaches for farms and desert camps this winter",
-   "u": "https://www.arabnews.com/saudi-arabia/jeddah-residents-trade-beaches-for-farms-and-desert-camps-this-winter-3017515",
-   "k": "이번 겨울, 제다 주민들은 해변 대신 농장과 사막 캠핑장을 찾습니다."
+   "t": "Techno night",
+   "u": "https://www.arabnews.com/ksa-today/techno-night-3017578",
+   "k": "테크노 나이트"
   },
   {
    "s": "Straits Times",
