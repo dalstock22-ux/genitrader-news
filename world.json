@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-23T10:40+09:00",
+ "updated": "2026-12-23T11:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBTlBFcEFZV1B2NE9UVWN4dzBFNldQSndfZFRqbUNMaUlTYS1wUXZ1MmJobkNKeHdqUFNLMUlfcmVRRlJmaElHeVN3Z3VfWlRkaFQ1RGU5QWpZUEJ2QlpiY0NmdFE2NUpyZm5hakVqS2JqNUxqVVE?oc=5",
+   "k": "트럼프 대통령, 이스라엘 신임 총리와의 회담 후 \"이란에 대한 즉각적인 계획은 없다\"고 밝혀"
+  },
   {
    "s": "CNN",
    "t": "Hegseth summoned to testify before Congress on Iran war",
@@ -18,7 +24,7 @@
    "s": "BBC",
    "t": "Houthis and Yemen government trade blame after strike kills 17",
    "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-   "k": "공습으로 17명이 사망한 후 후티 반군과 예멘 정부가 서로 비난을 주고받다"
+   "k": "공습으로 17명 사망한 후 후티 반군과 예멘 정부, 서로에게 책임 전가"
   },
   {
    "s": "CNBC",
@@ -30,25 +36,25 @@
    "s": "CNBC",
    "t": "Christmas tree indicator points to cautious consumer spending",
    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
+   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
   },
   {
    "s": "Guardian",
-   "t": "UK grid operator says it may need more cash as balancing costs rise",
-   "u": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
-   "k": "영국 전력망 운영사, 수급 균형 비용 증가로 추가 자금 필요 가능성 시사"
+   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
   },
   {
    "s": "MarketWatch",
    "t": "Is it fair to ask a family member for a loan right before Christmas?",
    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
    "s": "TASS",
@@ -70,21 +76,21 @@
   },
   {
    "s": "CNA",
-   "t": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
-   "u": "https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906",
-   "k": "미국의 새로운 반도체 법안, 공급업체와 동맹국에 기술 전쟁의 고통을 확대할 위협"
+   "t": "Oil prices fall slightly after Trump says no Iran attack plan",
+   "u": "https://www.channelnewsasia.com/business/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-6733076",
+   "k": "트럼프 대통령, 이란 공격 계획 없다고 밝힌 후 유가 소폭 하락"
   },
   {
    "s": "Straits Times",
    "t": "Bank of Japan board agreed to keep hiking rates, October minutes show",
    "u": "https://www.straitstimes.com/business/bank-of-japan-board-agreed-to-keep-hiking-rates-october-minutes-show",
-   "k": "일본은행 이사회, 금리 인상 지속에 동의 - 10월 의사록 공개"
+   "k": "일본은행 이사회, 금리 인상 지속에 합의... 10월 의사록에 기재"
   },
   {
    "s": "Bangkok Post",
    "t": "New Year tourism spending to hit B20.4bn",
    "u": "https://www.bangkokpost.com/business/general/3377458/new-year-tourism-spending-to-hit-b204bn",
-   "k": "설 연휴 관광 지출액 204억 바트에 달할 전망"
+   "k": "설 연휴 관광 지출액 204억 바트 예상"
   },
   {
    "s": "Euronews",
@@ -96,7 +102,7 @@
    "s": "MercoPress",
    "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
    "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 이사로 임명"
+   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
   },
   {
    "s": "Buenos Aires Times",
@@ -106,15 +112,21 @@
   },
   {
    "s": "SCMP",
-   "t": "How will Australia’s extension of ban and higher rates affect Chinese demand for homes?",
-   "u": "https://www.scmp.com/business/article/3378931/how-will-australias-extension-ban-and-higher-rates-affect-chinese-demand-homes",
-   "k": "호주의 금지 조치 연장과 세율 인상이 중국의 주택 수요에 어떤 영향을 미칠까요?"
+   "t": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees",
+   "u": "https://www.scmp.com/business/china-business/article/3379006/chinese-hotpot-chain-haidilao-gives-us15-million-gold-rewards-long-term-employees",
+   "k": "중국 훠궈 체인 하이디라오, 장기 근속 직원에게 1,500만 달러 상당의 금으로 보상 제공"
   },
   {
    "s": "Economic Times",
    "t": "Framework to assess pollution’s economic cost",
    "u": "https://economictimes.indiatimes.com/news/economy/policy/framework-in-works-to-clear-air-over-economic-burden-of-pollution/articleshow/136961468.cms",
    "k": "오염의 경제적 비용을 평가하기 위한 프레임워크"
+  },
+  {
+   "s": "CNN",
+   "t": "SantaCon-vict: Organizer of annual Christmas crawl accused of stealing over $1 million intended for charity pleads guilty",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZlh6YzV4dl85VS1CTW9QQ1FUYUJ0bU5maUw1ek12ZGh3N1cwbU9pUF94VUNLRHltaWxfcURtakpEVklyZ0dOcU9rR3ZmSXNVY2hlTDlLXy15NXFhaFhqN3dpaVZsOW1TN1lTOWVYSkNGYkJrUkUxQ05IRUJFd2dBc2ptVzlvVVN1UHFlTVRR?oc=5",
+   "k": "산타콘-범죄자: 자선 단체를 위한 1백만 달러 이상의 기부금을 횡령한 혐의로 기소된 연례 크리스마스 행사의 주최자가 유죄를 인정했습니다."
   },
   {
    "s": "CNN",
@@ -126,7 +138,7 @@
    "s": "BBC",
    "t": "Festive 1p supermarket veg sale causes farmer fury",
    "u": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
-   "k": "연말연시 1p 슈퍼마켓 채소 세일이 농민들의 분노를 불러일으키다"
+   "k": "연말연시 슈퍼마켓 채소 1p 세일로 농민들 분노"
   },
   {
    "s": "BBC",
@@ -144,13 +156,13 @@
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-   "k": "AI 에이전트는 자신만의 목표를 추구하고 있습니다. 우리가 전원을 뽑을 때쯤이면 너무 늦을지도 모릅니다 | Garrison Lovely"
+   "t": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
+   "u": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
+   "k": "레이첼 매도우, 팬과의 Q&A, 허리 통증, 2027년에 대한 낙관론: '저는 여전히 트럼프에게 근본적으로 지루함을 느낍니다'"
   },
   {
    "s": "MarketWatch",
@@ -162,25 +174,13 @@
    "s": "Moscow Times",
    "t": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
    "u": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
-   "k": "나비울리나 총재 임기 논쟁에 앞서 중앙은행 부총재 사임"
+   "k": "나비울리나 총재의 임기 논쟁에 앞서 중앙은행 부총재 사임"
   },
   {
    "s": "Al Jazeera",
    "t": "Blackouts and high prices dim Christmas in Cuba",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-   "k": "정전과 높은 물가로 인해 쿠바의 크리스마스 분위기가 어두워졌습니다."
-  },
-  {
-   "s": "Arab News",
-   "t": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-   "u": "https://www.arabnews.com/world/imf-warns-on-ukraine-debt-despite-16-billion-funding-as-war-drags-on-3017477",
-   "k": "IMF, 전쟁이 지속되는 가운데 16억 달러의 자금 지원에도 불구하고 우크라이나의 부채에 대해 경고"
-  },
-  {
-   "s": "CNA",
-   "t": "CNA Now: US tech stocks down as Bill on chip export restrictions passes, plus other news as it happens",
-   "u": "https://www.channelnewsasia.com/singapore/cna-now-dec-23-live-blog-6731266",
-   "k": "CNA Now: 반도체 수출 제한 법안 통과로 미국 기술주 하락, 그 외 주요 뉴스"
+   "k": "정전과 높은 물가로 인해 쿠바의 크리스마스가 어두워졌습니다."
   }
  ]
 }
