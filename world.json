@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:58+09:00",
+ "updated": "2026-12-23T20:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields are little changed ahead of PCE inflation data",
-   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
+   "t": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "u": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "k": "올해 S&P 500 지수에서 가장 큰 상승폭을 기록한 종목은 AI 관련 기업이 아닙니다. 여기서부터 거래하는 방법"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-   "u": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-   "k": "트럼프 전 대통령은 만장일치로 통과된 반도체 수출 법안이 '대규모 무역 전쟁'을 촉발할 수 있다고 경고합니다. 그가 여전히 법안 통과를 저지할 수 있는 방법은 다음과 같습니다."
+   "t": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+   "u": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
+   "k": "소프트뱅크의 2,000억 달러 규모 OpenAI 투자: 손정의 회장이 닷컴 버블 재현을 우려하지 않는 이유"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "US LNG exports rise by 7% in October, two-thirds of shipments go to Europe",
-   "u": "https://tass.com/economy/2239893",
-   "k": "10월 미국 LNG 수출 7% 증가, 수출 물량의 3분의 2가 유럽으로 향함"
+   "t": "Russia sees potential for global oil demand growth in 2027 — Novak",
+   "u": "https://tass.com/economy/2239919",
+   "k": "러시아, 2027년 세계 석유 수요 증가 가능성 전망 — 노박 부총리"
   },
   {
    "s": "Arab News",
@@ -136,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-   "u": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "k": "우크라이나의 부채가 '지속 불가능한' 수준이라고 IMF가 러시아와의 휴전 합의를 앞두고 경고했습니다."
+   "t": "Treasury yields are little changed ahead of PCE inflation data",
+   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
   },
   {
    "s": "CNBC",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
+   "t": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+   "u": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "k": "트럼프 전 대통령은 만장일치로 통과된 반도체 수출 법안이 '대규모 무역 전쟁'을 촉발할 수 있다고 경고합니다. 그가 여전히 법안 통과를 저지할 수 있는 방법은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia plans to produce 686 bcm of gas this year — Novak",
-   "u": "https://tass.com/economy/2239891",
-   "k": "러시아, 올해 가스 6,860억㎥ 생산 계획 — 노박 장관"
+   "t": "Russia may return to exporting gasoline in future — Novak",
+   "u": "https://tass.com/economy/2239915",
+   "k": "러시아, 향후 가솔린 수출 재개 가능성 — 노박 장관"
   },
   {
    "s": "Arab News",
