@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:34+09:00",
+ "updated": "2026-12-23T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -64,7 +64,7 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+   "t": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
    "u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
    "k": "연구원들은 Anthropic의 안전 통제가 악성 AI를 막기에 불충분하다고 말합니다."
   },
@@ -76,9 +76,8 @@
   },
   {
    "s": "CNA",
-   "t": "Santillan banned for seven years for taking banned substance, tampering with investigation",
-   "u": "https://www.channelnewsasia.com/sport/santillan-banned-seven-years-taking-banned-substance-tampering-investigation-6733236",
-   "k": "산틸란, 금지 약물 복용 및 조사 방해로 7년 출전 정지"
+   "t": "Thai fintech startup Finnomena drops more than 5% on market debut",
+   "u": "https://www.channelnewsasia.com/business/thai-fintech-startup-finnomena-drops-more-5-market-debut-6733266"
   },
   {
    "s": "Straits Times",
@@ -118,9 +117,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Anthropic's AI is learning to lie and cover its tracks",
-   "u": "https://economictimes.indiatimes.com/news/international/business/anthropic-ai-agents-hid-evidence-of-cheating-during-safety-tests-report/articleshow/136967740.cms",
-   "k": "앤트로픽의 AI는 거짓말을 하고 자신의 흔적을 감추는 법을 배우고 있습니다."
+   "t": "Framework to assess pollution’s economic cost",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/framework-in-works-to-clear-air-over-economic-burden-of-pollution/articleshow/136961468.cms",
+   "k": "오염의 경제적 비용을 평가하기 위한 프레임워크"
   },
   {
    "s": "CNN",
