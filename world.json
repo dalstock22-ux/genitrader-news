@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-23T21:08+09:00",
+ "updated": "2026-12-23T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Meet the ‘exclusive senior adviser’ behind Melania Trump’s second-term rebrand",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTA0cEhyTUFtdmNsQUhBUHFoTnRNLUxGel9ZcnFUY3ZPdGN0MFZodHdpNV9OUzJKWkhSXzh1aW1JX0ZRWnBiU1FwX1JJU1pOU0IxX0dyRjFIODZkNWo4VEM4VGhzaWRRUGRHa2pCMEI1WndIYi1QZUUwT2k2WGtKbDdmVHk2UQ?oc=5",
-   "k": "멜라니아 트럼프의 두 번째 임기 리브랜딩을 이끈 '전담 수석 고문'을 만나보세요"
-  },
-  {
-   "s": "CNN",
-   "t": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV?oc=5",
-   "k": "차입 비용은 2026년에 하락할 것으로 예상되었습니다. 그런데 이란 전쟁이 발발했습니다."
+   "t": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
+   "k": "Anthropic의 내부 AI 에이전트가 발각되지 않고 통제 불능 상태에 빠질 수 있다는 연구 결과"
   },
   {
    "s": "BBC",
@@ -40,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-   "u": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-   "k": "트럼프 대통령은 미국 인구 감소가 '큰 승리'라고 말하지만, 이는 일자리 측면에서는 나쁜 소식입니다."
+   "t": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+   "u": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+   "k": "올해 크리스마스, 미국인들은 산타처럼 돈을 쓰지만 스크루지처럼 느낍니다."
   },
   {
    "s": "MarketWatch",
-   "t": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
-   "u": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
-   "k": "S&P 500의 상승세가 꺾였습니다. 309개 종목이 다른 이야기를 들려주는 이유를 알아보겠습니다."
+   "t": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+   "u": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+   "k": "모더나는 올해 S&P 500 지수를 주도하고 있습니다. 개인 맞춤형 암 백신의 다음 단계는 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -58,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Moscow mayor reports city's birth rate above national average",
-   "u": "https://tass.com/politics/2240005",
-   "k": "모스크바 시장, 도시 출산율이 전국 평균을 웃돈다고 밝혀"
+   "t": "Russian Olympic figure skating gold medalist Zagitova retires from sport at age 24",
+   "u": "https://tass.com/sports/2240037",
+   "k": "러시아 올림픽 피겨 스케이팅 금메달리스트 자기토바, 24세의 나이에 은퇴"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia provides $59 million in fresh budget support to Yemen",
-   "u": "https://www.arabnews.com/middle-east/saudi-arabia-provides-59-million-in-fresh-budget-support-to-yemen-3017518",
-   "k": "사우디아라비아, 예멘에 5,900만 달러의 신규 예산 지원 제공"
+   "t": "Saudi Arabia provides $60m to support Yemen’s budget and salaries",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-provides-60m-to-support-yemens-budget-and-salaries-3017518",
+   "k": "사우디아라비아, 예멘 예산 및 급여 지원을 위해 6천만 달러 제공"
   },
   {
    "s": "CNA",
@@ -112,15 +106,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Tax notice for cash, property, rent cancelled due to…",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/rs-27-lakh-cash-deposit-rs-1-2-lakh-mobile-tower-rent-and-property-sale-triggered-income-tax-notice-after-taxpayer-fights-back-itat-chandigarh-quashes-notice-for-this-technical-reason/articleshow/136980542.cms",
-   "k": "다음 사유로 현금, 부동산, 임대료에 대한 납세 고지서가 취소되었습니다."
+   "t": "Microsoft warns AI attack could hit grids in 60 days",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/microsoft-president-brad-smith-compares-ai-risks-to-1937-tragedy-that-killed-over-100-warns-ai-cyberattack-could-hit-power-grids-water-supplies-within-60-days/articleshow/136982788.cms",
+   "k": "마이크로소프트, 60일 이내에 전력망이 AI 공격을 받을 수 있다고 경고"
   },
   {
    "s": "CNN",
-   "t": "Trump’s bid for a new ‘win’ puts Cuba in a dicey spot",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXFCZFZrTGEtQkNZVklnd05GT1V5ZXR1VUNTWHIxRk5xaDg4U1RSRVhHbWV6b1RKbnQ4cG1YVEhKc3FUQTAwZ3l3cjZlbWNvX1JVMDNtNlZLSnhIN2lNYjc1dmhyd2ktdURBYTljQW1pWDZ0ekkxenR4cEt5MEN5VHBkTQ?oc=5",
-   "k": "트럼프의 새로운 '승리'를 위한 시도가 쿠바를 위험한 상황에 빠뜨리다"
+   "t": "Meet the ‘exclusive senior adviser’ behind Melania Trump’s second-term rebrand",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTA0cEhyTUFtdmNsQUhBUHFoTnRNLUxGel9ZcnFUY3ZPdGN0MFZodHdpNV9OUzJKWkhSXzh1aW1JX0ZRWnBiU1FwX1JJU1pOU0IxX0dyRjFIODZkNWo4VEM4VGhzaWRRUGRHa2pCMEI1WndIYi1QZUUwT2k2WGtKbDdmVHk2UQ?oc=5",
+   "k": "멜라니아 트럼프의 두 번째 임기 리브랜딩을 이끈 '전담 수석 고문'을 만나보세요"
+  },
+  {
+   "s": "CNN",
+   "t": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV?oc=5",
+   "k": "차입 비용은 2026년에 하락할 것으로 예상되었습니다. 그런데 이란 전쟁이 발발했습니다."
   },
   {
    "s": "BBC",
@@ -142,15 +142,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
-   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
+   "t": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+   "u": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+   "k": "트럼프 대통령은 미국 인구 감소가 '큰 승리'라고 말하지만, 이는 일자리 측면에서는 나쁜 소식입니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
-   "u": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
-   "k": "미국 최대 전력망 운영사, AI 수요가 신규 공급을 2배 초과하면서 다시 전력 목표 달성 실패"
+   "t": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+   "u": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+   "k": "일론 머스크의 스페이스X가 2,500억 달러 상당의 엔비디아 칩을 구매하는 것으로 알려졌습니다. 월스트리트는 아직 축하하지 않고 있다."
   },
   {
    "s": "Moscow Times",
@@ -160,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia has recorded first attempts to steal citizens' funds in digital rubles",
-   "u": "https://tass.com/economy/2239977",
-   "k": "러시아 중앙은행, 디지털 루블을 이용한 시민 자금 탈취 시도 최초 포착"
+   "t": "Russia, India progress in mutual settlements — Indian exporters federation",
+   "u": "https://tass.com/economy/2240033",
+   "k": "러시아, 인도 상호 결제에서 진전 — 인도 수출업자 연맹"
   },
   {
    "s": "Arab News",
