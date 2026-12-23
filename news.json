@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:08:10+09:00",
+  "updated": "2026-12-23T18:11:36+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,34 @@
   },
   "items": [
     {
+      "category": "부동산",
+      "title": "\"내년 주택시장은 상저하고…서울 0.5% 상승할 듯\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122387331",
+      "published": "2026-12-23T17:33:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "증시 반등·외인 매도에도 국고채 혼조세…3년물 8개월만 최저(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223146651008",
+      "published": "2026-12-23T17:11:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612238113i",
+      "published": "2026-12-23T17:06:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "“세금 문턱 낮춰 공급 늘린다”…건설임대 중과배제 12억 상향, 기업형 임대 '숨통'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612238522i",
+      "published": "2026-12-23T16:35:00+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "노동부 양성평등위 \"AI인사평가, 사람 개입 없으면 성차별 위험\"",
       "source": "연합뉴스",
@@ -87,6 +115,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612237836i",
       "published": "2026-12-23T13:38:58+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "엔비디아 주춤한 틈에…인텔, 中서 220억달러 AI칩 공급 기회 잡았다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612237780i",
+      "published": "2026-12-23T13:07:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -143,6 +178,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122370801",
       "published": "2026-12-23T09:33:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 \"AI 칩 수출통제법, 반도체株 크게 끌어내릴 수도\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612237004i",
+      "published": "2026-12-23T09:27:00+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122261091",
       "published": "2026-12-22T18:05:05+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "만 39세도 청년 버팀목대출…수도권 전셋집 4억까지 가능",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122261081",
-      "published": "2026-12-22T18:05:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "비어있는 공공임대 누구나 입주 가능",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122262131",
-      "published": "2026-12-22T17:54:26+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "내년 공적채권 발행 확대 전망…정부 \"시기·물량 조율\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261222169100002",
-      "published": "2026-12-22T17:50:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "이란戰 여파에 해상보험료 9개월 만에 1조 돌파",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122260881",
-      "published": "2026-12-22T17:48:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "월소득 1299만원도 공공임대 입주…중산층에 문턱 낮춘다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122261101",
-      "published": "2026-12-22T17:47:04+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "20년 만에 층수 제한 풀렸다…고려대 옆 동네의 '대변신'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122260111",
-      "published": "2026-12-22T17:31:43+09:00"
     }
   ]
 }
