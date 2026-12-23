@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:38+09:00",
+ "updated": "2026-12-24T07:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "u": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "k": "알티미터의 거스트너 회장은 주가가 '무시하기에 너무 저렴해졌다'고 판단한 후 엔비디아와 코어위브 주식을 다시 매수했습니다."
+   "t": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "u": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "k": "골든스테이트 워리어스의 모회사 지분이 약 110억 달러의 가치로 매각됨"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "u": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "k": "중국이 핵심 광물 수출 금지를 검토하며 미-중 무역 전쟁 재발 위협, 희토류 주가 급등"
   },
   {
    "s": "Moscow Times",
@@ -64,15 +64,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi deputy FM highlights OPEC+ collaboration at Moscow conference",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-deputy-fm-highlights-opec-collaboration-at-moscow-conference-3017584",
-   "k": "사우디아라비아 외무부 차관, 모스크바 콘퍼런스에서 OPEC+ 협력 강조"
+   "t": "US confirms death of missing Afghan American businessman after Taliban provides DNA samples",
+   "u": "https://www.arabnews.com/world/us-confirms-death-of-missing-afghan-american-businessman-after-taliban-provides-dna-samples-3017590",
+   "k": "미국, 탈레반이 DNA 샘플을 제공한 후 실종된 아프가니스탄계 미국인 사업가의 사망을 확인"
   },
   {
    "s": "CNA",
-   "t": "Travel trends 2027: From chasing exchange rates to taking multiple honeymoons",
-   "u": "https://www.channelnewsasia.com/luxury/experiences/travel-trends-2027-singapore-6722201",
-   "k": "2027년 여행 트렌드: 환율에 민감한 여행에서 여러 번의 신혼여행을 즐기는 여행까지"
+   "t": "The Christmas shop owner in Geylang keeping a century-old family business going",
+   "u": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
+   "k": "100년 전통의 가업을 이어가는 게일랑의 크리스마스 용품점 주인"
   },
   {
    "s": "Straits Times",
@@ -130,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-   "k": "미국과 중국, 무역 휴전 6개월 연장... 트럼프 대통령, AI 칩 수출 법안 검토 중"
+   "t": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "u": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "k": "트럼프 대통령, 농업법안에 서명 예정... 농업 안전망 강화 및 SNAP 삭감 연기"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
-   "u": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-   "k": "내일 크리스마스 이브라서 주식시장이 일찍 마감되나요? 크리스마스 당일에 영업하는 곳은 어디인가요?"
+   "t": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "u": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "k": "애널리스트들이 2027년 더 많은 수익을 낼 수 있는 경로를 제시하면서 앤트로픽의 주가가 10% 급등했습니다."
   },
   {
    "s": "Moscow Times",
@@ -172,15 +172,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Techno night",
-   "u": "https://www.arabnews.com/ksa-today/techno-night-3017578",
-   "k": "테크노 나이트"
+   "t": "UK’s Burnham tells Israel’s Eisenkot to end settler West Bank violence",
+   "u": "https://www.arabnews.com/middle-east/uks-burnham-tells-israels-eisenkot-to-end-settler-west-bank-violence-3017589",
+   "k": "영국의 번햄 장관, 이스라엘의 아이젠코트 장관에게 서안지구 정착촌 폭력 사태 종식을 촉구"
   },
   {
    "s": "CNA",
-   "t": "US and China agree on 6-month extension of Busan trade pact",
-   "u": "https://www.channelnewsasia.com/world/us-and-china-agree-6-month-extension-busan-trade-pact-6734941",
-   "k": "미국과 중국, 부산 무역 협정 6개월 연장에 합의"
+   "t": "Travel trends 2027: From chasing exchange rates to taking multiple honeymoons",
+   "u": "https://www.channelnewsasia.com/luxury/experiences/travel-trends-2027-singapore-6722201",
+   "k": "2027년 여행 트렌드: 환율에 민감한 여행에서 여러 번의 신혼여행을 즐기는 여행까지"
   }
  ]
 }
