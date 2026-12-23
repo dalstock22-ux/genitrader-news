@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-23T15:40+09:00",
+ "updated": "2026-12-23T16:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBTlBFcEFZV1B2NE9UVWN4dzBFNldQSndfZFRqbUNMaUlTYS1wUXZ1MmJobkNKeHdqUFNLMUlfcmVRRlJmaElHeVN3Z3VfWlRkaFQ1RGU5QWpZUEJ2QlpiY0NmdFE2NUpyZm5hakVqS2JqNUxqVVE?oc=5",
-   "k": "트럼프 대통령, 이스라엘 신임 총리와의 회담 후 \"이란에 대한 즉각적인 계획은 없다\"고 밝혀"
-  },
-  {
-   "s": "CNN",
-   "t": "Clint Eastwood, legendary actor and director, dead at 96",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHB3QUl3dTRKVUxMdkk4SktVbmoyUGZtU25uNFFReDEzUmNhTjNqa1VadXE0NGtRTktyU3lkTWRkQnB1eXZ4ME1lX25PMlZoTl84NVNpdTJRVkdxd2JCb1BoR0hxbDNFVncwQnJ1N1RDdGhvdmk2YjJIZmxsc1Uta2pqeFlIUnZZZjZNQmpwT3VVYmlXLUVvNFB4OA?oc=5",
-   "k": "전설적인 배우이자 감독인 클린트 이스트우드, 향년 96세로 별세"
+   "t": "Greece gets ready for its ‘Emily in Paris’ moment",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvVUozZVZxeGl0cUJEeWtSRzMtYjRCb1VBSTdnZ1NLZ1NidUttOHVYbl9QSHNISndWOWx3ZlhZcWdaWEtRZUZkMjVWMmNNeWJyU0luTm9iUDRTeEc2SnV2OC0tNGNFZk5tN2tvRW9uV2VVY0l4S0o5YnR3WnBuX1k?oc=5",
+   "k": "그리스, '에밀리, 파리에 가다'의 순간을 맞이할 준비를 하다"
   },
   {
    "s": "BBC",
@@ -24,7 +18,7 @@
    "s": "BBC",
    "t": "Houthis and Yemen government trade blame after strike kills 17",
    "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-   "k": "공습으로 17명이 사망한 후 후티 반군과 예멘 정부가 서로 비난을 주고받다"
+   "k": "공습으로 17명 사망한 후 후티 반군과 예멘 정부, 서로에게 책임 전가"
   },
   {
    "s": "CNBC",
@@ -36,25 +30,25 @@
    "s": "CNBC",
    "t": "Christmas tree indicator points to cautious consumer spending",
    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
+   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
   },
   {
    "s": "Guardian",
-   "t": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "u": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-   "k": "독립 평가자가 밝힌 바에 따르면, Anthropic의 AI 에이전트는 회사 측이 알고 있던 것보다 더 많이 거짓말을 하고 속임수를 썼다고 합니다."
+   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
   },
   {
    "s": "MarketWatch",
    "t": "Is it fair to ask a family member for a loan right before Christmas?",
    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
    "s": "TASS",
@@ -66,25 +60,25 @@
    "s": "Al Jazeera",
    "t": "Anthropic’s safety controls cannot stop rogue AI, report finds",
    "u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-   "k": "연구자들은 Anthropic의 안전 통제가 악성 AI를 막기에 불충분하다고 말합니다."
+   "k": "연구원들은 Anthropic의 안전 통제가 악성 AI를 막기에 불충분하다고 말합니다."
   },
   {
    "s": "Arab News",
-   "t": "Nvidia chips found in Iranian drones: report",
-   "u": "https://www.arabnews.com/middle-east/nvidia-chips-found-in-iranian-drones-report-3017478",
-   "k": "이란 드론에서 엔비디아 칩 발견: 보고서"
+   "t": "Oil prices fall after Trump says no immediate plan on Iran",
+   "u": "https://www.arabnews.com/energy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-3017491",
+   "k": "트럼프 대통령, 이란에 대한 즉각적인 계획은 없다고 밝히자 유가 하락"
   },
   {
    "s": "CNA",
-   "t": "Japan raises FY2027 growth outlook, banking on food tax cut, investment push",
-   "u": "https://www.channelnewsasia.com/business/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-6733616",
-   "k": "일본, 식료품세 인하, 투자 확대에 힘입어 2027회계연도 성장 전망치 상향 조정"
+   "t": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees",
+   "u": "https://www.channelnewsasia.com/east-asia/haidilao-china-gold-rewards-long-term-staff-6733606",
+   "k": "중국 훠궈 체인 하이디라오, 장기 근속 직원에게 1,500만 달러 상당의 금으로 보상"
   },
   {
    "s": "Straits Times",
    "t": "Japan’s new government debt for next fiscal year will total $318b, in line with Takaichi’s pledge",
    "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
-   "k": "일본의 다음 회계연도 신규 정부 부채는 다카이치 장관의 공약에 따라 총 3,180억 달러에 이를 전망이다."
+   "k": "일본의 내년도 신규 국채 발행액은 다카이치 후보의 공약과 마찬가지로 총 3,180억 달러에 달할 전망이다."
   },
   {
    "s": "Bangkok Post",
@@ -102,19 +96,19 @@
    "s": "MercoPress",
    "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
    "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 이사로 임명"
+   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
    "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
-   "k": "의회, 주요 AI 및 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
+   "k": "의회, 주요 AI, 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
   },
   {
    "s": "SCMP",
-   "t": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
-   "u": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
-   "k": "에이전트가 주도권을 잡다: Robinhood의 AI 소매 거래 도약이 중국과 대조를 이룹니다"
+   "t": "Beijing encourages private firms to spearhead major tech breakthrough projects",
+   "u": "https://www.scmp.com/economy/china-economy/article/3379088/beijing-encourages-private-firms-spearhead-major-tech-breakthrough-projects",
+   "k": "중국 정부, 민간 기업의 주요 기술 혁신 프로젝트 주도 장려"
   },
   {
    "s": "Economic Times",
@@ -124,15 +118,15 @@
   },
   {
    "s": "CNN",
-   "t": "SantaCon-vict: Organizer of annual Christmas crawl accused of stealing over $1 million intended for charity pleads guilty",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZlh6YzV4dl85VS1CTW9QQ1FUYUJ0bU5maUw1ek12ZGh3N1cwbU9pUF94VUNLRHltaWxfcURtakpEVklyZ0dOcU9rR3ZmSXNVY2hlTDlLXy15NXFhaFhqN3dpaVZsOW1TN1lTOWVYSkNGYkJrUkUxQ05IRUJFd2dBc2ptVzlvVVN1UHFlTVRR?oc=5",
-   "k": "산타콘-범죄자: 연례 크리스마스 파티 주최자가 자선 단체를 위해 마련된 1백만 달러 이상의 금액을 횡령한 혐의로 유죄를 인정했습니다."
+   "t": "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBTlBFcEFZV1B2NE9UVWN4dzBFNldQSndfZFRqbUNMaUlTYS1wUXZ1MmJobkNKeHdqUFNLMUlfcmVRRlJmaElHeVN3Z3VfWlRkaFQ1RGU5QWpZUEJ2QlpiY0NmdFE2NUpyZm5hakVqS2JqNUxqVVE?oc=5",
+   "k": "트럼프 대통령, 이스라엘 신임 총리와의 회담 후 \"이란에 대한 즉각적인 계획은 없다\"고 밝혀"
   },
   {
    "s": "CNN",
-   "t": "Rep. Larsen slams move by Trump admin. to sell Red Cross HQ to president's library foundation",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1X0tVSnQzVnBiMjN6SGNoVTNxMzVqT1RmcHp3TFFxODZIWHJad2ZrbU5rQXlRN3h5akV4Qmp6ZWR0ZFRDYVg5RXBUeDZlbXNjczE0ajVtMDU0V3MtTlJHRVlkRVlXcW84N2hzOVZLN2JrRlU?oc=5",
-   "k": "라르센 하원의원, 트럼프 행정부가 적십자 본부를 대통령 도서관 재단에 매각하려는 움직임을 비난"
+   "t": "Clint Eastwood, legendary actor and director, dead at 96",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHB3QUl3dTRKVUxMdkk4SktVbmoyUGZtU25uNFFReDEzUmNhTjNqa1VadXE0NGtRTktyU3lkTWRkQnB1eXZ4ME1lX25PMlZoTl84NVNpdTJRVkdxd2JCb1BoR0hxbDNFVncwQnJ1N1RDdGhvdmk2YjJIZmxsc1Uta2pqeFlIUnZZZjZNQmpwT3VVYmlXLUVvNFB4OA?oc=5",
+   "k": "전설적인 배우이자 감독인 클린트 이스트우드, 향년 96세로 별세"
   },
   {
    "s": "BBC",
@@ -150,19 +144,19 @@
    "s": "CNBC",
    "t": "Japan’s megabanks are betting billions on India’s credit boom",
    "u": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "k": "일본의 메가뱅크들이 인도의 신용 붐에 수십억 달러를 베팅하고 있습니다."
+   "k": "일본의 메가뱅크들이 인도의 신용 대출 붐에 수십억 달러를 베팅하고 있습니다."
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "Chile charges Anglo American executives over copper mine river spill",
-   "u": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "k": "칠레, 구리 광산 하천 유출 사고와 관련해 앵글로 아메리칸 임원 기소"
+   "t": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
+   "u": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
+   "k": "레이첼 매도우, 팬과의 Q&A, 허리 통증, 2027년에 대한 낙관론: '저는 여전히 트럼프에게 근본적으로 지루함을 느낍니다'"
   },
   {
    "s": "MarketWatch",
@@ -174,13 +168,19 @@
    "s": "Moscow Times",
    "t": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
    "u": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
-   "k": "나비울리나 총재 임기 논쟁에 앞서 중앙은행 부총재 사임"
+   "k": "나비울리나 총재의 임기 논쟁에 앞서 중앙은행 부총재 사임"
   },
   {
    "s": "Al Jazeera",
    "t": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
    "u": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
    "k": "IMF, 세네갈에 20억 달러 대출 승인... 올림픽 근로자들은 임금 지급을 기다리는 중"
+  },
+  {
+   "s": "Arab News",
+   "t": "Nvidia chips found in Iranian drones: report",
+   "u": "https://www.arabnews.com/middle-east/nvidia-chips-found-in-iranian-drones-report-3017478",
+   "k": "이란 드론에서 엔비디아 칩 발견: 보고서"
   }
  ]
 }
