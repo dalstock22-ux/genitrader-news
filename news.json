@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:08:11+09:00",
+  "updated": "2026-12-24T04:38:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,20 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "피치 \"韓 재정흑자 일시적\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122391871",
+      "published": "2026-12-24T02:10:39+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "美의 '中수출통제법' 韓에 불똥 튀나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122391881",
+      "published": "2026-12-24T02:10:16+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "트럼프의 새벽 2시 경고[박신영의 개장전 요것만]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612249250i",
@@ -73,6 +87,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122391707",
       "published": "2026-12-23T22:35:20+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "강의 중 휴대전화 게임해서…서로 뺨 때린 교수 vs 학생 결국",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122391447",
+      "published": "2026-12-23T21:43:42+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "이번 표적은 기자…프랑스서 기자 3만5000명 신상 털렸다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122391317",
+      "published": "2026-12-23T21:20:06+09:00"
     },
     {
       "category": "경제·증시",
@@ -129,6 +157,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122388511",
       "published": "2026-12-23T17:51:47+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "한은→세종, 농협→전북…174곳 지방 이전",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122388691",
+      "published": "2026-12-23T17:51:30+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "12억까지 세제혜택…수도권 민간임대 '숨통'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122387371",
+      "published": "2026-12-23T17:35:32+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612236814i",
       "published": "2026-12-23T08:33:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "부산 경부선 구포∼가야차량기지 8.9㎞ 구간 철도 지하화 확정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223021100051",
-      "published": "2026-12-23T08:02:13+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[마켓뷰] 반도체 수출통제에 美산타랠리 급제동…코스피 향방은",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223015800008",
-      "published": "2026-12-23T08:00:09+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"99%는 과거에 산다\"…최첨단 AI에 빗장 거는 오픈AI·앤트로픽",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612236542i",
-      "published": "2026-12-23T07:00:02+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "24억이면 둔촌 신축도, 송파 재건축도…깊어진 매수자 고민 [주간이집]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122254256",
-      "published": "2026-12-23T06:30:04+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "젠슨 황 \"내가 버스에 치인다면\"…엔비디아, CEO 공백 대비 임시 경영팀 구상",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612236546i",
-      "published": "2026-12-23T03:51:09+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日 1인당 GDP, 3년만에 韓추월",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122365241",
-      "published": "2026-12-23T01:49:35+09:00"
     }
   ]
 }
