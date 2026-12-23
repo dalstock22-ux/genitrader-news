@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:08+09:00",
+ "updated": "2026-12-23T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
-   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
+   "t": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+   "u": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+   "k": "트럼프 대통령은 미국 인구 감소가 '큰 승리'라고 말하지만, 이는 일자리 측면에서는 나쁜 소식입니다."
   },
   {
    "s": "MarketWatch",
-   "t": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-   "u": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-   "k": "소프트뱅크의 2,000억 달러 규모 OpenAI 투자: 손정의 회장이 닷컴 버블 재현을 우려하지 않는 이유"
+   "t": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+   "u": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "k": "트럼프 전 대통령은 만장일치로 통과된 반도체 수출 법안이 '대규모 무역 전쟁'을 촉발할 수 있다고 경고합니다. 그가 여전히 법안 통과를 저지할 수 있는 방법은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,27 +52,27 @@
   },
   {
    "s": "TASS",
-   "t": "Russia sees potential for global oil demand growth in 2027 — Novak",
-   "u": "https://tass.com/economy/2239919",
-   "k": "러시아, 2027년 세계 석유 수요 증가 가능성 전망 — 노박 부총리"
+   "t": "OPEC+ countries continue consultations on assessing production capacities — Novak",
+   "u": "https://tass.com/economy/2239929",
+   "k": "OPEC+ 회원국, 생산 능력 평가에 대한 협의 계속 — 노박 장관"
   },
   {
    "s": "Arab News",
-   "t": "Oman’s economy grows 5.1% in Q3 as oil sector expands",
-   "u": "https://www.arabnews.com/business/omans-economy-grows-51-in-q3-as-oil-sector-expands-3017500",
-   "k": "오만 경제, 석유 부문 성장으로 3분기 5.1% 성장"
+   "t": "Saudi Arabia provides $59 million in fresh budget support to Yemen",
+   "u": "https://www.arabnews.com/middle-east/saudi-arabia-provides-59-million-in-fresh-budget-support-to-yemen-3017518",
+   "k": "사우디아라비아, 예멘에 5,900만 달러의 신규 예산 지원 제공"
   },
   {
    "s": "CNA",
-   "t": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
-   "u": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
-   "k": "중국, 미국 반도체 법안에 대응해 희토류 수출 규제 확대 검토 중: 소식통"
+   "t": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
+   "u": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116",
+   "k": "캐나다 정부가 소비자들에게 현금을 보유하라고 권고하는 가운데, 캐나다 은행들이 사이버 공격 방어 체계를 강화하고 있습니다."
   },
   {
    "s": "Straits Times",
-   "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
-   "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
-   "k": "일본의 내년도 신규 국채 발행액은 다카이치 후보의 공약과 마찬가지로 총 3,180억 달러에 달할 전망이다."
+   "t": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip",
+   "u": "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip",
+   "k": "미국 인플레이션 지표 발표를 앞두고 글로벌 주식 상승, AI에 대한 의구심은 여전하지만 유가 하락"
   },
   {
    "s": "Bangkok Post",
@@ -100,9 +100,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Beijing tax authorities publicly name property tycoon Pan Shiyi’s wife over offshore trust",
-   "u": "https://www.scmp.com/economy/policy/article/3379140/beijing-tax-authorities-publicly-name-property-tycoon-pan-shiyis-wife-over-offshore-trust",
-   "k": "베이징 세무 당국, 부동산 거물 팡스이(Pan Shiyi)의 아내를 역외 신탁 혐의로 공개 지명"
+   "t": "Citadel Securities CEO leads donors for US$25 million safety fund after Jacky Liang death",
+   "u": "https://www.scmp.com/business/article/3379151/citadel-securities-ceo-leads-donors-us25-million-safety-fund-after-jacky-liang-death",
+   "k": "시타델 시큐리티스 CEO, 재키 렁 사망 후 2,500만 달러 규모의 안전 기금 기부자 이끌어"
   },
   {
    "s": "Economic Times",
@@ -129,12 +129,6 @@
    "k": "미국의 새로운 반도체 규제를 시행하기가 거의 불가능한 이유"
   },
   {
-   "s": "BBC",
-   "t": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
-   "k": "연방거래위원회(FTC), 아동 안전 관련 주장에 대한 '공허한 약속'을 이유로 Roblox와 CEO를 고소"
-  },
-  {
    "s": "CNBC",
    "t": "Treasury yields are little changed ahead of PCE inflation data",
    "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
@@ -148,15 +142,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
-   "u": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
-   "k": "레이첼 매도우, 팬과의 Q&A, 허리 통증, 2027년에 대한 낙관론: '저는 여전히 트럼프에게 근본적으로 지루함을 느낍니다'"
+   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
   },
   {
    "s": "MarketWatch",
-   "t": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-   "u": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-   "k": "트럼프 전 대통령은 만장일치로 통과된 반도체 수출 법안이 '대규모 무역 전쟁'을 촉발할 수 있다고 경고합니다. 그가 여전히 법안 통과를 저지할 수 있는 방법은 다음과 같습니다."
+   "t": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+   "u": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+   "k": "연준의 모든 결정일을 제외하면 S&P 500 지수는 3,290에 거래될 것입니다."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +160,27 @@
   },
   {
    "s": "TASS",
-   "t": "Russia may return to exporting gasoline in future — Novak",
-   "u": "https://tass.com/economy/2239915",
-   "k": "러시아, 향후 가솔린 수출 재개 가능성 — 노박 장관"
+   "t": "Russian oil production volumes fluctuate due to refinery repairs — Novak",
+   "u": "https://tass.com/economy/2239921",
+   "k": "러시아의 석유 생산량은 정유 공장 수리로 인해 변동 — 노박 장관"
   },
   {
    "s": "Arab News",
-   "t": "Turkiye raises minimum wage by 30% in 2027 amid inflation pressures",
-   "u": "https://www.arabnews.com/business/turkiye-raises-minimum-wage-by-30-in-2027-amid-inflation-pressures-3017498",
-   "k": "튀르키예, 인플레이션 압력 속에서 2027년 최저임금 30% 인상"
+   "t": "Oman’s economy grows 5.1% in Q3 as oil sector expands",
+   "u": "https://www.arabnews.com/business/omans-economy-grows-51-in-q3-as-oil-sector-expands-3017500",
+   "k": "오만 경제, 석유 부문 성장으로 3분기 5.1% 성장"
   },
   {
    "s": "CNA",
-   "t": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-   "u": "https://www.channelnewsasia.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-6734021",
-   "k": "트럼프, AI 칩 수출 통제 법안 서명 여부에 대해 '지켜보겠다'고 답변"
+   "t": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+   "u": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+   "k": "중국, 미국 반도체 법안에 대응해 희토류 수출 규제 확대 검토 중: 소식통"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
+   "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
+   "k": "일본의 내년도 신규 국채 발행액은 다카이치 후보의 공약과 마찬가지로 총 3,180억 달러에 달할 전망이다."
   }
  ]
 }
