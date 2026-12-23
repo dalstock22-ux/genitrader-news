@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:38+09:00",
+ "updated": "2026-12-24T02:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,43 +12,43 @@
    "s": "CNN",
    "t": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnRYTjVEUi1EU0xocHE0WmI2VHRJMlFKQ01mcWZoRmdEVGt0OGN4TlZzaUswMWZVOUJsanF0R3l2SXd1V21hNDI4NHMyVkstSURuZEljWGRuYVYtOEdjTlVKeHRqSi1UTnhkT25idWVHbEZNaGo5aHpXWW13N2d5T1d6TkZndw?oc=5",
-   "k": "남아프리카 공화국 경찰, 요하네스버그 서부에서 불법 채굴 용의자 9명이 총격으로 사망했다고 밝혀"
+   "k": "남아프리카 공화국 경찰, 요하네스버그 서부에서 불법 채굴자 용의자 9명이 총격으로 사망했다고 밝혀"
   },
   {
    "s": "BBC",
    "t": "Pet owners given more information on vet costs as reforms kick in",
    "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-   "k": "개혁이 시행됨에 따라 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
+   "k": "개혁이 시작되면서 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
   },
   {
    "s": "BBC",
    "t": "Anthropic's internal AI agents could cheat safety controls, report says",
    "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속임수를 쓰고, 안전 통제를 우회할 수 있다고 합니다."
+   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속이고, 안전 통제를 우회할 수 있다고 합니다."
   },
   {
    "s": "CNBC",
-   "t": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
+   "t": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "u": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "k": "트럼프 대통령, 농업법안에 서명 예정. 농업 안전망 강화 및 SNAP 삭감 연기"
   },
   {
    "s": "CNBC",
    "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'절반만 채워진 유리잔 같은 시장이 아닙니다': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
-   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
+   "t": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "u": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "k": "중국, 미국이 AI 칩을 제한하자 희토류 수출 금지를 고려하고 있다고 전해짐"
   },
   {
    "s": "MarketWatch",
-   "t": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
-   "u": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
-   "k": "소프트웨어 엔지니어들이 정체성 위기를 겪고 있습니다. ‘이제 여기서는 아무도 코드를 작성하지 않습니다.’"
+   "t": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "u": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "k": "역사적으로 볼 때 2027년에 주식시장이 다시 상승할 확률이 74.1%인 이유"
   },
   {
    "s": "Moscow Times",
@@ -66,7 +66,7 @@
    "s": "Al Jazeera",
    "t": "Iran’s strategy for a wider war and building economic resilience",
    "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-   "k": "더 광범위한 전쟁을 위한 이란의 전략과 경제적 회복력 구축"
+   "k": "더욱 확대된 전쟁과 경제적 회복력을 구축하기 위한 이란의 전략"
   },
   {
    "s": "Arab News",
@@ -78,7 +78,7 @@
    "s": "CNA",
    "t": "Dollar gains as inflation, growth data back Fed hike bets",
    "u": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
-   "k": "인플레이션 및 성장률 데이터가 연준의 금리 인상 전망을 뒷받침하면서 달러 가치 상승"
+   "k": "인플레이션 및 성장률 데이터가 연준의 금리 인상 가능성을 뒷받침하면서 달러 가치 상승"
   },
   {
    "s": "Straits Times",
@@ -96,19 +96,19 @@
    "s": "Euronews",
    "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
    "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
+   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈 해협을 장악하려고 할 것이라고 합니다."
   },
   {
    "s": "MercoPress",
    "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
    "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
+   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 이사로 임명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
    "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
-   "k": "의회, 주요 AI, 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
+   "k": "의회, 주요 AI 및 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
   },
   {
    "s": "SCMP",
@@ -126,43 +126,43 @@
    "s": "CNN",
    "t": "symbol__ Stock Quote Price and Forecast",
    "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QVlR5UzA1NjUxUi1VSzFHdDlscFgxUWZwT1NCQlZaZGJSYklBbWpmNFFlaDRTaVBzdldmRnloRGt6d0drTDdIdmc0OVU?oc=5",
-   "k": "symbol__ 주가 시세 및 전망"
+   "k": "symbol__ 주가 및 전망"
   },
   {
    "s": "CNN",
    "t": "Trump argues Congress-approved bill to crack down on chip smuggling could hurt economy",
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWTVhMSFRnU2RIN0N3czhJY2l4SjFzU1ZQNDFFUEYwN182SWF5VWNMWGdPRXFaa1VyaktSM0RPU0p3NnZmNkt5Y1d4Z0tPMGZndVRTdjl0WW9vWVFQV1lHQkRwYXlrRmdZWUdZek15QQ?oc=5",
-   "k": "트럼프, 반도체 밀수 단속을 위한 의회 승인 법안이 경제에 타격을 줄 수 있다고 주장"
+   "k": "트럼프 대통령, 반도체 밀수 단속을 위한 의회 승인 법안이 경제에 타격을 줄 수 있다고 주장"
   },
   {
    "s": "CNBC",
-   "t": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "u": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "k": "ASML, 엔비디아를 겨냥한 미국 AI 칩 법안에 반대하는 로비 활동 계획"
+   "t": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
   },
   {
    "s": "CNBC",
    "t": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
    "u": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유를 알아보세요."
+   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유"
   },
   {
    "s": "Guardian",
-   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-   "k": "트럼프 대통령, 이란에 대한 즉각적인 공격 계획 없다고 밝히자 유가 하락"
+   "t": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+   "u": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "k": "칠레, 구리 광산 하천 유출 사고와 관련해 앵글로 아메리칸 임원 기소"
   },
   {
    "s": "MarketWatch",
-   "t": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-   "u": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "k": "중국이 핵심 광물 수출 금지를 검토하며 미-중 무역 전쟁 재발 위협, 희토류 주가 급등"
+   "t": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+   "u": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+   "k": "소프트웨어 엔지니어들이 겪고 있는 정체성 위기: ‘이제 여기서는 아무도 코드를 작성하지 않습니다’"
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
+   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
   },
   {
    "s": "TASS",
@@ -174,13 +174,13 @@
    "s": "Al Jazeera",
    "t": "Man United’s Lammens says Forest game is ‘most important of our lives’",
    "u": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
-   "k": "맨유의 라멘스, 노팅엄 포레스트와의 경기를 '우리 인생에서 가장 중요한 경기'라고 표현"
+   "k": "맨유의 라멘스, 노팅엄 포레스트와의 경기를 '우리 인생에서 가장 중요한 경기'라고 말하다"
   },
   {
    "s": "Arab News",
    "t": "What we are reading today: ‘Relational Leadership’ makes a case for trust in the age of AI",
    "u": "https://www.arabnews.com/books-gaming/what-we-are-reading-today-relational-leadership-makes-a-case-for-trust-in-the-age-of-ai-3015836",
-   "k": "오늘 읽을 내용: ‘관계형 리더십’은 AI 시대에 신뢰의 중요성을 강조합니다."
+   "k": "오늘 읽을 내용: ‘관계형 리더십’은 AI 시대에 신뢰를 강조합니다."
   }
  ]
 }
