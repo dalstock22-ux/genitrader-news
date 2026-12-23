@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-24T06:08+09:00",
+ "updated": "2026-12-24T06:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg?oc=5",
-   "k": "머스크의 스페이스X, 우크라이나가 러시아에 대한 공격 드론에 Starlink 네트워크를 사용했다며 사용 제한 조치"
-  },
   {
    "s": "CNN",
    "t": "Where UGA’s football uniforms end up after game day",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "u": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "k": "비트코인의 4년 주기가 2027년에 큰 시험대에 직면하게 됩니다. 금리 인상과 양자 컴퓨팅에 대한 우려가 기관 수요에 도전이 될 것이기 때문입니다."
+   "t": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "u": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "k": "알티미터의 거스트너 회장은 주가가 '무시하기에 너무 저렴해졌다'고 판단한 후 엔비디아와 코어위브 주식을 다시 매수했습니다."
   },
   {
    "s": "CNBC",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-   "u": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-   "k": "더 이상 친구들과 연말연시 선물을 주고받고 싶지 않습니다. 어떻게 하면 이 상황에서 벗어날 수 있을까요?"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -76,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "Dollar gains as inflation, growth data back Fed hike bets",
-   "u": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
-   "k": "인플레이션 및 성장률 데이터가 연준의 금리 인상 전망을 뒷받침하면서 달러 가치 상승"
+   "t": "Travel trends 2027: From chasing exchange rates to taking multiple honeymoons",
+   "u": "https://www.channelnewsasia.com/luxury/experiences/travel-trends-2027-singapore-6722201",
+   "k": "2027년 여행 트렌드: 환율에 민감한 여행에서 여러 번의 신혼여행을 즐기는 여행까지"
   },
   {
    "s": "Straits Times",
-   "t": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip",
-   "u": "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip",
-   "k": "미국 인플레이션 지표 발표를 앞두고 글로벌 주식 상승, AI에 대한 의구심은 여전하지만 유가 하락"
+   "t": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
+   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
+   "k": "월스트리트, 엔비디아 상승으로 마감했지만 인플레이션 데이터로 인한 경계감으로 변동성 큰 거래"
   },
   {
    "s": "Bangkok Post",
@@ -124,15 +118,21 @@
   },
   {
    "s": "CNN",
+   "t": "Few words, same agenda: How Eisenkot fared during his first meeting with Trump",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQankxdF9pd3F1OGNkU0ZiQjkzd1RkSHBaWUgwSlJfOFlNUklBVi1DUkJWckk4TDdoQUVUOGtHQ255NGpwNW9rNXlsTGZJcmljbDhqdHhpMjZlU25UcUFJZWJNcGdRdXFGWEZFU3NCUGdlVktTWWRlc0dacm9adDBBRFdQSlFNbGUzZk5LclVpclc?oc=5",
+   "k": "몇 마디 말, 동일한 의제: 트럼프 대통령과의 첫 회담에서 아이젠코트 장관이 어떻게 대처했는지"
+  },
+  {
+   "s": "CNN",
    "t": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnRYTjVEUi1EU0xocHE0WmI2VHRJMlFKQ01mcWZoRmdEVGt0OGN4TlZzaUswMWZVOUJsanF0R3l2SXd1V21hNDI4NHMyVkstSURuZEljWGRuYVYtOEdjTlVKeHRqSi1UTnhkT25idWVHbEZNaGo5aHpXWW13N2d5T1d6TkZndw?oc=5",
    "k": "남아프리카 공화국 경찰, 요하네스버그 서부에서 불법 채굴 용의자 9명이 총격으로 사망했다고 밝혀"
   },
   {
    "s": "CNBC",
-   "t": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "u": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "k": "골든스테이트 워리어스의 모회사 지분이 약 110억 달러의 가치로 매각됨"
+   "t": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "k": "미국과 중국, 무역 휴전 6개월 연장... 트럼프 대통령, AI 칩 수출 법안 검토 중"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
+   "t": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+   "u": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+   "k": "내일 크리스마스 이브라서 주식시장이 일찍 마감되나요? 크리스마스 당일에 영업하는 곳은 어디인가요?"
   },
   {
    "s": "Moscow Times",
@@ -177,10 +177,10 @@
    "k": "테크노 나이트"
   },
   {
-   "s": "Straits Times",
-   "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
-   "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
-   "k": "일본의 내년도 신규 국채 발행액은 다카이치 후보의 공약과 마찬가지로 총 3,180억 달러에 달할 전망이다."
+   "s": "CNA",
+   "t": "US and China agree on 6-month extension of Busan trade pact",
+   "u": "https://www.channelnewsasia.com/world/us-and-china-agree-6-month-extension-busan-trade-pact-6734941",
+   "k": "미국과 중국, 부산 무역 협정 6개월 연장에 합의"
   }
  ]
 }
