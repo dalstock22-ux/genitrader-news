@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-24T07:07+09:00",
+ "updated": "2026-12-24T07:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Where UGA’s football uniforms end up after game day",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWlqZmpWaEVYeHJtcnRZdUdlbEk4OG9ieGZNdnRtR3plR05wTko2aFpKUUc3N1JtSHlqN2xELXVyY0p3LXVPaXltbkt3bkRpSnU5ek1MLXZjVy1PY2VRUmdRT2RqR09LU2k3cmhOb0dIdUJzY2x6N05VRHpVdHBnWF9B?oc=5",
-   "k": "UGA 미식축구팀 유니폼의 경기 후 행방"
+   "t": "US and China extend trade truce by another six months",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5"
   },
   {
    "s": "BBC",
@@ -40,9 +39,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "u": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "k": "중국이 핵심 광물 수출 금지를 검토하며 미-중 무역 전쟁 재발 위협, 희토류 주가 급등"
+   "t": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+   "u": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -58,15 +56,13 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "‘Toyflation’ hits Christmas gift prices in US",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-   "k": "'장난감 인플레이션'이 미국 크리스마스 선물 가격에 영향을 미치다"
+   "t": "Chile shuts down major copper mine amid environmental contamination crisis",
+   "u": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
   },
   {
    "s": "Arab News",
-   "t": "US confirms death of missing Afghan American businessman after Taliban provides DNA samples",
-   "u": "https://www.arabnews.com/world/us-confirms-death-of-missing-afghan-american-businessman-after-taliban-provides-dna-samples-3017590",
-   "k": "미국, 탈레반이 DNA 샘플을 제공한 후 실종된 아프가니스탄계 미국인 사업가의 사망을 확인"
+   "t": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+   "u": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591"
   },
   {
    "s": "CNA",
@@ -79,12 +75,6 @@
    "t": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
    "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
    "k": "월스트리트, 엔비디아 상승으로 마감했지만 인플레이션 데이터로 인한 경계감으로 변동성 큰 거래"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Government eyes revival of shopping tax rebate scheme",
-   "u": "https://www.bangkokpost.com/business/general/3377864/government-eyes-revival-of-shopping-tax-rebate-scheme",
-   "k": "정부, 쇼핑 세금 환급 제도 부활 검토"
   },
   {
    "s": "Euronews",
@@ -118,15 +108,13 @@
   },
   {
    "s": "CNN",
-   "t": "Few words, same agenda: How Eisenkot fared during his first meeting with Trump",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQankxdF9pd3F1OGNkU0ZiQjkzd1RkSHBaWUgwSlJfOFlNUklBVi1DUkJWckk4TDdoQUVUOGtHQ255NGpwNW9rNXlsTGZJcmljbDhqdHhpMjZlU25UcUFJZWJNcGdRdXFGWEZFU3NCUGdlVktTWWRlc0dacm9adDBBRFdQSlFNbGUzZk5LclVpclc?oc=5",
-   "k": "몇 마디 말, 동일한 의제: 트럼프 대통령과의 첫 회담에서 아이젠코트 장관이 어떻게 대처했는지"
+   "t": "Greece gets ready for its ‘Emily in Paris’ moment",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXBXWVN6Sk81OGQ4NXlCd3h4OWtOemxvMUN6Uldwb3Z1bWtDX21uR1JlZEw4NFVvci1kd3UycU92UmtZalZNT0x5YjhSZHJHNUNBT1otYy1TZE0xSFlwc1UyeFMxanNqWXd5czMtT3lzRXBZOWdRbV80T2NuN3piaDhFZC0?oc=5"
   },
   {
    "s": "CNN",
-   "t": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnRYTjVEUi1EU0xocHE0WmI2VHRJMlFKQ01mcWZoRmdEVGt0OGN4TlZzaUswMWZVOUJsanF0R3l2SXd1V21hNDI4NHMyVkstSURuZEljWGRuYVYtOEdjTlVKeHRqSi1UTnhkT25idWVHbEZNaGo5aHpXWW13N2d5T1d6TkZndw?oc=5",
-   "k": "남아프리카 공화국 경찰, 요하네스버그 서부에서 불법 채굴 용의자 9명이 총격으로 사망했다고 밝혀"
+   "t": "Inside the Kyiv hospital where surgery never stops",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlNxWG96bjRXNG1MSGFMaFNOX1l0czZieDJpRDNHZU5DLWpjYjlEM2loSk5LczdfQUFET3lPak5sYkJicWZCU2xXS2RIQXgzLXJZa2NiNEJSVXpDdUF2Z21FVXhwUU5ka0IzX196TkhWMFhLb2V1NXFVeEcwRVRYWEFpQlAzRktIenRWeVRkbkpOODhjOG4wdlhPSzBzODFsVlE?oc=5"
   },
   {
    "s": "CNBC",
@@ -148,9 +136,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-   "u": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-   "k": "애널리스트들이 2027년 더 많은 수익을 낼 수 있는 경로를 제시하면서 앤트로픽의 주가가 10% 급등했습니다."
+   "t": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "u": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "k": "중국이 핵심 광물 수출 금지를 검토하며 미-중 무역 전쟁 재발 위협, 희토류 주가 급등"
   },
   {
    "s": "Moscow Times",
@@ -166,21 +154,27 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-   "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-   "k": "드론 공격이 이라크 바스라 인근 유조선 3척을 겨냥하자 이라크가 석유 수출을 중단했습니다."
+   "t": "‘Toyflation’ hits Christmas gift prices in US",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+   "k": "'장난감 인플레이션'이 미국 크리스마스 선물 가격에 영향을 미치다"
   },
   {
    "s": "Arab News",
-   "t": "UK’s Burnham tells Israel’s Eisenkot to end settler West Bank violence",
-   "u": "https://www.arabnews.com/middle-east/uks-burnham-tells-israels-eisenkot-to-end-settler-west-bank-violence-3017589",
-   "k": "영국의 번햄 장관, 이스라엘의 아이젠코트 장관에게 서안지구 정착촌 폭력 사태 종식을 촉구"
+   "t": "US confirms death of missing Afghan American businessman after Taliban provides DNA samples",
+   "u": "https://www.arabnews.com/world/us-confirms-death-of-missing-afghan-american-businessman-after-taliban-provides-dna-samples-3017590",
+   "k": "미국, 탈레반이 DNA 샘플을 제공한 후 실종된 아프가니스탄계 미국인 사업가의 사망을 확인"
   },
   {
    "s": "CNA",
    "t": "Travel trends 2027: From chasing exchange rates to taking multiple honeymoons",
    "u": "https://www.channelnewsasia.com/luxury/experiences/travel-trends-2027-singapore-6722201",
    "k": "2027년 여행 트렌드: 환율에 민감한 여행에서 여러 번의 신혼여행을 즐기는 여행까지"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip",
+   "u": "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip",
+   "k": "미국 인플레이션 지표 발표를 앞두고 글로벌 주식 상승, AI에 대한 의구심은 여전하지만 유가 하락"
   }
  ]
 }
