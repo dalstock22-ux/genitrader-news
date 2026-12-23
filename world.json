@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:08+09:00",
+ "updated": "2026-12-23T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
-   "u": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
-   "k": "트럼프 전 대통령, AI 칩 수출 제한이 '대규모 무역 전쟁'을 초래할 위험이 있다고 경고한 것으로 알려짐"
+   "t": "Treasury yields are little changed ahead of PCE inflation data",
+   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
-   "u": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-   "k": "연준의 모든 결정일을 제외하면 S&P 500 지수는 3,290에 거래될 것입니다."
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian outbound tourism grows by 5% in 2026 — tourism industry union",
-   "u": "https://tass.com/economy/2239847",
-   "k": "2026년 러시아 해외여행 5% 증가 — 관광산업연합회"
+   "t": "US LNG exports rise by 7% in October, two-thirds of shipments go to Europe",
+   "u": "https://tass.com/economy/2239893",
+   "k": "10월 미국 LNG 수출 7% 증가, 수출 물량의 3분의 2가 유럽으로 향함"
   },
   {
    "s": "Al Jazeera",
@@ -76,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "China fines Japanese companies over exports of critical mineral for military technology",
-   "u": "https://www.channelnewsasia.com/east-asia/china-fines-japan-companies-gallium-exports-6733886",
-   "k": "중국, 군사 기술에 사용되는 핵심 광물 수출한 일본 기업에 벌금 부과"
+   "t": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+   "u": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+   "k": "중국, 미국 반도체 법안에 대응해 희토류 수출 규제 확대 검토 중: 소식통"
   },
   {
    "s": "Straits Times",
@@ -99,12 +99,6 @@
    "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
   },
   {
-   "s": "MercoPress",
-   "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
-   "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
    "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
@@ -112,9 +106,9 @@
   },
   {
    "s": "SCMP",
-   "t": "SFC holds urgent meetings with brokers after losses of US$12.8m in cyberattacks this year",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379123/sfc-holds-urgent-meetings-brokers-after-losses-us128m-cyberattacks-year",
-   "k": "SFC, 올해 사이버 공격으로 1,280만 달러 손실 발생 후 브로커들과 긴급 회의 개최"
+   "t": "Beijing tax authorities publicly name property tycoon Pan Shiyi’s wife over offshore trust",
+   "u": "https://www.scmp.com/economy/policy/article/3379140/beijing-tax-authorities-publicly-name-property-tycoon-pan-shiyis-wife-over-offshore-trust",
+   "k": "베이징 세무 당국, 부동산 거물 팡스이(Pan Shiyi)의 아내를 역외 신탁 혐의로 공개 지명"
   },
   {
    "s": "Economic Times",
@@ -160,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Is it fair to ask a family member for a loan right before Christmas?",
-   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
+   "t": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
+   "u": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+   "k": "연준의 모든 결정일을 제외하면 S&P 500 지수는 3,290에 거래될 것입니다."
   },
   {
    "s": "Moscow Times",
@@ -172,15 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s national debt deemed unsustainable, new IMF tranche: what is known",
-   "u": "https://tass.com/world/2239843",
-   "k": "우크라이나의 국가 부채가 감당할 수 없는 수준으로 간주됨. 새로운 IMF 차관: 알려진 내용"
+   "t": "Russia plans to produce 686 bcm of gas this year — Novak",
+   "u": "https://tass.com/economy/2239891",
+   "k": "러시아, 올해 가스 6,860억㎥ 생산 계획 — 노박 장관"
   },
   {
    "s": "Arab News",
    "t": "Turkiye raises minimum wage by 30% in 2027 amid inflation pressures",
    "u": "https://www.arabnews.com/business/turkiye-raises-minimum-wage-by-30-in-2027-amid-inflation-pressures-3017498",
    "k": "튀르키예, 인플레이션 압력 속에서 2027년 최저임금 30% 인상"
+  },
+  {
+   "s": "CNA",
+   "t": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+   "u": "https://www.channelnewsasia.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-6734021",
+   "k": "트럼프, AI 칩 수출 통제 법안 서명 여부에 대해 '지켜보겠다'고 답변"
   }
  ]
 }
