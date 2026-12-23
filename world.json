@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:38+09:00",
+ "updated": "2026-12-23T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -24,49 +24,49 @@
    "s": "BBC",
    "t": "Houthis and Yemen government trade blame after strike kills 17",
    "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-   "k": "공습으로 17명 사망한 후 후티 반군과 예멘 정부, 서로에게 책임 전가"
+   "k": "공습으로 17명이 사망한 후 후티 반군과 예멘 정부가 서로 비난을 주고받다"
   },
   {
    "s": "CNBC",
    "t": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
    "u": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "k": "우크라이나의 부채가 '지속 불가능한' 수준이라고 IMF가 러시아와의 휴전 합의를 앞두고 경고했습니다."
+   "k": "러시아와의 휴전 협정 체결을 앞두고 IMF가 우크라이나의 부채를 '지속 불가능한 수준'이라고 경고했습니다."
   },
   {
    "s": "CNBC",
    "t": "Christmas tree indicator points to cautious consumer spending",
    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
+   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
   },
   {
    "s": "Guardian",
-   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
-   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
+   "t": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+   "k": "트럼프 대통령이 이란 공격에 대한 '즉각적인 계획은 없다'고 발언한 후 유가가 하락하고 싼타 랠리가 런던 증시의 주가를 상승시켰습니다 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
    "t": "Is it fair to ask a family member for a loan right before Christmas?",
    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
+   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
+   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
   },
   {
    "s": "TASS",
    "t": "EU churns out sanctions trying to hinder development of Russian Arctic — Foreign Ministry",
    "u": "https://tass.com/politics/2239819",
-   "k": "러시아 외무부, EU가 러시아 북극 개발을 방해하기 위해 제재를 가하고 있다고 비판"
+   "k": "러시아 북극 개발을 저해하려는 EU의 제재 조치 — 러시아 외무부"
   },
   {
    "s": "Al Jazeera",
    "t": "Anthropic’s safety controls cannot stop rogue AI, report finds",
    "u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-   "k": "연구원들은 Anthropic의 안전 통제가 악성 AI를 막기에 불충분하다고 말합니다."
+   "k": "연구자들은 Anthropic의 안전 통제가 악성 AI를 막기에 불충분하다고 말합니다."
   },
   {
    "s": "Arab News",
@@ -78,13 +78,13 @@
    "s": "CNA",
    "t": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
    "u": "https://www.channelnewsasia.com/business/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-6733926",
-   "k": "포르투갈, AI 기반 공격 급증에 따라 사이버 위기 대응 사무소 비상 경보 발령"
+   "k": "포르투갈, AI 기반 공격 급증에 따라 사이버 위기 대응 사무소 비상 경계 발령"
   },
   {
    "s": "Straits Times",
    "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
    "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
-   "k": "일본의 내년도 신규 국채 발행액은 다카이치 후보의 공약과 마찬가지로 총 3,180억 달러에 달할 전망이다."
+   "k": "일본의 다음 회계연도 신규 정부 부채는 다카이치 장관의 공약에 따라 총 3,180억 달러에 이를 전망이다."
   },
   {
    "s": "Bangkok Post",
@@ -102,13 +102,13 @@
    "s": "MercoPress",
    "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
    "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
+   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 이사로 임명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
    "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
-   "k": "의회, 주요 AI, 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
+   "k": "의회, 주요 AI 및 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
   },
   {
    "s": "SCMP",
@@ -120,7 +120,7 @@
    "s": "Economic Times",
    "t": "Bank of India, Canara Bank: January 2027 changes",
    "u": "https://economictimes.indiatimes.com/wealth/invest/bank-of-india-canara-bank-customers-check-new-changes-and-banking-rules-from-january-2027/articleshow/136973496.cms",
-   "k": "인도은행, 카나라은행: 2027년 1월 변경 사항"
+   "k": "Bank of India, Canara Bank: 2027년 1월 변경 사항"
   },
   {
    "s": "CNN",
@@ -150,13 +150,13 @@
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
-   "u": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
-   "k": "레이첼 매도우, 팬과의 Q&A, 허리 통증, 2027년에 대한 낙관론: '저는 여전히 트럼프에게 근본적으로 지루함을 느낍니다'"
+   "t": "‘A unique, safe place’: community mourns loss of rail ticket office in digital era",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/23/gobowen-railway-station-closure-community-hub-station",
+   "k": "‘독특하고 안전한 장소’: 디지털 시대에 철도 매표소의 폐쇄를 애도하는 지역사회"
   },
   {
    "s": "MarketWatch",
@@ -168,19 +168,19 @@
    "s": "Moscow Times",
    "t": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
    "u": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
-   "k": "나비울리나 총재의 임기 논쟁에 앞서 중앙은행 부총재 사임"
+   "k": "나비울리나 총재 임기 논쟁에 앞서 중앙은행 부총재 사임"
   },
   {
    "s": "TASS",
    "t": "Europe withdraws 43% of gas volumes injected into storage facilities over summer",
    "u": "https://tass.com/economy/2239793",
-   "k": "유럽, 여름철 저장 시설에 주입한 가스 물량의 43% 회수"
+   "k": "유럽, 여름철 저장 시설에 주입한 가스 물량의 43%를 인출"
   },
   {
    "s": "Arab News",
    "t": "Eisenkot warns Iran of ‘heavy price’ over chemical weapons after Trump talks",
    "u": "https://www.arabnews.com/middle-east/eisenkot-warns-iran-of-heavy-price-over-chemical-weapons-after-trump-talks-3017469",
-   "k": "아이젠코트 참모총장, 트럼프 대통령과의 회담 후 이란에 화학무기 사용 시 '엄중한 대가'를 치르게 될 것이라고 경고"
+   "k": "아이젠코트, 트럼프 대통령과의 회담 후 이란에 화학무기 사용 시 '엄중한 대가'를 치르게 될 것이라고 경고"
   }
  ]
 }
