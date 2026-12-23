@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:08:14+09:00",
+  "updated": "2026-12-23T10:37:31+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "정부, 한은 발권력으로 서민금융 지원 검토…한은 난색",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612237186H",
+      "published": "2026-12-23T10:28:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "퇴직금 체불 막는다…2030년까지 모든 사업장 사외적립 추진",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223051900530",
+      "published": "2026-12-23T10:10:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "물가지표 발표 앞둔 美증시 숨 고르기…\"1월 금리 인상 가능성 85% 전망\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612236802i",
+      "published": "2026-12-23T08:40:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "사우디 석유시설까지 타격한 후티…국제유가 3%대 급등",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612236814i",
+      "published": "2026-12-23T08:33:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "부산 경부선 구포∼가야차량기지 8.9㎞ 구간 철도 지하화 확정",
@@ -167,17 +195,17 @@
     },
     {
       "category": "부동산",
-      "title": "만 39세도 청년 버팀목대출…수도권 전셋집 4억까지 가능",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122261081",
-      "published": "2026-12-22T18:05:40+09:00"
-    },
-    {
-      "category": "부동산",
       "title": "혼자 살아도 비좁은 원룸…최대 19㎡로 넓어진다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122261091",
       "published": "2026-12-22T18:05:05+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "만 39세도 청년 버팀목대출…수도권 전셋집 4억까지 가능",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122261081",
+      "published": "2026-12-22T18:05:00+09:00"
     },
     {
       "category": "부동산",
@@ -219,7 +247,7 @@
       "title": "11월 서울 아파트 실거래, 매매·전월세 '동반 감소'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122260081",
-      "published": "2026-12-22T17:31:07+09:00"
+      "published": "2026-12-22T17:31:00+09:00"
     },
     {
       "category": "부동산",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261222092900008",
       "published": "2026-12-22T11:40:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "산타랠리에도 웃지 못하는 채권시장…AI 투자에 '경고등'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612224883i",
-      "published": "2026-12-22T10:55:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[2027 경제정책] 코스닥 승강제 상반기 윤곽…상폐 기준도 바뀐다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221157300002",
-      "published": "2026-12-22T10:32:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[2027 경제정책] 정부, 내년 성장률 3.9% 전망…1.7%p 상향",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221126900002",
-      "published": "2026-12-22T10:29:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "中 연구원 \"AI로 암호 해독법 발견\"…비트코인·인터넷 보안 위협",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612224252i",
-      "published": "2026-12-22T10:01:06+09:00"
     }
   ]
 }
