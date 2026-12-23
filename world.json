@@ -1,48 +1,54 @@
 {
- "updated": "2026-12-24T00:40+09:00",
+ "updated": "2026-12-24T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "symbol__ Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QVlR5UzA1NjUxUi1VSzFHdDlscFgxUWZwT1NCQlZaZGJSYklBbWpmNFFlaDRTaVBzdldmRnloRGt6d0drTDdIdmc0OVU?oc=5",
-   "k": "symbol__ 주가 및 전망"
+   "t": "Few words, same agenda: How Eisenkot fared during his first meeting with Trump",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQankxdF9pd3F1OGNkU0ZiQjkzd1RkSHBaWUgwSlJfOFlNUklBVi1DUkJWckk4TDdoQUVUOGtHQ255NGpwNW9rNXlsTGZJcmljbDhqdHhpMjZlU25UcUFJZWJNcGdRdXFGWEZFU3NCUGdlVktTWWRlc0dacm9adDBBRFdQSlFNbGUzZk5LclVpclc?oc=5",
+   "k": "몇 마디 말, 동일한 의제: 트럼프 대통령과의 첫 회담에서 아이젠코트 장관이 어떻게 대처했는지"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump argues Congress-approved bill to crack down on chip smuggling could hurt economy",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWTVhMSFRnU2RIN0N3czhJY2l4SjFzU1ZQNDFFUEYwN182SWF5VWNMWGdPRXFaa1VyaktSM0RPU0p3NnZmNkt5Y1d4Z0tPMGZndVRTdjl0WW9vWVFQV1lHQkRwYXlrRmdZWUdZek15QQ?oc=5",
+   "k": "트럼프, 반도체 밀수 단속을 위한 의회 승인 법안이 경제에 타격을 줄 수 있다고 주장"
   },
   {
    "s": "BBC",
    "t": "Pet owners given more information on vet costs as reforms kick in",
    "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-   "k": "개혁이 시작되면서 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
+   "k": "개혁이 시행됨에 따라 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
   },
   {
    "s": "BBC",
    "t": "Anthropic's internal AI agents could cheat safety controls, report says",
    "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속이고, 안전 통제를 우회할 수 있다고 합니다."
+   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속임수를 쓰고, 안전 통제를 우회할 수 있다고 합니다."
   },
   {
    "s": "CNBC",
-   "t": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-   "u": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
-   "k": "이 소비재 주식은 방금 극적인 모멘텀 변화를 겪었습니다. 지금부터 이 종목을 거래하는 방법"
+   "t": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
   },
   {
    "s": "CNBC",
-   "t": "Christmas tree indicator points to cautious consumer spending",
-   "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
+   "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "k": "'절반만 채워진 유리잔 같은 시장이 아닙니다': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
-   "t": "Imperial Brands receives ‘best and final’ takeover offer, as Santa rally drives FTSE 100 higher – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-   "k": "트럼프 대통령이 이란 공격에 대한 '즉각적인 계획은 없다'고 발언한 후 유가가 하락하고 싼타 랠리가 런던 증시의 주가를 상승시켰습니다 – 비즈니스 라이브"
+   "t": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+   "u": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+   "k": "올해 크리스마스, 미국인들은 산타처럼 돈을 쓰지만 스크루지처럼 느낍니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "u": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "k": "가족의 기대와 조건이 걸림돌이 되기 전까지는 $19,000의 비과세 증여가 간단해 보입니다."
+   "t": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+   "u": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+   "k": "내년에는 주택 구매자들이 7%의 주택담보대출 금리에 발이 묶일 수 있습니다. AI 대출 열풍을 탓하십시오."
   },
   {
    "s": "Moscow Times",
@@ -58,21 +64,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Man United’s Lammens says Forest game is ‘most important of our lives’",
-   "u": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
-   "k": "맨유의 라멘스, 노팅엄 포레스트와의 경기를 '우리 인생에서 가장 중요한 경기'라고 말하다"
+   "t": "Iran’s strategy for a wider war and building economic resilience",
+   "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+   "k": "더 광범위한 전쟁을 위한 이란의 전략과 경제적 회복력 구축"
   },
   {
    "s": "Arab News",
    "t": "Al-Ahsa festival to highlight date industry",
    "u": "https://www.arabnews.com/saudi-arabia/al-ahsa-festival-to-highlight-date-industry-3017533",
-   "k": "대추야자 산업을 조명하는 알아사(Al-Ahsa) 축제"
+   "k": "대추야자 산업을 조명하는 알아사 축제"
   },
   {
    "s": "CNA",
    "t": "Dollar gains as inflation, growth data back Fed hike bets",
    "u": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
-   "k": "인플레이션 및 성장률 데이터가 연준의 금리 인상 가능성을 뒷받침하면서 달러 가치 상승"
+   "k": "인플레이션 및 성장률 데이터가 연준의 금리 인상 전망을 뒷받침하면서 달러 가치 상승"
   },
   {
    "s": "Straits Times",
@@ -90,73 +96,73 @@
    "s": "Euronews",
    "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
    "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈 해협을 장악하려고 할 것이라고 합니다."
+   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
   },
   {
    "s": "MercoPress",
    "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
    "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 이사로 임명"
+   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
    "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
-   "k": "의회, 주요 AI 및 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
+   "k": "의회, 주요 AI, 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
   },
   {
    "s": "SCMP",
-   "t": "Citadel Securities CEO leads donors for US$25 million safety fund after Jacky Liang death",
-   "u": "https://www.scmp.com/business/article/3379151/citadel-securities-ceo-leads-donors-us25-million-safety-fund-after-jacky-liang-death",
-   "k": "시타델 시큐리티스(Citadel Securities) CEO, 재키 리앙(Jacky Liang) 사망 후 2,500만 달러 규모의 안전 기금 마련을 위한 기부자 모금 주도"
+   "t": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
+   "u": "https://www.scmp.com/presented/business/banking-finance/topics/hashkey-hkust-2027-ai-outlook/article/3379063/hashkey-and-hkust-unveil-2027-digital-asset-outlook-using-480-ai-agents",
+   "k": "HashKey와 HKUST, 480개의 AI 에이전트를 활용한 2027년 디지털 자산 전망 발표"
   },
   {
    "s": "Economic Times",
    "t": "India’s H1 exports to FTA partners up 89% from FY18",
    "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-h1-exports-to-fta-partners-up-89-from-fy18-govt/articleshow/136986638.cms",
-   "k": "인도의 FTA 체결국 대상 상반기 수출, 2018회계연도 대비 89% 증가"
+   "k": "인도의 FTA 체결국에 대한 상반기 수출, 2018회계연도 대비 89% 증가"
   },
   {
    "s": "CNN",
-   "t": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
-   "k": "Anthropic의 내부 AI 에이전트가 발각되지 않고 통제 불능 상태가 될 수 있다는 연구 결과"
+   "t": "symbol__ Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QVlR5UzA1NjUxUi1VSzFHdDlscFgxUWZwT1NCQlZaZGJSYklBbWpmNFFlaDRTaVBzdldmRnloRGt6d0drTDdIdmc0OVU?oc=5",
+   "k": "symbol__ 주가 시세 및 전망"
   },
   {
    "s": "BBC",
    "t": "Houthis and Yemen government trade blame after strike kills 17",
    "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-   "k": "공습으로 17명이 사망한 후 후티 반군과 예멘 정부가 서로 비난을 주고받다"
+   "k": "공습으로 17명 사망한 후 후티 반군과 예멘 정부, 서로에게 책임 전가"
   },
   {
    "s": "CNBC",
-   "t": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "u": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "k": "연준이 선호하는 인플레이션 지표는 11월에 3.8%로 예상보다 높았으며, 이는 연준에 대한 압력을 가중시켰습니다."
+   "t": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "u": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "k": "트럼프, AI 칩 수출 통제 법안 서명 여부 미정"
   },
   {
    "s": "CNBC",
-   "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "t": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "u": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유를 알아보세요."
   },
   {
    "s": "Guardian",
-   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "k": "Nvidia 주문 취소로 중고 AI 칩 시장에 공급 과잉 발생"
+   "t": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+   "u": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+   "k": "트럼프 대통령은 미국 인구 감소가 '큰 승리'라고 말하지만, 이는 일자리 측면에서는 나쁜 소식입니다."
   },
   {
    "s": "MarketWatch",
-   "t": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
-   "u": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "k": "모더나는 올해 S&P 500 지수를 이끌고 있습니다. 맞춤형 암 백신의 다음 단계는 다음과 같습니다."
+   "t": "You could have over $400 in unused perks hiding in your subscriptions",
+   "u": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+   "k": "구독에 포함된 미사용 혜택이 $400 이상일 수 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
    "s": "TASS",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Israeli forces intensify occupied West Bank raids, arrest dozens",
-   "u": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
-   "k": "이스라엘군, 점령지 서안지구 습격 강화, 수십 명 체포"
+   "t": "Man United’s Lammens says Forest game is ‘most important of our lives’",
+   "u": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
+   "k": "맨유의 라멘스, 노팅엄 포레스트와의 경기를 '우리 인생에서 가장 중요한 경기'라고 표현"
   },
   {
    "s": "Arab News",
    "t": "Jouf camping markets see winter demand",
    "u": "https://www.arabnews.com/saudi-arabia/jouf-camping-markets-see-winter-demand-3017536",
    "k": "자우프 캠핑 시장, 겨울 수요 증가"
-  },
-  {
-   "s": "CNA",
-   "t": "Altria, Japan Tobacco lift Imperial Brands bid to $40 billion as deadline looms",
-   "u": "https://www.channelnewsasia.com/business/altria-japan-tobacco-lift-imperial-brands-bid-40-billion-deadline-looms-6734361",
-   "k": "마감 시한이 다가옴에 따라 알트리아, 재팬토바코가 임페리얼 브랜즈 인수 제안가를 400억 달러로 상향 조정"
   }
  ]
 }
