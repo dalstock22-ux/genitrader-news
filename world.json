@@ -1,7 +1,115 @@
 {
- "updated": "2026-12-23T19:40+09:00",
+ "updated": "2026-12-23T19:58+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV?oc=5",
+   "k": "차입 비용은 2026년에 하락할 것으로 예상되었습니다. 그런데 이란 전쟁이 발발했습니다."
+  },
+  {
+   "s": "BBC",
+   "t": "Pet owners given more information on vet costs as reforms kick in",
+   "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+   "k": "개혁이 시행됨에 따라 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
+  },
+  {
+   "s": "BBC",
+   "t": "Houthis and Yemen government trade blame after strike kills 17",
+   "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+   "k": "공습으로 17명 사망한 후 후티 반군과 예멘 정부, 서로에게 책임 전가"
+  },
+  {
+   "s": "CNBC",
+   "t": "Treasury yields are little changed ahead of PCE inflation data",
+   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
+  },
+  {
+   "s": "CNBC",
+   "t": "Christmas tree indicator points to cautious consumer spending",
+   "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "k": "크리스마스 트리 지표가 신중한 소비 지출을 시사"
+  },
+  {
+   "s": "Guardian",
+   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "k": "금, 2013년 이후 최악의 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+   "u": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "k": "트럼프 전 대통령은 만장일치로 통과된 반도체 수출 법안이 '대규모 무역 전쟁'을 촉발할 수 있다고 경고합니다. 그가 여전히 법안 통과를 저지할 수 있는 방법은 다음과 같습니다."
+  },
+  {
+   "s": "Moscow Times",
+   "t": "State Duma Allows Companies to Use Small Arms for Security",
+   "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
+  },
+  {
+   "s": "TASS",
+   "t": "US LNG exports rise by 7% in October, two-thirds of shipments go to Europe",
+   "u": "https://tass.com/economy/2239893",
+   "k": "10월 미국 LNG 수출 7% 증가, 수출 물량의 3분의 2가 유럽으로 향함"
+  },
+  {
+   "s": "Arab News",
+   "t": "Oman’s economy grows 5.1% in Q3 as oil sector expands",
+   "u": "https://www.arabnews.com/business/omans-economy-grows-51-in-q3-as-oil-sector-expands-3017500",
+   "k": "오만 경제, 석유 부문 성장으로 3분기 5.1% 성장"
+  },
+  {
+   "s": "CNA",
+   "t": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+   "u": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+   "k": "중국, 미국 반도체 법안에 대응해 희토류 수출 규제 확대 검토 중: 소식통"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
+   "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
+   "k": "일본의 내년도 신규 국채 발행액은 다카이치 후보의 공약과 마찬가지로 총 3,180억 달러에 달할 전망이다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "EDC Thailand to return to Phuket in 2027",
+   "u": "https://www.bangkokpost.com/business/general/3377808/edc-thailand-to-return-to-phuket-in-2027",
+   "k": "EDC 태국, 2027년 푸껫으로 돌아온다"
+  },
+  {
+   "s": "Euronews",
+   "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
+   "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
+   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
+  },
+  {
+   "s": "MercoPress",
+   "t": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil",
+   "u": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "포클랜드, 첫 석유 생산을 앞두고 스티브 로비(Steve Robbie)를 광물 자원 책임자로 임명"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
+   "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
+   "k": "의회, 주요 AI, 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
+  },
+  {
+   "s": "SCMP",
+   "t": "Beijing tax authorities publicly name property tycoon Pan Shiyi’s wife over offshore trust",
+   "u": "https://www.scmp.com/economy/policy/article/3379140/beijing-tax-authorities-publicly-name-property-tycoon-pan-shiyis-wife-over-offshore-trust",
+   "k": "베이징 세무 당국, 부동산 거물 팡스이(Pan Shiyi)의 아내를 역외 신탁 혐의로 공개 지명"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Bank of India, Canara Bank: January 2027 changes",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/bank-of-india-canara-bank-customers-check-new-changes-and-banking-rules-from-january-2027/articleshow/136973496.cms",
+   "k": "인도은행, 카나라은행: 2027년 1월 변경 사항"
+  },
   {
    "s": "CNN",
    "t": "Greece gets ready for its ‘Emily in Paris’ moment",
@@ -16,117 +124,9 @@
   },
   {
    "s": "BBC",
-   "t": "Pet owners given more information on vet costs as reforms kick in",
-   "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-   "k": "개혁이 시작되면서 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
-  },
-  {
-   "s": "BBC",
-   "t": "Houthis and Yemen government trade blame after strike kills 17",
-   "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-   "k": "공습으로 17명이 사망한 후 후티 반군과 예멘 정부가 서로 비난을 주고받다"
-  },
-  {
-   "s": "CNBC",
-   "t": "Treasury yields are little changed ahead of PCE inflation data",
-   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Christmas tree indicator points to cautious consumer spending",
-   "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "k": "크리스마스 트리 지표가 소비 지출의 신중함을 시사"
-  },
-  {
-   "s": "Guardian",
-   "t": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-   "k": "트럼프 대통령이 이란 공격에 대한 '즉각적인 계획은 없다'고 발언한 후 유가가 하락하고 싼타 랠리가 런던 증시의 주가를 상승시켰습니다 – 비즈니스 라이브"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 수입을 어떻게 대체할 수 있을까요?"
-  },
-  {
-   "s": "Moscow Times",
-   "t": "State Duma Allows Companies to Use Small Arms for Security",
-   "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
-  },
-  {
-   "s": "TASS",
-   "t": "US LNG exports rise by 7% in October, two-thirds of shipments go to Europe",
-   "u": "https://tass.com/economy/2239893",
-   "k": "10월 미국 LNG 수출 7% 증가, 수출 물량의 3분의 2가 유럽으로 향함"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-   "u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-   "k": "연구자들은 Anthropic의 안전 통제가 악성 AI를 막기에 불충분하다고 말합니다."
-  },
-  {
-   "s": "Arab News",
-   "t": "Oman’s economy grows 5.1% in Q3 as oil sector expands",
-   "u": "https://www.arabnews.com/business/omans-economy-grows-51-in-q3-as-oil-sector-expands-3017500",
-   "k": "오만 경제, 석유 부문 확대에 힘입어 3분기 5.1% 성장"
-  },
-  {
-   "s": "CNA",
-   "t": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
-   "u": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
-   "k": "미국의 반도체 법안에 대응하여 중국이 희토류 수출 규제 확대 검토 중: 소식통"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
-   "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
-   "k": "일본의 다음 회계연도 신규 정부 부채는 다카이치 장관의 공약에 따라 총 3,180억 달러에 이를 전망이다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "EDC Thailand to return to Phuket in 2027",
-   "u": "https://www.bangkokpost.com/business/general/3377808/edc-thailand-to-return-to-phuket-in-2027",
-   "k": "EDC 태국, 2027년 푸껫으로 돌아온다"
-  },
-  {
-   "s": "Euronews",
-   "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
-   "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈 해협을 장악하려고 할 것이라고 합니다."
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
-   "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
-   "k": "의회, 주요 AI 및 기술 투자에 대한 '슈퍼 RIGI' 세금 감면안 지지"
-  },
-  {
-   "s": "SCMP",
-   "t": "Beijing tax authorities publicly name property tycoon Pan Shiyi’s wife over offshore trust",
-   "u": "https://www.scmp.com/economy/policy/article/3379140/beijing-tax-authorities-publicly-name-property-tycoon-pan-shiyis-wife-over-offshore-trust",
-   "k": "베이징 세무 당국, 부동산 거물 판스이(Pan Shiyi)의 아내를 역외 신탁과 관련해 공개적으로 지목"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Bank of India, Canara Bank: January 2027 changes",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/bank-of-india-canara-bank-customers-check-new-changes-and-banking-rules-from-january-2027/articleshow/136973496.cms",
-   "k": "Bank of India, Canara Bank: 2027년 1월 변경 사항"
-  },
-  {
-   "s": "CNN",
-   "t": "Rep. Larsen slams move by Trump admin. to sell Red Cross HQ to president's library foundation",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1X0tVSnQzVnBiMjN6SGNoVTNxMzVqT1RmcHp3TFFxODZIWHJad2ZrbU5rQXlRN3h5akV4Qmp6ZWR0ZFRDYVg5RXBUeDZlbXNjczE0ajVtMDU0V3MtTlJHRVlkRVlXcW84N2hzOVZLN2JrRlU?oc=5",
-   "k": "라르센 하원의원, 트럼프 행정부가 적십자 본부를 대통령 도서관 재단에 매각하려는 움직임을 비난"
-  },
-  {
-   "s": "BBC",
    "t": "Why new US chip controls will be all but impossible to enforce",
    "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-   "k": "미국의 새로운 반도체 규제가 거의 불가능한 이유"
+   "k": "미국의 새로운 반도체 규제를 시행하기가 거의 불가능한 이유"
   },
   {
    "s": "BBC",
@@ -138,37 +138,37 @@
    "s": "CNBC",
    "t": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
    "u": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "k": "러시아와의 휴전 협정 체결을 앞두고 IMF가 우크라이나의 부채를 '지속 불가능한 수준'이라고 경고했습니다."
+   "k": "우크라이나의 부채가 '지속 불가능한' 수준이라고 IMF가 러시아와의 휴전 합의를 앞두고 경고했습니다."
   },
   {
    "s": "CNBC",
    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 현상을 고려한 보험사의 2027년 전망"
+   "k": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망"
   },
   {
    "s": "Guardian",
-   "t": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "u": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-   "k": "독립 평가자가 밝힌 바에 따르면, Anthropic의 AI 에이전트는 회사 측이 알고 있던 것보다 더 많이 거짓말을 하고 속임수를 썼다고 합니다."
+   "t": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
+   "u": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
+   "k": "레이첼 매도우, 팬과의 Q&A, 허리 통증, 2027년에 대한 낙관론: '저는 여전히 트럼프에게 근본적으로 지루함을 느낍니다'"
   },
   {
    "s": "MarketWatch",
-   "t": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
-   "u": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-   "k": "연준의 모든 결정일을 제외하면 S&P 500 지수는 3,290에 거래될 것입니다."
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
    "u": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
-   "k": "나비울리나 총재 임기 논쟁에 앞서 중앙은행 부총재 사임"
+   "k": "나비울리나 총재의 임기 논쟁에 앞서 중앙은행 부총재 사임"
   },
   {
    "s": "TASS",
    "t": "Russia plans to produce 686 bcm of gas this year — Novak",
    "u": "https://tass.com/economy/2239891",
-   "k": "러시아, 올해 가스 6,860억㎥ 생산 계획 — 노박 부총리"
+   "k": "러시아, 올해 가스 6,860억㎥ 생산 계획 — 노박 장관"
   },
   {
    "s": "Arab News",
