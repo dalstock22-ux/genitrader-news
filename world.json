@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T14:08+09:00",
+ "updated": "2026-12-23T14:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBTlBFcEFZV1B2NE9UVWN4dzBFNldQSndfZFRqbUNMaUlTYS1wUXZ1MmJobkNKeHdqUFNLMUlfcmVRRlJmaElHeVN3Z3VfWlRkaFQ1RGU5QWpZUEJ2QlpiY0NmdFE2NUpyZm5hakVqS2JqNUxqVVE?oc=5",
-   "k": "트럼프 대통령, 이스라엘 신임 총리와의 회담 후 \"이란에 대한 즉각적인 계획은 없다\"고 밝혀"
+   "t": "Rep. Larsen slams move by Trump admin. to sell Red Cross HQ to president's library foundation",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1X0tVSnQzVnBiMjN6SGNoVTNxMzVqT1RmcHp3TFFxODZIWHJad2ZrbU5rQXlRN3h5akV4Qmp6ZWR0ZFRDYVg5RXBUeDZlbXNjczE0ajVtMDU0V3MtTlJHRVlkRVlXcW84N2hzOVZLN2JrRlU?oc=5",
+   "k": "라르센 하원의원, 트럼프 행정부가 적십자 본부를 대통령 도서관 재단에 매각하려는 움직임을 비난"
   },
   {
    "s": "CNN",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-   "u": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-   "k": "전문가들은 OpenAI의 '결혼' 보고서가 AI를 인간화하는 위험성을 보여준다고 말합니다."
+   "t": "Japan’s megabanks are betting billions on India’s credit boom",
+   "u": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "k": "일본의 메가뱅크들이 인도의 신용 대출 붐에 수십억 달러를 베팅하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -76,15 +76,15 @@
   },
   {
    "s": "CNA",
-   "t": "From Unforgiven to Million Dollar Baby: Clint Eastwood's top films",
-   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/unforgiven-million-dollar-baby-clint-eastwoods-top-films-6733251",
-   "k": "'용서받지 못한 자'부터 '밀리언 달러 베이비'까지: 클린트 이스트우드의 최고 영화"
+   "t": "Trump names energy official Jarrod Agen as White House communications director",
+   "u": "https://www.channelnewsasia.com/world/trump-energy-official-jarrod-agen-white-house-communications-director-6733536",
+   "k": "트럼프 대통령, 에너지부 공무원 재로드 에이건을 백악관 커뮤니케이션 국장으로 임명"
   },
   {
    "s": "Straits Times",
-   "t": "Where to invest $10,000 in 2027 as Singapore bank shares retreat",
-   "u": "https://www.straitstimes.com/business/where-to-invest-10000-in-2027-as-singapore-bank-shares-retreat",
-   "k": "싱가포르 은행주가 하락하는 가운데 2027년에 10,000달러를 투자할 곳"
+   "t": "Singapore’s core inflation rose to 1.9% in November",
+   "u": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november",
+   "k": "싱가포르의 핵심 인플레이션, 11월 1.9%로 상승"
   },
   {
    "s": "Bangkok Post",
@@ -129,12 +129,6 @@
    "k": "산타콘-범죄자: 자선 단체를 위한 1백만 달러 이상의 기부금을 횡령한 혐의로 기소된 연례 크리스마스 행사의 주최자가 유죄를 인정했습니다."
   },
   {
-   "s": "CNN",
-   "t": "Hegseth summoned to testify before Congress on Iran war",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU80bjFHVE9BeExYdHJfc0dESU5QTFd6emhKdnpVLWpGVlFMbXNVRlhLd2VEemZEcDVsSTN4WUNkZTJudF9jUVF4N1I4RVJ3bE9XZ21ZNV8tckVYQzJSSzg0Z2UxbmxNUDRhLUdSWk92Q3B4ZlVNWlRoTm8wd3E1d0tUYjl6cEJuU0E?oc=5",
-   "k": "헤게스, 이란 전쟁에 대해 의회에서 증언하도록 소환됨"
-  },
-  {
    "s": "BBC",
    "t": "Why TV prices are beating inflation",
    "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
@@ -142,15 +136,15 @@
   },
   {
    "s": "BBC",
-   "t": "China and EU criticise US move to restrict AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
+   "t": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+   "k": "연방거래위원회(FTC), 아동 안전 관련 주장에 대한 '공허한 약속'을 이유로 Roblox와 CEO를 고소"
   },
   {
    "s": "CNBC",
-   "t": "Trump says 'no immediate plan' for new military action against Iran",
-   "u": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-   "k": "트럼프 대통령, 이란에 대한 새로운 군사 행동에 대해 '당장의 계획은 없다'고 밝혀"
+   "t": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "u": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+   "k": "전문가들은 OpenAI의 '결혼' 보고서가 AI를 인간화하는 위험성을 보여준다고 말합니다."
   },
   {
    "s": "CNBC",
@@ -181,6 +175,12 @@
    "t": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
    "u": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
    "k": "IMF, 세네갈에 20억 달러 대출 승인... 올림픽 근로자들은 임금 지급을 기다리는 중"
+  },
+  {
+   "s": "Arab News",
+   "t": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+   "u": "https://www.arabnews.com/world/imf-warns-on-ukraine-debt-despite-16-billion-funding-as-war-drags-on-3017477",
+   "k": "IMF, 전쟁이 지속되는 가운데 16억 달러의 자금 지원에도 불구하고 우크라이나의 부채에 대해 경고"
   }
  ]
 }
