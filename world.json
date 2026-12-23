@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:08+09:00",
+ "updated": "2026-12-24T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -11,7 +11,8 @@
   {
    "s": "CNN",
    "t": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnRYTjVEUi1EU0xocHE0WmI2VHRJMlFKQ01mcWZoRmdEVGt0OGN4TlZzaUswMWZVOUJsanF0R3l2SXd1V21hNDI4NHMyVkstSURuZEljWGRuYVYtOEdjTlVKeHRqSi1UTnhkT25idWVHbEZNaGo5aHpXWW13N2d5T1d6TkZndw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnRYTjVEUi1EU0xocHE0WmI2VHRJMlFKQ01mcWZoRmdEVGt0OGN4TlZzaUswMWZVOUJsanF0R3l2SXd1V21hNDI4NHMyVkstSURuZEljWGRuYVYtOEdjTlVKeHRqSi1UTnhkT25idWVHbEZNaGo5aHpXWW13N2d5T1d6TkZndw?oc=5",
+   "k": "남아프리카 공화국 경찰, 요하네스버그 서부에서 불법 채굴 용의자 9명이 총격으로 사망했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -27,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "u": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-   "k": "UAE '스파이 셰이크', 민주당이 권력을 잡기 몇 주 전에 트럼프 암호화폐 지분 49% 포기"
+   "t": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "k": "PCE 인플레이션 지표 발표를 앞두고 국채 수익률은 거의 변동이 없습니다."
   },
   {
    "s": "CNBC",
@@ -40,12 +41,14 @@
   {
    "s": "Guardian",
    "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
+   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-   "u": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
+   "t": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+   "u": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+   "k": "소프트웨어 엔지니어들이 정체성 위기를 겪고 있습니다. ‘이제 여기서는 아무도 코드를 작성하지 않습니다.’"
   },
   {
    "s": "Moscow Times",
@@ -67,8 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Three oil tankers attacked off Iraq’s Basra port",
-   "u": "https://www.arabnews.com/middle-east/three-oil-tankers-attacked-off-iraqs-basra-port-3017552"
+   "t": "Riyadh Social Forum explores AI’s impact on society",
+   "u": "https://www.arabnews.com/saudi-arabia/riyadh-social-forum-explores-ais-impact-on-society-3017561",
+   "k": "리야드 사회 포럼, AI가 사회에 미치는 영향 탐구"
   },
   {
    "s": "CNA",
@@ -81,6 +85,12 @@
    "t": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip",
    "u": "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip",
    "k": "미국 인플레이션 지표 발표를 앞두고 글로벌 주식 상승, AI에 대한 의구심은 여전하지만 유가 하락"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Government eyes revival of shopping tax rebate scheme",
+   "u": "https://www.bangkokpost.com/business/general/3377864/government-eyes-revival-of-shopping-tax-rebate-scheme",
+   "k": "정부, 쇼핑 세금 환급 제도 부활 검토"
   },
   {
    "s": "Euronews",
@@ -109,7 +119,8 @@
   {
    "s": "Economic Times",
    "t": "US economy grows 4.3% in Q3 2026",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-economy-grows-4-3-in-q3-2026-fastest-pace-in-two-years-as-consumer-spending-investment-pick-up/articleshow/136989555.cms"
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-economy-grows-4-3-in-q3-2026-fastest-pace-in-two-years-as-consumer-spending-investment-pick-up/articleshow/136989555.cms",
+   "k": "2026년 3분기 미국 경제 성장률 4.3%"
   },
   {
    "s": "CNN",
@@ -138,12 +149,14 @@
   {
    "s": "Guardian",
    "t": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "k": "트럼프 대통령, 이란에 대한 즉각적인 공격 계획 없다고 밝히자 유가 하락"
   },
   {
    "s": "MarketWatch",
-   "t": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
-   "u": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories"
+   "t": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "u": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "k": "중국이 핵심 광물 수출 금지를 검토하며 미-중 무역 전쟁 재발 위협, 희토류 주가 급등"
   },
   {
    "s": "Moscow Times",
@@ -165,14 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "UN chief decries Gaza babies freezing to death, 1 million trapped in Yemen’s Taiz",
-   "u": "https://www.arabnews.com/middle-east/un-chief-decries-gaza-babies-freezing-to-death-1-million-trapped-in-yemens-taiz-3017558",
-   "k": "유엔 사무총장, 가자지구 영유아 동사 및 예멘 타이즈에 갇힌 100만 명의 상황을 비난"
-  },
-  {
-   "s": "CNA",
-   "t": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer",
-   "u": "https://www.channelnewsasia.com/business/altria-japan-tobacco-lift-imperial-bid-38-billion-final-offer-6734361"
+   "t": "What we are reading today: ‘Relational Leadership’ makes a case for trust in the age of AI",
+   "u": "https://www.arabnews.com/books-gaming/what-we-are-reading-today-relational-leadership-makes-a-case-for-trust-in-the-age-of-ai-3015836",
+   "k": "오늘 읽을 내용: ‘관계형 리더십’은 AI 시대에 신뢰의 중요성을 강조합니다."
   }
  ]
 }
