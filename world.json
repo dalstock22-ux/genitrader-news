@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:08+09:00",
+ "updated": "2026-12-23T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,8 +9,14 @@
    "k": "symbol__ 주가 시세 및 전망"
   },
   {
+   "s": "CNN",
+   "t": "Trump argues Congress-approved bill to crack down on chip smuggling could hurt economy",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWTVhMSFRnU2RIN0N3czhJY2l4SjFzU1ZQNDFFUEYwN182SWF5VWNMWGdPRXFaa1VyaktSM0RPU0p3NnZmNkt5Y1d4Z0tPMGZndVRTdjl0WW9vWVFQV1lHQkRwYXlrRmdZWUdZek15QQ?oc=5",
+   "k": "트럼프, 반도체 밀수 단속을 위한 의회 승인 법안이 경제에 타격을 줄 수 있다고 주장"
+  },
+  {
    "s": "BBC",
-   "t": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "t": "Anthropic's internal AI agents could cheat safety controls, report says",
    "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
    "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속임수를 쓰고, 안전 통제를 우회할 수 있다고 합니다."
   },
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
-   "u": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
-   "k": "사이버 공격으로 종이와 마이크로필름에 대한 관심이 높아지면서 제록스와 코닥의 주가가 갑자기 상승했습니다."
+   "t": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "u": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "k": "11월에는 가스 가격 하락으로 인플레이션이 다소 완화되었지만, 물가 압력은 여전히 경제에 악영향을 미치고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian Olympic figure skating gold medalist Zagitova retires from sport at age 24",
-   "u": "https://tass.com/sports/2240037",
-   "k": "러시아 올림픽 피겨 스케이팅 금메달리스트 자기토바, 24세의 나이에 은퇴"
+   "t": "Putin to meet representatives of major businesses — Kremlin",
+   "u": "https://tass.com/economy/2240097",
+   "k": "푸틴 대통령, 주요 기업 대표들과 회담 예정 — 크렘린"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Steel Pipe signs $46m contract with Aramco for oil, gas pipes",
-   "u": "https://www.arabnews.com/business/saudi-steel-pipe-signs-46m-contract-with-aramco-for-oil-gas-pipes-3017535",
-   "k": "사우디아라비아 철강 파이프 회사, 아람코와 4,600만 달러 규모의 석유·가스 파이프 계약 체결"
+   "t": "Serbia’s ex-central bank chief chosen as new PM candidate",
+   "u": "https://www.arabnews.com/world/serbias-ex-central-bank-chief-chosen-as-new-pm-candidate-3017545",
+   "k": "세르비아 전 중앙은행 총재, 신임 총리 후보로 지명"
   },
   {
    "s": "CNA",
@@ -82,9 +88,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "EDC Thailand to return to Phuket in 2027",
-   "u": "https://www.bangkokpost.com/business/general/3377808/edc-thailand-to-return-to-phuket-in-2027",
-   "k": "EDC 태국, 2027년 푸껫으로 돌아온다"
+   "t": "Government eyes revival of shopping tax rebate scheme",
+   "u": "https://www.bangkokpost.com/business/general/3377864/government-eyes-revival-of-shopping-tax-rebate-scheme",
+   "k": "정부, 쇼핑 세금 환급 제도 부활 검토"
   },
   {
    "s": "Euronews",
@@ -112,9 +118,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Santa Claus Rally: Can stocks rise as Fed rate hikes loom?",
-   "u": "https://economictimes.indiatimes.com/world/business/the-santa-claus-rally-starts-thursday-but-it-has-a-weak-record-when-the-fed-is-raising-rates-what-investors-should-know-before-betting-on-it/articleshow/136982175.cms",
-   "k": "산타 랠리: 연준의 금리 인상이 임박한 가운데 주가가 상승할 수 있을까요?"
+   "t": "India’s H1 exports to FTA partners up 89% from FY18",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-h1-exports-to-fta-partners-up-89-from-fy18-govt/articleshow/136986638.cms",
+   "k": "인도의 FTA 체결국에 대한 상반기 수출, 2018회계연도 대비 89% 증가"
   },
   {
    "s": "CNN",
@@ -148,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Here’s something to talk about around the table this holiday: Your will and final wishes",
-   "u": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories",
-   "k": "이번 연말연시에 식탁에 둘러앉아 이야기할 만한 주제가 있습니다. 바로 여러분의 유언과 마지막 소원입니다."
+   "t": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
+   "u": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
+   "k": "사이버 공격으로 종이와 마이크로필름에 대한 관심이 높아지면서 제록스와 코닥의 주가가 갑자기 상승했습니다."
   },
   {
    "s": "Moscow Times",
@@ -160,27 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Russia, India progress in mutual settlements — Indian exporters federation",
-   "u": "https://tass.com/economy/2240033",
-   "k": "러시아, 인도 상호 결제에서 진전 — 인도 수출업자 연맹"
+   "t": "No talk of normalization in Gaza, crisis shows no signs of easing, says Lavrov",
+   "u": "https://tass.com/politics/2240095",
+   "k": "라브로프 장관, 가자지구의 정상화는 논의할 사항이 아니며 위기가 완화될 조짐이 보이지 않는다고 밝혀"
   },
   {
    "s": "Arab News",
-   "t": "Turkiye’s Aksa agrees to buy 51% stake in Saudi Arabia’s Alkhorayef Energy Systems",
-   "u": "https://www.arabnews.com/business/turkiyes-aksa-agrees-to-buy-51-stake-in-saudi-arabias-alkhorayef-energy-systems-3017538",
-   "k": "튀르키예의 악사, 사우디아라비아의 알코라예프 에너지 시스템 지분 51% 인수 합의"
+   "t": "Saudi Steel Pipe signs $46m contract with Aramco for oil, gas pipes",
+   "u": "https://www.arabnews.com/business/saudi-steel-pipe-signs-46m-contract-with-aramco-for-oil-gas-pipes-3017535",
+   "k": "사우디아라비아 철강 파이프 회사, 아람코와 4,600만 달러 규모의 석유·가스 파이프 계약 체결"
   },
   {
    "s": "CNA",
    "t": "China fines two Japanese firms over gallium exports",
    "u": "https://www.channelnewsasia.com/east-asia/china-fines-two-japanese-firms-over-gallium-exports-6734076",
    "k": "중국, 갈륨 수출과 관련해 일본 기업 2곳에 과징금 부과"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
-   "u": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
-   "k": "일본의 내년도 신규 국채 발행액은 다카이치 후보의 공약과 마찬가지로 총 3,180억 달러에 달할 전망이다."
   }
  ]
 }
