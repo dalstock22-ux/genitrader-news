@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:40+09:00",
+ "updated": "2026-12-25T00:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,31 +12,31 @@
    "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
    "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
+   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
   },
   {
    "s": "CNBC",
-   "t": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "u": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-   "k": "12명의 익명의 경영진이 2027년 스포츠 및 미디어 업계를 뒤흔들 사건을 예측합니다."
+   "t": "Business is booming in the year-round Christmas town",
+   "u": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+   "k": "일 년 내내 크리스마스 분위기를 즐길 수 있는 마을에서 비즈니스가 호황을 누리고 있습니다."
   },
   {
    "s": "CNBC",
    "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "k": "'절반만 채워진 유리잔 같은 시장이 아닙니다': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
-   "t": "Santa rally lifts London stock market to two-week closing high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-   "k": "산타 랠리, 런던 증시를 사상 최고치로 이끌다. Imperial Brands, 300억 파운드 인수 제안 '권고 의향' – 비즈니스 라이브"
+   "t": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+   "u": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+   "k": "이란 전쟁으로 인해 올해 서방 석유 기업들의 이익이 2,000억 달러를 넘어설 것으로 예상"
   },
   {
    "s": "MarketWatch",
-   "t": "Is it fair to ask a family member for a loan right before Christmas?",
-   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족에게 대출을 요청하는 것이 공평한가요?"
+   "t": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+   "u": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+   "k": "지금(바로 연휴 기간에) 이 여행 꿀팁을 활용해 봄방학 항공권을 예약하면 이득이랍니다."
   },
   {
    "s": "Moscow Times",
@@ -48,19 +48,25 @@
    "s": "TASS",
    "t": "Gazprom to launch second gas export route to China in a month",
    "u": "https://tass.com/economy/2240669",
-   "k": "가즈프롬, 한 달 내 중국으로 향하는 두 번째 가스 수출 경로 개설 예정"
+   "k": "가즈프롬, 한 달 내 중국으로 향하는 두 번째 가스 수출 경로 개통 예정"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+   "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+   "k": "튀르키예, F-35를 위해 S-400 포기: 러시아, 세계 무기 시장에서 입지 잃어가나?"
   },
   {
    "s": "Arab News",
    "t": "Human rights advocate to lead UN Syria investigation",
    "u": "https://www.arabnews.com/middle-east/human-rights-advocate-to-lead-un-syria-investigation-3017658",
-   "k": "시리아 인권 조사 UN 책임자로 인권 옹호자 임명"
+   "k": "인권 옹호자가 유엔 시리아 조사단을 이끌다"
   },
   {
    "s": "CNA",
    "t": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
    "u": "https://www.channelnewsasia.com/business/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say-6736121",
-   "k": "인도 세무 당국, 삼성 사우스웨스트아시아 CEO 등 소환 - 소식통 전언"
+   "k": "인도 세무 당국, 삼성 사우스웨스트아시아 CEO 등 소환"
   },
   {
    "s": "Straits Times",
@@ -76,9 +82,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-   "u": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
-   "k": "OpenAI의 CEO인 알트먼이 워싱턴에 규제 기관을 요청하다 - 유럽에는 이미 규제 기관이 있음"
+   "t": "Year after Syria cuts two zeros, new pound weakens as inflation hits 38%",
+   "u": "https://www.euronews.com/2026/12/24/year-after-syria-cuts-two-zeros-new-pound-weakens-as-inflation-hits-38",
+   "k": "시리아가 두 자리 숫자를 삭감한 지 1년 후, 인플레이션이 38%에 달하면서 파운드화 가치가 하락했습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -96,25 +102,25 @@
    "s": "Economic Times",
    "t": "India's economy resilient, inflation a concern: RBI",
    "u": "https://economictimes.indiatimes.com/news/economy/policy/indias-inflation-becomes-more-entrenched-as-growth-stays-strong-rbi-bulletin-says/articleshow/137018264.cms",
-   "k": "인도 경제는 회복 탄력성을 보이고 있으나 인플레이션이 우려되는 상황: 인도중앙은행(RBI)"
+   "k": "인도 경제는 회복 탄력성을 보이고 있으나 인플레이션은 우려 사항: 인도중앙은행(RBI)"
   },
   {
    "s": "CNN",
-   "t": "How traveling by plane will change in 2027",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tSm5tbE9jRmZfRS1fZjBpUzBlTWJleHRrZEE4Q2JfNkdoMC16QlpadWRsZEVyWnRCY2NzMnhTZW0xdzBSc01Kbmc4V3VCWkgwYlJUblA2T1hDMkozVF90aURIN2JJWHRzTy1Da1hhQkZ6QWpRekVnWGNGWQ?oc=5",
-   "k": "2027년 비행기 여행의 변화"
+   "t": "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MbzUwdU9OTGdhY2V1X2p2ck1VZGN6VkdXaUx1RGFKNjFhT21rbFRUbzZYV2c0TlpWNUc1ZUVzTjQwUDM0N2ZoN01GQW9GdGJpTTdJdm5UOWtPS0Z3NkRleElBOGFRb1QtWmxqYndjYWZfeEdI?oc=5",
+   "k": "RFK 주니어의 일정표를 통해 보건부 장관으로서의 첫 16개월을 엿볼 수 있습니다."
   },
   {
    "s": "CNN",
    "t": "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Sy1XSmlaVEhndkl1OEJIcElsTnh2U0FjWnRuVzBIYkNLSE9NTl9ySFotNGt5SnE0WUxKS1lmWmNzWDYtenNVS3ZCbjVxUVYtak1acDJNa0RwOGp6eHlFRkt4MkZwbEFNS3FCa21hbFIwRERpU1hGQ1NB?oc=5",
-   "k": "많은 주택 소유자들이 곧 모기지 상환액이 급증하는 상황을 맞이하게 될 것입니다. 그 이유는 다음과 같습니다."
+   "k": "많은 주택 소유자들이 곧 모기지 상환액이 급증하는 것을 경험하게 될 것입니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "BBC",
    "t": "Giant airship company goes into administration",
    "u": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
-   "k": "대형 비행선 회사, 법정관리 개시"
+   "k": "대형 비행선 회사, 법정관리에 들어가다"
   },
   {
    "s": "BBC",
@@ -124,33 +130,33 @@
   },
   {
    "s": "CNBC",
-   "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "k": "톰 리, 비트마인 주식 및 이더리움이 급격한 손실을 입는 가운데 1억 8,800만 달러 규모의 비트마인 보상 패키지를 옹호"
+   "t": "Our top 10 things to watch in the stock market Thursday",
+   "u": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "k": "목요일 주식 시장에서 주목해야 할 10가지 사항"
   },
   {
    "s": "CNBC",
    "t": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
    "u": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유"
+   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유를 알아보세요."
   },
   {
    "s": "Guardian",
-   "t": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "u": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-   "k": "네덜란드 법원, 개인 정보 보호 우려로 메타 스마트 안경 판매 금지"
+   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "u": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-   "k": "주식 시장은 아직 바닥을 찍지 않았습니다. 그럼에도 불구하고 제가 매수하는 이유는 다음과 같습니다."
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
    "s": "TASS",
@@ -168,19 +174,13 @@
    "s": "Straits Times",
    "t": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
    "u": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
-   "k": "트루 피트니스, 트루 요가 폐업: 불만 신고 1,600건에 육박, 선불금 손실액 약 4백만 달러"
+   "k": "트루 피트니스, 트루 요가 폐업: 거의 1,600건의 불만 제기, 선불금 손실액 약 4백만 달러"
   },
   {
    "s": "Bangkok Post",
    "t": "Charter court rejects NBTC chief’s challenge",
    "u": "https://www.bangkokpost.com/business/general/3378241/charter-court-rejects-nbtc-chiefs-challenge",
    "k": "헌법재판소, NBTC 위원장의 이의 제기 기각"
-  },
-  {
-   "s": "Euronews",
-   "t": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
-   "u": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
-   "k": "에실로룩소티카, 캐나다의 뉴룩 비전 그룹(New Look Vision Group) 인수하며 북미 매장 약 500곳 추가 확보"
   }
  ]
 }
