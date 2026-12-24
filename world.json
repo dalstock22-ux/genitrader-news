@@ -1,12 +1,22 @@
 {
- "updated": "2026-12-24T20:08+09:00",
+ "updated": "2026-12-24T20:37+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "How traveling by plane will change in 2027",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tSm5tbE9jRmZfRS1fZjBpUzBlTWJleHRrZEE4Q2JfNkdoMC16QlpadWRsZEVyWnRCY2NzMnhTZW0xdzBSc01Kbmc4V3VCWkgwYlJUblA2T1hDMkozVF90aURIN2JJWHRzTy1Da1hhQkZ6QWpRekVnWGNGWQ?oc=5"
+  },
   {
    "s": "CNN",
    "t": "‘Strange organization’: How Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLUx3NDM4Y3dMV2YtZ1RzRUhrZGl1M0FyUlhwNl9PQUYzWlA5aFFZMFU1OUxfRHJGNmp4WEdOdWVpZEgzUkltdEVJTVZSeHlJMXU4Zk1yRTZKQlM4SnhqZENJRXJBV1JjVFNIWExTS1d5N0MxNVQyOVFybC1Pd0w3T05jWQ?oc=5",
    "k": "‘이상한 조직’: 엔비디아의 파격적인 기업 구조가 회사를 급성장시키고 거의 파산 직전까지 몰고 간 이야기"
+  },
+  {
+   "s": "BBC",
+   "t": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+   "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o"
   },
   {
    "s": "BBC",
@@ -16,9 +26,8 @@
   },
   {
    "s": "CNBC",
-   "t": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "u": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "k": "KOSPI 호황부터 K-팝 AI까지: 2026년 기술이 한국을 어떻게 변화시켰는지"
+   "t": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "u": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
   },
   {
    "s": "CNBC",
@@ -34,9 +43,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
-   "u": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-   "k": "12월 31일 마감일 이전에 수백만 명의 은퇴자들이 여전히 해야 할 2가지 세금 관련 조치"
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +55,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russian banking sector’s net profit rises by 18.3% in November — Central Bank",
-   "u": "https://tass.com/economy/2240525",
-   "k": "러시아 은행 부문의 순이익이 11월에 18.3% 증가 — 중앙은행"
+   "t": "Zelensky could completely bankrupt France, presidential hopeful warns",
+   "u": "https://tass.com/world/2240549"
   },
   {
    "s": "Al Jazeera",
@@ -58,9 +66,8 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi data centers could create multibillion-riyal market for generators, Alkhorayef says",
-   "u": "https://www.arabnews.com/business/saudi-data-centers-could-create-multibillion-riyal-market-for-generators-alkhorayef-says-3017629",
-   "k": "알코라이프 장관, 사우디아라비아 데이터 센터가 발전기 시장에 수십억 리얄 규모의 수요를 창출할 수 있다고 밝혀"
+   "t": "UK launches $5m fund for mothers, newborns in Palestine",
+   "u": "https://www.arabnews.com/middle-east/uk-launches-5m-fund-for-mothers-newborns-in-palestine-3017632"
   },
   {
    "s": "CNA",
@@ -106,27 +113,14 @@
   },
   {
    "s": "Economic Times",
-   "t": "The Gen Z economy needs a safety net that travels",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/india-union-budget-2027-expectations-the-gen-z-economy-needs-a-safety-net-that-travels-social-security-gig-workers-retirement-schemes/articleshow/137008601.cms",
-   "k": "Z세대 경제에는 이동이 가능한 안전망이 필요합니다."
+   "t": "Foreign investors may get bigger bite of PSU banks",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/finance-minister-sitharaman-tables-banking-reforms-bill-in-ls-proposing-to-raise-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/137001450.cms",
+   "k": "외국인 투자자들이 PSU 은행에서 더 큰 지분을 확보할 수 있음"
   },
   {
    "s": "CNN",
-   "t": "London’s new live facial recognition cameras blur the lines between security and privacy",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG9BdnhsVWFJZVJBU1ktb3FEdEhxMFhFOWVQMm90VTEyd19hVmpUQV9wOVQyQTBOVGlmM0JaRWUxbmlxQzRxR0N2RnVKNzBsdjNDSHBSSmtTc0NkOGxWYm9kaTA4VWhSTXYyYVlnNFluRXN3MDhqd1JWQmRGWDU0UXEwM2Y5SUpXNlIzcEM3YS1WeXUwZzk2Qw?oc=5",
-   "k": "런던의 새로운 실시간 안면 인식 카메라가 보안과 개인정보 보호 사이의 경계를 흐리게 합니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN1BEanM3MnFLRGlsSWRvSXZPRUVYQ3RCVVJMR0c2WHozMHdBSTNNakQwOFI2SzhuSVlMVGRLbzczNy1GVXlCMHRmNi1ieExYVFRPcDRieUxwM1drTE5neTQxdFpNVUNEZklPc3cybEJGdFE4MDI2SWNR?oc=5",
-   "k": "기록에 따르면, 70세 여성을 테이저건으로 제압한 경찰관은 테이저건 교육을 받았지만 완전히 자격을 갖추지는 못했다고 합니다."
-  },
-  {
-   "s": "BBC",
-   "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-   "k": "한국의 '세기의 이혼'이 법원의 7억 달러 합의 확정으로 마무리되다"
+   "t": "World Central Kitchen’s Chef José Andrés on what he saw on his latest trip to Gaza",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xUGVEdTRnREpUN0lEYjdEMktWcEVDRVNmSDYxV0tvbDU4LWRyUnBrSzVfZ29rUElHUlpSWm5zWWU1STBnbkJIUTVXWWRhWXIxbjFlUFBrWkRQSVdyM245ZWx5dXFrSTRrREE?oc=5"
   },
   {
    "s": "BBC",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "u": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-   "k": "영국의 논란이 많은 로즈뱅크 유전이 전 세계적인 에너지 긴장을 부각시키다"
+   "t": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "u": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "k": "KOSPI 호황부터 K-팝 AI까지: 2026년 기술이 한국을 어떻게 변화시켰는지"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-   "u": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
-   "k": "금과 은에 대한 이러한 강세 전망은 지난 27년 동안 단 두 번만 나타났습니다. 다음은 이러한 상황을 촉발할 수 있는 요인입니다."
+   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +159,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia purchases yuan worth 7.4 bln rubles with settlement on December 23",
-   "u": "https://tass.com/economy/2240507",
-   "k": "러시아 중앙은행, 12월 23일 결제 예정으로 74억 루블 상당의 위안화 매수"
+   "t": "Russian banking sector’s net profit rises by 18.3% in November — Central Bank",
+   "u": "https://tass.com/economy/2240525",
+   "k": "러시아 은행 부문의 순이익이 11월에 18.3% 증가 — 중앙은행"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +171,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi trade surplus more than doubles to $14.8bn as exports jump 28.9%",
-   "u": "https://www.arabnews.com/business/saudi-trade-surplus-more-than-doubles-to-148bn-as-exports-jump-289-3017605",
-   "k": "수출이 28.9% 급증하면서 사우디아라비아의 무역 흑자액이 2배 이상 증가한 148억 달러를 기록"
+   "t": "Saudi data centers could create multibillion-riyal market for generators, Alkhorayef says",
+   "u": "https://www.arabnews.com/business/saudi-data-centers-could-create-multibillion-riyal-market-for-generators-alkhorayef-says-3017629",
+   "k": "알코라이프 장관, 사우디아라비아 데이터 센터가 발전기 시장에 수십억 리얄 규모의 수요를 창출할 수 있다고 밝혀"
   }
  ]
 }
