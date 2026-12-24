@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-24T16:08+09:00",
+ "updated": "2026-12-24T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "London’s new live facial recognition cameras blur the lines between security and privacy",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG9BdnhsVWFJZVJBU1ktb3FEdEhxMFhFOWVQMm90VTEyd19hVmpUQV9wOVQyQTBOVGlmM0JaRWUxbmlxQzRxR0N2RnVKNzBsdjNDSHBSSmtTc0NkOGxWYm9kaTA4VWhSTXYyYVlnNFluRXN3MDhqd1JWQmRGWDU0UXEwM2Y5SUpXNlIzcEM3YS1WeXUwZzk2Qw?oc=5",
+   "k": "런던의 새로운 실시간 안면 인식 카메라가 보안과 개인정보 보호 사이의 경계를 흐리게 합니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN1BEanM3MnFLRGlsSWRvSXZPRUVYQ3RCVVJMR0c2WHozMHdBSTNNakQwOFI2SzhuSVlMVGRLbzczNy1GVXlCMHRmNi1ieExYVFRPcDRieUxwM1drTE5neTQxdFpNVUNEZklPc3cybEJGdFE4MDI2SWNR?oc=5",
+   "k": "기록에 따르면, 70세 여성을 테이저건으로 제압한 경찰관은 테이저건 교육을 받았지만 완전히 자격을 갖추지는 못했다고 합니다."
+  },
   {
    "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
@@ -40,8 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock market declines at start of trading session",
-   "u": "https://tass.com/economy/2240365"
+   "t": "Vietnam extradites Russian man accused of $95,455 cryptocurrency-related fraud",
+   "u": "https://tass.com/society/2240377",
+   "k": "베트남, 95,455달러 규모의 가상화폐 관련 사기 혐의를 받는 러시아인 인도"
   },
   {
    "s": "Al Jazeera",
@@ -52,13 +65,14 @@
   {
    "s": "Arab News",
    "t": "Oil falls on Trump comments ruling out immediate Iran action",
-   "u": "https://www.arabnews.com/energy/oil-falls-on-trump-comments-ruling-out-immediate-iran-action-3017603"
+   "u": "https://www.arabnews.com/energy/oil-falls-on-trump-comments-ruling-out-immediate-iran-action-3017603",
+   "k": "트럼프 대통령이 즉각적인 이란 제재 조치를 배제하는 발언을 하면서 유가가 하락했습니다."
   },
   {
    "s": "CNA",
-   "t": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-   "u": "https://www.channelnewsasia.com/business/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-6735471",
-   "k": "일본은행 총재, 금리 인상 속도와 시기에 영향을 미치는 핵심 요소로 AI를 꼽다"
+   "t": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
+   "u": "https://www.channelnewsasia.com/business/renesas-and-robotics-startup-atom-agree-develop-humanoid-robot-chips-6735766",
+   "k": "르네사스, 로봇 스타트업 아톰과 휴머노이드 로봇 칩 개발에 합의"
   },
   {
    "s": "Straits Times",
@@ -74,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
-   "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
+   "t": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+   "u": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
+   "k": "에실로룩소티카, 캐나다의 뉴룩 비전 그룹(New Look Vision Group) 인수하며 북미 매장 약 500곳 추가"
   },
   {
    "s": "MercoPress",
@@ -101,6 +115,18 @@
    "t": "Xerox shares rise 127% amid AI cyberattack fear",
    "u": "https://economictimes.indiatimes.com/news/new-updates/xerox-shares-rise-127-kodak-gains-43-investors-bet-on-paper-and-film-as-companies-look-to-protect-digital-records-from-ai-cyberattacks-kodak-brings-back-microfilm-designed-to-last-500-years/articleshow/137004473.cms",
    "k": "AI 사이버 공격 우려 속 Xerox 주가 127% 상승"
+  },
+  {
+   "s": "CNN",
+   "t": "Greece gets ready for its ‘Emily in Paris’ moment",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXBXWVN6Sk81OGQ4NXlCd3h4OWtOemxvMUN6Uldwb3Z1bWtDX21uR1JlZEw4NFVvci1kd3UycU92UmtZalZNT0x5YjhSZHJHNUNBT1otYy1TZE0xSFlwc1UyeFMxanNqWXd5czMtT3lzRXBZOWdRbV80T2NuN3piaDhFZC0?oc=5",
+   "k": "그리스, '에밀리, 파리에 가다'의 순간을 맞이할 준비를 하다"
+  },
+  {
+   "s": "CNN",
+   "t": "US and China extend trade truce by another six months",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
+   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장"
   },
   {
    "s": "BBC",
@@ -146,38 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russian ministry expects 100% oil reserve replacement this year",
-   "u": "https://tass.com/economy/2240363"
+   "t": "Banking cybersecurity situation more stable in Russia than in Europe — expert",
+   "u": "https://tass.com/economy/2240373",
+   "k": "러시아의 은행 사이버 보안 상황이 유럽보다 더 안정적이라고 말하는 전문가"
   },
   {
    "s": "Al Jazeera",
    "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
    "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
    "k": "사우디아라비아군, 미사일과 드론 격추... 후티 반군은 에너지 시설 공격 주장"
-  },
-  {
-   "s": "Arab News",
-   "t": "Libya reopens Al-Hamada–AZ Zawiya oil pipeline, resumes operations",
-   "u": "https://www.arabnews.com/middle-east/libya-reopens-al-hamadaaz-zawiya-oil-pipeline-resumes-operations-3017594",
-   "k": "리비아, 알하마다-아즈자위야 송유관 재가동 및 운영 재개"
-  },
-  {
-   "s": "CNA",
-   "t": "K-drama actor Jang Dong-joo working as labourer to pay off debt following blackmail",
-   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/k-drama-actor-jang-dong-joo-construction-worker-debts-blackmail-6735241",
-   "k": "K-드라마 배우 장동주, 협박으로 인한 빚을 갚기 위해 노동자로 일해"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Beyond mega sales: Trust, speed and content to drive Singapore’s retail market in 2027",
-   "u": "https://www.straitstimes.com/business/beyond-mega-sales-trust-speed-and-content-to-drive-singapores-retail-market-in-2027",
-   "k": "메가 세일을 넘어: 2027년 싱가포르 소매 시장을 이끌 신뢰, 속도, 콘텐츠"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Indonesia may need rice imports in 2027 as drought hits production",
-   "u": "https://www.bangkokpost.com/business/general/3378188/indonesia-may-need-rice-imports-in-2027-as-drought-hits-production",
-   "k": "가뭄으로 생산량이 감소하면서 인도네시아가 2027년에 쌀을 수입해야 할 수도 있습니다."
   }
  ]
 }
