@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-25T04:38+09:00",
+ "updated": "2026-12-25T05:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ROb0w5OHlzTjRwc01zR2VoU2lpVGJwSG9DcW1SNG5uMGs0a0xXb1dtenRYSWUzMTJwTk5ic3c2cVFpU3NaN1NrV0VOSVk5TnlPa09PU09TYV9lQks3SUFOa05OWHlab2Q4ZXNGTlA4Wi1CQ285UTBQaXkzVGM0MjhVazExeGVu?oc=5",
+   "k": "엔비디아의 전 고객사인 메가스피드, 싱가포르에서 형사 고발에 직면"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump says he’ll sign bill restricting export of advanced chips",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dVY3VGdZRmV3TzVHX3Utem05RjB2OFNPRERzdFJMU1hGVkU1UC1DYmNMVWpoYkJ4Q0JiYUdKUm8xZjVhYnFQQ3NHcEFNb3Q4UV91cHE3emNIMWJDSG8tSUhKM09TUQ?oc=5",
+   "k": "트럼프 대통령, 첨단 반도체 수출 제한 법안에 서명하겠다고 밝혀"
+  },
   {
    "s": "BBC",
    "t": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
@@ -34,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
+   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +64,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "26 miners rescued from flooded gold mine in northern Bolivia",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-   "k": "볼리비아 북부 침수 금광에서 광부 26명 구조"
+   "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -64,21 +75,14 @@
   },
   {
    "s": "CNA",
-   "t": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
-   "u": "https://www.channelnewsasia.com/business/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say-6736121",
-   "k": "인도 세무 당국, 삼성 사우스웨스트아시아 CEO 등 소환"
+   "t": "US state attorneys general urge regulators to reject Dave's bank charter bid",
+   "u": "https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471"
   },
   {
    "s": "Straits Times",
    "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
    "u": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains",
    "k": "월스트리트, 무역 협상에 대한 낙관론과 대형주 상승에 힘입어 크리스마스 이브에 상승 마감"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Ikea Thailand customers affected by Yotpo data breach",
-   "u": "https://www.bangkokpost.com/business/general/3378258/ikea-thailand-customers-affected-by-yotpo-data-breach",
-   "k": "Yotpo 데이터 유출로 피해를 입은 이케아 태국 고객"
   },
   {
    "s": "Euronews",
@@ -111,6 +115,12 @@
    "k": "AI가 더 똑똑해질수록 인간의 판단은 더 비싸집니다."
   },
   {
+   "s": "CNN",
+   "t": "How traveling by plane will change in 2027",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tSm5tbE9jRmZfRS1fZjBpUzBlTWJleHRrZEE4Q2JfNkdoMC16QlpadWRsZEVyWnRCY2NzMnhTZW0xdzBSc01Kbmc4V3VCWkgwYlJUblA2T1hDMkozVF90aURIN2JJWHRzTy1Da1hhQkZ6QWpRekVnWGNGWQ?oc=5",
+   "k": "2027년 비행기 여행의 변화"
+  },
+  {
    "s": "BBC",
    "t": "Sale of Meta smart glasses banned in Netherlands",
    "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
@@ -136,9 +146,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "u": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-   "k": "SpaceX는 AI 구축에 가장 큰 기여를 하는 기업이며, 이러한 주식은 혜택을 볼 수 있습니다."
+   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
   },
   {
    "s": "Moscow Times",
@@ -154,33 +164,20 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-   "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-   "k": "튀르키예, F-35를 위해 S-400 포기: 러시아, 세계 무기 시장에서 입지 잃어가나?"
+   "t": "Three killed, several injured in Damascus taxi explosion",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss"
+  },
+  {
+   "s": "CNA",
+   "t": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
+   "u": "https://www.channelnewsasia.com/business/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say-6736121",
+   "k": "인도 세무 당국, 삼성 사우스웨스트아시아 CEO 등 소환"
   },
   {
    "s": "Straits Times",
    "t": "SGX-listed ETFs book inflows of $11.2b, surging past 2025’s total as AUM hits $18.7b",
    "u": "https://www.straitstimes.com/business/sgx-listed-etfs-book-inflows-of-11-2b-surging-past-2025s-total-as-aum-hits-18-7b",
    "k": "SGX 상장 ETF, 112억 달러의 자금 유입을 기록하며 2025년 총액을 넘어섬. AUM은 187억 달러에 달함"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Charter court rejects NBTC chief’s challenge",
-   "u": "https://www.bangkokpost.com/business/general/3378241/charter-court-rejects-nbtc-chiefs-challenge",
-   "k": "헌법재판소, NBTC 위원장의 이의 제기 기각"
-  },
-  {
-   "s": "Euronews",
-   "t": "What Africa can learn from Latin America in building economic resilience {Business Africa}}",
-   "u": "https://www.euronews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa",
-   "k": "경제적 회복력을 구축하는 데 있어 아프리카가 라틴 아메리카로부터 배울 수 있는 점 {Business Africa}}"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Chilean cargo ship Danstar, set to reopen Falklands route, carries a debt lien",
-   "u": "https://en.mercopress.com/2026/12/24/chilean-cargo-ship-danstar-set-to-reopen-falklands-route-carries-a-debt-lien?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "칠레 화물선 '단스타(Danstar)'호, 포클랜드 항로 재개 예정이나 채무 담보권 설정됨"
   }
  ]
 }
