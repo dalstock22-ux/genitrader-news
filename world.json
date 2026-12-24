@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:08+09:00",
+ "updated": "2026-12-24T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
-   "u": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
-   "k": "올해 파생상품 수익형 ETF로 사상 최대인 640억 달러가 유입되었습니다. 이제 투자자들은 현실을 직시하게 되었습니다."
+   "t": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+   "u": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+   "k": "오늘부터 산타 랠리가 시작됩니다. S&P 500 지수의 역사적인 연말 하락세를 끊을 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "High key rate, ruble rate limit development — Russian business ombudsman",
-   "u": "https://tass.com/economy/2240553",
-   "k": "러시아 기업 옴부즈맨, 기준금리 인상, 루블화 환율 한도 개발"
+   "t": "EU seeks after escalating crisis in Ukraine — Russian Foreign Ministry",
+   "u": "https://tass.com/politics/2240577",
+   "k": "유럽연합(EU), 우크라이나 위기 고조를 추구 — 러시아 외무부"
   },
   {
    "s": "Al Jazeera",
@@ -70,15 +70,15 @@
   },
   {
    "s": "Arab News",
-   "t": "UK launches $5m fund for mothers, newborns in Palestine",
-   "u": "https://www.arabnews.com/middle-east/uk-launches-5m-fund-for-mothers-newborns-in-palestine-3017632",
-   "k": "영국, 팔레스타인 내 산모와 신생아를 위한 5백만 달러 기금 조성"
+   "t": "West Bank settler attacks hit 20-year high, UN says",
+   "u": "https://www.arabnews.com/middle-east/west-bank-settler-attacks-hit-20-year-high-un-says-3017638",
+   "k": "유엔, \"요르단강 서안 정착민 공격이 20년 만에 최고치 기록\""
   },
   {
    "s": "CNA",
-   "t": "China says US chip legislation 'severely damages' ties",
-   "u": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
-   "k": "중국, 미국 반도체 법안이 양국 관계에 '심각한 타격'을 준다고 비판"
+   "t": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
+   "u": "https://www.channelnewsasia.com/business/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say-6736121",
+   "k": "인도 세무 당국, 삼성 사우스웨스트아시아 CEO 등 소환"
   },
   {
    "s": "Straits Times",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
-   "u": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
-   "k": "다비도프 제조업체가 말보로 소유주이자 파트너의 다섯 번째 제안에 관심을 보이고 있습니다. 그들의 마음을 바꾼 이유는 다음과 같습니다."
+   "t": "Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?",
+   "u": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+   "k": "내일 크리스마스 이브라서 주식시장이 일찍 마감되나요? 크리스마스 당일에 영업하는 곳은 어디인가요?"
   },
   {
    "s": "Moscow Times",
@@ -166,21 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Zelensky could completely bankrupt France, presidential hopeful warns",
-   "u": "https://tass.com/world/2240549",
-   "k": "젤렌스키가 프랑스를 완전히 파산시킬 수 있다고 대통령 후보가 경고했습니다."
+   "t": "Putin authorizes RusHydro to conduct transactions with shares in controlled companies",
+   "u": "https://tass.com/economy/2240567",
+   "k": "푸틴 대통령, RusHydro에 피지배회사의 주식 거래 권한 부여"
   },
   {
    "s": "Arab News",
-   "t": "Saudi data centers could create multibillion-riyal market for generators, Alkhorayef says",
-   "u": "https://www.arabnews.com/business/saudi-data-centers-could-create-multibillion-riyal-market-for-generators-alkhorayef-says-3017629",
-   "k": "알코라이프 장관, 사우디아라비아 데이터 센터가 발전기 시장에 수십억 리얄 규모의 수요를 창출할 수 있다고 밝혀"
+   "t": "UK launches $5m fund for mothers, newborns in Palestine",
+   "u": "https://www.arabnews.com/middle-east/uk-launches-5m-fund-for-mothers-newborns-in-palestine-3017632",
+   "k": "영국, 팔레스타인 내 산모와 신생아를 위한 5백만 달러 기금 조성"
   },
   {
    "s": "CNA",
-   "t": "Personal data of about 1.1 million people accessed in NHG Health cyber breach",
-   "u": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791",
-   "k": "NHG Health 사이버 침해로 약 110만 명의 개인정보 유출"
+   "t": "China says US chip legislation 'severely damages' ties",
+   "u": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
+   "k": "중국, 미국 반도체 법안이 양국 관계에 '심각한 타격'을 준다고 비판"
   }
  ]
 }
