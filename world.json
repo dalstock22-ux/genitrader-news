@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-25T07:08+09:00",
+ "updated": "2026-12-25T07:13+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Cubans face anxious Christmas amid escalating US pressure",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUZySWlSY0Nmemt0OVZMUW84R1VrQXQwWXNoaGl5eGhmV2FDQUJXalhoUkN3d1h6NS1RUkRDZVlaN3ZIOUI1WjBVekVCQVVpb2hZNmlmaG5wS29fTlh5bF9yNERjcUdOUWtWVXFoVGxpQmRwM19xdXgyai1hWGh4S2dOMjhwa3RYaDNZalJMMWk3cWRSZmRnQnB5dE5OQTcwWkRtYQ?oc=5",
-   "k": "미국의 압박이 가중되는 가운데 쿠바인들은 불안한 성탄절을 맞이하고 있습니다."
-  },
   {
    "s": "CNN",
    "t": "Trump says he’ll sign bill restricting export of advanced chips",
@@ -21,15 +15,10 @@
    "k": "캐나다 은행들, 사이버 공격 경고 후 현금 부족 우려 완화 노력"
   },
   {
-   "s": "BBC",
-   "t": "Belgium's king uses Christmas message to call for end to political crisis",
-   "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
-   "k": "벨기에 국왕, 성탄 메시지를 통해 정치적 위기 종식을 촉구"
-  },
-  {
    "s": "CNBC",
    "t": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "u": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+   "u": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "k": "UAE '스파이 셰이크', 트럼프 가문이 제안한 암호화폐 은행 지분 49% 포기 - 소식통 전언"
   },
   {
    "s": "CNBC",
@@ -63,9 +52,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-   "k": "알자지라 기자가 고향 베들레헴에서 크리스마스 이브를 보내는 모습을 공유합니다."
+   "t": "What’s behind the record $1 trillion US holiday shopping spree?",
+   "u": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+   "k": "미국 연말연시 쇼핑 지출액이 사상 최고액인 1조 달러에 달한 배경은 무엇인가요?"
   },
   {
    "s": "Arab News",
@@ -76,7 +65,8 @@
   {
    "s": "CNA",
    "t": "Pakistan’s solar boom sparks ambitions for a homegrown battery industry, but it’s not all sunshine",
-   "u": "https://www.channelnewsasia.com/asia/pakistan-solar-power-storage-battery-assembly-6733506"
+   "u": "https://www.channelnewsasia.com/asia/pakistan-solar-power-storage-battery-assembly-6733506",
+   "k": "파키스탄의 태양광 붐이 국내 배터리 산업에 대한 야망을 불러일으키고 있지만, 모든 것이 순조로운 것은 아닙니다."
   },
   {
    "s": "Straits Times",
@@ -122,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkRZUXl0VFlFcHhQZ2tFLWhYWWtnUkN3LWNWS3ZiNHJCZFFjdzJlb2dVRlV2eVBscEZkUUNIM2IycUxONjVmQlg5aEpZV2dKYUVKbGJael9tX0NFaVFaTklPaXRSSFRLMF94OXQzaHBKWVBlZmJrbm0xTlFSNWhWUFJnUEYtYWw2N2swS1d3?oc=5",
-   "k": "엔비디아의 전 고객사인 메가스피드, 싱가포르에서 형사 고발에 직면"
+   "t": "Cubans face anxious Christmas amid escalating US pressure",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUZySWlSY0Nmemt0OVZMUW84R1VrQXQwWXNoaGl5eGhmV2FDQUJXalhoUkN3d1h6NS1RUkRDZVlaN3ZIOUI1WjBVekVCQVVpb2hZNmlmaG5wS29fTlh5bF9yNERjcUdOUWtWVXFoVGxpQmRwM19xdXgyai1hWGh4S2dOMjhwa3RYaDNZalJMMWk3cWRSZmRnQnB5dE5OQTcwWkRtYQ?oc=5",
+   "k": "미국의 압박이 가중되는 가운데 쿠바인들은 불안한 성탄절을 맞이하고 있습니다."
   },
   {
    "s": "BBC",
@@ -134,9 +124,9 @@
   },
   {
    "s": "BBC",
-   "t": "US and China agree to extend trade truce by six months",
-   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
+   "t": "Belgium's king uses Christmas message to call for end to political crisis",
+   "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+   "k": "벨기에 국왕, 성탄 메시지를 통해 정치적 위기 종식을 촉구"
   },
   {
    "s": "CNBC",
@@ -176,9 +166,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Three killed, several injured in Damascus taxi explosion",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-   "k": "다마스쿠스 택시 폭발로 3명 사망, 여러 명 부상"
+   "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+   "k": "알자지라 기자가 고향 베들레헴에서 크리스마스 이브를 보내는 모습을 공유합니다."
+  },
+  {
+   "s": "Arab News",
+   "t": "Uzbek president fires state oil and gas company head as fuel runs short",
+   "u": "https://www.arabnews.com/world/uzbek-president-fires-state-oil-and-gas-company-head-as-fuel-runs-short-3017695",
+   "k": "우즈베키스탄 대통령, 연료 부족 사태로 국영 석유·가스 회사 사장 해임"
+  },
+  {
+   "s": "CNA",
+   "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "u": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
+   "k": "월스트리트, 무역 협상에 대한 낙관론과 메가캡 주식 상승에 힘입어 크리스마스 이브에 상승 마감"
   }
  ]
 }
