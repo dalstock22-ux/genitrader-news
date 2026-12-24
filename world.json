@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-24T15:38+09:00",
+ "updated": "2026-12-24T15:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "London’s new live facial recognition cameras blur the lines between security and privacy",
    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG9BdnhsVWFJZVJBU1ktb3FEdEhxMFhFOWVQMm90VTEyd19hVmpUQV9wOVQyQTBOVGlmM0JaRWUxbmlxQzRxR0N2RnVKNzBsdjNDSHBSSmtTc0NkOGxWYm9kaTA4VWhSTXYyYVlnNFluRXN3MDhqd1JWQmRGWDU0UXEwM2Y5SUpXNlIzcEM3YS1WeXUwZzk2Qw?oc=5",
-   "k": "런던의 새로운 실시간 안면 인식 카메라가 보안과 개인정보 보호 사이의 경계를 흐리게 합니다."
+   "k": "런던의 새로운 실시간 안면 인식 카메라가 보안과 개인정보 보호 사이의 경계를 모호하게 합니다."
   },
   {
    "s": "CNN",
    "t": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN1BEanM3MnFLRGlsSWRvSXZPRUVYQ3RCVVJMR0c2WHozMHdBSTNNakQwOFI2SzhuSVlMVGRLbzczNy1GVXlCMHRmNi1ieExYVFRPcDRieUxwM1drTE5neTQxdFpNVUNEZklPc3cybEJGdFE4MDI2SWNR?oc=5",
-   "k": "기록에 따르면, 70세 여성을 테이저건으로 제압한 경찰관은 테이저건 교육을 받았지만 완전히 자격을 갖추지는 못했다고 합니다."
+   "k": "기록에 따르면, 70세 여성을 테이저건으로 제압한 경찰관은 테이저건 사용 교육을 받았지만 완전히 자격을 갖추지는 못했다고 합니다."
   },
   {
    "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
    "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
+   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
   },
   {
    "s": "CNBC",
@@ -30,19 +30,19 @@
    "s": "CNBC",
    "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'절반만 채워진 유리잔 같은 시장이 아닙니다': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
-   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
+   "t": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+   "u": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+   "k": "덴마크의 '공격적인' 친환경 목표가 경제를 저해하지 않는다고 말하는 장관"
   },
   {
    "s": "MarketWatch",
    "t": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
    "u": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-   "k": "샘 알트먼, AI가 사람보다 더 똑똑해지고 있다고 경고하며 새로운 연방 정부 가이드라인을 제안하다"
+   "k": "샘 알트먼, AI가 사람보다 더 똑똑해지고 있다고 경고하며 새로운 연방 가드레일을 제안"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine is a political and economic bankrupt, says Russian Foreign Intelligence Chief",
-   "u": "https://tass.com/politics/2240339",
-   "k": "러시아 대외정보국장이 밝힌 바에 따르면, 우크라이나는 이미 파산 상태라고 합니다."
+   "t": "Gas reserves in European storage facilities fall below 55%",
+   "u": "https://tass.com/economy/2240361",
+   "k": "유럽 가스 저장 시설의 가스 비축량이 55% 미만으로 하락"
   },
   {
    "s": "Al Jazeera",
@@ -78,25 +78,25 @@
    "s": "Straits Times",
    "t": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
    "u": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
-   "k": "트루 피트니스, 트루 요가 폐업: 거의 1,600건의 불만 제기, 선불금 손실액 약 4백만 달러"
+   "k": "트루 피트니스, 트루 요가 폐업: 불만 신고 1,600건에 육박, 선불금 손실액 약 4백만 달러"
   },
   {
    "s": "Bangkok Post",
    "t": "American Airlines offers passengers B271,000 to deplane Shanghai-bound flight",
    "u": "https://www.bangkokpost.com/business/general/3378197/american-airlines-offers-passengers-b271000-to-deplane-shanghaibound-flight",
-   "k": "아메리칸 항공, 상하이행 항공편 승객에게 하차 대가로 271,000B 제공"
+   "k": "아메리칸 항공, 상하이행 항공편 탑승객에게 271,000B 하차 보상금 제안"
   },
   {
    "s": "Euronews",
    "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
    "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
+   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈 해협을 장악하려고 할 것이라고 합니다."
   },
   {
    "s": "MercoPress",
    "t": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
    "u": "https://en.mercopress.com/2026/12/24/external-metr-audit-finds-deceptive-behaviour-in-anthropic-s-ai-agents?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트에서 기만적인 행동이 발견됨"
+   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트의 기만적 행위 발견"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,31 +108,31 @@
    "s": "SCMP",
    "t": "Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads",
    "u": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
-   "k": "배터리 기술이 중국 도로의 전동화를 이끌면서 순수 전기차 비중이 50%를 돌파했습니다."
+   "k": "배터리 기술이 중국 도로의 전동화를 이끌면서 순수 전기차 비중이 50%를 넘어섬"
   },
   {
    "s": "Economic Times",
    "t": "Xerox shares rise 127% amid AI cyberattack fear",
    "u": "https://economictimes.indiatimes.com/news/new-updates/xerox-shares-rise-127-kodak-gains-43-investors-bet-on-paper-and-film-as-companies-look-to-protect-digital-records-from-ai-cyberattacks-kodak-brings-back-microfilm-designed-to-last-500-years/articleshow/137004473.cms",
-   "k": "AI 사이버 공격 우려 속 Xerox 주가 127% 상승"
+   "k": "AI 사이버 공격 우려 속 제록스 주가 127% 상승"
   },
   {
    "s": "CNN",
    "t": "US and China extend trade truce by another six months",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
-   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장"
+   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장하다"
   },
   {
    "s": "BBC",
    "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-   "k": "한국의 '세기의 이혼'이 법원의 7억 달러 합의 확정으로 마무리되다"
+   "k": "한국의 '세기의 이혼'이 법원의 7억 달러 합의금 확정으로 마무리되다"
   },
   {
    "s": "BBC",
    "t": "Anthropic's internal AI agents could cheat safety controls, report says",
    "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속임수를 쓰고, 안전 통제를 우회할 수 있다고 합니다."
+   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속이고, 안전 통제를 우회할 수 있다고 합니다."
   },
   {
    "s": "CNBC",
@@ -144,43 +144,43 @@
    "s": "CNBC",
    "t": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
    "u": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유를 알아보세요."
+   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유"
   },
   {
    "s": "Guardian",
-   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-   "k": "트럼프 대통령, 이란에 대한 즉각적인 공격 계획 없다고 밝히자 유가 하락"
+   "t": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
+   "u": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+   "k": "경제학자들은 리즈 트러스 총리 취임 이후 영국이 실질 임금의 가장 큰 하락을 겪고 있다고 경고합니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
+   "k": "‘저는 워런 버핏이 아닙니다’: 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 수입을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
+   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
   },
   {
    "s": "TASS",
-   "t": "Ukrainian forces’ offensive potential exhausted due to losses — Russian lawmaker",
-   "u": "https://tass.com/politics/2240335",
-   "k": "러시아 의원, \"우크라이나군의 공세 잠재력은 손실로 인해 소진됐다\"고 밝혀"
+   "t": "Ukraine is a political and economic bankrupt, says Russian Foreign Intelligence Chief",
+   "u": "https://tass.com/politics/2240339",
+   "k": "러시아 대외정보국장이 밝힌 바에 따르면, 우크라이나는 이미 파산 상태라고 합니다."
   },
   {
    "s": "Al Jazeera",
    "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
    "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-   "k": "사우디아라비아군, 미사일과 드론 격추... 후티 반군은 에너지 시설 공격 주장"
+   "k": "사우디아라비아군, 미사일과 드론 격추... 후티 반군은 에너지 시설 타격 주장"
   },
   {
    "s": "Arab News",
    "t": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
    "u": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591",
-   "k": "트럼프 행정부는 미국과 중국이 무역 협상을 6개월 연장하기로 합의했다고 밝혔습니다."
+   "k": "트럼프 행정부는 미국과 중국이 무역 협상을 6개월 연장하기로 합의했다고 밝혔다."
   }
  ]
 }
