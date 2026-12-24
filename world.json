@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-24T18:08+09:00",
+ "updated": "2026-12-24T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "London’s new live facial recognition cameras blur the lines between security and privacy",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG9BdnhsVWFJZVJBU1ktb3FEdEhxMFhFOWVQMm90VTEyd19hVmpUQV9wOVQyQTBOVGlmM0JaRWUxbmlxQzRxR0N2RnVKNzBsdjNDSHBSSmtTc0NkOGxWYm9kaTA4VWhSTXYyYVlnNFluRXN3MDhqd1JWQmRGWDU0UXEwM2Y5SUpXNlIzcEM3YS1WeXUwZzk2Qw?oc=5",
-   "k": "런던의 새로운 실시간 안면 인식 카메라가 보안과 개인정보 보호 사이의 경계를 흐리게 합니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN1BEanM3MnFLRGlsSWRvSXZPRUVYQ3RCVVJMR0c2WHozMHdBSTNNakQwOFI2SzhuSVlMVGRLbzczNy1GVXlCMHRmNi1ieExYVFRPcDRieUxwM1drTE5neTQxdFpNVUNEZklPc3cybEJGdFE4MDI2SWNR?oc=5",
-   "k": "기록에 따르면, 70세 여성을 테이저건으로 제압한 경찰관은 테이저건 교육을 받았지만 완전히 자격을 갖추지는 못했다고 합니다."
+   "t": "‘Strange organization’: How Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLUx3NDM4Y3dMV2YtZ1RzRUhrZGl1M0FyUlhwNl9PQUYzWlA5aFFZMFU1OUxfRHJGNmp4WEdOdWVpZEgzUkltdEVJTVZSeHlJMXU4Zk1yRTZKQlM4SnhqZENJRXJBV1JjVFNIWExTS1d5N0MxNVQyOVFybC1Pd0w3T05jWQ?oc=5",
+   "k": "‘이상한 조직’: 엔비디아의 파격적인 기업 구조가 회사를 급성장시키고 거의 파산 직전까지 몰고 간 이야기"
   },
   {
    "s": "BBC",
@@ -52,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "High key rate, drone attacks rank as year’s top events for businesses — RSPP",
-   "u": "https://tass.com/economy/2240407",
-   "k": "높은 기준금리, 드론 공격이 올해 기업에 가장 큰 영향을 미친 사건으로 꼽혀 — RSPP"
+   "t": "Houthis claim attack on gas plant in Saudi Arabia",
+   "u": "https://tass.com/world/2240441",
+   "k": "후티 반군, 사우디아라비아 가스 플랜트 공격 주장"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi trade surplus more than doubles to $14.8bn as exports jump 28.9%",
-   "u": "https://www.arabnews.com/business/saudi-trade-surplus-more-than-doubles-to-148bn-as-exports-jump-289-3017605",
-   "k": "수출이 28.9% 급증하면서 사우디아라비아의 무역 흑자액이 2배 이상 증가한 148억 달러를 기록"
+   "t": "Honor unveils next-generation imaging technology and flagship Magic9 Series in Saudi Arabia",
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/honor-unveils-next-generation-imaging-technology-and-flagship-magic9-series-in-saudi-arabia-3017625",
+   "k": "Honor, 사우디아라비아에서 차세대 이미징 기술 및 플래그십 Magic9 시리즈 공개"
   },
   {
    "s": "CNA",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Hong Kong Airport Authority sacks contractor who used travellers’ email addresses to rig survey",
-   "u": "https://www.bangkokpost.com/business/general/3378218/hong-kong-airport-authority-sacks-contractor-who-used-travellers-email-addresses-to-rig-survey",
-   "k": "홍콩공항공단, 여행객의 이메일 주소를 사용하여 설문조사를 조작한 계약업체 해고"
+   "t": "Singapore says Megaspeed faces chip-diversion charges",
+   "u": "https://www.bangkokpost.com/business/general/3378227/singapore-says-megaspeed-faces-chipdiversion-charges",
+   "k": "싱가포르, 메가스피드에 칩 유통 경로 변경 혐의 제기"
   },
   {
    "s": "Euronews",
@@ -112,15 +106,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Foreign investors may get bigger bite of PSU banks",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/finance-minister-sitharaman-tables-banking-reforms-bill-in-ls-proposing-to-raise-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/137001450.cms",
-   "k": "외국인 투자자들이 PSU 은행에서 더 큰 지분을 확보할 수 있음"
+   "t": "The Gen Z economy needs a safety net that travels",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/india-union-budget-2027-expectations-the-gen-z-economy-needs-a-safety-net-that-travels-social-security-gig-workers-retirement-schemes/articleshow/137008601.cms",
+   "k": "Z세대 경제에는 이동이 가능한 안전망이 필요합니다."
   },
   {
    "s": "CNN",
-   "t": "US and China extend trade truce by another six months",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
-   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장"
+   "t": "London’s new live facial recognition cameras blur the lines between security and privacy",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG9BdnhsVWFJZVJBU1ktb3FEdEhxMFhFOWVQMm90VTEyd19hVmpUQV9wOVQyQTBOVGlmM0JaRWUxbmlxQzRxR0N2RnVKNzBsdjNDSHBSSmtTc0NkOGxWYm9kaTA4VWhSTXYyYVlnNFluRXN3MDhqd1JWQmRGWDU0UXEwM2Y5SUpXNlIzcEM3YS1WeXUwZzk2Qw?oc=5",
+   "k": "런던의 새로운 실시간 안면 인식 카메라가 보안과 개인정보 보호 사이의 경계를 흐리게 합니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN1BEanM3MnFLRGlsSWRvSXZPRUVYQ3RCVVJMR0c2WHozMHdBSTNNakQwOFI2SzhuSVlMVGRLbzczNy1GVXlCMHRmNi1ieExYVFRPcDRieUxwM1drTE5neTQxdFpNVUNEZklPc3cybEJGdFE4MDI2SWNR?oc=5",
+   "k": "기록에 따르면, 70세 여성을 테이저건으로 제압한 경찰관은 테이저건 교육을 받았지만 완전히 자격을 갖추지는 못했다고 합니다."
   },
   {
    "s": "BBC",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia-Austria trade falls by 8.6% in first three quarters of 2026 — ambassador",
-   "u": "https://tass.com/politics/2240399",
-   "k": "2026년 1~3분기 러시아-오스트리아 교역액 8.6% 감소 — 주러 오스트리아 대사"
+   "t": "Taking control of Cuba would bring US no economic benefits — Trump",
+   "u": "https://tass.com/world/2240435",
+   "k": "쿠바를 장악해도 미국에 경제적 이익이 없을 것 — 트럼프"
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Israeli forces detain 4 Palestinians in West Bank raids near Tulkarm",
-   "u": "https://www.arabnews.com/middle-east/israeli-forces-detain-4-palestinians-in-west-bank-raids-near-tulkarm-3017613",
-   "k": "이스라엘군, 툴카름 인근 서안지구 급습에서 팔레스타인인 4명 체포"
+   "t": "Saudi trade surplus more than doubles to $14.8bn as exports jump 28.9%",
+   "u": "https://www.arabnews.com/business/saudi-trade-surplus-more-than-doubles-to-148bn-as-exports-jump-289-3017605",
+   "k": "수출이 28.9% 급증하면서 사우디아라비아의 무역 흑자액이 2배 이상 증가한 148억 달러를 기록"
   }
  ]
 }
