@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:38:06+09:00",
+  "updated": "2026-12-24T18:11:25+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,11 +47,46 @@
   },
   "items": [
     {
+      "category": "부동산",
+      "title": "내년 1~2월 서울 정비사업 17.5조 입찰…올해 '1조 대어' 18곳 중 16곳은 수의계약",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612241035i",
+      "published": "2026-12-24T17:51:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "코스피, 외국인 수급 동조화 '역대 최고'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122413121",
+      "published": "2026-12-24T17:37:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "미래대응기금 증시 유입 효과?…기관, 삼전닉스 1.5조 쓸어담아",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122413131",
+      "published": "2026-12-24T17:36:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울 집값 3년 8개월 만에 최대 낙폭…전셋값 오름폭도 '반토막'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612240852i",
+      "published": "2026-12-24T17:07:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美·中, 무역 휴전 6개월 더…반도체 '수출통제법'이 새 불씨",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612241085i",
+      "published": "2026-12-24T16:13:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "스페이스X, 내년 엔비디아 칩 2500억달러어치 산다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612241019i",
-      "published": "2026-12-24T15:32:39+09:00"
+      "published": "2026-12-24T15:32:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122388511",
       "published": "2026-12-23T17:51:47+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "한은→세종, 농협→전북…174곳 지방 이전",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122388691",
-      "published": "2026-12-23T17:51:30+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "12억까지 세제혜택…수도권 민간임대 '숨통'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122387371",
-      "published": "2026-12-23T17:35:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "전·월세 안정 대책이라더니…빈 공공임대 74%는 초소형",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122387311",
-      "published": "2026-12-23T17:34:28+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"내년 주택시장은 상저하고…서울 0.5% 상승할 듯\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122387331",
-      "published": "2026-12-23T17:33:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "HS화성, 수도권 공공주택 잇단 수주",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122387291",
-      "published": "2026-12-23T17:32:35+09:00"
     }
   ]
 }
