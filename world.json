@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:08+09:00",
+ "updated": "2026-12-25T08:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,15 @@
   },
   {
    "s": "BBC",
-   "t": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "t": "Demand for cash jumps in Canada after cyber-attack warning",
    "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
    "k": "캐나다 은행들, 사이버 공격 경고 후 현금 부족 우려 완화 노력"
+  },
+  {
+   "s": "BBC",
+   "t": "Belgium's king uses Christmas message to call for end to political crisis",
+   "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+   "k": "벨기에 국왕, 성탄 메시지를 통해 정치적 위기 종식을 촉구"
   },
   {
    "s": "CNBC",
@@ -58,21 +64,19 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "What’s behind the record $1 trillion US holiday shopping spree?",
+   "t": "What’s behind the $1 trillion US holiday shopping spree?",
    "u": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
    "k": "미국 연말연시 쇼핑 지출액이 사상 최고액인 1조 달러에 달한 배경은 무엇인가요?"
   },
   {
    "s": "Arab News",
-   "t": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
-   "u": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718",
-   "k": "트럼프 대통령, 중국의 AI 칩 접근 제한 법안에 서명 예정. 베이징, 대응 조치 경고"
+   "t": "Iraq says tanker attacks have caused more than $700 million in damage",
+   "u": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719"
   },
   {
    "s": "CNA",
-   "t": "US student loan firm Navient investigates alleged theft of 1.1 million records",
-   "u": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576",
-   "k": "미국 학자금 대출 회사 나비언트(Navient), 110만 건의 기록 유출 의혹 조사 중"
+   "t": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+   "u": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406"
   },
   {
    "s": "Straits Times",
@@ -130,9 +134,9 @@
   },
   {
    "s": "BBC",
-   "t": "Belgium's king uses Christmas message to call for end to political crisis",
-   "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
-   "k": "벨기에 국왕, 성탄 메시지를 통해 정치적 위기 종식을 촉구"
+   "t": "US and China agree to extend trade truce by six months",
+   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
   },
   {
    "s": "CNBC",
@@ -175,12 +179,6 @@
    "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
    "k": "알자지라 기자가 고향 베들레헴에서 크리스마스 이브를 보내는 모습을 공유합니다."
-  },
-  {
-   "s": "Arab News",
-   "t": "What We Are Reading Today: ‘Beyond Banks’ by Dan Awrey",
-   "u": "https://www.arabnews.com/books-gaming/what-we-are-reading-today-beyond-banks-by-dan-awrey-3017705",
-   "k": "오늘 읽을 책: 댄 오리(Dan Awrey)의 'Beyond Banks'"
   }
  ]
 }
