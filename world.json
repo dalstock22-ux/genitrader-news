@@ -1,42 +1,48 @@
 {
- "updated": "2026-12-24T11:40+09:00",
+ "updated": "2026-12-24T12:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "US and China extend trade truce by another six months",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
-   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장하다"
+   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장"
+  },
+  {
+   "s": "CNN",
+   "t": "Christmas dinner costs have risen an estimated 43% since 2019",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWlfUWZvUkZvb2d4b3pZVXpSTkY3ZzVfdEVWVm1uSnA0UkZRb0Y3VHBxQ1dhZXh5YzN1QTZJNExjQWpVemxaVFA0WHM3YWpmZjRlSEd3dFVkdDF4X1pkZTVNeXFHMnIteElGcVk1RHZ0UTJoUDlIODUwNkszS1Y2UklkcjE4WnNvanNHaHpYRmdZcTJZYnZjNHhTd2JCRmtLeVpON21DNHRnRDc5cjFxaXNGZzk1MzE3?oc=5",
+   "k": "2019년 이후 크리스마스 저녁 식사 비용이 약 43% 상승했습니다."
   },
   {
    "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
    "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
+   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
   },
   {
    "s": "CNBC",
    "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
    "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "k": "톰 리, 비트마인 주식 및 이더리움이 급격한 손실을 입는 가운데 1억 8,800만 달러 규모의 비트마인 보상 패키지를 옹호"
+   "k": "톰 리, 비트마인 주식 및 이더리움 급락 속 1억 8,800만 달러 규모의 비트마인 보상 패키지 옹호"
   },
   {
    "s": "CNBC",
    "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "k": "'절반만 채워진 유리잔 같은 시장이 아닙니다': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
-   "t": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "u": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "k": "중국, 미국이 AI 칩을 제한하자 희토류 수출 금지를 고려하고 있다고 전해짐"
+   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 수입을 어떻게 대체할 수 있을까요?"
+   "t": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+   "u": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+   "k": "샘 알트먼, AI가 사람보다 더 똑똑해지고 있다고 경고하며 새로운 연방 정부 가이드라인을 제안하다"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US and China extend trade truce by 6 months, Trump administration says",
-   "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-   "k": "트럼프 행정부, 미국과 중국이 무역 협상 중단을 6개월 연장했다고 밝힘"
+   "t": "Can West Africa stay economically united after the Sahel split?",
+   "u": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+   "k": "서아프리카는 사헬 지역의 분열 이후에도 경제적으로 단합할 수 있을까요?"
   },
   {
    "s": "Arab News",
@@ -64,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "South Korea's top court orders SK chairman to pay ex-wife US$706 million in divorce settlement",
-   "u": "https://www.channelnewsasia.com/east-asia/south-korea-top-court-orders-sk-chairman-pay-ex-wife-706-million-divorce-settlement-6735231",
-   "k": "한국 대법원, SK 회장에게 이혼 합의금으로 전 부인에게 7억 6천만 달러 지급 명령"
+   "t": "K-drama actor Jang Dong-joo working as labourer to pay off debt following blackmail",
+   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/k-drama-actor-jang-dong-joo-construction-worker-debts-blackmail-6735241",
+   "k": "K-드라마 배우 장동주, 협박으로 인한 빚을 갚기 위해 노동자로 일해"
   },
   {
    "s": "Straits Times",
    "t": "SK Hynix says it will invest US$10 billion in AI, semiconductors",
    "u": "https://www.straitstimes.com/business/sk-hynix-says-it-will-invest-us10-billion-in-ai-semiconductors",
-   "k": "SK하이닉스, AI 및 반도체 분야에 100억 달러 투자 계획 발표"
+   "k": "SK하이닉스, AI·반도체에 100억 달러 투자 계획 발표"
   },
   {
    "s": "Bangkok Post",
@@ -84,13 +90,7 @@
    "s": "Euronews",
    "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
    "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈 해협을 장악하려고 할 것이라고 합니다."
-  },
-  {
-   "s": "MercoPress",
-   "t": "Chilean cargo ship Danstar, set to reopen Falklands route, carries a debt lien",
-   "u": "https://en.mercopress.com/2026/12/24/chilean-cargo-ship-danstar-set-to-reopen-falklands-route-carries-a-debt-lien?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "칠레 화물선 '단스타호', 포클랜드 항로 재개 예정이나 채무 담보권 설정됨"
+   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -117,22 +117,16 @@
    "k": "그리스, '에밀리, 파리에 가다'의 순간을 맞이할 준비를 하다"
   },
   {
-   "s": "CNN",
-   "t": "Inside the Kyiv hospital where surgery never stops",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlNxWG96bjRXNG1MSGFMaFNOX1l0czZieDJpRDNHZU5DLWpjYjlEM2loSk5LczdfQUFET3lPak5sYkJicWZCU2xXS2RIQXgzLXJZa2NiNEJSVXpDdUF2Z21FVXhwUU5ka0IzX196TkhWMFhLb2V1NXFVeEcwRVRYWEFpQlAzRktIenRWeVRkbkpOODhjOG4wdlhPSzBzODFsVlE?oc=5",
-   "k": "수술이 끊이지 않는 키이우 병원 내부"
-  },
-  {
    "s": "BBC",
    "t": "Pet owners given more information on vet costs as reforms kick in",
    "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-   "k": "개혁이 시작되면서 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
+   "k": "개혁이 시행됨에 따라 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
   },
   {
    "s": "BBC",
    "t": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
    "u": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
-   "k": "'대형 소변기': 시드니 시의회, 배낭여행객들의 시끄러운 크리스마스 해변 파티에 진저리"
+   "k": "'대형 소변기': 시드니 시의회, 배낭여행객들의 시끄러운 크리스마스 해변 파티에 진절머리"
   },
   {
    "s": "CNBC",
@@ -144,25 +138,25 @@
    "s": "CNBC",
    "t": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
    "u": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유"
+   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유를 알아보세요."
   },
   {
    "s": "Guardian",
-   "t": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-   "u": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "k": "칠레, 구리 광산 하천 유출 사고와 관련해 앵글로 아메리칸 임원 기소"
+   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "k": "트럼프 대통령, 이란에 대한 즉각적인 공격 계획 없다고 밝히자 유가 하락"
   },
   {
    "s": "MarketWatch",
-   "t": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-   "u": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-   "k": "트럼프 대통령이 농업법에 서명함에 따라 식료품주에 호재가 되고 있습니다."
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
    "s": "TASS",
@@ -172,15 +166,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Chile shuts down major copper mine amid environmental contamination crisis",
-   "u": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-   "k": "칠레, 환경 오염 위기로 주요 구리 광산 가동 중단"
+   "t": "US and China extend trade truce by 6 months, Trump administration says",
+   "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+   "k": "트럼프 행정부, 미국과 중국이 무역 협상 중단을 6개월 연장했다고 밝혀"
   },
   {
    "s": "Arab News",
    "t": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
    "u": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591",
-   "k": "트럼프 행정부는 미국과 중국이 무역 협상을 6개월 연장하기로 합의했다고 밝혔다."
+   "k": "트럼프 행정부는 미국과 중국이 무역 협상을 6개월 연장하기로 합의했다고 밝혔습니다."
+  },
+  {
+   "s": "CNA",
+   "t": "South Korea's top court orders SK chairman to pay ex-wife US$706 million in divorce settlement",
+   "u": "https://www.channelnewsasia.com/east-asia/south-korea-top-court-orders-sk-chairman-pay-ex-wife-706-million-divorce-settlement-6735231",
+   "k": "대한민국 대법원, SK 회장에게 이혼 합의금으로 전 부인에게 7억 6천만 달러 지급 명령"
   }
  ]
 }
