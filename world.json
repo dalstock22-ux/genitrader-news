@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-24T14:08+09:00",
+ "updated": "2026-12-24T14:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "US and China extend trade truce by another six months",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
-   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장"
+   "t": "Legal questions surround sale of Red Cross HQ to Trump’s library foundation",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDRobVp1OTF4NUdvVHhBUW5EUWZYMWFGQ0xoQjBVdXZyajFMTlZCNHgyM0I3WFVPcjlPWG9XcHVKbUhxUWlkcS1zZzR4SjJVX2pnWTJjdHNBNE1VS3ZkbUNSYTB2RGtXc2JvZ0lsc2l3S0wzaDFKOHd4d1FvaTdVeXZzZVNvMEl4alFYcVg0MmZxckVPLTJscmI3cnNVQVJWOGEtRFB0WjR2Tkw1SHQza0ZjQXFzZXo1NXM4cVhaSHl5d1dUWWNFZVBpVHo?oc=5",
+   "k": "적십자 본부의 트럼프 도서관 재단 매각을 둘러싼 법적 문제"
+  },
+  {
+   "s": "CNN",
+   "t": "US finalizes policy easing curbs on compounding of unapproved peptides",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RM0ltNFljLVg1eHE2X19ocV9mMGNOWEwzTlFSc3QtbzJweVYxeER4ZEotaWNNV0RaQXRJZFdZbWZCakwzWWZoZV9UZkFVMER6dlYzM3hoTFRrVWdraS1adXlTR2xZVjE2eVBHd0g2U291cmpV?oc=5",
+   "k": "미국, 미승인 펩타이드 혼합에 대한 규제 완화 정책 최종 확정"
   },
   {
    "s": "BBC",
@@ -16,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "k": "톰 리, 비트마인 주식 및 이더리움 급락 속 1억 8,800만 달러 규모의 비트마인 보상 패키지 옹호"
+   "t": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "u": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "k": "KOSPI 호황부터 K-팝 AI까지: 2026년 기술이 한국을 어떻게 변화시켰는지"
   },
   {
    "s": "CNBC",
@@ -46,14 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine is already bankrupt, says Russian Foreign Intelligence Chief",
+   "t": "Ukraine is a political and economic bankrupt, says Russian Foreign Intelligence Chief",
    "u": "https://tass.com/politics/2240339",
    "k": "러시아 대외정보국장이 밝힌 바에 따르면, 우크라이나는 이미 파산 상태라고 합니다."
   },
   {
    "s": "Al Jazeera",
-   "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+   "t": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+   "u": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+   "k": "세르비아 전 중앙은행 총재 데얀 소스키치, 차기 정부 구성 요청"
   },
   {
    "s": "Arab News",
@@ -70,12 +77,14 @@
   {
    "s": "Straits Times",
    "t": "Beyond mega sales: Trust, speed and content to drive Singapore’s retail market in 2027",
-   "u": "https://www.straitstimes.com/business/beyond-mega-sales-trust-speed-and-content-to-drive-singapores-retail-market-in-2027"
+   "u": "https://www.straitstimes.com/business/beyond-mega-sales-trust-speed-and-content-to-drive-singapores-retail-market-in-2027",
+   "k": "메가 세일을 넘어: 2027년 싱가포르 소매 시장을 이끌 신뢰, 속도, 콘텐츠"
   },
   {
    "s": "Bangkok Post",
    "t": "American Airlines offers passengers B271,000 to deplane Shanghai-bound flight",
-   "u": "https://www.bangkokpost.com/business/general/3378197/american-airlines-offers-passengers-b271000-to-deplane-shanghaibound-flight"
+   "u": "https://www.bangkokpost.com/business/general/3378197/american-airlines-offers-passengers-b271000-to-deplane-shanghaibound-flight",
+   "k": "아메리칸 항공, 상하이행 항공편 승객에게 하차 대가로 271,000B 제공"
   },
   {
    "s": "Euronews",
@@ -104,19 +113,14 @@
   {
    "s": "Economic Times",
    "t": "China's tech fuels JSW's big India car gamble",
-   "u": "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-motors-sajjan-jindal-china-chery-automobile-combat-suv-india-passenger-car-market-chinese-technology-dependence-localisation-plans/articleshow/137003308.cms"
+   "u": "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-motors-sajjan-jindal-china-chery-automobile-combat-suv-india-passenger-car-market-chinese-technology-dependence-localisation-plans/articleshow/137003308.cms",
+   "k": "중국의 기술이 JSW의 대규모 인도 자동차 도박에 연료를 공급하다"
   },
   {
    "s": "CNN",
-   "t": "Greece gets ready for its ‘Emily in Paris’ moment",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXBXWVN6Sk81OGQ4NXlCd3h4OWtOemxvMUN6Uldwb3Z1bWtDX21uR1JlZEw4NFVvci1kd3UycU92UmtZalZNT0x5YjhSZHJHNUNBT1otYy1TZE0xSFlwc1UyeFMxanNqWXd5czMtT3lzRXBZOWdRbV80T2NuN3piaDhFZC0?oc=5",
-   "k": "그리스, '에밀리, 파리에 가다'의 순간을 맞이할 준비를 하다"
-  },
-  {
-   "s": "CNN",
-   "t": "Inside the Kyiv hospital where surgery never stops",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlNxWG96bjRXNG1MSGFMaFNOX1l0czZieDJpRDNHZU5DLWpjYjlEM2loSk5LczdfQUFET3lPak5sYkJicWZCU2xXS2RIQXgzLXJZa2NiNEJSVXpDdUF2Z21FVXhwUU5ka0IzX196TkhWMFhLb2V1NXFVeEcwRVRYWEFpQlAzRktIenRWeVRkbkpOODhjOG4wdlhPSzBzODFsVlE?oc=5",
-   "k": "수술이 끊이지 않는 키이우 병원 내부"
+   "t": "US and China extend trade truce by another six months",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
+   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장"
   },
   {
    "s": "BBC",
@@ -132,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "u": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "k": "골든스테이트 워리어스의 모회사 지분이 약 110억 달러의 가치로 매각됨"
+   "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "k": "톰 리, 비트마인 주식 및 이더리움 급락 속 1억 8,800만 달러 규모의 비트마인 보상 패키지 옹호"
   },
   {
    "s": "CNBC",
@@ -168,9 +172,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump signs $1.4 trillion farm bill into law",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-   "k": "트럼프 대통령, 1조 4천억 달러 규모의 농업법안에 서명"
+   "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "k": "사우디아라비아군, 미사일과 드론 격추... 후티 반군은 에너지 시설 공격 주장"
   },
   {
    "s": "Arab News",
