@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:08+09:00",
+ "updated": "2026-12-24T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,21 +10,15 @@
   },
   {
    "s": "BBC",
-   "t": "Giant airship company goes into administration",
-   "u": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
-   "k": "대형 비행선 회사, 법정관리에 들어가다"
-  },
-  {
-   "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
    "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
    "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
   },
   {
    "s": "CNBC",
-   "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "k": "톰 리, 비트마인 주식 및 이더리움 급락 속 1억 8,800만 달러 규모의 비트마인 보상 패키지 옹호"
+   "t": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "u": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+   "k": "12명의 익명의 임원들이 2027년에 스포츠와 미디어 업계를 뒤흔들 사건들을 예측합니다."
   },
   {
    "s": "CNBC",
@@ -34,9 +28,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
+   "t": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+   "u": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+   "k": "이란 전쟁으로 인해 올해 서방 석유 기업들의 이익이 2,000억 달러를 넘어설 것으로 예상"
   },
   {
    "s": "MarketWatch",
@@ -52,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "German companies moving production to other countries due to high energy costs",
-   "u": "https://tass.com/economy/2240637",
-   "k": "높은 에너지 비용으로 인해 생산 시설을 다른 국가로 이전하는 독일 기업들"
+   "t": "Gazprom to launch second gas export route to China in a month",
+   "u": "https://tass.com/economy/2240669",
+   "k": "가즈프롬, 한 달 내 중국으로 향하는 두 번째 가스 수출 경로 개통 예정"
   },
   {
    "s": "Arab News",
@@ -100,9 +94,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Are US banks open on Christmas Eve 2026?",
-   "u": "https://economictimes.indiatimes.com/world/business/are-banks-open-on-christmas-eve-2026-chase-bank-of-america-wells-fargo-citibank-holiday-weekend/articleshow/137013786.cms",
-   "k": "2026년 크리스마스 이브에 미국 은행이 영업하나요?"
+   "t": "India's economy resilient, inflation a concern: RBI",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/indias-inflation-becomes-more-entrenched-as-growth-stays-strong-rbi-bulletin-says/articleshow/137018264.cms",
+   "k": "인도 경제는 회복 탄력성을 보이고 있으나 인플레이션은 우려 사항: 인도중앙은행(RBI)"
   },
   {
    "s": "CNN",
@@ -118,21 +112,21 @@
   },
   {
    "s": "BBC",
-   "t": "Sale of Meta smart glasses banned in Netherlands",
-   "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-   "k": "네덜란드에서 Meta 스마트 안경 판매 금지"
+   "t": "Giant airship company goes into administration",
+   "u": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
+   "k": "대형 비행선 회사, 법정관리에 들어가다"
   },
   {
    "s": "BBC",
-   "t": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속임수를 쓰고, 안전 통제를 우회할 수 있다고 합니다."
+   "t": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "u": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+   "k": "NASA, 연말연시를 맞아 '크리스마스 트리' 성단을 담은 사진 공개"
   },
   {
    "s": "CNBC",
-   "t": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "u": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-   "k": "12명의 익명의 임원들이 2027년에 스포츠와 미디어 업계를 뒤흔들 사건들을 예측합니다."
+   "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "k": "톰 리, 비트마인 주식 및 이더리움 급락 속 1억 8,800만 달러 규모의 비트마인 보상 패키지 옹호"
   },
   {
    "s": "CNBC",
@@ -142,9 +136,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-   "k": "트럼프 대통령, 이란에 대한 즉각적인 공격 계획 없다고 밝히자 유가 하락"
+   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
   },
   {
    "s": "MarketWatch",
@@ -160,9 +154,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian Deputy Finance Minister thanked US business for working in Russia",
-   "u": "https://tass.com/economy/2240631",
-   "k": "러시아 재무차관, 러시아에서 사업을 영위하는 미국 기업에 감사"
+   "t": "German companies moving production to other countries due to high energy costs",
+   "u": "https://tass.com/economy/2240637",
+   "k": "높은 에너지 비용으로 인해 생산 시설을 다른 국가로 이전하는 독일 기업들"
   },
   {
    "s": "Arab News",
@@ -171,16 +165,22 @@
    "k": "피살 국왕 병원은 전신마취 하에 뇌 수술을 시행하는 동안 언어 경로를 모니터링하기 위해 첨단 기술을 사용합니다."
   },
   {
-   "s": "CNA",
-   "t": "China says US chip legislation 'severely damages' ties",
-   "u": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
-   "k": "중국, 미국 반도체 법안이 양국 관계에 '심각한 타격'을 준다고 비판"
-  },
-  {
    "s": "Straits Times",
    "t": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
    "u": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
    "k": "트루 피트니스, 트루 요가 폐업: 거의 1,600건의 불만 제기, 선불금 손실액 약 4백만 달러"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Charter court rejects NBTC chief’s challenge",
+   "u": "https://www.bangkokpost.com/business/general/3378241/charter-court-rejects-nbtc-chiefs-challenge",
+   "k": "헌법재판소, NBTC 위원장의 이의 제기 기각"
+  },
+  {
+   "s": "Euronews",
+   "t": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+   "u": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
+   "k": "에실로룩소티카, 캐나다의 뉴룩 비전 그룹(New Look Vision Group) 인수하며 북미 매장 약 500곳 추가"
   }
  ]
 }
