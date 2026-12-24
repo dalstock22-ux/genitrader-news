@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:40+09:00",
+ "updated": "2026-12-24T21:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -18,37 +18,37 @@
    "s": "BBC",
    "t": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
    "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-   "k": "담배 대기업 임페리얼 브랜즈, 300억 파운드 규모의 인수합병으로 런던 상장 철회 예정"
+   "k": "담배 대기업 Imperial Brands, 300억 파운드 규모의 인수합병으로 런던 증시 상장 철회 예정"
   },
   {
    "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
    "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
+   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
   },
   {
    "s": "CNBC",
    "t": "12 anonymous executives predict the events that will shake up sports and media in 2027",
    "u": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-   "k": "12명의 익명의 경영진이 2027년 스포츠 및 미디어 업계를 뒤흔들 사건을 예측합니다."
+   "k": "12명의 익명의 임원들이 2027년에 스포츠와 미디어 업계를 뒤흔들 사건들을 예측합니다."
   },
   {
    "s": "CNBC",
    "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "k": "'절반만 채워진 유리잔 같은 시장이 아닙니다': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
-   "t": "Santa rally drives London stock market towards record high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-   "k": "산타 랠리, 런던 증시를 사상 최고치로 이끌다. Imperial Brands, 300억 파운드 인수 제안 '권고 의향' – 비즈니스 라이브"
+   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 수입을 어떻게 대체할 수 있을까요?"
+   "t": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
+   "u": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+   "k": "올해 파생상품 수익형 ETF로 사상 최대인 640억 달러가 유입되었습니다. 이제 투자자들은 현실을 직시하게 되었습니다."
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Zelensky could completely bankrupt France, presidential hopeful warns",
-   "u": "https://tass.com/world/2240549",
-   "k": "젤렌스키가 프랑스를 완전히 파산시킬 수 있다고 대통령 후보가 경고했습니다."
+   "t": "High key rate, ruble rate limit development — Russian business ombudsman",
+   "u": "https://tass.com/economy/2240553",
+   "k": "러시아 기업 옴부즈맨, 기준금리 인상, 루블화 환율 한도 개발"
   },
   {
    "s": "Al Jazeera",
@@ -78,7 +78,7 @@
    "s": "CNA",
    "t": "China says US chip legislation 'severely damages' ties",
    "u": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
-   "k": "중국, 미국 반도체 법안이 양국 관계에 '심각한 타격'을 준다고 주장"
+   "k": "중국, 미국 반도체 법안이 양국 관계에 '심각한 타격'을 준다고 비판"
   },
   {
    "s": "Straits Times",
@@ -94,15 +94,9 @@
   },
   {
    "s": "Euronews",
-   "t": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
-   "u": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
-   "k": "에실로룩소티카, 캐나다의 뉴룩 비전 그룹(New Look Vision Group) 인수하며 북미 매장 약 500곳 추가 확보"
-  },
-  {
-   "s": "MercoPress",
-   "t": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
-   "u": "https://en.mercopress.com/2026/12/24/external-metr-audit-finds-deceptive-behaviour-in-anthropic-s-ai-agents?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트의 기만적 행위 발견"
+   "t": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
+   "u": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
+   "k": "OpenAI의 CEO인 알트먼이 워싱턴에 규제 기관을 요청하다 - 유럽에는 이미 규제 기관이 있음"
   },
   {
    "s": "Buenos Aires Times",
@@ -112,27 +106,33 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong student housing investment boom set to continue in 2027 amid sustained demand",
-   "u": "https://www.scmp.com/property/hong-kong-china/article/3379242/hong-kong-student-housing-investment-boom-set-continue-2027-amid-sustained-demand",
-   "k": "지속적인 수요에 힘입어 2027년에도 홍콩 학생 기숙사 투자 붐이 지속될 전망"
+   "t": "China’s central bank, securities watchdog vow coordination to stabilise stock market",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379283/chinas-central-bank-securities-watchdog-vow-coordination-stabilise-stock-market",
+   "k": "중국 중앙은행, 증권감독기관이 주식시장 안정화를 위한 협력 약속"
   },
   {
    "s": "Economic Times",
    "t": "Foreign investors may get bigger bite of PSU banks",
    "u": "https://economictimes.indiatimes.com/news/economy/policy/finance-minister-sitharaman-tables-banking-reforms-bill-in-ls-proposing-to-raise-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/137001450.cms",
-   "k": "외국인 투자자들이 PSU 은행의 더 큰 지분을 확보할 수 있음"
+   "k": "외국인 투자자들이 PSU 은행에서 더 큰 지분을 확보할 수 있음"
   },
   {
    "s": "CNN",
-   "t": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN1BEanM3MnFLRGlsSWRvSXZPRUVYQ3RCVVJMR0c2WHozMHdBSTNNakQwOFI2SzhuSVlMVGRLbzczNy1GVXlCMHRmNi1ieExYVFRPcDRieUxwM1drTE5neTQxdFpNVUNEZklPc3cybEJGdFE4MDI2SWNR?oc=5",
-   "k": "기록에 따르면, 70세 여성을 테이저건으로 제압한 경찰관은 테이저건 사용 교육을 받았지만 완전히 자격을 갖추지는 못했다고 합니다."
+   "t": "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MbzUwdU9OTGdhY2V1X2p2ck1VZGN6VkdXaUx1RGFKNjFhT21rbFRUbzZYV2c0TlpWNUc1ZUVzTjQwUDM0N2ZoN01GQW9GdGJpTTdJdm5UOWtPS0Z3NkRleElBOGFRb1QtWmxqYndjYWZfeEdI?oc=5",
+   "k": "RFK 주니어의 일정표를 통해 보건부 장관으로서의 첫 16개월을 엿볼 수 있습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "World Central Kitchen’s Chef José Andrés on what he saw on his latest trip to Gaza",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xUGVEdTRnREpUN0lEYjdEMktWcEVDRVNmSDYxV0tvbDU4LWRyUnBrSzVfZ29rUElHUlpSWm5zWWU1STBnbkJIUTVXWWRhWXIxbjFlUFBrWkRQSVdyM245ZWx5dXFrSTRrREE?oc=5",
+   "k": "월드 센트럴 키친(World Central Kitchen)의 호세 안드레스(José Andrés) 셰프가 최근 가자지구 방문에서 목격한 바"
   },
   {
    "s": "BBC",
    "t": "Anthropic's internal AI agents could cheat safety controls, report says",
    "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속이고, 안전 통제를 우회할 수 있다고 합니다."
+   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속임수를 쓰고, 안전 통제를 우회할 수 있다고 합니다."
   },
   {
    "s": "CNBC",
@@ -144,43 +144,43 @@
    "s": "CNBC",
    "t": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
    "u": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유"
+   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유를 알아보세요."
   },
   {
    "s": "Guardian",
-   "t": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
-   "u": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
-   "k": "'집단적 독립성': 한 영국 백화점이 추세를 거스르고 번성한 방법"
+   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "k": "트럼프 대통령, 이란에 대한 즉각적인 공격 계획 없다고 밝히자 유가 하락"
   },
   {
    "s": "MarketWatch",
-   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "t": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
+   "u": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+   "k": "다비도프 제조업체가 말보로 소유주이자 파트너의 다섯 번째 제안에 관심을 보이고 있습니다. 그들의 마음을 바꾼 이유는 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
    "s": "TASS",
-   "t": "Russian banking sector’s net profit rises by 18.3% in November — Central Bank",
-   "u": "https://tass.com/economy/2240525",
-   "k": "러시아 은행 부문의 순이익, 11월에 18.3% 증가 — 중앙은행"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-   "k": "사우디아라비아군, 미사일과 드론 격추... 후티 반군은 에너지 시설 타격 주장"
+   "t": "Zelensky could completely bankrupt France, presidential hopeful warns",
+   "u": "https://tass.com/world/2240549",
+   "k": "젤렌스키가 프랑스를 완전히 파산시킬 수 있다고 대통령 후보가 경고했습니다."
   },
   {
    "s": "Arab News",
    "t": "Saudi data centers could create multibillion-riyal market for generators, Alkhorayef says",
    "u": "https://www.arabnews.com/business/saudi-data-centers-could-create-multibillion-riyal-market-for-generators-alkhorayef-says-3017629",
-   "k": "알코라이프 장관, 사우디아라비아 데이터 센터가 발전기 시장에 수십억 리얄 규모의 시장을 창출할 수 있다고 밝혀"
+   "k": "알코라이프 장관, 사우디아라비아 데이터 센터가 발전기 시장에 수십억 리얄 규모의 수요를 창출할 수 있다고 밝혀"
+  },
+  {
+   "s": "CNA",
+   "t": "Personal data of about 1.1 million people accessed in NHG Health cyber breach",
+   "u": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791",
+   "k": "NHG Health 사이버 침해로 약 110만 명의 개인정보 유출"
   }
  ]
 }
