@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:08:05+09:00",
+  "updated": "2026-12-25T04:38:14+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,20 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612251685i",
+      "published": "2026-12-25T03:20:59+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "월가가 주목한 27년간 단 두 번의 신호[박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612251672i",
+      "published": "2026-12-25T01:23:57+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "'빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612251664i",
@@ -59,6 +73,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612251663i",
       "published": "2026-12-25T00:01:40+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'케데헌'으로 돈 버는 법 알아낸 넷플릭스…디즈니식 돈벌이 나섰다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612241630i",
+      "published": "2026-12-24T22:45:18+09:00"
     },
     {
       "category": "해외시장",
@@ -131,11 +152,32 @@
       "published": "2026-12-24T18:07:44+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "혁신 제품인 줄 알았는데…'몰카 논란' 휩싸인 스마트 안경",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122413671",
+      "published": "2026-12-24T18:07:13+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "여의도·용산 公기관 땅, LH가 사들여 주택공급",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122414201",
+      "published": "2026-12-24T18:02:24+09:00"
+    },
+    {
       "category": "부동산",
       "title": "내년 1~2월 서울 정비사업 17.5조 입찰…올해 '1조 대어' 18곳 중 16곳은 수의계약",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612241035i",
       "published": "2026-12-24T17:51:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "은마 30억, 잠실주공5단지 40억 깨졌다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122413501",
+      "published": "2026-12-24T17:49:09+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122493427",
       "published": "2026-12-24T06:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "피치 \"韓 재정흑자 일시적\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122391871",
-      "published": "2026-12-24T02:10:39+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "美의 '中수출통제법' 韓에 불똥 튀나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122391881",
-      "published": "2026-12-24T02:10:16+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "트럼프의 새벽 2시 경고[박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612249250i",
-      "published": "2026-12-24T00:25:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "닛산, 도요타와 엔진 제휴 논의…日 자동차 업계 재편될까",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612239239i",
-      "published": "2026-12-23T23:59:04+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] 美 11월 PCE 물가 전년 대비 3.8%↑…예상치 상회",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122391967",
-      "published": "2026-12-23T22:46:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "13년 전 쓴 소설로 '살인선동' 기소된 작가…흡혈귀 연쇄살인범 소재",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122391707",
-      "published": "2026-12-23T22:35:20+09:00"
     }
   ]
 }
