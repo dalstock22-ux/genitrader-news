@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:11+09:00",
+ "updated": "2026-12-24T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "US and China extend trade truce by another six months",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
    "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장"
-  },
-  {
-   "s": "CNN",
-   "t": "Christmas dinner costs have risen an estimated 43% since 2019",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWlfUWZvUkZvb2d4b3pZVXpSTkY3ZzVfdEVWVm1uSnA0UkZRb0Y3VHBxQ1dhZXh5YzN1QTZJNExjQWpVemxaVFA0WHM3YWpmZjRlSEd3dFVkdDF4X1pkZTVNeXFHMnIteElGcVk1RHZ0UTJoUDlIODUwNkszS1Y2UklkcjE4WnNvanNHaHpYRmdZcTJZYnZjNHhTd2JCRmtLeVpON21DNHRnRDc5cjFxaXNGZzk1MzE3?oc=5",
-   "k": "2019년 이후 크리스마스 저녁 식사 비용이 약 43% 상승했습니다."
   },
   {
    "s": "BBC",
@@ -52,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Iraq says attacks on tankers near Basra have not affected oil exports",
-   "u": "https://tass.com/world/2240325",
-   "k": "이라크, 바스라 인근 유조선 공격이 석유 수출에 영향을 미치지 않았다고 밝혀"
+   "t": "Ukrainian forces’ offensive potential exhausted due to losses — Russian lawmaker",
+   "u": "https://tass.com/politics/2240335",
+   "k": "러시아 의원, \"우크라이나군의 공세 잠재력은 손실로 인해 소진됐다\"고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -93,6 +87,12 @@
    "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
   },
   {
+   "s": "MercoPress",
+   "t": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
+   "u": "https://en.mercopress.com/2026/12/24/external-metr-audit-finds-deceptive-behaviour-in-anthropic-s-ai-agents?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트에서 기만적인 행동이 발견됨"
+  },
+  {
    "s": "Buenos Aires Times",
    "t": "Argentina turns to China swap as Caputo seeks 2027 debt funding",
    "u": "https://www.batimes.com.ar/news/economy/argentina-turns-to-china-swap-as-caputo-seeks-2027-debt-funding.phtml",
@@ -117,6 +117,12 @@
    "k": "그리스, '에밀리, 파리에 가다'의 순간을 맞이할 준비를 하다"
   },
   {
+   "s": "CNN",
+   "t": "Inside the Kyiv hospital where surgery never stops",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlNxWG96bjRXNG1MSGFMaFNOX1l0czZieDJpRDNHZU5DLWpjYjlEM2loSk5LczdfQUFET3lPak5sYkJicWZCU2xXS2RIQXgzLXJZa2NiNEJSVXpDdUF2Z21FVXhwUU5ka0IzX196TkhWMFhLb2V1NXFVeEcwRVRYWEFpQlAzRktIenRWeVRkbkpOODhjOG4wdlhPSzBzODFsVlE?oc=5",
+   "k": "수술이 끊이지 않는 키이우 병원 내부"
+  },
+  {
    "s": "BBC",
    "t": "Pet owners given more information on vet costs as reforms kick in",
    "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
@@ -124,9 +130,9 @@
   },
   {
    "s": "BBC",
-   "t": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
-   "u": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
-   "k": "'대형 소변기': 시드니 시의회, 배낭여행객들의 시끄러운 크리스마스 해변 파티에 진절머리"
+   "t": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속임수를 쓰고, 안전 통제를 우회할 수 있다고 합니다."
   },
   {
    "s": "CNBC",
@@ -160,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Economic movement enables expecting stability next year — Putin",
-   "u": "https://tass.com/economy/2240275",
-   "k": "경제 동향으로 볼 때 내년에는 안정세가 예상된다 — 푸틴 대통령"
+   "t": "Iraq says attacks on tankers near Basra have not affected oil exports",
+   "u": "https://tass.com/world/2240325",
+   "k": "이라크, 바스라 인근 유조선 공격이 석유 수출에 영향을 미치지 않았다고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -175,12 +181,6 @@
    "t": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
    "u": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591",
    "k": "트럼프 행정부는 미국과 중국이 무역 협상을 6개월 연장하기로 합의했다고 밝혔습니다."
-  },
-  {
-   "s": "CNA",
-   "t": "South Korea's top court orders SK chairman to pay ex-wife US$706 million in divorce settlement",
-   "u": "https://www.channelnewsasia.com/east-asia/south-korea-top-court-orders-sk-chairman-pay-ex-wife-706-million-divorce-settlement-6735231",
-   "k": "대한민국 대법원, SK 회장에게 이혼 합의금으로 전 부인에게 7억 6천만 달러 지급 명령"
   }
  ]
 }
