@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:08+09:00",
+ "updated": "2026-12-25T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ROb0w5OHlzTjRwc01zR2VoU2lpVGJwSG9DcW1SNG5uMGs0a0xXb1dtenRYSWUzMTJwTk5ic3c2cVFpU3NaN1NrV0VOSVk5TnlPa09PU09TYV9lQks3SUFOa05OWHlab2Q4ZXNGTlA4Wi1CQ285UTBQaXkzVGM0MjhVazExeGVu?oc=5",
    "k": "엔비디아의 전 고객사인 메가스피드, 싱가포르에서 형사 고발에 직면"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump says he’ll sign bill restricting export of advanced chips",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dVY3VGdZRmV3TzVHX3Utem05RjB2OFNPRERzdFJMU1hGVkU1UC1DYmNMVWpoYkJ4Q0JiYUdKUm8xZjVhYnFQQ3NHcEFNb3Q4UV91cHE3emNIMWJDSG8tSUhKM09TUQ?oc=5",
+   "k": "트럼프 대통령, 첨단 반도체 수출 제한 법안에 서명하겠다고 밝혀"
   },
   {
    "s": "BBC",
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-   "u": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-   "k": "미국에서 가장 가치 있는 기업이라는 자리를 내준 엔비디아의 추락 — 차트 한 장으로 살펴보기"
+   "t": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+   "u": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+   "k": "이 새로운 $2,000 기부금 세액 공제는 '기빙 튜스데이'와 그 이후에 기부할 또 다른 좋은 이유입니다."
   },
   {
    "s": "Moscow Times",
@@ -53,7 +59,8 @@
   {
    "s": "TASS",
    "t": "Gas supplies to Central Asia growing steadily — Gazprom",
-   "u": "https://tass.com/economy/2240857"
+   "u": "https://tass.com/economy/2240857",
+   "k": "중앙아시아로의 가스 공급이 꾸준히 증가하고 있음 — 가즈프롬"
   },
   {
    "s": "Al Jazeera",
@@ -63,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Ukraine anti-graft police say officials suspected of profiting from energy facility protection",
-   "u": "https://www.arabnews.com/world/ukraine-anti-graft-police-say-officials-suspected-of-profiting-from-energy-facility-protection-3017678",
-   "k": "우크라이나 반부패 경찰, 에너지 시설 보호를 빙자한 이권 개입 혐의로 공무원 수사"
+   "t": "Uzbek president fires state oil and gas company head as fuel runs short",
+   "u": "https://www.arabnews.com/world/uzbek-president-fires-state-oil-and-gas-company-head-as-fuel-runs-short-3017695",
+   "k": "우즈베키스탄 대통령, 연료 부족 사태로 국영 석유·가스 회사 사장 해임"
   },
   {
    "s": "CNA",
@@ -112,19 +119,14 @@
   {
    "s": "Economic Times",
    "t": "US, China agree to extend trade truce for 6 months",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/articleshow/137024591.cms"
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/articleshow/137024591.cms",
+   "k": "미국과 중국, 6개월간 무역 협상 중단에 합의"
   },
   {
    "s": "CNN",
    "t": "How traveling by plane will change in 2027",
    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tSm5tbE9jRmZfRS1fZjBpUzBlTWJleHRrZEE4Q2JfNkdoMC16QlpadWRsZEVyWnRCY2NzMnhTZW0xdzBSc01Kbmc4V3VCWkgwYlJUblA2T1hDMkozVF90aURIN2JJWHRzTy1Da1hhQkZ6QWpRekVnWGNGWQ?oc=5",
    "k": "2027년 비행기 여행의 변화"
-  },
-  {
-   "s": "CNN",
-   "t": "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Sy1XSmlaVEhndkl1OEJIcElsTnh2U0FjWnRuVzBIYkNLSE9NTl9ySFotNGt5SnE0WUxKS1lmWmNzWDYtenNVS3ZCbjVxUVYtak1acDJNa0RwOGp6eHlFRkt4MkZwbEFNS3FCa21hbFIwRERpU1hGQ1NB?oc=5",
-   "k": "많은 주택 소유자들이 곧 모기지 상환액이 급증하는 것을 경험하게 될 것입니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "BBC",
@@ -152,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-   "u": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-   "k": "OpenAI의 화제가 된 AI 에이전트 결혼식 내부 모습: ‘이들은 외계인의 마음을 가진 존재들입니다’"
+   "t": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+   "u": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "k": "AI, 자산 등에 대한 대화 주제로 연말연시 모임에서 지적인 대화를 나눠보세요."
   },
   {
    "s": "Moscow Times",
@@ -165,7 +167,8 @@
   {
    "s": "TASS",
    "t": "Gazprom to deliver record high 39.5 bln cubic meters of gas to China",
-   "u": "https://tass.com/economy/2240855"
+   "u": "https://tass.com/economy/2240855",
+   "k": "가즈프롬, 중국에 사상 최대인 395억㎥의 가스 공급 예정"
   },
   {
    "s": "Al Jazeera",
@@ -175,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi firms outpace global peers in AI cybersecurity adoption",
-   "u": "https://www.arabnews.com/eye-on-ai/saudi-firms-outpace-global-peers-in-ai-cybersecurity-adoption-3016685",
-   "k": "사우디아라비아 기업, AI 사이버 보안 도입에서 글로벌 경쟁사들을 앞지르다"
+   "t": "Ukraine anti-graft police say officials suspected of profiting from energy facility protection",
+   "u": "https://www.arabnews.com/world/ukraine-anti-graft-police-say-officials-suspected-of-profiting-from-energy-facility-protection-3017678",
+   "k": "우크라이나 반부패 경찰, 에너지 시설 보호를 빙자한 이권 개입 혐의로 공무원 수사"
   }
  ]
 }
