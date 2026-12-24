@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:01:12+09:00",
+  "updated": "2026-12-24T12:02:14+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "은행연합회 해킹에 5만9천명 정보 유출…주민번호 포함(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224070551002",
+      "published": "2026-12-24T11:30:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[오전시황] 기관이 떠받친 코스피…크리스마스 앞두고 이틀 연속 반등",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612240390i",
+      "published": "2026-12-24T11:23:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"가치 오를 것\"…청약 대박 난 단지 10곳 중 7곳은 '역세권'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122400766",
+      "published": "2026-12-24T10:33:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "강태영 NH농협은행장 1년 연임…역대 2번째 연임",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261224039151002",
@@ -66,6 +87,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612249670i",
       "published": "2026-12-24T08:52:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "“중동 전쟁 끝나면 원유 쏟아진다”…월가, 내년 국제유가 75달러 전망",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612249639i",
+      "published": "2026-12-24T08:46:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122493757",
+      "published": "2026-12-24T06:43:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -205,7 +240,7 @@
       "title": "'조기 이주 지원금' 최대 2510만원 준다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122388531",
-      "published": "2026-12-23T17:52:10+09:00"
+      "published": "2026-12-23T17:52:00+09:00"
     },
     {
       "category": "부동산",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612238045i",
       "published": "2026-12-23T15:33:40+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'판다' 스티븐 청 후임에 재러드 에이건 전 펜스 부통령 홍보국장 [이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612238134i",
-      "published": "2026-12-23T15:17:40+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "21년째 헌혈, 중랑천엔 수달 정원…대우건설 '발로 뛰는 상생'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612237968i",
-      "published": "2026-12-23T14:28:18+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "AI로 위조한 분양대행 수료증 잇따라 적발…번호·이름 2가지로 진위 확인",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612237836i",
-      "published": "2026-12-23T13:38:58+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "엔비디아 주춤한 틈에…인텔, 中서 220억달러 AI칩 공급 기회 잡았다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612237780i",
-      "published": "2026-12-23T13:07:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 대체로 상승…3년물 장중 연 3.483%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223086200008",
-      "published": "2026-12-23T11:48:00+09:00"
     }
   ]
 }
