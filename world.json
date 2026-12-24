@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:40+09:00",
+ "updated": "2026-12-25T02:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,45 +10,45 @@
   },
   {
    "s": "BBC",
-   "t": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-   "k": "담배 대기업 임페리얼 브랜즈, 300억 파운드 규모의 인수합병으로 런던 상장 철회 예정"
+   "t": "Sale of Meta smart glasses banned in Netherlands",
+   "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+   "k": "네덜란드에서 Meta 스마트 안경 판매 금지"
   },
   {
    "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
    "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
+   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
+  },
+  {
+   "s": "CNBC",
+   "t": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+   "u": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "k": "크리스마스 이브 랠리가 주가를 끌어올렸습니다. 그리고 우리가 Meta의 안경 관련 차질에 대해 걱정하지 않는 이유"
   },
   {
    "s": "CNBC",
    "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "u": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 자신의 최우선 과제가 될 것이라고 말합니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 사이버 보안을 가장 중요한 문제로 만들 것이라고 말합니다."
   },
   {
    "s": "Guardian",
-   "t": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "u": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-   "k": "네덜란드 법원, 개인 정보 보호 우려로 메타 스마트 안경 판매 금지"
+   "t": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+   "u": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+   "k": "이란 전쟁으로 인해 올해 서방 석유 기업들의 이익이 2,000억 달러를 넘어설 것으로 예상"
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 수입을 어떻게 대체할 수 있을까요?"
+   "t": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+   "u": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+   "k": "OpenAI의 화제가 된 AI 에이전트 결혼식 내부 모습: ‘이들은 외계인의 마음을 가진 존재들입니다’"
   },
   {
    "s": "Moscow Times",
    "t": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
    "u": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
-   "k": "크리스마스 휴전이 시작되면서 러시아와 우크라이나는 휴전 위반에 대해 서로 비난하고 있다."
+   "k": "크리스마스 휴전이 시작되면서 러시아와 우크라이나는 휴전 위반에 대해 서로 비난을 주고받고 있습니다."
   },
   {
    "s": "TASS",
@@ -58,21 +58,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-   "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-   "k": "튀르키예, F-35를 위해 S-400 포기: 러시아, 세계 무기 시장에서 입지 잃어가나?"
+   "t": "26 miners rescued from flooded gold mine in northern Bolivia",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+   "k": "볼리비아 북부 침수 금광에서 광부 26명 구조"
   },
   {
    "s": "Arab News",
    "t": "Ukraine anti-graft police say officials suspected of profiting from energy facility protection",
    "u": "https://www.arabnews.com/world/ukraine-anti-graft-police-say-officials-suspected-of-profiting-from-energy-facility-protection-3017678",
-   "k": "우크라이나 반부패 경찰, 공무원들이 에너지 시설 보호를 통해 이익을 취한 것으로 의심된다고 밝혀"
+   "k": "우크라이나 반부패 경찰, 에너지 시설 보호를 빙자한 이권 개입 혐의로 공무원 수사"
   },
   {
    "s": "CNA",
    "t": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
    "u": "https://www.channelnewsasia.com/business/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say-6736121",
-   "k": "인도 세무 당국, 삼성 사우스웨스트아시아 CEO 등 소환 - 소식통 전언"
+   "k": "인도 세무 당국, 삼성 사우스웨스트아시아 CEO 등 소환"
   },
   {
    "s": "Straits Times",
@@ -96,7 +96,7 @@
    "s": "MercoPress",
    "t": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
    "u": "https://en.mercopress.com/2026/12/24/external-metr-audit-finds-deceptive-behaviour-in-anthropic-s-ai-agents?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트의 기만적 행위 발견"
+   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트에서 기만적인 행동이 발견됨"
   },
   {
    "s": "Buenos Aires Times",
@@ -126,7 +126,13 @@
    "s": "CNN",
    "t": "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Sy1XSmlaVEhndkl1OEJIcElsTnh2U0FjWnRuVzBIYkNLSE9NTl9ySFotNGt5SnE0WUxKS1lmWmNzWDYtenNVS3ZCbjVxUVYtak1acDJNa0RwOGp6eHlFRkt4MkZwbEFNS3FCa21hbFIwRERpU1hGQ1NB?oc=5",
-   "k": "많은 주택 소유자들이 곧 모기지 상환액이 급증하는 상황을 맞이하게 될 것입니다. 그 이유는 다음과 같습니다."
+   "k": "많은 주택 소유자들이 곧 모기지 상환액이 급증하는 것을 경험하게 될 것입니다. 그 이유는 다음과 같습니다."
+  },
+  {
+   "s": "BBC",
+   "t": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+   "k": "담배 대기업 Imperial Brands, 300억 파운드 규모의 인수합병으로 런던 증시 상장 철회 예정"
   },
   {
    "s": "BBC",
@@ -136,27 +142,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "u": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "k": "Jim Cramer는 이 5가지 주식이 자녀들에게 훌륭한 크리스마스 선물이 될 것이라고 말합니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "u": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유"
+   "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "k": "'절반만 채워진 유리잔 같은 시장이 아닙니다': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
-   "t": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
-   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
-   "k": "이사회의 안개를 뚫고 보세요: Imperial Brands는 너무 헐값에 항복했습니다 | 닐스 프랫리(Nils Pratley)"
+   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "u": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "k": "가족의 기대와 조건이 걸림돌이 되기 전까지는 $19,000의 비과세 증여가 간단해 보입니다."
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -168,19 +168,19 @@
    "s": "TASS",
    "t": "Russia responds to Japan’s sanctions by imposing entry ban on 16 individuals — MFA",
    "u": "https://tass.com/politics/2240705",
-   "k": "러시아, 일본의 제재에 대응하여 16명에 대한 입국 금지 조치 — 외교부"
+   "k": "러시아, 일본의 제재에 대응하여 16명에 대한 입국 금지 조치 시행 — 외교부"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+   "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+   "k": "튀르키예, F-35를 위해 S-400 포기: 러시아, 세계 무기 시장에서 입지 잃어가나?"
   },
   {
    "s": "Arab News",
    "t": "Saudi firms outpace global peers in AI cybersecurity adoption",
    "u": "https://www.arabnews.com/eye-on-ai/saudi-firms-outpace-global-peers-in-ai-cybersecurity-adoption-3016685",
    "k": "사우디아라비아 기업, AI 사이버 보안 도입에서 글로벌 경쟁사들을 앞지르다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
-   "u": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
-   "k": "트루 피트니스, 트루 요가 폐업: 불만 신고 1,600건에 육박, 선불금 손실액 약 4백만 달러"
   }
  ]
 }
