@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:38+09:00",
+ "updated": "2026-12-25T02:41+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -123,12 +123,6 @@
    "k": "2027년 비행기 여행의 변화"
   },
   {
-   "s": "CNN",
-   "t": "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Sy1XSmlaVEhndkl1OEJIcElsTnh2U0FjWnRuVzBIYkNLSE9NTl9ySFotNGt5SnE0WUxKS1lmWmNzWDYtenNVS3ZCbjVxUVYtak1acDJNa0RwOGp6eHlFRkt4MkZwbEFNS3FCa21hbFIwRERpU1hGQ1NB?oc=5",
-   "k": "많은 주택 소유자들이 곧 모기지 상환액이 급증하는 것을 경험하게 될 것입니다. 그 이유는 다음과 같습니다."
-  },
-  {
    "s": "BBC",
    "t": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
    "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
@@ -181,6 +175,12 @@
    "t": "Saudi firms outpace global peers in AI cybersecurity adoption",
    "u": "https://www.arabnews.com/eye-on-ai/saudi-firms-outpace-global-peers-in-ai-cybersecurity-adoption-3016685",
    "k": "사우디아라비아 기업, AI 사이버 보안 도입에서 글로벌 경쟁사들을 앞지르다"
+  },
+  {
+   "s": "Straits Times",
+   "t": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
+   "u": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
+   "k": "트루 피트니스, 트루 요가 폐업: 거의 1,600건의 불만 제기, 선불금 손실액 약 4백만 달러"
   }
  ]
 }
