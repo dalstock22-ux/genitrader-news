@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:11:25+09:00",
+  "updated": "2026-12-24T22:08:28+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "44% 추락한 엔비디아에 남은 비장의 카드…400조 자사주 매입 가능",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612241570i",
+      "published": "2026-12-24T20:55:28+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224170600530",
+      "published": "2026-12-24T20:44:22+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "3개월 쌍둥이 창밖으로 던진 남성…주민들이 집단폭행 '중상'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122415577",
+      "published": "2026-12-24T20:15:49+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122414791",
+      "published": "2026-12-24T18:40:33+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "한남3·방배13·마천4·수색8구역…올해 정비사업 3.1만가구 '첫삽'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122414761",
+      "published": "2026-12-24T18:35:08+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"전국민에 40만원씩 보너스 쏜다\"…잔치 벌어진 '이 나라'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122413591",
+      "published": "2026-12-24T18:07:44+09:00"
+    },
     {
       "category": "부동산",
       "title": "내년 1~2월 서울 정비사업 17.5조 입찰…올해 '1조 대어' 18곳 중 16곳은 수의계약",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122389997",
       "published": "2026-12-23T19:05:24+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "대출 부실·해킹 이중고…美 지역은행 줄파산",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122388281",
-      "published": "2026-12-23T18:04:20+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "스페이스X 새역사, 로켓 2개 동시 캐치",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122388291",
-      "published": "2026-12-23T18:02:17+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프, 백악관 옆 국유지 '헐값 매입' 논란",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122388301",
-      "published": "2026-12-23T18:01:23+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "대전 '과학' 강원 '의료' 전북 '자산운용'…지역별 간판산업 키운다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122388521",
-      "published": "2026-12-23T17:53:08+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'조기 이주 지원금' 최대 2510만원 준다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122388531",
-      "published": "2026-12-23T17:52:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "지방 가는 직원에 특공 없이 임대주택 공급",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122388511",
-      "published": "2026-12-23T17:51:47+09:00"
     }
   ]
 }
