@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:08+09:00",
+ "updated": "2026-12-24T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Beijing rejects reports of brokering chip transfers to Iran — MFA",
-   "u": "https://tass.com/world/2240453",
-   "k": "중국 외교부, 이란에 반도체 이전 중개설 보도에 대해 \"사실무근\""
+   "t": "Bank of Russia purchases yuan worth 7.4 bln rubles with settlement on December 23",
+   "u": "https://tass.com/economy/2240507",
+   "k": "러시아 중앙은행, 12월 23일 결제 예정으로 74억 루블 상당의 위안화 매수"
   },
   {
    "s": "Al Jazeera",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi trade surplus more than doubles to $14.8bn as exports jump 28.9%",
-   "u": "https://www.arabnews.com/business/saudi-trade-surplus-more-than-doubles-to-148bn-as-exports-jump-289-3017605",
-   "k": "수출이 28.9% 급증하면서 사우디아라비아의 무역 흑자액이 2배 이상 증가한 148억 달러를 기록"
+   "t": "Saudi data centers could create multibillion-riyal market for generators, Alkhorayef says",
+   "u": "https://www.arabnews.com/business/saudi-data-centers-could-create-multibillion-riyal-market-for-generators-alkhorayef-says-3017629",
+   "k": "알코라이프 장관, 사우디아라비아 데이터 센터가 발전기 시장에 수십억 리얄 규모의 수요를 창출할 수 있다고 밝혀"
   },
   {
    "s": "CNA",
@@ -100,9 +100,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL",
-   "u": "https://www.scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl",
-   "k": "샤오미, 중국 전기차 배터리 제조업체들이 CATL에 도전하는 가운데 CALB에 약 1억 달러 투자"
+   "t": "Hong Kong student housing investment boom set to continue in 2027 amid sustained demand",
+   "u": "https://www.scmp.com/property/hong-kong-china/article/3379242/hong-kong-student-housing-investment-boom-set-continue-2027-amid-sustained-demand",
+   "k": "지속적인 수요에 힘입어 2027년에도 홍콩 학생 기숙사 투자 붐이 지속될 전망"
   },
   {
    "s": "Economic Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Houthis claim attack on gas plant in Saudi Arabia",
-   "u": "https://tass.com/world/2240441",
-   "k": "후티 반군, 사우디아라비아 가스 플랜트 공격 주장"
+   "t": "Beijing rejects reports of brokering chip transfers to Iran — MFA",
+   "u": "https://tass.com/world/2240453",
+   "k": "중국 외교부, 이란에 반도체 이전 중개설 보도에 대해 \"사실무근\""
   },
   {
    "s": "Al Jazeera",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Honor unveils next-generation imaging technology and flagship Magic9 Series in Saudi Arabia",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/honor-unveils-next-generation-imaging-technology-and-flagship-magic9-series-in-saudi-arabia-3017625",
-   "k": "Honor, 사우디아라비아에서 차세대 이미징 기술 및 플래그십 Magic9 시리즈 공개"
+   "t": "Saudi trade surplus more than doubles to $14.8bn as exports jump 28.9%",
+   "u": "https://www.arabnews.com/business/saudi-trade-surplus-more-than-doubles-to-148bn-as-exports-jump-289-3017605",
+   "k": "수출이 28.9% 급증하면서 사우디아라비아의 무역 흑자액이 2배 이상 증가한 148억 달러를 기록"
   }
  ]
 }
