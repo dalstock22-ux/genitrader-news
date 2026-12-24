@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:38+09:00",
+ "updated": "2026-12-25T04:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ROb0w5OHlzTjRwc01zR2VoU2lpVGJwSG9DcW1SNG5uMGs0a0xXb1dtenRYSWUzMTJwTk5ic3c2cVFpU3NaN1NrV0VOSVk5TnlPa09PU09TYV9lQks3SUFOa05OWHlab2Q4ZXNGTlA4Wi1CQ285UTBQaXkzVGM0MjhVazExeGVu?oc=5",
    "k": "엔비디아의 전 고객사인 메가스피드, 싱가포르에서 형사 고발에 직면"
-  },
-  {
-   "s": "CNN",
-   "t": "Trump says he’ll sign bill restricting export of advanced chips",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dVY3VGdZRmV3TzVHX3Utem05RjB2OFNPRERzdFJMU1hGVkU1UC1DYmNMVWpoYkJ4Q0JiYUdKUm8xZjVhYnFQQ3NHcEFNb3Q4UV91cHE3emNIMWJDSG8tSUhKM09TUQ?oc=5",
-   "k": "트럼프 대통령, 첨단 반도체 수출 제한 법안에 서명하겠다고 밝혀"
   },
   {
    "s": "BBC",
@@ -46,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
-   "u": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-   "k": "이 새로운 $2,000 기부금 세액 공제는 '기빙 튜스데이'와 그 이후에 기부할 또 다른 좋은 이유입니다."
+   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Gas supplies to Central Asia growing steadily — Gazprom",
-   "u": "https://tass.com/economy/2240857",
-   "k": "중앙아시아로의 가스 공급이 꾸준히 증가하고 있음 — 가즈프롬"
+   "t": "Higher oil pumping from Iraq to help stabilizing global prices — Turkey’s energy minister",
+   "u": "https://tass.com/economy/2240897",
+   "k": "이라크의 원유 생산량 증가가 국제 유가 안정화에 기여할 것이라고 밝힌 터키 에너지부 장관"
   },
   {
    "s": "Al Jazeera",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "SGX-listed ETFs book inflows of $11.2b, surging past 2025’s total as AUM hits $18.7b",
-   "u": "https://www.straitstimes.com/business/sgx-listed-etfs-book-inflows-of-11-2b-surging-past-2025s-total-as-aum-hits-18-7b",
-   "k": "SGX 상장 ETF, 112억 달러의 자금 유입을 기록하며 2025년 총액을 넘어섬. AUM은 187억 달러에 달함"
+   "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "u": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains",
+   "k": "월스트리트, 무역 협상에 대한 낙관론과 대형주 상승에 힘입어 크리스마스 이브에 상승 마감"
   },
   {
    "s": "Bangkok Post",
@@ -129,6 +123,12 @@
    "k": "2027년 비행기 여행의 변화"
   },
   {
+   "s": "CNN",
+   "t": "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Sy1XSmlaVEhndkl1OEJIcElsTnh2U0FjWnRuVzBIYkNLSE9NTl9ySFotNGt5SnE0WUxKS1lmWmNzWDYtenNVS3ZCbjVxUVYtak1acDJNa0RwOGp6eHlFRkt4MkZwbEFNS3FCa21hbFIwRERpU1hGQ1NB?oc=5",
+   "k": "많은 주택 소유자들이 곧 모기지 상환액이 급증하는 것을 경험하게 될 것입니다. 그 이유는 다음과 같습니다."
+  },
+  {
    "s": "BBC",
    "t": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
    "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-   "u": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-   "k": "AI, 자산 등에 대한 대화 주제로 연말연시 모임에서 지적인 대화를 나눠보세요."
+   "t": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+   "u": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+   "k": "이 새로운 $2,000 기부금 세액 공제는 '기빙 튜스데이'와 그 이후에 기부할 또 다른 좋은 이유입니다."
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Gazprom to deliver record high 39.5 bln cubic meters of gas to China",
-   "u": "https://tass.com/economy/2240855",
-   "k": "가즈프롬, 중국에 사상 최대인 395억㎥의 가스 공급 예정"
+   "t": "Gas supplies to Central Asia growing steadily — Gazprom",
+   "u": "https://tass.com/economy/2240857",
+   "k": "중앙아시아로의 가스 공급이 꾸준히 증가하고 있음 — 가즈프롬"
   },
   {
    "s": "Al Jazeera",
