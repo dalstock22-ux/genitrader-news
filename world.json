@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:08+09:00",
+ "updated": "2026-12-25T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -65,7 +65,8 @@
   {
    "s": "Al Jazeera",
    "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+   "k": "알자지라 기자가 고향 베들레헴에서 크리스마스 이브를 보내는 모습을 공유합니다."
   },
   {
    "s": "Arab News",
@@ -76,13 +77,20 @@
   {
    "s": "CNA",
    "t": "US state attorneys general urge regulators to reject Dave's bank charter bid",
-   "u": "https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471"
+   "u": "https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471",
+   "k": "미국 주 검찰총장들이 규제 당국에 Dave의 은행 영업 허가 신청을 거부할 것을 촉구했습니다."
   },
   {
    "s": "Straits Times",
    "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
    "u": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains",
    "k": "월스트리트, 무역 협상에 대한 낙관론과 대형주 상승에 힘입어 크리스마스 이브에 상승 마감"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Ikea Thailand customers affected by Yotpo data breach",
+   "u": "https://www.bangkokpost.com/business/general/3378258/ikea-thailand-customers-affected-by-yotpo-data-breach",
+   "k": "Yotpo 데이터 유출로 피해를 입은 이케아 태국 고객"
   },
   {
    "s": "Euronews",
@@ -146,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "k": "제 동생은 파산했습니다. 부모님께서 85만 달러짜리 집을 할인된 가격에 그에게 팔고 계십니다. 제가 반대하는 것이 이기적인 걸까요?"
+   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
   },
   {
    "s": "Moscow Times",
@@ -165,19 +173,14 @@
   {
    "s": "Al Jazeera",
    "t": "Three killed, several injured in Damascus taxi explosion",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+   "k": "다마스쿠스 택시 폭발로 3명 사망, 여러 명 부상"
   },
   {
    "s": "CNA",
    "t": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
    "u": "https://www.channelnewsasia.com/business/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say-6736121",
    "k": "인도 세무 당국, 삼성 사우스웨스트아시아 CEO 등 소환"
-  },
-  {
-   "s": "Straits Times",
-   "t": "SGX-listed ETFs book inflows of $11.2b, surging past 2025’s total as AUM hits $18.7b",
-   "u": "https://www.straitstimes.com/business/sgx-listed-etfs-book-inflows-of-11-2b-surging-past-2025s-total-as-aum-hits-18-7b",
-   "k": "SGX 상장 ETF, 112억 달러의 자금 유입을 기록하며 2025년 총액을 넘어섬. AUM은 187억 달러에 달함"
   }
  ]
 }
