@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:08+09:00",
+ "updated": "2026-12-24T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "u": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-   "k": "12명의 익명의 임원들이 2027년에 스포츠와 미디어 업계를 뒤흔들 사건들을 예측합니다."
+   "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "k": "톰 리, 비트마인 주식 및 이더리움 급락 속 1억 8,800만 달러 규모의 비트마인 보상 패키지 옹호"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart",
-   "u": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-   "k": "미국에서 가장 가치 있는 기업이라는 자리를 내준 엔비디아의 추락 — 차트 한 장으로 살펴보기"
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
   },
   {
    "s": "Moscow Times",
@@ -55,12 +55,6 @@
    "t": "Russia’s national project implementation rate exceeds 98% in 2026",
    "u": "https://tass.com/politics/2240589",
    "k": "2026년 러시아의 국가 프로젝트 이행률이 98%를 초과함"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-   "u": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-   "k": "세르비아 전 중앙은행 총재 데얀 소스키치, 차기 정부 구성 요청"
   },
   {
    "s": "Arab News",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Charter court rejects NBTC chief’s challenge",
-   "u": "https://www.bangkokpost.com/business/general/3378241/charter-court-rejects-nbtc-chiefs-challenge",
-   "k": "헌법재판소, NBTC 위원장의 이의 제기 기각"
+   "t": "Ikea Thailand customers affected by Yotpo data breach",
+   "u": "https://www.bangkokpost.com/business/general/3378258/ikea-thailand-customers-affected-by-yotpo-data-breach",
+   "k": "Yotpo 데이터 유출로 피해를 입은 이케아 태국 고객"
   },
   {
    "s": "Euronews",
@@ -136,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Business is booming in the year-round Christmas town",
-   "u": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-   "k": "일 년 내내 크리스마스 분위기를 즐길 수 있는 마을에서 비즈니스가 호황을 누리고 있습니다."
+   "t": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+   "u": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+   "k": "'나홀로 집에'부터 '산타클로스'까지, 크리스마스 영화가 보여주는 보험 사각지대"
   },
   {
    "s": "CNBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "You could have over $400 in unused perks hiding in your subscriptions",
-   "u": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
-   "k": "구독에 포함된 미사용 혜택이 $400 이상일 수 있습니다."
+   "t": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "u": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "k": "주식 시장은 아직 바닥을 찍지 않았습니다. 그럼에도 불구하고 제가 매수하는 이유는 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -181,6 +175,12 @@
    "t": "China says US chip legislation 'severely damages' ties",
    "u": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
    "k": "중국, 미국 반도체 법안이 양국 관계에 '심각한 타격'을 준다고 비판"
+  },
+  {
+   "s": "Straits Times",
+   "t": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
+   "u": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
+   "k": "트루 피트니스, 트루 요가 폐업: 거의 1,600건의 불만 제기, 선불금 손실액 약 4백만 달러"
   }
  ]
 }
