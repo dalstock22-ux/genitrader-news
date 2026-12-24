@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:37+09:00",
+ "updated": "2026-12-24T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "BBC",
-   "t": "Pet owners given more information on vet costs as reforms kick in",
-   "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-   "k": "개혁이 시행됨에 따라 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
+   "t": "US-China trade truce extended by six months, Bessent says",
+   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "u": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "k": "골든스테이트 워리어스의 모회사 지분이 약 110억 달러의 가치로 매각됨"
+   "t": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "u": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "k": "인사이드 인디아 뉴스레터: 세계 최대 디지털 시장 중 하나인 인도가 아동의 소셜 미디어 및 AI 사용을 제한하기 위한 조치를 취하다"
   },
   {
    "s": "CNBC",
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Economic movement enables expecting stability next year — Putin",
-   "u": "https://tass.com/economy/2240275",
-   "k": "경제 동향으로 볼 때 내년에는 안정세가 예상된다 — 푸틴 대통령"
+   "t": "Iraq says attacks on tankers near Basra have not affected oil exports",
+   "u": "https://tass.com/world/2240325",
+   "k": "이라크, 바스라 인근 유조선 공격이 석유 수출에 영향을 미치지 않았다고 밝혀"
   },
   {
    "s": "Al Jazeera",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Government eyes revival of shopping tax rebate scheme",
-   "u": "https://www.bangkokpost.com/business/general/3377864/government-eyes-revival-of-shopping-tax-rebate-scheme",
-   "k": "정부, 쇼핑 세금 환급 제도 부활 검토"
+   "t": "SEC boosts cyberdefences as threats grow",
+   "u": "https://www.bangkokpost.com/business/investment/3378017/sec-boosts-cyberdefences-as-threats-grow",
+   "k": "SEC, 위협 증가에 따라 사이버 방어 강화"
   },
   {
    "s": "Euronews",
@@ -129,10 +129,16 @@
    "k": "수술이 끊이지 않는 키이우 병원 내부"
   },
   {
+   "s": "BBC",
+   "t": "Pet owners given more information on vet costs as reforms kick in",
+   "u": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+   "k": "개혁이 시행됨에 따라 반려동물 소유자에게 수의사 진료비에 대한 더 많은 정보 제공"
+  },
+  {
    "s": "CNBC",
-   "t": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "u": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "k": "트럼프 대통령, 농업법안에 서명 예정... 농업 안전망 강화 및 SNAP 삭감 연기"
+   "t": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "u": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "k": "골든스테이트 워리어스의 모회사 지분이 약 110억 달러의 가치로 매각됨"
   },
   {
    "s": "CNBC",
@@ -160,9 +166,9 @@
   },
   {
    "s": "TASS",
-   "t": "Foreign ministers of Russia, Syria support more active economic cooperation",
-   "u": "https://tass.com/politics/2240247",
-   "k": "러시아와 시리아 외무장관, 보다 적극적인 경제 협력 지지"
+   "t": "Economic movement enables expecting stability next year — Putin",
+   "u": "https://tass.com/economy/2240275",
+   "k": "경제 동향으로 볼 때 내년에는 안정세가 예상된다 — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
@@ -175,12 +181,6 @@
    "t": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
    "u": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591",
    "k": "트럼프 행정부는 미국과 중국이 무역 협상을 6개월 연장하기로 합의했다고 밝혔습니다."
-  },
-  {
-   "s": "CNA",
-   "t": "The Christmas shop owner in Geylang keeping a century-old family business going",
-   "u": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
-   "k": "100년 전통의 가업을 이어가는 게일랑의 크리스마스 용품점 주인"
   }
  ]
 }
