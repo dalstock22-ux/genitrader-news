@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-24T15:08+09:00",
+ "updated": "2026-12-24T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Can you trust those viral ChatGPT videos?",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMVJPTWNmaE1NcG1NU0hhRjk1WkNidUx4VlRWTzYtNVRlZENPblNYRnlrVzFKc0RZMWpnWExkMHJ1bTZQWV9udmxJLVd2dkV3LThUbWFsUXVtYkdPdkhUZDQ3V2tMamxtYmdoR3JyWmxtMHM4TjVsV3RSRQ?oc=5"
+   "t": "London’s new live facial recognition cameras blur the lines between security and privacy",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG9BdnhsVWFJZVJBU1ktb3FEdEhxMFhFOWVQMm90VTEyd19hVmpUQV9wOVQyQTBOVGlmM0JaRWUxbmlxQzRxR0N2RnVKNzBsdjNDSHBSSmtTc0NkOGxWYm9kaTA4VWhSTXYyYVlnNFluRXN3MDhqd1JWQmRGWDU0UXEwM2Y5SUpXNlIzcEM3YS1WeXUwZzk2Qw?oc=5",
+   "k": "런던의 새로운 실시간 안면 인식 카메라가 보안과 개인정보 보호 사이의 경계를 흐리게 합니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN1BEanM3MnFLRGlsSWRvSXZPRUVYQ3RCVVJMR0c2WHozMHdBSTNNakQwOFI2SzhuSVlMVGRLbzczNy1GVXlCMHRmNi1ieExYVFRPcDRieUxwM1drTE5neTQxdFpNVUNEZklPc3cybEJGdFE4MDI2SWNR?oc=5",
+   "k": "기록에 따르면, 70세 여성을 테이저건으로 제압한 경찰관은 테이저건 교육을 받았지만 완전히 자격을 갖추지는 못했다고 합니다."
   },
   {
    "s": "BBC",
@@ -15,8 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-   "u": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
+   "t": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "u": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "k": "KOSPI 호황부터 K-팝 AI까지: 2026년 기술이 한국을 어떻게 변화시켰는지"
   },
   {
    "s": "CNBC",
@@ -68,9 +76,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Beyond mega sales: Trust, speed and content to drive Singapore’s retail market in 2027",
-   "u": "https://www.straitstimes.com/business/beyond-mega-sales-trust-speed-and-content-to-drive-singapores-retail-market-in-2027",
-   "k": "메가 세일을 넘어: 2027년 싱가포르 소매 시장을 이끌 신뢰, 속도, 콘텐츠"
+   "t": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
+   "u": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
+   "k": "트루 피트니스, 트루 요가 폐업: 거의 1,600건의 불만 제기, 선불금 손실액 약 4백만 달러"
   },
   {
    "s": "Bangkok Post",
@@ -99,12 +107,14 @@
   {
    "s": "SCMP",
    "t": "Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads",
-   "u": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads"
+   "u": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
+   "k": "배터리 기술이 중국 도로의 전동화를 이끌면서 순수 전기차 비중이 50%를 돌파했습니다."
   },
   {
    "s": "Economic Times",
-   "t": "Your daily ride is fuelling India's global oil story",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/transport-fuels-to-boost-indian-influence-over-global-oil-demand/articleshow/137003240.cms"
+   "t": "Xerox shares rise 127% amid AI cyberattack fear",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/xerox-shares-rise-127-kodak-gains-43-investors-bet-on-paper-and-film-as-companies-look-to-protect-digital-records-from-ai-cyberattacks-kodak-brings-back-microfilm-designed-to-last-500-years/articleshow/137004473.cms",
+   "k": "AI 사이버 공격 우려 속 Xerox 주가 127% 상승"
   },
   {
    "s": "CNN",
@@ -126,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "u": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "k": "KOSPI 호황부터 K-팝 AI까지: 2026년 기술이 한국을 어떻게 변화시켰는지"
+   "t": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "u": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "k": "영국의 논란이 많은 로즈뱅크 유전이 전 세계적인 에너지 긴장을 부각시키다"
   },
   {
    "s": "CNBC",
@@ -171,12 +181,6 @@
    "t": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
    "u": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591",
    "k": "트럼프 행정부는 미국과 중국이 무역 협상을 6개월 연장하기로 합의했다고 밝혔습니다."
-  },
-  {
-   "s": "CNA",
-   "t": "K-drama actor Jang Dong-joo working as labourer to pay off debt following blackmail",
-   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/k-drama-actor-jang-dong-joo-construction-worker-debts-blackmail-6735241",
-   "k": "K-드라마 배우 장동주, 협박으로 인한 빚을 갚기 위해 노동자로 일해"
   }
  ]
 }
