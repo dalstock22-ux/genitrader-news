@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-25T07:13+09:00",
+ "updated": "2026-12-25T07:37+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Cubans face anxious Christmas amid escalating US pressure",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUZySWlSY0Nmemt0OVZMUW84R1VrQXQwWXNoaGl5eGhmV2FDQUJXalhoUkN3d1h6NS1RUkRDZVlaN3ZIOUI1WjBVekVCQVVpb2hZNmlmaG5wS29fTlh5bF9yNERjcUdOUWtWVXFoVGxpQmRwM19xdXgyai1hWGh4S2dOMjhwa3RYaDNZalJMMWk3cWRSZmRnQnB5dE5OQTcwWkRtYQ?oc=5",
+   "k": "미국의 압박이 가중되는 가운데 쿠바인들은 불안한 성탄절을 맞이하고 있습니다."
+  },
   {
    "s": "CNN",
    "t": "Trump says he’ll sign bill restricting export of advanced chips",
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
+   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
   },
   {
    "s": "Moscow Times",
@@ -112,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Cubans face anxious Christmas amid escalating US pressure",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUZySWlSY0Nmemt0OVZMUW84R1VrQXQwWXNoaGl5eGhmV2FDQUJXalhoUkN3d1h6NS1RUkRDZVlaN3ZIOUI1WjBVekVCQVVpb2hZNmlmaG5wS29fTlh5bF9yNERjcUdOUWtWVXFoVGxpQmRwM19xdXgyai1hWGh4S2dOMjhwa3RYaDNZalJMMWk3cWRSZmRnQnB5dE5OQTcwWkRtYQ?oc=5",
-   "k": "미국의 압박이 가중되는 가운데 쿠바인들은 불안한 성탄절을 맞이하고 있습니다."
+   "t": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkRZUXl0VFlFcHhQZ2tFLWhYWWtnUkN3LWNWS3ZiNHJCZFFjdzJlb2dVRlV2eVBscEZkUUNIM2IycUxONjVmQlg5aEpZV2dKYUVKbGJael9tX0NFaVFaTklPaXRSSFRLMF94OXQzaHBKWVBlZmJrbm0xTlFSNWhWUFJnUEYtYWw2N2swS1d3?oc=5",
+   "k": "엔비디아의 전 고객사인 메가스피드, 싱가포르에서 형사 고발에 직면"
   },
   {
    "s": "BBC",
@@ -130,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-   "u": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-   "k": "크리스마스 이브 랠리가 주가를 끌어올렸습니다. 그리고 우리가 Meta의 안경 관련 차질에 대해 걱정하지 않는 이유"
+   "t": "Business is booming in the year-round Christmas town",
+   "u": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+   "k": "일 년 내내 크리스마스 분위기를 즐길 수 있는 마을에서 비즈니스가 호황을 누리고 있습니다."
   },
   {
    "s": "CNBC",
@@ -148,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-   "u": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-   "k": "OpenAI의 화제가 된 AI 에이전트 결혼식 내부 모습: ‘이들은 외계인의 마음을 가진 존재들입니다’"
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -175,12 +181,6 @@
    "t": "Uzbek president fires state oil and gas company head as fuel runs short",
    "u": "https://www.arabnews.com/world/uzbek-president-fires-state-oil-and-gas-company-head-as-fuel-runs-short-3017695",
    "k": "우즈베키스탄 대통령, 연료 부족 사태로 국영 석유·가스 회사 사장 해임"
-  },
-  {
-   "s": "CNA",
-   "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "u": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
-   "k": "월스트리트, 무역 협상에 대한 낙관론과 메가캡 주식 상승에 힘입어 크리스마스 이브에 상승 마감"
   }
  ]
 }
