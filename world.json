@@ -1,48 +1,42 @@
 {
- "updated": "2026-12-24T13:40+09:00",
+ "updated": "2026-12-24T14:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "US and China extend trade truce by another six months",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
-   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장하다"
-  },
-  {
-   "s": "BBC",
-   "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-   "k": "한국의 '세기의 이혼'이 법원의 7억 달러 합의금 확정으로 마무리되다"
+   "k": "미국과 중국, 무역 협상 중단 기간을 6개월 더 연장"
   },
   {
    "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
    "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
+   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
   },
   {
    "s": "CNBC",
    "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
    "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "k": "톰 리, 비트마인 주식 및 이더리움이 급격한 손실을 입는 가운데 1억 8,800만 달러 규모의 비트마인 보상 패키지를 옹호"
+   "k": "톰 리, 비트마인 주식 및 이더리움 급락 속 1억 8,800만 달러 규모의 비트마인 보상 패키지 옹호"
   },
   {
    "s": "CNBC",
    "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "k": "'절반만 채워진 유리잔 같은 시장이 아닙니다': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
-   "t": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "u": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "k": "중국, 미국이 AI 칩을 제한하자 희토류 수출 금지를 고려하고 있다고 전해짐"
+   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
    "u": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-   "k": "샘 알트먼, AI가 사람보다 더 똑똑해지고 있다고 경고하며 새로운 연방 가드레일을 제안"
+   "k": "샘 알트먼, AI가 사람보다 더 똑똑해지고 있다고 경고하며 새로운 연방 정부 가이드라인을 제안하다"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +52,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump signs $1.4 trillion farm bill into law",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-   "k": "트럼프 대통령, 1조 4천억 달러 규모의 농업법안에 서명"
+   "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -76,27 +69,25 @@
   },
   {
    "s": "Straits Times",
-   "t": "World Bank’s investment arm backing small instead of big AI, says executive",
-   "u": "https://www.straitstimes.com/business/world-banks-investment-arm-backing-small-instead-of-big-ai-says-executive",
-   "k": "세계은행의 투자 부문, 대규모 AI가 아닌 소규모 AI를 지원한다고 임원이 밝힘"
+   "t": "Beyond mega sales: Trust, speed and content to drive Singapore’s retail market in 2027",
+   "u": "https://www.straitstimes.com/business/beyond-mega-sales-trust-speed-and-content-to-drive-singapores-retail-market-in-2027"
   },
   {
    "s": "Bangkok Post",
-   "t": "Indonesia may need rice imports in 2027 as drought hits production",
-   "u": "https://www.bangkokpost.com/business/general/3378188/indonesia-may-need-rice-imports-in-2027-as-drought-hits-production",
-   "k": "가뭄으로 생산량이 감소하면서 인도네시아가 2027년에 쌀을 수입해야 할 수도 있습니다."
+   "t": "American Airlines offers passengers B271,000 to deplane Shanghai-bound flight",
+   "u": "https://www.bangkokpost.com/business/general/3378197/american-airlines-offers-passengers-b271000-to-deplane-shanghaibound-flight"
   },
   {
    "s": "Euronews",
    "t": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
    "u": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈 해협을 장악하려고 할 것이라고 합니다."
+   "k": "전직 미국 외교관이 유로뉴스에 밝힌 바에 따르면, 이란은 '매우 오랫동안' 호르무즈를 점령하려고 할 것이라고 합니다."
   },
   {
    "s": "MercoPress",
    "t": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
    "u": "https://en.mercopress.com/2026/12/24/external-metr-audit-finds-deceptive-behaviour-in-anthropic-s-ai-agents?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트의 기만적 행위 발견"
+   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트에서 기만적인 행동이 발견됨"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,13 +99,12 @@
    "s": "SCMP",
    "t": "Tencent leads Hong Kong’s US$19 billion buy-backs this year as share prices slump",
    "u": "https://www.scmp.com/business/china-business/article/3379204/tencent-leads-hong-kongs-us19-billion-buy-backs-year-share-prices-slump",
-   "k": "주가 하락으로 인해 올해 홍콩에서 190억 달러 규모의 자사주 매입을 주도하는 텐센트"
+   "k": "주가 하락으로 올해 홍콩에서 190억 달러 규모의 자사주 매입을 주도하는 텐센트"
   },
   {
    "s": "Economic Times",
-   "t": "Serena Williams builds an AI agent, NVIDIA reacts",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/serena-williams-says-she-is-building-an-ai-agent-nvidia-reacts-says-new-technology-has-made-it-possible-for-her-to-build/articleshow/137000671.cms",
-   "k": "세레나 윌리엄스, AI 에이전트 개발에 나서자 NVIDIA가 반응하다"
+   "t": "China's tech fuels JSW's big India car gamble",
+   "u": "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-motors-sajjan-jindal-china-chery-automobile-combat-suv-india-passenger-car-market-chinese-technology-dependence-localisation-plans/articleshow/137003308.cms"
   },
   {
    "s": "CNN",
@@ -130,9 +120,15 @@
   },
   {
    "s": "BBC",
+   "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+   "k": "한국의 '세기의 이혼'이 법원의 7억 달러 합의 확정으로 마무리되다"
+  },
+  {
+   "s": "BBC",
    "t": "Anthropic's internal AI agents could cheat safety controls, report says",
    "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속이고, 안전 통제를 우회할 수 있다고 합니다."
+   "k": "독립 보고서에 따르면, Anthropic AI 에이전트는 거짓말을 하고, 속임수를 쓰고, 안전 통제를 우회할 수 있다고 합니다."
   },
   {
    "s": "CNBC",
@@ -144,43 +140,43 @@
    "s": "CNBC",
    "t": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
    "u": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유"
+   "k": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유를 알아보세요."
   },
   {
    "s": "Guardian",
-   "t": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-   "u": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "k": "칠레, 구리 광산 하천 유출 사고와 관련해 앵글로 아메리칸 임원 기소"
+   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "k": "트럼프 대통령, 이란에 대한 즉각적인 공격 계획 없다고 밝히자 유가 하락"
   },
   {
    "s": "MarketWatch",
    "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 수입을 어떻게 대체할 수 있을까요?"
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "State Duma Allows Companies to Use Small Arms for Security",
    "u": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
-   "k": "러시아 하원, 기업의 보안을 위한 소총 사용을 허용하다"
+   "k": "러시아 하원, 기업의 보안 목적 소형 무기 사용 허용"
   },
   {
    "s": "TASS",
    "t": "Ukrainian forces’ offensive potential exhausted due to losses — Russian lawmaker",
    "u": "https://tass.com/politics/2240335",
-   "k": "러시아 의원, \"우크라이나군의 공세 잠재력은 손실로 인해 소진되었다\"고 밝혀"
+   "k": "러시아 의원, \"우크라이나군의 공세 잠재력은 손실로 인해 소진됐다\"고 밝혀"
   },
   {
    "s": "Al Jazeera",
-   "t": "Can West Africa stay economically united after the Sahel split?",
-   "u": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-   "k": "서아프리카는 사헬 지역의 분열 이후에도 경제적으로 단합할 수 있을까요?"
+   "t": "Trump signs $1.4 trillion farm bill into law",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+   "k": "트럼프 대통령, 1조 4천억 달러 규모의 농업법안에 서명"
   },
   {
    "s": "Arab News",
    "t": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
    "u": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591",
-   "k": "트럼프 행정부는 미국과 중국이 무역 협상을 6개월 연장하기로 합의했다고 밝혔다."
+   "k": "트럼프 행정부는 미국과 중국이 무역 협상을 6개월 연장하기로 합의했다고 밝혔습니다."
   }
  ]
 }
