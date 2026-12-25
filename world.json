@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-26T01:53+09:00",
+ "updated": "2026-12-26T02:07+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "‘What the actual heck?’: US superstores surprise international visitors",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pxdkEzLURUTjVhLUtqWmhTRFpiNDRWQ1dvamRrQVhvc0YtT0k5OXNTUUlFWDY5UUViUEdNclFpVng4dy1hQUFtMjVNcU5QN19aRWxBVUVzbWxrcUZDTXdmRHppdnRXSWphbW5mZDBxMHZBdzg1eHlqTnBsLVJvWA?oc=5",
-   "k": "‘도대체 이게 무슨 일이죠?’: 미국 대형 매장이 외국인 방문객을 놀라게 하다"
-  },
   {
    "s": "CNN",
    "t": "How Kalshi and Polymarket are losing the fight over whether they’re ‘trading’ or ‘gambling’",
@@ -58,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "RSPP operating effectively amid economic war against Russia — Lavrov",
-   "u": "https://tass.com/politics/2241313",
-   "k": "러시아에 대한 경제 전쟁 속에서도 효과적으로 운영되는 RSPP — 라브로프"
+   "t": "Russian stock market closes higher as key indices rise",
+   "u": "https://tass.com/economy/2241345",
+   "k": "주요 지수 상승에 힘입어 러시아 증시 상승 마감"
   },
   {
    "s": "Al Jazeera",
@@ -148,9 +142,9 @@
   },
   {
    "s": "TASS",
-   "t": "Importing nations paid $680 bln extra for fuel in 2026 due to conflicts — FT",
-   "u": "https://tass.com/economy/2241305",
-   "k": "분쟁으로 인해 2026년 수입국이 추가로 지불한 연료 비용 6,800억 달러 — FT"
+   "t": "RSPP operating effectively amid economic war against Russia — Lavrov",
+   "u": "https://tass.com/politics/2241313",
+   "k": "러시아에 대한 경제 전쟁 속에서도 효과적으로 운영되는 RSPP — 라브로프"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +175,12 @@
    "t": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
    "u": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
    "k": "스페인 음식 배달 파업이 크리스마스에 Glovo, Uber Eats, Just Eat에 타격을 주고 새해에도 영향을 미칠 것으로 예상됩니다."
+  },
+  {
+   "s": "MercoPress",
+   "t": "Chilean cargo ship Danstar, set to reopen Falklands route, carries a debt lien",
+   "u": "https://en.mercopress.com/2026/12/24/chilean-cargo-ship-danstar-set-to-reopen-falklands-route-carries-a-debt-lien?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "칠레 화물선 '단스타(Danstar)'호, 포클랜드 항로 재개 예정이나 채무 담보권 설정됨"
   }
  ]
 }
