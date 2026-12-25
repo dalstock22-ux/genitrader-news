@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:42+09:00",
+ "updated": "2026-12-25T12:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -112,9 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Banks' cash squeeze tighter than ever",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-cash-squeeze-tighter-than-ever-liquidity-deficit-in-system-hit-record-rs-3-8-lakh-cr/articleshow/137026278.cms",
-   "k": "은행의 현금 유동성, 그 어느 때보다 심각한 위기"
+   "t": "Income tax notice for employee tea, snacks",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/petrol-pump-owner-declares-rs-39-64-lakh-income-claims-rs-21-lakh-in-staff-food-and-labour-expenses-income-tax-dept-objects-but-he-wins-case-in-itat-bangalore/articleshow/137015434.cms",
+   "k": "임직원 차, 간식에 대한 소득세 고지서"
+  },
+  {
+   "s": "CNN",
+   "t": "Why this corner of the Indian Ocean is worth protecting",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnpBZWk1QW9TN05iU3RYNDhvUGN3eGktekZCVXdidFdvVzllWkhuUzNIVXprdndIc2N2bHdndUlBQUFkZkdHQ21FTDd5a0NLY2VXNTRYTmw1RVExMjJPZ2s3TUVUTE84Y2dUdXJrZnBzd1M5UmwtTnZYVVU1Z1RvaFpB?oc=5",
+   "k": "인도양의 이 지역을 보호해야 하는 이유"
   },
   {
    "s": "CNN",
@@ -175,12 +181,6 @@
    "t": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
    "u": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718",
    "k": "트럼프 대통령, 중국의 AI 칩 접근 제한 법안에 서명 예정. 베이징, 대응 조치 경고"
-  },
-  {
-   "s": "CNA",
-   "t": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-   "u": "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
-   "k": "일본 수도권의 핵심 인플레이션이 1년 반 만에 최고치를 기록하며 일본은행(BOJ)의 추가 금리 인상 가능성을 뒷받침"
   }
  ]
 }
