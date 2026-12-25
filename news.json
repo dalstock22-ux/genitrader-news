@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:38:00+09:00",
+  "updated": "2026-12-25T09:38:26+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225016900009",
+      "published": "2026-12-25T08:59:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612251783i",
+      "published": "2026-12-25T07:41:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
@@ -135,7 +149,7 @@
       "title": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122414791",
-      "published": "2026-12-24T18:40:33+09:00"
+      "published": "2026-12-24T18:40:00+09:00"
     },
     {
       "category": "부동산",
@@ -156,7 +170,7 @@
       "title": "'20억 로또' 디에이치 반포124…내달 5일 1순위 청약",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122414781",
-      "published": "2026-12-24T18:34:05+09:00"
+      "published": "2026-12-24T18:34:00+09:00"
     },
     {
       "category": "해외시장",
@@ -187,6 +201,13 @@
       "published": "2026-12-24T18:06:00+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "중동 종전 뒤 원유 쏟아진다…월가 \"내년 말 유가 75달러\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122413631",
+      "published": "2026-12-24T18:03:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "여의도·용산 公기관 땅, LH가 사들여 주택공급",
       "source": "한국경제",
@@ -199,6 +220,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612241035i",
       "published": "2026-12-24T17:51:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美·中 무역휴전 6개월 연장",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122413521",
+      "published": "2026-12-24T17:50:00+09:00"
     },
     {
       "category": "부동산",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261224070551002",
       "published": "2026-12-24T11:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[오전시황] 기관이 떠받친 코스피…크리스마스 앞두고 이틀 연속 반등",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612240390i",
-      "published": "2026-12-24T11:23:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"가치 오를 것\"…청약 대박 난 단지 10곳 중 7곳은 '역세권'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122400766",
-      "published": "2026-12-24T10:33:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "강태영 NH농협은행장 1년 연임…역대 2번째 연임",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224039151002",
-      "published": "2026-12-24T09:37:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[특징주] 대규모 계약 등에 방산주 강세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224041600008",
-      "published": "2026-12-24T09:35:00+09:00"
     }
   ]
 }
