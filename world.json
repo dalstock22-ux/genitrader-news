@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:08+09:00",
+ "updated": "2026-12-26T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "Economic ties with Armenia to be built differently if it joins EU",
-   "u": "https://tass.com/economy/2241365",
-   "k": "아르메니아가 EU에 가입할 경우 경제적 관계가 다르게 구축될 것"
+   "t": "Russian digital ministry proposes priority areas for domestic AI use",
+   "u": "https://tass.com/economy/2241379",
+   "k": "러시아 디지털부, 국내 AI 활용 우선 분야 제안"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Russian government says new equipment at oil plants will boost fuel supply",
-   "u": "https://www.arabnews.com/world/russian-government-says-new-equipment-at-oil-plants-will-boost-fuel-supply-3017773",
-   "k": "러시아 정부, 석유 플랜트의 신규 설비가 연료 공급을 늘릴 것이라고 밝혀"
+   "t": "China vows to retaliate against US chip export controls",
+   "u": "https://www.arabnews.com/world/china-vows-to-retaliate-against-us-chip-export-controls-3017780",
+   "k": "중국, 미국 반도체 수출 통제에 대한 보복 약속"
   },
   {
    "s": "CNA",
@@ -148,15 +148,21 @@
   },
   {
    "s": "TASS",
-   "t": "EAEU’s free trade market with other countries may reach 2.2 bln people",
-   "u": "https://tass.com/economy/2241361",
-   "k": "EAEU의 다른 국가와의 자유 무역 시장은 22억 명에 달할 수 있습니다."
+   "t": "Economic ties with Armenia to be built differently if it joins EU",
+   "u": "https://tass.com/economy/2241365",
+   "k": "아르메니아가 EU에 가입할 경우 경제적 관계가 다르게 구축될 것"
   },
   {
    "s": "Al Jazeera",
    "t": "Supply chain ‘chaos’: China warns US against signing export bill",
    "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
    "k": "공급망 '혼란': 중국, 미국에 수출 법안 서명 반대 경고"
+  },
+  {
+   "s": "Arab News",
+   "t": "Russian government says new equipment at oil plants will boost fuel supply",
+   "u": "https://www.arabnews.com/world/russian-government-says-new-equipment-at-oil-plants-will-boost-fuel-supply-3017773",
+   "k": "러시아 정부, 석유 플랜트의 신규 설비가 연료 공급을 늘릴 것이라고 밝혀"
   },
   {
    "s": "CNA",
@@ -175,12 +181,6 @@
    "t": "GCNT urges transition from commitment to business human right action for OECD entry in 2028",
    "u": "https://www.bangkokpost.com/business/general/3378254/gcnt-urges-transition-from-commitment-to-business-human-right-action-for-oecd-entry-in-2028",
    "k": "GCNT, 2028년 OECD 가입을 위해 기업의 인권 약속에서 실천으로의 전환 촉구"
-  },
-  {
-   "s": "Euronews",
-   "t": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
-   "u": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
-   "k": "스페인 음식 배달 파업이 크리스마스에 Glovo, Uber Eats, Just Eat에 타격을 주고 새해에도 영향을 미칠 것으로 예상됩니다."
   }
  ]
 }
