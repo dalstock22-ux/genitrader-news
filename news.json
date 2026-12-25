@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:38:03+09:00",
+  "updated": "2026-12-26T04:08:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -180,6 +180,13 @@
       "published": "2026-12-25T18:05:56+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "네덜란드, 메타 AI안경 판매 금지",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524411",
+      "published": "2026-12-25T18:05:50+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "포용금융 최고책임자 세우고 보안 전문가 영입한 4대 금융",
       "source": "한국경제",
@@ -234,6 +241,27 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122523121",
       "published": "2026-12-25T18:02:21+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "605만원 낼 세금이 275만원으로…D-3 '마지막 기회'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523431",
+      "published": "2026-12-25T18:01:49+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"우리 남편 빌려드릴게요\"…당근에 올라온 글의 정체 [권용훈의 트렌드워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612252458i",
+      "published": "2026-12-25T18:00:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "쿠바, 전시체제로…美 군사행동 임박한 듯",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524401",
+      "published": "2026-12-25T17:58:36+09:00"
     },
     {
       "category": "부동산",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122522157",
       "published": "2026-12-25T16:19:20+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "도시의 미래 바꾸려면…'공간 복지'부터 설계하라",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612252213i",
-      "published": "2026-12-25T15:50:09+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225043000002",
-      "published": "2026-12-25T15:44:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225038052002",
-      "published": "2026-12-25T15:24:52+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 “쿠바 군사행동 조만간 결정”…카리브해 전운 고조",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612252164i",
-      "published": "2026-12-25T15:01:10+09:00"
     }
   ]
 }
