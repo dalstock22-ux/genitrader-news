@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:08+09:00",
+ "updated": "2026-12-25T14:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,15 +58,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "What’s behind the $1 trillion US holiday shopping spree?",
-   "u": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-   "k": "미국 연말연시 쇼핑 지출액이 사상 최고액인 1조 달러에 달한 배경은 무엇인가요?"
+   "t": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+   "u": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+   "k": "OpenAI, AI 에이전트가 주최한 '결혼식'에 대한 세부 사항 공개"
   },
   {
    "s": "Arab News",
-   "t": "Iraq says tanker attacks have caused more than $700 million in damage",
-   "u": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719",
-   "k": "이라크, 유조선 공격으로 7억 달러 이상의 피해가 발생했다고 밝혀"
+   "t": "AI’s growth and promising acceleration into 2027",
+   "u": "https://www.arabnews.com/opinion/ais-growth-and-promising-acceleration-into-2027-3017252",
+   "k": "2027년까지 AI의 성장과 유망한 가속화"
   },
   {
    "s": "CNA",
@@ -124,9 +124,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump says he’ll sign bill restricting export of advanced chips",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dVY3VGdZRmV3TzVHX3Utem05RjB2OFNPRERzdFJMU1hGVkU1UC1DYmNMVWpoYkJ4Q0JiYUdKUm8xZjVhYnFQQ3NHcEFNb3Q4UV91cHE3emNIMWJDSG8tSUhKM09TUQ?oc=5",
-   "k": "트럼프 대통령, 첨단 반도체 수출 제한 법안에 서명하겠다고 밝혀"
+   "t": "Palestinians celebrate Christmas in Bethlehem",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGRqLUYwRUJfcHp3Y0JqYUxmZE8zVUp4QXBiRm9RRzZwQ1BVWGpDV3Vic1phNlVmaTR2SW1rekR4N1FfUWpyeUg1dzlCY2JmcVFPZ0VleUdDUTdPUFFaeVFaaXlLVVRyVnVoM2VOWWVhR1hKUGxUZll0MEpFNTVmZk5aLTlLM2ZvUmkzZ3hNYzZ4Mlphc3FwRGNqeE4?oc=5",
+   "k": "팔레스타인인들이 베들레헴에서 성탄절을 기념하다"
   },
   {
    "s": "BBC",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-   "k": "알자지라 기자가 고향 베들레헴에서 크리스마스 이브를 보내는 모습을 공유합니다."
+   "t": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+   "k": "중국, 트럼프 대통령의 반도체 수출 법안 서명에 대해 미국이 무역을 '무기화'한다고 비난"
   }
  ]
 }
