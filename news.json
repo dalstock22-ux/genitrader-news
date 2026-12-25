@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:07:59+09:00",
+  "updated": "2026-12-26T02:37:59+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -117,6 +117,13 @@
       "published": "2026-12-25T18:08:43+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "'세계 최초 발견' 中 흰색 판다…야생서 성체로 성장 \"놀라운 일\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524597",
+      "published": "2026-12-25T18:08:39+09:00"
+    },
+    {
       "category": "부동산",
       "title": "손실보전 유지 못하면 자금조달 경쟁력 약화",
       "source": "한국경제",
@@ -129,6 +136,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122523601",
       "published": "2026-12-25T18:08:24+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日, 반도체에 39조엔 투자…키옥시아·라피더스 밀어준다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524221",
+      "published": "2026-12-25T18:08:14+09:00"
     },
     {
       "category": "경제·증시",
@@ -150,6 +164,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122523831",
       "published": "2026-12-25T18:05:10+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"종무식 없으니 빨리 휴가들 가세요\"…대기업 직원들 환호",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523841",
+      "published": "2026-12-25T18:05:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "이어폰·워치 주춤…스마트링 판매 뛰었다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523851",
+      "published": "2026-12-25T18:04:44+09:00"
     },
     {
       "category": "부동산",
@@ -178,6 +206,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122522651",
       "published": "2026-12-25T17:02:55+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "약수역·상봉터미널에 7177가구 조성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122522671",
+      "published": "2026-12-25T17:02:32+09:00"
     },
     {
       "category": "부동산",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122519717",
       "published": "2026-12-25T10:56:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "LH, 약수역·장위12 등 서울 도심복합 4곳 7177가구 사업자 공모",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612251946i",
-      "published": "2026-12-25T10:19:59+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "유럽 천연가스 가격 이달 25% 급락…4개월 만에 최저",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612251917i",
-      "published": "2026-12-25T09:54:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122518987",
-      "published": "2026-12-25T09:38:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 \"수출통제 현대화법 서명하겠다…거부권 행사 안해\" [이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612251888i",
-      "published": "2026-12-25T09:12:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225016900009",
-      "published": "2026-12-25T08:59:00+09:00"
     }
   ]
 }
