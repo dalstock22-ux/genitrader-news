@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-25T18:34+09:00",
+ "updated": "2026-12-25T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Japan to boost support for US military bases by 50%",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDQ3VxNm1ZYnRFMVpNXy1CWDdFeFc1RTFtbjN3T0hodFVtRkVBeVVnRjBHZlRZOGRiT2hIVXdaNTlQbHl5Nl9xUnY5R2JxVkp1cG1uTmxKd25Zd0ItOXpsNDVLMGRwLVRpdFZuNDc0ZHhoLXFpcmRNUHMtNA?oc=5",
-   "k": "일본, 미군 기지에 대한 지원 50% 증액"
-  },
   {
    "s": "CNN",
    "t": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
@@ -181,6 +175,12 @@
    "t": "In Argentina and beyond, IMF surcharges are undermining democracy",
    "u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
    "k": "아르헨티나와 그 밖의 지역에서 IMF 추가 부담금이 민주주의를 훼손하고 있습니다."
+  },
+  {
+   "s": "Arab News",
+   "t": "China stocks log worst week in two months as tighter US chip curbs hit sentiment",
+   "u": "https://www.arabnews.com/world/china-stocks-log-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-3017735",
+   "k": "미국 반도체 규제 강화로 투자 심리가 위축되면서 중국 증시가 2개월 만에 최악의 한 주를 기록했습니다."
   }
  ]
 }
