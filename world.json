@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:08+09:00",
+ "updated": "2026-12-25T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Higher oil pumping from Iraq to help stabilizing global prices — Turkey’s energy minister",
-   "u": "https://tass.com/economy/2240897",
-   "k": "이라크의 원유 생산량 증가가 국제 유가 안정화에 기여할 것이라고 밝힌 터키 에너지부 장관"
+   "t": "Rodriguez announces growth in Venezuela’s economy in Christmas greeting",
+   "u": "https://tass.com/world/2240961",
+   "k": "로드리게스 부통령, 성탄 인사에서 베네수엘라 경제 성장 발표"
   },
   {
    "s": "Al Jazeera",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "UOBKH targets wealth management growth",
-   "u": "https://www.bangkokpost.com/business/general/3378428/uobkh-targets-wealth-management-growth",
-   "k": "UOBKH, 자산 관리 부문 성장 목표"
+   "t": "Howls in Europe as America could allow 'Brie' exports",
+   "u": "https://www.bangkokpost.com/business/general/3378476/howls-in-europe-as-america-could-allow-brie-exports",
+   "k": "미국이 '브리' 치즈 수출을 허용할 수 있다는 소식에 유럽에서 비난의 목소리 높아져"
   },
   {
    "s": "Euronews",
@@ -171,16 +171,16 @@
    "k": "러시아 최대 재보험사, 드론 피해 보상으로 2026년까지 손실 예상"
   },
   {
+   "s": "TASS",
+   "t": "Tightening of US controls on chip exports to undermine economic order — Chinese embassy",
+   "u": "https://tass.com/economy/2240957",
+   "k": "반도체 수출에 대한 미국의 통제 강화는 경제 질서를 훼손하는 것 — 중국 대사관"
+  },
+  {
    "s": "Al Jazeera",
    "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
    "k": "알자지라 기자가 고향 베들레헴에서 크리스마스 이브를 보내는 모습을 공유합니다."
-  },
-  {
-   "s": "Arab News",
-   "t": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
-   "u": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718",
-   "k": "트럼프 대통령, 중국의 AI 칩 접근 제한 법안에 서명 예정. 베이징, 대응 조치 경고"
   }
  ]
 }
