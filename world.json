@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:08+09:00",
+ "updated": "2026-12-25T22:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-   "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "League of Arab States says trade turnover with Russia grows fast",
-   "u": "https://tass.com/world/2241211",
-   "k": "아랍 연맹, 러시아와의 교역액이 빠르게 증가하고 있다고 밝혀"
+   "t": "Aliyev signs Azerbaijan-Georgia-Turkey-Bulgaria green energy corridor agreement",
+   "u": "https://tass.com/world/2241237",
+   "k": "알리예프 대통령, 아제르바이잔-조지아-튀르키예-불가리아 그린 에너지 회랑 협정에 서명"
   },
   {
    "s": "Al Jazeera",
@@ -160,27 +160,27 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
-  },
-  {
-   "s": "Moscow Times",
-   "t": "Russia’s Top Reinsurer Faces 2026 Losses Over Drone Claims",
-   "u": "https://www.themoscowtimes.com/2026/12/23/russias-top-reinsurer-faces-2026-losses-over-drone-claims-a812605",
-   "k": "러시아 최대 재보험사, 드론 피해 보상으로 2026년까지 손실 예상"
+   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
   },
   {
    "s": "TASS",
-   "t": "Russia firmly retains place as world’s fourth-largest economy — Putin",
-   "u": "https://tass.com/economy/2241185",
-   "k": "러시아, 세계 4위 경제 대국 지위 확고히 유지 — 푸틴 대통령"
+   "t": "AI is changing nature of nuclear deterrence, adding rung on escalation ladder — expert",
+   "u": "https://tass.com/politics/2241229",
+   "k": "AI가 핵 억제의 성격을 변화시키고, 긴장 고조의 단계에 한 단을 추가하고 있다 — 전문가"
   },
   {
    "s": "Al Jazeera",
    "t": "In Argentina and beyond, IMF surcharges are undermining democracy",
    "u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
    "k": "아르헨티나와 그 밖의 지역에서 IMF 추가 부담금이 민주주의를 훼손하고 있습니다."
+  },
+  {
+   "s": "Arab News",
+   "t": "China stocks log worst week in two months as tighter US chip curbs hit sentiment",
+   "u": "https://www.arabnews.com/world/china-stocks-log-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-3017735",
+   "k": "미국 반도체 규제 강화로 투자 심리가 위축되면서 중국 증시가 2개월 만에 최악의 한 주를 기록했습니다."
   }
  ]
 }
