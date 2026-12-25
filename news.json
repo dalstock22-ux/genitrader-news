@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:38:26+09:00",
+  "updated": "2026-12-25T12:02:36+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,10 +48,31 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122518987",
+      "published": "2026-12-25T09:38:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 \"수출통제 현대화법 서명하겠다…거부권 행사 안해\" [이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612251888i",
+      "published": "2026-12-25T09:12:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261225016900009",
       "published": "2026-12-25T08:59:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612241526i",
+      "published": "2026-12-25T08:30:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -59,6 +80,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612251783i",
       "published": "2026-12-25T07:41:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122517667",
+      "published": "2026-12-25T07:22:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -156,7 +184,7 @@
       "title": "한남3·방배13·마천4·수색8구역…올해 정비사업 3.1만가구 '첫삽'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122414761",
-      "published": "2026-12-24T18:35:08+09:00"
+      "published": "2026-12-24T18:35:00+09:00"
     },
     {
       "category": "부동산",
@@ -233,7 +261,7 @@
       "title": "은마 30억, 잠실주공5단지 40억 깨졌다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122413501",
-      "published": "2026-12-24T17:49:09+09:00"
+      "published": "2026-12-24T17:49:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261224118600008",
       "published": "2026-12-24T15:22:49+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"주 80시간 일하다 병원도 못 가\"…스페이스X, 직원 사망에 피소",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122408237",
-      "published": "2026-12-24T14:58:43+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "강남 따라잡는 줄 알았는데…집주인들 한숨 깊어진 '이곳'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122404716",
-      "published": "2026-12-24T14:00:02+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "공공기관 174곳 지방 간다는데…서울역·수서역에 쏠리는 눈 [시장톡]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122382096",
-      "published": "2026-12-24T13:30:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "은행연합회 해킹에 5만9천명 정보 유출…주민번호 포함(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224070551002",
-      "published": "2026-12-24T11:30:00+09:00"
     }
   ]
 }
