@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-25T12:40+09:00",
+ "updated": "2026-12-25T13:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTFRLUs5YTJuYW8tVXZ3aHhkUWUySVJTS2Q1U29IQWYzWkVGV3IxSlFiaDVOWXNSQ1REQmZ5X0VabENhbUsxTklZamFydFJwek9XMm9qdm9QNjNkWC1ad0ZlUkZTTDRGb2FKamVtREN2TTNSX0tBclBjRFVHd2FGWllRQjNmaExmOGtBTGM1YkpQZmpvNENoQVdUT3ZleVlzSWZN?oc=5",
    "k": "트럼프 전 보좌관 존 맥엔티, CNN에 \"트럼프와 결별하는 일은 없다\"며 \"젊은이들에게는 힘이 있다\"고 밝힘"
   },
   {
    "s": "BBC",
    "t": "Demand for cash jumps in Canada after cyber-attack warning",
    "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-   "k": "사이버 공격 경고 후 캐나다에서 현금 수요 급증"
+   "k": "캐나다 은행들, 사이버 공격 경고 후 현금 부족 우려 완화 노력"
   },
   {
    "s": "BBC",
    "t": "Belgium's king uses Christmas message to call for end to political crisis",
    "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
-   "k": "벨기에 국왕, 성탄절 메시지를 통해 정치적 위기 종식을 촉구"
+   "k": "벨기에 국왕, 성탄 메시지를 통해 정치적 위기 종식을 촉구"
   },
   {
    "s": "CNBC",
    "t": "Copper faces a $332 billion mining investment gap even as prices slide",
    "u": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-   "k": "구리 가격이 하락하고 있음에도 불구하고 구리 산업은 3,320억 달러의 광산 투자 격차에 직면해 있습니다."
+   "k": "구리 가격이 하락하고 있음에도 불구하고 구리 산업은 3,320억 달러의 광업 투자 격차에 직면해 있습니다."
   },
   {
    "s": "CNBC",
    "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "u": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 자신의 최우선 과제가 될 것이라고 말합니다."
+   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 사이버 보안을 가장 중요한 문제로 만들 것이라고 말합니다."
   },
   {
    "s": "Guardian",
-   "t": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "u": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-   "k": "네덜란드 법원, 개인 정보 보호 우려로 메타 스마트 안경 판매 금지"
+   "t": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+   "u": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+   "k": "이란 전쟁으로 인해 올해 서방 석유 기업들의 이익이 2,000억 달러를 넘어설 것으로 예상"
   },
   {
    "s": "MarketWatch",
    "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간관계론'을 25달러에 사줘야 할까요?"
+   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
   },
   {
    "s": "Moscow Times",
    "t": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
    "u": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
-   "k": "크리스마스 휴전이 시작되면서 러시아와 우크라이나는 휴전 위반에 대해 서로 비난하고 있다."
+   "k": "크리스마스 휴전이 시작되면서 러시아와 우크라이나는 휴전 위반에 대해 서로 비난을 주고받고 있습니다."
   },
   {
    "s": "TASS",
-   "t": "Rodriguez announces growth in Venezuela’s economy in Christmas greeting",
-   "u": "https://tass.com/world/2240961",
-   "k": "로드리게스 부통령, 성탄 인사에서 베네수엘라 경제 성장 발표"
+   "t": "One of oldest department stores in Paris closing down due to bankruptcy",
+   "u": "https://tass.com/economy/2240963",
+   "k": "파산으로 인해 문을 닫는 파리에서 가장 오래된 백화점 중 하나"
   },
   {
    "s": "Al Jazeera",
    "t": "What’s behind the $1 trillion US holiday shopping spree?",
    "u": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-   "k": "미국 연말연시 쇼핑 열풍의 이면에는 무엇이 있을까요?"
+   "k": "미국 연말연시 쇼핑 지출액이 사상 최고액인 1조 달러에 달한 배경은 무엇인가요?"
   },
   {
    "s": "Arab News",
@@ -78,13 +78,13 @@
    "s": "Straits Times",
    "t": "Negotiating higher pay, scrutinising work benefits and what Nvidia’s scandal means for investors",
    "u": "https://www.straitstimes.com/business/negotiating-higher-pay-scrutinising-work-benefits-and-what-nvidias-scandal-means-for-investors",
-   "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 어떤 의미인지 알아보세요."
+   "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 미치는 영향"
   },
   {
    "s": "Bangkok Post",
    "t": "Howls in Europe as America could allow 'Brie' exports",
    "u": "https://www.bangkokpost.com/business/general/3378476/howls-in-europe-as-america-could-allow-brie-exports",
-   "k": "미국이 '브리' 치즈 수출을 허용할 수 있다는 소식에 유럽에서 들리는 비명"
+   "k": "미국이 '브리' 치즈 수출을 허용할 수 있다는 소식에 유럽에서 비난의 목소리 높아져"
   },
   {
    "s": "Euronews",
@@ -96,7 +96,7 @@
    "s": "MercoPress",
    "t": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
    "u": "https://en.mercopress.com/2026/12/24/external-metr-audit-finds-deceptive-behaviour-in-anthropic-s-ai-agents?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트의 기만적 행위 발견"
+   "k": "외부 METR 감사에서 Anthropic의 AI 에이전트에서 기만적인 행동이 발견됨"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,13 +108,13 @@
    "s": "SCMP",
    "t": "Hong Kong’s strong IPO market driving investment bank hiring spree: Robert Walters",
    "u": "https://www.scmp.com/business/banking-finance/article/3379262/hong-kongs-strong-ipo-market-driving-investment-bank-hiring-spree-robert-walters",
-   "k": "홍콩의 강력한 IPO 시장이 투자은행의 채용 붐을 주도하고 있다 - 로버트 월터스"
+   "k": "홍콩의 강력한 IPO 시장이 투자은행의 채용 붐을 주도하고 있다: 로버트 월터스"
   },
   {
    "s": "Economic Times",
-   "t": "Trump plays Santa to US workers, targets foreign jobs",
-   "u": "https://economictimes.indiatimes.com/nri/work/trump-on-offshoring-white-collar-jobs-federal-contractors-curbs-lower-cost-foreign-labor-are-over-for-american-workers/articleshow/137031367.cms",
-   "k": "트럼프, 미국 노동자에게는 산타처럼 행동하며 외국 일자리를 겨냥"
+   "t": "AI risks are mounting for global credit indicators",
+   "u": "https://economictimes.indiatimes.com/news/international/business/ai-risks-are-mounting-as-fitch-warns-of-global-credit-pressures-in-2027/articleshow/137031686.cms",
+   "k": "글로벌 신용 지표에 대한 AI 관련 위험이 증가하고 있습니다."
   },
   {
    "s": "CNN",
@@ -126,7 +126,7 @@
    "s": "CNN",
    "t": "Trump says he’ll sign bill restricting export of advanced chips",
    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dVY3VGdZRmV3TzVHX3Utem05RjB2OFNPRERzdFJMU1hGVkU1UC1DYmNMVWpoYkJ4Q0JiYUdKUm8xZjVhYnFQQ3NHcEFNb3Q4UV91cHE3emNIMWJDSG8tSUhKM09TUQ?oc=5",
-   "k": "트럼프 대통령, 첨단 칩 수출 제한 법안에 서명하겠다고 밝혀"
+   "k": "트럼프 대통령, 첨단 반도체 수출 제한 법안에 서명하겠다고 밝혀"
   },
   {
    "s": "BBC",
@@ -138,7 +138,7 @@
    "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
    "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
+   "k": "베센트, 미중 무역 휴전 6개월 연장 발표"
   },
   {
    "s": "CNBC",
@@ -150,19 +150,19 @@
    "s": "CNBC",
    "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "k": "'반쯤 빈 잔이 아닌 시장': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
+   "k": "'절반만 채워진 유리잔 같은 시장이 아닙니다': Pimco, 채권 ETF를 변동성 대응의 핵심 수단으로 전망"
   },
   {
    "s": "Guardian",
-   "t": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
-   "u": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
-   "k": "이사회의 안개를 뚫고 보세요: Imperial Brands는 너무 헐값에 항복했습니다 | 닐스 프랫리(Nils Pratley)"
+   "t": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "k": "취소된 엔비디아 주문으로 인해 중고 AI 칩 시장에 과잉 공급이 발생했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 수입을 어떻게 대체할 수 있을까요?"
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -172,15 +172,15 @@
   },
   {
    "s": "TASS",
-   "t": "Tightening of US controls on chip exports to undermine economic order — Chinese embassy",
-   "u": "https://tass.com/economy/2240957",
-   "k": "반도체 수출에 대한 미국의 통제 강화는 경제 질서를 훼손하는 것 — 중국 대사관"
+   "t": "Rodriguez announces growth in Venezuela’s economy in Christmas greeting",
+   "u": "https://tass.com/world/2240961",
+   "k": "로드리게스 부통령, 성탄 인사에서 베네수엘라 경제 성장 발표"
   },
   {
    "s": "Al Jazeera",
    "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-   "k": "알자지라 기자가 고향인 베들레헴에서 크리스마스 이브를 보내는 모습을 공유합니다."
+   "k": "알자지라 기자가 고향 베들레헴에서 크리스마스 이브를 보내는 모습을 공유합니다."
   }
  ]
 }
