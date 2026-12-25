@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:08+09:00",
+ "updated": "2026-12-26T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -64,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Supply chain ‘chaos’: China warns US against signing export bill",
-   "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-   "k": "공급망 '혼란': 중국, 미국에 수출 법안 서명 반대 경고"
+   "t": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+   "k": "AI 해킹 의심 사건으로 한국을 방문한 여행객 86만 명의 데이터 유출"
   },
   {
    "s": "CNA",
@@ -88,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
-   "u": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
-   "k": "스페인 음식 배달 파업이 크리스마스에 Glovo, Uber Eats, Just Eat에 타격을 주고 새해에도 영향을 미칠 것으로 예상됩니다."
+   "t": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+   "u": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
+   "k": "이베리아항공, 분실 수하물 시스템 침해로 승객 정보 유출"
   },
   {
    "s": "MercoPress",
@@ -154,9 +154,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "k": "트럼프 대통령, 중국산 AI 칩 규제 법안에 서명 예정: 현재까지 알려진 내용"
+   "t": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+   "k": "공급망 '혼란': 중국, 미국에 수출 법안 서명 반대 경고"
   },
   {
    "s": "CNA",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
-   "u": "https://www.euronews.com/2026/12/24/azerbaijan-targets-40-green-electricity-rise-by-2030-pursuing-giant-project",
-   "k": "아제르바이잔, '거대 프로젝트' 추진하며 2030년까지 친환경 전력 40% 증가 목표"
+   "t": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
+   "u": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
+   "k": "스페인 음식 배달 파업이 크리스마스에 Glovo, Uber Eats, Just Eat에 타격을 주고 새해에도 영향을 미칠 것으로 예상됩니다."
   }
  ]
 }
