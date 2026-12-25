@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:02:36+09:00",
+  "updated": "2026-12-25T13:38:13+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "\"샤넬백 백화점선 못 구하는데\"…명품족이 '눈독' 들인 곳 [박수림의 요즘 여기]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612238603g",
+      "published": "2026-12-25T13:00:03+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 '방위비 청구서' 절반 깎았다…日 주둔비 13조 합의",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122520577",
+      "published": "2026-12-25T12:42:24+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "대만 사람들 '한국 라면'에 뭘 넣었길래…통조림까지 품절 [권용훈의 트렌드워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612241571i",
+      "published": "2026-12-25T12:00:01+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'월급 200만원' 30대 간호사…4년 만에 27억 모은 비결",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122519847",
+      "published": "2026-12-25T11:30:37+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"서명은 하겠지만…\" 트럼프, 칩통제법 규제 여지 남겼다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122519717",
+      "published": "2026-12-25T10:56:57+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "LH, 약수역·장위12 등 서울 도심복합 4곳 7177가구 사업자 공모",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612251946i",
+      "published": "2026-12-25T10:19:59+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612086775i",
       "published": "2026-12-24T17:30:01+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 집값 3년 8개월 만에 최대 낙폭…전셋값 오름폭도 '반토막'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612240852i",
-      "published": "2026-12-24T17:07:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美·中, 무역 휴전 6개월 더…반도체 '수출통제법'이 새 불씨",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612241085i",
-      "published": "2026-12-24T16:13:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "아이스링크에 300석 공연장까지…반포 '역대급 단지' 베일 벗었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612240751i",
-      "published": "2026-12-24T15:34:12+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "스페이스X, 내년 엔비디아 칩 2500억달러어치 산다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612241019i",
-      "published": "2026-12-24T15:32:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "인천 전략산업에 3년간 3조원 금융지원…시·수출입은행 협약",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224073300065",
-      "published": "2026-12-24T15:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "거래소, 21개 증권사와 내년 파생상품 시장조성계약 체결",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224118600008",
-      "published": "2026-12-24T15:22:49+09:00"
     }
   ]
 }
