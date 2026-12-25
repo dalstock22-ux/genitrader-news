@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:38:13+09:00",
+  "updated": "2026-12-25T17:08:00+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225047800001",
+      "published": "2026-12-25T17:01:33+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "월가가 경고한 2027년 투자자가 주의해야 할 '7가지 역설'[빈난새의 빈틈없이 마켓]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612252228i",
+      "published": "2026-12-25T16:22:06+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"총성 멎었다\"…러·우크라 48시간 휴전에도 네탓 공방",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122522157",
+      "published": "2026-12-25T16:19:20+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "도시의 미래 바꾸려면…'공간 복지'부터 설계하라",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612252213i",
+      "published": "2026-12-25T15:50:09+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 “쿠바 군사행동 조만간 결정”…카리브해 전운 고조",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612252164i",
+      "published": "2026-12-25T15:01:10+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "세금 부담 커져도 '억만장자'는 산다…맨해튼 저택 1800억에 팔렸다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122521707",
+      "published": "2026-12-25T14:56:43+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "\"샤넬백 백화점선 못 구하는데\"…명품족이 '눈독' 들인 곳 [박수림의 요즘 여기]",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122414201",
       "published": "2026-12-24T18:02:24+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "내년 1~2월 서울 정비사업 17.5조 입찰…올해 '1조 대어' 18곳 중 16곳은 수의계약",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612241035i",
-      "published": "2026-12-24T17:51:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美·中 무역휴전 6개월 연장",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122413521",
-      "published": "2026-12-24T17:50:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "은마 30억, 잠실주공5단지 40억 깨졌다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122413501",
-      "published": "2026-12-24T17:49:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 외국인 수급 동조화 '역대 최고'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122413121",
-      "published": "2026-12-24T17:37:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "미래대응기금 증시 유입 효과?…기관, 삼전닉스 1.5조 쓸어담아",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122413131",
-      "published": "2026-12-24T17:36:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"2030년대 초반까지 공급 부족\"…전문가가 꼽은 유망 지역",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612086775i",
-      "published": "2026-12-24T17:30:01+09:00"
     }
   ]
 }
