@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:08:02+09:00",
+  "updated": "2026-12-26T03:38:03+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -166,6 +166,20 @@
       "published": "2026-12-25T18:06:27+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "美 서버업체 슈퍼마이크로, 반도체 '中 밀수 통로' 였다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524391",
+      "published": "2026-12-25T18:06:10+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日, 주일미군 분담금 57% 증액",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524421",
+      "published": "2026-12-25T18:05:56+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "포용금융 최고책임자 세우고 보안 전문가 영입한 4대 금융",
       "source": "한국경제",
@@ -206,6 +220,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122523921",
       "published": "2026-12-25T18:03:39+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "이상고온 美·유럽, 겨울옷 할인 앞당겨",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523091",
+      "published": "2026-12-25T18:02:56+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"제발 없어지지 마세요\"…요즘 1020 몰려든 '추억의 가게'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523121",
+      "published": "2026-12-25T18:02:21+09:00"
     },
     {
       "category": "부동산",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612252164i",
       "published": "2026-12-25T15:01:10+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225037900011",
-      "published": "2026-12-25T15:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612251927i",
-      "published": "2026-12-25T14:59:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "세금 부담 커져도 '억만장자'는 산다…맨해튼 저택 1800억에 팔렸다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122521707",
-      "published": "2026-12-25T14:56:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"샤넬백 백화점선 못 구하는데\"…명품족이 '눈독' 들인 곳 [박수림의 요즘 여기]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612238603g",
-      "published": "2026-12-25T13:00:03+09:00"
     }
   ]
 }
