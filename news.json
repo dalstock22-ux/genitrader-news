@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:38:13+09:00",
+  "updated": "2026-12-26T06:08:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,13 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224147700017",
+      "published": "2026-12-26T06:00:00+09:00"
+    },
     {
       "category": "해외시장",
       "title": "BTS 공연 앞둔 인도네시아…'아미' 위해 비자 발급 절차 간소화",
@@ -285,6 +292,13 @@
       "published": "2026-12-25T17:47:54+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "우리금융, 발달장애 미술가 특별전",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523651",
+      "published": "2026-12-25T17:47:12+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "군사행동 카드 만지작거린 트럼프…정전·식량난 겪는 쿠바",
       "source": "한국경제",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122522661",
       "published": "2026-12-25T17:03:42+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'아파트 불가' 일원동 단독주택지, 최고 26층 1031가구 들어선다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122522651",
-      "published": "2026-12-25T17:02:55+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "약수역·상봉터미널에 7177가구 조성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122522671",
-      "published": "2026-12-25T17:02:32+09:00"
     }
   ]
 }
