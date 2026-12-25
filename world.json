@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-25T18:08+09:00",
+ "updated": "2026-12-25T18:34+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Japan to boost support for US military bases by 50%",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDQ3VxNm1ZYnRFMVpNXy1CWDdFeFc1RTFtbjN3T0hodFVtRkVBeVVnRjBHZlRZOGRiT2hIVXdaNTlQbHl5Nl9xUnY5R2JxVkp1cG1uTmxKd25Zd0ItOXpsNDVLMGRwLVRpdFZuNDc0ZHhoLXFpcmRNUHMtNA?oc=5",
+   "k": "일본, 미군 기지에 대한 지원 50% 증액"
+  },
   {
    "s": "CNN",
    "t": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
@@ -58,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "In Argentina and beyond, IMF surcharges are undermining democracy",
-   "u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-   "k": "아르헨티나와 그 밖의 지역에서 IMF 추가 부담금이 민주주의를 훼손하고 있습니다."
+   "t": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+   "k": "트럼프 대통령, 중국산 AI 칩 규제 법안에 서명 예정: 현재까지 알려진 내용"
   },
   {
    "s": "Arab News",
@@ -118,12 +124,6 @@
   },
   {
    "s": "CNN",
-   "t": "Cubans face anxious Christmas amid escalating US pressure",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUZySWlSY0Nmemt0OVZMUW84R1VrQXQwWXNoaGl5eGhmV2FDQUJXalhoUkN3d1h6NS1RUkRDZVlaN3ZIOUI1WjBVekVCQVVpb2hZNmlmaG5wS29fTlh5bF9yNERjcUdOUWtWVXFoVGxpQmRwM19xdXgyai1hWGh4S2dOMjhwa3RYaDNZalJMMWk3cWRSZmRnQnB5dE5OQTcwWkRtYQ?oc=5",
-   "k": "미국의 압박이 가중되는 가운데 쿠바인들은 불안한 성탄절을 맞이하고 있습니다."
-  },
-  {
-   "s": "CNN",
    "t": "Palestinians celebrate Christmas in Bethlehem",
    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGRqLUYwRUJfcHp3Y0JqYUxmZE8zVUp4QXBiRm9RRzZwQ1BVWGpDV3Vic1phNlVmaTR2SW1rekR4N1FfUWpyeUg1dzlCY2JmcVFPZ0VleUdDUTdPUFFaeVFaaXlLVVRyVnVoM2VOWWVhR1hKUGxUZll0MEpFNTVmZk5aLTlLM2ZvUmkzZ3hNYzZ4Mlphc3FwRGNqeE4?oc=5",
    "k": "팔레스타인인들이 베들레헴에서 성탄절을 기념하다"
@@ -178,9 +178,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "u": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-   "k": "이란이 미국 기지를 겨냥한 드론에 밀수입한 엔비디아 칩을 사용했나요?"
+   "t": "In Argentina and beyond, IMF surcharges are undermining democracy",
+   "u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+   "k": "아르헨티나와 그 밖의 지역에서 IMF 추가 부담금이 민주주의를 훼손하고 있습니다."
   }
  ]
 }
