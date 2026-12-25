@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:38+09:00",
+ "updated": "2026-12-26T08:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian Aquatics Federation head may invest in infrastructure for international events",
-   "u": "https://tass.com/sports/2241403",
-   "k": "러시아 수영 연맹 회장이 국제 대회를 위한 인프라에 투자할 수 있음"
+   "t": "Putin thanks Russian government, parliament for work to draft 2027-2029 budget",
+   "u": "https://tass.com/politics/2241425",
+   "k": "푸틴 대통령, 2027~2029년 예산안 작성 작업을 위한 러시아 정부 및 의회에 감사"
   },
   {
    "s": "Al Jazeera",
@@ -148,21 +148,15 @@
   },
   {
    "s": "TASS",
-   "t": "Moldova promises to pay off debt to CIS upon exiting — agency",
-   "u": "https://tass.com/world/2241401",
-   "k": "몰도바, CIS 탈퇴 시 부채 상환 약속 — 통신사"
+   "t": "Russian Aquatics Federation head may invest in infrastructure for international events",
+   "u": "https://tass.com/sports/2241403",
+   "k": "러시아 수영 연맹 회장이 국제 대회를 위한 인프라에 투자할 수 있음"
   },
   {
    "s": "Al Jazeera",
    "t": "How is Iran exporting oil despite the US naval blockade?",
    "u": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
    "k": "미국의 해상 봉쇄에도 불구하고 이란은 어떻게 석유를 수출하고 있나요?"
-  },
-  {
-   "s": "Arab News",
-   "t": "China vows to retaliate against US chip export controls",
-   "u": "https://www.arabnews.com/world/china-vows-to-retaliate-against-us-chip-export-controls-3017780",
-   "k": "중국, 미국 반도체 수출 통제에 대한 보복 약속"
   },
   {
    "s": "CNA",
@@ -181,6 +175,12 @@
    "t": "GCNT urges transition from commitment to business human right action for OECD entry in 2028",
    "u": "https://www.bangkokpost.com/business/general/3378254/gcnt-urges-transition-from-commitment-to-business-human-right-action-for-oecd-entry-in-2028",
    "k": "GCNT, 2028년 OECD 가입을 위해 기업의 인권 약속에서 실천으로의 전환 촉구"
+  },
+  {
+   "s": "Euronews",
+   "t": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
+   "u": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
+   "k": "스페인 음식 배달 파업이 크리스마스에 Glovo, Uber Eats, Just Eat에 타격을 주고 새해에도 영향을 미칠 것으로 예상됩니다."
   }
  ]
 }
