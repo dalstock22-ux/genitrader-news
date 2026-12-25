@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:53:49+09:00",
+  "updated": "2026-12-26T02:07:59+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -96,6 +96,20 @@
       "published": "2026-12-25T19:44:59+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "마라톤 완주했다고 인증샷 올렸는데…한국인 '국제 망신'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122525187",
+      "published": "2026-12-25T19:41:43+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"몰래 촬영 우려\"…메타 AI 안경, 네덜란드서 판매 중단 명령",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524617",
+      "published": "2026-12-25T19:21:49+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "\"세종 이전\"에도, 한은법 개정 어찌할꼬",
       "source": "한국경제",
@@ -124,6 +138,20 @@
       "published": "2026-12-25T18:06:27+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "포용금융 최고책임자 세우고 보안 전문가 영입한 4대 금융",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523861",
+      "published": "2026-12-25T18:05:17+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "한전KPS 신임 사장에 허상국",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523831",
+      "published": "2026-12-25T18:05:10+09:00"
+    },
+    {
       "category": "부동산",
       "title": "쪼개지는 LH…200조 부채 배분·주택공급 재원이 변수",
       "source": "한국경제",
@@ -136,6 +164,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122523761",
       "published": "2026-12-25T17:33:32+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "전세 13억에도 몰려들더니…\"대치동 안 갈래요\" 반전",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122522661",
+      "published": "2026-12-25T17:03:42+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'아파트 불가' 일원동 단독주택지, 최고 26층 1031가구 들어선다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122522651",
+      "published": "2026-12-25T17:02:55+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261225016900009",
       "published": "2026-12-25T08:59:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612241526i",
-      "published": "2026-12-25T08:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612251783i",
-      "published": "2026-12-25T07:41:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122517667",
-      "published": "2026-12-25T07:22:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224158800008",
-      "published": "2026-12-25T07:05:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224132900030",
-      "published": "2026-12-25T07:00:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612251685i",
-      "published": "2026-12-25T03:20:59+09:00"
     }
   ]
 }
