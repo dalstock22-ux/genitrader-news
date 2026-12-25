@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:08+09:00",
+ "updated": "2026-12-26T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-   "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,9 +58,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russian digital ministry proposes priority areas for domestic AI use",
-   "u": "https://tass.com/economy/2241379",
-   "k": "러시아 디지털부, 국내 AI 활용 우선 분야 제안"
+   "t": "Ukraine receives $1.4 billion from World Bank — PM",
+   "u": "https://tass.com/world/2241395"
   },
   {
    "s": "Al Jazeera",
@@ -118,6 +117,12 @@
   },
   {
    "s": "CNN",
+   "t": "‘What the actual heck?’: US superstores surprise international visitors",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pxdkEzLURUTjVhLUtqWmhTRFpiNDRWQ1dvamRrQVhvc0YtT0k5OXNTUUlFWDY5UUViUEdNclFpVng4dy1hQUFtMjVNcU5QN19aRWxBVUVzbWxrcUZDTXdmRHppdnRXSWphbW5mZDBxMHZBdzg1eHlqTnBsLVJvWA?oc=5",
+   "k": "‘도대체 이게 무슨 일이죠?’: 미국 대형 매장이 외국인 방문객을 놀라게 하다"
+  },
+  {
+   "s": "CNN",
    "t": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5",
    "k": "트럼프 전 보좌관 존 맥엔티, CNN에 \"트럼프와 결별하는 일은 없다\"며 \"젊은이들에게 힘이 있다\"고 밝혀"
@@ -142,15 +147,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Is it fair to ask a family member for a loan right before Christmas?",
-   "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "k": "크리스마스 직전에 가족 구성원에게 대출을 요청하는 것이 공평한가요?"
+   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
   },
   {
    "s": "TASS",
-   "t": "Economic ties with Armenia to be built differently if it joins EU",
-   "u": "https://tass.com/economy/2241365",
-   "k": "아르메니아가 EU에 가입할 경우 경제적 관계가 다르게 구축될 것"
+   "t": "Russian digital ministry proposes priority areas for domestic AI use",
+   "u": "https://tass.com/economy/2241379",
+   "k": "러시아 디지털부, 국내 AI 활용 우선 분야 제안"
   },
   {
    "s": "Al Jazeera",
@@ -175,12 +180,6 @@
    "t": "Negotiating higher pay, scrutinising work benefits and what Nvidia’s scandal means for investors",
    "u": "https://www.straitstimes.com/business/negotiating-higher-pay-scrutinising-work-benefits-and-what-nvidias-scandal-means-for-investors",
    "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 미치는 영향"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "GCNT urges transition from commitment to business human right action for OECD entry in 2028",
-   "u": "https://www.bangkokpost.com/business/general/3378254/gcnt-urges-transition-from-commitment-to-business-human-right-action-for-oecd-entry-in-2028",
-   "k": "GCNT, 2028년 OECD 가입을 위해 기업의 인권 약속에서 실천으로의 전환 촉구"
   }
  ]
 }
