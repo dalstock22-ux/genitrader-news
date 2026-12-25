@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:38:10+09:00",
+  "updated": "2026-12-26T05:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -257,11 +257,39 @@
       "published": "2026-12-25T18:00:01+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523891",
+      "published": "2026-12-25T17:59:49+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "쿠바, 전시체제로…美 군사행동 임박한 듯",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122524401",
       "published": "2026-12-25T17:58:36+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"대규모 무역전쟁\" 우려하더니…하루 만에 물러선 트럼프",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524241",
+      "published": "2026-12-25T17:57:37+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "빚내서 월급 주던 청년…'랍스터 큰손'으로 우뚝",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523701",
+      "published": "2026-12-25T17:47:54+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "군사행동 카드 만지작거린 트럼프…정전·식량난 겪는 쿠바",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122522827",
+      "published": "2026-12-25T17:45:25+09:00"
     },
     {
       "category": "부동산",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122522671",
       "published": "2026-12-25T17:02:32+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "압구정1구역 용적률 갈등 봉합…재건축 시동",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122522641",
-      "published": "2026-12-25T17:02:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225047800001",
-      "published": "2026-12-25T17:01:33+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "월가가 경고한 2027년 투자자가 주의해야 할 '7가지 역설'[빈난새의 빈틈없이 마켓]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612252228i",
-      "published": "2026-12-25T16:22:06+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"총성 멎었다\"…러·우크라 48시간 휴전에도 네탓 공방",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122522157",
-      "published": "2026-12-25T16:19:20+09:00"
     }
   ]
 }
