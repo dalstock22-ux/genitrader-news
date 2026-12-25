@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:08:00+09:00",
+  "updated": "2026-12-25T18:11:58+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,20 @@
   },
   "items": [
     {
+      "category": "부동산",
+      "title": "쪼개지는 LH…200조 부채 배분·주택공급 재원이 변수",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122523611",
+      "published": "2026-12-25T17:34:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "압구정1구역 용적률 갈등 봉합…재건축 시동",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122522641",
+      "published": "2026-12-25T17:02:00+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
       "source": "연합뉴스",
@@ -75,11 +89,25 @@
       "published": "2026-12-25T15:50:09+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225043000002",
+      "published": "2026-12-25T15:44:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "트럼프 “쿠바 군사행동 조만간 결정”…카리브해 전운 고조",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612252164i",
       "published": "2026-12-25T15:01:10+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612251927i",
+      "published": "2026-12-25T14:59:00+09:00"
     },
     {
       "category": "부동산",
@@ -121,7 +149,7 @@
       "title": "\"서명은 하겠지만…\" 트럼프, 칩통제법 규제 여지 남겼다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122519717",
-      "published": "2026-12-25T10:56:57+09:00"
+      "published": "2026-12-25T10:56:00+09:00"
     },
     {
       "category": "부동산",
@@ -129,6 +157,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612251946i",
       "published": "2026-12-25T10:19:59+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "유럽 천연가스 가격 이달 25% 급락…4개월 만에 최저",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612251917i",
+      "published": "2026-12-25T09:54:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122413591",
       "published": "2026-12-24T18:07:44+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "혁신 제품인 줄 알았는데…'몰카 논란' 휩싸인 스마트 안경",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122413671",
-      "published": "2026-12-24T18:07:13+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "전기차 쏟아내더니…중국 車 내수시장 12년 전으로 후퇴",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122413611",
-      "published": "2026-12-24T18:06:58+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "사이버 공격 공포…加, ATM 현금 동나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122413601",
-      "published": "2026-12-24T18:06:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "중동 종전 뒤 원유 쏟아진다…월가 \"내년 말 유가 75달러\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122413631",
-      "published": "2026-12-24T18:03:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "여의도·용산 公기관 땅, LH가 사들여 주택공급",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122414201",
-      "published": "2026-12-24T18:02:24+09:00"
     }
   ]
 }
