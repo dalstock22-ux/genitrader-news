@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:08+09:00",
+ "updated": "2026-12-26T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,21 +58,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s outbound tourism growth may halve in 2027 — ATOR",
-   "u": "https://tass.com/economy/2241289",
-   "k": "러시아의 해외 여행객 증가율, 2027년 절반으로 감소할 듯 — ATOR"
+   "t": "Importing nations paid $680 bln extra for fuel in 2026 due to conflicts — FT",
+   "u": "https://tass.com/economy/2241305",
+   "k": "분쟁으로 인해 2026년 수입국이 추가로 지불한 연료 비용 6,800억 달러 — FT"
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "k": "트럼프 대통령, 중국산 AI 칩 규제 법안에 서명 예정: 현재까지 알려진 내용"
-  },
-  {
-   "s": "Arab News",
-   "t": "Trump says will not veto US chip export control bill",
-   "u": "https://www.arabnews.com/world/trump-says-will-not-veto-us-chip-export-control-bill-3017718",
-   "k": "트럼프 대통령, 미국 반도체 수출 통제 법안에 거부권 행사하지 않겠다고 밝혀"
+   "t": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+   "k": "공급망 '혼란': 중국, 미국에 수출 법안 서명 반대 경고"
   },
   {
    "s": "CNA",
@@ -160,15 +154,15 @@
   },
   {
    "s": "TASS",
-   "t": "Federation Council approves law on fines and penalties for illegal crypto mining",
-   "u": "https://tass.com/economy/2241263",
-   "k": "연방평의회, 불법 암호화폐 채굴에 대한 벌금 및 처벌에 관한 법안 승인"
+   "t": "Novak instructs officials to monitor fuel supply situation ahead of holidays",
+   "u": "https://tass.com/economy/2241303",
+   "k": "노박 장관, 연휴를 앞두고 연료 공급 상황을 모니터링하도록 관계 당국에 지시"
   },
   {
    "s": "Al Jazeera",
-   "t": "In Argentina and beyond, IMF surcharges are undermining democracy",
-   "u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-   "k": "아르헨티나와 그 밖의 지역에서 IMF 추가 부담금이 민주주의를 훼손하고 있습니다."
+   "t": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+   "k": "트럼프 대통령, 중국산 AI 칩 규제 법안에 서명 예정: 현재까지 알려진 내용"
   },
   {
    "s": "CNA",
@@ -181,6 +175,12 @@
    "t": "Negotiating higher pay, scrutinising work benefits and what Nvidia’s scandal means for investors",
    "u": "https://www.straitstimes.com/business/negotiating-higher-pay-scrutinising-work-benefits-and-what-nvidias-scandal-means-for-investors",
    "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 미치는 영향"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "GCNT urges transition from commitment to business human right action for OECD entry in 2028",
+   "u": "https://www.bangkokpost.com/business/general/3378254/gcnt-urges-transition-from-commitment-to-business-human-right-action-for-oecd-entry-in-2028",
+   "k": "GCNT, 2028년 OECD 가입을 위해 기업의 인권 약속에서 실천으로의 전환 촉구"
   }
  ]
 }
