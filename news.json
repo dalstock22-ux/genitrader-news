@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:11:58+09:00",
+  "updated": "2026-12-25T21:38:17+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -96,11 +96,25 @@
       "published": "2026-12-25T15:44:00+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225038052002",
+      "published": "2026-12-25T15:24:52+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "트럼프 “쿠바 군사행동 조만간 결정”…카리브해 전운 고조",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612252164i",
       "published": "2026-12-25T15:01:10+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225037900011",
+      "published": "2026-12-25T15:00:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122414771",
       "published": "2026-12-24T18:34:28+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'20억 로또' 디에이치 반포124…내달 5일 1순위 청약",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122414781",
-      "published": "2026-12-24T18:34:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"전국민에 40만원씩 보너스 쏜다\"…잔치 벌어진 '이 나라'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122413591",
-      "published": "2026-12-24T18:07:44+09:00"
     }
   ]
 }
