@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:08:01+09:00",
+  "updated": "2026-12-26T22:08:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612241656i",
+      "published": "2026-12-26T20:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612263227i",
+      "published": "2026-12-26T19:01:38+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612236634g",
+      "published": "2026-12-26T18:49:35+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262914i",
@@ -80,6 +101,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612176794i",
       "published": "2026-12-26T16:00:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "자진 상폐→주가 194% 폭등…이코노미스트가 뽑은 '올해의 CEO'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612263100i",
+      "published": "2026-12-26T15:45:05+09:00"
     },
     {
       "category": "경제·증시",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122524211",
       "published": "2026-12-25T18:08:08+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日, 반도체에 39조엔 투자…키옥시아·라피더스 밀어준다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524221",
-      "published": "2026-12-25T18:08:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "물가 뜀박질…日, 내년에도 금리 올리나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524231",
-      "published": "2026-12-25T18:08:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "中, 기업 해외 송금 빗장 푼다…月 20만달러까지 허용",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524381",
-      "published": "2026-12-25T18:06:27+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 서버업체 슈퍼마이크로, 반도체 '中 밀수 통로' 였다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524391",
-      "published": "2026-12-25T18:06:10+09:00"
     }
   ]
 }
