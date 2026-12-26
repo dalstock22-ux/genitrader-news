@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-27T03:38+09:00",
+ "updated": "2026-12-27T04:08+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "3 young children and a woman killed in Florida apartment stabbing, police say",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
-   "k": "경찰에 따르면 플로리다주 아파트에서 발생한 흉기 난동으로 어린 자녀 3명과 여성 1명이 사망했다고 합니다."
-  },
   {
    "s": "CNN",
    "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
@@ -40,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-   "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -100,15 +94,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "From waitress tips to $1 billion in philanthropy",
-   "u": "https://economictimes.indiatimes.com/world/money/jeff-bezos-ex-wife-mackenzie-scott-once-worried-about-paying-rent-with-waitress-tips-now-shes-given-1-billion-to-feed-hungry-americans/articleshow/137064138.cms",
-   "k": "웨이트리스의 팁에서 10억 달러의 자선 기부까지"
+   "t": "Govt weighs raw hair export curbs amid shortages",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-weighs-raw-hair-export-curbs-amid-shortages/articleshow/137068981.cms",
+   "k": "정부, 원모발 부족 사태 속 원모발 수출 제한 검토"
   },
   {
    "s": "CNN",
-   "t": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5",
-   "k": "나이지리아 크리스마스 행사에서 발생한 두 차례의 압사 사고로 수십 명이 사망했습니다."
+   "t": "3 young children and a woman killed in Florida apartment stabbing, police say",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
+   "k": "경찰에 따르면 플로리다주 아파트에서 발생한 흉기 난동으로 어린 자녀 3명과 여성 1명이 사망했다고 합니다."
   },
   {
    "s": "BBC",
@@ -136,9 +130,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "t": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+   "u": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+   "k": "지금(바로 연휴 기간에) 이 여행 꿀팁을 활용해 봄방학 항공권을 예약하면 이득이랍니다."
   },
   {
    "s": "TASS",
@@ -181,6 +175,12 @@
    "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
    "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
    "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
+  },
+  {
+   "s": "SCMP",
+   "t": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
+   "k": "시타델 CEO의 기부금부터 사이버 공격까지: 이번 주 투자자들이 주목하는 5가지 수치"
   }
  ]
 }
