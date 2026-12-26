@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-26T20:37+09:00",
+ "updated": "2026-12-26T20:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Returning a gift? That could cost you",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZktqclVTNmExaWplSlhJMkk3MUZSMGJ0RV93UTl2WlljV1ZpNzFFTER0MzkxWGh3LXdXdkU1WkdtZWRsNVcxTGJPMC1wa3dvdTV2cEhIUU9sMGxaN05MMnhDQ3dzcHdZWW1QTQ?oc=5",
-   "k": "선물을 반품하시나요? 비용이 들 수 있습니다."
+   "k": "선물을 반품하시나요? 비용이 발생할 수 있습니다."
   },
   {
    "s": "BBC",
    "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
    "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
-   "k": "라벨을 보관하고 바로 판매하세요 - 원하지 않는 크리스마스 선물로 수익을 올리는 방법"
+   "k": "라벨을 그대로 두고 바로 판매하세요 - 원하지 않는 크리스마스 선물로 돈을 버는 방법"
   },
   {
    "s": "BBC",
@@ -24,25 +24,25 @@
    "s": "CNBC",
    "t": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
    "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-   "k": "마이애미의 중앙은행과 UBS에 대한 AI 공격? 한 은행이 내놓은 2027년 관련 10가지 과감한 예측"
+   "k": "마이애미의 중앙은행과 UBS에 대한 AI 공격? 한 은행이 내놓은 2027년에 대한 10가지 과감한 예측"
   },
   {
    "s": "CNBC",
    "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "u": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 사이버 보안을 가장 중요한 문제로 만들 것이라고 말합니다."
+   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 자신의 최우선 과제가 될 것이라고 말합니다."
   },
   {
    "s": "Guardian",
-   "t": "Western public opinion towards AI defined by distrust, survey finds",
-   "u": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-   "k": "설문조사 결과, 서구권 여론은 AI에 대해 불신으로 정의됨"
+   "t": "Cash for cachet: tech bros are buying their way into fashion and film",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+   "k": "명성을 위한 현금: 테크 업계의 남성들이 패션과 영화계에 진출하기 위해 돈을 쓰고 있습니다"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -84,7 +84,7 @@
    "s": "Euronews",
    "t": "Kazakhstan builds a new road link to strengthen China-Europe trade",
    "u": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
-   "k": "카자흐스탄, 중국-유럽 무역 강화 를 위한 새로운 도로 연결망 건설"
+   "k": "카자흐스탄, 중국-유럽 무역 강화하기 위해 새로운 도로 연결망 건설"
   },
   {
    "s": "MercoPress",
@@ -96,7 +96,7 @@
    "s": "Buenos Aires Times",
    "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
    "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
-   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
+   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 사용하여 측근에게 보상을 주고 비판자에게 불이익을 주는 방법"
   },
   {
    "s": "SCMP",
@@ -108,7 +108,7 @@
    "s": "Economic Times",
    "t": "Creators can unleash India's next export boom",
    "u": "https://economictimes.indiatimes.com/news/economy/policy/india-creator-economy-budget-2027-digital-content-animation-gaming/articleshow/137057542.cms",
-   "k": "크리에이터가 인도 차세대 수출 붐을 이끌 수 있습니다"
+   "k": "크리에이터가 인도 수출 붐을 이끌 수 있습니다"
   },
   {
    "s": "CNN",
@@ -126,37 +126,37 @@
    "s": "CNBC",
    "t": "Copper faces a $332 billion mining investment gap even as prices slide",
    "u": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-   "k": "구리 가격이 하락하고 있음에도 불구하고 구리 산업은 3,320억 달러의 광업 투자 격차에 직면해 있습니다."
+   "k": "구리 가격이 하락하고 있음에도 불구하고 구리 산업은 3,320억 달러의 광산 투자 격차에 직면해 있습니다."
   },
   {
    "s": "Guardian",
-   "t": "From AI crash to El Niño: five threats to the global economy in 2027",
-   "u": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-   "k": "AI 붕괴부터 엘니뇨까지: 2027년 세계 경제에 대한 5가지 위협"
+   "t": "China hopes boosting childcare will address looming demographic crisis",
+   "u": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+   "k": "중국, 보육 지원 강화로 다가오는 인구 위기 해결 기대"
   },
   {
    "s": "MarketWatch",
    "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
+   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간관계론'을 25달러에 사줘야 할까요?"
   },
   {
    "s": "TASS",
    "t": "Prices to buy release from Ukrainian draft offices skyrocket — security sources",
    "u": "https://tass.com/defense/2241447",
-   "k": "우크라이나 징병 사무소의 징집 면제 비용이 치솟다 — 안보 소식통"
+   "k": "우크라이나 징병 사무소의 징집 면제 가격이 폭등 — 안보 소식통"
   },
   {
    "s": "CNA",
    "t": "Too much cabbage, too few buyers: South Korea’s kimchi industry at a crossroads",
    "u": "https://www.channelnewsasia.com/east-asia/south-korea-kimchi-industry-cabbage-few-buyers-6733211",
-   "k": "배추는 너무 많고 구매자는 너무 적은 상황: 기로에 선 한국 김치 산업"
+   "k": "배추는 너무 많고 구매자는 너무 적다: 기로에 선 한국의 김치 산업"
   },
   {
    "s": "Straits Times",
    "t": "Negotiating higher pay, scrutinising work benefits and what Nvidia’s scandal means for investors",
    "u": "https://www.straitstimes.com/business/negotiating-higher-pay-scrutinising-work-benefits-and-what-nvidias-scandal-means-for-investors",
-   "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 미치는 영향"
+   "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 어떤 의미인지 알아보세요."
   },
   {
    "s": "Bangkok Post",
