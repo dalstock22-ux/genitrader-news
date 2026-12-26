@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:08+09:00",
+ "updated": "2026-12-26T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
-   "u": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
-   "k": "그의 아버지는 50년 전 싱가포르에서 가전제품 사업을 시작했습니다. 이제 스테판 림이 사업을 새로운 방향으로 이끌고 있습니다."
+   "t": "Too much cabbage, too few buyers: South Korea’s kimchi industry at a crossroads",
+   "u": "https://www.channelnewsasia.com/east-asia/south-korea-kimchi-industry-cabbage-few-buyers-6733211",
+   "k": "배추는 너무 많고 구매자는 너무 적은 상황: 기로에 선 한국 김치 산업"
   },
   {
    "s": "Straits Times",
@@ -99,6 +99,12 @@
    "k": "밀레이 대통령, 경기 침체 인정하고 2027년 선거를 앞두고 태도 완화"
   },
   {
+   "s": "Buenos Aires Times",
+   "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
+   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
+   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
+  },
+  {
    "s": "SCMP",
    "t": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
    "u": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
@@ -109,6 +115,12 @@
    "t": "Are banks open or closed today?",
    "u": "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms",
    "k": "오늘 은행이 영업하나요? 아니면 휴무인가요?"
+  },
+  {
+   "s": "CNN",
+   "t": "‘What the actual heck?’: US superstores surprise international visitors",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pxdkEzLURUTjVhLUtqWmhTRFpiNDRWQ1dvamRrQVhvc0YtT0k5OXNTUUlFWDY5UUViUEdNclFpVng4dy1hQUFtMjVNcU5QN19aRWxBVUVzbWxrcUZDTXdmRHppdnRXSWphbW5mZDBxMHZBdzg1eHlqTnBsLVJvWA?oc=5",
+   "k": "‘도대체 이게 무슨 일이죠?’: 미국 대형 매장이 외국인 방문객을 놀라게 하다"
   },
   {
    "s": "CNN",
@@ -154,9 +166,9 @@
   },
   {
    "s": "CNA",
-   "t": "King Charles warns AI must not eclipse humanity in Christmas message",
-   "u": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186",
-   "k": "찰스 국왕, 성탄절 메시지에서 인공지능이 인류를 압도해서는 안 된다고 경고"
+   "t": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
+   "u": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
+   "k": "그의 아버지는 50년 전 싱가포르에서 가전제품 사업을 시작했습니다. 이제 스테판 림이 사업을 새로운 방향으로 이끌고 있습니다."
   },
   {
    "s": "Straits Times",
@@ -169,18 +181,6 @@
    "t": "Highlighting Japan's role in the Thai economy",
    "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
    "k": "태국 경제에서 일본의 역할 강조"
-  },
-  {
-   "s": "Euronews",
-   "t": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
-   "u": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
-   "k": "스페인 음식 배달 파업이 크리스마스에 Glovo, Uber Eats, Just Eat에 타격을 주고 새해에도 영향을 미칠 것으로 예상됩니다."
-  },
-  {
-   "s": "MercoPress",
-   "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
-   "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
   }
  ]
 }
