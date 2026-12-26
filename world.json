@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:38+09:00",
+ "updated": "2026-12-26T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "u": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-   "k": "이란, 전쟁이 재개될 경우 미국 AI 인프라를 위협하겠다고 경고. 무엇이 걸려 있나요?"
+   "t": "AI Disaster Deadlines",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+   "k": "AI 재난 마감 시한"
   },
   {
    "s": "Arab News",
@@ -154,9 +154,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "How is Iran exporting oil despite the US naval blockade?",
-   "u": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-   "k": "미국의 해상 봉쇄에도 불구하고 이란은 어떻게 석유를 수출하고 있나요?"
+   "t": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "u": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "k": "이란, 전쟁이 재개될 경우 미국 AI 인프라를 위협하겠다고 경고. 무엇이 걸려 있나요?"
   },
   {
    "s": "CNA",
@@ -172,9 +172,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Thai Airways board makes new CEO’s appointment official",
-   "u": "https://www.bangkokpost.com/business/general/3378592/thai-airways-board-makes-new-ceos-appointment-official",
-   "k": "태국항공 이사회, 신임 CEO 공식 임명"
+   "t": "Ekniti vows to address uneven recovery",
+   "u": "https://www.bangkokpost.com/business/general/3378675/ekniti-vows-to-address-uneven-recovery",
+   "k": "에크니티 장관, 불균형한 경기 회복 문제 해결을 약속"
   },
   {
    "s": "Euronews",
