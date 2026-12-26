@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-27T02:08+09:00",
+ "updated": "2026-12-27T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5"
+   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMVRydlgxa0xqRjR0TnZHOWVfX0RaYWRQbEd3b1NUVDhpY2hiLWRQLTl0UHgzN253NV90LVlsdmwyVTJkTllpTnRfZDF1V3NVQlVQeE1kdUdXMUtCaU1LLUppOTFGcUQ1SHVjbm9iN3p2NF9EcnBUMlJTNGc0Y1FEejNXMXI?oc=5",
+   "k": "사우디아라비아, 리야드 지역에서 요격된 후티 반군의 미사일로 여성 2명 사망했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -22,7 +23,8 @@
   {
    "s": "CNBC",
    "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "u": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+   "u": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "k": "미 해군 군함이 쿠바 해안에서 포착되면서 공격에 대한 우려가 커지고 있습니다."
   },
   {
    "s": "Guardian",
@@ -32,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-   "u": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-   "k": "이 새로운 $2,000 기부금 세액 공제는 '기빙 튜스데이'와 그 이후에 기부할 또 다른 좋은 이유입니다."
+   "t": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+   "u": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+   "k": "지금이 주식을 매수하기에 좋은 시기인 3가지 이유 — 그리고 내부자들이 선호하는 3가지 주식"
   },
   {
    "s": "TASS",
@@ -45,7 +47,8 @@
   {
    "s": "Al Jazeera",
    "t": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "k": "이란, 호르무즈 해협에서 기뢰와 충돌한 유조선 화재 발생 발표"
   },
   {
    "s": "Arab News",
@@ -98,13 +101,14 @@
   {
    "s": "Economic Times",
    "t": "IRS $1,700 school tax credit starts January 1",
-   "u": "https://economictimes.indiatimes.com/world/money/irs-1700-school-tax-credit-starts-january-1-who-qualifies-which-education-expenses-count-and-how-can-families-benefit-in-2027/articleshow/137062319.cms"
+   "u": "https://economictimes.indiatimes.com/world/money/irs-1700-school-tax-credit-starts-january-1-who-qualifies-which-education-expenses-count-and-how-can-families-benefit-in-2027/articleshow/137062319.cms",
+   "k": "IRS $1,700 학교 세금 공제 1월 1일 시작"
   },
   {
    "s": "CNN",
-   "t": "Seven killed in heavy snowfall in Indian Kashmir",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03U2lOM1ZVVmFYcjNEZDcxX0E1QkJKMjhHMnI5Z1NBaVN0WXdLaTB6S1lLckc4VldiRGRhbG1GTDB5dTVrYU1TSHpOM182QmxSckRfLXlxRi1jQWRCZWJKRGs3VERSZnQ5a04zc0VyREdtcEpm?oc=5",
-   "k": "인도 카슈미르에서 폭설로 7명 사망"
+   "t": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5",
+   "k": "나이지리아 크리스마스 행사에서 발생한 두 차례의 압사 사고로 수십 명이 사망했습니다."
   },
   {
    "s": "BBC",
@@ -132,9 +136,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-   "u": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-   "k": "더 이상 친구들과 연말연시 선물을 주고받고 싶지 않습니다. 어떻게 하면 이 상황에서 벗어날 수 있을까요?"
+   "t": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+   "u": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+   "k": "이 새로운 $2,000 기부금 세액 공제는 '기빙 튜스데이'와 그 이후에 기부할 또 다른 좋은 이유입니다."
   },
   {
    "s": "TASS",
