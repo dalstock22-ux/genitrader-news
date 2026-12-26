@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:38:02+09:00",
+  "updated": "2026-12-27T04:08:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -124,6 +124,13 @@
       "published": "2026-12-26T16:22:26+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612240704g",
+      "published": "2026-12-26T16:00:02+09:00"
+    },
+    {
       "category": "부동산",
       "title": "집주인에게 잔금을 빌리는 거래, 계약서와 세금을 함께 살펴야 한다",
       "source": "한국경제",
@@ -157,6 +164,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122630907",
       "published": "2026-12-26T14:46:58+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612262983i",
+      "published": "2026-12-26T14:38:01+09:00"
     },
     {
       "category": "해외시장",
@@ -278,6 +292,13 @@
       "published": "2026-12-26T07:48:00+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "회식 거절하는 직장인들 늘더니…일본서 줄폐업하는 '이곳'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612262815i",
+      "published": "2026-12-26T07:37:13+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
       "source": "연합뉴스",
@@ -304,27 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612240658g",
       "published": "2026-12-25T21:38:13+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "5년 전 3만원이면 샀는데…크리스마스 케이크값에 '깜짝'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122525987",
-      "published": "2026-12-25T21:17:41+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"보수 낮다\" 회장 한마디에…日 유니클로 신입 연봉 8% 인상",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122522327",
-      "published": "2026-12-25T21:09:39+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "남아공 지역 축구 대회 도중 '낙뢰'…선수 포함 17명 사상",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122525087",
-      "published": "2026-12-25T20:05:07+09:00"
     }
   ]
 }
