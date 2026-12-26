@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:08:03+09:00",
+  "updated": "2026-12-26T10:26:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -51,7 +51,7 @@
       "title": "13년 만에 최악의 성적 낸 금…월가 \"내년 4500달러 회복\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262869i",
-      "published": "2026-12-26T10:00:01+09:00"
+      "published": "2026-12-26T10:00:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -73,6 +73,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262865i",
       "published": "2026-12-26T09:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612252526i",
+      "published": "2026-12-26T09:00:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226016600002",
+      "published": "2026-12-26T08:54:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -191,7 +205,7 @@
       "title": "물가 뜀박질…日, 내년에도 금리 올리나",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122524231",
-      "published": "2026-12-25T18:08:03+09:00"
+      "published": "2026-12-25T18:08:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122524241",
       "published": "2026-12-25T17:57:37+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "빚내서 월급 주던 청년…'랍스터 큰손'으로 우뚝",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523701",
-      "published": "2026-12-25T17:47:54+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "우리금융, 발달장애 미술가 특별전",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523651",
-      "published": "2026-12-25T17:47:12+09:00"
     }
   ]
 }
