@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:45:18+09:00",
+  "updated": "2026-12-27T05:08:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -216,10 +216,24 @@
     },
     {
       "category": "경제·증시",
+      "title": "부동산 40억 갖고도 은퇴 못 한다?…세무사의 현실 조언",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122630507",
+      "published": "2026-12-26T12:41:16+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612240831i",
       "published": "2026-12-26T12:30:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "어린 시절 해리포터에 푹 빠졌는데…3040 지갑 노린 '마법템'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612262693i",
+      "published": "2026-12-26T12:00:05+09:00"
     },
     {
       "category": "해외시장",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262829i",
       "published": "2026-12-26T08:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "AI 호황의 그늘…GPU 빌려주던 기업까지 자금난",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612262824i",
-      "published": "2026-12-26T07:48:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "회식 거절하는 직장인들 늘더니…일본서 줄폐업하는 '이곳'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612262815i",
-      "published": "2026-12-26T07:37:13+09:00"
     }
   ]
 }
