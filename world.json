@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:08+09:00",
+ "updated": "2026-12-26T13:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Too much cabbage, too few buyers: South Korea’s kimchi industry at a crossroads",
-   "u": "https://www.channelnewsasia.com/east-asia/south-korea-kimchi-industry-cabbage-few-buyers-6733211",
-   "k": "배추는 너무 많고 구매자는 너무 적은 상황: 기로에 선 한국 김치 산업"
+   "t": "Mount Alvernia Hospital investigating 'IT security incident'",
+   "u": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371",
+   "k": "마운트 알베르니아 병원, 'IT 보안 사고' 조사 중"
   },
   {
    "s": "Straits Times",
@@ -118,6 +118,12 @@
   },
   {
    "s": "CNN",
+   "t": "‘What the actual heck?’: US superstores surprise international visitors",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pxdkEzLURUTjVhLUtqWmhTRFpiNDRWQ1dvamRrQVhvc0YtT0k5OXNTUUlFWDY5UUViUEdNclFpVng4dy1hQUFtMjVNcU5QN19aRWxBVUVzbWxrcUZDTXdmRHppdnRXSWphbW5mZDBxMHZBdzg1eHlqTnBsLVJvWA?oc=5",
+   "k": "‘도대체 이게 무슨 일이죠?’: 미국 대형 매장이 외국인 방문객을 놀라게 하다"
+  },
+  {
+   "s": "CNN",
    "t": "Finland says it shot down a Russian cruise missile that violated its airspace",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWF1TU9fb1Z5LWdZZnBRVTBVcnF3TWhudHgxWWVnbnZUZGtZVGJIbTFYb3FaOUJSOHFLX1VJcWJBOXpIT3ZmRGlrVkxTemUzQzJkVnZ1VkZqWWlaSjhuOFdxb3NHSjBhbnRBUVNXUDBmRDZPQ1NVLUlvYUFVOUEzZW1vcHNrN29WNW5uN3lheTgyUVRydkE?oc=5",
    "k": "핀란드, 자국 영공을 침범한 러시아 순항미사일을 격추했다고 밝혀"
@@ -160,9 +166,9 @@
   },
   {
    "s": "CNA",
-   "t": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
-   "u": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
-   "k": "그의 아버지는 50년 전 싱가포르에서 가전제품 사업을 시작했습니다. 이제 스테판 림이 사업을 새로운 방향으로 이끌고 있습니다."
+   "t": "Too much cabbage, too few buyers: South Korea’s kimchi industry at a crossroads",
+   "u": "https://www.channelnewsasia.com/east-asia/south-korea-kimchi-industry-cabbage-few-buyers-6733211",
+   "k": "배추는 너무 많고 구매자는 너무 적은 상황: 기로에 선 한국 김치 산업"
   },
   {
    "s": "Straits Times",
@@ -175,12 +181,6 @@
    "t": "Highlighting Japan's role in the Thai economy",
    "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
    "k": "태국 경제에서 일본의 역할 강조"
-  },
-  {
-   "s": "Euronews",
-   "t": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
-   "u": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
-   "k": "스페인 음식 배달 파업이 크리스마스에 Glovo, Uber Eats, Just Eat에 타격을 주고 새해에도 영향을 미칠 것으로 예상됩니다."
   }
  ]
 }
