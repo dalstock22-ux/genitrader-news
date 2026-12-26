@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:11:52+09:00",
+  "updated": "2026-12-26T19:08:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,41 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612262914i",
+      "published": "2026-12-26T18:00:03+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612241208i",
+      "published": "2026-12-26T18:00:03+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "사냥꾼 전쟁터로 떠나자…러시아 불곰의 습격 시작됐다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122631647",
+      "published": "2026-12-26T16:52:07+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "한물간 줄 알았는데…일주일 만에 82% 폭등한 기업의 반전",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612263139i",
+      "published": "2026-12-26T16:22:26+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "집주인에게 잔금을 빌리는 거래, 계약서와 세금을 함께 살펴야 한다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612176794i",
+      "published": "2026-12-26T16:00:01+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "삼전닉스 반등만 기다렸는데…레버리지 개미들 '날벼락' [이수의 ETF줌인]",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122524391",
       "published": "2026-12-25T18:06:10+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "日, 주일미군 분담금 57% 증액",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524421",
-      "published": "2026-12-25T18:05:56+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "네덜란드, 메타 AI안경 판매 금지",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524411",
-      "published": "2026-12-25T18:05:50+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "포용금융 최고책임자 세우고 보안 전문가 영입한 4대 금융",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523861",
-      "published": "2026-12-25T18:05:17+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한전KPS 신임 사장에 허상국",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523831",
-      "published": "2026-12-25T18:05:10+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"종무식 없으니 빨리 휴가들 가세요\"…대기업 직원들 환호",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523841",
-      "published": "2026-12-25T18:05:00+09:00"
     }
   ]
 }
