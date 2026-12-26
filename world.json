@@ -1,17 +1,11 @@
 {
- "updated": "2026-12-26T15:08+09:00",
+ "updated": "2026-12-26T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5",
-   "k": "크리스마스 휴전이 끝나자 러시아의 미사일과 드론이 우크라이나를 공격하다"
-  },
-  {
-   "s": "CNN",
    "t": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnQ0MEh1QlJhak53bFlrRmh3LUxNOXhDRktIdjVNS25ldXFRanhWbV9zNzNCWDJNV3JFRWU0OHNPV0xicmtaMG9GSllHZk0yUm1paldMeGFnSUJWY1lKSU1fRGl3NnBNanNyajIxVzNCS0haY2s4bkg0NXdVS3RjcDFCUmlmZw?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
    "k": "AI가 예술 학위를 없앨 것이라고 두려워한다면, 중국에서 일어나고 있는 일을 싫어할 것입니다."
   },
   {
@@ -34,9 +28,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-   "u": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-   "k": "이란 전쟁으로 인해 올해 서방 석유 기업들의 이익이 2,000억 달러를 넘어설 것으로 예상"
+   "t": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+   "u": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+   "k": "2027년에도 영국 부동산 시장의 '두 개의 반기 이야기'가 계속될 것으로 예상되는 이유"
   },
   {
    "s": "MarketWatch",
@@ -58,9 +52,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Iranians mark Christmas amid war and economic hardship",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-   "k": "이란인들, 전쟁과 경제적 어려움 속에서 성탄절 기념"
+   "t": "War and inflation define uncertain future prospects for Iranians",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+   "k": "전쟁과 인플레이션으로 인해 이란인들의 미래 전망이 불확실해지고 있습니다."
   },
   {
    "s": "Arab News",
@@ -123,6 +117,12 @@
    "k": "민주당, 에프스타인 사건 관련 서류 공개 논쟁이 크리스마스 이브까지 이어지면서 법무부와 설전을 벌이다"
   },
   {
+   "s": "CNN",
+   "t": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5",
+   "k": "크리스마스 휴전이 끝나자 러시아의 미사일과 드론이 우크라이나를 공격하다"
+  },
+  {
    "s": "BBC",
    "t": "Demand for cash jumps in Canada after cyber-attack warning",
    "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
@@ -141,6 +141,12 @@
    "k": "AI가 사이버 공격을 가속화하고 있습니다. 전략이 익숙해 보입니다."
   },
   {
+   "s": "Guardian",
+   "t": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+   "u": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+   "k": "HMRC는 경제적 압박 속에서 올가을 기한이 지난 세금으로 270억 파운드의 미납액을 보유하고 있었습니다."
+  },
+  {
    "s": "MarketWatch",
    "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
@@ -154,9 +160,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "King Charles warns of technology’s potential for harm in Christmas message",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-   "k": "찰스 국왕, 성탄절 메시지에서 기술의 잠재적 해악에 대해 경고"
+   "t": "Iranians mark Christmas amid war and economic hardship",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+   "k": "이란인들, 전쟁과 경제적 어려움 속에서 성탄절 기념"
   },
   {
    "s": "CNA",
@@ -175,12 +181,6 @@
    "t": "Highlighting Japan's role in the Thai economy",
    "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
    "k": "태국 경제에서 일본의 역할 강조"
-  },
-  {
-   "s": "Euronews",
-   "t": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
-   "u": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
-   "k": "스페인 음식 배달 파업이 크리스마스에 Glovo, Uber Eats, Just Eat에 타격을 주고 새해에도 영향을 미칠 것으로 예상됩니다."
   }
  ]
 }
