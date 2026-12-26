@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:02:04+09:00",
+  "updated": "2026-12-26T15:38:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,41 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "\"음의 복리 덫에 빠졌다\"…삼전닉스 단종레 '상폐 경고등' [이수의 ETF줌인]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122493436",
+      "published": "2026-12-26T15:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226035700001",
+      "published": "2026-12-26T14:49:11+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "세종 이전 발표했는데…의외의 수혜지로 '이곳' 들썩인다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122630907",
+      "published": "2026-12-26T14:46:58+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"이번엔 제대로 했다\"…원작자 롤링도 반한 새 '해리포터'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122630837",
+      "published": "2026-12-26T14:17:41+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612251926i",
+      "published": "2026-12-26T14:00:02+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "삼성전자 주주에 돌려줄 돈 최대 75조라는데…개미들 '두근' [분석+]",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122523911",
       "published": "2026-12-25T18:04:15+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "혼다, 이달말 한국서 차량 판매 종료",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523921",
-      "published": "2026-12-25T18:03:39+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "이상고온 美·유럽, 겨울옷 할인 앞당겨",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523091",
-      "published": "2026-12-25T18:02:56+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"제발 없어지지 마세요\"…요즘 1020 몰려든 '추억의 가게'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523121",
-      "published": "2026-12-25T18:02:21+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "605만원 낼 세금이 275만원으로…D-3 '마지막 기회'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523431",
-      "published": "2026-12-25T18:01:49+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"우리 남편 빌려드릴게요\"…당근에 올라온 글의 정체 [권용훈의 트렌드워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612252458i",
-      "published": "2026-12-25T18:00:01+09:00"
     }
   ]
 }
