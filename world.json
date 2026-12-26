@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:40+09:00",
+ "updated": "2026-12-26T15:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,6 +9,12 @@
    "k": "크리스마스 휴전이 끝나자 러시아의 미사일과 드론이 우크라이나를 공격하다"
   },
   {
+   "s": "CNN",
+   "t": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnQ0MEh1QlJhak53bFlrRmh3LUxNOXhDRktIdjVNS25ldXFRanhWbV9zNzNCWDJNV3JFRWU0OHNPV0xicmtaMG9GSllHZk0yUm1paldMeGFnSUJWY1lKSU1fRGl3NnBNanNyajIxVzNCS0haY2s4bkg0NXdVS3RjcDFCUmlmZw?oc=5",
+   "k": "AI가 예술 학위를 없앨 것이라고 두려워한다면, 중국에서 일어나고 있는 일을 싫어할 것입니다."
+  },
+  {
    "s": "BBC",
    "t": "China warns of global economic chaos over US chip law",
    "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
@@ -16,33 +22,33 @@
   },
   {
    "s": "CNBC",
-   "t": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "u": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-   "k": "AI가 사이버 공격을 가속화하고 있습니다. 전략이 익숙해 보입니다."
+   "t": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+   "k": "마이애미의 중앙은행과 UBS에 대한 AI 공격? 한 은행이 내놓은 2027년 관련 10가지 과감한 예측"
   },
   {
    "s": "CNBC",
    "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "u": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 자신의 최우선 과제가 될 것이라고 말합니다."
+   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 사이버 보안을 가장 중요한 문제로 만들 것이라고 말합니다."
   },
   {
    "s": "Guardian",
-   "t": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
-   "u": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-   "k": "2027년에도 영국 부동산 시장의 '두 개의 반' 이야기가 계속될 것으로 예상되는 이유"
+   "t": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+   "u": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+   "k": "이란 전쟁으로 인해 올해 서방 석유 기업들의 이익이 2,000억 달러를 넘어설 것으로 예상"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
    "u": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
-   "k": "크리스마스 휴전이 시작되면서 러시아와 우크라이나는 휴전 위반에 대해 서로 비난하고 있다."
+   "k": "크리스마스 휴전이 시작되면서 러시아와 우크라이나는 휴전 위반에 대해 서로 비난을 주고받고 있습니다."
   },
   {
    "s": "TASS",
@@ -96,7 +102,7 @@
    "s": "Buenos Aires Times",
    "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
    "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
-   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 사용하여 측근에게 보상을 주고 비판자에게 불이익을 주는 방법"
+   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
   },
   {
    "s": "SCMP",
@@ -106,81 +112,75 @@
   },
   {
    "s": "Economic Times",
-   "t": "King Charles champions humanity in AI-driven world",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/king-charles-urges-compassion-over-technology-in-christmas-message-reflects-on-changing-world/articleshow/137052736.cms",
-   "k": "찰스 국왕, AI 기반 세계에서 인류를 옹호하다"
+   "t": "Banks report cyberattack incidents: What you can do",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/multiple-banks-report-cyberattack-incidents-in-december-2026-know-your-rights-and-what-you-can-do-in-emergency-cases/articleshow/137054274.cms",
+   "k": "은행의 사이버 공격 사건 보고: 대응 방법"
   },
   {
    "s": "CNN",
    "t": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcVdfb2VxaVNrb09FNVlHNDRzQW1kbDE5V0NjeHFfVy1WUTdLRWp5WVNFN0x3WERmMTdWZFE2T0ZTX1BHcjRqeDB0eXp1aFFQSjRmY0RfYVR2TDA1Ukc4Z2dLUC15TnF6YWwxdkdkMFhsQ2p2SzlHQmt4dlllQ0JJUUFUU0pWYW9OVEFldzV1WGdrZVBFMnc?oc=5",
-   "k": "민주당, 에프스타인 사건 관련 서류 공개 논쟁이 크리스마스 이브까지 이어지자 법무부와 날선 공방을 벌이다"
-  },
-  {
-   "s": "CNN",
-   "t": "Finland says it shot down a Russian cruise missile that violated its airspace",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWF1TU9fb1Z5LWdZZnBRVTBVcnF3TWhudHgxWWVnbnZUZGtZVGJIbTFYb3FaOUJSOHFLX1VJcWJBOXpIT3ZmRGlrVkxTemUzQzJkVnZ1VkZqWWlaSjhuOFdxb3NHSjBhbnRBUVNXUDBmRDZPQ1NVLUlvYUFVOUEzZW1vcHNrN29WNW5uN3lheTgyUVRydkE?oc=5",
-   "k": "핀란드, 자국 영공을 침범한 러시아 순항미사일을 격추했다고 밝혀"
+   "k": "민주당, 에프스타인 사건 관련 서류 공개 논쟁이 크리스마스 이브까지 이어지면서 법무부와 설전을 벌이다"
   },
   {
    "s": "BBC",
    "t": "Demand for cash jumps in Canada after cyber-attack warning",
    "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-   "k": "사이버 공격 경고 후 캐나다에서 현금 수요 급증"
+   "k": "캐나다 은행들, 사이버 공격 경고 후 현금 부족 우려 완화 노력"
   },
   {
    "s": "BBC",
-   "t": "Belgium's king uses Christmas message to call for end to political crisis",
-   "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
-   "k": "벨기에 국왕, 성탄절 메시지를 통해 정치적 위기 종식을 촉구"
+   "t": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "u": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+   "k": "NASA, 연말연시를 맞아 '크리스마스 트리' 성단을 담은 사진 공개"
   },
   {
    "s": "CNBC",
-   "t": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "u": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-   "k": "구리 가격이 하락하고 있음에도 불구하고 구리 산업은 3,320억 달러의 광산 투자 격차에 직면해 있습니다."
-  },
-  {
-   "s": "Guardian",
-   "t": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-   "u": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-   "k": "이번 가을, 경제적 압박 속에서 HMRC에 체납된 세금이 270억 파운드에 달했습니다."
+   "t": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "u": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "k": "AI가 사이버 공격을 가속화하고 있습니다. 전략이 익숙해 보입니다."
   },
   {
    "s": "MarketWatch",
    "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간관계론'을 25달러에 사줘야 할까요?"
+   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
   },
   {
    "s": "TASS",
    "t": "Prices to buy release from Ukrainian draft offices skyrocket — security sources",
    "u": "https://tass.com/defense/2241447",
-   "k": "우크라이나 징병 사무소의 징집 면제 가격이 폭등 — 안보 소식통"
+   "k": "우크라이나 징병 사무소의 징집 면제 비용이 치솟다 — 안보 소식통"
   },
   {
    "s": "Al Jazeera",
    "t": "King Charles warns of technology’s potential for harm in Christmas message",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-   "k": "찰스 국왕, 성탄 메시지에서 기술의 잠재적 해악에 대해 경고"
+   "k": "찰스 국왕, 성탄절 메시지에서 기술의 잠재적 해악에 대해 경고"
   },
   {
    "s": "CNA",
    "t": "Too much cabbage, too few buyers: South Korea’s kimchi industry at a crossroads",
    "u": "https://www.channelnewsasia.com/east-asia/south-korea-kimchi-industry-cabbage-few-buyers-6733211",
-   "k": "배추는 너무 많고 구매자는 너무 적다: 기로에 선 한국의 김치 산업"
+   "k": "배추는 너무 많고 구매자는 너무 적은 상황: 기로에 선 한국 김치 산업"
   },
   {
    "s": "Straits Times",
    "t": "Negotiating higher pay, scrutinising work benefits and what Nvidia’s scandal means for investors",
    "u": "https://www.straitstimes.com/business/negotiating-higher-pay-scrutinising-work-benefits-and-what-nvidias-scandal-means-for-investors",
-   "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 어떤 의미인지 알아보세요."
+   "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 미치는 영향"
   },
   {
    "s": "Bangkok Post",
    "t": "Highlighting Japan's role in the Thai economy",
    "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
    "k": "태국 경제에서 일본의 역할 강조"
+  },
+  {
+   "s": "Euronews",
+   "t": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
+   "u": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
+   "k": "스페인 음식 배달 파업이 크리스마스에 Glovo, Uber Eats, Just Eat에 타격을 주고 새해에도 영향을 미칠 것으로 예상됩니다."
   }
  ]
 }
