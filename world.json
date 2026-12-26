@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:38+09:00",
+ "updated": "2026-12-27T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
-   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
+   "t": "US flexes military muscle amid talk of potential Cuba attack",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
+   "k": "쿠바 공격 가능성에 대한 논의가 이어지는 가운데 미국이 군사력을 과시하다"
   },
   {
    "s": "BBC",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "KPMG approves funding package for Australian business amid audit scandal",
-   "u": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
-   "k": "KPMG, 감사 스캔들 속에서 호주 사업부에 대한 자금 지원 패키지 승인"
+   "t": "Why an elderly man lived in a $6m house but had just $1k in savings",
+   "u": "https://www.straitstimes.com/business/invest/why-an-elderly-man-lived-in-a-6m-house-but-had-just-1k-in-saving",
+   "k": "한 노인이 6백만 달러짜리 집에 살면서도 저축액이 1천 달러에 불과했던 이유는 무엇일까요?"
   },
   {
    "s": "Bangkok Post",
@@ -111,6 +111,12 @@
    "k": "나이지리아 크리스마스 행사에서 발생한 두 차례의 압사 사고로 수십 명이 사망했습니다."
   },
   {
+   "s": "CNN",
+   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
+   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
+  },
+  {
    "s": "BBC",
    "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
    "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
@@ -153,16 +159,10 @@
    "k": "이란, 호르무즈 해협에서 기뢰와 충돌한 유조선 화재 발생 발표"
   },
   {
-   "s": "Arab News",
-   "t": "Abu Dhabi AI firm to expand into North American sports market",
-   "u": "https://www.arabnews.com/sport/abu-dhabi-ai-firm-to-expand-into-north-american-sports-market-3017859",
-   "k": "아부다비 AI 기업, 북미 스포츠 시장 진출 확대"
-  },
-  {
    "s": "Straits Times",
-   "t": "Honda weighs acquiring small stake in Nissan",
-   "u": "https://www.straitstimes.com/business/honda-weighs-acquiring-small-stake-in-nissan",
-   "k": "혼다, 닛산 지분 소량 인수 검토"
+   "t": "Blending business and creativity: She left a stable marketing job to set up an art studio",
+   "u": "https://www.straitstimes.com/business/invest/blending-business-and-creativity-she-left-a-stable-marketing-job-to-set-up-an-art-studio",
+   "k": "비즈니스와 창의성의 결합: 안정적인 마케팅 직장을 그만두고 아트 스튜디오를 설립한 여성"
   },
   {
    "s": "Bangkok Post",
