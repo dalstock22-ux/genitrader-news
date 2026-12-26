@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:39+09:00",
+ "updated": "2026-12-27T01:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-   "u": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-   "k": "더 이상 친구들과 연말연시 선물을 주고받고 싶지 않습니다. 어떻게 하면 이 상황에서 벗어날 수 있을까요?"
+   "t": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+   "u": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+   "k": "이 새로운 $2,000 기부금 세액 공제는 '기빙 튜스데이'와 그 이후에 기부할 또 다른 좋은 이유입니다."
   },
   {
    "s": "TASS",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi ports reshaping regional trade flows as logistics resilience drives growth",
-   "u": "https://www.arabnews.com/business/saudi-ports-reshaping-regional-trade-flows-as-logistics-resilience-drives-growth-3017653",
-   "k": "물류 회복력이 성장을 이끌면서 지역 무역 흐름을 재편하는 사우디아라비아 항만"
+   "t": "Abu Dhabi AI firm to expand into North American sports market",
+   "u": "https://www.arabnews.com/sport/abu-dhabi-ai-firm-to-expand-into-north-american-sports-market-3017859",
+   "k": "아부다비 AI 기업, 북미 스포츠 시장 진출 확대"
   },
   {
    "s": "CNA",
@@ -148,15 +148,21 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-   "u": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-   "k": "S&P 500의 이익 성장은 현재 엔비디아와 마이크론을 통해 이루어지고 있습니다."
+   "t": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+   "u": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+   "k": "더 이상 친구들과 연말연시 선물을 주고받고 싶지 않습니다. 어떻게 하면 이 상황에서 벗어날 수 있을까요?"
   },
   {
    "s": "TASS",
    "t": "Prices to buy release from Ukrainian draft offices skyrocket — security sources",
    "u": "https://tass.com/defense/2241447",
    "k": "우크라이나 징병 사무소의 징집 면제 비용이 치솟다 — 안보 소식통"
+  },
+  {
+   "s": "Arab News",
+   "t": "Saudi ports reshaping regional trade flows as logistics resilience drives growth",
+   "u": "https://www.arabnews.com/business/saudi-ports-reshaping-regional-trade-flows-as-logistics-resilience-drives-growth-3017653",
+   "k": "물류 회복력이 성장을 이끌면서 지역 무역 흐름을 재편하는 사우디아라비아 항만"
   },
   {
    "s": "CNA",
@@ -175,12 +181,6 @@
    "t": "Highlighting Japan's role in the Thai economy",
    "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
    "k": "태국 경제에서 일본의 역할 강조"
-  },
-  {
-   "s": "Euronews",
-   "t": "Iberia cyberattack exposes passenger data in lost luggage system breach",
-   "u": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
-   "k": "이베리아항공, 분실 수하물 시스템 침해로 승객 정보 유출"
   }
  ]
 }
