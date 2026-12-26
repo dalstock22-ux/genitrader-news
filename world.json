@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-27T07:07+09:00",
+ "updated": "2026-12-27T07:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
-   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
-  },
-  {
-   "s": "CNN",
-   "t": "US flexes military muscle as Trump weighs potential Cuba attack",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
-   "k": "쿠바 공격 가능성에 대한 논의가 이어지는 가운데 미국이 군사력을 과시하다"
+   "t": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
+   "k": "이스라엘, 6월 이후 베이루트 인근에서 처음으로 헤즈볼라 군사 수장을 겨냥했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -106,9 +100,15 @@
   },
   {
    "s": "CNN",
-   "t": "3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
-   "k": "경찰에 따르면 플로리다주 아파트에서 발생한 흉기 난동으로 어린 자녀 3명과 여성 1명이 사망했다고 합니다."
+   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
+   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
+  },
+  {
+   "s": "CNN",
+   "t": "US flexes military muscle amid talk of potential Cuba attack",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
+   "k": "쿠바 공격 가능성에 대한 논의가 이어지는 가운데 미국이 군사력을 과시하다"
   },
   {
    "s": "BBC",
