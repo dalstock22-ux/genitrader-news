@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:08:05+09:00",
+  "updated": "2026-12-27T03:38:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -96,6 +96,20 @@
       "published": "2026-12-26T18:00:03+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226044200002",
+      "published": "2026-12-26T17:46:30+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122411216",
+      "published": "2026-12-26T17:00:02+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "사냥꾼 전쟁터로 떠나자…러시아 불곰의 습격 시작됐다",
       "source": "한국경제",
@@ -188,6 +202,13 @@
     },
     {
       "category": "해외시장",
+      "title": "\"10만엔짜리 가방에 11만엔 내라니…\" 日 여행객들 '당혹'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612262835i",
+      "published": "2026-12-26T11:00:01+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "13년 만에 최악의 성적 낸 금…월가 \"내년 4500달러 회복\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262869i",
@@ -244,6 +265,13 @@
     },
     {
       "category": "해외시장",
+      "title": "머스크 넘어서겠다더니…세계 2위 中 로봇청소기의 추락",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612262829i",
+      "published": "2026-12-26T08:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "AI 호황의 그늘…GPU 빌려주던 기업까지 자금난",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262824i",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122525087",
       "published": "2026-12-25T20:05:07+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524907",
-      "published": "2026-12-25T19:44:59+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "마라톤 완주했다고 인증샷 올렸는데…한국인 '국제 망신'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122525187",
-      "published": "2026-12-25T19:41:43+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"몰래 촬영 우려\"…메타 AI 안경, 네덜란드서 판매 중단 명령",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524617",
-      "published": "2026-12-25T19:21:49+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"세종 이전\"에도, 한은법 개정 어찌할꼬",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523571",
-      "published": "2026-12-25T18:08:43+09:00"
     }
   ]
 }
