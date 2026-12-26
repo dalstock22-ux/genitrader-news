@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:38:06+09:00",
+  "updated": "2026-12-26T18:11:52+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,10 +48,10 @@
   "items": [
     {
       "category": "경제·증시",
-      "title": "\"음의 복리 덫에 빠졌다\"…삼전닉스 단종레 '상폐 경고등' [이수의 ETF줌인]",
+      "title": "삼전닉스 반등만 기다렸는데…레버리지 개미들 '날벼락' [이수의 ETF줌인]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122493436",
-      "published": "2026-12-26T15:00:02+09:00"
+      "published": "2026-12-26T15:00:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -80,6 +80,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612251926i",
       "published": "2026-12-26T14:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612240831i",
+      "published": "2026-12-26T12:30:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -121,7 +128,7 @@
       "title": "손정의의 700조원 AI 승부수 '삐끗'…자회사 상장 보류",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262865i",
-      "published": "2026-12-26T09:00:02+09:00"
+      "published": "2026-12-26T09:00:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -143,6 +150,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261225041800003",
       "published": "2026-12-26T08:05:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "AI 호황의 그늘…GPU 빌려주던 기업까지 자금난",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612262824i",
+      "published": "2026-12-26T07:48:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122523841",
       "published": "2026-12-25T18:05:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "이어폰·워치 주춤…스마트링 판매 뛰었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523851",
-      "published": "2026-12-25T18:04:44+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "마이클 버리, 브로드컴 매수…\"엔비디아 시대 저물 것\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523911",
-      "published": "2026-12-25T18:04:15+09:00"
     }
   ]
 }
