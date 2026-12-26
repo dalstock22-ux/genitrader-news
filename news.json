@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:08:01+09:00",
+  "updated": "2026-12-27T00:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612263318i",
+      "published": "2026-12-26T23:29:04+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612251904i",
+      "published": "2026-12-26T22:00:01+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
@@ -150,6 +164,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612240831i",
       "published": "2026-12-26T12:30:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "하루 만에 96% 뛴 美 재생에너지 기업…무슨 일이",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612262877i",
+      "published": "2026-12-26T12:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 일가에 5억달러 베팅했던 '중동 큰손'…돌연 손 뗐다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612262875i",
+      "published": "2026-12-26T12:00:02+09:00"
     },
     {
       "category": "경제·증시",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122523571",
       "published": "2026-12-25T18:08:43+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'세계 최초 발견' 中 흰색 판다…야생서 성체로 성장 \"놀라운 일\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524597",
-      "published": "2026-12-25T18:08:39+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "손실보전 유지 못하면 자금조달 경쟁력 약화",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523591",
-      "published": "2026-12-25T18:08:29+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "노사 \"충분한 소통 없었다\"…삐걱대는 LH 개편",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523601",
-      "published": "2026-12-25T18:08:24+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美의회 '대만 지위' NATO급 격상",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524211",
-      "published": "2026-12-25T18:08:08+09:00"
     }
   ]
 }
