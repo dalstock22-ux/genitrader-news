@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:07+09:00",
+ "updated": "2026-12-26T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -37,12 +37,6 @@
    "t": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
    "u": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
    "k": "크리스마스 휴전이 시작되면서 러시아와 우크라이나는 휴전 위반에 대해 서로 비난을 주고받고 있습니다."
-  },
-  {
-   "s": "TASS",
-   "t": "Ukraine’s public debt reaches $247 billion by late December",
-   "u": "https://tass.com/world/2241459",
-   "k": "우크라이나의 공공 부채, 12월 말 기준 2,470억 달러에 달해"
   },
   {
    "s": "Al Jazeera",
@@ -135,18 +129,6 @@
    "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
   },
   {
-   "s": "TASS",
-   "t": "Prices to buy release from Ukrainian draft offices skyrocket — security sources",
-   "u": "https://tass.com/defense/2241447",
-   "k": "우크라이나 징병 사무소의 징집 면제 비용이 치솟다 — 안보 소식통"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Iranians mark Christmas amid war and economic hardship",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-   "k": "이란인들, 전쟁과 경제적 어려움 속에서 성탄절 기념"
-  },
-  {
    "s": "CNA",
    "t": "Too much cabbage, too few buyers: South Korea’s kimchi industry at a crossroads",
    "u": "https://www.channelnewsasia.com/east-asia/south-korea-kimchi-industry-cabbage-few-buyers-6733211",
@@ -181,6 +163,24 @@
    "t": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
    "u": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
    "k": "시타델 CEO의 기부금부터 사이버 공격까지: 이번 주 투자자들이 주목하는 5가지 수치"
+  },
+  {
+   "s": "Economic Times",
+   "t": "India's economic activity hits 13-mnth low in Nov",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms",
+   "k": "인도 경제 활동, 11월에 13개월 만에 최저치 기록"
+  },
+  {
+   "s": "CNN",
+   "t": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaE5VZ19pTEtXWnljTEpzSWlycmlRMkpqeGhyMkpGT1paVFd1M3NPY3lIcGhrTXpLVHlfQmJZaHM5M1MxcUNPQV9FTlp5djVyWGE5OFE3UWI4eUcwR0NWZEliQ285YU5OOFkzM1JnanZxNnQ1RzBpRGhRYVotTU1rY3lVSzlsTllaOUNZUm4xRGc0b2plUmE3ejgwaw?oc=5",
+   "k": "민주당, 법무부와 설전을 벌이며 에프스타인 사건 관련 소송이 크리스마스 이브까지 이어짐"
+  },
+  {
+   "s": "CNN",
+   "t": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5",
+   "k": "크리스마스 휴전이 끝나자 러시아의 미사일과 드론이 우크라이나를 공격하다"
   }
  ]
 }
