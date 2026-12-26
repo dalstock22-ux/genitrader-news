@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-27T04:08+09:00",
+ "updated": "2026-12-27T04:37+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "3 young children and a woman killed in Florida apartment stabbing, police say",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
+   "k": "경찰에 따르면 플로리다주 아파트에서 발생한 흉기 난동으로 어린 자녀 3명과 여성 1명이 사망했다고 합니다."
+  },
   {
    "s": "CNN",
    "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 쓰는 것이 정당하다고 생각할까요?"
   },
   {
    "s": "TASS",
@@ -46,9 +52,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "k": "이란, 호르무즈 해협에서 기뢰와 충돌한 유조선 화재 발생 발표"
+   "t": "Can the US block China’s access to AI chips?",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "k": "미국은 중국의 AI 칩 접근을 차단할 수 있을까?"
   },
   {
    "s": "Arab News",
@@ -100,9 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "3 young children and a woman killed in Florida apartment stabbing, police say",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
-   "k": "경찰에 따르면 플로리다주 아파트에서 발생한 흉기 난동으로 어린 자녀 3명과 여성 1명이 사망했다고 합니다."
+   "t": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5",
+   "k": "나이지리아 크리스마스 행사에서 발생한 두 차례의 압사 사고로 수십 명이 사망했습니다."
   },
   {
    "s": "BBC",
@@ -130,9 +136,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-   "u": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-   "k": "지금(바로 연휴 기간에) 이 여행 꿀팁을 활용해 봄방학 항공권을 예약하면 이득이랍니다."
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -142,9 +148,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-   "u": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-   "k": "PSL의 해외 지출 낭비는 시장 현실에 기인한다고 말하는 술탄스 구단주"
+   "t": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "k": "이란, 호르무즈 해협에서 기뢰와 충돌한 유조선 화재 발생 발표"
   },
   {
    "s": "Straits Times",
@@ -175,12 +181,6 @@
    "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
    "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
    "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
-  },
-  {
-   "s": "SCMP",
-   "t": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
-   "k": "시타델 CEO의 기부금부터 사이버 공격까지: 이번 주 투자자들이 주목하는 5가지 수치"
   }
  ]
 }
