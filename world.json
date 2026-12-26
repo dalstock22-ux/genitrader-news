@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-27T06:08+09:00",
+ "updated": "2026-12-27T06:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "3 young children and a woman killed in Florida apartment stabbing, police say",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
-   "k": "경찰에 따르면 플로리다주 아파트에서 발생한 흉기 난동으로 어린 자녀 3명과 여성 1명이 사망했다고 합니다."
-  },
-  {
-   "s": "CNN",
-   "t": "US flexes military muscle amid talk of potential Cuba attack",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
-   "k": "쿠바 공격 가능성에 대한 논의가 이어지는 가운데 미국이 군사력을 과시하다"
+   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
+   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -106,15 +100,9 @@
   },
   {
    "s": "CNN",
-   "t": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5",
-   "k": "나이지리아 크리스마스 행사에서 발생한 두 차례의 압사 사고로 수십 명이 사망했습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
-   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
+   "t": "3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
+   "k": "경찰에 따르면 플로리다주 아파트에서 발생한 흉기 난동으로 어린 자녀 3명과 여성 1명이 사망했다고 합니다."
   },
   {
    "s": "BBC",
@@ -147,12 +135,6 @@
    "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
-   "s": "TASS",
-   "t": "Prices to buy release from Ukrainian draft offices skyrocket — security sources",
-   "u": "https://tass.com/defense/2241447",
-   "k": "우크라이나 징병 사무소의 징집 면제 비용이 치솟다 — 안보 소식통"
-  },
-  {
    "s": "Al Jazeera",
    "t": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
@@ -160,9 +142,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Blending business and creativity: She left a stable marketing job to set up an art studio",
-   "u": "https://www.straitstimes.com/business/invest/blending-business-and-creativity-she-left-a-stable-marketing-job-to-set-up-an-art-studio",
-   "k": "비즈니스와 창의성의 결합: 안정적인 마케팅 직장을 그만두고 아트 스튜디오를 설립한 여성"
+   "t": "A to Z of investing: Know your stock market lingo before diving in",
+   "u": "https://www.straitstimes.com/business/a-to-z-of-investing-know-your-stock-market-lingo-before-diving-in1",
+   "k": "투자 A부터 Z까지: 투자에 뛰어들기 전에 주식 시장 용어를 알아두세요"
   },
   {
    "s": "Bangkok Post",
@@ -181,6 +163,24 @@
    "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
    "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
+   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
+   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
+  },
+  {
+   "s": "SCMP",
+   "t": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
+   "k": "시타델 CEO의 기부금부터 사이버 공격까지: 이번 주 투자자들이 주목하는 5가지 수치"
+  },
+  {
+   "s": "Economic Times",
+   "t": "From waitress tips to $1 billion in philanthropy",
+   "u": "https://economictimes.indiatimes.com/world/money/jeff-bezos-ex-wife-mackenzie-scott-once-worried-about-paying-rent-with-waitress-tips-now-shes-given-1-billion-to-feed-hungry-americans/articleshow/137064138.cms",
+   "k": "웨이트리스의 팁에서 10억 달러의 자선 기부까지"
   }
  ]
 }
