@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:37:59+09:00",
+  "updated": "2026-12-27T04:45:18+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -194,11 +194,25 @@
       "published": "2026-12-26T14:00:06+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "퇴직금 중간정산 했다면 '퇴직소득 세액정산' 챙기세요",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612240104i",
+      "published": "2026-12-26T14:00:04+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612251926i",
       "published": "2026-12-26T14:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "비싼 돈 주고 모셨는데 번번이…'찐팬' 찾아 나선 기업들 [김소연의 얼굴전략]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612240829g",
+      "published": "2026-12-26T13:00:01+09:00"
     },
     {
       "category": "경제·증시",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262815i",
       "published": "2026-12-26T07:37:13+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224147700017",
-      "published": "2026-12-26T06:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "BTS 공연 앞둔 인도네시아…'아미' 위해 비자 발급 절차 간소화",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122526117",
-      "published": "2026-12-25T22:04:20+09:00"
     }
   ]
 }
