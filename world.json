@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:08+09:00",
+ "updated": "2026-12-27T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,8 +9,14 @@
    "k": "경찰에 따르면 플로리다주 아파트에서 발생한 흉기 난동으로 어린 자녀 3명과 여성 1명이 사망했다고 합니다."
   },
   {
+   "s": "CNN",
+   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
+   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
+  },
+  {
    "s": "BBC",
-   "t": "Boxing Day sales off to steady start, early data suggests",
+   "t": "Boxing Day sales footfall down 11% year on year",
    "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
    "k": "초기 데이터에 따르면 박싱 데이 세일이 안정적으로 시작된 것으로 나타났습니다."
   },
@@ -34,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
   },
   {
    "s": "TASS",
@@ -55,12 +61,6 @@
    "t": "Abu Dhabi AI firm to expand into North American sports market",
    "u": "https://www.arabnews.com/sport/abu-dhabi-ai-firm-to-expand-into-north-american-sports-market-3017859",
    "k": "아부다비 AI 기업, 북미 스포츠 시장 진출 확대"
-  },
-  {
-   "s": "CNA",
-   "t": "Mount Alvernia Hospital investigating 'IT security incident'",
-   "u": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371",
-   "k": "마운트 알베르니아 병원, 'IT 보안 사고' 조사 중"
   },
   {
    "s": "Straits Times",
@@ -136,9 +136,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "u": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "k": "가족의 기대와 조건이 걸림돌이 되기 전까지는 19,000달러를 비과세로 증여하는 것이 간단해 보입니다."
+   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
   },
   {
    "s": "TASS",
