@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:26:02+09:00",
+  "updated": "2026-12-26T12:02:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,10 +47,24 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "삼성전자 주주에 돌려줄 돈 최대 75조라는데…개미들 '두근' [분석+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122630247",
+      "published": "2026-12-26T11:33:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "13년 만에 최악의 성적 낸 금…월가 \"내년 4500달러 회복\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262869i",
+      "published": "2026-12-26T10:00:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "새 상가 말고 돈으로 달라니…은마 재건축 덮친 '9000억 복병' [이슬기의 새집다오]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122383336",
       "published": "2026-12-26T10:00:00+09:00"
     },
     {
@@ -87,6 +101,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261226016600002",
       "published": "2026-12-26T08:54:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225041800003",
+      "published": "2026-12-26T08:05:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -188,17 +209,17 @@
     },
     {
       "category": "해외시장",
-      "title": "日, 반도체에 39조엔 투자…키옥시아·라피더스 밀어준다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524221",
-      "published": "2026-12-25T18:08:14+09:00"
-    },
-    {
-      "category": "해외시장",
       "title": "美의회 '대만 지위' NATO급 격상",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122524211",
       "published": "2026-12-25T18:08:08+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "日, 반도체에 39조엔 투자…키옥시아·라피더스 밀어준다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524221",
+      "published": "2026-12-25T18:08:00+09:00"
     },
     {
       "category": "해외시장",
@@ -304,27 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612252458i",
       "published": "2026-12-25T18:00:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122523891",
-      "published": "2026-12-25T17:59:49+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "쿠바, 전시체제로…美 군사행동 임박한 듯",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524401",
-      "published": "2026-12-25T17:58:36+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"대규모 무역전쟁\" 우려하더니…하루 만에 물러선 트럼프",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122524241",
-      "published": "2026-12-25T17:57:37+09:00"
     }
   ]
 }
