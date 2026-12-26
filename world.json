@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:38+09:00",
+ "updated": "2026-12-27T00:39+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -35,7 +35,8 @@
   {
    "s": "Guardian",
    "t": "If AI is so good, why is no one using it? | Eduardo Porter",
-   "u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+   "u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "k": "AI가 그렇게 뛰어나다면 왜 아무도 사용하지 않을까요? | 에두아르도 포터"
   },
   {
    "s": "MarketWatch",
@@ -72,6 +73,12 @@
    "t": "KPMG approves funding package for Australian business amid audit scandal",
    "u": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
    "k": "KPMG, 감사 스캔들 속에서 호주 사업부에 대한 자금 지원 패키지 승인"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Commission highlights insurance reform for 2027",
+   "u": "https://www.bangkokpost.com/business/general/3378744/commission-highlights-insurance-reform-for-2027",
+   "k": "유럽연합 집행위원회, 2027년 보험 개혁 강조"
   },
   {
    "s": "Euronews",
@@ -164,22 +171,16 @@
    "k": "혼다, 닛산 지분 소량 인수 검토"
   },
   {
+   "s": "Bangkok Post",
+   "t": "Highlighting Japan's role in the Thai economy",
+   "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
+   "k": "태국 경제에서 일본의 역할 강조"
+  },
+  {
    "s": "Euronews",
    "t": "Iberia cyberattack exposes passenger data in lost luggage system breach",
    "u": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
    "k": "이베리아항공, 분실 수하물 시스템 침해로 승객 정보 유출"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
-   "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
-   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
-   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
   }
  ]
 }
