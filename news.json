@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:08:01+09:00",
+  "updated": "2026-12-27T05:38:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -236,6 +236,13 @@
       "published": "2026-12-26T12:00:05+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "한 달 놓치면 또 1년 기다려야…180만개 불티난 '이 햄버거' [권용훈의 트렌드워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612241589i",
+      "published": "2026-12-26T12:00:03+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "하루 만에 96% 뛴 美 재생에너지 기업…무슨 일이",
       "source": "한국경제",
@@ -255,6 +262,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122630247",
       "published": "2026-12-26T11:33:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224156400030",
+      "published": "2026-12-26T11:18:25+09:00"
     },
     {
       "category": "해외시장",
@@ -311,20 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261226016600002",
       "published": "2026-12-26T08:54:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225041800003",
-      "published": "2026-12-26T08:05:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "머스크 넘어서겠다더니…세계 2위 中 로봇청소기의 추락",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612262829i",
-      "published": "2026-12-26T08:00:02+09:00"
     }
   ]
 }
