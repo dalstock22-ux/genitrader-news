@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T17:40+09:00",
+ "updated": "2026-12-26T17:53+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
-   "k": "AI가 예술 학위를 없앨 것이라고 두려워하신다면, 중국에서 일어나고 있는 일을 싫어하실 겁니다."
+   "k": "AI가 예술 학위를 없앨 것이라고 두려워한다면, 중국에서 일어나고 있는 일을 싫어할 것입니다."
   },
   {
    "s": "BBC",
@@ -18,25 +18,19 @@
    "s": "CNBC",
    "t": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
    "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-   "k": "마이애미의 중앙은행과 UBS에 대한 AI 공격? 한 은행이 내놓은 2027년에 대한 10가지 과감한 예측"
+   "k": "마이애미의 중앙은행과 UBS에 대한 AI 공격? 한 은행이 내놓은 2027년 관련 10가지 과감한 예측"
   },
   {
    "s": "CNBC",
    "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "u": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 자신의 최우선 과제가 될 것이라고 말합니다."
-  },
-  {
-   "s": "Guardian",
-   "t": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
-   "u": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-   "k": "2027년에도 영국 부동산 시장의 '두 개의 반' 이야기가 계속될 것으로 예상되는 이유"
+   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 사이버 보안을 가장 중요한 문제로 만들 것이라고 말합니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -90,7 +84,7 @@
    "s": "Buenos Aires Times",
    "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
    "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
-   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 사용하여 측근에게 보상을 주고 비판자에게 불이익을 주는 방법"
+   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
   },
   {
    "s": "SCMP",
@@ -114,7 +108,7 @@
    "s": "BBC",
    "t": "Demand for cash jumps in Canada after cyber-attack warning",
    "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-   "k": "사이버 공격 경고 후 캐나다에서 현금 수요 급증"
+   "k": "캐나다 은행들, 사이버 공격 경고 후 현금 부족 우려 완화 노력"
   },
   {
    "s": "BBC",
@@ -129,34 +123,28 @@
    "k": "AI가 사이버 공격을 가속화하고 있습니다. 전략이 익숙해 보입니다."
   },
   {
-   "s": "Guardian",
-   "t": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-   "u": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-   "k": "이번 가을, 경제적 압박 속에서 HMRC에 체납된 세금이 270억 파운드에 달했습니다."
-  },
-  {
    "s": "MarketWatch",
    "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간관계론'을 25달러에 사줘야 할까요?"
+   "k": "저는 인기가 없는 동료를 위한 비밀 산타입니다. 그에게 '인간 관계론'을 25달러에 사줘야 할까요?"
   },
   {
    "s": "TASS",
    "t": "Prices to buy release from Ukrainian draft offices skyrocket — security sources",
    "u": "https://tass.com/defense/2241447",
-   "k": "우크라이나 징병 사무소의 징집 면제 가격이 폭등 — 안보 소식통"
+   "k": "우크라이나 징병 사무소의 징집 면제 비용이 치솟다 — 안보 소식통"
   },
   {
    "s": "CNA",
    "t": "Too much cabbage, too few buyers: South Korea’s kimchi industry at a crossroads",
    "u": "https://www.channelnewsasia.com/east-asia/south-korea-kimchi-industry-cabbage-few-buyers-6733211",
-   "k": "배추는 너무 많고 구매자는 너무 적다: 기로에 선 한국의 김치 산업"
+   "k": "배추는 너무 많고 구매자는 너무 적은 상황: 기로에 선 한국 김치 산업"
   },
   {
    "s": "Straits Times",
    "t": "Negotiating higher pay, scrutinising work benefits and what Nvidia’s scandal means for investors",
    "u": "https://www.straitstimes.com/business/negotiating-higher-pay-scrutinising-work-benefits-and-what-nvidias-scandal-means-for-investors",
-   "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 어떤 의미인지 알아보세요."
+   "k": "더 높은 임금을 협상하고, 복리후생을 꼼꼼히 살펴보고, 엔비디아 스캔들이 투자자에게 미치는 영향"
   },
   {
    "s": "Bangkok Post",
@@ -181,6 +169,18 @@
    "t": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
    "u": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
    "k": "시타델 CEO의 기부금부터 사이버 공격까지: 이번 주 투자자들이 주목하는 5가지 수치"
+  },
+  {
+   "s": "Economic Times",
+   "t": "India's economic activity hits 13-mnth low in Nov",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms",
+   "k": "인도 경제 활동, 11월에 13개월 만에 최저치 기록"
+  },
+  {
+   "s": "CNN",
+   "t": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaE5VZ19pTEtXWnljTEpzSWlycmlRMkpqeGhyMkpGT1paVFd1M3NPY3lIcGhrTXpLVHlfQmJZaHM5M1MxcUNPQV9FTlp5djVyWGE5OFE3UWI4eUcwR0NWZEliQ285YU5OOFkzM1JnanZxNnQ1RzBpRGhRYVotTU1rY3lVSzlsTllaOUNZUm4xRGc0b2plUmE3ejgwaw?oc=5",
+   "k": "민주당, 법무부와 설전을 벌이며 에프스타인 사건 관련 소송이 크리스마스 이브까지 이어짐"
   }
  ]
 }
