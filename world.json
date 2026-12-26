@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:45+09:00",
+ "updated": "2026-12-27T05:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Abu Dhabi AI firm to expand into North American sports market",
-   "u": "https://www.arabnews.com/sport/abu-dhabi-ai-firm-to-expand-into-north-american-sports-market-3017859",
-   "k": "아부다비 AI 기업, 북미 스포츠 시장 진출 확대"
+   "t": "Drone strike toll in restive Chad gold region rises to eight: militia",
+   "u": "https://www.arabnews.com/world/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia-3017872",
+   "k": "차드 금광 지역에서 발생한 드론 공격으로 인한 사망자 수가 8명으로 증가: 민병대"
   },
   {
    "s": "Straits Times",
@@ -153,6 +153,12 @@
    "k": "이란, 호르무즈 해협에서 기뢰와 충돌한 유조선 화재 발생 발표"
   },
   {
+   "s": "Arab News",
+   "t": "Abu Dhabi AI firm to expand into North American sports market",
+   "u": "https://www.arabnews.com/sport/abu-dhabi-ai-firm-to-expand-into-north-american-sports-market-3017859",
+   "k": "아부다비 AI 기업, 북미 스포츠 시장 진출 확대"
+  },
+  {
    "s": "Straits Times",
    "t": "Honda weighs acquiring small stake in Nissan",
    "u": "https://www.straitstimes.com/business/honda-weighs-acquiring-small-stake-in-nissan",
@@ -175,12 +181,6 @@
    "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
    "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
-   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
-   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
   }
  ]
 }
