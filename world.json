@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T01:07+09:00",
+ "updated": "2026-12-27T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUl3QVQxRlotVTVTY0xJZE5Ma3NkY3FXRV90ZGtTaWZvaUs3NVd3cE14WmQxSVBWVFAxVi0tMnBURnFXbTlDZjZ5OU5peDVmd0YwbzNOS1pBakdORXVuSkJOM1lCdjQyRHd3U18xdGxpWUJDcW1uTnhfUm1iZG1LaTRldkJVWjg4a2lyMWxrSk5qUQ?oc=5",
-   "k": "FIFA 월드컵에서 근무하는 비자(Visa) 임원이 호텔에 10만 달러 상당의 보석 분실에 대한 보상을 요구했지만 호텔 측이 거절했다고 밝혔습니다."
+   "t": "Seven killed in heavy snowfall in Indian Kashmir",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03U2lOM1ZVVmFYcjNEZDcxX0E1QkJKMjhHMnI5Z1NBaVN0WXdLaTB6S1lLckc4VldiRGRhbG1GTDB5dTVrYU1TSHpOM182QmxSckRfLXlxRi1jQWRCZWJKRGs3VERSZnQ5a04zc0VyREdtcEpm?oc=5",
+   "k": "인도 카슈미르에서 폭설로 7명 사망"
   },
   {
    "s": "BBC",
@@ -25,12 +25,6 @@
    "t": "Buffett's children remain in control at Berkshire... for now",
    "u": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
    "k": "버핏의 자녀들은 현재까지 버크셔를 계속 경영하고 있습니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "u": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "k": "초기 에어비앤비 투자자인 릭 하이츠만(Rick Heitzmann)은 무기화된 AI가 2027년 사이버 보안을 가장 중요한 문제로 만들 것이라고 말합니다."
   },
   {
    "s": "Guardian",
@@ -181,6 +175,12 @@
    "t": "Highlighting Japan's role in the Thai economy",
    "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
    "k": "태국 경제에서 일본의 역할 강조"
+  },
+  {
+   "s": "Euronews",
+   "t": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+   "u": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
+   "k": "이베리아항공, 분실 수하물 시스템 침해로 승객 정보 유출"
   }
  ]
 }
