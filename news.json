@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:08:00+09:00",
+  "updated": "2026-12-27T11:02:15+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,27 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "\"가격 올려도 잘 팔린다\"…美 기업들의 인상 행렬에 Fed 비상",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273706i",
+      "published": "2026-12-27T10:22:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273664i",
+      "published": "2026-12-27T10:20:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "中, 내년 배터리·태양광 증설에 제동…K배터리 숨통 트이나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273692i",
+      "published": "2026-12-27T10:13:00+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
       "source": "연합뉴스",
@@ -68,6 +89,13 @@
       "published": "2026-12-27T09:20:10+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226044700002",
+      "published": "2026-12-27T09:00:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "\"외지인은 더 내라\"…日 관광지 '이중가격제' 확산",
       "source": "한국경제",
@@ -79,7 +107,7 @@
       "title": "버팀목 기준 1억 높여도…서울 전세 4건 중 1건만 '4억 이하'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122735077",
-      "published": "2026-12-27T07:46:11+09:00"
+      "published": "2026-12-27T07:46:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612262877i",
       "published": "2026-12-26T12:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 일가에 5억달러 베팅했던 '중동 큰손'…돌연 손 뗐다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612262875i",
-      "published": "2026-12-26T12:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "삼성전자 주주에 돌려줄 돈 최대 75조라는데…개미들 '두근' [분석+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122630247",
-      "published": "2026-12-26T11:33:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224156400030",
-      "published": "2026-12-26T11:18:25+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"10만엔짜리 가방에 11만엔 내라니…\" 日 여행객들 '당혹'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612262835i",
-      "published": "2026-12-26T11:00:01+09:00"
     }
   ]
 }
