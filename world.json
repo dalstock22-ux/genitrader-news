@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-28T03:08+09:00",
+ "updated": "2026-12-28T03:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5",
-   "k": "프랑스 래퍼 티아콜라의 카메룬 콘서트 전 압사 사고로 여러 명 사망"
-  },
-  {
-   "s": "CNN",
-   "t": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5",
-   "k": "에이젠코트, 반정부 시위에서 새로운 폭력 사태가 발발하자 '강경 대응'을 약속하다"
+   "t": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5",
+   "k": "젤렌스키 대통령, 우크라이나가 처음으로 자체 탄도미사일을 사용해 러시아 영토 내를 공격했다고 밝힘"
   },
   {
    "s": "BBC",
@@ -40,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "t": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "u": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "k": "주식 시장은 아직 바닥을 찍지 않았습니다. 그럼에도 불구하고 제가 매수하는 이유는 다음과 같습니다."
   },
   {
    "s": "TASS",
@@ -52,9 +46,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "‘US pressure on Cuba is causing enormous mental health crisis’",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-   "k": "'쿠바에 대한 미국의 압박이 심각한 정신 건강 위기를 초래하고 있습니다'"
+   "t": "Wartime budget leaves Iranian workers facing runaway inflation",
+   "u": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+   "k": "전시 예산으로 인해 이란 노동자들이 통제 불능의 인플레이션에 직면하다"
   },
   {
    "s": "Arab News",
@@ -112,9 +106,15 @@
   },
   {
    "s": "CNN",
-   "t": "1946 versus 2026… three presidents and a very different country",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmpvVUVTUmNoSlBfVG1INXdRNnVsZGVIZzVtN1VIRWotR2VaU3dicWJIZV9DLXFnNVlMZmk0cjFKNnpJa1hiaTZ1aGxPYjFBSE5EM2JaUEJOb3lmejV2QlJ2WFVhS3paMUlISUx6Zkh3MVBXMDY2QzlEMV9hNi1VM3F0SkxFYTBZMm1HdG9ROA?oc=5",
-   "k": "1946년과 2026년… 세 명의 대통령과 매우 다른 나라"
+   "t": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5",
+   "k": "프랑스 래퍼 티아콜라의 카메룬 콘서트 전 압사 사고로 여러 명 사망"
+  },
+  {
+   "s": "CNN",
+   "t": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5",
+   "k": "에이젠코트, 반정부 시위에서 새로운 폭력 사태가 발발하자 '강경 대응'을 약속하다"
   },
   {
    "s": "BBC",
@@ -136,21 +136,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "‘저는 풀타임으로 일합니다’: 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
-  },
-  {
-   "s": "TASS",
-   "t": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
-   "u": "https://tass.com/economy/2241633",
-   "k": "신임 유럽중앙은행 총재, 2월 EU 부채 위기 위험에 직면할 전망 — 신문 보도"
+   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
   },
   {
    "s": "Al Jazeera",
-   "t": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-   "k": "이란 전쟁이 호르무즈를 휩쓸면서 선원 사망 및 유출 사고가 증가하고 있습니다."
+   "t": "‘US pressure on Cuba is causing enormous mental health crisis’",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+   "k": "'쿠바에 대한 미국의 압박이 심각한 정신 건강 위기를 초래하고 있습니다'"
   },
   {
    "s": "Arab News",
@@ -181,6 +175,12 @@
    "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
    "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
    "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세와는 다른 양상을 보임"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
+   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
+   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
   }
  ]
 }
