@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:41+09:00",
+ "updated": "2026-12-28T02:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+  },
+  {
+   "s": "TASS",
+   "t": "Those who profit from Ukrainian conflict want it to continue — Slovak PM Fico",
+   "u": "https://tass.com/world/2241701",
+   "k": "우크라이나 분쟁으로 이익을 보는 사람들은 분쟁이 계속되기를 원한다 — 슬로바키아 피코 총리"
   },
   {
    "s": "Al Jazeera",
@@ -130,9 +136,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-   "u": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-   "k": "역사적으로 볼 때 2027년 주식시장이 다시 상승할 확률이 74.1%인 이유"
+   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "‘저는 풀타임으로 일합니다’: 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
+  },
+  {
+   "s": "TASS",
+   "t": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
+   "u": "https://tass.com/economy/2241633",
+   "k": "신임 유럽중앙은행 총재, 2월 EU 부채 위기 위험에 직면할 전망 — 신문 보도"
   },
   {
    "s": "Al Jazeera",
@@ -169,18 +181,6 @@
    "t": "Kazakhstan builds a new road link to strengthen China-Europe trade",
    "u": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
    "k": "카자흐스탄, 중국-유럽 무역 강화 를 위한 새로운 도로 연결망 건설"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
-   "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
-   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
-   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
   }
  ]
 }
