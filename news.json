@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:08:00+09:00",
+  "updated": "2026-12-28T05:08:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "1970년대부터 '핵잠' 원한 韓... 워싱턴은 '비확산 깨질라' 부정적[이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612284449i",
+      "published": "2026-12-28T04:47:49+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "호주는 어떻게 핵잠 받아냈나.. '인태지역 방어' 명분에 '비핵화' 약속 더했다[이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273998i",
+      "published": "2026-12-28T02:02:43+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "美 가치주, 성장주 26%P 앞섰다…닷컴버블 이후 최대 격차 [월가 업&다운]",
@@ -96,6 +110,13 @@
       "published": "2026-12-27T20:36:28+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122742861",
+      "published": "2026-12-27T20:35:54+09:00"
+    },
+    {
       "category": "부동산",
       "title": "코레일, 내일 출근 시간대 수도권 전철 13회 추가 운행",
       "source": "한국경제",
@@ -108,6 +129,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261227055000001",
       "published": "2026-12-27T19:03:13+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "해외에선 못 먹어 난리인데…한국선 7000곳 줄폐업",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122742877",
+      "published": "2026-12-27T18:55:45+09:00"
     },
     {
       "category": "경제·증시",
@@ -157,6 +185,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122741301",
       "published": "2026-12-27T17:21:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "비규제지역 '풍선효과'…군포 집값 상승률 1위",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122740681",
+      "published": "2026-12-27T17:19:37+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "1000가구 이상 대단지 91곳이지만…강남3구는 1200가구뿐",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741961",
+      "published": "2026-12-27T17:01:03+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612273692i",
       "published": "2026-12-27T10:13:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227016300030",
-      "published": "2026-12-27T09:31:55+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "송파구 재개발 신속행정…마천2구역 조합설립인가 사흘만에 처리",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227016100004",
-      "published": "2026-12-27T09:30:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "돌아온 '해리 포터', 크리스마스 이브 英 홀렸다...270만명 시청",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122736177",
-      "published": "2026-12-27T09:20:10+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226044700002",
-      "published": "2026-12-27T09:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"외지인은 더 내라\"…日 관광지 '이중가격제' 확산",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122735697",
-      "published": "2026-12-27T08:59:54+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "버팀목 기준 1억 높여도…서울 전세 4건 중 1건만 '4억 이하'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122735077",
-      "published": "2026-12-27T07:46:00+09:00"
     }
   ]
 }
