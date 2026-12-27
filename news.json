@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:08:04+09:00",
+  "updated": "2026-12-28T02:08:00+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,20 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "美 가치주, 성장주 26%P 앞섰다…닷컴버블 이후 최대 격차 [월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612284433i",
+      "published": "2026-12-28T00:40:44+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "MBK, 2년 전 890억 받았는데…골프존 매각 앞두고 또 중간배당",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612274412g",
+      "published": "2026-12-27T22:55:34+09:00"
+    },
+    {
       "category": "부동산",
       "title": "제니, 현금 200억 들여 매입하더니…용산에 6층 빌딩 올린다 [집코노미-핫!부동산]",
       "source": "한국경제",
@@ -73,6 +87,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612239146g",
       "published": "2026-12-27T21:00:16+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "LH, 수도권에 3만5000가구 내놓는다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122742841",
+      "published": "2026-12-27T20:36:28+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "코레일, 내일 출근 시간대 수도권 전철 13회 추가 운행",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612274362i",
+      "published": "2026-12-27T20:29:11+09:00"
     },
     {
       "category": "경제·증시",
@@ -108,6 +136,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122741561",
       "published": "2026-12-27T17:32:25+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "옷 벗고 땀 흘리는 재미에 푹 빠졌다…세계 곳곳서 인기 폭발",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741541",
+      "published": "2026-12-27T17:32:19+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 성인 하루는 32시간…\"멀티태스킹 일상화\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741551",
+      "published": "2026-12-27T17:32:13+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122735077",
       "published": "2026-12-27T07:46:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[마켓인사이트] 가시지 않는 美中 반도체 전운…코스피 향배는",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226031300008",
-      "published": "2026-12-27T06:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "10대 건설사 올해 아파트 공급, 목표치 ⅔ 그쳐…내년도 '흐림'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226047200003",
-      "published": "2026-12-27T05:55:20+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612263318i",
-      "published": "2026-12-26T23:29:04+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612251904i",
-      "published": "2026-12-26T22:00:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612241656i",
-      "published": "2026-12-26T20:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612263227i",
-      "published": "2026-12-26T19:01:38+09:00"
     }
   ]
 }
