@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-28T03:37+09:00",
+ "updated": "2026-12-28T04:07+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5",
+   "k": "프랑스 래퍼 티아콜라의 카메룬 콘서트 전 압사 사고로 여러 명 사망"
+  },
   {
    "s": "CNN",
    "t": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
@@ -58,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Israel central bank chief to step down, warns of economic challenges",
-   "u": "https://www.channelnewsasia.com/world/israel-central-bank-chief-step-down-6738501",
-   "k": "이스라엘 중앙은행 총재, 사임하며 경제적 어려움 경고"
+   "t": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "u": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541",
+   "k": "Axis Bank, 사이버 보안 사고를 감지했지만 운영에 미치는 영향은 없다고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -106,9 +112,9 @@
   },
   {
    "s": "CNN",
-   "t": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5",
-   "k": "프랑스 래퍼 티아콜라의 카메룬 콘서트 전 압사 사고로 여러 명 사망"
+   "t": "1946 versus 2026… three presidents and a very different country",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmpvVUVTUmNoSlBfVG1INXdRNnVsZGVIZzVtN1VIRWotR2VaU3dicWJIZV9DLXFnNVlMZmk0cjFKNnpJa1hiaTZ1aGxPYjFBSE5EM2JaUEJOb3lmejV2QlJ2WFVhS3paMUlISUx6Zkh3MVBXMDY2QzlEMV9hNi1VM3F0SkxFYTBZMm1HdG9ROA?oc=5",
+   "k": "1946년과 2026년… 세 명의 대통령과 매우 다른 나라"
   },
   {
    "s": "CNN",
@@ -154,9 +160,9 @@
   },
   {
    "s": "CNA",
-   "t": "Ukraine says Russian factory hit with domestic ballistic missile",
-   "u": "https://www.channelnewsasia.com/world/ukraine-hit-russian-factoryy-ballistic-missile-6738451",
-   "k": "우크라이나, 러시아 공장이 자국산 탄도미사일에 피격당했다고 밝혀"
+   "t": "Israel central bank chief to step down, warns of economic challenges",
+   "u": "https://www.channelnewsasia.com/world/israel-central-bank-chief-step-down-6738501",
+   "k": "이스라엘 중앙은행 총재, 사임하며 경제적 어려움 경고"
   },
   {
    "s": "Straits Times",
@@ -175,12 +181,6 @@
    "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
    "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
    "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세와는 다른 양상을 보임"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
-   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
-   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
   }
  ]
 }
