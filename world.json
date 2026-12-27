@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:37+09:00",
+ "updated": "2026-12-28T03:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "China attempts to exert control in waters east of Taiwan",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUJiRlYwZGJVeTF5VEduSDhkam1sSHFlRjRaaW5pbnN0dTlXbVlGSlpMbXZCRVpfSjg1S1VnR0JhYUlKeWF4RUR4SWZ3bG1Xb1U1ZHNPU1dPcEIxTTExOU9HMjJxZGRndGlsSnA3azR3VjNEbXRpUmFCZ1ctdy1sc3lLNE5Jc1lCd1hJTU9wQUZiMVFabUx1dHRYSjEwYkNzaXc?oc=5",
-   "k": "중국, 대만 동부 해역에 대한 통제력 행사 시도"
+   "t": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5",
+   "k": "에이젠코트, 반정부 시위에서 새로운 폭력 사태가 발발하자 '강경 대응'을 약속하다"
   },
   {
    "s": "BBC",
@@ -64,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Ukraine says Russian factory hit with domestic ballistic missile",
-   "u": "https://www.channelnewsasia.com/world/ukraine-hit-russian-factoryy-ballistic-missile-6738451",
-   "k": "우크라이나, 러시아 공장이 자국산 탄도미사일에 피격당했다고 밝혀"
+   "t": "Israel central bank chief to step down, warns of economic challenges",
+   "u": "https://www.channelnewsasia.com/world/israel-central-bank-chief-step-down-6738501",
+   "k": "이스라엘 중앙은행 총재, 사임하며 경제적 어려움 경고"
   },
   {
    "s": "Straits Times",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
-   "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
-   "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세와는 다른 양상을 보임"
+   "t": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+   "u": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+   "k": "영국이 보안 침해 사건이 사상 최다였던 한 해를 맞이한 가운데, 보다폰쓰리가 사이버 공격을 받았습니다."
   },
   {
    "s": "MercoPress",
@@ -115,12 +115,6 @@
    "t": "1946 versus 2026… three presidents and a very different country",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmpvVUVTUmNoSlBfVG1INXdRNnVsZGVIZzVtN1VIRWotR2VaU3dicWJIZV9DLXFnNVlMZmk0cjFKNnpJa1hiaTZ1aGxPYjFBSE5EM2JaUEJOb3lmejV2QlJ2WFVhS3paMUlISUx6Zkh3MVBXMDY2QzlEMV9hNi1VM3F0SkxFYTBZMm1HdG9ROA?oc=5",
    "k": "1946년과 2026년… 세 명의 대통령과 매우 다른 나라"
-  },
-  {
-   "s": "CNN",
-   "t": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5",
-   "k": "에이젠코트, 반정부 시위에서 새로운 폭력 사태가 발발하자 '강경 대응'을 약속하다"
   },
   {
    "s": "BBC",
@@ -166,9 +160,9 @@
   },
   {
    "s": "CNA",
-   "t": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
-   "u": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
-   "k": "싱가포르 Maybank, 사이버 침해 공격을 당함. 무단 자금 이체 227,000싱가포르달러(S$)가 감지됨"
+   "t": "Ukraine says Russian factory hit with domestic ballistic missile",
+   "u": "https://www.channelnewsasia.com/world/ukraine-hit-russian-factoryy-ballistic-missile-6738451",
+   "k": "우크라이나, 러시아 공장이 자국산 탄도미사일에 피격당했다고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -181,6 +175,12 @@
    "t": "Highlighting Japan's role in the Thai economy",
    "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
    "k": "태국 경제에서 일본의 역할 강조"
+  },
+  {
+   "s": "Euronews",
+   "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
+   "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+   "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세와는 다른 양상을 보임"
   }
  ]
 }
