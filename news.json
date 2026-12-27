@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:38:16+09:00",
+  "updated": "2026-12-27T23:08:04+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,34 @@
   },
   "items": [
     {
+      "category": "부동산",
+      "title": "제니, 현금 200억 들여 매입하더니…용산에 6층 빌딩 올린다 [집코노미-핫!부동산]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122743887",
+      "published": "2026-12-27T22:02:50+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227061700002",
+      "published": "2026-12-27T21:36:50+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "250억에 내놓은 건물 안 팔리더니…옥주현 덮친 '이자 폭탄' [집코노미-핫!부동산]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122743437",
+      "published": "2026-12-27T21:28:38+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "운전하다 \"안녕 벤츠\" 불렀더니…1억대 SUV에 생긴 변화 [신차털기]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612239146g",
+      "published": "2026-12-27T21:00:16+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
       "source": "연합뉴스",
@@ -62,10 +90,24 @@
     },
     {
       "category": "해외시장",
+      "title": "트럼프냐, 레이건이냐…쪼개지는 美 공화당",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741511",
+      "published": "2026-12-27T17:33:40+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "물가 때문에…글로벌 집값 4년째 내리막",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122741521",
       "published": "2026-12-27T17:33:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "중국이 작정하고 찍어내더니…138년 된 기업마저 매물로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741561",
+      "published": "2026-12-27T17:32:25+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612263227i",
       "published": "2026-12-26T19:01:38+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612236634g",
-      "published": "2026-12-26T18:49:35+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612262914i",
-      "published": "2026-12-26T18:00:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612241208i",
-      "published": "2026-12-26T18:00:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226044200002",
-      "published": "2026-12-26T17:46:30+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122411216",
-      "published": "2026-12-26T17:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "사냥꾼 전쟁터로 떠나자…러시아 불곰의 습격 시작됐다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122631647",
-      "published": "2026-12-26T16:52:07+09:00"
     }
   ]
 }
