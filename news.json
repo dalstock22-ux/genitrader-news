@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:02:14+09:00",
+  "updated": "2026-12-27T16:08:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "'5억' 들고 은퇴했는데…\"74세부터 잔고 0원\" 섬뜩한 경고",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122740207",
+      "published": "2026-12-27T15:48:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"24시간으론 부족해\"…하루 32시간 사는 미국인",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612274021i",
+      "published": "2026-12-27T15:40:17+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'농슬라' 대동, 법정관리 대신 ARS로 회생하나…'세계 3위' 印 기업·美 PEF 인수전에 참가",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273945i",
+      "published": "2026-12-27T15:10:56+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "고점 대비 34% 떨어졌는데…월가가 다시 주목하는 '이것'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273938i",
+      "published": "2026-12-27T14:47:50+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "강남 3구 내렸지만…도봉·노원 오르며 서울 아파트값 0.22% 상승",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122739087",
+      "published": "2026-12-27T14:13:15+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "보증금 12.5억 그대로인데…월세로 '연 1680만원' 더 낸다 [이송렬의 부동산한입]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122496166",
+      "published": "2026-12-27T13:00:02+09:00"
+    },
     {
       "category": "해외시장",
       "title": "\"기술 독립은 사치\"…中 전기차 공세에 닛산, 도요타·혼다와 손잡나",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122630907",
       "published": "2026-12-26T14:46:58+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612262983i",
-      "published": "2026-12-26T14:38:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"이번엔 제대로 했다\"…원작자 롤링도 반한 새 '해리포터'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122630837",
-      "published": "2026-12-26T14:17:41+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "3만원에 팔고 8000원에 다시 샀다…폭락장에 돌아온 임원들",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612241229i",
-      "published": "2026-12-26T14:07:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "﻿증여세 10%로 끝?… 가업승계 막차, 상속 때 다시 계산 [대륙아주의 세무전략]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612251909i",
-      "published": "2026-12-26T14:00:06+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "퇴직금 중간정산 했다면 '퇴직소득 세액정산' 챙기세요",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612240104i",
-      "published": "2026-12-26T14:00:04+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612251926i",
-      "published": "2026-12-26T14:00:02+09:00"
     }
   ]
 }
