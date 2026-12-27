@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:08+09:00",
+ "updated": "2026-12-27T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -45,12 +45,6 @@
    "k": "미국은 중국의 AI 칩 접근을 차단할 수 있을까?"
   },
   {
-   "s": "Arab News",
-   "t": "Drone strike toll in restive Chad gold region rises to eight: militia",
-   "u": "https://www.arabnews.com/world/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia-3017872",
-   "k": "차드 금광 지역에서 발생한 드론 공격으로 인한 사망자 수가 8명으로 증가: 민병대"
-  },
-  {
    "s": "CNA",
    "t": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
    "u": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
@@ -88,15 +82,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Know when to say no to your AI agent",
-   "u": "https://economictimes.indiatimes.com/ai/ai-insights/know-when-to-say-no-to-your-ai-agent-artificial-intelligence-in-2027-ai-personal-assistants-and-privacy-risks-jaspreet-bindra-aibeyond/articleshow/137073717.cms",
-   "k": "AI 에이전트에게 거절해야 할 때를 아세요"
+   "t": "Dominic seizes 70,000 gallons of oil headed to Cuba",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/articleshow/137074142.cms",
+   "k": "도미니카 공화국, 쿠바로 향하던 석유 70,000갤런 압수"
   },
   {
    "s": "CNN",
-   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
-   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
+   "t": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkoxWER4czM0SnBZZy1JX0Yxc2pkbjNGQ29MRGNlX19vN19MTXE0WnpyWDRNbTdWR2tsS2xtdl9TZ1BPVUJoUVcxbWtjMWhrUVlqdk1weld2UXVvS1g0QjhERm1HQm1OdzFLNVQ2b0hnV1pESkhScWlrZ1F0djVOSGU2d1VpRGRwVS1z?oc=5",
+   "k": "강력한 북동풍이 미국 북동부 전역에 폭우, 폭설, 강풍을 몰고 올 것으로 예상됩니다."
   },
   {
    "s": "CNN",
@@ -133,12 +127,6 @@
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "k": "이란, 호르무즈 해협에서 기뢰와 충돌한 유조선 화재 발생 발표"
   },
   {
    "s": "Straits Times",
@@ -178,9 +166,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Crypto exchange Coinbase suffers cyberattack",
-   "u": "https://economictimes.indiatimes.com/news/international/business/crypto-exchange-coinbase-says-hackers-stole-small-amount-of-corporate-cash-in-cyberattack/articleshow/137073379.cms",
-   "k": "암호화폐 거래소 코인베이스, 사이버 공격을 받다"
+   "t": "Know when to say no to your AI agent",
+   "u": "https://economictimes.indiatimes.com/ai/ai-insights/know-when-to-say-no-to-your-ai-agent-artificial-intelligence-in-2027-ai-personal-assistants-and-privacy-risks-jaspreet-bindra-aibeyond/articleshow/137073717.cms",
+   "k": "AI 에이전트에게 거절해야 할 때를 아세요"
+  },
+  {
+   "s": "CNN",
+   "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
+   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
+  },
+  {
+   "s": "CNBC",
+   "t": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+   "k": "마이애미의 중앙은행과 UBS에 대한 AI 공격? 한 은행이 내놓은 2027년 관련 10가지 과감한 예측"
   }
  ]
 }
