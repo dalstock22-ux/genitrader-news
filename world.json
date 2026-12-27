@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:07+09:00",
+ "updated": "2026-12-28T02:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,15 +10,15 @@
   },
   {
    "s": "CNN",
-   "t": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5",
-   "k": "에이젠코트, 반정부 시위에서 새로운 폭력 사태가 발발하자 '강경 대응'을 약속하다"
+   "t": "China attempts to exert control in waters east of Taiwan",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUJiRlYwZGJVeTF5VEduSDhkam1sSHFlRjRaaW5pbnN0dTlXbVlGSlpMbXZCRVpfSjg1S1VnR0JhYUlKeWF4RUR4SWZ3bG1Xb1U1ZHNPU1dPcEIxTTExOU9HMjJxZGRndGlsSnA3azR3VjNEbXRpUmFCZ1ctdy1sc3lLNE5Jc1lCd1hJTU9wQUZiMVFabUx1dHRYSjEwYkNzaXc?oc=5",
+   "k": "중국, 대만 동부 해역에 대한 통제력 행사 시도"
   },
   {
    "s": "BBC",
-   "t": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-   "k": "'매우 혼잡할 것으로' 예상되는 열차 서비스로 인해 승객들에게 여행 자제 요청"
+   "t": "Historic Paris BHV department store closes after 170 years",
+   "u": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+   "k": "170년 역사의 파리 BHV 백화점 폐점"
   },
   {
    "s": "BBC",
@@ -117,10 +117,16 @@
    "k": "1946년과 2026년… 세 명의 대통령과 매우 다른 나라"
   },
   {
+   "s": "CNN",
+   "t": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5",
+   "k": "에이젠코트, 반정부 시위에서 새로운 폭력 사태가 발발하자 '강경 대응'을 약속하다"
+  },
+  {
    "s": "BBC",
-   "t": "Boxing Day sales footfall down 11% year on year",
-   "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
-   "k": "초기 데이터에 따르면 박싱 데이 세일이 안정적으로 시작된 것으로 나타났습니다."
+   "t": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+   "k": "'매우 혼잡할 것으로' 예상되는 열차 서비스로 인해 승객들에게 여행 자제 요청"
   },
   {
    "s": "CNBC",
@@ -175,12 +181,6 @@
    "t": "Highlighting Japan's role in the Thai economy",
    "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
    "k": "태국 경제에서 일본의 역할 강조"
-  },
-  {
-   "s": "Euronews",
-   "t": "Kazakhstan builds a new road link to strengthen China-Europe trade",
-   "u": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
-   "k": "카자흐스탄, 중국-유럽 무역 강화 를 위한 새로운 도로 연결망 건설"
   }
  ]
 }
