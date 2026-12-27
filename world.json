@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:38+09:00",
+ "updated": "2026-12-27T09:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -37,12 +37,6 @@
    "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
    "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 쓰는 것이 정당하다고 생각할까요?"
-  },
-  {
-   "s": "TASS",
-   "t": "Ukraine’s public debt reaches $247 billion by late December",
-   "u": "https://tass.com/world/2241459",
-   "k": "우크라이나의 공공 부채, 12월 말 기준 2,470억 달러에 달해"
   },
   {
    "s": "Al Jazeera",
@@ -148,9 +142,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "A to Z of investing: Know your stock market lingo before diving in",
-   "u": "https://www.straitstimes.com/business/a-to-z-of-investing-know-your-stock-market-lingo-before-diving-in1",
-   "k": "투자 A부터 Z까지: 투자에 뛰어들기 전에 주식 시장 용어를 알아두세요"
+   "t": "Blending business and creativity: She left a stable marketing job to set up an art studio",
+   "u": "https://www.straitstimes.com/business/invest/blending-business-and-creativity-she-left-a-stable-marketing-job-to-set-up-an-art-studio",
+   "k": "비즈니스와 창의성의 결합: 안정적인 마케팅 직장을 그만두고 아트 스튜디오를 설립한 여성"
   },
   {
    "s": "Bangkok Post",
@@ -181,6 +175,12 @@
    "t": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
    "u": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
    "k": "시타델 CEO의 기부금부터 사이버 공격까지: 이번 주 투자자들이 주목하는 5가지 수치"
+  },
+  {
+   "s": "Economic Times",
+   "t": "From waitress tips to $1 billion in philanthropy",
+   "u": "https://economictimes.indiatimes.com/world/money/jeff-bezos-ex-wife-mackenzie-scott-once-worried-about-paying-rent-with-waitress-tips-now-shes-given-1-billion-to-feed-hungry-americans/articleshow/137064138.cms",
+   "k": "웨이트리스의 팁에서 10억 달러의 자선 기부까지"
   }
  ]
 }
