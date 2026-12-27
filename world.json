@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:08+09:00",
+ "updated": "2026-12-27T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -52,9 +52,8 @@
   },
   {
    "s": "Arab News",
-   "t": "UAE, India lead destinations for Saudi non-oil exports in November",
-   "u": "https://www.arabnews.com/business/uae-india-lead-destinations-for-saudi-non-oil-exports-in-november-3017904",
-   "k": "11월 사우디아라비아의 비석유 수출 주요 목적지, UAE와 인도"
+   "t": "Kuwait’s bank claims on private sector rise 6.7% to $175bn in November",
+   "u": "https://www.arabnews.com/business/kuwaits-bank-claims-on-private-sector-rise-67-to-175bn-in-november-3017905"
   },
   {
    "s": "CNA",
@@ -64,9 +63,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "From playground to portfolio: Inside South Korea’s Pokemon card frenzy",
-   "u": "https://www.straitstimes.com/business/from-playground-to-portfolio-inside-south-koreas-pokemon-card-frenzy",
-   "k": "놀이터에서 포트폴리오로: 한국의 포켓몬 카드 열풍 속으로"
+   "t": "How can smaller companies on SGX tap the Value Unlock Programme and grow?",
+   "u": "https://www.straitstimes.com/business/companies-markets/how-can-smaller-companies-on-sgx-tap-the-value-unlock-programme-and-grow"
   },
   {
    "s": "Bangkok Post",
@@ -100,21 +98,14 @@
   },
   {
    "s": "Economic Times",
-   "t": "India's oil & gas sector: The big risks still exist",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/articleshow/137076604.cms",
-   "k": "인도의 석유 및 가스 부문: 여전히 존재하는 큰 위험 요소"
+   "t": "Realme row puts 17,000 jobs, Rs 8,000 cr at risk",
+   "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/realme-flip-flop-leaves-indian-super-agents-uncertain-over-rs-8000-crore-investments-17000-jobs-aimra/articleshow/137079290.cms"
   },
   {
    "s": "CNN",
    "t": "How the Gulf’s big bet on Trump turned into a costly gamble",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91eWdrZThOMWRmUlc3VkdyNEVObTBWaWd2ZUVrbW5TUnVxQk9jc3R5TGp4RmNnNGJtdElsUWRxb20tTVJjYlVMbDhsM1VFX0ZFdU53eFVFVmRtalRNSVVTOHhoNTF1akN1cmhNWVFvcWllc2FYa1Fv?oc=5",
    "k": "걸프 지역의 트럼프에 대한 큰 베팅이 값비싼 도박이 된 이유"
-  },
-  {
-   "s": "CNN",
-   "t": "Israel protest turns violent as new prime minister warns against incitement",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVvSHhxdnVvZ05BMFp1M2FSQVQ1Rzk3TnlyS19SM0xfTmVxZlJ1cm9sU25aV2VaTG12V25KaTh3OTFLR2cxVE9sSTZidTN1NXRkLUU1cGRRYmprYVBWTWtPNzdsUkxDeVpua1ZCY0FzWHlfUHdWZXBZay1VM1N3VUI2NjV0cmZHZDNLMzhB?oc=5",
-   "k": "이스라엘 시위가 폭력 사태로 번지자 신임 총리가 선동에 대한 경고를 발령했습니다."
   },
   {
    "s": "BBC",
@@ -154,9 +145,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia explores a homegrown future for battery technology",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-explores-a-homegrown-future-for-battery-technology-3016686",
-   "k": "사우디아라비아, 배터리 기술의 자국산 미래 모색"
+   "t": "UAE, India lead destinations for Saudi non-oil exports in November",
+   "u": "https://www.arabnews.com/business/uae-india-lead-destinations-for-saudi-non-oil-exports-in-november-3017904",
+   "k": "11월 사우디아라비아의 비석유 수출 주요 목적지, UAE와 인도"
   },
   {
    "s": "CNA",
@@ -166,9 +157,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "u": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
-   "k": "삼성과의 경쟁이 치열해지면서 SK하이닉스가 HBM4E 칩 생산 시작"
+   "t": "From playground to portfolio: Inside South Korea’s Pokemon card frenzy",
+   "u": "https://www.straitstimes.com/business/from-playground-to-portfolio-inside-south-koreas-pokemon-card-frenzy",
+   "k": "놀이터에서 포트폴리오로: 한국의 포켓몬 카드 열풍 속으로"
   },
   {
    "s": "Bangkok Post",
@@ -181,6 +172,12 @@
    "t": "Iberia cyberattack exposes passenger data in lost luggage system breach",
    "u": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
    "k": "이베리아항공, 분실 수하물 시스템 침해로 승객 정보 유출"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
+   "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
   }
  ]
 }
