@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:08+09:00",
+ "updated": "2026-12-27T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "u": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "k": "미 해군 군함이 쿠바 해안에서 포착되면서 공격에 대한 우려가 커지고 있습니다."
+   "t": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+   "u": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+   "k": "중국의 유사 자동차가 서방 자동차 제조업체들을 양면전으로 내몰고 있습니다."
   },
   {
    "s": "Guardian",
@@ -40,9 +40,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 쓰는 것이 정당하다고 생각할까요?"
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
+  },
+  {
+   "s": "TASS",
+   "t": "Austrians paying price for government’s energy short-sightedness — Russian ambassador",
+   "u": "https://tass.com/politics/2241601",
+   "k": "오스트리아 국민이 정부의 단기적인 에너지 정책으로 인한 대가를 치르고 있다 — 러시아 대사"
   },
   {
    "s": "Al Jazeera",
@@ -100,6 +106,12 @@
   },
   {
    "s": "CNN",
+   "t": "Japan’s yakuza are dying out. What replaces them could be far scarier",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oNU40MjNUWS0tdWh5cjhXOFJRZHBYRHI3N0JzaDJDZjgyWWdLNWNFOXpnbEViNERLYnhweEsxN2NDUGlfbE93d1drREVGN1B5X3BxMURLQlZrYnl0bTJ5cGxxbVpMSHJKUXQ3SU5Ldm5ua2VxZEVOT1IzVWI?oc=5",
+   "k": "일본의 야쿠자가 사라지고 있습니다. 그들을 대체할 존재는 훨씬 더 무서울 수 있습니다."
+  },
+  {
+   "s": "CNN",
    "t": "US flexes military muscle amid talk of potential Cuba attack",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
    "k": "쿠바 공격 가능성에 대한 논의가 이어지는 가운데 미국이 군사력을 과시하다"
@@ -118,9 +130,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Buffett's children remain in control at Berkshire... for now",
-   "u": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-   "k": "버핏의 자녀들은 현재까지 버크셔를 계속 경영하고 있습니다."
+   "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "u": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "k": "미 해군 군함이 쿠바 해안에서 포착되면서 공격에 대한 우려가 커지고 있습니다."
   },
   {
    "s": "Guardian",
@@ -130,15 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Can the US block China’s access to AI chips?",
-   "u": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-   "k": "미국은 중국의 AI 칩 접근을 차단할 수 있을까?"
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 쓰는 것이 정당하다고 생각할까요?"
   },
   {
    "s": "Straits Times",
@@ -175,12 +181,6 @@
    "t": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
    "u": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
    "k": "시타델 CEO의 기부금부터 사이버 공격까지: 이번 주 투자자들이 주목하는 5가지 수치"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Know when to say no to your AI agent",
-   "u": "https://economictimes.indiatimes.com/ai/ai-insights/know-when-to-say-no-to-your-ai-agent-artificial-intelligence-in-2027-ai-personal-assistants-and-privacy-risks-jaspreet-bindra-aibeyond/articleshow/137073717.cms",
-   "k": "AI 에이전트에게 거절해야 할 때를 아세요"
   }
  ]
 }
