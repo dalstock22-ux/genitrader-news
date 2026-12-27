@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-27T21:08+09:00",
+ "updated": "2026-12-27T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "1946 versus 2026… three presidents and a very different country",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmpvVUVTUmNoSlBfVG1INXdRNnVsZGVIZzVtN1VIRWotR2VaU3dicWJIZV9DLXFnNVlMZmk0cjFKNnpJa1hiaTZ1aGxPYjFBSE5EM2JaUEJOb3lmejV2QlJ2WFVhS3paMUlISUx6Zkh3MVBXMDY2QzlEMV9hNi1VM3F0SkxFYTBZMm1HdG9ROA?oc=5",
-   "k": "1946년과 2026년… 세 명의 대통령과 매우 다른 나라"
-  },
   {
    "s": "BBC",
    "t": "Boxing Day sales footfall down 11% year on year",
@@ -39,6 +33,12 @@
    "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
+   "s": "TASS",
+   "t": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
+   "u": "https://tass.com/economy/2241633",
+   "k": "신임 유럽중앙은행 총재, 2월 EU 부채 위기 위험에 직면할 전망 — 신문 보도"
+  },
+  {
    "s": "Al Jazeera",
    "t": "Serbia heads to presidential polls in shadow of deadly factory blasts",
    "u": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
@@ -61,12 +61,6 @@
    "t": "How can smaller companies on SGX tap the Value Unlock Programme and grow?",
    "u": "https://www.straitstimes.com/business/companies-markets/how-can-smaller-companies-on-sgx-tap-the-value-unlock-programme-and-grow",
    "k": "SGX에 상장된 소규모 기업은 어떻게 가치 실현 프로그램을 활용하고 성장할 수 있나요?"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Commission highlights insurance reform for 2027",
-   "u": "https://www.bangkokpost.com/business/general/3378744/commission-highlights-insurance-reform-for-2027",
-   "k": "유럽연합 집행위원회, 2027년 보험 개혁 강조"
   },
   {
    "s": "Euronews",
@@ -94,15 +88,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Saraswat Bank goes offline after cyber incident",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/cyber-scare-at-saraswat-bank-mumbai-based-lender-suspends-mobile-internet-banking-and-website/articleshow/137081014.cms",
-   "k": "사라스왓 은행, 사이버 사고로 오프라인 전환"
-  },
-  {
-   "s": "CNN",
-   "t": "Laid off at the holidays: How the hemp ban has closed businesses and left thousands without a job",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vbXZKU0h2WV9NbkpuWGVqRVNidldBOVVURHd5am1nbVkwUnNrOU04M2ZNSUNjZUtRQ2VfTldOSWRHVHBYN1diMkZDcldzeXdxYVZMNUdMaTNPR2hXNVFVUkgwX2RFeVd2UGFybGkxNlRPdw?oc=5",
-   "k": "연휴에 해고당함: 헴프 금지 조치로 인해 사업체가 문을 닫고 수천 명이 일자리를 잃은 사연"
+   "t": "Japan's SMFG set to acquire India's Yes Bank",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-set-to-acquire-indias-yes-bank-in-rs-74000-crore-deal/articleshow/137081130.cms"
   },
   {
    "s": "BBC",
@@ -135,6 +122,12 @@
    "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 쓰는 것이 정당하다고 생각할까요?"
   },
   {
+   "s": "TASS",
+   "t": "Kiev, four Ukraine’s regions experience power outages due to damage to energy sites",
+   "u": "https://tass.com/emergencies/2241629",
+   "k": "키예프, 우크라이나 4개 지역에서 에너지 시설 피해로 인한 정전 발생"
+  },
+  {
    "s": "Arab News",
    "t": "US stock trading through Saudi firms rises 26% to $72.5bn in Q3",
    "u": "https://www.arabnews.com/business/us-stock-trading-through-saudi-firms-rises-26-to-725bn-in-q3-3017917",
@@ -151,12 +144,6 @@
    "t": "From playground to portfolio: Inside South Korea’s Pokemon card frenzy",
    "u": "https://www.straitstimes.com/business/from-playground-to-portfolio-inside-south-koreas-pokemon-card-frenzy",
    "k": "놀이터에서 포트폴리오로: 한국의 포켓몬 카드 열풍 속으로"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Highlighting Japan's role in the Thai economy",
-   "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
-   "k": "태국 경제에서 일본의 역할 강조"
   },
   {
    "s": "Euronews",
@@ -181,6 +168,18 @@
    "t": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
    "u": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
    "k": "보고서에 따르면, 중국 GLP-1 시장 점유율을 위한 글로벌 경쟁이 2027년에 치열해질 전망입니다."
+  },
+  {
+   "s": "Economic Times",
+   "t": "India's oil & gas sector: The big risks still exist",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/articleshow/137076604.cms",
+   "k": "인도의 석유 및 가스 부문: 여전히 존재하는 큰 위험 요소"
+  },
+  {
+   "s": "CNBC",
+   "t": "Buffett's children remain in control at Berkshire... for now",
+   "u": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+   "k": "버핏의 자녀들은 현재까지 버크셔를 계속 경영하고 있습니다."
   }
  ]
 }
