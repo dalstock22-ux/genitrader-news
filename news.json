@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:08:01+09:00",
+  "updated": "2026-12-27T18:11:24+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,41 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "무협 \"내년 1분기도 수출 호조 이어질 것\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741211",
+      "published": "2026-12-27T17:36:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "물가 때문에…글로벌 집값 4년째 내리막",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741521",
+      "published": "2026-12-27T17:33:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741301",
+      "published": "2026-12-27T17:21:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741881",
+      "published": "2026-12-27T17:00:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"메타 직원 최대 60% 줄이고 AI로 대체\"…저커버그, 내부 반발에 결국 후퇴",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612274054i",
+      "published": "2026-12-27T16:15:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "'5억' 들고 은퇴했는데…\"74세부터 잔고 0원\" 섬뜩한 경고",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122740207",
@@ -79,7 +114,7 @@
       "title": "강남 3구 내렸지만…도봉·노원 오르며 서울 아파트값 0.22% 상승",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122739087",
-      "published": "2026-12-27T14:13:15+09:00"
+      "published": "2026-12-27T14:13:00+09:00"
     },
     {
       "category": "부동산",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612240704g",
       "published": "2026-12-26T16:00:02+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "집주인에게 잔금을 빌리는 거래, 계약서와 세금을 함께 살펴야 한다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612176794i",
-      "published": "2026-12-26T16:00:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "자진 상폐→주가 194% 폭등…이코노미스트가 뽑은 '올해의 CEO'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612263100i",
-      "published": "2026-12-26T15:45:05+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "삼전닉스 반등만 기다렸는데…레버리지 개미들 '날벼락' [이수의 ETF줌인]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122493436",
-      "published": "2026-12-26T15:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226035700001",
-      "published": "2026-12-26T14:49:11+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "세종 이전 발표했는데…의외의 수혜지로 '이곳' 들썩인다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122630907",
-      "published": "2026-12-26T14:46:58+09:00"
     }
   ]
 }
