@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:54+09:00",
+ "updated": "2026-12-27T11:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "Boxing Day sales footfall down 11% year on year",
    "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
-   "k": "박싱 데이 매출 방문객 수 전년 대비 11% 감소"
+   "k": "초기 데이터에 따르면 박싱 데이 세일이 안정적으로 시작된 것으로 나타났습니다."
   },
   {
    "s": "BBC",
@@ -28,33 +28,33 @@
   },
   {
    "s": "Guardian",
-   "t": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-   "u": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
-   "k": "마약은 영국 경제에 부담이 됩니다. 정치인들은 이 문제를 정면으로 다뤄야 합니다."
+   "t": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "k": "AI가 그렇게 뛰어나다면 왜 아무도 사용하지 않을까요? | 에두아르도 포터"
   },
   {
    "s": "MarketWatch",
    "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?"
+   "k": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 쓰는 것이 정당하다고 생각할까요?"
   },
   {
    "s": "Al Jazeera",
    "t": "Can the US block China’s access to AI chips?",
    "u": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-   "k": "미국이 중국의 AI 칩 접근을 차단할 수 있을까?"
+   "k": "미국은 중국의 AI 칩 접근을 차단할 수 있을까?"
   },
   {
    "s": "Arab News",
    "t": "Drone strike toll in restive Chad gold region rises to eight: militia",
    "u": "https://www.arabnews.com/world/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia-3017872",
-   "k": "차드 금광 지역의 드론 공격 사망자 수가 8명으로 증가: 민병대"
+   "k": "차드 금광 지역에서 발생한 드론 공격으로 인한 사망자 수가 8명으로 증가: 민병대"
   },
   {
    "s": "CNA",
    "t": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
    "u": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
-   "k": "삼성과의 경쟁이 치열해지면서 SK하이닉스가 HBM4E 칩 생산 시작"
+   "k": "삼성과의 경쟁이 치열해지면서 SK하이닉스가 HBM4E 칩 생산 개시"
   },
   {
    "s": "Bangkok Post",
@@ -66,7 +66,7 @@
    "s": "Euronews",
    "t": "Kazakhstan builds a new road link to strengthen China-Europe trade",
    "u": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
-   "k": "카자흐스탄, 중국-유럽 무역 강화하기 위해 새로운 도로 연결망 건설"
+   "k": "카자흐스탄, 중국-유럽 무역 강화 를 위한 새로운 도로 연결망 건설"
   },
   {
    "s": "MercoPress",
@@ -78,7 +78,7 @@
    "s": "Buenos Aires Times",
    "t": "Milei predicts 'inevitable end' to inflation in Argentina",
    "u": "https://www.batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml",
-   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '불가피한 종식'을 예측"
+   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '피할 수 없는 종말'을 예측하다"
   },
   {
    "s": "SCMP",
@@ -96,19 +96,19 @@
    "s": "CNN",
    "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
-   "k": "사우디아라비아, 리야드 지역에서 요격된 후티 반군의 미사일로 여성 2명 사망했다고 밝혀"
+   "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
   },
   {
    "s": "CNN",
    "t": "US flexes military muscle amid talk of potential Cuba attack",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
-   "k": "쿠바 공격 가능성에 대한 논의 속에서 미국이 군사력을 과시하다"
+   "k": "쿠바 공격 가능성에 대한 논의가 이어지는 가운데 미국이 군사력을 과시하다"
   },
   {
    "s": "BBC",
    "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
    "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
-   "k": "라벨을 그대로 두고 바로 판매하세요 - 원하지 않는 크리스마스 선물로 돈을 버는 방법"
+   "k": "라벨을 보관하고 바로 판매하세요 - 원하지 않는 크리스마스 선물로 수익을 올리는 방법"
   },
   {
    "s": "BBC",
@@ -124,21 +124,21 @@
   },
   {
    "s": "Guardian",
-   "t": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-   "u": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-   "k": "설문조사 결과, 영국과 웨일스의 67,000가구 신축이 상수도 시설 개선 지연으로 인해 지연되고 있는 것으로 나타났습니다."
+   "t": "Western public opinion towards AI defined by distrust, survey finds",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "k": "설문조사 결과, 서구권 여론은 AI에 대해 불신으로 정의됨"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Al Jazeera",
    "t": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "k": "이란, 호르무즈 해협에서 기뢰와 충돌한 유조선 화재 발생했다고 밝혀"
+   "k": "이란, 호르무즈 해협에서 기뢰와 충돌한 유조선 화재 발생 발표"
   },
   {
    "s": "Straits Times",
@@ -168,7 +168,7 @@
    "s": "Buenos Aires Times",
    "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
    "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
-   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 사용하여 측근에게 보상을 주고 비판자에게 불이익을 주는 방법"
+   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
   },
   {
    "s": "SCMP",
@@ -180,7 +180,7 @@
    "s": "Economic Times",
    "t": "Govt weighs raw hair export curbs amid shortages",
    "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-weighs-raw-hair-export-curbs-amid-shortages/articleshow/137068981.cms",
-   "k": "정부, 부족 사태 속 원모발 수출 제한 검토"
+   "k": "정부, 원모발 부족 사태 속 원모발 수출 제한 검토"
   }
  ]
 }
