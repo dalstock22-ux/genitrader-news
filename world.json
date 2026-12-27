@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:07+09:00",
+ "updated": "2026-12-27T18:30+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,8 @@
   },
   {
    "s": "CNN",
-   "t": "Israel kills Hezbollah military chief in first major attack since Eisenkot took office",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
-   "k": "이스라엘, 6월 이후 베이루트 인근에서 처음으로 헤즈볼라 군사 수장을 겨냥했다고 밝혀"
+   "t": "Israel protest turns violent as new prime minister warns against incitement",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVvSHhxdnVvZ05BMFp1M2FSQVQ1Rzk3TnlyS19SM0xfTmVxZlJ1cm9sU25aV2VaTG12V25KaTh3OTFLR2cxVE9sSTZidTN1NXRkLUU1cGRRYmprYVBWTWtPNzdsUkxDeVpua1ZCY0FzWHlfUHdWZXBZay1VM1N3VUI2NjV0cmZHZDNLMzhB?oc=5"
   },
   {
    "s": "BBC",
@@ -46,15 +45,19 @@
   },
   {
    "s": "TASS",
-   "t": "Kiev, four Ukraine’s regions experience power outages due to damage to energy sites",
-   "u": "https://tass.com/emergencies/2241629",
-   "k": "키예프, 우크라이나 4개 지역에서 에너지 시설 피해로 인한 정전 발생"
+   "t": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
+   "u": "https://tass.com/economy/2241633"
   },
   {
    "s": "Al Jazeera",
    "t": "Serbia heads to presidential polls in shadow of deadly factory blasts",
    "u": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
    "k": "세르비아, 치명적인 공장 폭발 사고의 여파 속에서 대통령 선거 실시"
+  },
+  {
+   "s": "Arab News",
+   "t": "Saudi Arabia explores a homegrown future for battery technology",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-explores-a-homegrown-future-for-battery-technology-3016686"
   },
   {
    "s": "CNA",
@@ -112,9 +115,9 @@
   },
   {
    "s": "CNN",
-   "t": "US flexes military muscle amid talk of potential Cuba attack",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
-   "k": "쿠바 공격 가능성에 대한 논의가 이어지는 가운데 미국이 군사력을 과시하다"
+   "t": "Israel kills Hezbollah military chief in first major attack since Eisenkot took office",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
+   "k": "이스라엘, 6월 이후 베이루트 인근에서 처음으로 헤즈볼라 군사 수장을 겨냥했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -148,9 +151,9 @@
   },
   {
    "s": "TASS",
-   "t": "Austrians paying price for government’s energy short-sightedness — Russian ambassador",
-   "u": "https://tass.com/politics/2241601",
-   "k": "오스트리아 국민이 정부의 단기적인 에너지 정책으로 인한 대가를 치르고 있다 — 러시아 대사"
+   "t": "Kiev, four Ukraine’s regions experience power outages due to damage to energy sites",
+   "u": "https://tass.com/emergencies/2241629",
+   "k": "키예프, 우크라이나 4개 지역에서 에너지 시설 피해로 인한 정전 발생"
   },
   {
    "s": "CNA",
@@ -175,12 +178,6 @@
    "t": "Iberia cyberattack exposes passenger data in lost luggage system breach",
    "u": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
    "k": "이베리아항공, 분실 수하물 시스템 침해로 승객 정보 유출"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
-   "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
   }
  ]
 }
