@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:08+09:00",
+ "updated": "2026-12-27T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -52,9 +52,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Abu Dhabi’s non-oil port trade jumps 36% to $13.87bn",
-   "u": "https://www.arabnews.com/business/abu-dhabis-non-oil-port-trade-jumps-36-to-1387bn-3017916",
-   "k": "아부다비의 비석유 항만 무역, 36% 증가한 138억 7천만 달러 기록"
+   "t": "US stock trading through Saudi firms rises 26% to $72.5bn in Q3",
+   "u": "https://www.arabnews.com/business/us-stock-trading-through-saudi-firms-rises-26-to-725bn-in-q3-3017917",
+   "k": "사우디아라비아 기업을 통한 미국 주식 거래액, 3분기에 26% 증가한 725억 달러 기록"
   },
   {
    "s": "CNA",
@@ -67,12 +67,6 @@
    "t": "How can smaller companies on SGX tap the Value Unlock Programme and grow?",
    "u": "https://www.straitstimes.com/business/companies-markets/how-can-smaller-companies-on-sgx-tap-the-value-unlock-programme-and-grow",
    "k": "SGX에 상장된 소규모 기업은 어떻게 가치 실현 프로그램을 활용하고 성장할 수 있나요?"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Commission highlights insurance reform for 2027",
-   "u": "https://www.bangkokpost.com/business/general/3378744/commission-highlights-insurance-reform-for-2027",
-   "k": "유럽연합 집행위원회, 2027년 보험 개혁 강조"
   },
   {
    "s": "Euronews",
@@ -148,9 +142,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Kuwait’s bank claims on private sector rise 6.7% to $175bn in November",
-   "u": "https://www.arabnews.com/business/kuwaits-bank-claims-on-private-sector-rise-67-to-175bn-in-november-3017905",
-   "k": "쿠웨이트 은행의 민간 부문 대출, 11월 6.7% 증가해 1,750억 달러 기록"
+   "t": "Abu Dhabi’s non-oil port trade jumps 36% to $13.87bn",
+   "u": "https://www.arabnews.com/business/abu-dhabis-non-oil-port-trade-jumps-36-to-1387bn-3017916",
+   "k": "아부다비의 비석유 항만 무역, 36% 증가한 138억 7천만 달러 기록"
   },
   {
    "s": "CNA",
@@ -165,12 +159,6 @@
    "k": "놀이터에서 포트폴리오로: 한국의 포켓몬 카드 열풍 속으로"
   },
   {
-   "s": "Bangkok Post",
-   "t": "Highlighting Japan's role in the Thai economy",
-   "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
-   "k": "태국 경제에서 일본의 역할 강조"
-  },
-  {
    "s": "Euronews",
    "t": "Iberia cyberattack exposes passenger data in lost luggage system breach",
    "u": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
@@ -181,6 +169,18 @@
    "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
    "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
    "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
+   "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
+   "k": "밀레이 대통령이 아르헨티나의 국가 광고 예산을 활용해 측근에게 보상을 주고 비판자에게 불이익을 주는 방식"
+  },
+  {
+   "s": "SCMP",
+   "t": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
+   "u": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
+   "k": "보고서에 따르면, 중국 GLP-1 시장 점유율을 위한 글로벌 경쟁이 2027년에 치열해질 전망입니다."
   }
  ]
 }
