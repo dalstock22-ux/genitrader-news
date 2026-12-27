@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T00:40+09:00",
+ "updated": "2026-12-28T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Several killed in crowd crush ahead of French rapper Tiakola’s concert in Cameroon",
+   "t": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5",
    "k": "프랑스 래퍼 티아콜라의 카메룬 콘서트 전 압사 사고로 여러 명 사망"
   },
@@ -28,27 +28,27 @@
   },
   {
    "s": "Guardian",
-   "t": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-   "k": "영국 북부 및 스코틀랜드 전역에서 일요일 여행을 피하라는 철도 승객들의 촉구"
+   "t": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "k": "AI가 그렇게 뛰어나다면 왜 아무도 사용하지 않을까요? | 에두아르도 포터"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "TASS",
-   "t": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
-   "u": "https://tass.com/economy/2241633",
-   "k": "신임 유럽중앙은행 총재, 2월 EU 채무 위기 위험에 직면할 전망 — 신문 보도"
+   "t": "Those who profit from Ukrainian conflict want it to continue — Slovak PM Fico",
+   "u": "https://tass.com/world/2241701",
+   "k": "우크라이나 분쟁으로 이익을 보는 사람들은 분쟁이 계속되기를 원한다 — 슬로바키아 피코 총리"
   },
   {
    "s": "Al Jazeera",
    "t": "‘US pressure on Cuba is causing enormous mental health crisis’",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-   "k": "'쿠바에 가해지는 미국의 압박이 심각한 정신 건강 위기를 초래하고 있습니다'"
+   "k": "'쿠바에 대한 미국의 압박이 심각한 정신 건강 위기를 초래하고 있습니다'"
   },
   {
    "s": "Arab News",
@@ -60,7 +60,7 @@
    "s": "CNA",
    "t": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
    "u": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
-   "k": "싱가포르 Maybank, 사이버 침해로 피해 입음. 무단 자금 이체 227,000싱가포르달러(S$) 규모가 감지됨"
+   "k": "싱가포르 Maybank, 사이버 침해 공격을 당함. 무단 자금 이체 227,000싱가포르달러(S$)가 감지됨"
   },
   {
    "s": "Straits Times",
@@ -78,7 +78,7 @@
    "s": "Euronews",
    "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
    "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
-   "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세를 거스름"
+   "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세와는 다른 양상을 보임"
   },
   {
    "s": "MercoPress",
@@ -90,7 +90,7 @@
    "s": "Buenos Aires Times",
    "t": "Milei predicts 'inevitable end' to inflation in Argentina",
    "u": "https://www.batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml",
-   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '불가피한 종식'을 예측"
+   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '피할 수 없는 종말'을 예측하다"
   },
   {
    "s": "SCMP",
@@ -100,27 +100,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "How 10 wedding gold coins grew to $36,577",
-   "u": "https://economictimes.indiatimes.com/world/money/her-parents-gave-her-10-gold-coins-for-her-1999-wedding-theyre-now-worth-about-36500-14-times-what-they-paid/articleshow/137081879.cms",
-   "k": "결혼 선물로 받은 금화 10개가 36,577달러로 불어난 이야기"
+   "t": "Can Bitcoin reclaim $87,509 before 2026 ends?",
+   "u": "https://economictimes.indiatimes.com/world/business/bitcoin-price-btc-usd-needs-to-close-above-87509-on-new-years-eve-to-finish-2026-higher-heres-your-year-end-scorecard-and-what-it-means-for-holders/articleshow/137083507.cms",
+   "k": "비트코인이 2026년이 끝나기 전에 87,509달러를 회복할 수 있을까요?"
   },
   {
    "s": "CNN",
    "t": "1946 versus 2026… three presidents and a very different country",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmpvVUVTUmNoSlBfVG1INXdRNnVsZGVIZzVtN1VIRWotR2VaU3dicWJIZV9DLXFnNVlMZmk0cjFKNnpJa1hiaTZ1aGxPYjFBSE5EM2JaUEJOb3lmejV2QlJ2WFVhS3paMUlISUx6Zkh3MVBXMDY2QzlEMV9hNi1VM3F0SkxFYTBZMm1HdG9ROA?oc=5",
-   "k": "1946년과 2026년… 세 명의 대통령과 매우 다른 국가"
+   "k": "1946년과 2026년… 세 명의 대통령과 매우 다른 나라"
   },
   {
    "s": "BBC",
    "t": "Boxing Day sales footfall down 11% year on year",
    "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
-   "k": "박싱 데이 매출 방문객 수 전년 대비 11% 감소"
-  },
-  {
-   "s": "BBC",
-   "t": "Love Is Blind South Africa fuels debate over paying bride prices",
-   "u": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
-   "k": "'러브 이즈 블라인드: 남아프리카'가 신부값 지불에 대한 논쟁을 불러일킴"
+   "k": "초기 데이터에 따르면 박싱 데이 세일이 안정적으로 시작된 것으로 나타났습니다."
   },
   {
    "s": "CNBC",
@@ -130,9 +124,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-   "u": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-   "k": "보다폰, 사이버 공격으로 '일부 고객에 대한 제한된 정보'에 접근당했다고 밝혀"
+   "t": "Western public opinion towards AI defined by distrust, survey finds",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "k": "설문조사 결과, 서구권 여론은 AI에 대해 불신으로 정의됨"
   },
   {
    "s": "MarketWatch",
@@ -142,9 +136,9 @@
   },
   {
    "s": "TASS",
-   "t": "Kiev, four Ukraine’s regions experience power outages due to damage to energy sites",
-   "u": "https://tass.com/emergencies/2241629",
-   "k": "키예프, 우크라이나 4개 지역에서 에너지 시설 피해로 인한 정전 발생"
+   "t": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
+   "u": "https://tass.com/economy/2241633",
+   "k": "신임 유럽중앙은행 총재, 2월 EU 부채 위기 위험에 직면할 전망 — 신문 보도"
   },
   {
    "s": "Al Jazeera",
@@ -156,13 +150,13 @@
    "s": "Arab News",
    "t": "Saudi Arabia’s licensed finance companies reach 83 as SAMA approves Fund Me",
    "u": "https://www.arabnews.com/business/saudi-arabias-licensed-finance-companies-reach-83-as-sama-approves-fund-me-3017947",
-   "k": "사우디아라비아의 인가받은 금융사 수가 83개사에 달하는 가운데, SAMA가 Fund Me를 승인하다"
+   "k": "사우디아라비아의 인가받은 금융사 수가 83개사에 달하는 가운데, 사우디아라비아중앙은행(SAMA)이 Fund Me를 승인"
   },
   {
    "s": "CNA",
    "t": "Japan's SMFG plans to buy India's Yes Bank, sources say",
    "u": "https://www.channelnewsasia.com/business/japans-smfg-plans-buy-indias-yes-bank-sources-say-6738336",
-   "k": "일본 SMFG, 인도 예스뱅크 인수 계획 중(소식통 전언)"
+   "k": "일본 SMFG, 인도 예스뱅크 인수 계획 중이라고 소식통 전해"
   },
   {
    "s": "Straits Times",
@@ -180,7 +174,13 @@
    "s": "Euronews",
    "t": "Kazakhstan builds a new road link to strengthen China-Europe trade",
    "u": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
-   "k": "카자흐스탄, 중국-유럽 무역 강화하기 위해 새로운 도로 연결망 건설"
+   "k": "카자흐스탄, 중국-유럽 무역 강화 를 위한 새로운 도로 연결망 건설"
+  },
+  {
+   "s": "MercoPress",
+   "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
+   "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
   }
  ]
 }
