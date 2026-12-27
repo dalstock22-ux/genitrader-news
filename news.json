@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:02:15+09:00",
+  "updated": "2026-12-27T12:02:14+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "\"기술 독립은 사치\"…中 전기차 공세에 닛산, 도요타·혼다와 손잡나",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273805i",
+      "published": "2026-12-27T11:52:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"금리 0.25%P 오르면 이자 1.9조 늘어\"…저소득 자영업자 연체율 10년 만에 최고",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122737297",
+      "published": "2026-12-27T11:29:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227017500003",
+      "published": "2026-12-27T11:00:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "HD현대·한화오션에 도전장…日, 5조원 투입해 LNG선 부활",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273665i",
+      "published": "2026-12-27T11:00:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "반포 66.9억vs거제 5200만원…같은 84㎡ 아파트, 129배 차이",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122737237",
+      "published": "2026-12-27T10:51:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "34억 있어야 상위 1%…중위값은 1000만원 줄어 'K자 양극화'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273728i",
+      "published": "2026-12-27T10:48:00+09:00"
+    },
     {
       "category": "해외시장",
       "title": "\"가격 올려도 잘 팔린다\"…美 기업들의 인상 행렬에 Fed 비상",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612251926i",
       "published": "2026-12-26T14:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "비싼 돈 주고 모셨는데 번번이…'찐팬' 찾아 나선 기업들 [김소연의 얼굴전략]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612240829g",
-      "published": "2026-12-26T13:00:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "부동산 40억 갖고도 은퇴 못 한다?…세무사의 현실 조언",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122630507",
-      "published": "2026-12-26T12:41:16+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612240831i",
-      "published": "2026-12-26T12:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "어린 시절 해리포터에 푹 빠졌는데…3040 지갑 노린 '마법템'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612262693i",
-      "published": "2026-12-26T12:00:05+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한 달 놓치면 또 1년 기다려야…180만개 불티난 '이 햄버거' [권용훈의 트렌드워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612241589i",
-      "published": "2026-12-26T12:00:03+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "하루 만에 96% 뛴 美 재생에너지 기업…무슨 일이",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612262877i",
-      "published": "2026-12-26T12:00:02+09:00"
     }
   ]
 }
