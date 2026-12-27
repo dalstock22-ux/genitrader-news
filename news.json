@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:11:24+09:00",
+  "updated": "2026-12-27T21:38:16+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,13 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227055000001",
+      "published": "2026-12-27T19:03:13+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "무협 \"내년 1분기도 수출 호조 이어질 것\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122741211",
@@ -73,6 +80,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122741881",
       "published": "2026-12-27T17:00:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227039151053",
+      "published": "2026-12-27T16:18:21+09:00"
     },
     {
       "category": "해외시장",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122631647",
       "published": "2026-12-26T16:52:07+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "한물간 줄 알았는데…일주일 만에 82% 폭등한 기업의 반전",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612263139i",
-      "published": "2026-12-26T16:22:26+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612240704g",
-      "published": "2026-12-26T16:00:02+09:00"
     }
   ]
 }
