@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:07+09:00",
+ "updated": "2026-12-27T13:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Can the US block China’s access to AI chips?",
-   "u": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-   "k": "미국은 중국의 AI 칩 접근을 차단할 수 있을까?"
+   "t": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "u": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+   "k": "세르비아, 치명적인 공장 폭발 사고의 여파 속에서 대통령 선거 실시"
   },
   {
    "s": "CNA",
@@ -88,9 +88,9 @@
   },
   {
    "s": "CNN",
-   "t": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkoxWER4czM0SnBZZy1JX0Yxc2pkbjNGQ29MRGNlX19vN19MTXE0WnpyWDRNbTdWR2tsS2xtdl9TZ1BPVUJoUVcxbWtjMWhrUVlqdk1weld2UXVvS1g0QjhERm1HQm1OdzFLNVQ2b0hnV1pESkhScWlrZ1F0djVOSGU2d1VpRGRwVS1z?oc=5",
-   "k": "강력한 북동풍이 미국 북동부 전역에 폭우, 폭설, 강풍을 몰고 올 것으로 예상됩니다."
+   "t": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTJtN1JuS3pTb19LNGZtX3lyNk9ZcG1FenZOaDhaTnFfZVRLWkFkSEdsOG1GX1JnRTB4dTU1cE9aUmIwb0kxcTZCRWJSMG12T3Y3dERmcU1Wc0FXTGx2ZUFLRE5lZFdoSE5odHE5dFJOMDhBU3lfSVRBaW4xQUFmZnd2akpndw?oc=5",
+   "k": "패커스의 LB 자이르 프랭클린, 베어스의 RB 카일 모낭가이와의 플레이 후 가족이 위협을 받았다고 밝혀"
   },
   {
    "s": "CNN",
@@ -127,6 +127,12 @@
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Can the US block China’s access to AI chips?",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "k": "미국은 중국의 AI 칩 접근을 차단할 수 있을까?"
   },
   {
    "s": "Straits Times",
@@ -175,12 +181,6 @@
    "t": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
    "k": "사우디아라비아, 리야드 지역에서 후티 반군의 미사일을 요격했으나 두 명의 여성이 사망했다고 밝혀"
-  },
-  {
-   "s": "CNBC",
-   "t": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-   "k": "마이애미의 중앙은행과 UBS에 대한 AI 공격? 한 은행이 내놓은 2027년 관련 10가지 과감한 예측"
   }
  ]
 }
