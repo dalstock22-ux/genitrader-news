@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:07+09:00",
+ "updated": "2026-12-27T09:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -51,6 +51,12 @@
    "k": "차드 금광 지역에서 발생한 드론 공격으로 인한 사망자 수가 8명으로 증가: 민병대"
   },
   {
+   "s": "CNA",
+   "t": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "u": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
+   "k": "삼성과의 경쟁이 치열해지면서 SK하이닉스가 HBM4E 칩 생산 개시"
+  },
+  {
    "s": "Straits Times",
    "t": "Coinbase says hackers exploited bug to steal corporate cash",
    "u": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
@@ -67,12 +73,6 @@
    "t": "Kazakhstan builds a new road link to strengthen China-Europe trade",
    "u": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
    "k": "카자흐스탄, 중국-유럽 무역 강화 를 위한 새로운 도로 연결망 건설"
-  },
-  {
-   "s": "MercoPress",
-   "t": "Milei acknowledges recession and softens tone ahead of 2027 campaign",
-   "u": "https://en.mercopress.com/2026/12/26/milei-acknowledges-recession-and-softens-tone-ahead-of-2027-campaign?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "밀레이 대통령, 경기 침체 인정하고 2027년 선거를 앞두고 태도 완화"
   },
   {
    "s": "Buenos Aires Times",
@@ -159,12 +159,6 @@
    "k": "이베리아항공, 분실 수하물 시스템 침해로 승객 정보 유출"
   },
   {
-   "s": "MercoPress",
-   "t": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
-   "u": "https://en.mercopress.com/2026/12/25/falklands-punta-arenas-daily-recalls-the-long-tradition-of-trade-links-with-the-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "포클랜드, 푼타아레나스는 섬과의 오랜 무역 관계 전통을 매일 상기합니다."
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
    "u": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
@@ -181,6 +175,12 @@
    "t": "From waitress tips to $1 billion in philanthropy",
    "u": "https://economictimes.indiatimes.com/world/money/jeff-bezos-ex-wife-mackenzie-scott-once-worried-about-paying-rent-with-waitress-tips-now-shes-given-1-billion-to-feed-hungry-americans/articleshow/137064138.cms",
    "k": "웨이트리스의 팁에서 10억 달러의 자선 기부까지"
+  },
+  {
+   "s": "CNN",
+   "t": "3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
+   "k": "경찰에 따르면 플로리다주 아파트에서 발생한 흉기 난동으로 어린 자녀 3명과 여성 1명이 사망했다고 합니다."
   }
  ]
 }
