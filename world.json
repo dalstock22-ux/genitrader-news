@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:08+09:00",
+ "updated": "2026-12-28T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "u": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "k": "‘정말 화가 났어요’: 조카를 위해 529 플랜에 5,000달러를 넣었는데, 조카의 어머니가 1,000달러짜리 반려견을 입양했어요. 보복해야 할까요?"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -45,28 +45,28 @@
    "k": "신임 유럽중앙은행 총재, 2월 EU 부채 위기 위험에 직면할 전망 — 신문 보도"
   },
   {
+   "s": "Al Jazeera",
+   "t": "‘US pressure on Cuba is causing enormous mental health crisis’",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+   "k": "'쿠바에 대한 미국의 압박이 심각한 정신 건강 위기를 초래하고 있습니다'"
+  },
+  {
    "s": "Arab News",
-   "t": "Saudi Arabia’s licensed finance companies reach 83 as SAMA approves Fund Me",
-   "u": "https://www.arabnews.com/business/saudi-arabias-licensed-finance-companies-reach-83-as-sama-approves-fund-me-3017947",
-   "k": "사우디아라비아의 인가받은 금융사 수가 83개사에 달하는 가운데, 사우디아라비아중앙은행(SAMA)이 Fund Me를 승인"
+   "t": "UK’s biggest cellphone company Vodafone says digital business hit by a cyberattack",
+   "u": "https://www.arabnews.com/world/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack-3017951",
+   "k": "영국 최대 이동통신사인 보다폰, 사이버 공격으로 디지털 비즈니스 타격 입었다고 밝혀"
   },
   {
    "s": "CNA",
-   "t": "Japan's SMFG plans to buy India's Yes Bank, sources say",
-   "u": "https://www.channelnewsasia.com/business/japans-smfg-plans-buy-indias-yes-bank-sources-say-6738336",
-   "k": "일본 SMFG, 인도 예스뱅크 인수 계획 중이라고 소식통 전해"
+   "t": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
+   "u": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+   "k": "싱가포르 Maybank, 사이버 침해 공격을 당함. 무단 자금 이체 227,000싱가포르달러(S$)가 감지됨"
   },
   {
    "s": "Straits Times",
    "t": "How can smaller companies on SGX tap the Value Unlock Programme and grow?",
    "u": "https://www.straitstimes.com/business/companies-markets/how-can-smaller-companies-on-sgx-tap-the-value-unlock-programme-and-grow",
    "k": "SGX에 상장된 소규모 기업은 어떻게 가치 실현 프로그램을 활용하고 성장할 수 있나요?"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Commission highlights insurance reform for 2027",
-   "u": "https://www.bangkokpost.com/business/general/3378744/commission-highlights-insurance-reform-for-2027",
-   "k": "유럽연합 집행위원회, 2027년 보험 개혁 강조"
   },
   {
    "s": "Euronews",
@@ -130,9 +130,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-   "u": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-   "k": "월스트리트의 큰 연말 걱정: 산타가 4년 연속으로 마을을 건너뛸까요?"
+   "t": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "u": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "k": "역사적으로 볼 때 2027년 주식시장이 다시 상승할 확률이 74.1%인 이유"
   },
   {
    "s": "TASS",
@@ -141,28 +141,28 @@
    "k": "키예프, 우크라이나 4개 지역에서 에너지 시설 피해로 인한 정전 발생"
   },
   {
+   "s": "Al Jazeera",
+   "t": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+   "k": "이란 전쟁이 호르무즈를 휩쓸면서 선원 사망 및 유출 사고가 증가하고 있습니다."
+  },
+  {
    "s": "Arab News",
-   "t": "stc group expands regional operations through acquisition of Jordan’s Umniah Telecommunications Company",
-   "u": "https://www.arabnews.com/corporate-and-sponsored-content/stc-group-expands-regional-operations-through-acquisition-of-jordans-umniah-telecommunications-company-3017941",
-   "k": "stc 그룹, 요르단의 Umniah Telecommunications Company 인수를 통해 지역 사업 확장"
+   "t": "Saudi Arabia’s licensed finance companies reach 83 as SAMA approves Fund Me",
+   "u": "https://www.arabnews.com/business/saudi-arabias-licensed-finance-companies-reach-83-as-sama-approves-fund-me-3017947",
+   "k": "사우디아라비아의 인가받은 금융사 수가 83개사에 달하는 가운데, 사우디아라비아중앙은행(SAMA)이 Fund Me를 승인"
   },
   {
    "s": "CNA",
-   "t": "AI-powered hack hits over 50 Chinese payment firms: Report",
-   "u": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
-   "k": "AI 기반 해킹이 50개 이상의 중국 결제 회사에 피해를 입힘: 보고서"
+   "t": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+   "u": "https://www.channelnewsasia.com/business/japans-smfg-plans-buy-indias-yes-bank-sources-say-6738336",
+   "k": "일본 SMFG, 인도 예스뱅크 인수 계획 중이라고 소식통 전해"
   },
   {
    "s": "Straits Times",
    "t": "From playground to portfolio: Inside South Korea’s Pokemon card frenzy",
    "u": "https://www.straitstimes.com/business/from-playground-to-portfolio-inside-south-koreas-pokemon-card-frenzy",
    "k": "놀이터에서 포트폴리오로: 한국의 포켓몬 카드 열풍 속으로"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Highlighting Japan's role in the Thai economy",
-   "u": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
-   "k": "태국 경제에서 일본의 역할 강조"
   },
   {
    "s": "Euronews",
