@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:30+09:00",
+ "updated": "2026-12-27T18:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -11,7 +11,8 @@
   {
    "s": "CNN",
    "t": "Israel protest turns violent as new prime minister warns against incitement",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVvSHhxdnVvZ05BMFp1M2FSQVQ1Rzk3TnlyS19SM0xfTmVxZlJ1cm9sU25aV2VaTG12V25KaTh3OTFLR2cxVE9sSTZidTN1NXRkLUU1cGRRYmprYVBWTWtPNzdsUkxDeVpua1ZCY0FzWHlfUHdWZXBZay1VM1N3VUI2NjV0cmZHZDNLMzhB?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVvSHhxdnVvZ05BMFp1M2FSQVQ1Rzk3TnlyS19SM0xfTmVxZlJ1cm9sU25aV2VaTG12V25KaTh3OTFLR2cxVE9sSTZidTN1NXRkLUU1cGRRYmprYVBWTWtPNzdsUkxDeVpua1ZCY0FzWHlfUHdWZXBZay1VM1N3VUI2NjV0cmZHZDNLMzhB?oc=5",
+   "k": "이스라엘 시위가 폭력 사태로 번지자 신임 총리가 선동에 대한 경고를 발령했습니다."
   },
   {
    "s": "BBC",
@@ -46,7 +47,8 @@
   {
    "s": "TASS",
    "t": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
-   "u": "https://tass.com/economy/2241633"
+   "u": "https://tass.com/economy/2241633",
+   "k": "신임 유럽중앙은행 총재, 2월 EU 부채 위기 위험에 직면할 전망 — 신문 보도"
   },
   {
    "s": "Al Jazeera",
@@ -57,7 +59,8 @@
   {
    "s": "Arab News",
    "t": "Saudi Arabia explores a homegrown future for battery technology",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-explores-a-homegrown-future-for-battery-technology-3016686"
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-explores-a-homegrown-future-for-battery-technology-3016686",
+   "k": "사우디아라비아, 배터리 기술의 자국산 미래 모색"
   },
   {
    "s": "CNA",
