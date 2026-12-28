@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:38+09:00",
+ "updated": "2026-12-28T21:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "CNN reports from Havana in the aftermath of US strikes on Cuba",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU09xbm9MRW5KbjNsTFdJZ084RUpxUVIwMkF6VnZkWjAxQmI2XzkyZTdQbDNzQjR2WjRDNWRuWDBJX255bjN1ODFROW9WaTFoS2RTSmhSVm9yMVN3ZjdRWnR6UFB3WlM0d3hScG5oRDFYNUJJZDJKREx1SXEwZVhEX29NOEkzR3N5Z2c?oc=5",
    "k": "미국의 쿠바 공격 이후 CNN의 아바나 현장 보도"
-  },
-  {
-   "s": "CNN",
-   "t": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI?oc=5",
-   "k": "젠슨 황은 워싱턴이 중국 문제를 심각하게 받아들이도록 강요했다. 이제 그 결과가 나타나고 있습니다."
   },
   {
    "s": "BBC",
@@ -30,7 +24,7 @@
    "s": "CNBC",
    "t": "U.S. closes Cuba airspace to commercial flights after attack",
    "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "k": "미국, 공격 이후 민간 항공편에 쿠바 영공 폐쇄"
+   "k": "미국, 공격 이후 쿠바 영공을 상업 항공편에 폐쇄"
   },
   {
    "s": "CNBC",
@@ -40,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "If AI is so good, why is no one using it? | Eduardo Porter",
-   "u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-   "k": "AI가 그렇게 뛰어나다면 왜 아무도 사용하지 않을까요? | 에두아르도 포터"
+   "t": "Bakers bemoan impossible cake designs inspired by AI",
+   "u": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+   "k": "제빵사들이 AI에서 영감을 받은 불가능한 케이크 디자인을 한탄하다"
   },
   {
    "s": "MarketWatch",
    "t": "U.S. strikes Cuba. Why tech stocks were already falling.",
    "u": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-   "k": "미국, 쿠바를 공격하다. 기술주가 이미 하락하고 있던 이유."
+   "k": "미국, 쿠바 공격. 기술주가 이미 하락하고 있던 이유."
   },
   {
    "s": "Moscow Times",
@@ -58,21 +52,21 @@
   },
   {
    "s": "TASS",
-   "t": "Minsk, Moscow discuss reliability of oil and gas supplies",
-   "u": "https://tass.com/world/2242215",
-   "k": "민스크와 모스크바, 석유 및 가스 공급의 안정성에 대해 논의"
+   "t": "Rostec’s self-homing warheads are AI-driven — Rostec CEO",
+   "u": "https://tass.com/defense/2242231",
+   "k": "로스텍의 자율 유도탄두는 AI 기반 — 로스텍 CEO"
   },
   {
    "s": "Al Jazeera",
    "t": "Bernie Sanders calls for urgent guardrails on AI",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
-   "k": "버니 샌더스, AI에 대한 긴급한 안전 장치 마련 촉구"
+   "k": "버니 샌더스, AI에 대한 긴급한 안전장치 마련 촉구"
   },
   {
    "s": "Arab News",
    "t": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
    "u": "https://www.arabnews.com/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-3017976",
-   "k": "이란, \"제재 해제 및 해상 봉쇄 종료 전까지 미국과 대화 없다\"고 밝혀"
+   "k": "이란, 제재 해제 및 해상 봉쇄 종료 전까지 미국과 대화 없을 것이라고 밝혀"
   },
   {
    "s": "CNA",
@@ -102,13 +96,13 @@
    "s": "Buenos Aires Times",
    "t": "Milei predicts 'inevitable end' to inflation in Argentina",
    "u": "https://www.batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml",
-   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '피할 수 없는 종말'을 예측하다"
+   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '불가피한 종식'을 예측"
   },
   {
    "s": "SCMP",
    "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
    "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
-   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
+   "k": "홍콩 모기지 리파이낸싱 등록 건수가 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   },
   {
    "s": "Economic Times",
@@ -124,21 +118,27 @@
   },
   {
    "s": "CNN",
-   "t": "Trump shares images of what he says were US strike targets in Cuba",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNHEzWE5xMTJQdW9GWWM1ZnZmd2l1ZnBiRDg2Y3pFc0dKRExwZmRCVTdwRFBTS0ZBTERfeHlWdURBb3Vtb1hDLUtvZnYyMC1VeGVwLVkxam1NZDVMNVltLWoxUnJFR01MeVFwTFBHQ3FnSFhyd0NpdUM0dUczVXlQY09SNlFOQQ?oc=5",
-   "k": "트럼프 전 대통령, 쿠바 내 미군 공격 목표물이라고 주장하는 이미지 공유"
+   "t": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI?oc=5",
+   "k": "젠슨 황은 워싱턴이 중국 문제를 심각하게 받아들이도록 강요했다. 그 결과가 나타나고 있습니다."
   },
   {
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
   },
   {
    "s": "CNBC",
    "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
    "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
    "k": "트럼프 대통령, 미국이 쿠바에 '정밀 타격'을 가했다고 밝혀"
+  },
+  {
+   "s": "Guardian",
+   "t": "Popularity of Japanese anime and manga surges among British teenagers",
+   "u": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+   "k": "영국 10대들 사이에서 일본 애니메이션과 만화의 인기가 급상승하고 있습니다."
   },
   {
    "s": "MarketWatch",
@@ -148,15 +148,15 @@
   },
   {
    "s": "TASS",
-   "t": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak",
-   "u": "https://tass.com/economy/2242203",
-   "k": "러시아 수출 결제에서 루블화 비중이 64%에 달해 — 노박 부총리"
+   "t": "Minsk, Moscow discuss reliability of oil and gas supplies",
+   "u": "https://tass.com/world/2242215",
+   "k": "민스크와 모스크바, 석유 및 가스 공급의 안정성에 대해 논의"
   },
   {
    "s": "Al Jazeera",
    "t": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
    "u": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-   "k": "예멘 내전이 격화됨에 따라 소비자들이 지출을 줄이고 기업들이 타격을 입고 있습니다."
+   "k": "예멘 내전이 격화되면서 소비자들이 지출을 줄이고 기업들이 타격을 입고 있습니다."
   },
   {
    "s": "Arab News",
@@ -168,7 +168,7 @@
    "s": "CNA",
    "t": "Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?",
    "u": "https://www.channelnewsasia.com/business/explainer-ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-6739591",
-   "k": "설명 - AI가 금융사에게 사이버 위험을 증가시키면서, 소비자에게는 어떤 의미가 있을까요?"
+   "k": "설명 - AI가 금융사에게 사이버 위험을 증가시키면서, 이는 소비자에게 어떤 의미가 있을까요?"
   },
   {
    "s": "Straits Times",
