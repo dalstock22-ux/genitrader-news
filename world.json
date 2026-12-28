@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:03+09:00",
+ "updated": "2026-12-28T10:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -136,9 +136,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "k": "‘바가지를 쓰는 데 지쳤어요’: SUV를 사면 ‘보험료 동결’이 해제되고 1,700달러짜리 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Al Jazeera",
