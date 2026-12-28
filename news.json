@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:38:06+09:00",
+  "updated": "2026-12-29T06:38:17+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "국제유가, 美 쿠바 공격에도 시선은 이란에…WTI 1.3%↓",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229009800072",
+      "published": "2026-12-29T06:09:53+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "내년 의약품·의료기기 수출 증가폭 '절반'…\"국산화 등 필요\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228102200017",
+      "published": "2026-12-29T06:00:15+09:00"
+    },
     {
       "category": "해외시장",
       "title": "공습에 샴페인 터뜨린 쿠바계 시민들, 트럼프 'FIGHT' 사진도 다시 떴다[이상은의 워싱턴나우]",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612284732i",
       "published": "2026-12-28T08:35:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "[한경 매물마당] 천안 1호선 역세권 수익형 건물 등 5건",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122740671",
-      "published": "2026-12-28T08:30:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 \"對中 AI칩 수출통제법 서명 안 해\"…거부권 대신 '무서명 발효'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612284718i",
-      "published": "2026-12-28T08:20:00+09:00"
     }
   ]
 }
