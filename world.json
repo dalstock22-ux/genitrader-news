@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:08+09:00",
+ "updated": "2026-12-28T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,11 @@
    "t": "CNN reports from Havana in the aftermath of US strikes on Cuba",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU09xbm9MRW5KbjNsTFdJZ084RUpxUVIwMkF6VnZkWjAxQmI2XzkyZTdQbDNzQjR2WjRDNWRuWDBJX255bjN1ODFROW9WaTFoS2RTSmhSVm9yMVN3ZjdRWnR6UFB3WlM0d3hScG5oRDFYNUJJZDJKREx1SXEwZVhEX29NOEkzR3N5Z2c?oc=5",
    "k": "미국의 쿠바 공격 이후 CNN의 아바나 현장 보도"
+  },
+  {
+   "s": "CNN",
+   "t": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRkozd2xXaGo2cy1KWEJ6bmg5TktXYUkwd3ZuaVJyOFZIZXZUMDZ1MHpITUxWOTFkWXllZW41VVlnc0p1X3hucnkzbHhodGpxMGpTTVo2MllYbjJUZ0pRQnR3M3JNVUprUTFaaHRTUll5aXZaZ28wZlh4aVpLbUE?oc=5"
   },
   {
    "s": "BBC",
@@ -22,9 +27,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. closes Cuba airspace to commercial flights after attack",
-   "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "k": "미국, 공격 이후 민간 항공편에 쿠바 영공 폐쇄"
+   "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "k": "트럼프 대통령, 미국이 쿠바에 '정밀 타격'을 가했다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -34,9 +39,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "U.S. strikes Cuba. Why tech stocks were already falling.",
-   "u": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-   "k": "미국, 쿠바를 공격하다. 기술주가 이미 하락하고 있던 이유."
+   "t": "What student loan borrowers should be watching in 2027",
+   "u": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -46,15 +50,13 @@
   },
   {
    "s": "TASS",
-   "t": "Supercam drones talk to each other using AI — Rostec CEO",
-   "u": "https://tass.com/defense/2242245",
-   "k": "Supercam 드론, AI를 사용하여 서로 통신 — 로스텍 CEO"
+   "t": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN",
+   "u": "https://tass.com/world/2242261"
   },
   {
    "s": "Al Jazeera",
-   "t": "Bernie Sanders calls for urgent guardrails on AI",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
-   "k": "버니 샌더스, AI에 대한 긴급한 안전 장치 마련 촉구"
+   "t": "China warns of countermeasures over proposed US AI chip restrictions",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -82,9 +84,8 @@
   },
   {
    "s": "Euronews",
-   "t": "The market winners and losers of 2026: Will the same trends continue in 2027?",
-   "u": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
-   "k": "2026년 시장의 승자와 패자: 2027년에도 같은 추세가 이어질까요?"
+   "t": "Portugal ends year with fuel prices rising twice in one week",
+   "u": "https://www.euronews.com/2026/12/28/portugal-ends-year-with-fuel-prices-rising-twice-in-one-week"
   },
   {
    "s": "SCMP",
@@ -105,40 +106,28 @@
    "k": "이 유럽 도시에서는 두 대륙 사이를 항해하는 비용이 커피 한 잔 값보다 저렴합니다."
   },
   {
-   "s": "CNN",
-   "t": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI?oc=5",
-   "k": "젠슨 황은 워싱턴이 중국 문제를 심각하게 받아들이도록 강요했다. 이제 그 결과가 나타나고 있습니다."
-  },
-  {
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
    "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
   },
   {
-   "s": "CNBC",
-   "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-   "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "k": "트럼프 대통령, 미국이 쿠바에 '정밀 타격'을 가했다고 밝혀"
-  },
-  {
    "s": "MarketWatch",
-   "t": "Google just pulled off a surprising AI comeback. Here’s how.",
-   "u": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-   "k": "Google이 놀라운 AI 컴백을 이뤄냈습니다. 그 방법은 다음과 같습니다."
+   "t": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
   },
   {
    "s": "TASS",
-   "t": "Rostec’s self-homing warheads are AI-driven — Rostec CEO",
-   "u": "https://tass.com/defense/2242231",
-   "k": "로스텍의 자율 유도탄두는 AI 기반 — 로스텍 CEO"
+   "t": "Supercam drones talk to each other using AI — Rostec CEO",
+   "u": "https://tass.com/defense/2242245",
+   "k": "Supercam 드론, AI를 사용하여 서로 통신 — 로스텍 CEO"
   },
   {
    "s": "Al Jazeera",
-   "t": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-   "u": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-   "k": "예멘 내전이 격화됨에 따라 소비자들이 지출을 줄이고 기업들이 타격을 입고 있습니다."
+   "t": "Bernie Sanders calls for urgent guardrails on AI",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+   "k": "버니 샌더스, AI에 대한 긴급한 안전 장치 마련 촉구"
   },
   {
    "s": "Arab News",
@@ -166,9 +155,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
-   "u": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
-   "k": "싱가포르, 엔비디아 칩 불법 이전 혐의로 메가스피드에 형사 고발"
+   "t": "The market winners and losers of 2026: Will the same trends continue in 2027?",
+   "u": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
+   "k": "2026년 시장의 승자와 패자: 2027년에도 같은 추세가 이어질까요?"
   },
   {
    "s": "SCMP",
@@ -181,6 +170,12 @@
    "t": "Bank holiday calendar 2027: Check full list",
    "u": "https://economictimes.indiatimes.com/wealth/save/rbis-bank-holiday-calendar-2027-full-list-of-holidays-dates-and-states-where-banks-will-remain-closed/articleshow/137104963.cms",
    "k": "2027년 공휴일 달력: 전체 목록 확인하기"
+  },
+  {
+   "s": "CNN",
+   "t": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI?oc=5",
+   "k": "젠슨 황은 워싱턴이 중국 문제를 심각하게 받아들이도록 강요했다. 이제 그 결과가 나타나고 있습니다."
   }
  ]
 }
