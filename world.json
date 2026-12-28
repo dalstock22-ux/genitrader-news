@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T16:40+09:00",
+ "updated": "2026-12-28T17:00+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "US launches strike on Cuba, Trump says",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Za2FGLUxJOXdreTdXZy0xRlA4SUpybjdDMmNtSGFSaHgxX1J4dHBuYjBsTGZkZE44dFJjNUFld01ST2pvMXN5TVE0S21KMHZBYUxRdDJRa25xeXp5eEJzbjJFWGlTT1hPYXozNlJDeHRWZw?oc=5",
-   "k": "트럼프 대통령, 미국이 쿠바에 대한 공격을 개시했다고 밝혀"
+   "k": "트럼프 대통령, 미국이 쿠바에 대한 공격을 개시했다고 밝힘"
   },
   {
    "s": "BBC",
@@ -28,27 +28,25 @@
   },
   {
    "s": "Guardian",
-   "t": "How snacks are attempting a healthy makeover with a protein injection",
-   "u": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
-   "k": "단백질 주입으로 건강한 변신을 시도하는 스낵"
+   "t": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "k": "AI가 그렇게 뛰어나다면 왜 아무도 사용하지 않을까요? | 에두아르도 포터"
   },
   {
    "s": "MarketWatch",
    "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 수입을 어떻게 대체할 수 있을까요?"
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "TASS",
-   "t": "Russian AI software market grows 2.1-fold to $531.23 mln by November 2026",
-   "u": "https://tass.com/economy/2241817",
-   "k": "2026년 11월까지 러시아 AI 소프트웨어 시장이 2.1배 성장하여 5억 3,123만 달러에 달할 전망"
+   "t": "Russian stock indices up as main trading session opens",
+   "u": "https://tass.com/economy/2241901"
   },
   {
    "s": "Al Jazeera",
    "t": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-   "k": "헤즈볼라 의원, 베이루트 신발 공장 폭발은 화학물질 화재로 인한 것이라고 밝혀"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -58,9 +56,8 @@
   },
   {
    "s": "CNA",
-   "t": "Hollywood inches towards acceptance of AI",
-   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/ai-acceptance-hollywood-val-kilmer-6739231",
-   "k": "AI 수용을 향해 나아가는 할리우드"
+   "t": "SIA, Scoot to ban power banks above 100Wh on board flights from Jan 1",
+   "u": "https://www.channelnewsasia.com/singapore/power-banks-100wh-sia-scoot-flights-ban-6739206"
   },
   {
    "s": "Straits Times",
@@ -72,43 +69,42 @@
    "s": "Bangkok Post",
    "t": "November factory output up 7.66%y/y, beats forecast",
    "u": "https://www.bangkokpost.com/business/general/3379343/november-factory-output-up-766yy-beats-forecast",
-   "k": "11월 공장 생산량 전년 동기 대비 7.66% 증가, 전망치 상회"
+   "k": "11월 공장 생산량 전년 동기 대비 7.66% 증가, 예상치 상회"
   },
   {
    "s": "Euronews",
    "t": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
    "u": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
-   "k": "영국이 보안 침해 사건이 사상 최다로 발생한 한 해를 맞이한 가운데, 보다폰(Vodafone)과 쓰리(Three)가 사이버 공격을 받았습니다."
+   "k": "영국이 보안 침해 사건이 사상 최다였던 한 해를 맞이한 가운데, 보다폰쓰리가 사이버 공격을 받았습니다."
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei predicts 'inevitable end' to inflation in Argentina",
    "u": "https://www.batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml",
-   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '불가피한 종식'을 예측"
+   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '피할 수 없는 종말'을 예측하다"
   },
   {
    "s": "SCMP",
    "t": "BYD software update gives 3 million cars independent navigation on Chinese streets",
    "u": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
-   "k": "BYD 소프트웨어 업데이트로 중국 도로에서 3백만 대의 차량이 독립적인 내비게이션 기능을 이용할 수 있게 되었습니다."
+   "k": "BYD 소프트웨어 업데이트로 중국 도로에서 3백만 대의 차량이 독립적인 내비게이션을 이용할 수 있게 되었습니다."
   },
   {
    "s": "Economic Times",
-   "t": "Employer gave gold as Diwali gift, got tax notice",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/employer-gifts-1700-grams-of-gold-in-coins-weighing-5-grams-and-10-grams-on-diwali-income-tax-dept-sends-notice-employer-wins-case-in-itat-mumbai/articleshow/137098116.cms",
-   "k": "고용주가 디왈리 선물로 금을 주자 세금 고지서가 발부됨"
+   "t": "5 tax issues which Budget 2027 should fix",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms"
   },
   {
    "s": "CNN",
    "t": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips",
    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBUbUdRNV9SNzVmYTdTWVVudGgzQzdsS3lNTk9DbFQ0ZmxzSjZSV1hGcVEtR0cwMFJNeWVjNkFXRDJEbnA1bjZXM1ZkXzczaWwtVkJkNWh0S3VPNDVYZEdvTzRwU3NVM2tubmdoc2xicjc1aEJsRUJLRzlEc3o1ZnllT3E3TFVLajJnS1NqRDY4QkFfVFRiNy15SjNvX1U?oc=5",
-   "k": "싱가포르, 엔비디아 칩 불법 이전 음모 혐의로 메가스피드에 형사 고발"
+   "k": "싱가포르, 엔비디아 칩을 불법으로 이전하기 위한 공모 혐의로 메가스피드에 형사 고발"
   },
   {
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
   },
   {
    "s": "CNBC",
@@ -118,21 +114,21 @@
   },
   {
    "s": "Guardian",
-   "t": "Britain’s safeguards against AI attacks are too weak | Letters",
-   "u": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-   "k": "영국의 AI 공격에 대한 방어 조치가 너무 취약합니다 | 서한"
+   "t": "Western public opinion towards AI defined by distrust, survey finds",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "k": "설문조사 결과, 서구권 여론은 AI에 대해 불신으로 정의됨"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "TASS",
-   "t": "Trump refuses to sign chip bill to avoid damaging relations with China",
-   "u": "https://tass.com/world/2241797",
-   "k": "트럼프, 중국과의 관계 악화를 피하기 위해 반도체 법안 서명 거부"
+   "t": "Russian AI software market grows 2.1-fold to $531.23 mln by November 2026",
+   "u": "https://tass.com/economy/2241817",
+   "k": "2026년 11월까지 러시아 AI 소프트웨어 시장이 2.1배 성장하여 5억 3,123만 달러에 달할 전망"
   },
   {
    "s": "Al Jazeera",
@@ -148,9 +144,9 @@
   },
   {
    "s": "CNA",
-   "t": "Philippines extends pork import ban, allows limited exemptions",
-   "u": "https://www.channelnewsasia.com/business/philippines-extends-pork-import-ban-allows-limited-exemptions-6739236",
-   "k": "필리핀, 돼지고기 수입 금지 연장, 제한적 예외 허용"
+   "t": "Hollywood inches towards acceptance of AI",
+   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/ai-acceptance-hollywood-val-kilmer-6739231",
+   "k": "AI 수용을 향해 나아가는 할리우드"
   },
   {
    "s": "Straits Times",
@@ -162,25 +158,25 @@
    "s": "Bangkok Post",
    "t": "Dollar may trip up bears again in 2027",
    "u": "https://www.bangkokpost.com/business/general/3379205/dollar-may-trip-up-bears-again-in-2027",
-   "k": "2027년, 달러가 다시 하락세를 보일 수 있음"
+   "k": "달러는 2027년에 다시 하락세를 보일 수 있습니다."
   },
   {
    "s": "Euronews",
    "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
    "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
-   "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세를 거스름"
+   "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세와는 다른 양상을 보임"
   },
   {
    "s": "SCMP",
-   "t": "US chip restrictions on Beijing sink Hong Kong stocks and upend China market rebound",
+   "t": "Hong Kong stocks deepen losses as US strike on Cuba compounds AI chip-curb jitters",
    "u": "https://www.scmp.com/business/china-business/article/3379508/us-chip-restrictions-beijing-sink-hong-kong-stocks-and-upend-china-market-rebound",
-   "k": "미국의 중국 반도체 규제로 홍콩 주가가 하락하고 중국 시장의 반등이 무너지다"
+   "k": "미국의 중국 반도체 규제로 홍콩 주식 하락 및 중국 시장 반등 중단"
   },
   {
    "s": "Economic Times",
-   "t": "Gold & silver rates today: Check city-wise prices",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-28-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137097233.cms",
-   "k": "오늘의 금값 및 은값: 도시별 가격 확인"
+   "t": "Employer gave gold as Diwali gift, got tax notice",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/employer-gifts-1700-grams-of-gold-in-coins-weighing-5-grams-and-10-grams-on-diwali-income-tax-dept-sends-notice-employer-wins-case-in-itat-mumbai/articleshow/137098116.cms",
+   "k": "고용주가 디왈리 선물로 금을 주자 세금 고지서가 발부되었습니다."
   }
  ]
 }
