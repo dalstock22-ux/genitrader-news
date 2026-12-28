@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:08:06+09:00",
+  "updated": "2026-12-29T01:38:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612297029i",
+      "published": "2026-12-29T00:30:28+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "하이닉스에 베팅해 439% 벌더니…25세 투자 천재의 추락",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612287014i",
+      "published": "2026-12-29T00:09:35+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 \"중국, 쿠바서 사라졌다…美 위협받지 않도록 할 것\" [이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612287021i",
+      "published": "2026-12-29T00:03:15+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 트럼프 \"쿠바 반격은 어리석은 짓…추가 공격은 불필요\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122870267",
+      "published": "2026-12-29T00:00:13+09:00"
+    },
     {
       "category": "해외시장",
       "title": "12시간 동안 턱걸이 5011개…기네스 신기록 나왔다",
@@ -94,6 +122,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122864291",
       "published": "2026-12-28T17:25:28+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "179억 통보받은 반포현대, 법적 시한 전날 이의신청",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122864301",
+      "published": "2026-12-28T17:24:11+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "대장홍대선, 인천 계양신도시까지 이어진다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122864351",
+      "published": "2026-12-28T17:23:35+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612284433i",
       "published": "2026-12-28T00:40:44+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "MBK, 2년 전 890억 받았는데…골프존 매각 앞두고 또 중간배당",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612274412g",
-      "published": "2026-12-27T22:55:34+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "제니, 현금 200억 들여 매입하더니…용산에 6층 빌딩 올린다 [집코노미-핫!부동산]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122743887",
-      "published": "2026-12-27T22:02:50+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227061700002",
-      "published": "2026-12-27T21:36:50+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "250억에 내놓은 건물 안 팔리더니…옥주현 덮친 '이자 폭탄' [집코노미-핫!부동산]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122743437",
-      "published": "2026-12-27T21:28:38+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "운전하다 \"안녕 벤츠\" 불렀더니…1억대 SUV에 생긴 변화 [신차털기]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612239146g",
-      "published": "2026-12-27T21:00:16+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "LH, 수도권에 3만5000가구 내놓는다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122742841",
-      "published": "2026-12-27T20:36:00+09:00"
     }
   ]
 }
