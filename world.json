@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:08+09:00",
+ "updated": "2026-12-29T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "The housing market is still struggling, but prices keep rising. Here's why",
-   "u": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-   "k": "주택 시장은 여전히 어려움을 겪고 있지만 가격은 계속 오르고 있습니다. 그 이유는 다음과 같습니다."
+   "t": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+   "u": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "k": "주식은 이중 타격을 받습니다. 또한, 당사의 앤트로픽(Anthropic) 투자 사례도 함께 소개합니다."
   },
   {
    "s": "CNBC",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "From data to meaning in the AI age",
-   "u": "https://www.arabnews.com/opinion/from-data-to-meaning-in-the-ai-age-3014874",
-   "k": "AI 시대에 데이터에서 의미로"
+   "t": "Firm dollar and Fed rate hike bets pressure gold",
+   "u": "https://www.arabnews.com/business/firm-dollar-and-fed-rate-hike-bets-pressure-gold-3018094",
+   "k": "강세를 보이는 달러화와 연준의 금리 인상 전망이 금값에 압력 가함"
   },
   {
    "s": "CNA",
@@ -81,9 +81,16 @@
    "k": "AI 주도 수입 급증으로 미국 상품 무역 적자가 사상 최고치를 기록했습니다."
   },
   {
+   "s": "Bangkok Post",
+   "t": "Thailand's manufacturing output forecast to grow 2% in 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379366/thailands-manufacturing-output-forecast-to-grow-2-in-2027",
+   "k": "태국의 제조업 생산량, 2027년 2% 성장 전망"
+  },
+  {
    "s": "Euronews",
    "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
-   "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record"
+   "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
+   "k": "무디스, 아제르바이잔의 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
   },
   {
    "s": "SCMP",
@@ -111,8 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-   "u": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+   "t": "The housing market is still struggling, but prices keep rising. Here's why",
+   "u": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "k": "주택 시장은 여전히 어려움을 겪고 있지만 가격은 계속 오르고 있습니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -146,9 +154,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Shoe factory explosions in Beirut’s southern suburbs reignite concerns over public safety",
-   "u": "https://www.arabnews.com/middle-east/shoe-factory-explosions-in-beiruts-southern-suburbs-reignite-concerns-over-public-safety-3018077",
-   "k": "베이루트 남부 교외 지역 신발 공장 폭발로 공공 안전에 대한 우려가 다시 고조"
+   "t": "From data to meaning in the AI age",
+   "u": "https://www.arabnews.com/opinion/from-data-to-meaning-in-the-ai-age-3014874",
+   "k": "AI 시대에 데이터에서 의미로"
   },
   {
    "s": "CNA",
@@ -163,21 +171,16 @@
    "k": "쿠바 공습에 따라 투자자들이 안전 자산으로 이동하면서 미국 주식 시장이 하락세로 개장했습니다."
   },
   {
+   "s": "Bangkok Post",
+   "t": "Delta Electronics to invest B13.6bn in Samut Prakan expansion",
+   "u": "https://www.bangkokpost.com/business/investment/3379363/delta-electronics-to-invest-b136bn-in-samut-prakan-expansion",
+   "k": "델타전자가 사무트프라칸 공장 확장 프로젝트에 136억 바트 투자"
+  },
+  {
    "s": "Euronews",
    "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
    "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax",
    "k": "포르투갈 연료 가격, 이번 주 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
-  },
-  {
-   "s": "SCMP",
-   "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
-   "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
-   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
-  },
-  {
-   "s": "Economic Times",
-   "t": "NBFCs lean more on banks for funding",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/nbfcs-lean-more-on-banks-for-funding/articleshow/137120454.cms"
   }
  ]
 }
