@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T04:08+09:00",
+ "updated": "2026-12-29T04:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWYwNG1icV9acHNpZ0I4X05RemdaZDZtT2MySUR2bjBXVS1uWG84NVBZOXJCZ2xkRnh2YzdiMTVJRmtJakxjT3ZRRUNKYWxuV1E3OUFIelo5aXBIZkpNcjNSR0o1UE56c0RkaDZxeFZkMjZOSjY5VERQMmpSWEt5TjZjSnN2b3FhR1dlSHlhNUJJRHdUc3FfYmhqZDdGRGMzbVZBamoyNkdTRDJna2M2cm4xSlJGQ04zWlAzU2t2N25BMUhWckdB?oc=5",
-   "k": "쿠바, 미국과의 외교 관계 단절 및 외교관 추방, 송환 항공편 운항 중단"
+   "t": "Why Cuba cut diplomatic ties with US",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlBoU1BjQUFEVk9vT1prMDExNUFqeTJxNDFMbTZnUUs0RDRRa1Q5ZXlpanp5OTlFUENRUmpHRkZUZmQ0UHlGUFk0NzFvVXlNMVRvWnZvMXdFS05vZkFVWnpjaUd5enl0cDNsdXA0SXpTOHhoWC0zZ3FQaW00VlBQNFAxQmhBM1Roc1ZqMFl0WFQ?oc=5",
+   "k": "쿠바가 미국과의 외교 관계를 단절한 이유"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "The housing market is still struggling, but prices keep rising. Here's why",
-   "u": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-   "k": "주택 시장은 여전히 어려움을 겪고 있지만 가격은 계속 오르고 있습니다. 그 이유는 다음과 같습니다."
+   "t": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "u": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "k": "미국 투자자들, 인도에서 규제 관련 손실을 입은 후 국내 예측 시장에 대한 투자를 두 배로 늘림"
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "k": "제 동생이 아버지를 모시고 살게 되었는데, 이제는 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
+   "t": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+   "u": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+   "k": "'다우의 개들'은 수년 동안 S&P 500에 뒤처져 왔습니다. 이 블루칩 전략은 더 나은 성과를 냅니다."
   },
   {
    "s": "Moscow Times",
@@ -64,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-   "u": "https://www.channelnewsasia.com/world/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-6739981",
-   "k": "미국, 펜타곤의 중국 군수 기업 목록에서 CXMT 제외"
+   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
+   "u": "https://www.channelnewsasia.com/world/russias-putin-admits-finland-missile-incursion-blames-technical-fault-6740201",
+   "k": "러시아의 푸틴 대통령, 핀란드 미사일 침범 사실 인정하며 기술적 결함 탓으로 돌려"
   },
   {
    "s": "Straits Times",
@@ -87,6 +87,12 @@
    "k": "포르투갈 연료 가격, 이번 주 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
   },
   {
+   "s": "MercoPress",
+   "t": "How Global Gaming Providers Operate Across Regulated Markets",
+   "u": "https://en.mercopress.com/2026/12/28/how-global-gaming-providers-operate-across-regulated-markets?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "글로벌 게임 제공업체가 규제 시장에서 운영되는 방식"
+  },
+  {
    "s": "SCMP",
    "t": "From family businesses to AI start-ups, Hong Kong’s women entrepreneurs forge new paths",
    "u": "https://www.scmp.com/presented/business/topics/golden-bauhinia-women-entrepreneurs/article/3377677/family-businesses-ai-start-ups-hong-kongs-women-entrepreneurs-forge-new-paths",
@@ -100,15 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "CNN reports from Havana in the aftermath of US strikes on Cuba",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU09xbm9MRW5KbjNsTFdJZ084RUpxUVIwMkF6VnZkWjAxQmI2XzkyZTdQbDNzQjR2WjRDNWRuWDBJX255bjN1ODFROW9WaTFoS2RTSmhSVm9yMVN3ZjdRWnR6UFB3WlM0d3hScG5oRDFYNUJJZDJKREx1SXEwZVhEX29NOEkzR3N5Z2c?oc=5",
-   "k": "미국의 쿠바 공격 이후 CNN의 아바나 현장 보도"
-  },
-  {
-   "s": "CNN",
-   "t": "Soviet era missiles, short-range drones: Experts describe Cuba’s military prowess as ‘limited’",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEFmaFVwWXJPVXAwZGlFb28xSU9zOVZQS09BWklpTFdmdXJ3M2swMGkxVE9SaFhRbU54X1JjM0RfaWV6Ti1GcnVaRVBtZi1GVEpsUUNLdFpqQzJYV1hFamR5RWxfNU50blFaQ2pEaURPLUVNa1JacFM5QXZDTmlXWHlPcjFGVmRfMEFWa0RzOA?oc=5",
-   "k": "소련 시대 미사일, 단거리 드론: 전문가들은 쿠바의 군사력을 '제한적'이라고 평가합니다."
+   "t": "Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWYwNG1icV9acHNpZ0I4X05RemdaZDZtT2MySUR2bjBXVS1uWG84NVBZOXJCZ2xkRnh2YzdiMTVJRmtJakxjT3ZRRUNKYWxuV1E3OUFIelo5aXBIZkpNcjNSR0o1UE56c0RkaDZxeFZkMjZOSjY5VERQMmpSWEt5TjZjSnN2b3FhR1dlSHlhNUJJRHdUc3FfYmhqZDdGRGMzbVZBamoyNkdTRDJna2M2cm4xSlJGQ04zWlAzU2t2N25BMUhWckdB?oc=5",
+   "k": "쿠바, 미국과의 외교 관계 단절 및 외교관 추방, 송환 항공편 운항 중단"
   },
   {
    "s": "BBC",
@@ -118,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말하다"
+   "t": "The housing market is still struggling, but prices keep rising. Here's why",
+   "u": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "k": "주택 시장은 여전히 어려움을 겪고 있지만 가격은 계속 오르고 있습니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -130,9 +130,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-   "u": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-   "k": "반도체뿐만이 아닙니다 — 중국으로의 수출에 대한 새로운 통제 조치가 더 광범위한 AI 무역에 타격을 줄 수 있는 방법"
+   "t": "This map shows why the strike on Cuba is rattling the natural-gas market",
+   "u": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "k": "이 지도는 쿠바에서의 파업이 천연가스 시장을 뒤흔들고 있는 이유를 보여줍니다."
   },
   {
    "s": "Moscow Times",
@@ -160,9 +160,9 @@
   },
   {
    "s": "CNA",
-   "t": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
-   "u": "https://www.channelnewsasia.com/business/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-6740121",
-   "k": "소식통에 따르면, TIM이 EU 지원 AI 기가팩토리 입찰을 위한 이사회의 검토를 중단했다고 합니다."
+   "t": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+   "u": "https://www.channelnewsasia.com/world/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-6739981",
+   "k": "미국, 펜타곤의 중국 군수 기업 목록에서 CXMT 제외"
   },
   {
    "s": "Straits Times",
