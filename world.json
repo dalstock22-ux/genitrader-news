@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:08+09:00",
+ "updated": "2026-12-28T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,9 +58,9 @@
   },
   {
    "s": "CNA",
-   "t": "SIA, Scoot to ban power banks above 100Wh on board flights from Jan 1",
-   "u": "https://www.channelnewsasia.com/singapore/power-banks-100wh-sia-scoot-flights-ban-6739206",
-   "k": "SIA, 스쿠트항공, 1월 1일부터 기내에 100Wh 초과 보조 배터리 반입 금지"
+   "t": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
+   "u": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+   "k": "프리스미안, TKH 그룹의 광섬유 사업을 2억 4천만 달러에 인수"
   },
   {
    "s": "Straits Times",
@@ -76,9 +76,9 @@
   },
   {
    "s": "Euronews",
-   "t": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
-   "u": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
-   "k": "영국이 보안 침해 사건이 사상 최다였던 한 해를 맞이한 가운데, 보다폰쓰리가 사이버 공격을 받았습니다."
+   "t": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
+   "u": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
+   "k": "싱가포르, 엔비디아 칩 불법 이전 혐의로 메가스피드에 형사 고발"
   },
   {
    "s": "Buenos Aires Times",
@@ -88,21 +88,27 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: Minister",
+   "t": "Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister",
    "u": "https://www.scmp.com/business/banking-finance/article/3379539/hong-kong-target-tech-firms-southeast-asian-companies-listings-2027-minister",
    "k": "홍콩, 2027년 상장을 목표로 기술 기업 및 동남아시아 기업에 주목: 장관"
   },
   {
    "s": "Economic Times",
-   "t": "5 tax issues which Budget 2027 should fix",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms",
-   "k": "2027년 예산안에서 해결해야 할 5가지 세금 문제"
+   "t": "As AI grows, what’s shrinking in Indian IT?",
+   "u": "https://economictimes.indiatimes.com/ai/ai-insights/indian-it-needs-greater-transparency-on-whats-shrinking-in-the-ai-era-nasscom-chair-srikanth-velamakanni/articleshow/137099708.cms",
+   "k": "AI가 성장함에 따라 인도 IT 업계에서는 무엇이 축소되고 있나요?"
   },
   {
    "s": "CNN",
    "t": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips",
    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBUbUdRNV9SNzVmYTdTWVVudGgzQzdsS3lNTk9DbFQ0ZmxzSjZSV1hGcVEtR0cwMFJNeWVjNkFXRDJEbnA1bjZXM1ZkXzczaWwtVkJkNWh0S3VPNDVYZEdvTzRwU3NVM2tubmdoc2xicjc1aEJsRUJLRzlEc3o1ZnllT3E3TFVLajJnS1NqRDY4QkFfVFRiNy15SjNvX1U?oc=5",
    "k": "싱가포르, 엔비디아 칩을 불법으로 이전하기 위한 공모 혐의로 메가스피드에 형사 고발"
+  },
+  {
+   "s": "CNN",
+   "t": "Japan executes 2 death row inmates including 2016 care home killer",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2c4Vkl2Q2duUnBNZEFhYVhSbVNEN1FrbmRma3FnTjFJWFZkWURkN2tFUlpIQzlybURza2VERGZDUjZGMGJWdGxiRUdIT0JyVnhnbDdPekZFOERQVEZ0c1hQeW8wSkNJb2k0RkQ1Z05hNXNwWkZwaEhfMzVFMnFIWlVmMA?oc=5",
+   "k": "일본, 2016년 요양원 살인범 등 사형수 2명 집행"
   },
   {
    "s": "BBC",
@@ -115,12 +121,6 @@
    "t": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
    "u": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
    "k": "2027년 세계 초부유층의 투자 방식 — 그리고 그들이 피하는 것"
-  },
-  {
-   "s": "Guardian",
-   "t": "Western public opinion towards AI defined by distrust, survey finds",
-   "u": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-   "k": "설문조사 결과, 서구권 여론은 AI에 대해 불신으로 정의됨"
   },
   {
    "s": "MarketWatch",
@@ -148,9 +148,9 @@
   },
   {
    "s": "CNA",
-   "t": "Hollywood inches towards acceptance of AI",
-   "u": "https://www.channelnewsasia.com/lifestyle/entertainment/ai-acceptance-hollywood-val-kilmer-6739231",
-   "k": "AI 수용을 향해 나아가는 할리우드"
+   "t": "Global equity funds draw largest weekly inflow in five weeks",
+   "u": "https://www.channelnewsasia.com/business/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks-6739331",
+   "k": "글로벌 주식 펀드, 5주 만에 최대 주간 자금 유입 기록"
   },
   {
    "s": "Straits Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
-   "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
-   "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세와는 다른 양상을 보임"
+   "t": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+   "u": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+   "k": "영국이 보안 침해 사건이 사상 최다였던 한 해를 맞이한 가운데, 보다폰쓰리가 사이버 공격을 받았습니다."
   },
   {
    "s": "SCMP",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Employer gave gold as Diwali gift, got tax notice",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/employer-gifts-1700-grams-of-gold-in-coins-weighing-5-grams-and-10-grams-on-diwali-income-tax-dept-sends-notice-employer-wins-case-in-itat-mumbai/articleshow/137098116.cms",
-   "k": "고용주가 디왈리 선물로 금을 주자 세금 고지서가 발부되었습니다."
+   "t": "5 tax issues which Budget 2027 should fix",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms",
+   "k": "2027년 예산안에서 해결해야 할 5가지 세금 문제"
   }
  ]
 }
