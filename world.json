@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T09:08+09:00",
+ "updated": "2026-12-28T09:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Dominican Republic seizes more than 70,000 gallons of diesel bound for Cuba amid rising US pressure",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV0JwUXdaNkppQzNwQlpsUWxiSUJhRXlzWjBzWVpRNml0MXdvUldDa0tES0J0bzl1RFJEdXdfbDR1ZklpejlzY0pYSXd6Sng4Sk5Ddlh1NkR3SEpnWWJCMFlSVDNTNlVlWU5KOF9RYXVvWEU1d3Z5OGdTUVRfemJWUnUxRFA0c3JjbGhuY1ROekZJdw?oc=5",
-   "k": "미국의 압박이 거세지는 가운데 도미니카 공화국, 쿠바로 향하던 경유 70,000갤런 이상 압수"
+   "t": "Trump says he won’t sign chips bill, but will allow it to take effect",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91d0t0Rk5ZSlFTbWV1SGdUVlFSZU5oV3V0QkowYktYNmVxSHk1XzlOMEtBMmhCWk1iMEJWZHN4eFVOSlV4dmtST1VKQkx0RVZ1M1ZxWU1MckY3a0tnRW5nclFaTkRRb1M4akJoMGFCbzNJbDVjTkE1S1JNWFQtZw?oc=5",
+   "k": "트럼프, 반도체 법안에 서명하지 않겠지만 법안이 발효되도록 허용하겠다고 밝혀"
   },
   {
    "s": "CNN",
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "If AI is so good, why is no one using it? | Eduardo Porter",
-   "u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-   "k": "AI가 그렇게 뛰어나다면 왜 아무도 사용하지 않을까요? | 에두아르도 포터"
+   "t": "How snacks are attempting a healthy makeover with a protein injection",
+   "u": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+   "k": "단백질 주입으로 건강한 변신을 시도하는 스낵"
   },
   {
    "s": "MarketWatch",
-   "t": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "u": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "k": "은퇴할 준비가 되셨나요? 직장 생활 이후의 삶이 행복할 수 있도록 다음 5가지 질문에 답해 보세요."
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -52,9 +52,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Wartime budget leaves Iranian workers facing runaway inflation",
-   "u": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-   "k": "전시 예산으로 인해 이란 노동자들이 통제 불능의 인플레이션에 직면하다"
+   "t": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+   "u": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+   "k": "트럼프 대통령, 중국에 대한 칩 판매 제한을 위한 미국 의회의 노력에 서명 거부"
   },
   {
    "s": "Arab News",
@@ -64,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "Trump says he won't sign chip export control bill, but will allow it to become law",
-   "u": "https://www.channelnewsasia.com/world/us-trump-chip-export-control-bill-law-6738721",
-   "k": "트럼프, 반도체 수출 통제 법안에 서명하지 않겠지만 법률로 제정되는 것은 허용하겠다고 밝혀"
+   "t": "Japan November factory output edges up 0.2% month-on-month",
+   "u": "https://www.channelnewsasia.com/business/japan-november-factory-output-edges-up-02-month-month-6738776",
+   "k": "일본 11월 공장 생산량 전월 대비 0.2% 증가"
   },
   {
    "s": "Straits Times",
@@ -76,9 +76,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Crypto industry prepares for next phase",
-   "u": "https://www.bangkokpost.com/business/general/3379274/crypto-industry-prepares-for-next-phase",
-   "k": "암호화폐 산업, 다음 단계를 준비하다"
+   "t": "Dollar may trip up bears again in 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379205/dollar-may-trip-up-bears-again-in-2027",
+   "k": "달러는 2027년에 다시 하락세를 보일 수 있습니다."
   },
   {
    "s": "Euronews",
@@ -130,39 +130,39 @@
   },
   {
    "s": "Guardian",
-   "t": "Western public opinion towards AI defined by distrust, survey finds",
-   "u": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-   "k": "설문조사 결과, 서구권 여론은 AI에 대해 불신으로 정의됨"
+   "t": "Britain’s safeguards against AI attacks are too weak | Letters",
+   "u": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+   "k": "영국의 AI 공격에 대한 방어 조치가 너무 취약합니다 | 서한"
   },
   {
    "s": "MarketWatch",
-   "t": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "u": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-   "k": "주식 시장은 아직 바닥을 찍지 않았습니다. 그럼에도 불구하고 제가 매수하는 이유는 다음과 같습니다."
+   "t": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "u": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "k": "‘바가지를 쓰는 데 지쳤어요’: SUV를 사면 ‘보험료 동결’이 해제되고 1,700달러짜리 자동차 보험료가 두 배로 오를 수 있습니다. 어떻게 해야 할까요?"
   },
   {
    "s": "Al Jazeera",
-   "t": "‘US pressure on Cuba is causing enormous mental health crisis’",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-   "k": "'쿠바에 대한 미국의 압박이 심각한 정신 건강 위기를 초래하고 있습니다'"
+   "t": "Wartime budget leaves Iranian workers facing runaway inflation",
+   "u": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+   "k": "전시 예산으로 인해 이란 노동자들이 통제 불능의 인플레이션에 직면하다"
   },
   {
    "s": "CNA",
-   "t": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "u": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661",
-   "k": "Google, 암호화 위험을 줄이기 위한 Gemini 보호 조치 도입"
+   "t": "Trump says he won't sign chip export control bill, but will allow it to become law",
+   "u": "https://www.channelnewsasia.com/world/us-trump-chip-export-control-bill-law-6738721",
+   "k": "트럼프, 반도체 수출 통제 법안에 서명하지 않겠지만 법률로 제정되는 것은 허용하겠다고 밝혀"
   },
   {
    "s": "Straits Times",
-   "t": "askST Jobs: Is it unreasonable to take annual leave during a busy period at work?",
-   "u": "https://www.straitstimes.com/singapore/jobs/askst-jobs-is-it-unreasonable-to-take-annual-leave-during-a-busy-period-at-work",
-   "k": "askST 채용 정보: 업무가 바쁜 기간에 연차 휴가를 사용하는 것이 부당한가요?"
+   "t": "New year, new rules: What’s ahead for Singapore workers and bosses in 2027",
+   "u": "https://www.straitstimes.com/business/new-year-new-rules-whats-ahead-for-singapore-workers-and-bosses-in-2027",
+   "k": "새해, 새로운 규칙: 2027년 싱가포르 근로자와 고용주에게 다가올 변화"
   },
   {
    "s": "Bangkok Post",
-   "t": "Businesses offer 2027 wish list",
-   "u": "https://www.bangkokpost.com/business/general/3379265/businesses-offer-2027-wish-list",
-   "k": "기업이 제시하는 2027년 위시리스트"
+   "t": "Oil holds steady as war risk eases",
+   "u": "https://www.bangkokpost.com/business/general/3379211/oil-holds-steady-as-war-risk-eases",
+   "k": "전쟁 위험이 완화되면서 유가는 안정세를 유지"
   },
   {
    "s": "Euronews",
