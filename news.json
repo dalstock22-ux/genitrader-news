@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:08:01+09:00",
+  "updated": "2026-12-28T09:37:58+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,20 @@
   },
   "items": [
     {
+      "category": "부동산",
+      "title": "새해 첫달 전국 1만6천가구 분양 대기…수도권 73% 달해",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228028000003",
+      "published": "2026-12-28T09:11:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "코스피, 장초반 1%대 하락 5,200선 하회…코스닥도 약세",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228032200008",
+      "published": "2026-12-28T09:10:00+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "울산시, 일자리 창출 우수 강소기업 10곳 인증패 수여",
       "source": "연합뉴스",
@@ -68,11 +82,18 @@
       "published": "2026-12-28T08:42:43+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "대신증권 \"배당락은 일시적 조정…1월 증시는 외국인이 결정\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228023800008",
+      "published": "2026-12-28T08:37:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "\"칩 좀 달라\"던 올트먼의 돌변…이제 삼성·SK가 줄 설 판 [김인엽의 AI 프런티어]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612284732i",
-      "published": "2026-12-28T08:35:07+09:00"
+      "published": "2026-12-28T08:35:00+09:00"
     },
     {
       "category": "부동산",
@@ -86,7 +107,14 @@
       "title": "트럼프 \"對中 AI칩 수출통제법 서명 안 해\"…거부권 대신 '무서명 발효'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612284718i",
-      "published": "2026-12-28T08:20:54+09:00"
+      "published": "2026-12-28T08:20:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "한 달 만에 2억 넘게 빠졌다…은마아파트 집주인들 '울상' [시장톡]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122498026",
+      "published": "2026-12-28T06:30:00+09:00"
     },
     {
       "category": "해외시장",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122739087",
       "published": "2026-12-27T14:13:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "보증금 12.5억 그대로인데…월세로 '연 1680만원' 더 낸다 [이송렬의 부동산한입]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122496166",
-      "published": "2026-12-27T13:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"기술 독립은 사치\"…中 전기차 공세에 닛산, 도요타·혼다와 손잡나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612273805i",
-      "published": "2026-12-27T11:52:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"금리 0.25%P 오르면 이자 1.9조 늘어\"…저소득 자영업자 연체율 10년 만에 최고",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122737297",
-      "published": "2026-12-27T11:29:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227017500003",
-      "published": "2026-12-27T11:00:00+09:00"
     }
   ]
 }
