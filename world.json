@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:38+09:00",
+ "updated": "2026-12-29T07:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -45,12 +45,6 @@
    "k": "슬로바키아의 피코 총리와 푸틴 대통령, 모스크바에서 우크라이나 및 에너지 공급 문제 논의"
   },
   {
-   "s": "TASS",
-   "t": "Prime Ministers of Russia, Azerbaijan discussed trade and economic cooperation",
-   "u": "https://tass.com/politics/2242443",
-   "k": "러시아, 아제르바이잔 총리, 무역 및 경제 협력 논의"
-  },
-  {
    "s": "Al Jazeera",
    "t": "US markets dip amid geopolitical tensions and Cuba military strike",
    "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
@@ -64,15 +58,15 @@
   },
   {
    "s": "CNA",
-   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
-   "u": "https://www.channelnewsasia.com/world/russias-putin-admits-finland-missile-incursion-blames-technical-fault-6740201",
-   "k": "러시아의 푸틴 대통령, 핀란드 미사일 침범 사실 인정하며 기술적 결함 탓으로 돌려"
+   "t": "AI enrichment classes for children are gaining popularity in Singapore. But is there a need to start young?",
+   "u": "https://www.channelnewsasia.com/singapore/ai-enrichment-class-children-popularity-young-age-6730316",
+   "k": "싱가포르에서 어린이들을 위한 AI 심화 수업이 인기를 끌고 있습니다. 하지만 어릴 때부터 시작할 필요가 있을까요?"
   },
   {
    "s": "Straits Times",
-   "t": "‘No secrets to winning’: Singapore casino dealers tackle misconceptions about their job",
-   "u": "https://www.straitstimes.com/business/no-secrets-to-winning-singapore-casino-dealers-tackle-misconceptions-about-their-job",
-   "k": "'승리에 비결은 없다': 싱가포르 카지노 딜러들이 자신의 직업에 대한 오해를 해소하다"
+   "t": "US stocks close lower as Cuba attack dampens risk appetite",
+   "u": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite",
+   "k": "쿠바 공격으로 위험 선호 심리가 위축되면서 미국 주식 시장이 하락 마감"
   },
   {
    "s": "Bangkok Post",
@@ -148,15 +142,15 @@
   },
   {
    "s": "CNA",
-   "t": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-   "u": "https://www.channelnewsasia.com/world/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-6739981",
-   "k": "미국, 펜타곤의 중국 군수 기업 목록에서 CXMT 제외"
+   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
+   "u": "https://www.channelnewsasia.com/world/russias-putin-admits-finland-missile-incursion-blames-technical-fault-6740201",
+   "k": "러시아의 푸틴 대통령, 핀란드 미사일 침범 사실 인정하며 기술적 결함 탓으로 돌려"
   },
   {
    "s": "Straits Times",
-   "t": "US goods trade deficit hits record on AI-led imports surge",
-   "u": "https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
-   "k": "AI 주도 수입 급증으로 미국 상품 무역 적자가 사상 최고치를 기록했습니다."
+   "t": "‘No secrets to winning’: Singapore casino dealers tackle misconceptions about their job",
+   "u": "https://www.straitstimes.com/business/no-secrets-to-winning-singapore-casino-dealers-tackle-misconceptions-about-their-job",
+   "k": "'승리에 비결은 없다': 싱가포르 카지노 딜러들이 자신의 직업에 대한 오해를 해소하다"
   },
   {
    "s": "Bangkok Post",
@@ -181,6 +175,12 @@
    "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
    "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
    "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
+  },
+  {
+   "s": "Economic Times",
+   "t": "NBFCs lean more on banks for funding",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/nbfcs-lean-more-on-banks-for-funding/articleshow/137120454.cms",
+   "k": "NBFC는 자금 조달을 위해 은행에 더 의존합니다."
   }
  ]
 }
