@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T21:07+09:00",
+ "updated": "2026-12-28T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Sailing between two continents costs less than a coffee in this European city",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1ctU0lKdkptVmo1VXNpeFB3aG5QQTk0V002SDdTckpweHpRc2V3S01QNzFBUjBnV0tCMVlPWDA5TTdNWkcxNjAzeWpZdTFWZ0EzQnd0MEJZT2hJWWxjVnhRNy11Vkk2Q09Hd2wyM1hRbGdfbE9fX0JiSmp3OUxPQU9kMTI?oc=5",
-   "k": "이 유럽 도시에서는 두 대륙 사이를 항해하는 비용이 커피 한 잔 값보다 저렴합니다."
+   "t": "CNN reports from Havana in the aftermath of US strikes on Cuba",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU09xbm9MRW5KbjNsTFdJZ084RUpxUVIwMkF6VnZkWjAxQmI2XzkyZTdQbDNzQjR2WjRDNWRuWDBJX255bjN1ODFROW9WaTFoS2RTSmhSVm9yMVN3ZjdRWnR6UFB3WlM0d3hScG5oRDFYNUJJZDJKREx1SXEwZVhEX29NOEkzR3N5Z2c?oc=5",
+   "k": "미국의 쿠바 공격 이후 CNN의 아바나 현장 보도"
   },
   {
    "s": "CNN",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-   "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "k": "트럼프 대통령, 미국이 쿠바에 '정밀 타격'을 가했다고 밝혀"
+   "t": "U.S. closes Cuba airspace to commercial flights after attack",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "k": "미국, 공격 이후 민간 항공편에 쿠바 영공 폐쇄"
   },
   {
    "s": "CNBC",
@@ -46,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Google just pulled off a surprising AI comeback. Here’s how.",
-   "u": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-   "k": "Google이 놀라운 AI 컴백을 이뤄냈습니다. 그 방법은 다음과 같습니다."
+   "t": "U.S. strikes Cuba. Why tech stocks were already falling.",
+   "u": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+   "k": "미국, 쿠바를 공격하다. 기술주가 이미 하락하고 있던 이유."
   },
   {
    "s": "Moscow Times",
@@ -112,9 +112,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "BoB to pay Rs 73 lakh in bank heist case",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/bank-of-baroda-to-pay-rs-73-5-lakh-to-14-customers-over-navi-mumbai-bank-heist-strong-room-was-just-an-ordinary-room-says-ncdrc/articleshow/137107969.cms",
-   "k": "BoB, 은행 강도 사건과 관련해 730만 루피 배상"
+   "t": "Bank of Baroda locker theft: Customers to get 70L",
+   "u": "https://economictimes.indiatimes.com/wealth/legal/will/bank-locker-theft-thieves-dig-tunnel-for-5-months-to-steal-gold-silver-and-cash-from-more-than-30-bank-lockers-ncdrc-orders-rs-70-lakh-compensation-for-customers/articleshow/137106971.cms",
+   "k": "바르다 은행 금고 도난 사건: 고객에게 700만 루피 보상"
+  },
+  {
+   "s": "CNN",
+   "t": "Sailing between two continents costs less than a coffee in this European city",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1ctU0lKdkptVmo1VXNpeFB3aG5QQTk0V002SDdTckpweHpRc2V3S01QNzFBUjBnV0tCMVlPWDA5TTdNWkcxNjAzeWpZdTFWZ0EzQnd0MEJZT2hJWWxjVnhRNy11Vkk2Q09Hd2wyM1hRbGdfbE9fX0JiSmp3OUxPQU9kMTI?oc=5",
+   "k": "이 유럽 도시에서는 두 대륙 사이를 항해하는 비용이 커피 한 잔 값보다 저렴합니다."
   },
   {
    "s": "CNN",
@@ -130,15 +136,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
-   "u": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
-   "k": "기고문: 미국에서 홍역이 다시 유행하면서 발생하는 숨겨진 경제적 비용"
+   "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "k": "트럼프 대통령, 미국이 쿠바에 '정밀 타격'을 가했다고 밝혀"
   },
   {
    "s": "MarketWatch",
-   "t": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "k": "제 동생이 아버지를 모시고 살게 되었는데, 이제는 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
+   "t": "Google just pulled off a surprising AI comeback. Here’s how.",
+   "u": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+   "k": "Google이 놀라운 AI 컴백을 이뤄냈습니다. 그 방법은 다음과 같습니다."
   },
   {
    "s": "TASS",
@@ -175,12 +181,6 @@
    "t": "Delta Electronics to invest B13.6bn in Samut Prakan expansion",
    "u": "https://www.bangkokpost.com/business/investment/3379363/delta-electronics-to-invest-b136bn-in-samut-prakan-expansion",
    "k": "델타전자가 사무트프라칸 공장 확장 프로젝트에 136억 바트 투자"
-  },
-  {
-   "s": "Euronews",
-   "t": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
-   "u": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
-   "k": "싱가포르, 엔비디아 칩 불법 이전 혐의로 메가스피드에 형사 고발"
   }
  ]
 }
