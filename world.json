@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:40+09:00",
+ "updated": "2026-12-28T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRkozd2xXaGo2cy1KWEJ6bmg5TktXYUkwd3ZuaVJyOFZIZXZUMDZ1MHpITUxWOTFkWXllZW41VVlnc0p1X3hucnkzbHhodGpxMGpTTVo2MllYbjJUZ0pRQnR3M3JNVUprUTFaaHRTUll5aXZaZ28wZlh4aVpLbUE?oc=5",
-   "k": "민간 제트기가 연루된 사고로 공중 충돌 경보가 발령된 후 델타 항공편이 안전하게 착륙했습니다."
+   "t": "Soviet era missiles, short-range drones: Experts describe Cuba’s military prowess might as ‘limited’",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEFmaFVwWXJPVXAwZGlFb28xSU9zOVZQS09BWklpTFdmdXJ3M2swMGkxVE9SaFhRbU54X1JjM0RfaWV6Ti1GcnVaRVBtZi1GVEpsUUNLdFpqQzJYV1hFamR5RWxfNU50blFaQ2pEaURPLUVNa1JacFM5QXZDTmlXWHlPcjFGVmRfMEFWa0RzOA?oc=5",
+   "k": "소련 시대 미사일, 단거리 드론: 전문가들은 쿠바의 군사력을 '제한적'이라고 평가합니다."
   },
   {
    "s": "BBC",
@@ -28,15 +28,15 @@
   },
   {
    "s": "CNBC",
+   "t": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "k": "미국, 공격 이후 민간 항공편에 쿠바 영공 폐쇄"
+  },
+  {
+   "s": "CNBC",
    "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
-  },
-  {
-   "s": "Guardian",
-   "t": "London has had biggest exodus of residents among big global capitals, says OECD",
-   "u": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "k": "OECD, \"런던이 세계 주요 수도 중 주민 유출이 가장 많다\"고 밝혀"
   },
   {
    "s": "MarketWatch",
@@ -54,13 +54,13 @@
    "s": "TASS",
    "t": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN",
    "u": "https://tass.com/world/2242261",
-   "k": "쿠바, 미국 원자력발전소 2곳과 정유공장에 위협 가해 — 유엔 주재 미국 대사"
+   "k": "쿠바, 미국 원자력발전소 2곳과 정유공장에 위협 가함 — 유엔 주재 미국 대사"
   },
   {
    "s": "Al Jazeera",
-   "t": "Bernie Sanders calls for urgent guardrails on AI",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
-   "k": "버니 샌더스, AI에 대한 긴급한 안전장치 마련 촉구"
+   "t": "China warns of countermeasures over proposed US AI chip restrictions",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
+   "k": "중국, 미국이 제안한 AI 칩 제한 조치에 대한 대응 조치 경고"
   },
   {
    "s": "Arab News",
@@ -81,28 +81,22 @@
    "k": "일본의 스미토모 미쓰이, 인도의 예스 은행 인수 예정: 보도"
   },
   {
-   "s": "Bangkok Post",
-   "t": "Thailand's manufacturing output forecast to grow 2% in 2027",
-   "u": "https://www.bangkokpost.com/business/general/3379366/thailands-manufacturing-output-forecast-to-grow-2-in-2027",
-   "k": "태국의 제조업 생산량, 2027년 2% 성장 전망"
-  },
-  {
    "s": "Euronews",
    "t": "Portugal ends year with fuel prices rising twice in one week",
    "u": "https://www.euronews.com/2026/12/28/portugal-ends-year-with-fuel-prices-rising-twice-in-one-week",
-   "k": "포르투갈, 한 주에 두 차례나 유류 가격이 오르며 한 해를 마무리"
+   "k": "포르투갈, 한 주에 두 차례나 연료 가격이 오르며 한 해를 마무리"
   },
   {
    "s": "SCMP",
    "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
    "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
-   "k": "홍콩 모기지 리파이낸싱 등록 건수가 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
+   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   },
   {
    "s": "Economic Times",
-   "t": "Bank of Baroda locker theft: Customers to get 70L",
-   "u": "https://economictimes.indiatimes.com/wealth/legal/will/bank-locker-theft-thieves-dig-tunnel-for-5-months-to-steal-gold-silver-and-cash-from-more-than-30-bank-lockers-ncdrc-orders-rs-70-lakh-compensation-for-customers/articleshow/137106971.cms",
-   "k": "바르다 은행 금고 도난 사건: 고객에게 700만 루피 보상"
+   "t": "SpiceJet gives Jan dates for delayed fund-use reports",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-sets-january-deadlines-for-overdue-fund-use-reports-after-bse-query/articleshow/137111424.cms",
+   "k": "스파이스젯, 자금 사용 내역 보고서 제출 기한을 1월로 연기"
   },
   {
    "s": "CNN",
@@ -111,22 +105,22 @@
    "k": "이 유럽 도시에서는 두 대륙 사이를 항해하는 비용이 커피 한 잔 값보다 저렴합니다."
   },
   {
+   "s": "CNN",
+   "t": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRkozd2xXaGo2cy1KWEJ6bmg5TktXYUkwd3ZuaVJyOFZIZXZUMDZ1MHpITUxWOTFkWXllZW41VVlnc0p1X3hucnkzbHhodGpxMGpTTVo2MllYbjJUZ0pRQnR3M3JNVUprUTFaaHRTUll5aXZaZ28wZlh4aVpLbUE?oc=5",
+   "k": "델타 항공편, 민간 제트기와의 충돌 경고가 발령된 사고 후 안전하게 착륙"
+  },
+  {
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
   },
   {
    "s": "CNBC",
-   "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-   "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "k": "트럼프 대통령, 미국이 쿠바에 '정밀 타격'을 가했다고 밝혀"
-  },
-  {
-   "s": "Guardian",
-   "t": "Steel industry calls on UK government for £2.5bn promised investment",
-   "u": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
-   "k": "철강업계, 영국 정부에 약속한 25억 파운드의 투자 요청"
+   "t": "From AI bets to oil shocks: turbulent 2026 in six charts",
+   "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
    "s": "MarketWatch",
@@ -138,13 +132,13 @@
    "s": "TASS",
    "t": "Supercam drones talk to each other using AI — Rostec CEO",
    "u": "https://tass.com/defense/2242245",
-   "k": "슈퍼캠 드론, AI를 사용해 서로 소통 — 로스텍 CEO"
+   "k": "Supercam 드론, AI를 사용하여 서로 통신 — 로스텍 CEO"
   },
   {
    "s": "Al Jazeera",
-   "t": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-   "u": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-   "k": "예멘 내전이 격화되면서 소비자들이 지출을 줄이고 기업들이 타격을 입고 있습니다."
+   "t": "Bernie Sanders calls for urgent guardrails on AI",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+   "k": "버니 샌더스, AI에 대한 긴급한 안전 장치 마련 촉구"
   },
   {
    "s": "Arab News",
@@ -156,19 +150,13 @@
    "s": "CNA",
    "t": "Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?",
    "u": "https://www.channelnewsasia.com/business/explainer-ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-6739591",
-   "k": "설명 - AI가 금융사에게 사이버 위험을 증가시키면서, 이는 소비자에게 어떤 의미가 있을까요?"
+   "k": "설명 - AI가 금융사에게 사이버 위험을 증가시키면서, 소비자에게는 어떤 의미가 있을까요?"
   },
   {
    "s": "Straits Times",
    "t": "Anxious customers visit Maybank branches to check accounts after cyberattack",
    "u": "https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack",
    "k": "사이버 공격 이후 계좌를 확인하기 위해 메이뱅크 지점을 방문하는 불안한 고객들"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Delta Electronics to invest B13.6bn in Samut Prakan expansion",
-   "u": "https://www.bangkokpost.com/business/investment/3379363/delta-electronics-to-invest-b136bn-in-samut-prakan-expansion",
-   "k": "델타전자가 사무트프라칸 공장 확장 프로젝트에 136억 바트 투자"
   },
   {
    "s": "Euronews",
@@ -180,7 +168,19 @@
    "s": "SCMP",
    "t": "‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links",
    "u": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
-   "k": "‘인터넷 연결 차단’: 중국 기업들이 은행 결제 링크에 대한 사이버 공격을 막기 위해 안간힘을 쓰고 있습니다."
+   "k": "‘인터넷 연결 차단’: 은행 결제 링크에 대한 사이버 공격을 막기 위해 중국 기업들이 분투하고 있습니다."
+  },
+  {
+   "s": "Economic Times",
+   "t": "Gold price forecast: Why gold falls below $3,600",
+   "u": "https://economictimes.indiatimes.com/world/business/gold-price-forecast-why-gold-falls-below-3600-as-january-fed-rate-hike-bets-rise-with-3426-emerging-as-a-key-downside-target/articleshow/137108790.cms",
+   "k": "금 가격 전망: 금 가격이 3,600달러 아래로 하락하는 이유"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump shares images of what he says were US strike targets in Cuba",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNHEzWE5xMTJQdW9GWWM1ZnZmd2l1ZnBiRDg2Y3pFc0dKRExwZmRCVTdwRFBTS0ZBTERfeHlWdURBb3Vtb1hDLUtvZnYyMC1VeGVwLVkxam1NZDVMNVltLWoxUnJFR01MeVFwTFBHQ3FnSFhyd0NpdUM0dUczVXlQY09SNlFOQQ?oc=5",
+   "k": "트럼프 전 대통령, 쿠바 내 미군 공격 목표물이라고 주장하는 이미지 공유"
   }
  ]
 }
