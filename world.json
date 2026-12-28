@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T14:08+09:00",
+ "updated": "2026-12-28T14:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Seven people transported to hospital after shooting at a Sikh temple in California, authorities say",
+   "t": "Six people transported to hospital after shooting at a Sikh temple in California, authorities say",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpNUNMWW5sZHFfaF8tMDdCb0ZHWWw2RmQyU0tUZkozejdkN3g1SkV4R3Jqc2pLUjhYbWNtQUNRRDRJRlVvQWU1X0duNV9NdjhtYmZIZ054WGpkOHhHdjJtRGNLWEwyX0ZRLTVDMmtKSzVsQUc3V3A1Zg?oc=5",
    "k": "당국에 따르면 캘리포니아의 시크교 사원에서 총격 사건이 발생한 후 7명이 병원으로 이송되었다고 합니다."
   },
@@ -100,15 +100,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump says he won’t sign chips bill, but will allow it to take effect",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91d0t0Rk5ZSlFTbWV1SGdUVlFSZU5oV3V0QkowYktYNmVxSHk1XzlOMEtBMmhCWk1iMEJWZHN4eFVOSlV4dmtST1VKQkx0RVZ1M1ZxWU1MckY3a0tnRW5nclFaTkRRb1M4akJoMGFCbzNJbDVjTkE1S1JNWFQtZw?oc=5",
-   "k": "트럼프, 반도체 법안에 서명하지 않겠지만 법안이 발효되도록 허용하겠다고 밝혀"
-  },
-  {
-   "s": "CNN",
-   "t": "Trump says he won’t sign chip export bill, but will allow it to take effect",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
-   "k": "트럼프, 반도체 수출 법안에 서명하지 않겠지만 법안 발효는 허용하겠다고 밝혀"
+   "t": "Tatyana Tarasova, Russian coach of Olympic figure skating champions, dies at 79",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1lPYzlFTUw5bG14OW1JNEREckZDU2MyeHM4R1VVbms2UDZSM1VvQUZQS1pDYWFVN3FsWEUtbDV6YXdzdkR1N0VUN09mUTh5U0Fnd25iamRuSHNPdnRhbEZuTHhjVEhsN0N2a0J1Z1kxYVROZlhBSk9VY0JNblVtN21reENteGZibEdLWHJ3d1dkQQ?oc=5",
+   "k": "올림픽 피겨 스케이팅 챔피언의 러시아 코치인 타티아나 타라소바, 향년 79세로 별세"
   },
   {
    "s": "BBC",
@@ -181,6 +175,12 @@
    "t": "How Hong Kong’s watchdog aims to tighten IPO oversight without killing market momentum",
    "u": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
    "k": "홍콩 금융감독원이 시장 모멘텀을 꺾지 않으면서 IPO 감독을 강화하려는 방법"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Trump spares Xi's feelings with a chip on his shoulder",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-signals-china-chip-curbs-will-become-law-despite-refusing-to-sign/articleshow/137094039.cms",
+   "k": "트럼프, 시 주석의 감정을 고려해 반도체 문제에 대해 유화적 태도 보여"
   }
  ]
 }
