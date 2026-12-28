@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-29T02:08+09:00",
+ "updated": "2026-12-29T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "CNN’s Patrick Oppmann reports from Havana, Cuba after U.S strike on warehouse",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0doZ19nNTZFNnZkLW4wNnJYTkdDQ0ttejI3eHhMMUtkdmZYY3NIYWUyMjBUT2JXME5rY1o0VGdkOEpUcXpYTzc2ZmdYNGZtYTZxSXkyOElzREl6YVA4dW9YUXp0VmNJWWFOMjRPUHVyN29fSmMtU2JiQW9iZnBveFA1UDFDQVlpN3hZajdzMEVXWHVsU3p2UjBQejAzN0E1dUV1TXhTNno?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0doZ19nNTZFNnZkLW4wNnJYTkdDQ0ttejI3eHhMMUtkdmZYY3NIYWUyMjBUT2JXME5rY1o0VGdkOEpUcXpYTzc2ZmdYNGZtYTZxSXkyOElzREl6YVA4dW9YUXp0VmNJWWFOMjRPUHVyN29fSmMtU2JiQW9iZnBveFA1UDFDQVlpN3hZajdzMEVXWHVsU3p2UjBQejAzN0E1dUV1TXhTNno?oc=5",
+   "k": "미국의 창고 공격 후 쿠바 아바나에서 CNN의 패트릭 옵만 기자가 보도합니다."
   },
   {
    "s": "BBC",
@@ -18,11 +19,6 @@
    "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
    "k": "트럼프, AI 칩 수출에 엄격한 제한을 두는 법안에 서명하지 않겠다고 밝혀"
-  },
-  {
-   "s": "CNBC",
-   "t": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-   "u": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
   },
   {
    "s": "CNBC",
@@ -44,25 +40,27 @@
   },
   {
    "s": "TASS",
-   "t": "US market opens in the red after strike on Cuba",
-   "u": "https://tass.com/economy/2242377",
-   "k": "쿠바 공습 후 미국 증시 하락세로 개장"
+   "t": "Prime Ministers of Russia, Azerbaijan discussed trade and economic cooperation",
+   "u": "https://tass.com/politics/2242443",
+   "k": "러시아, 아제르바이잔 총리, 무역 및 경제 협력 논의"
   },
   {
    "s": "Al Jazeera",
    "t": "US markets dip amid geopolitical tensions and Cuba military strike",
-   "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
+   "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+   "k": "지정학적 긴장과 쿠바 군사 공격으로 미국 시장 하락"
   },
   {
    "s": "Arab News",
    "t": "From data to meaning in the AI age",
-   "u": "https://www.arabnews.com/opinion/from-data-to-meaning-in-the-ai-age-3014874"
+   "u": "https://www.arabnews.com/opinion/from-data-to-meaning-in-the-ai-age-3014874",
+   "k": "AI 시대에 데이터에서 의미로"
   },
   {
    "s": "CNA",
-   "t": "Rosstat delays key economic data publication again after October cyberattack",
-   "u": "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876",
-   "k": "러시아 통계청, 10월 사이버 공격 이후 핵심 경제 지표 발표를 또다시 연기"
+   "t": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
+   "u": "https://www.channelnewsasia.com/business/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-6740121",
+   "k": "소식통에 따르면, TIM이 EU 지원 AI 기가팩토리 입찰을 위한 이사회의 검토를 중단했다고 합니다."
   },
   {
    "s": "Straits Times",
@@ -114,9 +112,9 @@
   },
   {
    "s": "CNBC",
-   "t": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-   "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "k": "미국, 공격 이후 민간 항공편에 쿠바 영공 폐쇄"
+   "t": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "u": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "k": "싱가포르, 엔비디아의 전 고객사인 메가스피드에 대해 1억 6,200만 달러 이상의 범죄 수익금 혐의로 기소"
   },
   {
    "s": "CNBC",
@@ -138,9 +136,9 @@
   },
   {
    "s": "TASS",
-   "t": "Rostec’s civilian-segment revenue more than tripled over decade — CEO",
-   "u": "https://tass.com/economy/2242331",
-   "k": "로스텍의 민간 부문 매출, 10년 만에 3배 이상 증가 — CEO"
+   "t": "US market opens in the red after strike on Cuba",
+   "u": "https://tass.com/economy/2242377",
+   "k": "쿠바 공습 후 미국 증시 하락세로 개장"
   },
   {
    "s": "Al Jazeera",
@@ -151,13 +149,14 @@
   {
    "s": "Arab News",
    "t": "Shoe factory explosions in Beirut’s southern suburbs reignite concerns over public safety",
-   "u": "https://www.arabnews.com/middle-east/shoe-factory-explosions-in-beiruts-southern-suburbs-reignite-concerns-over-public-safety-3018077"
+   "u": "https://www.arabnews.com/middle-east/shoe-factory-explosions-in-beiruts-southern-suburbs-reignite-concerns-over-public-safety-3018077",
+   "k": "베이루트 남부 교외 지역 신발 공장 폭발로 공공 안전에 대한 우려가 다시 고조"
   },
   {
    "s": "CNA",
-   "t": "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
-   "u": "https://www.channelnewsasia.com/business/global-banks-focusing-tech-resources-cyber-defenses-ai-fuels-hacking-threats-6739586",
-   "k": "AI가 해킹 위협을 가중시키는 가운데, 글로벌 은행들이 사이버 방어에 기술 자원을 집중"
+   "t": "Rosstat delays key economic data publication again after October cyberattack",
+   "u": "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876",
+   "k": "러시아 통계청, 10월 사이버 공격 이후 핵심 경제 지표 발표를 또다시 연기"
   },
   {
    "s": "Straits Times",
@@ -176,6 +175,12 @@
    "t": "The market winners and losers of 2026: Will the same trends continue in 2027?",
    "u": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
    "k": "2026년 시장의 승자와 패자: 2027년에도 같은 추세가 이어질까요?"
+  },
+  {
+   "s": "SCMP",
+   "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
+   "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
+   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   }
  ]
 }
