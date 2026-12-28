@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T16:07+09:00",
+ "updated": "2026-12-28T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBUbUdRNV9SNzVmYTdTWVVudGgzQzdsS3lNTk9DbFQ0ZmxzSjZSV1hGcVEtR0cwMFJNeWVjNkFXRDJEbnA1bjZXM1ZkXzczaWwtVkJkNWh0S3VPNDVYZEdvTzRwU3NVM2tubmdoc2xicjc1aEJsRUJLRzlEc3o1ZnllT3E3TFVLajJnS1NqRDY4QkFfVFRiNy15SjNvX1U?oc=5",
-   "k": "싱가포르, 엔비디아 칩을 불법으로 이전하기 위한 공모 혐의로 메가스피드에 형사 고발"
+   "t": "US launches strike on Cuba, Trump says",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Za2FGLUxJOXdreTdXZy0xRlA4SUpybjdDMmNtSGFSaHgxX1J4dHBuYjBsTGZkZE44dFJjNUFld01ST2pvMXN5TVE0S21KMHZBYUxRdDJRa25xeXp5eEJzbjJFWGlTT1hPYXozNlJDeHRWZw?oc=5",
+   "k": "트럼프 대통령, 미국이 쿠바에 대한 공격을 개시했다고 밝힘"
   },
   {
    "s": "BBC",
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-   "u": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-   "k": "2027년 세계 초부유층의 투자 방식 — 그리고 그들이 피하는 것"
+   "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "k": "트럼프 대통령, 미국이 쿠바에 '정밀 타격'을 가했다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -52,9 +52,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-   "u": "https://www.arabnews.com/middle-east/explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says-3017996",
-   "k": "헤즈볼라, 베이루트 남부 폭발은 공장 내 화학 반응에 의한 것이라고 밝혀"
+   "t": "Houthi siege cuts off Mount Sabir produce from Taiz markets",
+   "u": "https://www.arabnews.com/middle-east/houthi-siege-cuts-off-mount-sabir-produce-from-taiz-markets-3018007",
+   "k": "후티 반군의 봉쇄로 사비르산 농산물이 타이즈 시장에서 사라지다"
   },
   {
    "s": "CNA",
@@ -88,9 +88,9 @@
   },
   {
    "s": "SCMP",
-   "t": "US chip restrictions on Beijing sink Hong Kong stocks and upend China market rebound",
-   "u": "https://www.scmp.com/business/china-business/article/3379508/us-chip-restrictions-beijing-sink-hong-kong-stocks-and-upend-china-market-rebound",
-   "k": "미국의 중국 반도체 규제로 홍콩 주식 하락 및 중국 시장 반등 중단"
+   "t": "BYD software update gives 3 million cars independent navigation on Chinese streets",
+   "u": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
+   "k": "BYD 소프트웨어 업데이트로 중국 도로에서 3백만 대의 차량이 독립적인 내비게이션을 이용할 수 있게 되었습니다."
   },
   {
    "s": "Economic Times",
@@ -100,9 +100,9 @@
   },
   {
    "s": "CNN",
-   "t": "Tatyana Tarasova, Russian coach of Olympic figure skating champions, dies at 79",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1lPYzlFTUw5bG14OW1JNEREckZDU2MyeHM4R1VVbms2UDZSM1VvQUZQS1pDYWFVN3FsWEUtbDV6YXdzdkR1N0VUN09mUTh5U0Fnd25iamRuSHNPdnRhbEZuTHhjVEhsN0N2a0J1Z1kxYVROZlhBSk9VY0JNblVtN21reENteGZibEdLWHJ3d1dkQQ?oc=5",
-   "k": "올림픽 피겨 스케이팅 챔피언의 러시아 코치인 타티아나 타라소바, 향년 79세로 별세"
+   "t": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBUbUdRNV9SNzVmYTdTWVVudGgzQzdsS3lNTk9DbFQ0ZmxzSjZSV1hGcVEtR0cwMFJNeWVjNkFXRDJEbnA1bjZXM1ZkXzczaWwtVkJkNWh0S3VPNDVYZEdvTzRwU3NVM2tubmdoc2xicjc1aEJsRUJLRzlEc3o1ZnllT3E3TFVLajJnS1NqRDY4QkFfVFRiNy15SjNvX1U?oc=5",
+   "k": "싱가포르, 엔비디아 칩을 불법으로 이전하기 위한 공모 혐의로 메가스피드에 형사 고발"
   },
   {
    "s": "BBC",
@@ -112,9 +112,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-   "u": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-   "k": "싱가포르, 엔비디아의 전 고객사인 메가스피드에 대해 1억 6,200만 달러 이상의 범죄 수익금 혐의로 기소"
+   "t": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+   "u": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+   "k": "2027년 세계 초부유층의 투자 방식 — 그리고 그들이 피하는 것"
   },
   {
    "s": "Guardian",
@@ -142,9 +142,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Trump calls Fed the ‘biggest’ US enemy over China or Russia",
-   "u": "https://www.arabnews.com/world/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia-3017998",
-   "k": "트럼프 대통령, 중국이나 러시아보다 연준을 미국의 '최대' 적이라고 지칭"
+   "t": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
+   "u": "https://www.arabnews.com/middle-east/explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says-3017996",
+   "k": "헤즈볼라, 베이루트 남부 폭발은 공장 내 화학 반응에 의한 것이라고 밝혀"
   },
   {
    "s": "CNA",
@@ -172,9 +172,9 @@
   },
   {
    "s": "SCMP",
-   "t": "How Hong Kong’s watchdog aims to tighten IPO oversight without killing market momentum",
-   "u": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
-   "k": "홍콩 금융감독원이 시장 모멘텀을 꺾지 않으면서 IPO 감독을 강화하려는 방법"
+   "t": "US chip restrictions on Beijing sink Hong Kong stocks and upend China market rebound",
+   "u": "https://www.scmp.com/business/china-business/article/3379508/us-chip-restrictions-beijing-sink-hong-kong-stocks-and-upend-china-market-rebound",
+   "k": "미국의 중국 반도체 규제로 홍콩 주식 하락 및 중국 시장 반등 중단"
   },
   {
    "s": "Economic Times",
