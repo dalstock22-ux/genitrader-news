@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:38:06+09:00",
+  "updated": "2026-12-29T04:38:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,27 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "공습에 샴페인 터뜨린 쿠바계 시민들, 트럼프 'FIGHT' 사진도 다시 떴다[이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612297053i",
+      "published": "2026-12-29T02:35:31+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"일부러 악천후 골랐다\"... 미군, 쿠바공격 상황 공개[이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612297045i",
+      "published": "2026-12-29T01:53:44+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "쿠바 공습에 미·중 갈등까지…다시 힘받는 '킹달러'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612297048i",
+      "published": "2026-12-29T01:36:14+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만]",
       "source": "한국경제",
@@ -66,6 +87,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612287021i",
       "published": "2026-12-29T00:03:15+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "쿠바 때리고 中 반도체 옥죈 트럼프…나스닥100 1% 하락 [월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612287019i",
+      "published": "2026-12-29T00:01:07+09:00"
     },
     {
       "category": "해외시장",
@@ -139,10 +167,24 @@
     },
     {
       "category": "부동산",
+      "title": "'한화포레나 청주센트럴'…13개 동 1621가구 분양",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122864331",
+      "published": "2026-12-28T17:22:34+09:00"
+    },
+    {
+      "category": "부동산",
       "title": "내달 과천에서 4071가구 나온다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122864341",
       "published": "2026-12-28T17:22:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "중화5구역, 최고 38층 1720가구로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122864321",
+      "published": "2026-12-28T17:21:09+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612284718i",
       "published": "2026-12-28T08:20:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] 트럼프 \"대중 반도체 수출통제법 발효는 허용\"…거부권 안쓸듯",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122845357",
-      "published": "2026-12-28T06:46:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "한 달 만에 2억 넘게 빠졌다…은마아파트 집주인들 '울상' [시장톡]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122498026",
-      "published": "2026-12-28T06:30:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "베네수엘라·이란 다음은 쿠바?…공화당도 트럼프에 반기",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122844967",
-      "published": "2026-12-28T06:13:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "1970년대부터 '핵잠' 원한 韓... 워싱턴은 '비확산 깨질라' 부정적[이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612284449i",
-      "published": "2026-12-28T04:47:49+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "호주는 어떻게 핵잠 받아냈나.. '인태지역 방어' 명분에 '비핵화' 약속 더했다[이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612273998i",
-      "published": "2026-12-28T02:02:43+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "美 가치주, 성장주 26%P 앞섰다…닷컴버블 이후 최대 격차 [월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612284433i",
-      "published": "2026-12-28T00:40:44+09:00"
     }
   ]
 }
