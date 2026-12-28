@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:08:06+09:00",
+  "updated": "2026-12-28T09:08:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "울산시, 일자리 창출 우수 강소기업 10곳 인증패 수여",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227053500057",
+      "published": "2026-12-28T09:03:01+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[부산포용금융] 전통시장 물품 기부·작업복 세탁…일상 속 상생",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261130100100051",
+      "published": "2026-12-28T09:00:05+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "새해 첫 달 분양 1.5만가구 큰장 선다…4분의 1이 과천에 몰려",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122847886",
+      "published": "2026-12-28T08:42:43+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"칩 좀 달라\"던 올트먼의 돌변…이제 삼성·SK가 줄 설 판 [김인엽의 AI 프런티어]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612284732i",
+      "published": "2026-12-28T08:35:07+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "[한경 매물마당] 천안 1호선 역세권 수익형 건물 등 5건",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122740671",
+      "published": "2026-12-28T08:30:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 \"對中 AI칩 수출통제법 서명 안 해\"…거부권 대신 '무서명 발효'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612284718i",
+      "published": "2026-12-28T08:20:54+09:00"
+    },
     {
       "category": "해외시장",
       "title": "1970년대부터 '핵잠' 원한 韓... 워싱턴은 '비확산 깨질라' 부정적[이상은의 워싱턴나우]",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261227017500003",
       "published": "2026-12-27T11:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "HD현대·한화오션에 도전장…日, 5조원 투입해 LNG선 부활",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612273665i",
-      "published": "2026-12-27T11:00:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "반포 66.9억vs거제 5200만원…같은 84㎡ 아파트, 129배 차이",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122737237",
-      "published": "2026-12-27T10:51:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "34억 있어야 상위 1%…중위값은 1000만원 줄어 'K자 양극화'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612273728i",
-      "published": "2026-12-27T10:48:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"가격 올려도 잘 팔린다\"…美 기업들의 인상 행렬에 Fed 비상",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612273706i",
-      "published": "2026-12-27T10:22:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612273664i",
-      "published": "2026-12-27T10:20:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "中, 내년 배터리·태양광 증설에 제동…K배터리 숨통 트이나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612273692i",
-      "published": "2026-12-27T10:13:00+09:00"
     }
   ]
 }
