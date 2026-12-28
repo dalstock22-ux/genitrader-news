@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:38+09:00",
+ "updated": "2026-12-29T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-   "u": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-   "k": "'다우의 개들'은 수년 동안 S&P 500에 뒤처져 왔습니다. 이 블루칩 전략은 더 나은 성과를 냅니다."
+   "t": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "u": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "k": "트럼프 대통령은 연준을 미국의 가장 큰 적이라고 부릅니다. 그 이유와 그가 금리 인상을 막을 수 없는 이유를 알아보겠습니다."
   },
   {
    "s": "Moscow Times",
@@ -64,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Firm dollar and Fed rate hike bets pressure gold",
-   "u": "https://www.arabnews.com/business/firm-dollar-and-fed-rate-hike-bets-pressure-gold-3018094",
-   "k": "강세를 보이는 달러화와 연준의 금리 인상 전망이 금값에 압력 가함"
+   "t": "Israel to reassess natural gas export policy as local AI energy needs grow",
+   "u": "https://www.arabnews.com/middle-east/israel-to-reassess-natural-gas-export-policy-as-local-ai-energy-needs-grow-3018100",
+   "k": "이스라엘, 현지 AI 에너지 수요 증가에 따라 천연가스 수출 정책 재검토"
   },
   {
    "s": "CNA",
@@ -76,9 +76,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "US goods trade deficit hits record on AI-led imports surge",
-   "u": "https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
-   "k": "AI 주도 수입 급증으로 미국 상품 무역 적자가 사상 최고치를 기록했습니다."
+   "t": "‘No secrets to winning’: Singapore casino dealers tackle misconceptions about their job",
+   "u": "https://www.straitstimes.com/business/no-secrets-to-winning-singapore-casino-dealers-tackle-misconceptions-about-their-job",
+   "k": "'승리에 비결은 없다': 싱가포르 카지노 딜러들이 자신의 직업에 대한 오해를 해소하다"
   },
   {
    "s": "Bangkok Post",
@@ -91,6 +91,12 @@
    "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
    "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
    "k": "무디스, 아제르바이잔의 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Mercuria set to bring first oil imports to Argentina since 2018",
+   "u": "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml",
+   "k": "Mercuria, 2018년 이후 아르헨티나에 첫 석유 수입 예정"
   },
   {
    "s": "SCMP",
@@ -130,7 +136,7 @@
   },
   {
    "s": "MarketWatch",
-   "t": "This map shows why the strike on Cuba is rattling the natural-gas market",
+   "t": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
    "u": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
    "k": "이 지도는 쿠바에서의 파업이 천연가스 시장을 뒤흔들고 있는 이유를 보여줍니다."
   },
@@ -141,22 +147,10 @@
    "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
-   "s": "TASS",
-   "t": "US market opens in the red after strike on Cuba",
-   "u": "https://tass.com/economy/2242377",
-   "k": "쿠바 공습 후 미국 증시 하락세로 개장"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-   "u": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-   "k": "미국의 쿠바 공습에 앞서 석유 봉쇄와 수사(修辭)가 수개월 동안 이어진 과정"
-  },
-  {
    "s": "Arab News",
-   "t": "From data to meaning in the AI age",
-   "u": "https://www.arabnews.com/opinion/from-data-to-meaning-in-the-ai-age-3014874",
-   "k": "AI 시대에 데이터에서 의미로"
+   "t": "Firm dollar and Fed rate hike bets pressure gold",
+   "u": "https://www.arabnews.com/business/firm-dollar-and-fed-rate-hike-bets-pressure-gold-3018094",
+   "k": "강세를 보이는 달러화와 연준의 금리 인상 전망이 금값에 압력 가함"
   },
   {
    "s": "CNA",
@@ -166,9 +160,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "US stocks open lower following strikes on Cuba as investors move assets to safe havens",
-   "u": "https://www.straitstimes.com/business/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens",
-   "k": "쿠바 공습에 따라 투자자들이 안전 자산으로 이동하면서 미국 주식 시장이 하락세로 개장했습니다."
+   "t": "US goods trade deficit hits record on AI-led imports surge",
+   "u": "https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
+   "k": "AI 주도 수입 급증으로 미국 상품 무역 적자가 사상 최고치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
@@ -181,6 +175,12 @@
    "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
    "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax",
    "k": "포르투갈 연료 가격, 이번 주 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Winners and losers of Milei’s economic model in 2026",
+   "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
+   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
   }
  ]
 }
