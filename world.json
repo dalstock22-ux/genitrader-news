@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:38+09:00",
+ "updated": "2026-12-29T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "CNN reports from Havana in the aftermath of US strikes on Cuba",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU09xbm9MRW5KbjNsTFdJZ084RUpxUVIwMkF6VnZkWjAxQmI2XzkyZTdQbDNzQjR2WjRDNWRuWDBJX255bjN1ODFROW9WaTFoS2RTSmhSVm9yMVN3ZjdRWnR6UFB3WlM0d3hScG5oRDFYNUJJZDJKREx1SXEwZVhEX29NOEkzR3N5Z2c?oc=5",
    "k": "미국의 쿠바 공격 이후 CNN의 아바나 현장 보도"
-  },
-  {
-   "s": "CNN",
-   "t": "Soviet era missiles, short-range drones: Experts describe Cuba’s military prowess as ‘limited’",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEFmaFVwWXJPVXAwZGlFb28xSU9zOVZQS09BWklpTFdmdXJ3M2swMGkxVE9SaFhRbU54X1JjM0RfaWV6Ti1GcnVaRVBtZi1GVEpsUUNLdFpqQzJYV1hFamR5RWxfNU50blFaQ2pEaURPLUVNa1JacFM5QXZDTmlXWHlPcjFGVmRfMEFWa0RzOA?oc=5",
-   "k": "소련 시대 미사일, 단거리 드론: 전문가들은 쿠바의 군사력을 '제한적'이라고 평가합니다."
   },
   {
    "s": "BBC",
@@ -30,13 +24,19 @@
    "s": "CNBC",
    "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
    "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말하다"
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말해"
   },
   {
    "s": "CNBC",
    "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
+  },
+  {
+   "s": "Guardian",
+   "t": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "u": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+   "k": "싱가포르, 엔비디아 AI 칩 밀수 사건과 관련해 메가스피드에 혐의 제기"
   },
   {
    "s": "MarketWatch",
@@ -60,7 +60,7 @@
    "s": "Al Jazeera",
    "t": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
    "u": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-   "k": "미국의 쿠바 공습에 앞서 석유 봉쇄와 수사(修辭)가 수개월 동안 이어진 과정"
+   "k": "쿠바에 대한 미국의 공격에 앞서 석유 봉쇄와 수사(修辭)가 수개월 동안 이어진 과정"
   },
   {
    "s": "Arab News",
@@ -72,7 +72,7 @@
    "s": "CNA",
    "t": "Rosstat delays key economic data publication again after October cyberattack",
    "u": "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876",
-   "k": "러시아 통계청, 10월 사이버 공격 이후 핵심 경제 지표 발표를 또다시 연기"
+   "k": "러시아 통계청, 10월 사이버 공격 이후 핵심 경제 데이터 공개를 다시 연기"
   },
   {
    "s": "Straits Times",
@@ -88,15 +88,15 @@
   },
   {
    "s": "Euronews",
-   "t": "Portugal ends year with fuel prices rising twice in one week",
-   "u": "https://www.euronews.com/2026/12/28/portugal-ends-year-with-fuel-prices-rising-twice-in-one-week",
-   "k": "포르투갈, 한 주에 두 차례나 연료 가격이 오르며 한 해를 마무리"
+   "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
+   "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax",
+   "k": "포르투갈, 이번 주 유류 가격 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
   },
   {
    "s": "SCMP",
    "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
    "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
-   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
+   "k": "홍콩 모기지 리파이낸싱 등록 건수가 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   },
   {
    "s": "Economic Times",
@@ -111,16 +111,10 @@
    "k": "이 유럽 도시에서는 두 대륙 사이를 항해하는 비용이 커피 한 잔 값보다 저렴합니다."
   },
   {
-   "s": "CNN",
-   "t": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRkozd2xXaGo2cy1KWEJ6bmg5TktXYUkwd3ZuaVJyOFZIZXZUMDZ1MHpITUxWOTFkWXllZW41VVlnc0p1X3hucnkzbHhodGpxMGpTTVo2MllYbjJUZ0pRQnR3M3JNVUprUTFaaHRTUll5aXZaZ28wZlh4aVpLbUE?oc=5",
-   "k": "델타 항공편, 민간 제트기와의 충돌 경고가 발령된 사고 후 안전하게 착륙"
-  },
-  {
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
   },
   {
    "s": "CNBC",
@@ -135,6 +129,12 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
+   "s": "Guardian",
+   "t": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+   "u": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+   "k": "바이엘, 영국 환자들에게 항암제 조기 접근 기회를 제공하는 제도 재개 예정"
+  },
+  {
    "s": "MarketWatch",
    "t": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
    "u": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
@@ -144,13 +144,13 @@
    "s": "TASS",
    "t": "Russia to retain status as key energy supplier to India — ambassador",
    "u": "https://tass.com/politics/2242327",
-   "k": "러시아, 인도의 주요 에너지 공급국 지위 유지할 것 — 주한 러시아 대사"
+   "k": "러시아, 인도에 대한 주요 에너지 공급국 지위 유지 — 주한 러시아 대사"
   },
   {
    "s": "Al Jazeera",
    "t": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
    "u": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-   "k": "‘기쁨은 없다’: 러시아, 우크라이나인과 경제에 대한 공격 강화"
+   "k": "‘기쁨은 없다’: 러시아, 우크라이나인과 경제에 대한 공격을 강화하다"
   },
   {
    "s": "Arab News",
