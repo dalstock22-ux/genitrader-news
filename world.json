@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T01:08+09:00",
+ "updated": "2026-12-29T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "CNN reports from Havana in the aftermath of US strikes on Cuba",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU09xbm9MRW5KbjNsTFdJZ084RUpxUVIwMkF6VnZkWjAxQmI2XzkyZTdQbDNzQjR2WjRDNWRuWDBJX255bjN1ODFROW9WaTFoS2RTSmhSVm9yMVN3ZjdRWnR6UFB3WlM0d3hScG5oRDFYNUJJZDJKREx1SXEwZVhEX29NOEkzR3N5Z2c?oc=5",
-   "k": "미국의 쿠바 공격 이후 CNN의 아바나 현장 보도"
+   "t": "Why Cuba cut diplomatic ties with US",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlBoU1BjQUFEVk9vT1prMDExNUFqeTJxNDFMbTZnUUs0RDRRa1Q5ZXlpanp5OTlFUENRUmpHRkZUZmQ0UHlGUFk0NzFvVXlNMVRvWnZvMXdFS05vZkFVWnpjaUd5enl0cDNsdXA0SXpTOHhoWC0zZ3FQaW00VlBQNFAxQmhBM1Roc1ZqMFl0WFQ?oc=5",
+   "k": "쿠바가 미국과의 외교 관계를 단절한 이유"
   },
   {
    "s": "BBC",
@@ -22,15 +22,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말하다"
+   "t": "We’re starting positions in what Jim Cramer calls two generational stocks",
+   "u": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+   "k": "우리는 짐 크레이머가 두 세대의 주식이라고 부르는 종목에 대한 포지션을 시작하고 있습니다."
   },
   {
    "s": "CNBC",
-   "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
+   "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
    "s": "MarketWatch",
@@ -100,9 +100,15 @@
   },
   {
    "s": "CNN",
-   "t": "Sailing between two continents costs less than a coffee in this European city",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1ctU0lKdkptVmo1VXNpeFB3aG5QQTk0V002SDdTckpweHpRc2V3S01QNzFBUjBnV0tCMVlPWDA5TTdNWkcxNjAzeWpZdTFWZ0EzQnd0MEJZT2hJWWxjVnhRNy11Vkk2Q09Hd2wyM1hRbGdfbE9fX0JiSmp3OUxPQU9kMTI?oc=5",
-   "k": "이 유럽 도시에서는 두 대륙 사이를 항해하는 비용이 커피 한 잔 값보다 저렴합니다."
+   "t": "CNN reports from Havana in the aftermath of US strikes on Cuba",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU09xbm9MRW5KbjNsTFdJZ084RUpxUVIwMkF6VnZkWjAxQmI2XzkyZTdQbDNzQjR2WjRDNWRuWDBJX255bjN1ODFROW9WaTFoS2RTSmhSVm9yMVN3ZjdRWnR6UFB3WlM0d3hScG5oRDFYNUJJZDJKREx1SXEwZVhEX29NOEkzR3N5Z2c?oc=5",
+   "k": "미국의 쿠바 공격 이후 CNN의 아바나 현장 보도"
+  },
+  {
+   "s": "CNN",
+   "t": "Soviet era missiles, short-range drones: Experts describe Cuba’s military prowess as ‘limited’",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEFmaFVwWXJPVXAwZGlFb28xSU9zOVZQS09BWklpTFdmdXJ3M2swMGkxVE9SaFhRbU54X1JjM0RfaWV6Ti1GcnVaRVBtZi1GVEpsUUNLdFpqQzJYV1hFamR5RWxfNU50blFaQ2pEaURPLUVNa1JacFM5QXZDTmlXWHlPcjFGVmRfMEFWa0RzOA?oc=5",
+   "k": "소련 시대 미사일, 단거리 드론: 전문가들은 쿠바의 군사력을 '제한적'이라고 평가합니다."
   },
   {
    "s": "BBC",
@@ -112,15 +118,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Here's when it may make sense to reduce your 401(k) contributions",
-   "u": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
-   "k": "401(k) 납입금을 줄이는 것이 합리적일 수 있는 경우"
+   "t": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "k": "미국, 공격 이후 민간 항공편에 쿠바 영공 폐쇄"
   },
   {
    "s": "CNBC",
-   "t": "From AI bets to oil shocks: turbulent 2026 in six charts",
-   "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
+   "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
    "s": "MarketWatch",
@@ -175,12 +181,6 @@
    "t": "The market winners and losers of 2026: Will the same trends continue in 2027?",
    "u": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
    "k": "2026년 시장의 승자와 패자: 2027년에도 같은 추세가 이어질까요?"
-  },
-  {
-   "s": "SCMP",
-   "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
-   "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
-   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   }
  ]
 }
