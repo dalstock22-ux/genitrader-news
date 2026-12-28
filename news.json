@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:02:19+09:00",
+  "updated": "2026-12-28T16:08:00+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "美 반도체 규제 강화 우려에 코스피 2%↓…삼전닉스 동반 하락",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122860626",
+      "published": "2026-12-28T15:54:18+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "인천 계양역서 서울 홍대까지 29분…연장 노선 뚫린다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612285979i",
+      "published": "2026-12-28T15:52:26+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[마감시황] 전운 감도는 미중...코스피, 5100선 턱걸이 마감",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612274405i",
+      "published": "2026-12-28T15:52:23+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "쿠바에서 떠오르는 카스트로 후계자는 누구?",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612285933i",
+      "published": "2026-12-28T14:53:24+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프, \"中·러 아닌 연준이 美 최대의 적\" 맹비난",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612285859i",
+      "published": "2026-12-28T14:46:51+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"1월은 비수기? 다 옛말\"…새해 첫 달부터 1만6000가구 쏟아진다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612285610i",
+      "published": "2026-12-28T14:41:08+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "\"삼성·SK·마이크론 모두 HBM 기술 사용료 낸다…반도체 특허 앞으로 적극 매입할 것\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122741301",
       "published": "2026-12-27T17:21:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "비규제지역 '풍선효과'…군포 집값 상승률 1위",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122740681",
-      "published": "2026-12-27T17:19:37+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "1000가구 이상 대단지 91곳이지만…강남3구는 1200가구뿐",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741961",
-      "published": "2026-12-27T17:01:03+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741881",
-      "published": "2026-12-27T17:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227039151053",
-      "published": "2026-12-27T16:18:21+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"메타 직원 최대 60% 줄이고 AI로 대체\"…저커버그, 내부 반발에 결국 후퇴",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612274054i",
-      "published": "2026-12-27T16:15:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'5억' 들고 은퇴했는데…\"74세부터 잔고 0원\" 섬뜩한 경고",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122740207",
-      "published": "2026-12-27T15:48:02+09:00"
     }
   ]
 }
