@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:38+09:00",
+ "updated": "2026-12-29T01:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -24,13 +24,19 @@
    "s": "CNBC",
    "t": "We’re starting positions in what Jim Cramer calls two generational stocks",
    "u": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
-   "k": "우리는 짐 크레이머가 두 세대의 주식이라고 부르는 종목에 대한 포지션을 시작하고 있습니다."
+   "k": "우리는 짐 크레이머가 두 세대의 주식이라고 부르는 것에 대한 포지션을 시작하고 있습니다."
   },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
+  },
+  {
+   "s": "Guardian",
+   "t": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "u": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+   "k": "싱가포르, 엔비디아 AI 칩 밀수 사건과 관련해 메가스피드에 혐의 제기"
   },
   {
    "s": "MarketWatch",
@@ -54,7 +60,7 @@
    "s": "Al Jazeera",
    "t": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
    "u": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-   "k": "미국의 쿠바 공습에 앞서 석유 봉쇄와 수사(修辭)가 수개월 동안 이어진 과정"
+   "k": "쿠바에 대한 미국의 공격에 앞서 석유 봉쇄와 수사(修辭)가 수개월 동안 이어진 과정"
   },
   {
    "s": "Arab News",
@@ -66,7 +72,7 @@
    "s": "CNA",
    "t": "Rosstat delays key economic data publication again after October cyberattack",
    "u": "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876",
-   "k": "러시아 통계청, 10월 사이버 공격 이후 핵심 경제 지표 발표를 또다시 연기"
+   "k": "러시아 통계청, 10월 사이버 공격 이후 핵심 경제 데이터 공개를 다시 연기"
   },
   {
    "s": "Straits Times",
@@ -84,7 +90,7 @@
    "s": "Euronews",
    "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
    "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax",
-   "k": "포르투갈 연료 가격, 이번 주 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
+   "k": "포르투갈, 이번 주 유류 가격 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
   },
   {
    "s": "SCMP",
@@ -108,25 +114,31 @@
    "s": "CNN",
    "t": "Soviet era missiles, short-range drones: Experts describe Cuba’s military prowess as ‘limited’",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEFmaFVwWXJPVXAwZGlFb28xSU9zOVZQS09BWklpTFdmdXJ3M2swMGkxVE9SaFhRbU54X1JjM0RfaWV6Ti1GcnVaRVBtZi1GVEpsUUNLdFpqQzJYV1hFamR5RWxfNU50blFaQ2pEaURPLUVNa1JacFM5QXZDTmlXWHlPcjFGVmRfMEFWa0RzOA?oc=5",
-   "k": "소련 시대 미사일, 단거리 드론: 전문가들은 쿠바의 군사력을 '제한적'이라고 평가합니다."
+   "k": "소련 시대 미사일, 단거리 드론: 전문가들이 쿠바의 군사력을 '제한적'이라고 평가"
   },
   {
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
   },
   {
    "s": "CNBC",
    "t": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
    "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "k": "미국, 공격 이후 민간 항공편에 쿠바 영공 폐쇄"
+   "k": "미국, 공격 이후 쿠바 영공을 상업 항공편에 폐쇄"
   },
   {
    "s": "CNBC",
    "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
+  },
+  {
+   "s": "Guardian",
+   "t": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+   "u": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+   "k": "바이엘, 영국 환자들에게 항암제 조기 접근 기회를 제공하는 제도 재개 예정"
   },
   {
    "s": "MarketWatch",
@@ -150,7 +162,7 @@
    "s": "Al Jazeera",
    "t": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
    "u": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-   "k": "‘기쁨은 없다’: 러시아, 우크라이나인과 경제에 대한 공격 강화"
+   "k": "‘기쁨은 없다’: 러시아, 우크라이나인과 경제에 대한 공격을 강화하다"
   },
   {
    "s": "Arab News",
@@ -169,18 +181,6 @@
    "t": "US stocks open lower following strikes on Cuba as investors move assets to safe havens",
    "u": "https://www.straitstimes.com/business/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens",
    "k": "쿠바 공습에 따라 투자자들이 안전 자산으로 이동하면서 미국 주식 시장이 하락세로 개장했습니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Delta Electronics to invest B13.6bn in Samut Prakan expansion",
-   "u": "https://www.bangkokpost.com/business/investment/3379363/delta-electronics-to-invest-b136bn-in-samut-prakan-expansion",
-   "k": "델타전자가 사무트프라칸 공장 확장 프로젝트에 136억 바트 투자"
-  },
-  {
-   "s": "Euronews",
-   "t": "The market winners and losers of 2026: Will the same trends continue in 2027?",
-   "u": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
-   "k": "2026년 시장의 승자와 패자: 2027년에도 같은 추세가 이어질까요?"
   }
  ]
 }
