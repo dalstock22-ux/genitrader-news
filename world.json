@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T14:40+09:00",
+ "updated": "2026-12-28T15:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Six people transported to hospital after shooting at a Sikh temple in California, authorities say",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpNUNMWW5sZHFfaF8tMDdCb0ZHWWw2RmQyU0tUZkozejdkN3g1SkV4R3Jqc2pLUjhYbWNtQUNRRDRJRlVvQWU1X0duNV9NdjhtYmZIZ054WGpkOHhHdjJtRGNLWEwyX0ZRLTVDMmtKSzVsQUc3V3A1Zg?oc=5",
-   "k": "당국에 따르면 캘리포니아주 시크교 사원에서 총격 사건이 발생한 후 7명이 병원으로 이송되었습니다."
+   "t": "Tatyana Tarasova, Russian coach of Olympic figure skating champions, dies at 79",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1lPYzlFTUw5bG14OW1JNEREckZDU2MyeHM4R1VVbms2UDZSM1VvQUZQS1pDYWFVN3FsWEUtbDV6YXdzdkR1N0VUN09mUTh5U0Fnd25iamRuSHNPdnRhbEZuTHhjVEhsN0N2a0J1Z1kxYVROZlhBSk9VY0JNblVtN21reENteGZibEdLWHJ3d1dkQQ?oc=5",
+   "k": "올림픽 피겨 스케이팅 챔피언의 러시아 코치인 타티아나 타라소바, 향년 79세로 별세"
   },
   {
    "s": "BBC",
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-   "u": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-   "k": "싱가포르, 엔비디아의 전 고객사인 메가스피드에 대해 1억 6,200만 달러 이상의 범죄 수익 혐의로 기소"
+   "t": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+   "u": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+   "k": "2027년 세계 초부유층의 투자 방식 — 그리고 그들이 피하는 것"
   },
   {
    "s": "CNBC",
@@ -28,15 +28,15 @@
   },
   {
    "s": "Guardian",
-   "t": "How snacks are attempting a healthy makeover with a protein injection",
-   "u": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
-   "k": "단백질 주입으로 건강한 변신을 시도하는 스낵"
+   "t": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "k": "AI가 그렇게 뛰어나다면 왜 아무도 사용하지 않을까요? | 에두아르도 포터"
   },
   {
    "s": "MarketWatch",
    "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 수입을 어떻게 대체할 수 있을까요?"
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -57,76 +57,76 @@
    "k": "헤즈볼라, 베이루트 남부 폭발은 공장 내 화학 반응에 의한 것이라고 밝혀"
   },
   {
-   "s": "CNA",
-   "t": "Thailand approves $400 million in new investment by Delta Electronics",
-   "u": "https://www.channelnewsasia.com/business/thailand-approves-400-million-in-new-investment-delta-electronics-6739096",
-   "k": "태국, 델타전자의 신규 투자 4억 달러 승인"
-  },
-  {
    "s": "Straits Times",
-   "t": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics",
-   "u": "https://www.straitstimes.com/business/economy/singapore-factory-output-up-10-8-in-november-growth-in-precision-engineering-and-electronics",
-   "k": "정밀 가공 및 전자 산업의 성장으로 11월 싱가포르 공장 생산량 10.8% 증가"
+   "t": "Anxious customers visit Maybank branches to check accounts after cyberattack",
+   "u": "https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack",
+   "k": "사이버 공격 이후 계좌를 확인하기 위해 메이뱅크 지점을 방문하는 불안한 고객들"
   },
   {
    "s": "Bangkok Post",
-   "t": "Dollar may trip up bears again in 2027",
-   "u": "https://www.bangkokpost.com/business/general/3379205/dollar-may-trip-up-bears-again-in-2027",
-   "k": "2027년, 달러가 다시 하락세를 보일 수 있음"
+   "t": "November factory output up 7.66%y/y, beats forecast",
+   "u": "https://www.bangkokpost.com/business/general/3379343/november-factory-output-up-766yy-beats-forecast",
+   "k": "11월 공장 생산량 전년 동기 대비 7.66% 증가, 예상치 상회"
   },
   {
    "s": "Euronews",
    "t": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
    "u": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
-   "k": "영국이 보안 침해 사건이 사상 최다로 발생한 한 해를 맞이한 가운데, 보다폰(Vodafone)과 쓰리(Three)가 사이버 공격을 받았습니다."
+   "k": "영국이 보안 침해 사건이 사상 최다였던 한 해를 맞이한 가운데, 보다폰쓰리가 사이버 공격을 받았습니다."
   },
   {
    "s": "Buenos Aires Times",
    "t": "Milei predicts 'inevitable end' to inflation in Argentina",
    "u": "https://www.batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml",
-   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '불가피한 종식'을 예측"
+   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '피할 수 없는 종말'을 예측하다"
   },
   {
    "s": "SCMP",
    "t": "US chip restrictions on Beijing sink Hong Kong stocks and upend China market rebound",
    "u": "https://www.scmp.com/business/china-business/article/3379508/us-chip-restrictions-beijing-sink-hong-kong-stocks-and-upend-china-market-rebound",
-   "k": "미국의 중국 반도체 규제로 홍콩 주가가 하락하고 중국 시장의 반등이 무너지다"
+   "k": "미국의 중국 반도체 규제로 홍콩 주식 하락 및 중국 시장 반등 중단"
   },
   {
    "s": "Economic Times",
    "t": "Trump calls Fed the 'biggest' US enemy over Russia",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/articleshow/137094353.cms",
-   "k": "트럼프 대통령, 러시아보다 연준을 미국의 '최대' 적이라고 지칭"
+   "k": "트럼프 대통령, 연방준비제도를 러시아보다 '더 큰' 미국의 적이라고 비난"
   },
   {
    "s": "CNN",
-   "t": "Tatyana Tarasova, Russian coach of Olympic figure skating champions, dies at 79",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1lPYzlFTUw5bG14OW1JNEREckZDU2MyeHM4R1VVbms2UDZSM1VvQUZQS1pDYWFVN3FsWEUtbDV6YXdzdkR1N0VUN09mUTh5U0Fnd25iamRuSHNPdnRhbEZuTHhjVEhsN0N2a0J1Z1kxYVROZlhBSk9VY0JNblVtN21reENteGZibEdLWHJ3d1dkQQ?oc=5",
-   "k": "올림픽 피겨 스케이팅 챔피언의 러시아 코치인 타티아나 타라소바, 79세의 나이로 별세"
+   "t": "Trump says he won’t sign chips bill, but will allow it to take effect",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91d0t0Rk5ZSlFTbWV1SGdUVlFSZU5oV3V0QkowYktYNmVxSHk1XzlOMEtBMmhCWk1iMEJWZHN4eFVOSlV4dmtST1VKQkx0RVZ1M1ZxWU1MckY3a0tnRW5nclFaTkRRb1M4akJoMGFCbzNJbDVjTkE1S1JNWFQtZw?oc=5",
+   "k": "트럼프, 반도체 법안에 서명하지 않겠지만 법안이 발효되도록 허용하겠다고 밝혀"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump says he won’t sign chip export bill, but will allow it to take effect",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
+   "k": "트럼프, 반도체 수출 법안에 서명하지 않겠지만 법안 발효는 허용하겠다고 밝혀"
   },
   {
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
   },
   {
    "s": "CNBC",
-   "t": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "u": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "k": "KOSPI 호황부터 K-팝 AI까지: 2026년 기술이 한국을 어떻게 변화시켰는지"
+   "t": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "u": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "k": "싱가포르, 엔비디아의 전 고객사인 메가스피드에 대해 1억 6,200만 달러 이상의 범죄 수익금 혐의로 기소"
   },
   {
    "s": "Guardian",
-   "t": "Britain’s safeguards against AI attacks are too weak | Letters",
-   "u": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-   "k": "영국의 AI 공격에 대한 방어 조치가 너무 취약합니다 | 서한"
+   "t": "Western public opinion towards AI defined by distrust, survey finds",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "k": "설문조사 결과, 서구권 여론은 AI에 대해 불신으로 정의됨"
   },
   {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -138,37 +138,37 @@
    "s": "Al Jazeera",
    "t": "China’s economy is entering 2027 burdened by consumers who won’t spend",
    "u": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-   "k": "중국 경제는 소비가 없는 소비자들로 인해 부담을 안고 2027년을 맞이하고 있습니다."
+   "k": "중국 경제는 소비가 위축된 소비자들로 인해 부담을 안고 2027년을 맞이하고 있습니다."
   },
   {
    "s": "Arab News",
    "t": "Trump calls Fed the ‘biggest’ US enemy over China or Russia",
    "u": "https://www.arabnews.com/world/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia-3017998",
-   "k": "트럼프, 중국이나 러시아보다 연준을 미국의 '최대' 적이라고 지칭"
+   "k": "트럼프 대통령, 중국이나 러시아보다 연준을 미국의 '최대' 적이라고 지칭"
   },
   {
    "s": "CNA",
-   "t": "CNA Explains: Sharing AI-doctored images as a joke? Here’s when it could be illegal",
-   "u": "https://www.channelnewsasia.com/singapore/cna-explains-ai-doctor-photos-court-6731771",
-   "k": "CNA 설명: AI로 조작된 사진이 법적 처벌을 받을 수 있는 경우는 언제인가요?"
+   "t": "Thailand approves $400 million in new investment by Delta Electronics",
+   "u": "https://www.channelnewsasia.com/business/thailand-approves-400-million-in-new-investment-delta-electronics-6739096",
+   "k": "태국, 델타전자의 4억 달러 규모 신규 투자 승인"
   },
   {
    "s": "Straits Times",
-   "t": "Three unhappy ex-directors of Happiness World demand over $342,000 in unpaid fees",
-   "u": "https://www.straitstimes.com/business/three-unhappy-ex-directors-of-happiness-world-demand-over-342000-in-unpaid-fees",
-   "k": "해피니스 월드의 불만을 가진 전 이사 3명이 미지급 수수료로 342,000달러 이상을 요구하다"
+   "t": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics",
+   "u": "https://www.straitstimes.com/business/economy/singapore-factory-output-up-10-8-in-november-growth-in-precision-engineering-and-electronics",
+   "k": "정밀 가공 및 전자 산업의 성장으로 11월 싱가포르 공장 생산량 10.8% 증가"
   },
   {
    "s": "Bangkok Post",
-   "t": "Oil holds steady as war risk eases",
-   "u": "https://www.bangkokpost.com/business/general/3379211/oil-holds-steady-as-war-risk-eases",
-   "k": "전쟁 위험이 완화되면서 유가는 안정세를 유지"
+   "t": "Dollar may trip up bears again in 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379205/dollar-may-trip-up-bears-again-in-2027",
+   "k": "달러는 2027년에 다시 하락세를 보일 수 있습니다."
   },
   {
    "s": "Euronews",
    "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
    "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
-   "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세를 거스름"
+   "k": "전 세계 주택 가격 하락 - 하지만 이탈리아는 지난 15년간 EU 추세와는 다른 양상을 보임"
   },
   {
    "s": "SCMP",
@@ -180,7 +180,7 @@
    "s": "Economic Times",
    "t": "Trump spares Xi's feelings with a chip on his shoulder",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-signals-china-chip-curbs-will-become-law-despite-refusing-to-sign/articleshow/137094039.cms",
-   "k": "트럼프, 시진핑의 감정을 고려해 반도체 문제를 제기하지 않아"
+   "k": "트럼프, 시 주석의 감정을 고려해 반도체 문제에 대해 유화적 태도 보여"
   }
  ]
 }
