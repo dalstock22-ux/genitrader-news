@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T03:08+09:00",
+ "updated": "2026-12-29T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "CNN’s Patrick Oppmann reports from Havana, Cuba after U.S strike on warehouse",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0doZ19nNTZFNnZkLW4wNnJYTkdDQ0ttejI3eHhMMUtkdmZYY3NIYWUyMjBUT2JXME5rY1o0VGdkOEpUcXpYTzc2ZmdYNGZtYTZxSXkyOElzREl6YVA4dW9YUXp0VmNJWWFOMjRPUHVyN29fSmMtU2JiQW9iZnBveFA1UDFDQVlpN3hZajdzMEVXWHVsU3p2UjBQejAzN0E1dUV1TXhTNno?oc=5",
-   "k": "미국의 창고 공격 후 쿠바 아바나에서 CNN의 패트릭 옵만 기자가 보도합니다."
+   "t": "Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWYwNG1icV9acHNpZ0I4X05RemdaZDZtT2MySUR2bjBXVS1uWG84NVBZOXJCZ2xkRnh2YzdiMTVJRmtJakxjT3ZRRUNKYWxuV1E3OUFIelo5aXBIZkpNcjNSR0o1UE56c0RkaDZxeFZkMjZOSjY5VERQMmpSWEt5TjZjSnN2b3FhR1dlSHlhNUJJRHdUc3FfYmhqZDdGRGMzbVZBamoyNkdTRDJna2M2cm4xSlJGQ04zWlAzU2t2N25BMUhWckdB?oc=5",
+   "k": "쿠바, 미국과의 외교 관계 단절 및 외교관 추방, 송환 항공편 운항 중단"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말하다"
+   "t": "The housing market is still struggling, but prices keep rising. Here's why",
+   "u": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "k": "주택 시장은 여전히 어려움을 겪고 있지만 가격은 계속 오르고 있습니다. 그 이유는 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "u": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "k": "가족의 기대와 조건이 걸림돌이 되기 전까지는 19,000달러를 비과세로 증여하는 것이 간단해 보입니다."
+   "t": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+   "u": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+   "k": "반도체뿐만이 아닙니다 — 중국으로의 수출에 대한 새로운 통제 조치가 더 광범위한 AI 무역에 타격을 줄 수 있는 방법"
   },
   {
    "s": "Moscow Times",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Portugal ends year with fuel prices rising twice in one week",
-   "u": "https://www.euronews.com/2026/12/28/portugal-ends-year-with-fuel-prices-rising-twice-in-one-week",
-   "k": "포르투갈, 한 주에 두 차례나 연료 가격이 오르며 한 해를 마무리"
+   "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
+   "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax",
+   "k": "포르투갈 연료 가격, 이번 주 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
   },
   {
    "s": "SCMP",
@@ -118,15 +118,21 @@
   },
   {
    "s": "CNBC",
+   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말하다"
+  },
+  {
+   "s": "CNBC",
    "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
    "s": "MarketWatch",
-   "t": "Markets face two new threats as a wild year draws to a close",
-   "u": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-   "k": "격동의 한 해가 저물어가는 가운데 시장은 두 가지 새로운 위협에 직면해 있습니다."
+   "t": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "u": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "k": "가족의 기대와 조건이 걸림돌이 되기 전까지는 19,000달러를 비과세로 증여하는 것이 간단해 보입니다."
   },
   {
    "s": "Moscow Times",
@@ -175,12 +181,6 @@
    "t": "The market winners and losers of 2026: Will the same trends continue in 2027?",
    "u": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
    "k": "2026년 시장의 승자와 패자: 2027년에도 같은 추세가 이어질까요?"
-  },
-  {
-   "s": "SCMP",
-   "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
-   "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
-   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   }
  ]
 }
