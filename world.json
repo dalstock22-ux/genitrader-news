@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-29T06:08+09:00",
+ "updated": "2026-12-29T06:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWYwNG1icV9acHNpZ0I4X05RemdaZDZtT2MySUR2bjBXVS1uWG84NVBZOXJCZ2xkRnh2YzdiMTVJRmtJakxjT3ZRRUNKYWxuV1E3OUFIelo5aXBIZkpNcjNSR0o1UE56c0RkaDZxeFZkMjZOSjY5VERQMmpSWEt5TjZjSnN2b3FhR1dlSHlhNUJJRHdUc3FfYmhqZDdGRGMzbVZBamoyNkdTRDJna2M2cm4xSlJGQ04zWlAzU2t2N25BMUhWckdB?oc=5",
-   "k": "쿠바, 미국과의 외교 관계 단절 및 외교관 추방, 송환 항공편 운항 중단"
-  },
   {
    "s": "CNN",
    "t": "Why Cuba cut diplomatic ties with US",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-   "u": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-   "k": "주식은 이중 타격을 받습니다. 또한, 당사의 앤트로픽(Anthropic) 투자 사례도 함께 소개합니다."
+   "t": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "u": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "k": "미국 투자자들, 인도에서 규제 관련 손실을 입은 후 국내 예측 시장에 대한 투자를 두 배로 늘림"
   },
   {
    "s": "CNBC",
@@ -112,9 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "CNN reports from Havana in the aftermath of US strikes on Cuba",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU09xbm9MRW5KbjNsTFdJZ084RUpxUVIwMkF6VnZkWjAxQmI2XzkyZTdQbDNzQjR2WjRDNWRuWDBJX255bjN1ODFROW9WaTFoS2RTSmhSVm9yMVN3ZjdRWnR6UFB3WlM0d3hScG5oRDFYNUJJZDJKREx1SXEwZVhEX29NOEkzR3N5Z2c?oc=5",
-   "k": "미국의 쿠바 공격 이후 CNN의 아바나 현장 보도"
+   "t": "Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWYwNG1icV9acHNpZ0I4X05RemdaZDZtT2MySUR2bjBXVS1uWG84NVBZOXJCZ2xkRnh2YzdiMTVJRmtJakxjT3ZRRUNKYWxuV1E3OUFIelo5aXBIZkpNcjNSR0o1UE56c0RkaDZxeFZkMjZOSjY5VERQMmpSWEt5TjZjSnN2b3FhR1dlSHlhNUJJRHdUc3FfYmhqZDdGRGMzbVZBamoyNkdTRDJna2M2cm4xSlJGQ04zWlAzU2t2N25BMUhWckdB?oc=5",
+   "k": "쿠바, 미국과의 외교 관계 단절 및 외교관 추방, 송환 항공편 운항 중단"
   },
   {
    "s": "BBC",
@@ -124,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "The housing market is still struggling, but prices keep rising. Here's why",
-   "u": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-   "k": "주택 시장은 여전히 어려움을 겪고 있지만 가격은 계속 오르고 있습니다. 그 이유는 다음과 같습니다."
+   "t": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+   "u": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "k": "주식은 이중 타격을 받습니다. 또한, 당사의 앤트로픽(Anthropic) 투자 사례도 함께 소개합니다."
   },
   {
    "s": "CNBC",
@@ -181,6 +175,12 @@
    "t": "Winners and losers of Milei’s economic model in 2026",
    "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
    "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
+  },
+  {
+   "s": "SCMP",
+   "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
+   "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
+   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   }
  ]
 }
