@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:08:00+09:00",
+  "updated": "2026-12-28T18:11:26+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,41 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "내년 만기 회사채 75조…고금리 청구서 비상등",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122865091",
+      "published": "2026-12-28T18:03:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "내달 과천에서 4071가구 나온다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122864341",
+      "published": "2026-12-28T17:22:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "3기 신도시 1만 가구 착공 4개월 앞당긴다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122864311",
+      "published": "2026-12-28T17:21:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "트럼프, 또 너냐…2% 넘게 하락한 코스피, 더 두려운 내일",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612286349i",
+      "published": "2026-12-28T17:13:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 美, 쿠바 군사시설 정밀 타격…트럼프 \"완전히 성공적\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612286279i",
+      "published": "2026-12-28T16:31:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "美 반도체 규제 강화 우려에 코스피 2%↓…삼전닉스 동반 하락",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122860626",
@@ -79,7 +114,7 @@
       "title": "트럼프, \"中·러 아닌 연준이 美 최대의 적\" 맹비난",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612285859i",
-      "published": "2026-12-28T14:46:51+09:00"
+      "published": "2026-12-28T14:46:00+09:00"
     },
     {
       "category": "부동산",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122741511",
       "published": "2026-12-27T17:33:40+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "물가 때문에…글로벌 집값 4년째 내리막",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741521",
-      "published": "2026-12-27T17:33:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "중국이 작정하고 찍어내더니…138년 된 기업마저 매물로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741561",
-      "published": "2026-12-27T17:32:25+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "옷 벗고 땀 흘리는 재미에 푹 빠졌다…세계 곳곳서 인기 폭발",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741541",
-      "published": "2026-12-27T17:32:19+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 성인 하루는 32시간…\"멀티태스킹 일상화\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741551",
-      "published": "2026-12-27T17:32:13+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741301",
-      "published": "2026-12-27T17:21:00+09:00"
     }
   ]
 }
