@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:08+09:00",
+ "updated": "2026-12-28T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -13,6 +13,12 @@
    "t": "US launches strike on Cuba, Trump says",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Za2FGLUxJOXdreTdXZy0xRlA4SUpybjdDMmNtSGFSaHgxX1J4dHBuYjBsTGZkZE44dFJjNUFld01ST2pvMXN5TVE0S21KMHZBYUxRdDJRa25xeXp5eEJzbjJFWGlTT1hPYXozNlJDeHRWZw?oc=5",
    "k": "트럼프 대통령, 미국이 쿠바에 대한 공격을 개시했다고 밝힘"
+  },
+  {
+   "s": "BBC",
+   "t": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "u": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+   "k": "'저는 10사이즈가 아니에요!' - 크리스마스 선물을 반품할 수 있는 권리"
   },
   {
    "s": "BBC",
@@ -46,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia continues to export diesel — deputy PM Novak",
-   "u": "https://tass.com/economy/2241963",
-   "k": "러시아, 디젤 수출 지속 — 노박 부총리"
+   "t": "Brent crude prices on ICE accelerate gains following US strike on Cuba",
+   "u": "https://tass.com/economy/2242029",
+   "k": "ICE 브렌트유 가격, 미국이 쿠바에 대한 공격을 개시한 후 상승세 가속화"
   },
   {
    "s": "Al Jazeera",
@@ -58,9 +64,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia, Syria step up agricultural investment and trade ties",
-   "u": "https://www.arabnews.com/business/saudi-arabia-syria-step-up-agricultural-investment-and-trade-ties-3018014",
-   "k": "사우디아라비아와 시리아, 농업 투자 및 무역 관계 강화"
+   "t": "Saudi fund signs $20.4m financing package for Egyptian small businesses",
+   "u": "https://www.arabnews.com/business/saudi-fund-signs-204m-financing-package-for-egyptian-small-businesses-3018018",
+   "k": "사우디아라비아 기금, 이집트 소상공인을 위한 2,040만 달러 규모의 금융 지원 패키지 체결"
   },
   {
    "s": "CNA",
@@ -76,15 +82,15 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "November factory output up 7.66%y/y, beats forecast",
-   "u": "https://www.bangkokpost.com/business/general/3379343/november-factory-output-up-766yy-beats-forecast",
-   "k": "11월 공장 생산량 전년 동기 대비 7.66% 증가, 예상치 상회"
+   "t": "Thailand's manufacturing output forecast to grow 2% in 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379366/thailands-manufacturing-output-forecast-to-grow-2-in-2027",
+   "k": "태국의 제조업 생산량, 2027년 2% 성장 전망"
   },
   {
    "s": "Euronews",
-   "t": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
-   "u": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
-   "k": "싱가포르, 엔비디아 칩 불법 이전 혐의로 메가스피드에 형사 고발"
+   "t": "The market winners and losers of 2026: Will the same trends continue in 2027?",
+   "u": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
+   "k": "2026년 시장의 승자와 패자: 2027년에도 같은 추세가 이어질까요?"
   },
   {
    "s": "Buenos Aires Times",
@@ -130,9 +136,9 @@
   },
   {
    "s": "TASS",
-   "t": "Shipping via Northern Sea Route to grow 20% to 44 million tonnes in 2026 — Novak",
-   "u": "https://tass.com/economy/2241957",
-   "k": "북극해 항로를 통한 운송량이 2026년 4,400만 톤으로 20% 증가할 전망 — 노박 장관"
+   "t": "Russia continues to export diesel — deputy PM Novak",
+   "u": "https://tass.com/economy/2241963",
+   "k": "러시아, 디젤 수출 지속 — 노박 부총리"
   },
   {
    "s": "Al Jazeera",
@@ -142,9 +148,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Houthi siege cuts off Mount Sabir produce from Taiz markets",
-   "u": "https://www.arabnews.com/middle-east/houthi-siege-cuts-off-mount-sabir-produce-from-taiz-markets-3018007",
-   "k": "후티 반군의 봉쇄로 사비르산 농산물이 타이즈 시장에서 사라지다"
+   "t": "Saudi Arabia’s next AI chapter: Bringing intelligence closer to business",
+   "u": "https://www.arabnews.com/corporate-and-sponsored-content/saudi-arabias-next-ai-chapter-bringing-intelligence-closer-to-business-3018024",
+   "k": "사우디아라비아의 다음 AI 장: 비즈니스에 인텔리전스를 더 가까이 가져오기"
   },
   {
    "s": "CNA",
@@ -160,27 +166,21 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Dollar may trip up bears again in 2027",
-   "u": "https://www.bangkokpost.com/business/general/3379205/dollar-may-trip-up-bears-again-in-2027",
-   "k": "달러는 2027년에 다시 하락세를 보일 수 있습니다."
+   "t": "November factory output up 7.66%y/y, beats forecast",
+   "u": "https://www.bangkokpost.com/business/general/3379343/november-factory-output-up-766yy-beats-forecast",
+   "k": "11월 공장 생산량 전년 동기 대비 7.66% 증가, 예상치 상회"
   },
   {
    "s": "Euronews",
-   "t": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
-   "u": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
-   "k": "영국이 보안 침해 사건이 사상 최다였던 한 해를 맞이한 가운데, 보다폰쓰리가 사이버 공격을 받았습니다."
+   "t": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
+   "u": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
+   "k": "싱가포르, 엔비디아 칩 불법 이전 혐의로 메가스피드에 형사 고발"
   },
   {
    "s": "SCMP",
    "t": "Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister",
    "u": "https://www.scmp.com/business/banking-finance/article/3379539/hong-kong-target-tech-firms-southeast-asian-companies-listings-2027-minister",
    "k": "홍콩, 2027년 상장을 목표로 기술 기업 및 동남아시아 기업에 주목: 장관"
-  },
-  {
-   "s": "Economic Times",
-   "t": "5 tax issues which Budget 2027 should fix",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms",
-   "k": "2027년 예산안에서 해결해야 할 5가지 세금 문제"
   }
  ]
 }
