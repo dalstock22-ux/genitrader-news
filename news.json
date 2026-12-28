@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:11:26+09:00",
+  "updated": "2026-12-28T22:08:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,11 +47,53 @@
   },
   "items": [
     {
+      "category": "해외시장",
+      "title": "12시간 동안 턱걸이 5011개…기네스 신기록 나왔다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122869497",
+      "published": "2026-12-28T21:20:45+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "어머니 집 물려받았는데…무주택자라면 취득세 0.8%",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612286881i",
+      "published": "2026-12-28T21:00:04+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "숙취해소제 파는 회사가 에너지음료를?…15년만에 각성한 '레드불'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612284906g",
+      "published": "2026-12-28T21:00:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "쿠바 \"美 공격 명분은 허위…공격용 무기 개발한 적 없어\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122869107",
+      "published": "2026-12-28T20:14:47+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "IPARK현대산업개발, 용산 강변강서 재건축 수주…올해 누적 6.8조원",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612286056i",
+      "published": "2026-12-28T18:10:10+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "내년 만기 회사채 75조…고금리 청구서 비상등",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122865091",
       "published": "2026-12-28T18:03:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울만큼 집값 오르지도 않았는데…억대 청구서에 '날벼락'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122864291",
+      "published": "2026-12-28T17:25:28+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122742841",
       "published": "2026-12-27T20:36:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122742861",
-      "published": "2026-12-27T20:35:54+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "코레일, 내일 출근 시간대 수도권 전철 13회 추가 운행",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612274362i",
-      "published": "2026-12-27T20:29:11+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227055000001",
-      "published": "2026-12-27T19:03:13+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "해외에선 못 먹어 난리인데…한국선 7000곳 줄폐업",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122742877",
-      "published": "2026-12-27T18:55:45+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "무협 \"내년 1분기도 수출 호조 이어질 것\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741211",
-      "published": "2026-12-27T17:36:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프냐, 레이건이냐…쪼개지는 美 공화당",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122741511",
-      "published": "2026-12-27T17:33:40+09:00"
     }
   ]
 }
