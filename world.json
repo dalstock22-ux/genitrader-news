@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:38+09:00",
+ "updated": "2026-12-28T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -11,7 +11,8 @@
   {
    "s": "CNN",
    "t": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRkozd2xXaGo2cy1KWEJ6bmg5TktXYUkwd3ZuaVJyOFZIZXZUMDZ1MHpITUxWOTFkWXllZW41VVlnc0p1X3hucnkzbHhodGpxMGpTTVo2MllYbjJUZ0pRQnR3M3JNVUprUTFaaHRTUll5aXZaZ28wZlh4aVpLbUE?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRkozd2xXaGo2cy1KWEJ6bmg5TktXYUkwd3ZuaVJyOFZIZXZUMDZ1MHpITUxWOTFkWXllZW41VVlnc0p1X3hucnkzbHhodGpxMGpTTVo2MllYbjJUZ0pRQnR3M3JNVUprUTFaaHRTUll5aXZaZ28wZlh4aVpLbUE?oc=5",
+   "k": "민간 제트기가 연루된 사고로 공중 충돌 경보가 발령된 후 델타 항공편이 안전하게 착륙했습니다."
   },
   {
    "s": "BBC",
@@ -27,20 +28,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-   "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "k": "트럼프 대통령, 미국이 쿠바에 '정밀 타격'을 가했다고 밝혀"
-  },
-  {
-   "s": "CNBC",
    "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
+   "s": "Guardian",
+   "t": "London has had biggest exodus of residents among big global capitals, says OECD",
+   "u": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+   "k": "OECD, \"런던이 세계 주요 수도 중 주민 유출이 가장 많다\"고 밝혀"
+  },
+  {
    "s": "MarketWatch",
    "t": "What student loan borrowers should be watching in 2027",
-   "u": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories"
+   "u": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories",
+   "k": "2027년에 학자금 대출 차용인이 주목해야 할 사항"
   },
   {
    "s": "Moscow Times",
@@ -51,12 +53,14 @@
   {
    "s": "TASS",
    "t": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN",
-   "u": "https://tass.com/world/2242261"
+   "u": "https://tass.com/world/2242261",
+   "k": "쿠바, 미국 원자력발전소 2곳과 정유공장에 위협 가해 — 유엔 주재 미국 대사"
   },
   {
    "s": "Al Jazeera",
-   "t": "China warns of countermeasures over proposed US AI chip restrictions",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss"
+   "t": "Bernie Sanders calls for urgent guardrails on AI",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+   "k": "버니 샌더스, AI에 대한 긴급한 안전장치 마련 촉구"
   },
   {
    "s": "Arab News",
@@ -85,13 +89,14 @@
   {
    "s": "Euronews",
    "t": "Portugal ends year with fuel prices rising twice in one week",
-   "u": "https://www.euronews.com/2026/12/28/portugal-ends-year-with-fuel-prices-rising-twice-in-one-week"
+   "u": "https://www.euronews.com/2026/12/28/portugal-ends-year-with-fuel-prices-rising-twice-in-one-week",
+   "k": "포르투갈, 한 주에 두 차례나 유류 가격이 오르며 한 해를 마무리"
   },
   {
    "s": "SCMP",
    "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
    "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
-   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
+   "k": "홍콩 모기지 리파이낸싱 등록 건수가 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   },
   {
    "s": "Economic Times",
@@ -109,7 +114,19 @@
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
+  },
+  {
+   "s": "CNBC",
+   "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "k": "트럼프 대통령, 미국이 쿠바에 '정밀 타격'을 가했다고 밝혀"
+  },
+  {
+   "s": "Guardian",
+   "t": "Steel industry calls on UK government for £2.5bn promised investment",
+   "u": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+   "k": "철강업계, 영국 정부에 약속한 25억 파운드의 투자 요청"
   },
   {
    "s": "MarketWatch",
@@ -121,13 +138,13 @@
    "s": "TASS",
    "t": "Supercam drones talk to each other using AI — Rostec CEO",
    "u": "https://tass.com/defense/2242245",
-   "k": "Supercam 드론, AI를 사용하여 서로 통신 — 로스텍 CEO"
+   "k": "슈퍼캠 드론, AI를 사용해 서로 소통 — 로스텍 CEO"
   },
   {
    "s": "Al Jazeera",
-   "t": "Bernie Sanders calls for urgent guardrails on AI",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
-   "k": "버니 샌더스, AI에 대한 긴급한 안전 장치 마련 촉구"
+   "t": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+   "u": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+   "k": "예멘 내전이 격화되면서 소비자들이 지출을 줄이고 기업들이 타격을 입고 있습니다."
   },
   {
    "s": "Arab News",
@@ -139,7 +156,7 @@
    "s": "CNA",
    "t": "Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?",
    "u": "https://www.channelnewsasia.com/business/explainer-ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-6739591",
-   "k": "설명 - AI가 금융사에게 사이버 위험을 증가시키면서, 소비자에게는 어떤 의미가 있을까요?"
+   "k": "설명 - AI가 금융사에게 사이버 위험을 증가시키면서, 이는 소비자에게 어떤 의미가 있을까요?"
   },
   {
    "s": "Straits Times",
@@ -163,19 +180,7 @@
    "s": "SCMP",
    "t": "‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links",
    "u": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
-   "k": "‘인터넷 연결 차단’: 은행 결제 링크에 대한 사이버 공격을 막기 위해 중국 기업들이 분투하고 있습니다."
-  },
-  {
-   "s": "Economic Times",
-   "t": "Bank holiday calendar 2027: Check full list",
-   "u": "https://economictimes.indiatimes.com/wealth/save/rbis-bank-holiday-calendar-2027-full-list-of-holidays-dates-and-states-where-banks-will-remain-closed/articleshow/137104963.cms",
-   "k": "2027년 공휴일 달력: 전체 목록 확인하기"
-  },
-  {
-   "s": "CNN",
-   "t": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI?oc=5",
-   "k": "젠슨 황은 워싱턴이 중국 문제를 심각하게 받아들이도록 강요했다. 이제 그 결과가 나타나고 있습니다."
+   "k": "‘인터넷 연결 차단’: 중국 기업들이 은행 결제 링크에 대한 사이버 공격을 막기 위해 안간힘을 쓰고 있습니다."
   }
  ]
 }
