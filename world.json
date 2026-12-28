@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-28T19:40+09:00",
+ "updated": "2026-12-28T20:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Japan executes 2 death row inmates including 2016 care home killer",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2c4Vkl2Q2duUnBNZEFhYVhSbVNEN1FrbmRma3FnTjFJWFZkWURkN2tFUlpIQzlybURza2VERGZDUjZGMGJWdGxiRUdIT0JyVnhnbDdPekZFOERQVEZ0c1hQeW8wSkNJb2k0RkQ1Z05hNXNwWkZwaEhfMzVFMnFIWlVmMA?oc=5",
-   "k": "일본, 2016년 요양원 살인범 등 사형수 2명 집행"
+   "t": "Sailing between two continents costs less than a coffee in this European city",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1ctU0lKdkptVmo1VXNpeFB3aG5QQTk0V002SDdTckpweHpRc2V3S01QNzFBUjBnV0tCMVlPWDA5TTdNWkcxNjAzeWpZdTFWZ0EzQnd0MEJZT2hJWWxjVnhRNy11Vkk2Q09Hd2wyM1hRbGdfbE9fX0JiSmp3OUxPQU9kMTI?oc=5",
+   "k": "이 유럽 도시에서는 두 대륙 사이를 항해하는 비용이 커피 한 잔 값보다 저렴합니다."
   },
   {
    "s": "CNN",
-   "t": "US launches strike on Cuba, Trump says",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Za2FGLUxJOXdreTdXZy0xRlA4SUpybjdDMmNtSGFSaHgxX1J4dHBuYjBsTGZkZE44dFJjNUFld01ST2pvMXN5TVE0S21KMHZBYUxRdDJRa25xeXp5eEJzbjJFWGlTT1hPYXozNlJDeHRWZw?oc=5",
-   "k": "트럼프 대통령, 미국이 쿠바에 대한 공격을 개시했다고 밝혀"
+   "t": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI?oc=5",
+   "k": "젠슨 황은 워싱턴이 중국 문제를 심각하게 받아들이도록 강요했다. 이제 그 결과가 나타나고 있습니다."
   },
   {
    "s": "BBC",
@@ -40,39 +40,45 @@
   },
   {
    "s": "Guardian",
-   "t": "Popularity of Japanese anime and manga surges among British teenagers",
-   "u": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
-   "k": "영국 10대들 사이에서 일본 애니메이션과 만화의 인기가 급상승하고 있습니다."
+   "t": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "k": "AI가 그렇게 뛰어나다면 왜 아무도 사용하지 않을까요? | 에두아르도 포터"
   },
   {
    "s": "MarketWatch",
    "t": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
    "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "k": "제 동생이 저희 아버지를 모시고 살게 되었는데, 이제 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
+   "k": "제 동생이 아버지를 모시고 살게 되었는데, 이제는 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
+  },
+  {
+   "s": "Moscow Times",
+   "t": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
+   "u": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627",
+   "k": "슬로바키아의 피코 총리와 푸틴 대통령, 모스크바에서 우크라이나 및 에너지 공급 문제 논의"
   },
   {
    "s": "TASS",
-   "t": "Russia receiving numerous requests for energy supplies from various countries — Novak",
-   "u": "https://tass.com/economy/2242105",
-   "k": "러시아, 여러 국가로부터 에너지 공급 요청 다수 접수 — 노박 장관"
+   "t": "Slovakia does not consider proper EU decision to ban Russian gas — PM",
+   "u": "https://tass.com/world/2242141",
+   "k": "슬로바키아, 러시아산 가스 수입 금지 관련 EU의 결정이 적절하지 않다고 판단 — 슬로바키아 총리"
   },
   {
    "s": "Al Jazeera",
    "t": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
    "u": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-   "k": "예멘 내전이 격화되면서 소비자들이 지출을 줄이고 기업들이 타격을 입고 있습니다."
+   "k": "예멘 내전이 격화됨에 따라 소비자들이 지출을 줄이고 기업들이 타격을 입고 있습니다."
   },
   {
    "s": "Arab News",
    "t": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
    "u": "https://www.arabnews.com/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-3017976",
-   "k": "이란, 제재 해제 및 해상 봉쇄 종료 전까지 미국과 대화 없을 것이라고 밝혀"
+   "k": "이란, \"제재 해제 및 해상 봉쇄 종료 전까지 미국과 대화 없다\"고 밝혀"
   },
   {
    "s": "CNA",
-   "t": "Lao Huo Tang founder and daughter win S$100,000 in lawsuit against former business associates",
-   "u": "https://www.channelnewsasia.com/singapore/lao-huo-tang-founder-win-suit-bu-shen-xi-6739316",
-   "k": "라오후오탕(Lao Huo Tang) 창립자와 딸, 전 비즈니스 파트너를 상대로 한 소송에서 S$100,000의 배상금 판결을 받다"
+   "t": "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
+   "u": "https://www.channelnewsasia.com/business/global-banks-focusing-tech-resources-cyber-defenses-ai-fuels-hacking-threats-6739586",
+   "k": "AI가 해킹 위협을 가중시키는 가운데, 글로벌 은행들이 사이버 방어에 기술 자원을 집중"
   },
   {
    "s": "Straits Times",
@@ -96,43 +102,37 @@
    "s": "Buenos Aires Times",
    "t": "Milei predicts 'inevitable end' to inflation in Argentina",
    "u": "https://www.batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml",
-   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '불가피한 종식'을 예측"
+   "k": "밀레이 대통령, 아르헨티나 인플레이션의 '피할 수 없는 종말'을 예측하다"
   },
   {
    "s": "SCMP",
    "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
    "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
-   "k": "홍콩 모기지 리파이낸싱 등록 건수가 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
+   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   },
   {
    "s": "Economic Times",
-   "t": "India’s old economy awaits Gen Z makeover",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-the-gen-z-makeover-indias-old-economy-has-been-waiting-for/articleshow/137103838.cms",
-   "k": "인도의 구(舊)경제, Z세대의 변신을 기다리다"
+   "t": "Bank holiday calendar 2027: Check full list",
+   "u": "https://economictimes.indiatimes.com/wealth/save/rbis-bank-holiday-calendar-2027-full-list-of-holidays-dates-and-states-where-banks-will-remain-closed/articleshow/137104963.cms",
+   "k": "2027년 공휴일 달력: 전체 목록 확인하기"
   },
   {
    "s": "CNN",
-   "t": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBUbUdRNV9SNzVmYTdTWVVudGgzQzdsS3lNTk9DbFQ0ZmxzSjZSV1hGcVEtR0cwMFJNeWVjNkFXRDJEbnA1bjZXM1ZkXzczaWwtVkJkNWh0S3VPNDVYZEdvTzRwU3NVM2tubmdoc2xicjc1aEJsRUJLRzlEc3o1ZnllT3E3TFVLajJnS1NqRDY4QkFfVFRiNy15SjNvX1U?oc=5",
-   "k": "싱가포르, 엔비디아 칩 불법 이전 음모 혐의로 메가스피드에 형사 고발"
+   "t": "US launches strike on Cuba, Trump says",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Za2FGLUxJOXdreTdXZy0xRlA4SUpybjdDMmNtSGFSaHgxX1J4dHBuYjBsTGZkZE44dFJjNUFld01ST2pvMXN5TVE0S21KMHZBYUxRdDJRa25xeXp5eEJzbjJFWGlTT1hPYXozNlJDeHRWZw?oc=5",
+   "k": "트럼프 대통령, 미국이 쿠바에 대한 공격을 개시했다고 밝힘"
   },
   {
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
   },
   {
    "s": "CNBC",
    "t": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
    "u": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
    "k": "2027년 세계 초부유층의 투자 방식 — 그리고 그들이 피하는 것"
-  },
-  {
-   "s": "Guardian",
-   "t": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-   "u": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-   "k": "싱가포르, 엔비디아 AI 칩 밀수 사건과 관련해 메가스피드에 혐의 제기"
   },
   {
    "s": "MarketWatch",
@@ -142,15 +142,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russian Deputy PM Novak calls Europe’s rejection of Russian LNG ‘energy suicide’",
-   "u": "https://tass.com/economy/2242063",
-   "k": "러시아의 노바크 부총리, 유럽의 러시아산 LNG 거부를 '에너지 자살'이라고 비판"
+   "t": "Transneft pumps oil to refineries, for exports on schedule",
+   "u": "https://tass.com/economy/2242137",
+   "k": "트란스네프트, 정유 공장으로 석유를 수송하여 일정에 맞춰 수출"
   },
   {
    "s": "Al Jazeera",
    "t": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-   "k": "헤즈볼라 의원, 베이루트 신발 공장 폭발은 화학물질 화재로 인한 것이라고 밝혀"
+   "k": "헤즈볼라 의원, 베이루트 신발 공장 폭발은 화학 물질 화재로 인한 것이라고 밝혀"
   },
   {
    "s": "Arab News",
@@ -160,9 +160,9 @@
   },
   {
    "s": "CNA",
-   "t": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
-   "u": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-   "k": "프리스미안, TKH 그룹의 광섬유 사업을 2억 4천만 달러에 인수"
+   "t": "Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?",
+   "u": "https://www.channelnewsasia.com/business/explainer-ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-6739591",
+   "k": "설명 - AI가 금융사에게 사이버 위험을 증가시키면서, 소비자에게는 어떤 의미가 있을까요?"
   },
   {
    "s": "Straits Times",
@@ -180,7 +180,7 @@
    "s": "Euronews",
    "t": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
    "u": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
-   "k": "싱가포르, 엔비디아 칩의 불법 이전 혐의로 메가스피드에 형사 고발"
+   "k": "싱가포르, 엔비디아 칩 불법 이전 혐의로 메가스피드에 형사 고발"
   }
  ]
 }
