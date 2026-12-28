@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:40+09:00",
+ "updated": "2026-12-29T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -24,7 +24,7 @@
    "s": "CNBC",
    "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
    "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말해"
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말하다"
   },
   {
    "s": "CNBC",
@@ -33,16 +33,10 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
-   "s": "Guardian",
-   "t": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-   "u": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-   "k": "싱가포르, 엔비디아 AI 칩 밀수 사건과 관련해 메가스피드에 혐의 제기"
-  },
-  {
    "s": "MarketWatch",
-   "t": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-   "u": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-   "k": "생활비가 오르면서 젊은 가정이 이주하고 있는, 일자리가 풍부하고 놀랍도록 저렴한 곳들입니다."
+   "t": "Markets face two new threats as a wild year draws to a close",
+   "u": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
+   "k": "격동의 한 해가 저물어가는 가운데 시장은 두 가지 새로운 위협에 직면해 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,15 +46,15 @@
   },
   {
    "s": "TASS",
-   "t": "Rostec’s civilian-segment revenue more than tripled over decade — CEO",
-   "u": "https://tass.com/economy/2242331",
-   "k": "로스텍의 민간 부문 매출, 10년 만에 3배 이상 증가 — CEO"
+   "t": "US market opens in the red after strike on Cuba",
+   "u": "https://tass.com/economy/2242377",
+   "k": "쿠바 공습 후 미국 증시 하락세로 개장"
   },
   {
    "s": "Al Jazeera",
    "t": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
    "u": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-   "k": "쿠바에 대한 미국의 공격에 앞서 석유 봉쇄와 수사(修辭)가 수개월 동안 이어진 과정"
+   "k": "미국의 쿠바 공습에 앞서 석유 봉쇄와 수사(修辭)가 수개월 동안 이어진 과정"
   },
   {
    "s": "Arab News",
@@ -72,13 +66,13 @@
    "s": "CNA",
    "t": "Rosstat delays key economic data publication again after October cyberattack",
    "u": "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876",
-   "k": "러시아 통계청, 10월 사이버 공격 이후 핵심 경제 데이터 공개를 다시 연기"
+   "k": "러시아 통계청, 10월 사이버 공격 이후 핵심 경제 지표 발표를 또다시 연기"
   },
   {
    "s": "Straits Times",
-   "t": "US stocks open lower following strikes on Cuba as investors move assets to safe havens",
-   "u": "https://www.straitstimes.com/business/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens",
-   "k": "쿠바 공습에 따라 투자자들이 안전 자산으로 이동하면서 미국 주식 시장이 하락세로 개장했습니다."
+   "t": "US goods trade deficit hits record on AI-led imports surge",
+   "u": "https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
+   "k": "AI 주도 수입 급증으로 미국 상품 무역 적자가 사상 최고치를 기록했습니다."
   },
   {
    "s": "Bangkok Post",
@@ -90,13 +84,13 @@
    "s": "Euronews",
    "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
    "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax",
-   "k": "포르투갈, 이번 주 유류 가격 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
+   "k": "포르투갈 연료 가격, 이번 주 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
   },
   {
    "s": "SCMP",
-   "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
-   "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
-   "k": "홍콩 모기지 리파이낸싱 등록 건수가 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
+   "t": "From family businesses to AI start-ups, Hong Kong’s women entrepreneurs forge new paths",
+   "u": "https://www.scmp.com/presented/business/topics/golden-bauhinia-women-entrepreneurs/article/3377677/family-businesses-ai-start-ups-hong-kongs-women-entrepreneurs-forge-new-paths",
+   "k": "가족 기업부터 AI 스타트업까지, 홍콩의 여성 기업가들이 새로운 길을 개척합니다"
   },
   {
    "s": "Economic Times",
@@ -114,7 +108,7 @@
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
   },
   {
    "s": "CNBC",
@@ -129,28 +123,28 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "Bayer to resume scheme giving UK patients early access to cancer drugs",
-   "u": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-   "k": "바이엘, 영국 환자들에게 항암제 조기 접근 기회를 제공하는 제도 재개 예정"
+   "s": "MarketWatch",
+   "t": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+   "u": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
+   "k": "생활비가 오르면서 젊은 가정이 이주하고 있는, 일자리가 풍부하고 놀랍도록 저렴한 곳들입니다."
   },
   {
-   "s": "MarketWatch",
-   "t": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-   "u": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-   "k": "연준의 두 차례 금리 인상 후 깜짝 금리 인하? 다음은 골드만삭스의 새로운 2027년 전략입니다."
+   "s": "Moscow Times",
+   "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
+   "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "TASS",
-   "t": "Russia to retain status as key energy supplier to India — ambassador",
-   "u": "https://tass.com/politics/2242327",
-   "k": "러시아, 인도에 대한 주요 에너지 공급국 지위 유지 — 주한 러시아 대사"
+   "t": "Rostec’s civilian-segment revenue more than tripled over decade — CEO",
+   "u": "https://tass.com/economy/2242331",
+   "k": "로스텍의 민간 부문 매출, 10년 만에 3배 이상 증가 — CEO"
   },
   {
    "s": "Al Jazeera",
    "t": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
    "u": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-   "k": "‘기쁨은 없다’: 러시아, 우크라이나인과 경제에 대한 공격을 강화하다"
+   "k": "‘기쁨은 없다’: 러시아, 우크라이나인과 경제에 대한 공격 강화"
   },
   {
    "s": "Arab News",
@@ -166,9 +160,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Japan’s Sumitomo Mitsui set to acquire India’s Yes Bank: Reports",
-   "u": "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports",
-   "k": "일본의 스미토모 미쓰이, 인도의 예스 은행 인수 예정: 보도"
+   "t": "US stocks open lower following strikes on Cuba as investors move assets to safe havens",
+   "u": "https://www.straitstimes.com/business/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens",
+   "k": "쿠바 공습에 따라 투자자들이 안전 자산으로 이동하면서 미국 주식 시장이 하락세로 개장했습니다."
   },
   {
    "s": "Bangkok Post",
@@ -181,6 +175,12 @@
    "t": "The market winners and losers of 2026: Will the same trends continue in 2027?",
    "u": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
    "k": "2026년 시장의 승자와 패자: 2027년에도 같은 추세가 이어질까요?"
+  },
+  {
+   "s": "SCMP",
+   "t": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
+   "u": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
+   "k": "홍콩 모기지 리파이낸싱 등록이 증가함에 따라 은행들이 비즈니스를 놓고 경쟁할 것으로 예상"
   }
  ]
 }
