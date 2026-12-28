@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:00+09:00",
+ "updated": "2026-12-28T17:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -41,12 +41,14 @@
   {
    "s": "TASS",
    "t": "Russian stock indices up as main trading session opens",
-   "u": "https://tass.com/economy/2241901"
+   "u": "https://tass.com/economy/2241901",
+   "k": "주요 거래 세션 개장과 함께 러시아 주가지수 상승"
   },
   {
    "s": "Al Jazeera",
    "t": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+   "k": "헤즈볼라 의원, 베이루트 신발 공장 폭발은 화학 물질 화재로 인한 것이라고 밝혀"
   },
   {
    "s": "Arab News",
@@ -57,7 +59,8 @@
   {
    "s": "CNA",
    "t": "SIA, Scoot to ban power banks above 100Wh on board flights from Jan 1",
-   "u": "https://www.channelnewsasia.com/singapore/power-banks-100wh-sia-scoot-flights-ban-6739206"
+   "u": "https://www.channelnewsasia.com/singapore/power-banks-100wh-sia-scoot-flights-ban-6739206",
+   "k": "SIA, 스쿠트항공, 1월 1일부터 기내에 100Wh 초과 보조 배터리 반입 금지"
   },
   {
    "s": "Straits Times",
@@ -85,14 +88,15 @@
   },
   {
    "s": "SCMP",
-   "t": "BYD software update gives 3 million cars independent navigation on Chinese streets",
-   "u": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
-   "k": "BYD 소프트웨어 업데이트로 중국 도로에서 3백만 대의 차량이 독립적인 내비게이션을 이용할 수 있게 되었습니다."
+   "t": "Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: Minister",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379539/hong-kong-target-tech-firms-southeast-asian-companies-listings-2027-minister",
+   "k": "홍콩, 2027년 상장을 목표로 기술 기업 및 동남아시아 기업에 주목: 장관"
   },
   {
    "s": "Economic Times",
    "t": "5 tax issues which Budget 2027 should fix",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms"
+   "u": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms",
+   "k": "2027년 예산안에서 해결해야 할 5가지 세금 문제"
   },
   {
    "s": "CNN",
@@ -168,9 +172,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong stocks deepen losses as US strike on Cuba compounds AI chip-curb jitters",
-   "u": "https://www.scmp.com/business/china-business/article/3379508/us-chip-restrictions-beijing-sink-hong-kong-stocks-and-upend-china-market-rebound",
-   "k": "미국의 중국 반도체 규제로 홍콩 주식 하락 및 중국 시장 반등 중단"
+   "t": "BYD software update gives 3 million cars independent navigation on Chinese streets",
+   "u": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
+   "k": "BYD 소프트웨어 업데이트로 중국 도로에서 3백만 대의 차량이 독립적인 내비게이션을 이용할 수 있게 되었습니다."
   },
   {
    "s": "Economic Times",
