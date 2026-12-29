@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:08:16+09:00",
+  "updated": "2026-12-30T01:38:07+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "\"내년에도 80% 가까이 오른다\"…월가가 뽑은 2027년 유망종목",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612309588i",
+      "published": "2026-12-30T00:42:22+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "월가 강세론자의 경고…산타랠리 또다른 복병은? [박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612309578i",
+      "published": "2026-12-30T00:20:05+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "사슴 개체수 증가에 日 골머리…구급차 충돌 이송 지연 되기도",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122995597",
+      "published": "2026-12-29T23:29:03+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "주가는 떨어졌지만 주주 몫은 커진다…SK스퀘어의 '반전 카드' [분석+]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122994897",
@@ -73,6 +94,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122994687",
       "published": "2026-12-29T20:41:43+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'반려동물 금지' 교황청에…전통 깨고 '차우차우' 식구로 맞았다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122994327",
+      "published": "2026-12-29T19:57:38+09:00"
     },
     {
       "category": "경제·증시",
@@ -104,10 +132,24 @@
     },
     {
       "category": "부동산",
+      "title": "\"5년 전엔 배추밭이었는데\"…30조 몰린 시골마을의 '반전'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122990281",
+      "published": "2026-12-29T17:04:12+09:00"
+    },
+    {
+      "category": "부동산",
       "title": "서울 원룸 전·월세 6개월 만에 동반 상승",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122990241",
       "published": "2026-12-29T17:02:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"韓도 정주여건 만들고 집적효과 높여야\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122990271",
+      "published": "2026-12-29T17:01:54+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612287021i",
       "published": "2026-12-29T00:03:15+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "쿠바 때리고 中 반도체 옥죈 트럼프…나스닥100 1% 하락 [월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612287019i",
-      "published": "2026-12-29T00:01:07+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[속보] 트럼프 \"쿠바 반격은 어리석은 짓…추가 공격은 불필요\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122870267",
-      "published": "2026-12-29T00:00:13+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "12시간 동안 턱걸이 5011개…기네스 신기록 나왔다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122869497",
-      "published": "2026-12-28T21:20:45+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "어머니 집 물려받았는데…무주택자라면 취득세 0.8%",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612286881i",
-      "published": "2026-12-28T21:00:04+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "숙취해소제 파는 회사가 에너지음료를?…15년만에 각성한 '레드불'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612284906g",
-      "published": "2026-12-28T21:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "쿠바 \"美 공격 명분은 허위…공격용 무기 개발한 적 없어\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122869107",
-      "published": "2026-12-28T20:14:47+09:00"
     }
   ]
 }
