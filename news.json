@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:38:07+09:00",
+  "updated": "2026-12-30T05:08:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -69,6 +69,20 @@
     },
     {
       "category": "경제·증시",
+      "title": "중국인은 싸게 먹는다는데…한국서 가격 뛴 '과일' 정체 [프라이스&]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612299542i",
+      "published": "2026-12-29T23:01:19+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "최고성능 AI에 천문학적 투자했는데…기업들 '가성비AI' 찾는다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612299531i",
+      "published": "2026-12-29T22:56:48+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "주가는 떨어졌지만 주주 몫은 커진다…SK스퀘어의 '반전 카드' [분석+]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122994897",
@@ -101,6 +115,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122994327",
       "published": "2026-12-29T19:57:38+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "17만원짜리 '산타복' 열풍 일으키더니…카리나 '놀라운 근황'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122994337",
+      "published": "2026-12-29T19:52:30+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"결국 그들은 우리가 시키는 대로 할 것\"…노골적인 트럼프 [이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612299052i",
+      "published": "2026-12-29T19:02:59+09:00"
     },
     {
       "category": "경제·증시",
@@ -150,6 +178,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122990271",
       "published": "2026-12-29T17:01:54+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "선넘은 조합…총회 없이 미술품 계약, 300억 빌리고 신고 안해",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122990261",
+      "published": "2026-12-29T17:01:45+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "아파트와 빌라 장점 모은 '도심블록형 기본주택' 나온다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122990251",
+      "published": "2026-12-29T17:01:04+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261228102200017",
       "published": "2026-12-29T06:00:15+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "공습에 샴페인 터뜨린 쿠바계 시민들, 트럼프 'FIGHT' 사진도 다시 떴다[이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612297053i",
-      "published": "2026-12-29T02:35:31+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"일부러 악천후 골랐다\"... 미군, 쿠바공격 상황 공개[이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612297045i",
-      "published": "2026-12-29T01:53:44+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "쿠바 공습에 미·중 갈등까지…다시 힘받는 '킹달러'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612297048i",
-      "published": "2026-12-29T01:36:14+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612297029i",
-      "published": "2026-12-29T00:30:28+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "하이닉스에 베팅해 439% 벌더니…25세 투자 천재의 추락",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612287014i",
-      "published": "2026-12-29T00:09:35+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 \"중국, 쿠바서 사라졌다…美 위협받지 않도록 할 것\" [이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612287021i",
-      "published": "2026-12-29T00:03:15+09:00"
     }
   ]
 }
