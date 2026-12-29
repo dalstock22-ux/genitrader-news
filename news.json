@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:02:36+09:00",
+  "updated": "2026-12-29T12:02:52+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.506%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229088800008",
+      "published": "2026-12-29T11:41:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'미중 반도체 전운' 선반영? 코스피·코스닥 1%대 강세",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229083400008",
+      "published": "2026-12-29T11:26:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "이상고온에 美 천연가스값 하루 만에 13% 폭락",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612297814i",
+      "published": "2026-12-29T10:11:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "245조 쏟아붓고도 엔저 못 막았다…美 쿠바 공격에 日 '비상'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612297741i",
+      "published": "2026-12-29T09:55:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "코스피, 저가매수에 1%대 상승…코스닥도 강세(종합)",
@@ -205,7 +233,7 @@
       "title": "대장홍대선, 인천 계양신도시까지 이어진다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122864351",
-      "published": "2026-12-28T17:23:35+09:00"
+      "published": "2026-12-28T17:23:00+09:00"
     },
     {
       "category": "부동산",
@@ -292,39 +320,11 @@
       "published": "2026-12-28T14:41:00+09:00"
     },
     {
-      "category": "경제·증시",
-      "title": "\"삼성·SK·마이크론 모두 HBM 기술 사용료 낸다…반도체 특허 앞으로 적극 매입할 것\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612285179i",
-      "published": "2026-12-28T11:48:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 대체로 상승…3년물 장중 연 3.464%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228078600008",
-      "published": "2026-12-28T11:41:00+09:00"
-    },
-    {
       "category": "부동산",
-      "title": "새해 첫달 전국 1만6천가구 분양 대기…수도권 73% 달해",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228028000003",
-      "published": "2026-12-28T09:11:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 장초반 1%대 하락 5,200선 하회…코스닥도 약세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228032200008",
-      "published": "2026-12-28T09:10:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "울산시, 일자리 창출 우수 강소기업 10곳 인증패 수여",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227053500057",
-      "published": "2026-12-28T09:03:01+09:00"
+      "title": "세금과 금리가 끌어내린 집값…'똘똘한 한 채'도 내다판다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120983911",
+      "published": "2026-12-28T13:59:00+09:00"
     }
   ]
 }
