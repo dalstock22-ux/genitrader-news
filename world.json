@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:08+09:00",
+ "updated": "2026-12-29T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -39,6 +39,12 @@
    "k": "슬로바키아의 피코 총리와 푸틴 대통령, 모스크바에서 우크라이나 및 에너지 공급 문제 논의"
   },
   {
+   "s": "TASS",
+   "t": "Russian stocks down as main trading session opens",
+   "u": "https://tass.com/economy/2242645",
+   "k": "주요 거래 세션 개장과 함께 러시아 주식 하락"
+  },
+  {
    "s": "Al Jazeera",
    "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
    "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
@@ -63,16 +69,10 @@
    "k": "메이뱅크 침해 사건으로 싱가포르 은행의 사이버 방어에 대한 더 큰 의문 제기"
   },
   {
-   "s": "Bangkok Post",
-   "t": "Trump tensions, economy loom large as Brazil's Lula begins fourth term",
-   "u": "https://www.bangkokpost.com/business/general/3379617/trump-tensions-economy-loom-large-as-brazils-lula-begins-fourth-term",
-   "k": "브라질의 룰라 대통령이 네 번째 임기를 시작하면서 트럼프와의 긴장과 경제 문제가 크게 부각"
-  },
-  {
    "s": "Euronews",
-   "t": "Portuguese motorists can save over €30 by refuelling across the border in Spain",
-   "u": "https://www.euronews.com/2026/12/29/portuguese-motorists-can-save-over-30-by-refuelling-across-the-border-in-spain",
-   "k": "포르투갈의 운전자는 국경을 넘어 스페인에서 주유하면 30유로 이상을 절약할 수 있습니다."
+   "t": "Fuel prices: filling up in Spain can save over €30 for Portuguese",
+   "u": "https://www.euronews.com/2026/12/29/fuel-prices-filling-up-in-spain-can-save-over-30-for-portuguese",
+   "k": "주유 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -129,6 +129,12 @@
    "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
+   "s": "TASS",
+   "t": "FSB arrests company CEO for helping Ukraine collect intelligence about Russian officials",
+   "u": "https://tass.com/society/2242647",
+   "k": "FSB, 러시아 공무원에 대한 정보 수집을 우크라이나에 지원한 혐의로 기업 CEO 체포"
+  },
+  {
    "s": "Al Jazeera",
    "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
    "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
@@ -154,9 +160,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Government moves to rein in public spending",
-   "u": "https://www.bangkokpost.com/business/general/3379571/government-moves-to-rein-in-public-spending",
-   "k": "정부, 공공 지출 억제 조치 시행"
+   "t": "Trump tensions, economy loom large as Brazil's Lula begins fourth term",
+   "u": "https://www.bangkokpost.com/business/general/3379617/trump-tensions-economy-loom-large-as-brazils-lula-begins-fourth-term",
+   "k": "브라질의 룰라 대통령이 네 번째 임기를 시작하면서 트럼프와의 긴장과 경제 문제가 크게 부각"
   },
   {
    "s": "Euronews",
@@ -175,12 +181,6 @@
    "t": "Tianqi Lithium raises Albemarle supply cap as China battles battery industry overcapacity",
    "u": "https://www.scmp.com/business/climate-and-energy/article/3379639/tianqi-lithium-raises-albemarle-supply-cap-china-battles-battery-industry-overcapacity",
    "k": "중국이 배터리 산업의 과잉 공급에 대응하는 가운데, 톈치리튬이 알베마를에 대한 공급 한도를 상향 조정"
-  },
-  {
-   "s": "Economic Times",
-   "t": "What if? '26 could have been an economic disaster",
-   "u": "https://economictimes.indiatimes.com/news/india/india-economic-resilience-2026-iran-war-strait-of-hormuz-russian-oil-energy-security-forex-reserves-us-tariffs/articleshow/137128737.cms",
-   "k": "만약에? '26년은 경제적 재앙이 될 수도 있었습니다."
   }
  ]
 }
