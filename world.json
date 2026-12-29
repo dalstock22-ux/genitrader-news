@@ -1,36 +1,42 @@
 {
- "updated": "2026-12-29T20:38+09:00",
+ "updated": "2026-12-29T20:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "How Siba Mtongana became a pioneer in the South African culinary industry",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFhCOE80VGVDLXpwZUZ0Nl91MWhPV1pDSk1sMGJWYV9mY1NucHhaeXBuaVFvM3ZNM3N3OWdwNVB1eGVYSmxDLUwzU3c5LWJhN2FFU0F3bzBQRlRmR2pzNFRlTmlRZlZKc3hSd3BENV96aHZMdTRGR1c5bHlSQmFGWVNEZjhsNjFaR2VsSHRtaEE5bGVDRUtYak9UYW9oeGkzMVN5a25fN0pKZktCQk1B?oc=5",
-   "k": "시바 므통가나가 남아프리카 요리 업계의 선구자가 된 방법"
+   "k": "시바 므통가나가 남아프리카 요리 업계의 선구자가 된 이야기"
   },
   {
    "s": "CNN",
-   "t": "ORCL Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YTHlnTkdhSUl5RzM4Q013aDVVR3VOZ3ZtdGNPSnktN254SU5JVEs4ZWM4VGphVkNudzBxS3ZHaDVpdUs2dGZia1QwT2NvWnJ4?oc=5",
-   "k": "ORCL 주가 및 전망"
+   "t": "The future of data centers is tiny",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
+   "k": "데이터 센터의 미래는 작습니다."
   },
   {
    "s": "BBC",
-   "t": "'I'm not a size 10!' - Your rights to return Christmas presents",
-   "u": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
-   "k": "'저는 10사이즈가 아니에요!' - 크리스마스 선물을 반품할 수 있는 권리"
+   "t": "Discounter retailer Poundstretcher on brink of administration",
+   "u": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+   "k": "할인 소매업체 Poundstretcher, 법정관리 직전"
   },
   {
    "s": "CNBC",
    "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
    "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "k": "미국 연방항공청(FAA)의 공격 후 운항 금지 조치에 따라 아메리칸 항공, 적어도 1월 2일까지 쿠바행 항공편 운항 일시 중단"
+   "k": "미국, 공격 이후 쿠바 영공을 상업 항공편에 폐쇄"
   },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
+  },
+  {
+   "s": "Guardian",
+   "t": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+   "u": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+   "k": "Poundstretcher, 관리자에게 파산 관리인 선임 통지, 3,000명의 일자리 위기"
   },
   {
    "s": "MarketWatch",
@@ -46,27 +52,27 @@
   },
   {
    "s": "TASS",
-   "t": "Russian economy and political system show their resilience — Putin",
-   "u": "https://tass.com/economy/2242789",
-   "k": "러시아 경제와 정치 체제, 회복탄력성 보여줘 — 푸틴 대통령"
+   "t": "Russian budget approval performed at professional level — Putin",
+   "u": "https://tass.com/politics/2242795",
+   "k": "러시아 예산안, 전문가 수준으로 승인 — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
    "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
    "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
+   "k": "카타르 가스 운반선, 호르무즈 해협에서 미확인 물체에 피격"
   },
   {
    "s": "Arab News",
    "t": "Kingdom Holding sells $2.07bn in stakes across 12 global companies",
    "u": "https://www.arabnews.com/business/kingdom-holding-sells-207bn-in-stakes-across-12-global-companies-3018132",
-   "k": "킹덤 홀딩, 전 세계 12개 기업의 지분 20억 7천만 달러 규모 매각"
+   "k": "킹덤 홀딩, 전 세계 12개 기업의 지분 20억 7천만 달러어치 매각"
   },
   {
    "s": "CNA",
    "t": "Dollar pauses after rally as investors take Cuba strike in stride",
    "u": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486",
-   "k": "투자자들이 쿠바 공격을 가볍게 받아들이면서 달러가 상승 후 일시 정체"
+   "k": "투자자들이 쿠바 공격을 가볍게 받아들이면서 달러가 상승세 이후 잠시 주춤"
   },
   {
    "s": "Straits Times",
@@ -82,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Portuguese motorists can save over €30 by refuelling across the border in Spain",
-   "u": "https://www.euronews.com/2026/12/29/portuguese-motorists-can-save-over-30-by-refuelling-across-the-border-in-spain",
-   "k": "포르투갈의 운전자는 국경을 넘어 스페인에서 주유하면 30유로 이상을 절약할 수 있습니다."
+   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
+   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
+   "k": "스페인에서 주유하면 포르투갈 운전자들은 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -102,25 +108,25 @@
    "s": "Economic Times",
    "t": "Inside Trump's scramble for Venezuela's oil riches",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
-   "k": "베네수엘라의 석유 자원을 차지하기 위한 트럼프의 각축전 내부"
+   "k": "베네수엘라의 석유 자원을 둘러싼 트럼프의 각축전 속으로"
   },
   {
    "s": "CNN",
-   "t": "The future of data centers is tiny",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
-   "k": "데이터 센터의 미래는 작습니다."
+   "t": "Trump’s Cuba strikes prove economic warfare has its limits",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXhfU1cyTzJqbzdoanpUbnQtWG5yUE0tVXgxOG80UDVJdENvOGNFT0JzcThsVmRFQ05KUnJqa1pvbjI1SDJEZmt1aXZzckZQQUxqSkFFckNoZWpXeXNZOGxuYmsyUVppaG1RZUlhNHpoS3RKcXdRZzBMZjNXLW9keDZHWGRLalZ4NG5VQ1NYOE10T0RMOHZZ?oc=5",
+   "k": "트럼프의 쿠바 제재 조치, 경제전의 한계를 보여주다"
   },
   {
    "s": "BBC",
-   "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "k": "트럼프, AI 칩 수출을 엄격히 제한하는 법안에 서명하지 않겠다고 밝혀"
+   "t": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "u": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+   "k": "'저는 10사이즈가 아니에요!' - 크리스마스 선물을 반품할 수 있는 권리"
   },
   {
    "s": "CNBC",
    "t": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
    "u": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-   "k": "미국의 쿠바 공습으로 항공편 운항이 차질을 빚었습니다. 여행자 보험이 보장할 수 있는 사항"
+   "k": "미국의 쿠바 공격으로 항공편 운항이 중단되었습니다. 여행자 보험의 보장 범위"
   },
   {
    "s": "CNBC",
@@ -129,34 +135,40 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
+   "s": "Guardian",
+   "t": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+   "u": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+   "k": "전문가들은 트럼프의 메탄 계획으로 인해 약 8,350명의 미국인이 사망하고 1,290억 달러의 피해가 발생할 것으로 예측합니다."
+  },
+  {
    "s": "MarketWatch",
    "t": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "TASS",
-   "t": "Kazakhstan’s GDP approaches $400 bln in 2026",
-   "u": "https://tass.com/economy/2242783",
-   "k": "2026년 카자흐스탄의 GDP는 4천억 달러에 육박할 전망"
+   "t": "Russian economy and political system show their resilience — Putin",
+   "u": "https://tass.com/economy/2242789",
+   "k": "러시아 경제와 정치 체제, 회복탄력성 보여줘 — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
    "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
    "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
+   "k": "영국 규제 당국, 소비자에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
   },
   {
    "s": "Arab News",
    "t": "Saudi films gross over SR100 million in 2026",
    "u": "https://www.arabnews.com/lifestyle/saudi-films-gross-over-sr100-million-in-2026-3018133",
-   "k": "2026년 사우디아라비아 영화 흥행 수입 1억 리얄(SR) 이상 달성"
+   "k": "2026년 사우디아라비아 영화 흥행 수입 1억 리얄 돌파"
   },
   {
    "s": "CNA",
@@ -169,18 +181,6 @@
    "t": "ST Headstart: Decoding stock market jargon",
    "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon",
    "k": "ST 헤드스타트: 주식 시장 용어 해독하기"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Thailand posts record $7.5 billion November deficit, central bank says",
-   "u": "https://www.bangkokpost.com/business/general/3379655/thailand-posts-record-75-billion-november-deficit-central-bank-says",
-   "k": "태국 중앙은행, 11월 무역적자 75억 달러로 사상 최대치 기록했다고 밝혀"
-  },
-  {
-   "s": "Euronews",
-   "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
-   "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
-   "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
   }
  ]
 }
