@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:38:06+09:00",
+  "updated": "2026-12-30T06:08:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229163400004",
+      "published": "2026-12-30T06:00:05+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229111000530",
+      "published": "2026-12-30T06:00:04+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "\"내년에도 80% 가까이 오른다\"…월가가 뽑은 2027년 유망종목",
@@ -157,6 +171,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122992701",
       "published": "2026-12-29T18:20:36+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프 명령 32분만에 폭격…쿠바, F-35A 4대에 당했다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122992721",
+      "published": "2026-12-29T18:20:10+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "공습 직전 폴리마켓서 '수상한 베팅'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122992751",
+      "published": "2026-12-29T18:19:27+09:00"
     },
     {
       "category": "경제·증시",
@@ -271,6 +299,20 @@
       "published": "2026-12-29T15:27:47+09:00"
     },
     {
+      "category": "부동산",
+      "title": "'K반도체'에 밀린 일본의 반격…대학에 '승부수' 띄웠다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612298663i",
+      "published": "2026-12-29T15:21:26+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"인생샷 건지러 가자\"…DL그룹, 연말 핫플레이스 조성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122978926",
+      "published": "2026-12-29T15:02:28+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "\"月 기름값 1만원 들었는데\"…'오토바이 천국'의 놀라운 변신",
       "source": "한국경제",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612298324i",
       "published": "2026-12-29T13:43:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "한국 남성에 푹 빠진 日 여성 그렇게 많다면서…뜻밖의 결과",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612298242i",
-      "published": "2026-12-29T12:54:50+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.506%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261229088800008",
-      "published": "2026-12-29T11:41:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "'미중 반도체 전운' 선반영? 코스피·코스닥 1%대 강세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261229083400008",
-      "published": "2026-12-29T11:26:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "이상고온에 美 천연가스값 하루 만에 13% 폭락",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612297814i",
-      "published": "2026-12-29T10:11:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "245조 쏟아붓고도 엔저 못 막았다…美 쿠바 공격에 日 '비상'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612297741i",
-      "published": "2026-12-29T09:55:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, 저가매수에 1%대 상승…코스닥도 강세(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261229037351008",
-      "published": "2026-12-29T09:48:00+09:00"
     }
   ]
 }
