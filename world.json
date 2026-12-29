@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:08+09:00",
+ "updated": "2026-12-29T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,15 +10,15 @@
   },
   {
    "s": "BBC",
-   "t": "Discounter retailer Poundstretcher on brink of administration",
+   "t": "Discount retailer Poundstretcher on brink of administration",
    "u": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
    "k": "할인 소매업체 Poundstretcher, 법정관리 직전"
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields rise as investors look ahead to Fed minutes",
-   "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "k": "연준 의사록을 기다리는 투자자들로 인해 국채 수익률 상승"
+   "t": "Blackstone's global co-head of real estate David Levine on what he's buying now",
+   "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "k": "블랙스톤의 글로벌 부동산 공동 책임자 데이비드 레빈이 현재 매수 중인 자산에 대해 이야기합니다."
   },
   {
    "s": "CNBC",
@@ -27,16 +27,10 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "‘Ozempic cigarettes’: women are picking up skinny cigs - for the look",
-   "u": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women",
-   "k": "'오젬픽 담배': 여성들이 외모를 위해 얇은 담배를 선택하고 있습니다"
-  },
-  {
    "s": "MarketWatch",
-   "t": "How weak U.S. Treasury auctions are leading global bond markets lower",
-   "u": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-   "k": "미국 국채 경매의 부진이 글로벌 채권 시장 하락을 주도하는 이유"
+   "t": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+   "u": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+   "k": "저는 32세이며 예측 시장에 투자하고 싶습니다. 이것은 포트폴리오를 다각화하는 나쁜 방법인가요?"
   },
   {
    "s": "Moscow Times",
@@ -52,9 +46,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-   "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
+   "t": "Lebanon’s second airport brings optimism over potential economic boost",
+   "u": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
+   "k": "레바논의 두 번째 공항, 잠재적인 경제 부양에 대한 기대감 고조"
   },
   {
    "s": "Arab News",
@@ -64,9 +58,9 @@
   },
   {
    "s": "CNA",
-   "t": "Commentary: Zahid’s failed gambit is becoming UMNO’s crisis",
-   "u": "https://www.channelnewsasia.com/commentary/malaysia-umno-crisis-zahid-failed-gambit-anwar-6739936",
-   "k": "논평: 자히드의 실패한 수법이 UMNO의 위기로 번지고 있다"
+   "t": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
+   "u": "https://www.channelnewsasia.com/east-asia/china-renew-consumer-goods-trade-in-scheme-6741486",
+   "k": "중국, 스마트폰과 가솔린 차량을 제외한 소비자재 보상 판매 제도 연장"
   },
   {
    "s": "Straits Times",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
-   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
-   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
+   "t": "Fuel prices: filling up in Spain can save over €30 for Portuguese",
+   "u": "https://www.euronews.com/2026/12/29/fuel-prices-filling-up-in-spain-can-save-over-30-for-portuguese",
+   "k": "주유 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -106,9 +100,9 @@
   },
   {
    "s": "CNN",
-   "t": "How Siba Mtongana became a pioneer in the South African culinary industry",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFhCOE80VGVDLXpwZUZ0Nl91MWhPV1pDSk1sMGJWYV9mY1NucHhaeXBuaVFvM3ZNM3N3OWdwNVB1eGVYSmxDLUwzU3c5LWJhN2FFU0F3bzBQRlRmR2pzNFRlTmlRZlZKc3hSd3BENV96aHZMdTRGR1c5bHlSQmFGWVNEZjhsNjFaR2VsSHRtaEE5bGVDRUtYak9UYW9oeGkzMVN5a25fN0pKZktCQk1B?oc=5",
-   "k": "시바 므통가나가 남아프리카 요리 업계의 선구자가 된 방법"
+   "t": "El Niño winter arrives in full-force on the West Coast — starting now",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lak14ZGozU3B3emJtLUtoVnM1d2puSzhMOGxDOUg4NHUtdks4ZXF0UHBzN2RYSVFURTMwYkhNYzZuVWxKYWl4eDhzMEFvY2xmS3lHMEc3aDR1SVJIWmNQemQyck9JWFFOMElWRnlIc21MUQ?oc=5",
+   "k": "엘니뇨 겨울이 서부 해안에 본격적으로 도래합니다 — 지금부터 시작됩니다"
   },
   {
    "s": "CNN",
@@ -124,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Blackstone's global co-head of real estate David Levine on what he's buying now",
-   "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-   "k": "블랙스톤의 글로벌 부동산 공동 책임자 데이비드 레빈이 현재 매수 중인 자산에 대해 이야기합니다."
+   "t": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
   },
   {
    "s": "CNBC",
@@ -135,16 +129,10 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
-   "s": "Guardian",
-   "t": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
-   "u": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-   "k": "Poundstretcher, 관리자에게 파산 가능성 통보... 3,000명 고용 불안"
-  },
-  {
    "s": "MarketWatch",
-   "t": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-   "u": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
-   "k": "OpenAI가 2026년 월스트리트의 역사적인 한 해를 보낸 후 다음 대규모 IPO 물결을 이끌 수 있습니다."
+   "t": "How weak U.S. Treasury auctions are leading global bond markets lower",
+   "u": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
+   "k": "미국 국채 경매의 부진이 글로벌 채권 시장 하락을 주도하는 이유"
   },
   {
    "s": "Moscow Times",
@@ -159,6 +147,12 @@
    "k": "러시아와 인도가 향후 수십억 달러 규모의 군사 부문 계약을 논의하고 있다고 주한 러시아 대사가 밝혔다."
   },
   {
+   "s": "Al Jazeera",
+   "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+   "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
+  },
+  {
    "s": "Arab News",
    "t": "Qiddiya Investment Co. partners with Japanese developer to deliver gaming championship in Saudi",
    "u": "https://www.arabnews.com/sport/qiddiya-investment-co-partners-with-japanese-developer-to-deliver-gaming-championship-in-saudi-3018149",
@@ -166,9 +160,9 @@
   },
   {
    "s": "CNA",
-   "t": "'Very unusual': Maybank cyberattack reveals risks beyond typical banking scams, say experts",
-   "u": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-risks-beyond-typical-scams-experts-6741351",
-   "k": "'매우 이례적': 전문가들은 메이뱅크 사이버 공격이 일반적인 은행 사기를 넘어선 위험을 드러낸다고 말합니다."
+   "t": "Commentary: Zahid’s failed gambit is becoming UMNO’s crisis",
+   "u": "https://www.channelnewsasia.com/commentary/malaysia-umno-crisis-zahid-failed-gambit-anwar-6739936",
+   "k": "논평: 자히드의 실패한 수법이 UMNO의 위기로 번지고 있다"
   },
   {
    "s": "Straits Times",
@@ -181,6 +175,12 @@
    "t": "Cabinet retains 1-3% inflation target for 2027",
    "u": "https://www.bangkokpost.com/business/general/3379653/cabinet-retains-13-inflation-target-for-2027",
    "k": "내각, 2027년 인플레이션 목표치를 1~3%로 유지"
+  },
+  {
+   "s": "Euronews",
+   "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
+   "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
+   "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
   }
  ]
 }
