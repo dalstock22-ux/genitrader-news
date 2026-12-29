@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T14:40+09:00",
+ "updated": "2026-12-29T15:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Former Deputy Secretary of State under President Biden weighs in on US strikes on Cuba",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcTU2MzgwSVBNX0lMRWljQmMtMzVJaFAzTndYd0tlM1lYQ0hzVW9VYnNtQ0VLVm5YSk4ybHNOS1BveVozWTV2b0FRVktaU3IwZXd5NEFLbklVeGstODRJZkJ5dTkyT0drX2FIaWtLdUpaWTdJV0FTTm5FRzlJLUJtQmlIY3lPdTJNXzNZRVZaVmtobmRfSG02V1NrV1NVUzhZRmsxQWZRVDRmWXdPYmgwRkdzY0RGUHJMTm9PVHp3Y01vM1VWN0RBdXdOdS13dTRjUDQ5TA?oc=5",
-   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공격에 대해 의견을 밝혔습니다."
+   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공습에 대해 의견을 밝혔습니다."
   },
   {
    "s": "BBC",
@@ -18,19 +18,13 @@
    "s": "CNBC",
    "t": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "u": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "k": "트럼프 대통령, 미국이 호르무즈 해협을 '완전히 장악'하고 있다고 발언. 이란은 미국이 협상에 대한 의지가 있는지 의문을 제기"
+   "k": "트럼프 대통령, 미국이 호르무즈 해협을 '완전히 장악'하고 있다고 발언. 이란은 미국의 대화 의지에 의문을 제기"
   },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
-  },
-  {
-   "s": "Guardian",
-   "t": "In Ireland, we desperately need more homes. But we don’t need them dotted across the countryside | Cian Ginty",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/29/ireland-build-rural-houses-housing-crisis-homes",
-   "k": "아일랜드에서는 더 많은 주택이 절실히 필요합니다. 하지만 시골 곳곳에 흩어져 있는 주택은 필요하지 않습니다 | 시안 긴티(Cian Ginty)"
   },
   {
    "s": "MarketWatch",
@@ -48,13 +42,13 @@
    "s": "Al Jazeera",
    "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
    "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "k": "영국 규제 당국, 소비자에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
+   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
   },
   {
    "s": "Arab News",
-   "t": "Israel to reassess natural gas export policy as local AI energy needs grow",
-   "u": "https://www.arabnews.com/middle-east/israel-to-reassess-natural-gas-export-policy-as-local-ai-energy-needs-grow-3018100",
-   "k": "이스라엘, 현지 AI 에너지 수요 증가에 따라 천연가스 수출 정책 재검토"
+   "t": "Qatari Gas Transport company confirms tanker hit in Strait of Hormuz Monday",
+   "u": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115",
+   "k": "카타르 가스 운송 회사, 월요일 호르무즈 해협에서 유조선 피격 사실 확인"
   },
   {
    "s": "CNA",
@@ -88,33 +82,33 @@
   },
   {
    "s": "SCMP",
-   "t": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
-   "u": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
-   "k": "반도체 설계사 알카이드세미, 홍콩 증시 데뷔와 함께 주가 2배 상승. 쿤룬 뉴에너지 주가는 하락세"
+   "t": "Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled",
+   "k": "항셍지수가 하락했음에도 불구하고 2026년 홍콩의 IPO 시장이 호황을 누린 이유"
   },
   {
    "s": "Economic Times",
-   "t": "Teacher got tax notice for Rs 13L unexplained cash",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/teacher-gets-income-tax-notice-for-rs-13-11-lakh-unexplained-cash-she-wins-case-in-itat-chandigarh-for-this-reason/articleshow/137111283.cms",
-   "k": "교사가 출처 불명의 현금 130만 루피에 대한 세금 고지서를 받았습니다."
+   "t": "Gold & silver prices today: Check city-wise rates",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rate-today-december-29-2026-in-delhi-chennai-hyderabad-and-bengaluru-at-ibja-joyalukkas-tanishq-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137128690.cms",
+   "k": "오늘의 금값 및 은값: 도시별 가격 확인"
   },
   {
    "s": "CNN",
    "t": "Voice of America, gutted by Trump, recalls reporters to cover the US strikes in Cuba",
    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkdqeVg2bVRxbDlJdmRRdHRvR3pJTGI0NDc5OVdQaFhzOFM0YkNSNHJxUDNXMWh2ZHRCeEx3R1VQRlk4ZlBWaEVDcjJGeFFxd3JBM3JVOEw4SW9DT05HQk5XN2dfY2dJWXdZVmhOdFlmNDFpd1pwSmVTcXdjUnJVNjE1d2dwN08zaU81b21B?oc=5",
-   "k": "트럼프 전 대통령에 의해 예산이 대폭 삭감된 미국의 소리(Voice of America)가 쿠바에 대한 미국 정부의 공격을 취재하기 위해 기자들을 소집했습니다."
+   "k": "트럼프가 폐지한 '보이스 오브 아메리카'가 쿠바에 대한 미국의 공격을 취재하기 위해 기자들을 소집했습니다."
   },
   {
    "s": "BBC",
    "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "k": "트럼프, AI 칩 수출에 엄격한 제한을 두는 법안에 서명하지 않겠다고 밝혀"
+   "k": "트럼프, AI 칩 수출을 엄격히 제한하는 법안에 서명하지 않겠다고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
    "u": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "k": "미국의 반도체 수출 규제 강화로 워싱턴과 베이징의 무역 휴전이 시험대에 오르다"
+   "k": "미국의 반도체 규제 강화로 워싱턴과 베이징의 무역 휴전이 시험대에 오르다"
   },
   {
    "s": "CNBC",
@@ -123,34 +117,28 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
-   "s": "Guardian",
-   "t": "London has had biggest exodus of residents among global capitals, says OECD",
-   "u": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "k": "OECD, \"런던이 세계 주요 수도 중 주민 유출이 가장 많다\"고 밝혀"
-  },
-  {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "Al Jazeera",
    "t": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
    "u": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-   "k": "아시아 증시, 쿠바에 대한 미국의 공격에도 불구하고 상승세"
+   "k": "아시아 증시, 미국의 쿠바 공격에도 불구하고 상승"
   },
   {
    "s": "Arab News",
-   "t": "Firm dollar and Fed rate hike bets pressure gold",
-   "u": "https://www.arabnews.com/business/firm-dollar-and-fed-rate-hike-bets-pressure-gold-3018094",
-   "k": "강세를 보이는 달러화와 연준의 금리 인상 전망이 금값에 압력 가해"
+   "t": "Israel to reassess natural gas export policy as local AI energy needs grow",
+   "u": "https://www.arabnews.com/middle-east/israel-to-reassess-natural-gas-export-policy-as-local-ai-energy-needs-grow-3018100",
+   "k": "이스라엘, 현지 AI 에너지 수요 증가에 따라 천연가스 수출 정책 재검토"
   },
   {
    "s": "CNA",
@@ -180,7 +168,19 @@
    "s": "Buenos Aires Times",
    "t": "Winners and losers of Milei’s economic model in 2026",
    "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
-   "k": "2026년 밀레이 경제 모델의 승자와 패자"
+   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
+  },
+  {
+   "s": "SCMP",
+   "t": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
+   "u": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
+   "k": "반도체 설계사 알카이드세미, 홍콩 증시 데뷔와 함께 주가 2배 상승. 쿤룬 뉴에너지 주가는 하락세"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Teacher got tax notice for Rs 13L unexplained cash",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/teacher-gets-income-tax-notice-for-rs-13-11-lakh-unexplained-cash-she-wins-case-in-itat-chandigarh-for-this-reason/articleshow/137111283.cms",
+   "k": "교사가 출처 불명의 현금 130만 루피에 대한 세금 고지서를 받았습니다."
   }
  ]
 }
