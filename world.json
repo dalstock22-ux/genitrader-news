@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T13:40+09:00",
+ "updated": "2026-12-29T13:43+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Former Deputy Secretary of State under President Biden weighs in on US strikes on Cuba",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcTU2MzgwSVBNX0lMRWljQmMtMzVJaFAzTndYd0tlM1lYQ0hzVW9VYnNtQ0VLVm5YSk4ybHNOS1BveVozWTV2b0FRVktaU3IwZXd5NEFLbklVeGstODRJZkJ5dTkyT0drX2FIaWtLdUpaWTdJV0FTTm5FRzlJLUJtQmlIY3lPdTJNXzNZRVZaVmtobmRfSG02V1NrV1NVUzhZRmsxQWZRVDRmWXdPYmgwRkdzY0RGUHJMTm9PVHp3Y01vM1VWN0RBdXdOdS13dTRjUDQ5TA?oc=5",
-   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공격에 대해 의견을 밝혔습니다."
+   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공습에 대해 의견을 밝혔습니다."
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "u": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "k": "트럼프 대통령, 미국이 호르무즈 해협을 '완전히 장악'하고 있다고 발언. 이란은 미국이 협상에 대한 의지가 있는지 의문을 제기"
+   "t": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "u": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "k": "미국의 반도체 규제 강화로 워싱턴과 베이징의 무역 휴전이 시험대에 오르다"
   },
   {
    "s": "CNBC",
@@ -33,16 +33,10 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "London has had biggest exodus of residents among global capitals, says OECD",
-   "u": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "k": "OECD, \"런던이 세계 주요 수도 중 주민 유출이 가장 많다\"고 밝혀"
-  },
-  {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 제 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -54,13 +48,13 @@
    "s": "TASS",
    "t": "Romania to allocate 60 million euros for purchase of weapons for Ukraine from US",
    "u": "https://tass.com/world/2242537",
-   "k": "루마니아, 우크라이나를 위한 미국산 무기 구매에 6천만 유로 배정"
+   "k": "루마니아, 우크라이나를 위한 무기 구매에 6천만 유로 배정"
   },
   {
    "s": "Al Jazeera",
    "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
    "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "k": "영국 규제 당국, 소비자에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
+   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
   },
   {
    "s": "Arab News",
@@ -90,25 +84,25 @@
    "s": "Euronews",
    "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
    "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
-   "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
+   "k": "무디스, 아제르바이잔의 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Mercuria set to bring first oil imports to Argentina since 2018",
    "u": "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml",
-   "k": "머큐리아, 2018년 이후 아르헨티나에 최초로 석유 수입 예정"
+   "k": "Mercuria, 2018년 이후 아르헨티나에 첫 석유 수입 예정"
   },
   {
    "s": "SCMP",
    "t": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
    "u": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
-   "k": "반도체 설계사 알카이드세미, 홍콩 증시 데뷔와 함께 주가 2배 상승. 쿤룬 뉴에너지 주가는 하락세"
+   "k": "반도체 설계사 알카이드세미, 홍콩 증시 데뷔와 함께 주가 2배 상승. 쿤룬 뉴에너지 주가는 하락세로 전환"
   },
   {
    "s": "Economic Times",
    "t": "Teacher got tax notice for Rs 13L unexplained cash",
    "u": "https://economictimes.indiatimes.com/wealth/tax/teacher-gets-income-tax-notice-for-rs-13-11-lakh-unexplained-cash-she-wins-case-in-itat-chandigarh-for-this-reason/articleshow/137111283.cms",
-   "k": "교사가 출처 불명의 현금 130만 루피에 대한 세금 고지서를 받았습니다."
+   "k": "교사가 출처를 밝힐 수 없는 130만 루피의 현금에 대해 세금 고지서를 받았습니다."
   },
   {
    "s": "CNN",
@@ -120,13 +114,13 @@
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
   },
   {
    "s": "CNBC",
-   "t": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
-   "u": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "k": "미국의 반도체 수출 규제 강화로 워싱턴과 베이징의 무역 휴전이 시험대에 오르다"
+   "t": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "u": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "k": "트럼프 대통령, 미국이 호르무즈 해협을 '완전히 장악'하고 있다고 발언. 이란은 미국의 대화 의지에 의문을 제기"
   },
   {
    "s": "CNBC",
@@ -135,16 +129,10 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
-   "s": "Guardian",
-   "t": "Poundstretcher nears administration, putting thousands of jobs at risk",
-   "u": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-   "k": "Poundstretcher, 법정관리 직전으로 수천 명의 일자리 위기"
-  },
-  {
    "s": "MarketWatch",
    "t": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
    "u": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "k": "우리는 퇴직연금이 바닥날까 봐 두려워합니다. 그렇다면 왜 월급을 무한한 것으로 취급할까요?"
+   "k": "우리는 퇴직연금이 바닥날까 봐 두려워합니다. 그렇다면 왜 월급은 무한하다고 생각할까요?"
   },
   {
    "s": "Moscow Times",
@@ -156,19 +144,19 @@
    "s": "Al Jazeera",
    "t": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
    "u": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-   "k": "아시아 증시, 쿠바에 대한 미국의 공격에도 불구하고 상승세"
+   "k": "아시아 증시, 미국의 쿠바 공격에도 불구하고 상승세"
   },
   {
    "s": "Arab News",
    "t": "Firm dollar and Fed rate hike bets pressure gold",
    "u": "https://www.arabnews.com/business/firm-dollar-and-fed-rate-hike-bets-pressure-gold-3018094",
-   "k": "강세를 보이는 달러화와 연준의 금리 인상 전망이 금값에 압력 가해"
+   "k": "강세를 보이는 달러화와 연준의 금리 인상 전망이 금값에 압력 가함"
   },
   {
    "s": "CNA",
    "t": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
    "u": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536",
-   "k": "앤트 그룹이 설립한 AI 기업 로비앤트, 투자 유치 라운드에서 8억 4천만 달러 조달"
+   "k": "앤트 그룹이 설립한 AI 기업 RobbyAnt, 투자 유치 라운드에서 8억 4천만 달러 조달"
   },
   {
    "s": "Straits Times",
@@ -181,6 +169,18 @@
    "t": "Government moves to rein in public spending",
    "u": "https://www.bangkokpost.com/business/general/3379571/government-moves-to-rein-in-public-spending",
    "k": "정부, 공공 지출 억제 조치 시행"
+  },
+  {
+   "s": "Euronews",
+   "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
+   "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax",
+   "k": "포르투갈 연료 가격, 이번 주 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Winners and losers of Milei’s economic model in 2026",
+   "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
+   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
   }
  ]
 }
