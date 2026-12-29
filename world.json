@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T17:08+09:00",
+ "updated": "2026-12-29T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Former Deputy Secretary of State under President Biden weighs in on US strikes on Cuba",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcTU2MzgwSVBNX0lMRWljQmMtMzVJaFAzTndYd0tlM1lYQ0hzVW9VYnNtQ0VLVm5YSk4ybHNOS1BveVozWTV2b0FRVktaU3IwZXd5NEFLbklVeGstODRJZkJ5dTkyT0drX2FIaWtLdUpaWTdJV0FTTm5FRzlJLUJtQmlIY3lPdTJNXzNZRVZaVmtobmRfSG02V1NrV1NVUzhZRmsxQWZRVDRmWXdPYmgwRkdzY0RGUHJMTm9PVHp3Y01vM1VWN0RBdXdOdS13dTRjUDQ5TA?oc=5",
-   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공습에 대해 의견을 밝혔습니다."
+   "t": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1dNQjMwUjJLc0d3VW56ejgyTTB5VVFBcHN1STdvNWV1M1lJT2ViTFRiVVVUU190M1AzNjE1Qy1qNjFXNUVURlFQQTBFSUptNW00QXRaWlVtWm90UVpzcHB4SjZFQU52dzNVS2xNM0ZMRm9kSmVRaVRDVlpCa3hvTmMzcGExcUJFa3hpemREUTdWVVBCSFFhd3dNVDk5WlhLX2IweXBobDBUMmt3bXVsOU84ZjQtRUZkTXZxTUlObVZjM2c?oc=5",
+   "k": "시각적 분석 결과, 트럼프 대통령의 쿠바 드론 위협 주장에 모순이 있는 것으로 나타남"
   },
   {
    "s": "BBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "TASS",
-   "t": "Roscosmos increases share of revenue from civilian products to 25%",
-   "u": "https://tass.com/science/2242657",
-   "k": "로스코스모스, 민간 제품 매출 비중 25%로 확대"
+   "t": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry",
+   "u": "https://tass.com/defense/2242667",
+   "k": "우주 기술, AI가 러시아 무인 체계 부대에 통합됨 — 국방부"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Fuel prices: filling up in Spain can save over €30 for Portuguese",
-   "u": "https://www.euronews.com/2026/12/29/fuel-prices-filling-up-in-spain-can-save-over-30-for-portuguese",
-   "k": "주유 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
+   "t": "Portuguese motorists can save over €30 by refuelling across the border in Spain",
+   "u": "https://www.euronews.com/2026/12/29/portuguese-motorists-can-save-over-30-by-refuelling-across-the-border-in-spain",
+   "k": "포르투갈의 운전자는 국경을 넘어 스페인에서 주유하면 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -94,9 +94,15 @@
   },
   {
    "s": "CNN",
-   "t": "The former Commander of SOUTHCOM analyzes the Trump administration's reasons for striking Cuba",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFFtNElQS2czSXlXaDBrQjlXOGp3ZHRXbElmTTY2MWVLcHYwQkhwUDBPSXRoOC04ZFZ1Y21qM3h4VmJsMHBqbkJoMVpOM3pfNjNmTWkwNUlZWElVbkJjUEdMMU5VMDVacGNBT1lDb2t6T0oxUTB4dnI5ZmMwcHZmelR3Mmp5dlFPWDc1NkwxSkFWZTUtVGIxSEl2bDdFb19MZzRxWUo4RzN4WkRYNEpoaURJanRuM2o0ZVN0V0lSanplRDF4MHlpelA0ME1SdDZkcFJKUUhKWWJBUE5UMmc?oc=5",
-   "k": "전 미남부사령부(SOUTHCOM) 사령관이 트럼프 행정부가 쿠바를 공격한 이유를 분석합니다."
+   "t": "Trump’s own explanations deepen confusion over Cuba next steps",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2psOE5WaWJUdHZ3X3h3TG5od2JDVXo1ZldRUmhNV0oyUWhfSUtIUEVURV8wU1BZXzJOeGJnTmY1RklGWVNhWFRqeDVNcHVhRGhoNTY5eEZhUUxDeHRxQUxrWEdRa1dqdkFEV0ltdWZ5d2JuQy1iamlGb0N1cDNwcDNiZw?oc=5",
+   "k": "트럼프 대통령의 설명이 쿠바 관련 향후 조치에 대한 혼란을 가중시키다"
+  },
+  {
+   "s": "CNN",
+   "t": "Former Deputy Secretary of State under President Biden weighs in on US strikes on Cuba",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcTU2MzgwSVBNX0lMRWljQmMtMzVJaFAzTndYd0tlM1lYQ0hzVW9VYnNtQ0VLVm5YSk4ybHNOS1BveVozWTV2b0FRVktaU3IwZXd5NEFLbklVeGstODRJZkJ5dTkyT0drX2FIaWtLdUpaWTdJV0FTTm5FRzlJLUJtQmlIY3lPdTJNXzNZRVZaVmtobmRfSG02V1NrV1NVUzhZRmsxQWZRVDRmWXdPYmgwRkdzY0RGUHJMTm9PVHp3Y01vM1VWN0RBdXdOdS13dTRjUDQ5TA?oc=5",
+   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공습에 대해 의견을 밝혔습니다."
   },
   {
    "s": "BBC",
@@ -130,9 +136,9 @@
   },
   {
    "s": "TASS",
-   "t": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister",
-   "u": "https://tass.com/economy/2242653",
-   "k": "2026년 러시아 총 석유 생산량의 4%를 차지하는 해상 생산량 — 장관"
+   "t": "Roscosmos increases share of revenue from civilian products to 25%",
+   "u": "https://tass.com/science/2242657",
+   "k": "로스코스모스, 민간 제품 매출 비중 25%로 확대"
   },
   {
    "s": "Al Jazeera",
@@ -145,12 +151,6 @@
    "t": "Qatari Gas Transport company confirms tanker hit in Strait of Hormuz Monday",
    "u": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115",
    "k": "카타르 가스 운송 회사, 월요일 호르무즈 해협에서 유조선 피격 사실 확인"
-  },
-  {
-   "s": "CNA",
-   "t": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
-   "u": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536",
-   "k": "앤트 그룹이 설립한 AI 기업 로비앤트, 투자 유치 라운드에서 8억 4천만 달러 조달"
   },
   {
    "s": "Straits Times",
