@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T21:40+09:00",
+ "updated": "2026-12-29T22:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 다른 선택지가 없다고 말합니다."
+   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
   },
   {
    "s": "BBC",
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-   "u": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-   "k": "항공기 연료 부족 사태부터 AI 열풍까지: 글로벌 시장에서 한 해를 정의한 8가지 차트"
+   "t": "Treasury yields rise as investors look ahead to Fed minutes",
+   "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "k": "연준 의사록을 기다리는 투자자들로 인해 국채 수익률 상승"
   },
   {
    "s": "CNBC",
@@ -36,7 +36,7 @@
    "s": "MarketWatch",
    "t": "How weak U.S. Treasury auctions are leading global bond markets lower",
    "u": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-   "k": "미국 국채 경매의 부진이 글로벌 채권 시장 하락을 주도하는 방식"
+   "k": "미국 국채 경매의 부진이 글로벌 채권 시장 하락을 주도하는 이유"
   },
   {
    "s": "Moscow Times",
@@ -46,27 +46,27 @@
   },
   {
    "s": "TASS",
-   "t": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
-   "u": "https://tass.com/economy/2242821",
-   "k": "카마즈, 2026년 9개월 동안 수출 20% 증가 — CEO"
+   "t": "Prices of precious metals futures growing",
+   "u": "https://tass.com/economy/2242859",
+   "k": "귀금속 선물 가격 상승"
   },
   {
    "s": "Al Jazeera",
    "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
    "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "카타르 가스 운반선, 호르무즈 해협에서 미확인 물체에 피격"
+   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
   },
   {
    "s": "Arab News",
-   "t": "Kingdom Holding sells $2.07bn in stakes across 12 global companies",
-   "u": "https://www.arabnews.com/business/kingdom-holding-sells-207bn-in-stakes-across-12-global-companies-3018132",
-   "k": "킹덤 홀딩, 전 세계 12개 기업의 지분 20억 7천만 달러어치 매각"
+   "t": "Saudi project helps families grow businesses",
+   "u": "https://www.arabnews.com/saudi-arabia/saudi-project-helps-families-grow-businesses-3018080",
+   "k": "사우디아라비아 프로젝트, 가족 기업의 성장을 돕다"
   },
   {
    "s": "CNA",
-   "t": "Three Dutch banks limit service due to cybersecurity threats",
-   "u": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391",
-   "k": "네덜란드 은행 3곳, 사이버 보안 위협으로 인해 서비스 제한"
+   "t": "Commentary: Zahid’s failed gambit is becoming UMNO’s crisis",
+   "u": "https://www.channelnewsasia.com/commentary/malaysia-umno-crisis-zahid-failed-gambit-anwar-6739936",
+   "k": "논평: 자히드의 실패한 수법이 UMNO의 위기로 번지고 있다"
   },
   {
    "s": "Straits Times",
@@ -84,7 +84,7 @@
    "s": "Euronews",
    "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
    "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
-   "k": "스페인에서 주유하면 포르투갈 운전자들은 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
+   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -96,13 +96,19 @@
    "s": "SCMP",
    "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
    "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO를 준비 중: 소식통"
+   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO 추진 예정: 소식통"
   },
   {
    "s": "Economic Times",
-   "t": "Inside Trump's scramble for Venezuela's oil riches",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
-   "k": "베네수엘라의 석유 자원을 둘러싼 트럼프의 각축전 속으로"
+   "t": "India not ready for comprehensive crypto regulation",
+   "u": "https://economictimes.indiatimes.com/news/economy/finance/india-not-ready-for-comprehensive-crypto-regulation-says-parliamentary-panel/articleshow/137139530.cms",
+   "k": "인도, 포괄적인 암호화폐 규제에 대한 준비 미흡"
+  },
+  {
+   "s": "CNN",
+   "t": "How Siba Mtongana became a pioneer in the South African culinary industry",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFhCOE80VGVDLXpwZUZ0Nl91MWhPV1pDSk1sMGJWYV9mY1NucHhaeXBuaVFvM3ZNM3N3OWdwNVB1eGVYSmxDLUwzU3c5LWJhN2FFU0F3bzBQRlRmR2pzNFRlTmlRZlZKc3hSd3BENV96aHZMdTRGR1c5bHlSQmFGWVNEZjhsNjFaR2VsSHRtaEE5bGVDRUtYak9UYW9oeGkzMVN5a25fN0pKZktCQk1B?oc=5",
+   "k": "시바 므통가나가 남아프리카 요리 업계의 선구자가 된 방법"
   },
   {
    "s": "CNN",
@@ -118,9 +124,9 @@
   },
   {
    "s": "CNBC",
-   "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-   "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "k": "미국, 공격 이후 쿠바 영공을 상업 항공편에 폐쇄"
+   "t": "Blackstone's global co-head of real estate David Levine on what he's buying now",
+   "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "k": "블랙스톤의 글로벌 부동산 공동 책임자 데이비드 레빈이 현재 매수 중인 자산에 대해 이야기합니다."
   },
   {
    "s": "CNBC",
@@ -132,37 +138,37 @@
    "s": "Guardian",
    "t": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
    "u": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-   "k": "Poundstretcher, 관리자에게 파산 관리인 선임 통지, 3,000명의 일자리 위기"
+   "k": "Poundstretcher, 관리자에게 파산 가능성 통보... 3,000명 고용 불안"
   },
   {
    "s": "MarketWatch",
    "t": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
    "u": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
-   "k": "OpenAI가 2026년 월스트리트의 역사적인 한 해를 보낸 후 다음 대규모 IPO 물결을 주도할 수 있습니다."
+   "k": "OpenAI가 2026년 월스트리트의 역사적인 한 해를 보낸 후 다음 대규모 IPO 물결을 이끌 수 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "TASS",
-   "t": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
-   "u": "https://tass.com/world/2242819",
-   "k": "젤렌스키 대통령, 국방부 자금 유출 계획을 직접 승인 — 전 대변인"
+   "t": "Russia, India discussing future multi-billion-dollar contracts in military sector — envoy",
+   "u": "https://tass.com/politics/2242847",
+   "k": "러시아와 인도가 향후 수십억 달러 규모의 군사 부문 계약을 논의하고 있다고 주한 러시아 대사가 밝혔다."
   },
   {
    "s": "Arab News",
-   "t": "Saudi films gross over SR100 million in 2026",
-   "u": "https://www.arabnews.com/lifestyle/saudi-films-gross-over-sr100-million-in-2026-3018133",
-   "k": "2026년 사우디아라비아 영화 흥행 수입 1억 리얄 돌파"
+   "t": "Qiddiya Investment Co. partners with Japanese developer to deliver gaming championship in Saudi",
+   "u": "https://www.arabnews.com/sport/qiddiya-investment-co-partners-with-japanese-developer-to-deliver-gaming-championship-in-saudi-3018149",
+   "k": "Qiddiya Investment Co., 일본 개발사와 파트너십을 맺고 사우디아라비아에서 게임 챔피언십 개최"
   },
   {
    "s": "CNA",
-   "t": "China tells firms to boost cybersecurity after AI hacking",
-   "u": "https://www.channelnewsasia.com/east-asia/china-firms-boost-cybersecurity-ai-hacking-6741141",
-   "k": "중국, AI 해킹 사태 이후 기업들에 사이버 보안 강화 촉구"
+   "t": "'Very unusual': Maybank cyberattack reveals risks beyond typical banking scams, say experts",
+   "u": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-risks-beyond-typical-scams-experts-6741351",
+   "k": "'매우 이례적': 전문가들은 메이뱅크 사이버 공격이 일반적인 은행 사기를 넘어선 위험을 드러낸다고 말합니다."
   },
   {
    "s": "Straits Times",
@@ -175,12 +181,6 @@
    "t": "Cabinet retains 1-3% inflation target for 2027",
    "u": "https://www.bangkokpost.com/business/general/3379653/cabinet-retains-13-inflation-target-for-2027",
    "k": "내각, 2027년 인플레이션 목표치를 1~3%로 유지"
-  },
-  {
-   "s": "Euronews",
-   "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
-   "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
-   "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
   }
  ]
 }
