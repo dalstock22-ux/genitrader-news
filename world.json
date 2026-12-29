@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-29T18:51+09:00",
+ "updated": "2026-12-29T19:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "The future of data centers is tiny",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
+   "k": "데이터 센터의 미래는 작습니다."
   },
   {
    "s": "BBC",
@@ -15,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields rise as investors await Fed Minutes",
-   "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "k": "연준 의사록을 기다리는 투자자들로 인해 국채 수익률 상승"
+   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
   },
   {
    "s": "CNBC",
@@ -27,9 +28,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
-   "u": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "k": "우리는 퇴직연금이 바닥날까 봐 두려워합니다. 그렇다면 왜 월급을 무한한 것으로 취급할까요?"
+   "t": "Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it",
+   "u": "https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories",
+   "k": "가수 본즈(Børns), 매입 2년 만에 매력적인 LA 단층주택을 130만 달러에 매각"
   },
   {
    "s": "Moscow Times",
@@ -39,8 +40,9 @@
   },
   {
    "s": "TASS",
-   "t": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
-   "u": "https://tass.com/economy/2242737"
+   "t": "Press review: US actions on Cuba raise questions as West faces a deep socioeconomic crisis",
+   "u": "https://tass.com/pressreview/2242639",
+   "k": "언론 동향: 서방이 심각한 사회경제적 위기에 직면한 가운데 쿠바에 대한 미국의 조치가 의문을 제기하다"
   },
   {
    "s": "Al Jazeera",
@@ -51,13 +53,14 @@
   {
    "s": "Arab News",
    "t": "UAE set for 9.4% growth in 2027 as oil output rebounds: CBUAE",
-   "u": "https://www.arabnews.com/business/uae-set-for-94-growth-in-2027-as-oil-output-rebounds-cbuae-3018125"
+   "u": "https://www.arabnews.com/business/uae-set-for-94-growth-in-2027-as-oil-output-rebounds-cbuae-3018125",
+   "k": "석유 생산량 회복에 힘입어 2027년 UAE 경제성장률 9.4% 전망: CBUAE"
   },
   {
    "s": "CNA",
-   "t": "Standard Chartered restores online, mobile banking after month's second outage",
-   "u": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
-   "k": "스탠다드차타드, 한 달 만에 두 번째로 발생한 서비스 중단 사태 이후 온라인·모바일 뱅킹 서비스 복구"
+   "t": "Dollar pauses after rally as investors take Cuba strike in stride",
+   "u": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486",
+   "k": "투자자들이 쿠바 공격을 가볍게 받아들이면서 달러가 상승 후 일시 정체"
   },
   {
    "s": "Straits Times",
@@ -92,13 +95,14 @@
   {
    "s": "Economic Times",
    "t": "Harsh Goenka maps AI's next big moves",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/harsh-goenka-says-factories-battery-storage-drug-discovery-agriculture-will-see-ai-revolution-identifies-8-industries-headed-for-major-shake-up/articleshow/137134158.cms"
+   "u": "https://economictimes.indiatimes.com/news/new-updates/harsh-goenka-says-factories-battery-storage-drug-discovery-agriculture-will-see-ai-revolution-identifies-8-industries-headed-for-major-shake-up/articleshow/137134158.cms",
+   "k": "Harsh Goenka, AI의 다음 큰 행보를 전망하다"
   },
   {
    "s": "CNN",
-   "t": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1dNQjMwUjJLc0d3VW56ejgyTTB5VVFBcHN1STdvNWV1M1lJT2ViTFRiVVVUU190M1AzNjE1Qy1qNjFXNUVURlFQQTBFSUptNW00QXRaWlVtWm90UVpzcHB4SjZFQU52dzNVS2xNM0ZMRm9kSmVRaVRDVlpCa3hvTmMzcGExcUJFa3hpemREUTdWVVBCSFFhd3dNVDk5WlhLX2IweXBobDBUMmt3bXVsOU84ZjQtRUZkTXZxTUlObVZjM2c?oc=5",
-   "k": "시각적 분석 결과, 트럼프 대통령의 쿠바 드론 위협 주장에 모순이 있는 것으로 나타남"
+   "t": "Trump’s Cuba strikes prove economic warfare has its limits",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXhfU1cyTzJqbzdoanpUbnQtWG5yUE0tVXgxOG80UDVJdENvOGNFT0JzcThsVmRFQ05KUnJqa1pvbjI1SDJEZmt1aXZzckZQQUxqSkFFckNoZWpXeXNZOGxuYmsyUVppaG1RZUlhNHpoS3RKcXdRZzBMZjNXLW9keDZHWGRLalZ4NG5VQ1NYOE10T0RMOHZZ?oc=5",
+   "k": "트럼프의 쿠바 제재 조치, 경제 전쟁에도 한계가 있음을 보여줘"
   },
   {
    "s": "BBC",
@@ -108,9 +112,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
+   "t": "Treasury yields rise as investors await Fed Minutes",
+   "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "k": "연준 의사록을 기다리는 투자자들로 인해 국채 수익률 상승"
   },
   {
    "s": "CNBC",
@@ -120,9 +124,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "t": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+   "u": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "k": "우리는 퇴직연금이 바닥날까 봐 두려워합니다. 그렇다면 왜 월급을 무한한 것으로 취급할까요?"
   },
   {
    "s": "Moscow Times",
@@ -132,8 +136,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia harbors no illusions about prospects for economic cooperation with US — MFA",
-   "u": "https://tass.com/politics/2242719"
+   "t": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
+   "u": "https://tass.com/economy/2242737",
+   "k": "로스테크, 3년 내 수입 대체 SJ-100 42대 첫 물량 공급 예정"
   },
   {
    "s": "Al Jazeera",
@@ -149,9 +154,9 @@
   },
   {
    "s": "CNA",
-   "t": "Hong Kong home prices ease for a second month in November",
-   "u": "https://www.channelnewsasia.com/business/hong-kong-home-prices-ease-second-month-in-november-6740671",
-   "k": "홍콩 주택 가격, 11월에 이어 두 달 연속 하락"
+   "t": "Standard Chartered restores online, mobile banking after month's second outage",
+   "u": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
+   "k": "스탠다드차타드, 한 달 만에 두 번째로 발생한 서비스 중단 사태 이후 온라인·모바일 뱅킹 서비스 복구"
   },
   {
    "s": "Straits Times",
