@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:08+09:00",
+ "updated": "2026-12-29T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "The future of data centers is tiny",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
-   "k": "데이터 센터의 미래는 작습니다."
+   "t": "ORCL Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YTHlnTkdhSUl5RzM4Q013aDVVR3VOZ3ZtdGNPSnktN254SU5JVEs4ZWM4VGphVkNudzBxS3ZHaDVpdUs2dGZia1QwT2NvWnJ4?oc=5",
+   "k": "ORCL 주가 및 전망"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-   "u": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-   "k": "미국의 쿠바 공습으로 항공편 운항이 차질을 빚었습니다. 여행자 보험이 보장할 수 있는 사항"
+   "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "k": "미국 연방항공청(FAA)의 공격 후 운항 금지 조치에 따라 아메리칸 항공, 적어도 1월 2일까지 쿠바행 항공편 운항 일시 중단"
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it",
-   "u": "https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories",
-   "k": "가수 본즈(Børns), 매입 2년 만에 매력적인 LA 단층주택을 130만 달러에 매각"
+   "t": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "k": "제 동생이 저희 아버지를 모시고 살게 되었는데, 이제 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian savings market to grow by 10% in 2027 — experts",
-   "u": "https://tass.com/economy/2242775",
-   "k": "러시아 저축 시장, 2027년 10% 성장 전망 — 전문가 의견"
+   "t": "Russian economy and political system show their resilience — Putin",
+   "u": "https://tass.com/economy/2242789",
+   "k": "러시아 경제와 정치 체제, 회복탄력성 보여줘 — 푸틴 대통령"
   },
   {
    "s": "Al Jazeera",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "UAE set for 9.4% growth in 2027 as oil output rebounds: CBUAE",
-   "u": "https://www.arabnews.com/business/uae-set-for-94-growth-in-2027-as-oil-output-rebounds-cbuae-3018125",
-   "k": "석유 생산량 회복에 힘입어 2027년 UAE 경제성장률 9.4% 전망: CBUAE"
+   "t": "Kingdom Holding sells $2.07bn in stakes across 12 global companies",
+   "u": "https://www.arabnews.com/business/kingdom-holding-sells-207bn-in-stakes-across-12-global-companies-3018132",
+   "k": "킹덤 홀딩, 전 세계 12개 기업의 지분 20억 7천만 달러 규모 매각"
   },
   {
    "s": "CNA",
@@ -100,15 +100,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Harsh Goenka maps AI's next big moves",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/harsh-goenka-says-factories-battery-storage-drug-discovery-agriculture-will-see-ai-revolution-identifies-8-industries-headed-for-major-shake-up/articleshow/137134158.cms",
-   "k": "Harsh Goenka, AI의 다음 큰 행보를 전망하다"
+   "t": "Inside Trump's scramble for Venezuela's oil riches",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
+   "k": "베네수엘라의 석유 자원을 차지하기 위한 트럼프의 각축전 내부"
   },
   {
    "s": "CNN",
-   "t": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1dNQjMwUjJLc0d3VW56ejgyTTB5VVFBcHN1STdvNWV1M1lJT2ViTFRiVVVUU190M1AzNjE1Qy1qNjFXNUVURlFQQTBFSUptNW00QXRaWlVtWm90UVpzcHB4SjZFQU52dzNVS2xNM0ZMRm9kSmVRaVRDVlpCa3hvTmMzcGExcUJFa3hpemREUTdWVVBCSFFhd3dNVDk5WlhLX2IweXBobDBUMmt3bXVsOU84ZjQtRUZkTXZxTUlObVZjM2c?oc=5",
-   "k": "시각적 분석 결과, 트럼프 대통령의 쿠바 드론 위협 주장에 모순이 있는 것으로 나타남"
+   "t": "The future of data centers is tiny",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
+   "k": "데이터 센터의 미래는 작습니다."
   },
   {
    "s": "BBC",
@@ -118,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
+   "t": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+   "k": "미국의 쿠바 공습으로 항공편 운항이 차질을 빚었습니다. 여행자 보험이 보장할 수 있는 사항"
   },
   {
    "s": "CNBC",
@@ -130,9 +130,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
-   "u": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "k": "우리는 퇴직연금이 바닥날까 봐 두려워합니다. 그렇다면 왜 월급을 무한한 것으로 취급할까요?"
+   "t": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
+   "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
@@ -142,9 +142,9 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine’s drone tech development has slowed — expert",
-   "u": "https://tass.com/defense/2242767",
-   "k": "우크라이나의 드론 기술 개발이 둔화되었다고 말하는 전문가"
+   "t": "Kazakhstan’s GDP approaches $400 bln in 2026",
+   "u": "https://tass.com/economy/2242783",
+   "k": "2026년 카자흐스탄의 GDP는 4천억 달러에 육박할 전망"
   },
   {
    "s": "Al Jazeera",
@@ -154,9 +154,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Jeddah banks on airport expansion, coastal projects to attract investment: JLL",
-   "u": "https://www.arabnews.com/business/jeddah-banks-on-airport-expansion-coastal-projects-to-attract-investment-jll-3018054",
-   "k": "제다, 공항 확장 및 해안 프로젝트에 힘입어 투자 유치: JLL"
+   "t": "Saudi films gross over SR100 million in 2026",
+   "u": "https://www.arabnews.com/lifestyle/saudi-films-gross-over-sr100-million-in-2026-3018133",
+   "k": "2026년 사우디아라비아 영화 흥행 수입 1억 리얄(SR) 이상 달성"
   },
   {
    "s": "CNA",
