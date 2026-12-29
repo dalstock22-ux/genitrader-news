@@ -1,12 +1,7 @@
 {
- "updated": "2026-12-30T05:38+09:00",
+ "updated": "2026-12-30T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "- CNN",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
-  },
   {
    "s": "CNN",
    "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
@@ -45,9 +40,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian federal budget implemented better than expected — Deputy PM",
-   "u": "https://tass.com/economy/2243115",
-   "k": "러시아 연방 예산, 예상보다 양호한 집행률 기록 — 부총리"
+   "t": "Ukraine to allocate 1 billion euros from EU loan to weapons production — PM",
+   "u": "https://tass.com/world/2243139",
+   "k": "우크라이나, EU 차관 중 10억 유로를 무기 생산에 할당할 예정 — 총리"
   },
   {
    "s": "Al Jazeera",
@@ -69,15 +64,14 @@
   },
   {
    "s": "Straits Times",
-   "t": "Taking cues from live concerts: What goes into staging a business event that audiences remember",
-   "u": "https://www.straitstimes.com/business/staging-concert-style-business-events-suntec-singapore-convention-exhibition-centre",
-   "k": "라이브 콘서트에서 얻은 힌트: 관객이 기억하는 비즈니스 이벤트를 기획하는 방법"
+   "t": "Higher mortgage repayments loom in 2027. Should you switch your home loan?",
+   "u": "https://www.straitstimes.com/business/banking/higher-mortgage-repayments-loom-in-2027-should-you-switch-your-home-loan",
+   "k": "2027년에는 주택담보대출 상환액이 증가할 것으로 예상됩니다. 주택담보대출을 전환해야 할까요?"
   },
   {
    "s": "Bangkok Post",
-   "t": "EV lending",
-   "u": "https://www.bangkokpost.com/business/general/3379879/ev-lending",
-   "k": "전기차 대출"
+   "t": "Prospects for 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379870/prospects-for-2027"
   },
   {
    "s": "Euronews",
@@ -108,6 +102,12 @@
    "t": "A trade-up for India’s exporters, but there’s a catch",
    "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms",
    "k": "인도 수출업체에 유리한 조건이지만, 한 가지 문제가 있습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "How Siba Mtongana became a pioneer in the South African culinary industry",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFhCOE80VGVDLXpwZUZ0Nl91MWhPV1pDSk1sMGJWYV9mY1NucHhaeXBuaVFvM3ZNM3N3OWdwNVB1eGVYSmxDLUwzU3c5LWJhN2FFU0F3bzBQRlRmR2pzNFRlTmlRZlZKc3hSd3BENV96aHZMdTRGR1c5bHlSQmFGWVNEZjhsNjFaR2VsSHRtaEE5bGVDRUtYak9UYW9oeGkzMVN5a25fN0pKZktCQk1B?oc=5",
+   "k": "시바 므통가나가 남아프리카 요리 업계의 선구자가 된 방법"
   },
   {
    "s": "CNN",
@@ -147,15 +147,9 @@
   },
   {
    "s": "TASS",
-   "t": "Segezha Group plans to boost exports to Middle East, North Africa in 2027",
-   "u": "https://tass.com/economy/2243107",
-   "k": "세게자 그룹, 2027년 중동 및 북아프리카로의 수출 확대 계획"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-   "u": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-   "k": "트럼프, AI 칩 규제 거부하며 대만을 중국의 일부라고 주장: 그 이면에는 무엇이 있을까?"
+   "t": "Russian federal budget implemented better than expected — Deputy PM",
+   "u": "https://tass.com/economy/2243115",
+   "k": "러시아 연방 예산, 예상보다 양호한 집행률 기록 — 부총리"
   },
   {
    "s": "CNA",
@@ -165,21 +159,27 @@
   },
   {
    "s": "Straits Times",
-   "t": "Seatrium secures $3b contract for Mexico’s Amigo LNG project",
-   "u": "https://www.straitstimes.com/business/companies-markets/seatrium-secures-3b-contract-for-mexicos-amigo-lng-project",
-   "k": "Seatrium, 멕시코 Amigo LNG 프로젝트를 위한 30억 달러 규모의 계약 체결"
+   "t": "Taking cues from live concerts: What goes into staging a business event that audiences remember",
+   "u": "https://www.straitstimes.com/business/staging-concert-style-business-events-suntec-singapore-convention-exhibition-centre",
+   "k": "라이브 콘서트에서 얻은 힌트: 관객이 기억하는 비즈니스 이벤트를 기획하는 방법"
   },
   {
    "s": "Bangkok Post",
-   "t": "Silver economy",
-   "u": "https://www.bangkokpost.com/business/general/3379888/silver-economy",
-   "k": "실버 이코노미"
+   "t": "Quiet luxury trend gains traction",
+   "u": "https://www.bangkokpost.com/business/general/3379876/quiet-luxury-trend-gains-traction",
+   "k": "콰이어트 럭셔리 트렌드가 인기를 끌고 있습니다."
   },
   {
    "s": "Euronews",
    "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
    "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
    "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Mercuria set to bring first oil imports to Argentina since 2018",
+   "u": "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml",
+   "k": "머큐리아, 2018년 이후 아르헨티나에 최초로 석유 수입 예정"
   }
  ]
 }
