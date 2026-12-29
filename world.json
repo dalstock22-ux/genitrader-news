@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T23:40+09:00",
+ "updated": "2026-12-30T00:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 다른 선택지가 없다고 말합니다."
+   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
   },
   {
    "s": "BBC",
@@ -16,27 +16,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Our top 10 things to watch in the stock market Tuesday",
-   "u": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-   "k": "화요일 주식 시장에서 주목해야 할 10가지 사항"
+   "t": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "k": "블랙스톤의 글로벌 부동산 공동 책임자 데이비드 레빈이 현재 매수 중인 자산에 대해 이야기합니다."
   },
   {
    "s": "CNBC",
-   "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-   "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
-  },
-  {
-   "s": "Guardian",
-   "t": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
-   "u": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
-   "k": "‘여기서는 깨끗한 공기를 당연하게 여길 수 있습니다’: 세 개의 북유럽 수도가 유럽의 부러움을 사게 된 방법"
+   "t": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+   "u": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+   "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
    "s": "MarketWatch",
-   "t": "Moneymaxxing in the new year",
-   "u": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-   "k": "새해를 맞아 돈을 최대한 아끼는 방법"
+   "t": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+   "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "k": "제 동생이 저희 아버지를 모시고 살게 되었는데, 이제 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +40,9 @@
   },
   {
    "s": "TASS",
-   "t": "Truth about root causes of crisis in Ukraine uncomfortable reality for the West — MFA",
-   "u": "https://tass.com/politics/2242945",
-   "k": "우크라이나 위기의 근본 원인에 대한 진실은 서방에 불편한 현실 — 외교부"
+   "t": "US attack on Cuba threatens supplies of American energy resources — newspaper",
+   "u": "https://tass.com/world/2242983",
+   "k": "미국의 쿠바 공격, 미국 에너지 자원 공급 위협 — 신문 보도"
   },
   {
    "s": "Al Jazeera",
@@ -64,9 +58,9 @@
   },
   {
    "s": "CNA",
-   "t": "Google says attacker stole code of two Gemini AI models in testing environment breach",
-   "u": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-testing-environment-breach-6741601",
-   "k": "Google, 공격자가 테스트 환경 침해로 Gemini AI 모델 2개의 코드를 도난당했다고 밝힘"
+   "t": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
+   "u": "https://www.channelnewsasia.com/business/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-6741646",
+   "k": "의회 위원회, \"인도는 암호화폐 규제에 준비되지 않았다\"고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
-   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
-   "k": "스페인에서 주유하면 포르투갈 운전자들은 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
+   "t": "World's most valuable companies: How does Europe compare with the US?",
+   "u": "https://www.euronews.com/2026/12/29/worlds-most-valuable-companies-how-does-europe-compare-with-the-us",
+   "k": "세계에서 가장 가치 있는 기업: 유럽은 미국과 어떻게 비교되나요?"
   },
   {
    "s": "Buenos Aires Times",
@@ -96,13 +90,13 @@
    "s": "SCMP",
    "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
    "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO를 준비 중: 소식통"
+   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO 추진 예정: 소식통"
   },
   {
    "s": "Economic Times",
-   "t": "Sugar stock curbs stay put for bulk users",
-   "u": "https://economictimes.indiatimes.com/news/economy/agriculture/govt-extends-sugar-stock-limits-for-bulk-consumers-till-march-31-2027/articleshow/137140555.cms",
-   "k": "대량 사용자에게는 설탕 재고 제한 조치가 그대로 유지됨"
+   "t": "12 countries on alert over AI cyberattacks",
+   "u": "https://economictimes.indiatimes.com/world/us/12-countries-including-canada-poland-and-the-uk-urge-households-to-keep-emergency-cash-amid-ai-cyberattack-fears-which-essential-services-are-most-vulnerable-and-what-should-you-protect/articleshow/137143024.cms",
+   "k": "AI 사이버 공격에 대비해 경계 태세를 갖춘 12개국"
   },
   {
    "s": "CNN",
@@ -124,45 +118,39 @@
   },
   {
    "s": "CNBC",
-   "t": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-   "u": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
-   "k": "연구 결과에 따르면, 기업 내부자들이 증여세를 피하고 최소 1,780억 달러를 상속인에게 이전하기 위해 신탁을 이용한 것으로 나타났습니다."
+   "t": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "u": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "k": "Anthropic, 개인정보 보호에 대한 반발로 데스크톱에서의 Claude 데이터 수집 테스트 종료"
   },
   {
    "s": "CNBC",
-   "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
-  },
-  {
-   "s": "Guardian",
-   "t": "UK electric car charger rollout slows for second year in a row",
-   "u": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
-   "k": "영국 전기차 충전기 보급이 2년 연속 둔화되고 있습니다."
+   "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
    "s": "MarketWatch",
-   "t": "Here’s how to get your spark back at work in the new year",
-   "u": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-   "k": "새해에 직장에서 다시 열정을 되찾는 방법은 다음과 같습니다."
+   "t": "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
+   "u": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
+   "k": "부자가 되고 싶다면 2027년에 소득 수준별로 저축해야 할 금액은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "TASS",
-   "t": "Dutch prosecutors decline to open investigation against arms maker Destinus",
-   "u": "https://tass.com/society/2242943",
-   "k": "네덜란드 검찰, 무기 제조업체 데스티누스(Destinus)에 대한 수사 개시 거부"
+   "t": "Truth about root causes of crisis in Ukraine uncomfortable reality for the West — MFA",
+   "u": "https://tass.com/politics/2242945",
+   "k": "우크라이나 위기의 근본 원인에 대한 진실은 서방에 불편한 현실 — 외교부"
   },
   {
    "s": "Al Jazeera",
    "t": "Lebanon’s second airport brings optimism over potential economic boost",
    "u": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-   "k": "레바논의 두 번째 공항, 잠재적인 경제 성장에 대한 낙관론 불러일으켜"
+   "k": "레바논의 두 번째 공항, 잠재적인 경제 부양에 대한 기대감 고조"
   },
   {
    "s": "Arab News",
@@ -172,15 +160,27 @@
   },
   {
    "s": "CNA",
-   "t": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
-   "u": "https://www.channelnewsasia.com/east-asia/china-renew-consumer-goods-trade-in-scheme-6741486",
-   "k": "중국, 스마트폰과 가솔린 차량을 제외한 소비자 제품 보상 판매 제도 연장"
+   "t": "Auto parts maker Marelli closer to exiting bankruptcy as US court approves restructuring",
+   "u": "https://www.channelnewsasia.com/business/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court-approves-restructuring-6741656",
+   "k": "미국 법원이 기업 구조조정을 승인함에 따라 자동차 부품 제조업체 마렐리가 파산에서 벗어날 가능성이 높아짐"
   },
   {
    "s": "Straits Times",
    "t": "ST Headstart: Decoding stock market jargon",
    "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon",
    "k": "ST 헤드스타트: 주식 시장 용어 해독하기"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Cabinet retains 1-3% inflation target for 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379653/cabinet-retains-13-inflation-target-for-2027",
+   "k": "내각, 2027년 인플레이션 목표치를 1~3%로 유지"
+  },
+  {
+   "s": "Euronews",
+   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
+   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
+   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   }
  ]
 }
