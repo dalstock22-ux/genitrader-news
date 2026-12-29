@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:08+09:00",
+ "updated": "2026-12-30T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-   "u": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-   "k": "Anthropic, 개인정보 보호에 대한 반발로 데스크톱에서의 Claude 데이터 수집 테스트 종료"
+   "t": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+   "u": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "k": "Alphabet의 AI 침해로 사이버 주가가 상승했습니다. 또한, Anthropic, SpaceX에 대한 향후 대응 방안도 알아보세요."
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia sets volumes of transactions in domestic FX market for 1H 2027",
-   "u": "https://tass.com/economy/2243011",
-   "k": "러시아 중앙은행, 2027년 상반기 국내 외환 시장 거래량 설정"
+   "t": "Russian OFZ bonds float to total $14.6 bln in Q1 2027",
+   "u": "https://tass.com/economy/2243047",
+   "k": "2027년 1분기 러시아 OFZ 채권 발행액 총 146억 달러"
   },
   {
    "s": "Al Jazeera",
@@ -58,9 +58,9 @@
   },
   {
    "s": "CNA",
-   "t": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
-   "u": "https://www.channelnewsasia.com/business/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-6741646",
-   "k": "의회 위원회, \"인도는 암호화폐 규제에 준비되지 않았다\"고 밝혀"
+   "t": "US House panel sets February hearing with leading AI executives",
+   "u": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771",
+   "k": "미 하원 위원회, 주요 AI 경영진과 2월 청문회 개최 예정"
   },
   {
    "s": "Straits Times",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "12 countries on alert over AI cyberattacks",
-   "u": "https://economictimes.indiatimes.com/world/us/12-countries-including-canada-poland-and-the-uk-urge-households-to-keep-emergency-cash-amid-ai-cyberattack-fears-which-essential-services-are-most-vulnerable-and-what-should-you-protect/articleshow/137143024.cms",
-   "k": "AI 사이버 공격에 대비해 경계 태세를 갖춘 12개국"
+   "t": "Nvidia stock: Can AI chip demand drive NVDA rally?",
+   "u": "https://economictimes.indiatimes.com/world/business/nvidia-stock-forecast-2027-can-ai-chip-demand-drive-a-47-nvda-rally-and-restore-its-5-trillion-market-cap-what-investors-need-to-know/articleshow/137144100.cms",
+   "k": "Nvidia 주식: AI 칩 수요가 NVDA 주가 상승을 이끌 수 있을까요?"
   },
   {
    "s": "CNN",
@@ -118,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-   "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-   "k": "블랙스톤의 글로벌 부동산 공동 책임자 데이비드 레빈이 현재 매수 중인 자산에 대해 이야기합니다."
+   "t": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "u": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "k": "하원 민주당, 머스크, 아모데이, 알트만, 저커버그에게 2월 증언 요청"
   },
   {
    "s": "CNBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "TASS",
-   "t": "Share of foreign investments in Russian OFZ bonds increased to 2.8% in November",
-   "u": "https://tass.com/economy/2242939",
-   "k": "11월 러시아 OFZ 채권에 대한 외국인 투자 비중이 2.8%로 증가"
+   "t": "Bank of Russia sets volumes of transactions in domestic FX market for 1H 2027",
+   "u": "https://tass.com/economy/2243011",
+   "k": "러시아 중앙은행, 2027년 상반기 국내 외환 시장 거래량 설정"
   },
   {
    "s": "Al Jazeera",
@@ -160,9 +160,9 @@
   },
   {
    "s": "CNA",
-   "t": "Auto parts maker Marelli closer to exiting bankruptcy as US court approves restructuring",
-   "u": "https://www.channelnewsasia.com/business/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court-approves-restructuring-6741656",
-   "k": "미국 법원이 기업 구조조정을 승인함에 따라 자동차 부품 제조업체 마렐리가 파산에서 벗어날 가능성이 높아짐"
+   "t": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
+   "u": "https://www.channelnewsasia.com/business/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-6741646",
+   "k": "의회 위원회, \"인도는 암호화폐 규제에 준비되지 않았다\"고 밝혀"
   },
   {
    "s": "Straits Times",
