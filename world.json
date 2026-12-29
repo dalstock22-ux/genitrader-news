@@ -1,7 +1,12 @@
 {
- "updated": "2026-12-30T06:08+09:00",
+ "updated": "2026-12-30T06:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "- CNN",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
+  },
   {
    "s": "CNN",
    "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
@@ -16,9 +21,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "k": "Google, 사이버 침해로 공격자가 Gemini AI 모델의 코드를 도난당했다고 밝힘"
+   "t": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+   "u": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+   "k": "트럼프의 쿠바 공격이 중국의 대만 계획에 미칠 수 있는 영향"
   },
   {
    "s": "CNBC",
@@ -28,7 +33,7 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+   "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
    "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
   },
@@ -64,9 +69,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Higher mortgage repayments loom in 2027. Should you switch your home loan?",
-   "u": "https://www.straitstimes.com/business/banking/higher-mortgage-repayments-loom-in-2027-should-you-switch-your-home-loan",
-   "k": "2027년에는 주택담보대출 상환액이 증가할 것으로 예상됩니다. 주택담보대출을 전환해야 할까요?"
+   "t": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+   "u": "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution",
+   "k": "S&P 500, 나스닥 지수 하락 마감. AI 우려, 상승하는 수익률로 인한 경계감 고조"
   },
   {
    "s": "Bangkok Post",
@@ -105,12 +110,6 @@
   },
   {
    "s": "CNN",
-   "t": "How Siba Mtongana became a pioneer in the South African culinary industry",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFhCOE80VGVDLXpwZUZ0Nl91MWhPV1pDSk1sMGJWYV9mY1NucHhaeXBuaVFvM3ZNM3N3OWdwNVB1eGVYSmxDLUwzU3c5LWJhN2FFU0F3bzBQRlRmR2pzNFRlTmlRZlZKc3hSd3BENV96aHZMdTRGR1c5bHlSQmFGWVNEZjhsNjFaR2VsSHRtaEE5bGVDRUtYak9UYW9oeGkzMVN5a25fN0pKZktCQk1B?oc=5",
-   "k": "시바 므통가나가 남아프리카 요리 업계의 선구자가 된 방법"
-  },
-  {
-   "s": "CNN",
    "t": "The future of data centers is tiny",
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
    "k": "데이터 센터의 미래는 작습니다."
@@ -123,9 +122,9 @@
   },
   {
    "s": "CNBC",
-   "t": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-   "u": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-   "k": "마이크론에 대한 새로운 메모리 가격 전망의 의미 — 그리고 스타벅스의 실험"
+   "t": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "k": "Google, 사이버 침해로 공격자가 Gemini AI 모델의 코드를 도난당했다고 밝힘"
   },
   {
    "s": "CNBC",
@@ -159,9 +158,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Taking cues from live concerts: What goes into staging a business event that audiences remember",
-   "u": "https://www.straitstimes.com/business/staging-concert-style-business-events-suntec-singapore-convention-exhibition-centre",
-   "k": "라이브 콘서트에서 얻은 힌트: 관객이 기억하는 비즈니스 이벤트를 기획하는 방법"
+   "t": "Higher mortgage repayments loom in 2027. Should you switch your home loan?",
+   "u": "https://www.straitstimes.com/business/banking/higher-mortgage-repayments-loom-in-2027-should-you-switch-your-home-loan",
+   "k": "2027년에는 주택담보대출 상환액이 증가할 것으로 예상됩니다. 주택담보대출을 전환해야 할까요?"
   },
   {
    "s": "Bangkok Post",
