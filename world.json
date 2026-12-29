@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T21:38+09:00",
+ "updated": "2026-12-29T21:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "ORCL Stock Quote Price and Forecast",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YTHlnTkdhSUl5RzM4Q013aDVVR3VOZ3ZtdGNPSnktN254SU5JVEs4ZWM4VGphVkNudzBxS3ZHaDVpdUs2dGZia1QwT2NvWnJ4?oc=5",
-   "k": "ORCL 주가 및 전망"
+   "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
+   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 다른 선택지가 없다고 말합니다."
   },
   {
    "s": "BBC",
@@ -27,9 +27,16 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
+   "s": "Guardian",
+   "t": "‘Ozempic cigarettes’: women are picking up skinny cigs - for the look",
+   "u": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women",
+   "k": "'오젬픽 담배': 여성들이 외모를 위해 얇은 담배를 선택하고 있습니다"
+  },
+  {
    "s": "MarketWatch",
-   "t": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-   "u": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories"
+   "t": "How weak U.S. Treasury auctions are leading global bond markets lower",
+   "u": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
+   "k": "미국 국채 경매의 부진이 글로벌 채권 시장 하락을 주도하는 방식"
   },
   {
    "s": "Moscow Times",
@@ -40,19 +47,20 @@
   {
    "s": "TASS",
    "t": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
-   "u": "https://tass.com/economy/2242821"
+   "u": "https://tass.com/economy/2242821",
+   "k": "카마즈, 2026년 9개월 동안 수출 20% 증가 — CEO"
   },
   {
    "s": "Al Jazeera",
    "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
    "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
+   "k": "카타르 가스 운반선, 호르무즈 해협에서 미확인 물체에 피격"
   },
   {
    "s": "Arab News",
    "t": "Kingdom Holding sells $2.07bn in stakes across 12 global companies",
    "u": "https://www.arabnews.com/business/kingdom-holding-sells-207bn-in-stakes-across-12-global-companies-3018132",
-   "k": "킹덤 홀딩, 전 세계 12개 기업의 지분 20억 7천만 달러 규모 매각"
+   "k": "킹덤 홀딩, 전 세계 12개 기업의 지분 20억 7천만 달러어치 매각"
   },
   {
    "s": "CNA",
@@ -69,13 +77,14 @@
   {
    "s": "Bangkok Post",
    "t": "State-backed e-commerce plan draws scrutiny",
-   "u": "https://www.bangkokpost.com/business/general/3379656/statebacked-ecommerce-plan-draws-scrutiny"
+   "u": "https://www.bangkokpost.com/business/general/3379656/statebacked-ecommerce-plan-draws-scrutiny",
+   "k": "정부 지원 전자상거래 계획, 면밀한 검토 필요"
   },
   {
    "s": "Euronews",
    "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
    "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
-   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
+   "k": "스페인에서 주유하면 포르투갈 운전자들은 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -86,19 +95,20 @@
   {
    "s": "SCMP",
    "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources"
+   "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
+   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO를 준비 중: 소식통"
   },
   {
    "s": "Economic Times",
    "t": "Inside Trump's scramble for Venezuela's oil riches",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
-   "k": "베네수엘라의 석유 자원을 차지하기 위한 트럼프의 각축전 내부"
+   "k": "베네수엘라의 석유 자원을 둘러싼 트럼프의 각축전 속으로"
   },
   {
    "s": "CNN",
-   "t": "The future of data centers is tiny",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
-   "k": "데이터 센터의 미래는 작습니다."
+   "t": "ORCL Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YTHlnTkdhSUl5RzM4Q013aDVVR3VOZ3ZtdGNPSnktN254SU5JVEs4ZWM4VGphVkNudzBxS3ZHaDVpdUs2dGZia1QwT2NvWnJ4?oc=5",
+   "k": "ORCL 주가 및 전망"
   },
   {
    "s": "BBC",
@@ -110,7 +120,7 @@
    "s": "CNBC",
    "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
    "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "k": "미국 연방항공청(FAA)의 공격 후 운항 금지 조치에 따라 아메리칸 항공, 적어도 1월 2일까지 쿠바행 항공편 운항 일시 중단"
+   "k": "미국, 공격 이후 쿠바 영공을 상업 항공편에 폐쇄"
   },
   {
    "s": "CNBC",
@@ -119,32 +129,40 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
+   "s": "Guardian",
+   "t": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+   "u": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+   "k": "Poundstretcher, 관리자에게 파산 관리인 선임 통지, 3,000명의 일자리 위기"
+  },
+  {
    "s": "MarketWatch",
-   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+   "t": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
+   "u": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
+   "k": "OpenAI가 2026년 월스트리트의 역사적인 한 해를 보낸 후 다음 대규모 IPO 물결을 주도할 수 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "TASS",
    "t": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
-   "u": "https://tass.com/world/2242819"
+   "u": "https://tass.com/world/2242819",
+   "k": "젤렌스키 대통령, 국방부 자금 유출 계획을 직접 승인 — 전 대변인"
   },
   {
    "s": "Arab News",
    "t": "Saudi films gross over SR100 million in 2026",
    "u": "https://www.arabnews.com/lifestyle/saudi-films-gross-over-sr100-million-in-2026-3018133",
-   "k": "2026년 사우디아라비아 영화 흥행 수입 1억 리얄(SR) 이상 달성"
+   "k": "2026년 사우디아라비아 영화 흥행 수입 1억 리얄 돌파"
   },
   {
    "s": "CNA",
    "t": "China tells firms to boost cybersecurity after AI hacking",
    "u": "https://www.channelnewsasia.com/east-asia/china-firms-boost-cybersecurity-ai-hacking-6741141",
-   "k": "중국, AI 해킹 사건 이후 기업들에 사이버 보안 강화 지시"
+   "k": "중국, AI 해킹 사태 이후 기업들에 사이버 보안 강화 촉구"
   },
   {
    "s": "Straits Times",
@@ -163,18 +181,6 @@
    "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
    "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
    "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Winners and losers of Milei’s economic model in 2026",
-   "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
-   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
-  },
-  {
-   "s": "SCMP",
-   "t": "Hong Kong home prices fall for second straight month in November as rents hit record high",
-   "u": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
-   "k": "홍콩 주택 가격, 11월에 2개월 연속 하락. 임대료는 사상 최고치 기록"
   }
  ]
 }
