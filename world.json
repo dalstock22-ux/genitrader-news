@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T16:38+09:00",
+ "updated": "2026-12-29T16:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Former Deputy Secretary of State under President Biden weighs in on US strikes on Cuba",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcTU2MzgwSVBNX0lMRWljQmMtMzVJaFAzTndYd0tlM1lYQ0hzVW9VYnNtQ0VLVm5YSk4ybHNOS1BveVozWTV2b0FRVktaU3IwZXd5NEFLbklVeGstODRJZkJ5dTkyT0drX2FIaWtLdUpaWTdJV0FTTm5FRzlJLUJtQmlIY3lPdTJNXzNZRVZaVmtobmRfSG02V1NrV1NVUzhZRmsxQWZRVDRmWXdPYmgwRkdzY0RGUHJMTm9PVHp3Y01vM1VWN0RBdXdOdS13dTRjUDQ5TA?oc=5",
-   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공습에 대해 의견을 밝혔습니다."
+   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공격에 대해 의견을 밝혔습니다."
   },
   {
    "s": "BBC",
@@ -25,6 +25,12 @@
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
+  },
+  {
+   "s": "Guardian",
+   "t": "As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee",
+   "k": "80세가 된 지금, 저는 제 세대에 대해 절망감을 느낍니다. 하지만 저는 다음 세대에 대한 진정한 희망을 갖고 있습니다 | 폴리 토인비"
   },
   {
    "s": "MarketWatch",
@@ -48,7 +54,7 @@
    "s": "Al Jazeera",
    "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
    "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
+   "k": "카타르 가스 운반선, 호르무즈 해협에서 미확인 물체에 피격"
   },
   {
    "s": "Arab News",
@@ -72,7 +78,7 @@
    "s": "Euronews",
    "t": "Fuel prices: filling up in Spain can save over €30 for Portuguese",
    "u": "https://www.euronews.com/2026/12/29/fuel-prices-filling-up-in-spain-can-save-over-30-for-portuguese",
-   "k": "주유 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
+   "k": "유류 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -84,7 +90,7 @@
    "s": "SCMP",
    "t": "How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?",
    "u": "https://www.scmp.com/economy/global-economy/article/3379650/how-exposed-are-chinas-trade-energy-and-mineral-ties-cuba-after-us-strikes",
-   "k": "미국의 제재 이후 중국의 쿠바와의 무역, 에너지 및 광물 교류는 얼마나 취약해졌나요?"
+   "k": "미국의 제재 이후 중국의 쿠바와의 무역, 에너지 및 광물 교류는 얼마나 취약해졌는가?"
   },
   {
    "s": "Economic Times",
@@ -96,19 +102,19 @@
    "s": "CNN",
    "t": "The former Commander of SOUTHCOM analyzes the Trump administration's reasons for striking Cuba",
    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFFtNElQS2czSXlXaDBrQjlXOGp3ZHRXbElmTTY2MWVLcHYwQkhwUDBPSXRoOC04ZFZ1Y21qM3h4VmJsMHBqbkJoMVpOM3pfNjNmTWkwNUlZWElVbkJjUEdMMU5VMDVacGNBT1lDb2t6T0oxUTB4dnI5ZmMwcHZmelR3Mmp5dlFPWDc1NkwxSkFWZTUtVGIxSEl2bDdFb19MZzRxWUo4RzN4WkRYNEpoaURJanRuM2o0ZVN0V0lSanplRDF4MHlpelA0ME1SdDZkcFJKUUhKWWJBUE5UMmc?oc=5",
-   "k": "전 미남부사령부(SOUTHCOM) 사령관이 트럼프 행정부가 쿠바를 공격한 이유를 분석합니다."
+   "k": "전 SOUTHCOM 사령관이 트럼프 행정부가 쿠바를 공격한 이유를 분석합니다."
   },
   {
    "s": "BBC",
    "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "k": "트럼프, AI 칩 수출을 엄격히 제한하는 법안에 서명하지 않겠다고 밝혀"
+   "k": "트럼프, AI 칩 수출에 엄격한 제한을 두는 법안에 서명하지 않겠다고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "u": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "k": "트럼프 대통령, 미국이 호르무즈 해협을 '완전히 장악'하고 있다고 발언. 이란은 미국의 대화 의지에 의문을 제기"
+   "k": "트럼프 대통령, 미국이 호르무즈 해협을 '완전히 장악'하고 있다고 발언. 이란은 미국이 협상에 대한 의지가 있는지 의문을 제기"
   },
   {
    "s": "CNBC",
@@ -117,28 +123,34 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
+   "s": "Guardian",
+   "t": "Ukraine on track to connect most renewable energy in almost five years",
+   "u": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+   "k": "우크라이나는 거의 5년 만에 가장 많은 재생 에너지를 연결할 전망입니다."
+  },
+  {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "TASS",
    "t": "FSB arrests company CEO for helping Ukraine collect intelligence about Russian officials",
    "u": "https://tass.com/society/2242647",
-   "k": "FSB, 러시아 공무원에 대한 정보 수집을 우크라이나에 지원한 혐의로 기업 CEO 체포"
+   "k": "FSB, 러시아 관리들에 대한 정보 수집을 우크라이나에 지원한 혐의로 기업 CEO 체포"
   },
   {
    "s": "Al Jazeera",
    "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
    "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
+   "k": "영국 규제 당국, 소비자에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
   },
   {
    "s": "Arab News",
@@ -169,18 +181,6 @@
    "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
    "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
    "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Winners and losers of Milei’s economic model in 2026",
-   "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
-   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
-  },
-  {
-   "s": "SCMP",
-   "t": "Tianqi Lithium raises Albemarle supply cap as China battles battery industry overcapacity",
-   "u": "https://www.scmp.com/business/climate-and-energy/article/3379639/tianqi-lithium-raises-albemarle-supply-cap-china-battles-battery-industry-overcapacity",
-   "k": "중국이 배터리 산업의 과잉 공급에 대응하는 가운데, 톈치리튬이 알베마를에 대한 공급 한도를 상향 조정"
   }
  ]
 }
