@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:08+09:00",
+ "updated": "2026-12-29T11:20+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,9 +58,9 @@
   },
   {
    "s": "CNA",
-   "t": "Second Minister for Finance Jeffrey Siow to deliver Budget 2027 on Feb 12",
-   "u": "https://www.channelnewsasia.com/singapore/budget-2027-feb-12-mof-jeffrey-siow-6740496",
-   "k": "제프리 시오우 제2 재무부 장관, 2월 12일 2027년 예산안 발표 예정"
+   "t": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
+   "u": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536",
+   "k": "앤트 그룹이 설립한 AI 기업 RobbyAnt, 투자 유치 라운드에서 8억 4천만 달러 조달"
   },
   {
    "s": "Straits Times",
@@ -94,21 +94,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Electrical equipment makers to invest $4 billion",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/electrical-equipment-makers-to-invest-4-billion-in-capacity-expansion/articleshow/137120182.cms",
-   "k": "전기 장비 제조업체, 40억 달러 투자 예정"
+   "t": "Teacher got tax notice for Rs 13L unexplained cash",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/teacher-gets-income-tax-notice-for-rs-13-11-lakh-unexplained-cash-she-wins-case-in-itat-chandigarh-for-this-reason/articleshow/137111283.cms",
+   "k": "교사가 출처를 밝힐 수 없는 130만 루피의 현금에 대해 세금 고지서를 받았습니다."
   },
   {
    "s": "CNN",
-   "t": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlvbUthTm5TQng2TnFFWERIeTRNNVVKT1R0a2RtQ1cyMHNuWU5KeVBqNlJWclFfN3pLZEpOLVJxRTl0SWlCZFp5YUlzWXFEbUstSmZ4cGU2Y3hWYkFqd3k0aUtuanhwMGJObmRadGczVW9IMEtnRmw3ekRySHdfYWVsaw?oc=5",
-   "k": "민주당, 쿠바 공격 이후 트럼프의 해외 군사력 억제 서약"
-  },
-  {
-   "s": "CNN",
-   "t": "Why Cuba cut diplomatic ties with US",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlBoU1BjQUFEVk9vT1prMDExNUFqeTJxNDFMbTZnUUs0RDRRa1Q5ZXlpanp5OTlFUENRUmpHRkZUZmQ0UHlGUFk0NzFvVXlNMVRvWnZvMXdFS05vZkFVWnpjaUd5enl0cDNsdXA0SXpTOHhoWC0zZ3FQaW00VlBQNFAxQmhBM1Roc1ZqMFl0WFQ?oc=5",
-   "k": "쿠바가 미국과의 외교 관계를 단절한 이유"
+   "t": "Cuban-born congressman says US strikes were a ‘success’",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWW1PQXF1S2pNdmZQMjhsVFVZd2VYZ24yeWdGaG1hSEUwM3llVnJzT3FBb1dnc3BmNjBBaGNVbmFjT0t3aWRxY3hyTHM5ZlljRUs2UGhzVEdtNjJQSGM3QUQ3OFpRdFFzVUpZTEI5UGkyU3pJcGtGTVlTMlFRc2JvQjlwNkJHQlBYR29BeWV4VXE4WXpoN2FSNThn?oc=5",
+   "k": "쿠바 출신 하원의원, 미국 공습을 '성공'이라고 평가"
   },
   {
    "s": "BBC",
@@ -148,9 +142,9 @@
   },
   {
    "s": "CNA",
-   "t": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts",
-   "u": "https://www.channelnewsasia.com/business/chinese-chip-designer-alkaidsemi-battery-materials-maker-kunlun-rise-in-hong-kong-debuts-6740521",
-   "k": "중국 칩 설계사 Alkaidsemi, 배터리 소재 제조업체 Kunlun이 홍콩 증시에 상장"
+   "t": "Second Minister for Finance Jeffrey Siow to deliver Budget 2027 on Feb 12",
+   "u": "https://www.channelnewsasia.com/singapore/budget-2027-feb-12-mof-jeffrey-siow-6740496",
+   "k": "제프리 시오우 제2 재무부 장관, 2월 12일 2027년 예산안 발표 예정"
   },
   {
    "s": "Straits Times",
@@ -181,6 +175,12 @@
    "t": "Hong Kong jewellery tycoon’s wife unloads Regalia Bay property at 15% loss",
    "u": "https://www.scmp.com/business/article/3379578/hong-kong-jewellery-tycoons-wife-unloads-regalia-bay-property-15-cent-loss",
    "k": "홍콩 주얼리 재벌의 아내, 15% 손해를 감수하고 레갈리아 베이 부동산 매각"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Electrical equipment makers to invest $4 billion",
+   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/electrical-equipment-makers-to-invest-4-billion-in-capacity-expansion/articleshow/137120182.cms",
+   "k": "전기 장비 제조업체, 40억 달러 투자 예정"
   }
  ]
 }
