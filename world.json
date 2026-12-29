@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:08+09:00",
+ "updated": "2026-12-29T19:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,6 +9,12 @@
    "k": "데이터 센터의 미래는 작습니다."
   },
   {
+   "s": "CNN",
+   "t": "ORCL Stock Quote Price and Forecast",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YTHlnTkdhSUl5RzM4Q013aDVVR3VOZ3ZtdGNPSnktN254SU5JVEs4ZWM4VGphVkNudzBxS3ZHaDVpdUs2dGZia1QwT2NvWnJ4?oc=5",
+   "k": "ORCL 주가 및 전망"
+  },
+  {
    "s": "BBC",
    "t": "'I'm not a size 10!' - Your rights to return Christmas presents",
    "u": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
@@ -16,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
+   "t": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+   "u": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+   "k": "미국의 쿠바 공습으로 항공편 운항이 차질을 빚었습니다. 여행자 보험이 보장할 수 있는 사항"
   },
   {
    "s": "CNBC",
@@ -70,15 +76,15 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-   "u": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
-   "k": "호르무즈 해협 유조선 공격으로 공급 우려가 다시 고조되면서 유가 상승"
+   "t": "Thailand posts record $7.5 billion November deficit, central bank says",
+   "u": "https://www.bangkokpost.com/business/general/3379655/thailand-posts-record-75-billion-november-deficit-central-bank-says",
+   "k": "태국 중앙은행, 11월 무역적자 75억 달러로 사상 최대치 기록했다고 밝혀"
   },
   {
    "s": "Euronews",
-   "t": "Fuel prices: filling up in Spain can save over €30 for Portuguese",
-   "u": "https://www.euronews.com/2026/12/29/fuel-prices-filling-up-in-spain-can-save-over-30-for-portuguese",
-   "k": "주유 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
+   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
+   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
+   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -100,9 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump’s Cuba strikes prove economic warfare has its limits",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXhfU1cyTzJqbzdoanpUbnQtWG5yUE0tVXgxOG80UDVJdENvOGNFT0JzcThsVmRFQ05KUnJqa1pvbjI1SDJEZmt1aXZzckZQQUxqSkFFckNoZWpXeXNZOGxuYmsyUVppaG1RZUlhNHpoS3RKcXdRZzBMZjNXLW9keDZHWGRLalZ4NG5VQ1NYOE10T0RMOHZZ?oc=5",
-   "k": "트럼프의 쿠바 제재 조치, 경제 전쟁에도 한계가 있음을 보여줘"
+   "t": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1dNQjMwUjJLc0d3VW56ejgyTTB5VVFBcHN1STdvNWV1M1lJT2ViTFRiVVVUU190M1AzNjE1Qy1qNjFXNUVURlFQQTBFSUptNW00QXRaWlVtWm90UVpzcHB4SjZFQU52dzNVS2xNM0ZMRm9kSmVRaVRDVlpCa3hvTmMzcGExcUJFa3hpemREUTdWVVBCSFFhd3dNVDk5WlhLX2IweXBobDBUMmt3bXVsOU84ZjQtRUZkTXZxTUlObVZjM2c?oc=5",
+   "k": "시각적 분석 결과, 트럼프 대통령의 쿠바 드론 위협 주장에 모순이 있는 것으로 나타남"
   },
   {
    "s": "BBC",
@@ -112,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields rise as investors await Fed Minutes",
-   "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "k": "연준 의사록을 기다리는 투자자들로 인해 국채 수익률 상승"
+   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
   },
   {
    "s": "CNBC",
@@ -166,21 +172,15 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Trump tensions, economy loom large as Brazil's Lula begins fourth term",
-   "u": "https://www.bangkokpost.com/business/general/3379617/trump-tensions-economy-loom-large-as-brazils-lula-begins-fourth-term",
-   "k": "브라질의 룰라 대통령이 네 번째 임기를 시작하면서 트럼프와의 긴장과 경제 문제가 크게 부각"
+   "t": "NBTC renews attempt to recruit secretary-general",
+   "u": "https://www.bangkokpost.com/business/general/3379650/nbtc-renews-attempt-to-recruit-secretarygeneral",
+   "k": "NBTC, 사무총장 채용 시도 재개"
   },
   {
    "s": "Euronews",
    "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
    "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
    "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Winners and losers of Milei’s economic model in 2026",
-   "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
-   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
   }
  ]
 }
