@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-29T21:08+09:00",
+ "updated": "2026-12-29T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Water, wind-up radios, baked beans: How Europe is pushing its citizens to prep for crises",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTExYjBqUXFYTGJBY2Q5Qk1tNy1CV3FZaFVFT0tiRHl3TWl0UlBLYi1FYnpIZXFJUVRxbDNlakxGMmFRQjBvU2pENmRabi1YNkR0dXBDN0M5Vjh1VC1SbFpzRmt1VlFVdnNrZVY4eTZXbG1HcHVVdkYxNmZ6amVfMy12bnlfLWYy?oc=5",
-   "k": "물, 수동 충전 라디오, 구운 콩: 유럽이 시민들에게 위기 대비를 촉구하는 방법"
-  },
   {
    "s": "CNN",
    "t": "ORCL Stock Quote Price and Forecast",
@@ -34,9 +28,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The race to build self-improving AI has an unconventional contender",
-   "u": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
-   "k": "자체적으로 개선되는 AI를 개발하기 위한 경쟁에는 독특한 경쟁자가 있습니다."
+   "t": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
+   "u": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +39,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russian budget approval performed at professional level — Putin",
-   "u": "https://tass.com/politics/2242795",
-   "k": "러시아 예산안, 전문가 수준으로 승인 — 푸틴 대통령"
+   "t": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
+   "u": "https://tass.com/economy/2242821"
   },
   {
    "s": "Al Jazeera",
@@ -76,15 +68,14 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Cabinet retains 1-3% inflation target for 2027",
-   "u": "https://www.bangkokpost.com/business/general/3379653/cabinet-retains-13-inflation-target-for-2027",
-   "k": "내각, 2027년 인플레이션 목표치를 1~3%로 유지"
+   "t": "State-backed e-commerce plan draws scrutiny",
+   "u": "https://www.bangkokpost.com/business/general/3379656/statebacked-ecommerce-plan-draws-scrutiny"
   },
   {
    "s": "Euronews",
-   "t": "Fuel prices: filling up in Spain can save over €30 for Portuguese",
-   "u": "https://www.euronews.com/2026/12/29/fuel-prices-filling-up-in-spain-can-save-over-30-for-portuguese",
-   "k": "주유 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
+   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
+   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
+   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -94,9 +85,8 @@
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong home prices fall for second straight month in November as rents hit record high",
-   "u": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
-   "k": "홍콩 주택 가격, 11월에 2개월 연속 하락. 임대료는 사상 최고치 기록"
+   "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources"
   },
   {
    "s": "Economic Times",
@@ -130,9 +120,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "k": "제 동생이 저희 아버지를 모시고 살게 되었는데, 이제 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
+   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -142,15 +131,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russian economy and political system show their resilience — Putin",
-   "u": "https://tass.com/economy/2242789",
-   "k": "러시아 경제와 정치 체제, 회복탄력성 보여줘 — 푸틴 대통령"
-  },
-  {
-   "s": "Al Jazeera",
-   "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
-   "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
+   "t": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
+   "u": "https://tass.com/world/2242819"
   },
   {
    "s": "Arab News",
@@ -172,15 +154,27 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Thailand posts record $7.5 billion November deficit, central bank says",
-   "u": "https://www.bangkokpost.com/business/general/3379655/thailand-posts-record-75-billion-november-deficit-central-bank-says",
-   "k": "태국 중앙은행, 11월 무역적자 75억 달러로 사상 최대치 기록했다고 밝혀"
+   "t": "Cabinet retains 1-3% inflation target for 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379653/cabinet-retains-13-inflation-target-for-2027",
+   "k": "내각, 2027년 인플레이션 목표치를 1~3%로 유지"
   },
   {
    "s": "Euronews",
    "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
    "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
    "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Winners and losers of Milei’s economic model in 2026",
+   "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
+   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
+  },
+  {
+   "s": "SCMP",
+   "t": "Hong Kong home prices fall for second straight month in November as rents hit record high",
+   "u": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
+   "k": "홍콩 주택 가격, 11월에 2개월 연속 하락. 임대료는 사상 최고치 기록"
   }
  ]
 }
