@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T22:38+09:00",
+ "updated": "2026-12-29T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
+   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 다른 선택지가 없다고 말합니다."
   },
   {
    "s": "BBC",
@@ -27,10 +27,16 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
+   "s": "Guardian",
+   "t": "People aged 65 and over projected to outnumber children in UK next year for first time",
+   "u": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+   "k": "내년에 영국에서 65세 이상 인구가 처음으로 아동 인구를 초과할 것으로 예상됩니다."
+  },
+  {
    "s": "MarketWatch",
-   "t": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-   "u": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
-   "k": "저는 32세이며 예측 시장에 투자하고 싶습니다. 이것은 포트폴리오를 다각화하는 나쁜 방법인가요?"
+   "t": "Here’s how to get your spark back at work in the new year",
+   "u": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+   "k": "새해에 직장에서 다시 열정을 되찾는 방법은 다음과 같습니다."
   },
   {
    "s": "Moscow Times",
@@ -48,19 +54,19 @@
    "s": "Al Jazeera",
    "t": "Lebanon’s second airport brings optimism over potential economic boost",
    "u": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-   "k": "레바논의 두 번째 공항, 잠재적인 경제 부양에 대한 기대감 고조"
+   "k": "레바논의 두 번째 공항, 잠재적인 경제 성장에 대한 낙관론 불러일으켜"
   },
   {
    "s": "Arab News",
    "t": "Saudi project helps families grow businesses",
    "u": "https://www.arabnews.com/saudi-arabia/saudi-project-helps-families-grow-businesses-3018080",
-   "k": "사우디아라비아 프로젝트, 가족 기업의 성장을 돕다"
+   "k": "사우디아라비아 프로젝트, 가족이 함께 사업을 키울 수 있도록 지원"
   },
   {
    "s": "CNA",
    "t": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
    "u": "https://www.channelnewsasia.com/east-asia/china-renew-consumer-goods-trade-in-scheme-6741486",
-   "k": "중국, 스마트폰과 가솔린 차량을 제외한 소비자재 보상 판매 제도 연장"
+   "k": "중국, 스마트폰과 가솔린 차량을 제외한 소비자 제품 보상 판매 제도 연장"
   },
   {
    "s": "Straits Times",
@@ -76,9 +82,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Fuel prices: filling up in Spain can save over €30 for Portuguese",
-   "u": "https://www.euronews.com/2026/12/29/fuel-prices-filling-up-in-spain-can-save-over-30-for-portuguese",
-   "k": "주유 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
+   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
+   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
+   "k": "스페인에서 주유하면 포르투갈 운전자들은 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -90,7 +96,7 @@
    "s": "SCMP",
    "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
    "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO 추진 예정: 소식통"
+   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO를 준비 중: 소식통"
   },
   {
    "s": "Economic Times",
@@ -120,7 +126,7 @@
    "s": "CNBC",
    "t": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
    "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말해"
   },
   {
    "s": "CNBC",
@@ -129,16 +135,22 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
+   "s": "Guardian",
+   "t": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+   "u": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+   "k": "산지브굽타는 한때 철강 산업의 구원자로 여겨졌습니다. 이제 그의 제국이 무너지고 있습니다."
+  },
+  {
    "s": "MarketWatch",
-   "t": "How weak U.S. Treasury auctions are leading global bond markets lower",
-   "u": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-   "k": "미국 국채 경매의 부진이 글로벌 채권 시장 하락을 주도하는 이유"
+   "t": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+   "u": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+   "k": "저는 32세이며 예측 시장에 투자하고 싶습니다. 이것은 포트폴리오를 다각화하는 나쁜 방법인가요?"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "TASS",
@@ -150,37 +162,25 @@
    "s": "Al Jazeera",
    "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
    "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
+   "k": "카타르 가스 운반선, 호르무즈 해협에서 미확인 물체에 피격"
   },
   {
    "s": "Arab News",
    "t": "Qiddiya Investment Co. partners with Japanese developer to deliver gaming championship in Saudi",
    "u": "https://www.arabnews.com/sport/qiddiya-investment-co-partners-with-japanese-developer-to-deliver-gaming-championship-in-saudi-3018149",
-   "k": "Qiddiya Investment Co., 일본 개발사와 파트너십을 맺고 사우디아라비아에서 게임 챔피언십 개최"
+   "k": "Qiddiya 투자 회사, 일본 개발사와 파트너십을 맺고 사우디아라비아에서 게임 챔피언십 개최"
   },
   {
    "s": "CNA",
    "t": "Commentary: Zahid’s failed gambit is becoming UMNO’s crisis",
    "u": "https://www.channelnewsasia.com/commentary/malaysia-umno-crisis-zahid-failed-gambit-anwar-6739936",
-   "k": "논평: 자히드의 실패한 수법이 UMNO의 위기로 번지고 있다"
+   "k": "논평: 자히드의 실패한 전략이 UMNO의 위기로 번지고 있다"
   },
   {
    "s": "Straits Times",
    "t": "ST Headstart: Decoding stock market jargon",
    "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon",
    "k": "ST 헤드스타트: 주식 시장 용어 해독하기"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Cabinet retains 1-3% inflation target for 2027",
-   "u": "https://www.bangkokpost.com/business/general/3379653/cabinet-retains-13-inflation-target-for-2027",
-   "k": "내각, 2027년 인플레이션 목표치를 1~3%로 유지"
-  },
-  {
-   "s": "Euronews",
-   "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
-   "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
-   "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
   }
  ]
 }
