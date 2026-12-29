@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T15:38+09:00",
+ "updated": "2026-12-29T15:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Former Deputy Secretary of State under President Biden weighs in on US strikes on Cuba",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcTU2MzgwSVBNX0lMRWljQmMtMzVJaFAzTndYd0tlM1lYQ0hzVW9VYnNtQ0VLVm5YSk4ybHNOS1BveVozWTV2b0FRVktaU3IwZXd5NEFLbklVeGstODRJZkJ5dTkyT0drX2FIaWtLdUpaWTdJV0FTTm5FRzlJLUJtQmlIY3lPdTJNXzNZRVZaVmtobmRfSG02V1NrV1NVUzhZRmsxQWZRVDRmWXdPYmgwRkdzY0RGUHJMTm9PVHp3Y01vM1VWN0RBdXdOdS13dTRjUDQ5TA?oc=5",
-   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공습에 대해 의견을 밝혔습니다."
+   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공격에 대해 의견을 밝혔습니다."
   },
   {
    "s": "BBC",
@@ -17,13 +17,20 @@
   {
    "s": "CNBC",
    "t": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-   "u": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+   "u": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+   "k": "항공기 연료 부족 사태부터 AI 열풍까지: 글로벌 시장에서 한 해를 정의한 8가지 차트"
   },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
+  },
+  {
+   "s": "Guardian",
+   "t": "Ukraine on track to connect most renewable energy in almost five years",
+   "u": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+   "k": "우크라이나는 거의 5년 만에 가장 많은 재생 에너지를 연결할 전망입니다."
   },
   {
    "s": "MarketWatch",
@@ -41,7 +48,7 @@
    "s": "Al Jazeera",
    "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
    "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
+   "k": "영국 규제 당국, 소비자에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
   },
   {
    "s": "Arab News",
@@ -70,7 +77,8 @@
   {
    "s": "Euronews",
    "t": "Portuguese motorists can save over €30 by refuelling across the border in Spain",
-   "u": "https://www.euronews.com/2026/12/29/portuguese-motorists-can-save-over-30-by-refuelling-across-the-border-in-spain"
+   "u": "https://www.euronews.com/2026/12/29/portuguese-motorists-can-save-over-30-by-refuelling-across-the-border-in-spain",
+   "k": "포르투갈 운전자는 국경을 넘어 스페인에서 주유하면 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -82,30 +90,31 @@
    "s": "SCMP",
    "t": "Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled",
    "u": "https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled",
-   "k": "항셍지수가 하락했음에도 불구하고 2026년 홍콩의 IPO 시장이 호황을 누린 이유"
+   "k": "항셍지수가 하락했음에도 불구하고 2026년 홍콩의 IPO 시장이 번성한 이유"
   },
   {
    "s": "Economic Times",
    "t": "Gold & silver prices today: Check city-wise rates",
    "u": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rate-today-december-29-2026-in-delhi-chennai-hyderabad-and-bengaluru-at-ibja-joyalukkas-tanishq-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137128690.cms",
-   "k": "오늘의 금값 및 은값: 도시별 가격 확인"
+   "k": "오늘의 금 및 은 가격: 도시별 가격 확인"
   },
   {
    "s": "CNN",
    "t": "Thousands protest in Havana condemning US strikes",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNFI3TkVSWnlkRy1hbTlaYjZTcXZSTllwQTIxZ0o3bzBSSVd6WGhQNVgxZk8wMGNVbFNMSXBoRUk1OG9VZVlIZHg2UEowbjJ3Z0llWEdiQ2k4d0NIa2kwekJ6a0VHYWNuRzNfaw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNFI3TkVSWnlkRy1hbTlaYjZTcXZSTllwQTIxZ0o3bzBSSVd6WGhQNVgxZk8wMGNVbFNMSXBoRUk1OG9VZVlIZHg2UEowbjJ3Z0llWEdiQ2k4d0NIa2kwekJ6a0VHYWNuRzNfaw?oc=5",
+   "k": "미국의 공습을 규탄하는 수천 명의 아바나 시위대"
   },
   {
    "s": "BBC",
    "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "k": "트럼프, AI 칩 수출을 엄격히 제한하는 법안에 서명하지 않겠다고 밝혀"
+   "k": "트럼프, AI 칩 수출에 엄격한 제한을 두는 법안에 서명하지 않겠다고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "u": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "k": "트럼프 대통령, 미국이 호르무즈 해협을 '완전히 장악'하고 있다고 발언. 이란은 미국의 대화 의지에 의문을 제기"
+   "k": "트럼프 대통령, 미국이 호르무즈 해협을 '완전히 장악'하고 있다고 발언. 이란은 미국이 협상에 대한 의지가 있는지 의문을 제기"
   },
   {
    "s": "CNBC",
@@ -114,22 +123,28 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
+   "s": "Guardian",
+   "t": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
+   "u": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
+   "k": "우리의 낭비적인 사회가 독성 배터리 폐기물의 '급증'을 초래하는 방식"
+  },
+  {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "Al Jazeera",
    "t": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
    "u": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-   "k": "아시아 증시, 미국의 쿠바 공격에도 불구하고 상승"
+   "k": "아시아 증시, 쿠바에 대한 미국의 공격에도 불구하고 상승세"
   },
   {
    "s": "Arab News",
@@ -165,19 +180,7 @@
    "s": "Buenos Aires Times",
    "t": "Winners and losers of Milei’s economic model in 2026",
    "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
-   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
-  },
-  {
-   "s": "SCMP",
-   "t": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
-   "u": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
-   "k": "반도체 설계사 알카이드세미, 홍콩 증시 데뷔와 함께 주가 2배 상승. 쿤룬 뉴에너지 주가는 하락세"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Teacher got tax notice for Rs 13L unexplained cash",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/teacher-gets-income-tax-notice-for-rs-13-11-lakh-unexplained-cash-she-wins-case-in-itat-chandigarh-for-this-reason/articleshow/137111283.cms",
-   "k": "교사가 출처 불명의 현금 130만 루피에 대한 세금 고지서를 받았습니다."
+   "k": "2026년 밀레이 경제 모델의 승자와 패자"
   }
  ]
 }
