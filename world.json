@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:38+09:00",
+ "updated": "2026-12-29T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -18,13 +18,19 @@
    "s": "CNBC",
    "t": "Treasury yields rise as investors await Fed Minutes",
    "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "k": "연준 의사록을 기다리는 투자자들로 인해 국채 수익률 상승"
+   "k": "투자자들이 연준 의사록을 기다리는 가운데 국채 수익률 상승"
   },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
+  },
+  {
+   "s": "Guardian",
+   "t": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+   "u": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+   "k": "은행 허브가 폐쇄된 은행 지점이 남긴 공백을 메우기 위해 충분한 노력을 기울이고 있나요?"
   },
   {
    "s": "MarketWatch",
@@ -40,21 +46,21 @@
   },
   {
    "s": "TASS",
-   "t": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry",
-   "u": "https://tass.com/defense/2242667",
-   "k": "우주 기술, AI가 러시아 무인 체계 부대에 통합됨 — 국방부"
+   "t": "Russia harbors no illusions about prospects for economic cooperation with US — MFA",
+   "u": "https://tass.com/politics/2242719",
+   "k": "러시아, 미국과의 경제 협력 전망에 대해 환상 갖지 않아 — 외교부"
   },
   {
    "s": "Al Jazeera",
    "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
    "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
+   "k": "카타르 가스 운반선, 호르무즈 해협에서 미확인 물체에 피격"
   },
   {
    "s": "Arab News",
    "t": "Jeddah banks on airport expansion, coastal projects to attract investment: JLL",
    "u": "https://www.arabnews.com/business/jeddah-banks-on-airport-expansion-coastal-projects-to-attract-investment-jll-3018054",
-   "k": "제다, 공항 확장 및 해안 프로젝트에 힘입어 투자 유치: JLL"
+   "k": "제다, 투자 유치를 위해 공항 확장 및 해안 프로젝트에 의존: JLL"
   },
   {
    "s": "CNA",
@@ -78,7 +84,7 @@
    "s": "Euronews",
    "t": "Fuel prices: filling up in Spain can save over €30 for Portuguese",
    "u": "https://www.euronews.com/2026/12/29/fuel-prices-filling-up-in-spain-can-save-over-30-for-portuguese",
-   "k": "주유 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
+   "k": "유류 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -90,7 +96,7 @@
    "s": "SCMP",
    "t": "How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?",
    "u": "https://www.scmp.com/economy/global-economy/article/3379650/how-exposed-are-chinas-trade-energy-and-mineral-ties-cuba-after-us-strikes",
-   "k": "미국의 제재 이후 중국의 쿠바와의 무역, 에너지 및 광물 교류는 얼마나 취약해졌나요?"
+   "k": "미국의 제재 이후 중국의 쿠바와의 무역, 에너지 및 광물 교류는 얼마나 취약해졌는가?"
   },
   {
    "s": "Economic Times",
@@ -108,19 +114,19 @@
    "s": "CNN",
    "t": "Strikes give us ‘hope’: Fidel Castro’s exiled daughter says",
    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcEk1U05LYVZtdkJEY1ZXUGpKeFNpVEtidF83dWdSZ2xFQWJNRkhJSmUwTVVsaEsyNUpONFdoUF9OMkNwZldOQlViRTVRN0VpeHAzZkpXVDR3dS1wTGVxUE9sckdkaDc5ZkN1dFpzWFYwS2xLanR5Z0xzQ0kzbktraVl1ck1Uc2QxSVVjUmNLREVaUTVhbFpMMXpPUlVlNkJvd3FuQjFiY0RqTFpkcy1hbHRnNEtBTVQ1bEloTjJvYVU?oc=5",
-   "k": "파업이 우리에게 '희망'을 줍니다. 피델 카스트로의 망명한 딸이 말합니다."
+   "k": "파업이 우리에게 '희망'을 줍니다: 피델 카스트로의 망명한 딸이 말합니다"
   },
   {
    "s": "BBC",
    "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "k": "트럼프, AI 칩 수출을 엄격히 제한하는 법안에 서명하지 않겠다고 밝혀"
+   "k": "트럼프, AI 칩 수출에 엄격한 제한을 두는 법안에 서명하지 않겠다고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
    "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말해"
   },
   {
    "s": "CNBC",
@@ -129,28 +135,34 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
+   "s": "Guardian",
+   "t": "As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee",
+   "k": "80세가 된 지금, 저는 제 세대에 대해 절망감을 느낍니다. 하지만 저는 다음 세대에 대한 진정한 희망을 갖고 있습니다 | 폴리 토인비"
+  },
+  {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "TASS",
-   "t": "Roscosmos increases share of revenue from civilian products to 25%",
-   "u": "https://tass.com/science/2242657",
-   "k": "로스코스모스, 민간 제품 매출 비중 25%로 확대"
+   "t": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry",
+   "u": "https://tass.com/defense/2242667",
+   "k": "우주 기술, AI가 러시아 무인 체계 부대에 통합됨 — 국방부"
   },
   {
    "s": "Al Jazeera",
    "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
    "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
+   "k": "영국 규제 당국, 소비자에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
   },
   {
    "s": "CNA",
@@ -169,18 +181,6 @@
    "t": "Trump tensions, economy loom large as Brazil's Lula begins fourth term",
    "u": "https://www.bangkokpost.com/business/general/3379617/trump-tensions-economy-loom-large-as-brazils-lula-begins-fourth-term",
    "k": "브라질의 룰라 대통령이 네 번째 임기를 시작하면서 트럼프와의 긴장과 경제 문제가 크게 부각"
-  },
-  {
-   "s": "Euronews",
-   "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
-   "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
-   "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Winners and losers of Milei’s economic model in 2026",
-   "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
-   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
   }
  ]
 }
