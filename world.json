@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:08+09:00",
+ "updated": "2026-12-29T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,8 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+   "t": "Treasury yields rise as investors await Fed Minutes",
+   "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "k": "연준 의사록을 기다리는 투자자들로 인해 국채 수익률 상승"
   },
   {
    "s": "CNBC",
@@ -52,22 +53,26 @@
   {
    "s": "Arab News",
    "t": "Jeddah banks on airport expansion, coastal projects to attract investment: JLL",
-   "u": "https://www.arabnews.com/business/jeddah-banks-on-airport-expansion-coastal-projects-to-attract-investment-jll-3018054"
+   "u": "https://www.arabnews.com/business/jeddah-banks-on-airport-expansion-coastal-projects-to-attract-investment-jll-3018054",
+   "k": "제다, 공항 확장 및 해안 프로젝트에 힘입어 투자 유치: JLL"
   },
   {
    "s": "CNA",
    "t": "Standard Chartered restores online, mobile banking after month's second outage",
-   "u": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811"
+   "u": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
+   "k": "스탠다드차타드, 한 달 만에 두 번째로 발생한 서비스 중단 사태 이후 온라인·모바일 뱅킹 서비스 복구"
   },
   {
    "s": "Straits Times",
    "t": "ST Headstart: Decoding stock market jargon",
-   "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon"
+   "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon",
+   "k": "ST 헤드스타트: 주식 시장 용어 해독하기"
   },
   {
    "s": "Bangkok Post",
    "t": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-   "u": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern"
+   "u": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
+   "k": "호르무즈 해협 유조선 공격으로 공급 우려가 다시 고조되면서 유가 상승"
   },
   {
    "s": "Euronews",
@@ -90,7 +95,8 @@
   {
    "s": "Economic Times",
    "t": "Rs 50L in 10 yrs: Can I do this SIPs, stocks, ETFs?",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/im-21-can-i-build-rs-50-lakh-corpus-in-10-years-with-sips-stocks-gold-and-silver-etfs/articleshow/137133322.cms"
+   "u": "https://economictimes.indiatimes.com/wealth/invest/im-21-can-i-build-rs-50-lakh-corpus-in-10-years-with-sips-stocks-gold-and-silver-etfs/articleshow/137133322.cms",
+   "k": "10년 만에 500만 루피: SIP, 주식, ETF로 가능할까요?"
   },
   {
    "s": "CNN",
@@ -100,9 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "Former Deputy Secretary of State under President Biden weighs in on US strikes on Cuba",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcTU2MzgwSVBNX0lMRWljQmMtMzVJaFAzTndYd0tlM1lYQ0hzVW9VYnNtQ0VLVm5YSk4ybHNOS1BveVozWTV2b0FRVktaU3IwZXd5NEFLbklVeGstODRJZkJ5dTkyT0drX2FIaWtLdUpaWTdJV0FTTm5FRzlJLUJtQmlIY3lPdTJNXzNZRVZaVmtobmRfSG02V1NrV1NVUzhZRmsxQWZRVDRmWXdPYmgwRkdzY0RGUHJMTm9PVHp3Y01vM1VWN0RBdXdOdS13dTRjUDQ5TA?oc=5",
-   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공습에 대해 의견을 밝혔습니다."
+   "t": "Strikes give us ‘hope’: Fidel Castro’s exiled daughter says",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcEk1U05LYVZtdkJEY1ZXUGpKeFNpVEtidF83dWdSZ2xFQWJNRkhJSmUwTVVsaEsyNUpONFdoUF9OMkNwZldOQlViRTVRN0VpeHAzZkpXVDR3dS1wTGVxUE9sckdkaDc5ZkN1dFpzWFYwS2xLanR5Z0xzQ0kzbktraVl1ck1Uc2QxSVVjUmNLREVaUTVhbFpMMXpPUlVlNkJvd3FuQjFiY0RqTFpkcy1hbHRnNEtBTVQ1bEloTjJvYVU?oc=5",
+   "k": "파업이 우리에게 '희망'을 줍니다. 피델 카스트로의 망명한 딸이 말합니다."
   },
   {
    "s": "BBC",
@@ -112,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-   "u": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-   "k": "항공기 연료 부족 사태부터 AI 열풍까지: 글로벌 시장에서 한 해를 정의한 8가지 차트"
+   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
   },
   {
    "s": "CNBC",
