@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T08:38+09:00",
+ "updated": "2026-12-29T09:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Why Cuba cut diplomatic ties with US",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlBoU1BjQUFEVk9vT1prMDExNUFqeTJxNDFMbTZnUUs0RDRRa1Q5ZXlpanp5OTlFUENRUmpHRkZUZmQ0UHlGUFk0NzFvVXlNMVRvWnZvMXdFS05vZkFVWnpjaUd5enl0cDNsdXA0SXpTOHhoWC0zZ3FQaW00VlBQNFAxQmhBM1Roc1ZqMFl0WFQ?oc=5",
-   "k": "쿠바가 미국과의 외교 관계를 단절한 이유"
+   "t": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlvbUthTm5TQng2TnFFWERIeTRNNVVKT1R0a2RtQ1cyMHNuWU5KeVBqNlJWclFfN3pLZEpOLVJxRTl0SWlCZFp5YUlzWXFEbUstSmZ4cGU2Y3hWYkFqd3k0aUtuanhwMGJObmRadGczVW9IMEtnRmw3ekRySHdfYWVsaw?oc=5",
+   "k": "민주당, 쿠바 공격 이후 트럼프의 해외 군사력 억제 서약"
   },
   {
    "s": "BBC",
@@ -45,10 +45,10 @@
    "k": "슬로바키아의 피코 총리와 푸틴 대통령, 모스크바에서 우크라이나 및 에너지 공급 문제 논의"
   },
   {
-   "s": "Al Jazeera",
-   "t": "US markets dip amid geopolitical tensions and Cuba military strike",
-   "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
-   "k": "지정학적 긴장과 쿠바 군사 공격으로 미국 시장 하락"
+   "s": "TASS",
+   "t": "Romania to allocate 60 million euros for purchase of weapons for Ukraine from US",
+   "u": "https://tass.com/world/2242537",
+   "k": "루마니아, 우크라이나를 위한 무기 구매에 6천만 유로 배정"
   },
   {
    "s": "Arab News",
@@ -59,7 +59,8 @@
   {
    "s": "CNA",
    "t": "US judge closes Musk, Tesla fund created through SEC settlement",
-   "u": "https://www.channelnewsasia.com/business/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-6740391"
+   "u": "https://www.channelnewsasia.com/business/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-6740391",
+   "k": "미국 판사, SEC 합의를 통해 설립된 머스크, 테슬라 기금 폐쇄"
   },
   {
    "s": "Straits Times",
@@ -69,9 +70,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Fossil fuels here to stay: Chaiwat",
-   "u": "https://www.bangkokpost.com/business/general/3379463/fossil-fuels-here-to-stay-chaiwat",
-   "k": "화석 연료는 계속 사용될 것: 차이왓"
+   "t": "Bruised wings",
+   "u": "https://www.bangkokpost.com/business/general/3379598/bruised-wings",
+   "k": "멍든 날개"
   },
   {
    "s": "Euronews",
@@ -87,9 +88,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue",
-   "u": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue",
-   "k": "우칭의 2027년 과제: 정부의 구제 조치 후 중국 주식 시장의 안정 유지"
+   "t": "Hong Kong jewellery tycoon’s wife unloads Regalia Bay property at 15% loss",
+   "u": "https://www.scmp.com/business/article/3379578/hong-kong-jewellery-tycoons-wife-unloads-regalia-bay-property-15-cent-loss",
+   "k": "홍콩 주얼리 재벌의 아내, 15% 손해를 감수하고 레갈리아 베이 부동산 매각"
   },
   {
    "s": "Economic Times",
@@ -99,9 +100,9 @@
   },
   {
    "s": "CNN",
-   "t": "Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWYwNG1icV9acHNpZ0I4X05RemdaZDZtT2MySUR2bjBXVS1uWG84NVBZOXJCZ2xkRnh2YzdiMTVJRmtJakxjT3ZRRUNKYWxuV1E3OUFIelo5aXBIZkpNcjNSR0o1UE56c0RkaDZxeFZkMjZOSjY5VERQMmpSWEt5TjZjSnN2b3FhR1dlSHlhNUJJRHdUc3FfYmhqZDdGRGMzbVZBamoyNkdTRDJna2M2cm4xSlJGQ04zWlAzU2t2N25BMUhWckdB?oc=5",
-   "k": "쿠바, 미국과의 외교 관계 단절 및 외교관 추방, 송환 항공편 운항 중단"
+   "t": "Why Cuba cut diplomatic ties with US",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlBoU1BjQUFEVk9vT1prMDExNUFqeTJxNDFMbTZnUUs0RDRRa1Q5ZXlpanp5OTlFUENRUmpHRkZUZmQ0UHlGUFk0NzFvVXlNMVRvWnZvMXdFS05vZkFVWnpjaUd5enl0cDNsdXA0SXpTOHhoWC0zZ3FQaW00VlBQNFAxQmhBM1Roc1ZqMFl0WFQ?oc=5",
+   "k": "쿠바가 미국과의 외교 관계를 단절한 이유"
   },
   {
    "s": "BBC",
@@ -153,8 +154,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Economic recovery picking up pace",
-   "u": "https://www.bangkokpost.com/business/general/3379478/economic-recovery-picking-up-pace"
+   "t": "Ex-refinery price controversy",
+   "u": "https://www.bangkokpost.com/business/general/3379601/exrefinery-price-controversy",
+   "k": "정제 후 가격 논란"
   },
   {
    "s": "Euronews",
@@ -170,9 +172,9 @@
   },
   {
    "s": "SCMP",
-   "t": "From family businesses to AI start-ups, Hong Kong’s women entrepreneurs forge new paths",
-   "u": "https://www.scmp.com/presented/business/topics/golden-bauhinia-women-entrepreneurs/article/3377677/family-businesses-ai-start-ups-hong-kongs-women-entrepreneurs-forge-new-paths",
-   "k": "가족 기업부터 AI 스타트업까지, 홍콩의 여성 기업가들이 새로운 길을 개척합니다"
+   "t": "Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue",
+   "u": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue",
+   "k": "우칭의 2027년 과제: 정부의 구제 조치 후 중국 주식 시장의 안정 유지"
   },
   {
    "s": "Economic Times",
