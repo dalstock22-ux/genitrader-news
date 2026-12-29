@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-29T19:40+09:00",
+ "updated": "2026-12-29T20:08+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "How Siba Mtongana became a pioneer in the South African culinary industry",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFhCOE80VGVDLXpwZUZ0Nl91MWhPV1pDSk1sMGJWYV9mY1NucHhaeXBuaVFvM3ZNM3N3OWdwNVB1eGVYSmxDLUwzU3c5LWJhN2FFU0F3bzBQRlRmR2pzNFRlTmlRZlZKc3hSd3BENV96aHZMdTRGR1c5bHlSQmFGWVNEZjhsNjFaR2VsSHRtaEE5bGVDRUtYak9UYW9oeGkzMVN5a25fN0pKZktCQk1B?oc=5",
+   "k": "시바 므통가나가 남아프리카 요리 업계의 선구자가 된 방법"
+  },
   {
    "s": "CNN",
    "t": "The future of data centers is tiny",
@@ -18,19 +24,13 @@
    "s": "CNBC",
    "t": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
    "u": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-   "k": "미국의 쿠바 공격으로 항공편 운항이 중단되었습니다. 여행자 보험의 보장 범위"
+   "k": "미국의 쿠바 공습으로 항공편 운항이 차질을 빚었습니다. 여행자 보험이 보장할 수 있는 사항"
   },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
-  },
-  {
-   "s": "Guardian",
-   "t": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-   "u": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-   "k": "영국 채용 기업 Reed의 사장은 AI가 영국의 일자리를 '잠식'하고 있다고 말합니다."
   },
   {
    "s": "MarketWatch",
@@ -46,15 +46,15 @@
   },
   {
    "s": "TASS",
-   "t": "Press review: US actions on Cuba raise questions as West faces a deep socioeconomic crisis",
-   "u": "https://tass.com/pressreview/2242639",
-   "k": "언론 동향: 서방이 심각한 사회경제적 위기에 직면한 가운데 쿠바에 대한 미국의 조치가 의문을 제기하다"
+   "t": "Russian savings market to grow by 10% in 2027 — experts",
+   "u": "https://tass.com/economy/2242775",
+   "k": "러시아 저축 시장, 2027년 10% 성장 전망 — 전문가 의견"
   },
   {
    "s": "Al Jazeera",
    "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
    "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "카타르 가스 운반선, 호르무즈 해협에서 미확인 물체에 피격"
+   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
   },
   {
    "s": "Arab News",
@@ -66,25 +66,25 @@
    "s": "CNA",
    "t": "Dollar pauses after rally as investors take Cuba strike in stride",
    "u": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486",
-   "k": "투자자들이 쿠바 공격을 가볍게 받아들이면서 달러가 상승세 이후 잠시 주춤"
+   "k": "투자자들이 쿠바 공격을 가볍게 받아들이면서 달러가 상승 후 일시 정체"
   },
   {
    "s": "Straits Times",
-   "t": "ST Headstart: Decoding stock market jargon",
-   "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon",
-   "k": "ST 헤드스타트: 주식 시장 용어 해독하기"
+   "t": "Seatrium secures $3b contract for Mexico’s Amigo LNG project",
+   "u": "https://www.straitstimes.com/business/companies-markets/seatrium-secures-3b-contract-for-mexicos-amigo-lng-project",
+   "k": "Seatrium, 멕시코 Amigo LNG 프로젝트를 위한 30억 달러 규모의 계약 체결"
   },
   {
    "s": "Bangkok Post",
-   "t": "Thailand posts record $7.5 billion November deficit, central bank says",
-   "u": "https://www.bangkokpost.com/business/general/3379655/thailand-posts-record-75-billion-november-deficit-central-bank-says",
-   "k": "태국 중앙은행, 11월 무역수지 적자 75억 달러로 사상 최대치 기록했다고 발표"
+   "t": "Cabinet retains 1-3% inflation target for 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379653/cabinet-retains-13-inflation-target-for-2027",
+   "k": "내각, 2027년 인플레이션 목표치를 1~3%로 유지"
   },
   {
    "s": "Euronews",
-   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
-   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
-   "k": "스페인에서 주유하면 포르투갈 운전자들은 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
+   "t": "Portuguese motorists can save over €30 by refuelling across the border in Spain",
+   "u": "https://www.euronews.com/2026/12/29/portuguese-motorists-can-save-over-30-by-refuelling-across-the-border-in-spain",
+   "k": "포르투갈의 운전자는 국경을 넘어 스페인에서 주유하면 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -94,9 +94,9 @@
   },
   {
    "s": "SCMP",
-   "t": "How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?",
-   "u": "https://www.scmp.com/economy/global-economy/article/3379650/how-exposed-are-chinas-trade-energy-and-mineral-ties-cuba-after-us-strikes",
-   "k": "미국의 제재 이후 중국의 쿠바와의 무역, 에너지 및 광물 교류는 얼마나 취약해졌는가?"
+   "t": "Hong Kong home prices fall for second straight month in November as rents hit record high",
+   "u": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
+   "k": "홍콩 주택 가격, 11월에 2개월 연속 하락. 임대료는 사상 최고치 기록"
   },
   {
    "s": "Economic Times",
@@ -114,25 +114,19 @@
    "s": "BBC",
    "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "k": "트럼프, AI 칩 수출에 엄격한 제한을 두는 법안에 서명하지 않겠다고 밝혀"
+   "k": "트럼프, AI 칩 수출을 엄격히 제한하는 법안에 서명하지 않겠다고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
    "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말해"
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말함"
   },
   {
    "s": "CNBC",
    "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
-  },
-  {
-   "s": "Guardian",
-   "t": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
-   "k": "구글 장난꾸러기들이 관광객들을 속여 맨체스터의 '웅덩이'를 방문하게 만들다"
   },
   {
    "s": "MarketWatch",
@@ -144,25 +138,25 @@
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "TASS",
-   "t": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
-   "u": "https://tass.com/economy/2242737",
-   "k": "로스테크, 3년 내 수입 대체 SJ-100 42대 첫 물량 공급 예정"
+   "t": "Ukraine’s drone tech development has slowed — expert",
+   "u": "https://tass.com/defense/2242767",
+   "k": "우크라이나의 드론 기술 개발이 둔화되었다고 말하는 전문가"
   },
   {
    "s": "Al Jazeera",
    "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
    "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "k": "영국 규제 당국, 소비자에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
+   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
   },
   {
    "s": "Arab News",
    "t": "Jeddah banks on airport expansion, coastal projects to attract investment: JLL",
    "u": "https://www.arabnews.com/business/jeddah-banks-on-airport-expansion-coastal-projects-to-attract-investment-jll-3018054",
-   "k": "제다, 투자 유치를 위해 공항 확장 및 해안 프로젝트에 의존: JLL"
+   "k": "제다, 공항 확장 및 해안 프로젝트에 힘입어 투자 유치: JLL"
   },
   {
    "s": "CNA",
@@ -172,15 +166,21 @@
   },
   {
    "s": "Straits Times",
-   "t": "Maybank breach raises bigger questions about Singapore banks’ cyberdefences",
-   "u": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
-   "k": "메이뱅크 침해 사건으로 싱가포르 은행의 사이버 방어에 대한 더 큰 의문 제기"
+   "t": "ST Headstart: Decoding stock market jargon",
+   "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon",
+   "k": "ST 헤드스타트: 주식 시장 용어 해독하기"
   },
   {
    "s": "Bangkok Post",
-   "t": "NBTC renews attempt to recruit secretary-general",
-   "u": "https://www.bangkokpost.com/business/general/3379650/nbtc-renews-attempt-to-recruit-secretarygeneral",
-   "k": "NBTC, 사무총장 채용 시도 재개"
+   "t": "Thailand posts record $7.5 billion November deficit, central bank says",
+   "u": "https://www.bangkokpost.com/business/general/3379655/thailand-posts-record-75-billion-november-deficit-central-bank-says",
+   "k": "태국 중앙은행, 11월 무역적자 75억 달러로 사상 최대치 기록했다고 밝혀"
+  },
+  {
+   "s": "Euronews",
+   "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
+   "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
+   "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
   }
  ]
 }
