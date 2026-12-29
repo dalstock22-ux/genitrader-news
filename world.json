@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T09:08+09:00",
+ "updated": "2026-12-29T09:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlvbUthTm5TQng2TnFFWERIeTRNNVVKT1R0a2RtQ1cyMHNuWU5KeVBqNlJWclFfN3pLZEpOLVJxRTl0SWlCZFp5YUlzWXFEbUstSmZ4cGU2Y3hWYkFqd3k0aUtuanhwMGJObmRadGczVW9IMEtnRmw3ekRySHdfYWVsaw?oc=5",
-   "k": "민주당, 쿠바 공격 이후 트럼프의 해외 군사력 억제 서약"
+   "t": "Voice of America, gutted by Trump, recalls reporters to cover the US strikes in Cuba",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkdqeVg2bVRxbDlJdmRRdHRvR3pJTGI0NDc5OVdQaFhzOFM0YkNSNHJxUDNXMWh2ZHRCeEx3R1VQRlk4ZlBWaEVDcjJGeFFxd3JBM3JVOEw4SW9DT05HQk5XN2dfY2dJWXdZVmhOdFlmNDFpd1pwSmVTcXdjUnJVNjE1d2dwN08zaU81b21B?oc=5",
+   "k": "트럼프 전 대통령에 의해 심각한 타격을 입은 '보이스 오브 아메리카'가 쿠바에 대한 미국의 공습을 취재하기 위해 기자들을 소집했습니다."
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말하다"
+   "t": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "u": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "k": "이란 전쟁은 암호화폐를 시험대에 올렸습니다. 두바이와 비트코인의 성적은 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -58,9 +58,9 @@
   },
   {
    "s": "CNA",
-   "t": "US judge closes Musk, Tesla fund created through SEC settlement",
-   "u": "https://www.channelnewsasia.com/business/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-6740391",
-   "k": "미국 판사, SEC 합의를 통해 설립된 머스크, 테슬라 기금 폐쇄"
+   "t": "UK watchdog tells consumers not to share bank details with AI agents",
+   "u": "https://www.channelnewsasia.com/business/uk-watchdog-tells-consumers-not-share-bank-details-ai-agents-6740431",
+   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 정보를 공유하지 말라고 당부"
   },
   {
    "s": "Straits Times",
@@ -70,9 +70,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Bruised wings",
-   "u": "https://www.bangkokpost.com/business/general/3379598/bruised-wings",
-   "k": "멍든 날개"
+   "t": "Ramen eateries set to thrive amid growing competition",
+   "u": "https://www.bangkokpost.com/business/general/3379568/ramen-eateries-set-to-thrive-amid-growing-competition",
+   "k": "경쟁이 치열해지는 가운데 호황을 누릴 라멘 식당"
   },
   {
    "s": "Euronews",
@@ -100,9 +100,15 @@
   },
   {
    "s": "CNN",
-   "t": "Why Cuba cut diplomatic ties with US",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlBoU1BjQUFEVk9vT1prMDExNUFqeTJxNDFMbTZnUUs0RDRRa1Q5ZXlpanp5OTlFUENRUmpHRkZUZmQ0UHlGUFk0NzFvVXlNMVRvWnZvMXdFS05vZkFVWnpjaUd5enl0cDNsdXA0SXpTOHhoWC0zZ3FQaW00VlBQNFAxQmhBM1Roc1ZqMFl0WFQ?oc=5",
-   "k": "쿠바가 미국과의 외교 관계를 단절한 이유"
+   "t": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlvbUthTm5TQng2TnFFWERIeTRNNVVKT1R0a2RtQ1cyMHNuWU5KeVBqNlJWclFfN3pLZEpOLVJxRTl0SWlCZFp5YUlzWXFEbUstSmZ4cGU2Y3hWYkFqd3k0aUtuanhwMGJObmRadGczVW9IMEtnRmw3ekRySHdfYWVsaw?oc=5",
+   "k": "민주당, 쿠바 공격 이후 트럼프의 해외 군사력 억제 서약"
+  },
+  {
+   "s": "CNN",
+   "t": "Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWYwNG1icV9acHNpZ0I4X05RemdaZDZtT2MySUR2bjBXVS1uWG84NVBZOXJCZ2xkRnh2YzdiMTVJRmtJakxjT3ZRRUNKYWxuV1E3OUFIelo5aXBIZkpNcjNSR0o1UE56c0RkaDZxeFZkMjZOSjY5VERQMmpSWEt5TjZjSnN2b3FhR1dlSHlhNUJJRHdUc3FfYmhqZDdGRGMzbVZBamoyNkdTRDJna2M2cm4xSlJGQ04zWlAzU2t2N25BMUhWckdB?oc=5",
+   "k": "쿠바, 미국과의 외교 관계 단절 및 외교관 추방, 송환 항공편 운항 중단"
   },
   {
    "s": "BBC",
@@ -112,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-   "u": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-   "k": "미국 투자자들, 인도에서 규제 관련 손실을 입은 후 국내 예측 시장에 대한 투자를 두 배로 늘림"
+   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말하다"
   },
   {
    "s": "CNBC",
@@ -142,9 +148,9 @@
   },
   {
    "s": "CNA",
-   "t": "AI enrichment classes for children are gaining popularity in Singapore. But is there a need to start young?",
-   "u": "https://www.channelnewsasia.com/singapore/ai-enrichment-class-children-popularity-young-age-6730316",
-   "k": "싱가포르에서 어린이들을 위한 AI 심화 수업이 인기를 끌고 있습니다. 하지만 어릴 때부터 시작할 필요가 있을까요?"
+   "t": "US judge closes Musk, Tesla fund created through SEC settlement",
+   "u": "https://www.channelnewsasia.com/business/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-6740391",
+   "k": "미국 판사, SEC 합의를 통해 설립된 머스크, 테슬라 기금 폐쇄"
   },
   {
    "s": "Straits Times",
@@ -154,9 +160,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Ex-refinery price controversy",
-   "u": "https://www.bangkokpost.com/business/general/3379601/exrefinery-price-controversy",
-   "k": "정제 후 가격 논란"
+   "t": "Egat to stabilise South's electricity supply",
+   "u": "https://www.bangkokpost.com/business/general/3379535/egat-to-stabilise-souths-electricity-supply",
+   "k": "Egat, 남부 지역 전력 공급 안정화 추진"
   },
   {
    "s": "Euronews",
@@ -175,12 +181,6 @@
    "t": "Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue",
    "u": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue",
    "k": "우칭의 2027년 과제: 정부의 구제 조치 후 중국 주식 시장의 안정 유지"
-  },
-  {
-   "s": "Economic Times",
-   "t": "NBFCs lean more on banks for funding",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/nbfcs-lean-more-on-banks-for-funding/articleshow/137120454.cms",
-   "k": "NBFC는 자금 조달을 위해 은행에 더 의존합니다."
   }
  ]
 }
