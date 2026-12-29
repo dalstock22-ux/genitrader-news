@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:02:52+09:00",
+  "updated": "2026-12-29T16:08:12+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229135800002",
+      "published": "2026-12-29T15:53:29+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229040051008",
+      "published": "2026-12-29T15:52:09+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "장특공제 축소에 종부세 강화…2027년 말 주택 매도 분수령",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612086790i",
+      "published": "2026-12-29T15:28:44+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "퇴직 후 10년, 새 출발보다 경력 살리는 '옆 칸'에 답 있다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612298117i",
+      "published": "2026-12-29T15:27:47+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"月 기름값 1만원 들었는데\"…'오토바이 천국'의 놀라운 변신",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612297967i",
+      "published": "2026-12-29T14:46:33+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "한국 남성에 푹 빠진 日 여성 그렇게 많다면서…뜻밖의 결과",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612298242i",
+      "published": "2026-12-29T12:54:50+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "국고채 금리 일제히 상승…3년물 장중 연 3.506%",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122860626",
       "published": "2026-12-28T15:54:18+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "인천 계양역서 서울 홍대까지 29분…연장 노선 뚫린다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612285979i",
-      "published": "2026-12-28T15:52:26+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[마감시황] 전운 감도는 미중...코스피, 5100선 턱걸이 마감",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612274405i",
-      "published": "2026-12-28T15:52:23+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "쿠바에서 떠오르는 카스트로 후계자는 누구?",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612285933i",
-      "published": "2026-12-28T14:53:24+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프, \"中·러 아닌 연준이 美 최대의 적\" 맹비난",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612285859i",
-      "published": "2026-12-28T14:46:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"1월은 비수기? 다 옛말\"…새해 첫 달부터 1만6000가구 쏟아진다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612285610i",
-      "published": "2026-12-28T14:41:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "세금과 금리가 끌어내린 집값…'똘똘한 한 채'도 내다판다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120983911",
-      "published": "2026-12-28T13:59:00+09:00"
     }
   ]
 }
