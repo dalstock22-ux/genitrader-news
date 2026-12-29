@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:38+09:00",
+ "updated": "2026-12-30T08:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -99,15 +99,21 @@
   },
   {
    "s": "SCMP",
-   "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO 추진 예정: 소식통"
+   "t": "How hedge funds and quant firms may fuel Hong Kong’s 2-speed office recovery in 2027",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379684/how-hedge-funds-and-quant-firms-may-fuel-hong-kongs-two-speed-office-recovery-2027",
+   "k": "헤지펀드 및 퀀트 기업이 2027년 홍콩의 이중 속도(2-speed) 사무실 회복을 촉진할 수 있는 방법"
   },
   {
    "s": "Economic Times",
    "t": "A trade-up for India’s exporters, but there’s a catch",
    "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms",
    "k": "인도 수출업체에 유리한 조건이지만, 한 가지 문제가 있습니다."
+  },
+  {
+   "s": "CNN",
+   "t": "Their county signed an NDA. Then a giant data center rose next door",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3RpZjZPaGZDWUNaV0hTaUROcEc1MldvUlZQamNNLU1IZnVJVUxGa3J3RFZBNFJmT0hwaTFIeTVIcFFnbGtRRFpWVldvdnVrR2FRZUJmazNvNm9BeVdLZE5DSFNvRW5TNTFJeWI4Nzc0N3AyUk54NTdnS05hN05scmNDdEk1RkIyTmxfY3h0UmxudnJBTm1kT2pLUE5xNFZ5?oc=5",
+   "k": "그들의 카운티는 비밀유지계약(NDA)에 서명했습니다. 그런데 바로 옆에 거대한 데이터 센터가 들어섰습니다."
   },
   {
    "s": "CNN",
@@ -174,12 +180,6 @@
    "t": "Otop fair sales hit B900m",
    "u": "https://www.bangkokpost.com/business/general/3379909/otop-fair-sales-hit-b900m",
    "k": "OTOP 박람회 매출액 9억 바트 달성"
-  },
-  {
-   "s": "Euronews",
-   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
-   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
-   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   }
  ]
 }
