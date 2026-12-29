@@ -1,18 +1,7 @@
 {
- "updated": "2026-12-30T08:29+09:00",
+ "updated": "2026-12-30T08:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
-  },
   {
    "s": "BBC",
    "t": "Discount retailer Poundstretcher on brink of administration",
@@ -108,17 +97,6 @@
    "k": "인도 수출업체에 유리한 조건이지만, 한 가지 문제가 있습니다."
   },
   {
-   "s": "CNN",
-   "t": "- CNN",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "The future of data centers is tiny",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
-   "k": "데이터 센터의 미래는 작습니다."
-  },
-  {
    "s": "BBC",
    "t": "'I'm not a size 10!' - Your rights to return Christmas presents",
    "u": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
@@ -177,6 +155,29 @@
    "t": "Otop fair sales hit B900m",
    "u": "https://www.bangkokpost.com/business/general/3379909/otop-fair-sales-hit-b900m",
    "k": "OTOP 박람회 매출액 9억 바트 달성"
+  },
+  {
+   "s": "Euronews",
+   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
+   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
+   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Mercuria set to bring first oil imports to Argentina since 2018",
+   "u": "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml",
+   "k": "머큐리아, 2018년 이후 아르헨티나에 최초로 석유 수입 예정"
+  },
+  {
+   "s": "SCMP",
+   "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
+   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO 추진 예정: 소식통"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Hacking a bank with AI costs just $30",
+   "u": "https://economictimes.indiatimes.com/world/us/hacking-a-bank-with-ai-can-now-cost-less-than-a-takeout-dinner-what-that-means-for-your-accounts/articleshow/137146693.cms"
   }
  ]
 }
