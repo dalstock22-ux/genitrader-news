@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T11:20+09:00",
+ "updated": "2026-12-29T11:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Voice of America, gutted by Trump, recalls reporters to cover the US strikes in Cuba",
    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkdqeVg2bVRxbDlJdmRRdHRvR3pJTGI0NDc5OVdQaFhzOFM0YkNSNHJxUDNXMWh2ZHRCeEx3R1VQRlk4ZlBWaEVDcjJGeFFxd3JBM3JVOEw4SW9DT05HQk5XN2dfY2dJWXdZVmhOdFlmNDFpd1pwSmVTcXdjUnJVNjE1d2dwN08zaU81b21B?oc=5",
-   "k": "트럼프 전 대통령에 의해 심각한 타격을 입은 '보이스 오브 아메리카'가 쿠바에 대한 미국의 공습을 취재하기 위해 기자들을 소집했습니다."
+   "k": "트럼프 전 대통령에 의해 예산이 대폭 삭감된 미국의 소리(Voice of America)가 쿠바에 대한 미국 정부의 공격을 취재하기 위해 기자들을 소집했습니다."
   },
   {
    "s": "BBC",
@@ -24,13 +24,19 @@
    "s": "CNBC",
    "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
    "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "k": "미국, 공격 이후 민간 항공편에 쿠바 영공 폐쇄"
+   "k": "미국, 공격 이후 쿠바 영공을 상업 항공편에 폐쇄"
   },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
+  },
+  {
+   "s": "Guardian",
+   "t": "London has had biggest exodus of residents among global capitals, says OECD",
+   "u": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+   "k": "OECD, \"런던이 세계 주요 수도 중 주민 유출이 가장 많다\"고 밝혀"
   },
   {
    "s": "MarketWatch",
@@ -48,7 +54,7 @@
    "s": "TASS",
    "t": "Romania to allocate 60 million euros for purchase of weapons for Ukraine from US",
    "u": "https://tass.com/world/2242537",
-   "k": "루마니아, 우크라이나를 위한 무기 구매에 6천만 유로 배정"
+   "k": "루마니아, 우크라이나를 위한 미국산 무기 구매에 6천만 유로 배정"
   },
   {
    "s": "Arab News",
@@ -60,7 +66,7 @@
    "s": "CNA",
    "t": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
    "u": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536",
-   "k": "앤트 그룹이 설립한 AI 기업 RobbyAnt, 투자 유치 라운드에서 8억 4천만 달러 조달"
+   "k": "앤트 그룹이 설립한 AI 기업 로비앤트, 투자 유치 라운드에서 8억 4천만 달러 조달"
   },
   {
    "s": "Straits Times",
@@ -78,25 +84,25 @@
    "s": "Euronews",
    "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
    "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
-   "k": "무디스, 아제르바이잔의 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
+   "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Mercuria set to bring first oil imports to Argentina since 2018",
    "u": "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml",
-   "k": "Mercuria, 2018년 이후 아르헨티나에 첫 석유 수입 예정"
+   "k": "머큐리아, 2018년 이후 아르헨티나에 최초로 석유 수입 예정"
   },
   {
    "s": "SCMP",
-   "t": "China’s pension-themed FOFs face a wave of liquidations amid record fund closures",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379559/chinas-pension-themed-fofs-face-wave-liquidations-amid-record-fund-closures",
-   "k": "중국의 연금 테마 FOF, 사상 최대 규모의 펀드 폐쇄 속에서 청산 물결에 직면"
+   "t": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
+   "u": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
+   "k": "반도체 설계사 알카이드세미, 홍콩 증시 데뷔와 함께 주가 2배 상승. 쿤룬 뉴에너지 주가는 하락세"
   },
   {
    "s": "Economic Times",
    "t": "Teacher got tax notice for Rs 13L unexplained cash",
    "u": "https://economictimes.indiatimes.com/wealth/tax/teacher-gets-income-tax-notice-for-rs-13-11-lakh-unexplained-cash-she-wins-case-in-itat-chandigarh-for-this-reason/articleshow/137111283.cms",
-   "k": "교사가 출처를 밝힐 수 없는 130만 루피의 현금에 대해 세금 고지서를 받았습니다."
+   "k": "교사가 출처 불명의 현금 130만 루피에 대한 세금 고지서를 받았습니다."
   },
   {
    "s": "CNN",
@@ -108,13 +114,13 @@
    "s": "BBC",
    "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 과징금 부과"
+   "k": "싱가포르, 엔비디아 칩 스캔들로 메가스피드에 최초로 벌금 부과"
   },
   {
    "s": "CNBC",
    "t": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
    "u": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-   "k": "이란 전쟁은 암호화폐를 시험대에 올렸습니다. 두바이와 비트코인의 성적은 다음과 같습니다."
+   "k": "이란 전쟁은 암호화폐를 시험대에 올렸습니다. 두바이와 비트코인의 성과를 살펴보겠습니다."
   },
   {
    "s": "CNBC",
@@ -123,10 +129,16 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
+   "s": "Guardian",
+   "t": "Poundstretcher nears administration, putting thousands of jobs at risk",
+   "u": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+   "k": "Poundstretcher, 법정관리 직전으로 수천 명의 일자리 위기"
+  },
+  {
    "s": "MarketWatch",
    "t": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
    "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "k": "제 동생이 아버지를 모시고 살게 되었는데, 이제는 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
+   "k": "제 동생이 저희 아버지를 모시고 살게 되었는데, 이제 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -138,7 +150,7 @@
    "s": "Arab News",
    "t": "Firm dollar and Fed rate hike bets pressure gold",
    "u": "https://www.arabnews.com/business/firm-dollar-and-fed-rate-hike-bets-pressure-gold-3018094",
-   "k": "강세를 보이는 달러화와 연준의 금리 인상 전망이 금값에 압력 가함"
+   "k": "강세를 보이는 달러화와 연준의 금리 인상 전망이 금값에 압력 가해"
   },
   {
    "s": "CNA",
@@ -162,25 +174,13 @@
    "s": "Euronews",
    "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
    "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax",
-   "k": "포르투갈 연료 가격, 이번 주 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
+   "k": "포르투갈, 이번 주 유류 가격 두 차례 인상 예정. 두 번째 인상은 2027년 탄소세 도입에 따른 것"
   },
   {
    "s": "Buenos Aires Times",
    "t": "Winners and losers of Milei’s economic model in 2026",
    "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
-   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
-  },
-  {
-   "s": "SCMP",
-   "t": "Hong Kong jewellery tycoon’s wife unloads Regalia Bay property at 15% loss",
-   "u": "https://www.scmp.com/business/article/3379578/hong-kong-jewellery-tycoons-wife-unloads-regalia-bay-property-15-cent-loss",
-   "k": "홍콩 주얼리 재벌의 아내, 15% 손해를 감수하고 레갈리아 베이 부동산 매각"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Electrical equipment makers to invest $4 billion",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/electrical-equipment-makers-to-invest-4-billion-in-capacity-expansion/articleshow/137120182.cms",
-   "k": "전기 장비 제조업체, 40억 달러 투자 예정"
+   "k": "2026년 밀레이 경제 모델의 승자와 패자"
   }
  ]
 }
