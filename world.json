@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:40+09:00",
+ "updated": "2026-12-29T18:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -17,20 +17,13 @@
   {
    "s": "CNBC",
    "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말해"
+   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
   },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
-  },
-  {
-   "s": "Guardian",
-   "t": "As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee",
-   "k": "80세가 된 지금, 저는 제 세대에 대해 절망감을 느낍니다. 하지만 저는 다음 세대에 대한 진정한 희망을 갖고 있습니다 | 폴리 토인비"
   },
   {
    "s": "MarketWatch",
@@ -54,31 +47,33 @@
    "s": "Al Jazeera",
    "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
    "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "카타르 가스 운반선, 호르무즈 해협에서 미확인 물체에 피격"
+   "k": "호르무즈 해협에서 미확인 물체에 피격된 카타르 가스 운반선"
   },
   {
    "s": "Arab News",
-   "t": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-   "u": "https://www.arabnews.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3018119",
-   "k": "호르무즈 해협 유조선 공격으로 공급 우려가 다시 고조되면서 유가 상승"
+   "t": "Jeddah banks on airport expansion, coastal projects to attract investment: JLL",
+   "u": "https://www.arabnews.com/business/jeddah-banks-on-airport-expansion-coastal-projects-to-attract-investment-jll-3018054"
   },
   {
    "s": "CNA",
-   "t": "Hong Kong home prices ease for a second month in November",
-   "u": "https://www.channelnewsasia.com/business/hong-kong-home-prices-ease-second-month-in-november-6740671",
-   "k": "홍콩 주택 가격, 11월에 이어 두 달 연속 하락"
+   "t": "Standard Chartered restores online, mobile banking after month's second outage",
+   "u": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811"
   },
   {
    "s": "Straits Times",
-   "t": "Maybank breach raises bigger questions about Singapore banks’ cyberdefences",
-   "u": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
-   "k": "메이뱅크 침해 사건으로 싱가포르 은행의 사이버 방어에 대한 더 큰 의문 제기"
+   "t": "ST Headstart: Decoding stock market jargon",
+   "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Oil prices rise as Hormuz tanker attacks revive supply concern",
+   "u": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern"
   },
   {
    "s": "Euronews",
    "t": "Fuel prices: filling up in Spain can save over €30 for Portuguese",
    "u": "https://www.euronews.com/2026/12/29/fuel-prices-filling-up-in-spain-can-save-over-30-for-portuguese",
-   "k": "유류 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
+   "k": "주유 가격: 스페인에서 주유하면 포르투갈인들이 30유로 이상 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -90,25 +85,30 @@
    "s": "SCMP",
    "t": "How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?",
    "u": "https://www.scmp.com/economy/global-economy/article/3379650/how-exposed-are-chinas-trade-energy-and-mineral-ties-cuba-after-us-strikes",
-   "k": "미국의 제재 이후 중국의 쿠바와의 무역, 에너지 및 광물 교류는 얼마나 취약해졌는가?"
+   "k": "미국의 제재 이후 중국의 쿠바와의 무역, 에너지 및 광물 교류는 얼마나 취약해졌나요?"
   },
   {
    "s": "Economic Times",
-   "t": "Coca-Cola India FY26 profit falls to Rs 524 cr",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/food/coca-cola-indias-fizz-fades-as-profit-falls-to-rs-524-crore-revenue-slips-to-rs-4877-crore/articleshow/137130059.cms",
-   "k": "코카콜라 인디아, 2026 회계연도 순이익 52억 4천만 루피로 하락"
+   "t": "Rs 50L in 10 yrs: Can I do this SIPs, stocks, ETFs?",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/im-21-can-i-build-rs-50-lakh-corpus-in-10-years-with-sips-stocks-gold-and-silver-etfs/articleshow/137133322.cms"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump’s own explanations deepen confusion over Cuba next steps",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2psOE5WaWJUdHZ3X3h3TG5od2JDVXo1ZldRUmhNV0oyUWhfSUtIUEVURV8wU1BZXzJOeGJnTmY1RklGWVNhWFRqeDVNcHVhRGhoNTY5eEZhUUxDeHRxQUxrWEdRa1dqdkFEV0ltdWZ5d2JuQy1iamlGb0N1cDNwcDNiZw?oc=5",
+   "k": "트럼프 대통령의 설명이 쿠바 관련 향후 조치에 대한 혼란을 가중시키다"
   },
   {
    "s": "CNN",
    "t": "Former Deputy Secretary of State under President Biden weighs in on US strikes on Cuba",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcTU2MzgwSVBNX0lMRWljQmMtMzVJaFAzTndYd0tlM1lYQ0hzVW9VYnNtQ0VLVm5YSk4ybHNOS1BveVozWTV2b0FRVktaU3IwZXd5NEFLbklVeGstODRJZkJ5dTkyT0drX2FIaWtLdUpaWTdJV0FTTm5FRzlJLUJtQmlIY3lPdTJNXzNZRVZaVmtobmRfSG02V1NrV1NVUzhZRmsxQWZRVDRmWXdPYmgwRkdzY0RGUHJMTm9PVHp3Y01vM1VWN0RBdXdOdS13dTRjUDQ5TA?oc=5",
-   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공격에 대해 의견을 밝혔습니다."
+   "k": "바이든 대통령 정부의 전 국무부 차관이 쿠바에 대한 미국의 공습에 대해 의견을 밝혔습니다."
   },
   {
    "s": "BBC",
    "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "k": "트럼프, AI 칩 수출에 엄격한 제한을 두는 법안에 서명하지 않겠다고 밝혀"
+   "k": "트럼프, AI 칩 수출을 엄격히 제한하는 법안에 서명하지 않겠다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -123,22 +123,16 @@
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
   },
   {
-   "s": "Guardian",
-   "t": "Ukraine on track to connect most renewable energy in almost five years",
-   "u": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-   "k": "우크라이나는 거의 5년 만에 가장 많은 재생 에너지를 연결할 전망입니다."
-  },
-  {
    "s": "MarketWatch",
    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "TASS",
@@ -150,19 +144,19 @@
    "s": "Al Jazeera",
    "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
    "u": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "k": "영국 규제 당국, 소비자에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
+   "k": "영국 규제 당국, 소비자들에게 AI 에이전트와 은행 로그인 정보 공유하지 말라고 경고"
   },
   {
-   "s": "Arab News",
-   "t": "Qatari Gas Transport company confirms tanker hit in Strait of Hormuz Monday",
-   "u": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115",
-   "k": "카타르 가스 운송 회사, 월요일 호르무즈 해협에서 유조선 피격 사실 확인"
+   "s": "CNA",
+   "t": "Hong Kong home prices ease for a second month in November",
+   "u": "https://www.channelnewsasia.com/business/hong-kong-home-prices-ease-second-month-in-november-6740671",
+   "k": "홍콩 주택 가격, 11월에 이어 두 달 연속 하락"
   },
   {
    "s": "Straits Times",
-   "t": "Wealthy investors rethink portfolios as AI volatility, bond yields reshape investment strategies",
-   "u": "https://www.straitstimes.com/business/wealthy-investors-rethink-portfolios-as-ai-volatility-bond-yields-reshape-investment-strategies",
-   "k": "부유한 투자자들이 AI 변동성, 채권 수익률로 인해 투자 전략을 재구성하면서 포트폴리오를 재고하고 있습니다."
+   "t": "Maybank breach raises bigger questions about Singapore banks’ cyberdefences",
+   "u": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
+   "k": "메이뱅크 침해 사건으로 싱가포르 은행의 사이버 방어에 대한 더 큰 의문 제기"
   },
   {
    "s": "Bangkok Post",
@@ -180,7 +174,7 @@
    "s": "Buenos Aires Times",
    "t": "Winners and losers of Milei’s economic model in 2026",
    "u": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
-   "k": "2026년 밀레이 경제 모델의 승자와 패자"
+   "k": "2026년 밀레이의 경제 모델에서 승자와 패자"
   }
  ]
 }
