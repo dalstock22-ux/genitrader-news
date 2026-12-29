@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:08+09:00",
+ "updated": "2026-12-29T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -73,6 +73,12 @@
    "t": "Japanese fashion retailer Uniqlo wins back South Korean shoppers 7 years after boycott",
    "u": "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
    "k": "일본 패션 소매업체 유니클로, 불매운동 7년 만에 한국 소비자 다시 사로잡다"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Trump tensions, economy loom large as Brazil's Lula begins fourth term",
+   "u": "https://www.bangkokpost.com/business/general/3379617/trump-tensions-economy-loom-large-as-brazils-lula-begins-fourth-term",
+   "k": "브라질의 룰라 대통령이 네 번째 임기를 시작하면서 트럼프와의 긴장과 경제 문제가 크게 부각"
   },
   {
    "s": "Euronews",
@@ -153,6 +159,12 @@
    "k": "미국, 펜타곤의 중국 군수 기업 목록에서 CXMT 제외"
   },
   {
+   "s": "Bangkok Post",
+   "t": "Government moves to rein in public spending",
+   "u": "https://www.bangkokpost.com/business/general/3379571/government-moves-to-rein-in-public-spending",
+   "k": "정부, 공공 지출 억제 조치 시행"
+  },
+  {
    "s": "Euronews",
    "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
    "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax",
@@ -169,18 +181,6 @@
    "t": "China’s pension-themed FOFs face a wave of liquidations amid record fund closures",
    "u": "https://www.scmp.com/business/banking-finance/article/3379559/chinas-pension-themed-fofs-face-wave-liquidations-amid-record-fund-closures",
    "k": "중국의 연금 테마 FOF, 사상 최대 규모의 펀드 폐쇄 속에서 청산 물결에 직면"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Electrical equipment makers to invest $4 billion",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/electrical-equipment-makers-to-invest-4-billion-in-capacity-expansion/articleshow/137120182.cms",
-   "k": "전기 장비 제조업체, 40억 달러 투자 예정"
-  },
-  {
-   "s": "CNN",
-   "t": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlvbUthTm5TQng2TnFFWERIeTRNNVVKT1R0a2RtQ1cyMHNuWU5KeVBqNlJWclFfN3pLZEpOLVJxRTl0SWlCZFp5YUlzWXFEbUstSmZ4cGU2Y3hWYkFqd3k0aUtuanhwMGJObmRadGczVW9IMEtnRmw3ekRySHdfYWVsaw?oc=5",
-   "k": "민주당, 쿠바 공격 이후 트럼프의 해외 군사력 억제 서약"
   }
  ]
 }
