@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T22:40+09:00",
+ "updated": "2026-12-29T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 다른 선택지가 없다고 말합니다."
+   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
   },
   {
    "s": "BBC",
@@ -16,21 +16,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Blackstone's global co-head of real estate David Levine on what he's buying now",
-   "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-   "k": "블랙스톤의 글로벌 부동산 공동 책임자 데이비드 레빈이 현재 매수 중인 자산에 대해 이야기합니다."
+   "t": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "u": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "k": "스타벅스, 2027년 새로운 메뉴 테스트 예정으로 실적 개선 가속화"
   },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
-  },
-  {
-   "s": "Guardian",
-   "t": "People aged 65 and over projected to outnumber children in UK next year for first time",
-   "u": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-   "k": "내년에 영국에서 65세 이상 인구가 처음으로 아동 인구를 초과할 것으로 예상됩니다."
   },
   {
    "s": "MarketWatch",
@@ -46,27 +40,27 @@
   },
   {
    "s": "TASS",
-   "t": "Prices of precious metals futures growing",
-   "u": "https://tass.com/economy/2242859",
-   "k": "귀금속 선물 가격 상승"
+   "t": "Cuba’s retaliatory measures could destabilize US economy — newspaper",
+   "u": "https://tass.com/world/2242925",
+   "k": "쿠바의 보복 조치가 미국 경제를 불안정하게 할 수 있다고 신문 보도"
   },
   {
    "s": "Al Jazeera",
-   "t": "Lebanon’s second airport brings optimism over potential economic boost",
-   "u": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-   "k": "레바논의 두 번째 공항, 잠재적인 경제 성장에 대한 낙관론 불러일으켜"
+   "t": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+   "u": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+   "k": "트럼프, AI 칩 규제 거부하며 대만을 중국의 일부라고 주장: 그 이면에는 무엇이 있을까?"
   },
   {
    "s": "Arab News",
-   "t": "Saudi project helps families grow businesses",
-   "u": "https://www.arabnews.com/saudi-arabia/saudi-project-helps-families-grow-businesses-3018080",
-   "k": "사우디아라비아 프로젝트, 가족이 함께 사업을 키울 수 있도록 지원"
+   "t": "Three Dutch banks limit service due to cybersecurity threats",
+   "u": "https://www.arabnews.com/world/three-dutch-banks-limit-service-due-to-cybersecurity-threats-3018168",
+   "k": "네덜란드 은행 3곳, 사이버 보안 위협으로 인해 서비스 제한"
   },
   {
    "s": "CNA",
    "t": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
    "u": "https://www.channelnewsasia.com/east-asia/china-renew-consumer-goods-trade-in-scheme-6741486",
-   "k": "중국, 스마트폰과 가솔린 차량을 제외한 소비자 제품 보상 판매 제도 연장"
+   "k": "중국, 스마트폰과 가솔린 차량을 제외한 소비자재 보상 판매 제도 연장"
   },
   {
    "s": "Straits Times",
@@ -84,7 +78,7 @@
    "s": "Euronews",
    "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
    "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
-   "k": "스페인에서 주유하면 포르투갈 운전자들은 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
+   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   },
   {
    "s": "Buenos Aires Times",
@@ -96,13 +90,13 @@
    "s": "SCMP",
    "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
    "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO를 준비 중: 소식통"
+   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO 추진 예정: 소식통"
   },
   {
    "s": "Economic Times",
-   "t": "India not ready for comprehensive crypto regulation",
-   "u": "https://economictimes.indiatimes.com/news/economy/finance/india-not-ready-for-comprehensive-crypto-regulation-says-parliamentary-panel/articleshow/137139530.cms",
-   "k": "인도, 포괄적인 암호화폐 규제에 대한 준비 미흡"
+   "t": "Sugar stock curbs stay put for bulk users",
+   "u": "https://economictimes.indiatimes.com/news/economy/agriculture/govt-extends-sugar-stock-limits-for-bulk-consumers-till-march-31-2027/articleshow/137140555.cms",
+   "k": "대량 사용자에게는 설탕 재고 제한 조치가 그대로 유지됨"
   },
   {
    "s": "CNN",
@@ -124,21 +118,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-   "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "k": "트럼프 대통령, 미국이 쿠바를 공격한 후 쿠바가 '미국 본토에 직접적인 위협'이라고 말해"
+   "t": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "k": "블랙스톤의 글로벌 부동산 공동 책임자 데이비드 레빈이 현재 매수 중인 자산에 대해 이야기합니다."
   },
   {
    "s": "CNBC",
    "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
    "k": "트럼프 대통령, 연방준비제도를 미국의 '가장 위험한 적'이라고 지칭하며 금리 인하 촉구"
-  },
-  {
-   "s": "Guardian",
-   "t": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
-   "u": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
-   "k": "산지브굽타는 한때 철강 산업의 구원자로 여겨졌습니다. 이제 그의 제국이 무너지고 있습니다."
   },
   {
    "s": "MarketWatch",
@@ -150,37 +138,49 @@
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "TASS",
-   "t": "Russia, India discussing future multi-billion-dollar contracts in military sector — envoy",
-   "u": "https://tass.com/politics/2242847",
-   "k": "러시아와 인도가 향후 수십억 달러 규모의 군사 부문 계약을 논의하고 있다고 주한 러시아 대사가 밝혔다."
+   "t": "Prices of precious metals futures growing",
+   "u": "https://tass.com/economy/2242859",
+   "k": "귀금속 선물 가격 상승"
   },
   {
    "s": "Al Jazeera",
-   "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-   "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "k": "카타르 가스 운반선, 호르무즈 해협에서 미확인 물체에 피격"
+   "t": "Lebanon’s second airport brings optimism over potential economic boost",
+   "u": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
+   "k": "레바논의 두 번째 공항, 잠재적인 경제 부양에 대한 기대감 고조"
   },
   {
    "s": "Arab News",
-   "t": "Qiddiya Investment Co. partners with Japanese developer to deliver gaming championship in Saudi",
-   "u": "https://www.arabnews.com/sport/qiddiya-investment-co-partners-with-japanese-developer-to-deliver-gaming-championship-in-saudi-3018149",
-   "k": "Qiddiya 투자 회사, 일본 개발사와 파트너십을 맺고 사우디아라비아에서 게임 챔피언십 개최"
+   "t": "Third Makkah Entrepreneurship Forum opens with focus on building a more resilient economy",
+   "u": "https://www.arabnews.com/saudi-arabia/third-makkah-entrepreneurship-forum-opens-with-focus-on-building-a-more-resilient-economy-3018154",
+   "k": "더욱 탄력적인 경제 구축에 초점을 맞춘 제3회 메카 기업가정신 포럼 개막"
   },
   {
    "s": "CNA",
    "t": "Commentary: Zahid’s failed gambit is becoming UMNO’s crisis",
    "u": "https://www.channelnewsasia.com/commentary/malaysia-umno-crisis-zahid-failed-gambit-anwar-6739936",
-   "k": "논평: 자히드의 실패한 전략이 UMNO의 위기로 번지고 있다"
+   "k": "논평: 자히드의 실패한 수법이 UMNO의 위기로 번지고 있다"
   },
   {
    "s": "Straits Times",
    "t": "ST Headstart: Decoding stock market jargon",
    "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon",
    "k": "ST 헤드스타트: 주식 시장 용어 해독하기"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Cabinet retains 1-3% inflation target for 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379653/cabinet-retains-13-inflation-target-for-2027",
+   "k": "내각, 2027년 인플레이션 목표치를 1~3%로 유지"
+  },
+  {
+   "s": "Euronews",
+   "t": "Moody's upgrades Azerbaijan to Baa2, its highest rating on record",
+   "u": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
+   "k": "무디스, 아제르바이잔 신용등급을 사상 최고 등급인 Baa2로 상향 조정"
   }
  ]
 }
