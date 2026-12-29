@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T00:40+09:00",
+ "updated": "2026-12-30T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 다른 선택지가 없다고 말합니다."
+   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
   },
   {
    "s": "BBC",
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-   "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-   "k": "블랙스톤의 글로벌 부동산 공동 책임자 데이비드 레빈이 현재 매수 중인 자산에 대해 이야기합니다."
+   "t": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "u": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "k": "Anthropic, 개인정보 보호에 대한 반발로 데스크톱에서의 Claude 데이터 수집 테스트 종료"
   },
   {
    "s": "CNBC",
@@ -27,16 +27,10 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
-   "s": "Guardian",
-   "t": "London has had biggest exodus of residents among global capitals, says OECD",
-   "u": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "k": "OECD, \"런던이 세계 주요 수도 중 주민 유출이 가장 많다\"고 밝혀"
-  },
-  {
    "s": "MarketWatch",
-   "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "t": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "u": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "k": "저는 항공 마일리지를 사용해 파트너와 제 항공권을 구매했습니다. 그는 그게 공짜 돈이라고 주장합니다. 누가 맞는 걸까요?"
   },
   {
    "s": "Moscow Times",
@@ -58,15 +52,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Israeli forces demolish 5 warehouses, car wash in occupied West Bank",
-   "u": "https://www.arabnews.com/middle-east/israeli-forces-demolish-5-warehouses-car-wash-in-occupied-west-bank-3018169",
-   "k": "이스라엘군, 점령지 서안지구에서 창고 5곳과 세차장 철거"
+   "t": "Saudi Arabia’s CMA gives brokerage firms greater flexibility to enter market",
+   "u": "https://www.arabnews.com/business/saudi-arabias-cma-gives-brokerage-firms-greater-flexibility-to-enter-market-3018179",
+   "k": "사우디아라비아 CMA, 브로커리지 회사에 시장 진입 유연성 확대"
   },
   {
    "s": "CNA",
    "t": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
    "u": "https://www.channelnewsasia.com/business/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-6741646",
-   "k": "의회 위원회, 인도 정부는 암호화폐 규제에 준비되지 않았다고 밝혀"
+   "k": "의회 위원회, \"인도는 암호화폐 규제에 준비되지 않았다\"고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -96,7 +90,7 @@
    "s": "SCMP",
    "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
    "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO를 준비 중: 소식통"
+   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO 추진 예정: 소식통"
   },
   {
    "s": "Economic Times",
@@ -124,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-   "u": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-   "k": "Anthropic, 개인정보 보호에 대한 반발로 데스크톱에서의 Claude 데이터 수집 테스트 종료"
+   "t": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "k": "블랙스톤의 글로벌 부동산 공동 책임자 데이비드 레빈이 현재 매수 중인 자산에 대해 이야기합니다."
   },
   {
    "s": "CNBC",
@@ -135,52 +129,58 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "Google says hackers stole code linked to Gemini AI models over Christmas",
-   "u": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-   "k": "구글, 해커들이 크리스마스 연휴에 제미니 AI 모델과 연결된 코드를 도난당했다고 밝힘"
-  },
-  {
    "s": "MarketWatch",
-   "t": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-   "u": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-   "k": "이 여행 꿀팁을 활용하면 지금(바로 연휴 기간에!) 봄방학 항공권을 예약하는 것이 이득입니다."
+   "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "TASS",
    "t": "Share of foreign investments in Russian OFZ bonds increased to 2.8% in November",
    "u": "https://tass.com/economy/2242939",
-   "k": "11월 러시아 OFZ 채권에 대한 외국인 투자 비중 2.8%로 증가"
+   "k": "11월 러시아 OFZ 채권에 대한 외국인 투자 비중이 2.8%로 증가"
   },
   {
    "s": "Al Jazeera",
    "t": "Lebanon’s second airport brings optimism over potential economic boost",
    "u": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-   "k": "레바논의 두 번째 공항, 잠재적인 경제 성장에 대한 낙관론 불러일으켜"
+   "k": "레바논의 두 번째 공항, 잠재적인 경제 부양에 대한 기대감 고조"
   },
   {
    "s": "Arab News",
-   "t": "Three Dutch banks limit service due to cybersecurity threats",
-   "u": "https://www.arabnews.com/world/three-dutch-banks-limit-service-due-to-cybersecurity-threats-3018168",
-   "k": "네덜란드 은행 3곳, 사이버 보안 위협으로 인해 서비스 제한"
+   "t": "Israeli forces demolish 5 warehouses, car wash in occupied West Bank",
+   "u": "https://www.arabnews.com/middle-east/israeli-forces-demolish-5-warehouses-car-wash-in-occupied-west-bank-3018169",
+   "k": "이스라엘군, 점령지 서안지구에서 창고 5곳과 세차장 철거"
   },
   {
    "s": "CNA",
    "t": "Auto parts maker Marelli closer to exiting bankruptcy as US court approves restructuring",
    "u": "https://www.channelnewsasia.com/business/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court-approves-restructuring-6741656",
-   "k": "미국 법원이 구조조정을 승인하면서 자동차 부품 제조업체 마렐리가 파산에서 벗어날 가능성이 높아짐"
+   "k": "미국 법원이 기업 구조조정을 승인함에 따라 자동차 부품 제조업체 마렐리가 파산에서 벗어날 가능성이 높아짐"
   },
   {
    "s": "Straits Times",
    "t": "ST Headstart: Decoding stock market jargon",
    "u": "https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon",
    "k": "ST 헤드스타트: 주식 시장 용어 해독하기"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Cabinet retains 1-3% inflation target for 2027",
+   "u": "https://www.bangkokpost.com/business/general/3379653/cabinet-retains-13-inflation-target-for-2027",
+   "k": "내각, 2027년 인플레이션 목표치를 1~3%로 유지"
+  },
+  {
+   "s": "Euronews",
+   "t": "Fuelling up in Spain can save Portuguese drivers over €30 on 50 litres of petrol",
+   "u": "https://www.euronews.com/2026/12/29/fuelling-up-in-spain-can-save-portuguese-drivers-over-30-on-50-litres-of-petrol",
+   "k": "스페인에서 주유하면 포르투갈 운전자들이 휘발유 50리터에 30유로 이상을 절약할 수 있습니다."
   }
  ]
 }
