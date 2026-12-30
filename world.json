@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:07+09:00",
+ "updated": "2026-12-31T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Restaurant bankruptcies hit record high in 2026",
-   "u": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-   "k": "2026년 레스토랑 파산이 사상 최고치를 기록했습니다."
+   "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "k": "스냅, 아동의 소셜 미디어 사용과 관련해 주 법무장관들과의 합의에 따라 최대 5억 달러를 지불하기로 합의"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "t": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "u": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+   "k": "10년 만기 국채 수익률은 2001년 이후 처음으로 연말에 5%를 상회할 것으로 예상됩니다. 다음은 주식의 일반적인 성과입니다."
   },
   {
    "s": "Moscow Times",
@@ -64,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-   "u": "https://www.channelnewsasia.com/business/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-6743541",
-   "k": "뉴욕타임스, SpaceX가 몰래 Anthropic AI를 사용하여 Grok를 훈련시켰다고 보도"
+   "t": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "u": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631",
+   "k": "[단독] 소식통에 따르면, 앤트로픽(Anthropic)은 구글 AI 침해 사건과 비슷한 시기에 실패한 해킹 시도를 경험했다고 합니다."
   },
   {
    "s": "Straits Times",
@@ -142,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-   "u": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-   "k": "올해도 '산타 랠리'가 없다면 어떻게 될까요? 투자자들이 2027년을 두고 당황할 필요가 없는 이유."
+   "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
@@ -166,9 +166,9 @@
   },
   {
    "s": "CNA",
-   "t": "Italy reports surge in cyberattacks on banks, energy and IT firms",
-   "u": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481",
-   "k": "이탈리아, 은행, 에너지 및 IT 기업을 대상으로 한 사이버 공격 급증 보고"
+   "t": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+   "u": "https://www.channelnewsasia.com/business/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-6743541",
+   "k": "뉴욕타임스, SpaceX가 몰래 Anthropic AI를 사용하여 Grok를 훈련시켰다고 보도"
   },
   {
    "s": "Straits Times",
