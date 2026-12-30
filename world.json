@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:38+09:00",
+ "updated": "2026-12-31T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "k": "메타 AI 책임자, 유출된 오디오에서 비방하고 인간을 '멍청하다'고 부른 것에 대해 사과"
+   "k": "메타 AI 책임자, 유출된 오디오에서 모욕적인 표현을 사용하고 인간을 '멍청하다'고 부른 것에 대해 사과"
   },
   {
    "s": "CNBC",
@@ -78,19 +78,19 @@
    "s": "Bangkok Post",
    "t": "Thai Oil sells stake in Indonesian chemical firm for $900m",
    "u": "https://www.bangkokpost.com/business/general/3379986/thai-oil-sells-stake-in-indonesian-chemical-firm-for-900m",
-   "k": "태국석유공사, 인도네시아 화학 기업 지분을 9억 달러에 매각"
+   "k": "태국석유공사, 인도네시아 화학 기업 지분 9억 달러에 매각"
   },
   {
    "s": "Euronews",
    "t": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
    "u": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
-   "k": "스텔란티스, 전기차 전략 재검토에 따라 미국 배터리 지분을 삼성에 7억 6,000만 유로에 매각"
+   "k": "스텔란티스, 전기차 전략 재검토에 따라 미국 배터리 지분을 삼성에 7억 6천만 유로에 매각"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -102,13 +102,13 @@
    "s": "SCMP",
    "t": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
    "u": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적"
+   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적임"
   },
   {
    "s": "Economic Times",
    "t": "Missed SpaceX shares? Your child can still qualify",
    "u": "https://economictimes.indiatimes.com/world/money/missed-the-first-round-of-free-spacex-shares-for-your-child-you-havent-lost-out-yet-heres-the-real-deadline-to-claim-the-gift/articleshow/137169149.cms",
-   "k": "SpaceX 주식을 놓치셨나요? 자녀는 여전히 자격이 될 수 있습니다."
+   "k": "SpaceX 주식을 놓치셨나요? 자녀는 여전히 자격을 갖출 수 있습니다."
   },
   {
    "s": "CNN",
@@ -126,7 +126,7 @@
    "s": "BBC",
    "t": "Resident investigated after eight killed in German building collapse",
    "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-   "k": "독일 건물 붕괴로 8명 사망, 거주자 조사"
+   "k": "독일 건물 붕괴로 8명 사망, 거주자 수사 중"
   },
   {
    "s": "CNBC",
@@ -142,9 +142,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
-   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
+   "t": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+   "u": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+   "k": "영국 영화가 박스오피스에서 10억 파운드를 돌파할 것으로 예상되지만, 정말로 회복된 것일까요?"
   },
   {
    "s": "MarketWatch",
@@ -156,7 +156,7 @@
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
