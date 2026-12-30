@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:11:27+09:00",
+  "updated": "2026-12-30T22:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123022147",
+      "published": "2026-12-30T21:27:11+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "외국인 감시하겠다?…'개그맨 출신' 日 지사 발언 '논란'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123022047",
+      "published": "2026-12-30T21:19:24+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612302184i",
+      "published": "2026-12-30T20:54:46+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612302147i",
+      "published": "2026-12-30T20:21:56+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서초 반포현대 재건축 부담금 175억 확정",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123021011",
+      "published": "2026-12-30T19:38:32+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'10억→15억' 서울 아니었다…집값 상승 1위 찍은 동네",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123019321",
+      "published": "2026-12-30T17:46:52+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612298356g",
       "published": "2026-12-29T21:00:02+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "트럼프 또 칼 빼들었는데…증권가 \"이란 때와 다르다\" 왜? [분석+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122985626",
-      "published": "2026-12-29T21:00:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"공연 취소해달라\"…아웅산 수치 아들, 가수 비에 부탁한 사연",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122994687",
-      "published": "2026-12-29T20:41:43+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'반려동물 금지' 교황청에…전통 깨고 '차우차우' 식구로 맞았다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122994327",
-      "published": "2026-12-29T19:57:38+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "17만원짜리 '산타복' 열풍 일으키더니…카리나 '놀라운 근황'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122994337",
-      "published": "2026-12-29T19:52:30+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"결국 그들은 우리가 시키는 대로 할 것\"…노골적인 트럼프 [이상은의 워싱턴나우]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612299052i",
-      "published": "2026-12-29T19:02:59+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美본토 공격한다던 쿠바 무기…알고보니 200달러짜리 '취미용 드론'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122992691",
-      "published": "2026-12-29T18:22:17+09:00"
     }
   ]
 }
