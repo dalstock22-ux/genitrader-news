@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:08:05+09:00",
+  "updated": "2026-12-31T01:38:11+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,13 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230180200008",
+      "published": "2026-12-30T22:26:21+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다",
       "source": "한국경제",
@@ -73,6 +80,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612302147i",
       "published": "2026-12-30T20:21:56+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230175600530",
+      "published": "2026-12-30T20:14:02+09:00"
     },
     {
       "category": "부동산",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122994897",
       "published": "2026-12-29T21:13:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"95세 카스트로 생포까지 검토\"…美 '쿠바 공습' 막전막후",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612299485i",
-      "published": "2026-12-29T21:06:33+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"요즘 누가 '부어라 마셔라' 송년회 해요\"…연말 뜻밖에 '법카' 긁는 곳 [트렌드+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612298356g",
-      "published": "2026-12-29T21:00:02+09:00"
     }
   ]
 }
