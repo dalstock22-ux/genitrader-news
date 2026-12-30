@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-30T15:38+09:00",
+ "updated": "2026-12-30T15:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmFxUTZ3bVQ3Rzdsa1l3LU1uZDdjanJQZGx2a0Z2MGh3TXNaTW1OZHVXeEltX0VaYTR0MXlXMVJ2TXhIZGJ3WmotZHotRUZualVOQzJSbDZJaTB3NmtsSGZGTnM3NV84WUNVcXRQdVd4RDdvc1JUbXhacnBhc09oZlF5Wm1lTVdGNEdnZmNDbw?oc=5",
-   "k": "미국에서 태어난 11세 소년이 몽골의 새로운 영적 지도자로 즉위하다"
-  },
-  {
-   "s": "CNN",
-   "t": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
-   "k": "'이익을 위한 전쟁': 쿠바 공격과 주식 시장에 대한 트럼프의 발언을 비난하는 민주당 의원"
+   "t": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
+   "k": "메타 AI 책임자, '멍청한' 인간을 묘사하기 위해 비방 용어를 사용한 후 사과"
   },
   {
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -30,7 +24,7 @@
    "s": "CNBC",
    "t": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
    "u": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "k": "2026년 비트코인에 대한 가장 대담한 예측이 나왔습니다. $25,000에서 $150,000까지 다양합니다."
+   "k": "2027년 비트코인에 대한 가장 대담한 예측이 나왔습니다. $25,000에서 $150,000까지 다양합니다."
   },
   {
    "s": "CNBC",
@@ -39,10 +33,16 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
+   "s": "Guardian",
+   "t": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+   "u": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+   "k": "AI 성장, 금리 인상 등: 2027년 영국 경제를 뒷받침하는 5가지 차트"
+  },
+  {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
@@ -54,19 +54,19 @@
    "s": "TASS",
    "t": "Russian forces strike defense industry, power facilities in, outside Kiev, Lvov Region",
    "u": "https://tass.com/politics/2243171",
-   "k": "러시아군, 키예프 및 리비우주 내외의 방위 산업 및 전력 시설 공격"
+   "k": "러시아군, 키예프 및 리비우주 내외 방위 산업 및 전력 시설 공격"
   },
   {
    "s": "Al Jazeera",
-   "t": "Google says hackers stole code from Gemini AI models",
-   "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-   "k": "Google, 해커가 Gemini AI 모델에서 코드를 도난했다고 밝혀"
+   "t": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+   "u": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+   "k": "브라이슨 디섐보, 어려움을 겪고 있는 LIV 골프에 대한 파산 청구 포기"
   },
   {
    "s": "Arab News",
    "t": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
    "u": "https://www.arabnews.com/world/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul-3018239",
-   "k": "북한, 2026년 사상 최대 규모인 70억 달러 상당의 가상화폐를 탈취: 서울"
+   "k": "북한, 2026년 역대 최대 규모인 70억 달러 상당의 가상화폐를 도난당함: 서울"
   },
   {
    "s": "CNA",
@@ -78,13 +78,13 @@
    "s": "Straits Times",
    "t": "Japan’s Nikkei set for more than 20% annual gain as yen, JGBs tumble",
    "u": "https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble",
-   "k": "엔화, 일본 국채(JGB) 가치 하락으로 일본 닛케이 지수 연간 상승률 20% 이상 기록 전망"
+   "k": "엔화, 일본 국채(JGB) 하락으로 일본 닛케이 지수 연간 20% 이상 상승 전망"
   },
   {
    "s": "Bangkok Post",
    "t": "Finnomena flags a trio of investment themes for 2027",
    "u": "https://www.bangkokpost.com/business/investment/3379858/finnomena-flags-a-trio-of-investment-themes-for-2027",
-   "k": "Finnomena, 2027년 투자 테마 3가지를 제시하다"
+   "k": "Finnomena, 2027년 투자 테마 3가지 제시"
   },
   {
    "s": "Euronews",
@@ -96,7 +96,7 @@
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -118,14 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "- CNN",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "Cuban government orders US diplomats to leave embassy in Havana",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5",
-   "k": "쿠바 정부, 미국 외교관들에게 아바나 대사관을 떠나라고 명령"
+   "t": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmFxUTZ3bVQ3Rzdsa1l3LU1uZDdjanJQZGx2a0Z2MGh3TXNaTW1OZHVXeEltX0VaYTR0MXlXMVJ2TXhIZGJ3WmotZHotRUZualVOQzJSbDZJaTB3NmtsSGZGTnM3NV84WUNVcXRQdVd4RDdvc1JUbXhacnBhc09oZlF5Wm1lTVdGNEdnZmNDbw?oc=5",
+   "k": "미국에서 태어난 11세 소년이 몽골의 새로운 영적 지도자로 즉위하다"
   },
   {
    "s": "BBC",
@@ -137,7 +132,7 @@
    "s": "CNBC",
    "t": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
    "u": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "k": "오라클, 보도에 따르면 OpenAI 칩을 위해 Broadcom으로부터 최대 157억 달러를 조달할 예정이라고 합니다."
+   "k": "오라클, 보도에 따르면 브로드컴으로부터 OpenAI 칩에 대해 최대 157억 달러를 조달할 예정"
   },
   {
    "s": "CNBC",
@@ -146,16 +141,22 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
+   "s": "Guardian",
+   "t": "How an AI ‘nowcast’ could make our flights less turbulent",
+   "u": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
+   "k": "AI '나우캐스트'가 비행 중 난기류를 줄이는 방법"
+  },
+  {
    "s": "MarketWatch",
    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
+   "k": "다우지수와 S&P 500지수, 2025년 4월 이후 첫 '데드크로스' 기록"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "TASS",
@@ -165,9 +166,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
-   "u": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
-   "k": "앤서니 데이비스, 대형 트레이드로 워리어스로 이적 – 보도"
+   "t": "Google says hackers stole code from Gemini AI models",
+   "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+   "k": "Google, 해커가 Gemini AI 모델에서 코드를 도난했다고 밝혀"
   },
   {
    "s": "Arab News",
