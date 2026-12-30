@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-30T16:08+09:00",
+ "updated": "2026-12-30T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmFxUTZ3bVQ3Rzdsa1l3LU1uZDdjanJQZGx2a0Z2MGh3TXNaTW1OZHVXeEltX0VaYTR0MXlXMVJ2TXhIZGJ3WmotZHotRUZualVOQzJSbDZJaTB3NmtsSGZGTnM3NV84WUNVcXRQdVd4RDdvc1JUbXhacnBhc09oZlF5Wm1lTVdGNEdnZmNDbw?oc=5",
-   "k": "미국에서 태어난 11세 소년이 몽골의 새로운 영적 지도자로 즉위하다"
+   "t": "- CNN",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
   },
   {
    "s": "CNN",
@@ -52,9 +51,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian forces strike defense industry, power facilities in, outside Kiev, Lvov Region",
-   "u": "https://tass.com/politics/2243171",
-   "k": "러시아군, 키예프 및 리비우주 내외의 방위 산업 및 전력 시설 공격"
+   "t": "Russian stock market declines in early trading",
+   "u": "https://tass.com/economy/2243209",
+   "k": "러시아 증시, 장 초반 하락세"
   },
   {
    "s": "Al Jazeera",
@@ -76,9 +75,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Japan’s Nikkei set for more than 20% annual gain as yen, JGBs tumble",
-   "u": "https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble",
-   "k": "엔화, 일본 국채(JGB) 가치 하락으로 일본 닛케이 지수 연간 상승률 20% 이상 기록 전망"
+   "t": "Asian shares rise, US dollar steady ahead of Fed minutes",
+   "u": "https://www.straitstimes.com/business/asian-shares-rise-us-dollar-steady-ahead-of-fed-minutes",
+   "k": "연준 의사록 공개를 앞두고 아시아 증시 상승, 미국 달러화는 안정세"
   },
   {
    "s": "Bangkok Post",
@@ -112,14 +111,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-30-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137159510.cms",
-   "k": "오늘의 금 시세: 24K, 22K, 20K, 18K 가격 비교"
-  },
-  {
-   "s": "CNN",
-   "t": "- CNN",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
+   "t": "Will FD rates rise above 9% in 2027 as CD ratio rises",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/will-fd-interest-rates-rise-above-9-in-2027-as-banks-struggle-to-get-enough-deposits-to-meet-rising-credit-demand/articleshow/137161000.cms",
+   "k": "CD 비율이 상승함에 따라 2027년 정기예금 금리가 9%를 초과할 것인가?"
   },
   {
    "s": "CNN",
@@ -159,9 +153,9 @@
   },
   {
    "s": "TASS",
-   "t": "Brent oil price drops below $87 per barrel on London’s ICE first since December 17",
-   "u": "https://tass.com/economy/2243155",
-   "k": "브렌트유 가격, 12월 17일 이후 처음으로 런던 ICE에서 배럴당 87달러 아래로 하락"
+   "t": "Russian forces strike defense industry, power facilities in, outside Kiev, Lvov Region",
+   "u": "https://tass.com/politics/2243171",
+   "k": "러시아군, 키예프 및 리비우주 내외의 방위 산업 및 전력 시설 공격"
   },
   {
    "s": "Al Jazeera",
@@ -180,6 +174,12 @@
    "t": "China blames Taiwan for betraying its own interests over US chip Bill",
    "u": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
    "k": "중국, 미국 반도체 법안과 관련해 대만이 자국 이익을 배신했다고 비난"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Singapore banks to compensate customers for losses arising from cybersecurity breaches: ABS",
+   "u": "https://www.straitstimes.com/business/singapore-banks-to-compensate-customers-for-losses-arising-from-cyber-security-breaches-abs",
+   "k": "싱가포르 은행, 사이버 보안 침해로 인한 고객 손실 보상 예정: ABS"
   }
  ]
 }
