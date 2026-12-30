@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:08+09:00",
+ "updated": "2026-12-30T11:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -23,7 +23,8 @@
   {
    "s": "CNBC",
    "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+   "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "k": "아시아 은행 사이버 공격으로 인해 2천만 달러의 무단 이체가 발생했습니다. 2027년에 달라질 수 있는 점"
   },
   {
    "s": "CNBC",
@@ -45,14 +46,15 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine to allocate 1 billion euros from EU loan to weapons production — PM",
-   "u": "https://tass.com/world/2243139",
-   "k": "우크라이나, EU 차관 중 10억 유로를 무기 생산에 할당할 예정 — 총리"
+   "t": "Brent oil price drops below $87 per barrel on London’s ICE first since December 17",
+   "u": "https://tass.com/economy/2243155",
+   "k": "브렌트유 가격, 12월 17일 이후 처음으로 런던 ICE에서 배럴당 87달러 아래로 하락"
   },
   {
    "s": "Al Jazeera",
    "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-   "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "k": "미국, 베네수엘라의 니콜라스 마두로 대통령과 연관이 있는 것으로 의심되는 사업가 체포"
   },
   {
    "s": "Arab News",
@@ -62,20 +64,21 @@
   },
   {
    "s": "CNA",
-   "t": "What makes a fish worth S$100,000? Inside Singapore’s changing ornamental fish industry",
-   "u": "https://www.channelnewsasia.com/singapore/ornamental-fish-arowana-industry-breed-variety-price-6741096"
+   "t": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+   "u": "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276",
+   "k": "중국 칩 설계업체 CVA 이노베이션, XTX 테크놀로지 홍콩 상장 첫날 주가 급등"
   },
   {
    "s": "Straits Times",
-   "t": "Hyundai, Kia reach US$80 million multi-state settlement in US over engine fires",
-   "u": "https://www.straitstimes.com/business/hyundai-kia-reach-us80-million-multistate-settlement-over-engine-fires",
-   "k": "현대차·기아, 미국에서 엔진 화재 관련 다주 합의금 미화 8천만 달러에 합의"
+   "t": "5.3 million cyberthreats targeting Singapore’s financial sector blocked in 30 days: Fortinet",
+   "u": "https://www.straitstimes.com/business/5-3-million-cyberthreats-targeting-singapores-financial-sector-blocked-in-30-days-fortinet",
+   "k": "싱가포르 금융 부문을 겨냥한 사이버 위협 530만 건이 30일 만에 차단됨: 포티넷"
   },
   {
    "s": "Bangkok Post",
-   "t": "Tea producers urged to expand production of matcha",
-   "u": "https://www.bangkokpost.com/business/general/3379834/tea-producers-urged-to-expand-production-of-matcha",
-   "k": "차 생산자들에게 말차 생산 확대 촉구"
+   "t": "Investment spending target raised to 21%",
+   "u": "https://www.bangkokpost.com/business/investment/3379849/investment-spending-target-raised-to-21",
+   "k": "투자 지출 목표 21%로 상향 조정"
   },
   {
    "s": "Euronews",
@@ -97,15 +100,15 @@
   },
   {
    "s": "SCMP",
-   "t": "China pushes powerful SOEs to take greater role in stabilising stock market",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379740/china-pushes-powerful-soes-take-greater-role-stabilising-stock-market",
-   "k": "중국, 강력한 국영기업에 주식시장 안정화에 더 큰 역할 하도록 촉구"
+   "t": "Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar",
+   "u": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+   "k": "홍콩의 IPO 일정이 마무리되는 가운데, 중국 본토의 반도체 기업인 CVA와 XTX의 주가가 상장과 동시에 급등했습니다."
   },
   {
    "s": "Economic Times",
-   "t": "A trade-up for India’s exporters, but there’s a catch",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms",
-   "k": "인도 수출업체에 유리한 조건이지만, 한 가지 문제가 있습니다."
+   "t": "Parakram & Prashast: Coast Guard's AI upgrade",
+   "u": "https://economictimes.indiatimes.com/news/defence/parakram-prashast-launched-indias-first-ai-equipped-coast-guard-patrol-vessels-to-take-on-smuggling-piracy-coastal-threats/articleshow/137155582.cms",
+   "k": "파라크람 & 프라샤스트: 해안경비대의 AI 업그레이드"
   },
   {
    "s": "CNN",
@@ -121,9 +124,9 @@
   },
   {
    "s": "BBC",
-   "t": "Discount retailer Poundstretcher on brink of administration",
-   "u": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
-   "k": "할인 소매업체 Poundstretcher, 법정관리 직전"
+   "t": "India's biggest corporate feuds that went public in 2026",
+   "u": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+   "k": "2026년 공개된 인도 최대의 기업 간 분쟁"
   },
   {
    "s": "CNBC",
@@ -151,9 +154,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russian federal budget implemented better than expected — Deputy PM",
-   "u": "https://tass.com/economy/2243115",
-   "k": "러시아 연방 예산, 예상보다 양호한 집행률 기록 — 부총리"
+   "t": "Ukraine to allocate 1 billion euros from EU loan to weapons production — PM",
+   "u": "https://tass.com/world/2243139",
+   "k": "우크라이나, EU 차관 중 10억 유로를 무기 생산에 할당할 예정 — 총리"
   },
   {
    "s": "Al Jazeera",
@@ -169,15 +172,15 @@
   },
   {
    "s": "CNA",
-   "t": "All eyes on Jeffrey Siow as Budget 2027 puts his growing political stature in spotlight: Analysts",
-   "u": "https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-growing-political-stature-spotlight-6741551",
-   "k": "2027년 예산안이 제프리 시오우 의원의 정치적 위상을 부각시키면서 모든 이목이 그에게 집중: 분석가들 의견"
+   "t": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+   "u": "https://www.channelnewsasia.com/business/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-6742266",
+   "k": "후티 반군의 사우디아라비아 에너지 시설에 대한 새로운 공격에도 불구하고 유가 하락"
   },
   {
    "s": "Straits Times",
-   "t": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-   "u": "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution",
-   "k": "S&P 500, 나스닥 지수 하락 마감. AI 우려, 상승하는 수익률로 인한 경계감 고조"
+   "t": "Hyundai, Kia reach US$80 million multi-state settlement in US over engine fires",
+   "u": "https://www.straitstimes.com/business/hyundai-kia-reach-us80-million-multistate-settlement-over-engine-fires",
+   "k": "현대차·기아, 미국에서 엔진 화재 관련 다주 합의금 미화 8천만 달러에 합의"
   }
  ]
 }
