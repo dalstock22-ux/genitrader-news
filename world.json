@@ -3,12 +3,6 @@
  "label": "WORLD NEWS",
  "items": [
   {
-   "s": "CNN",
-   "t": "The hidden reasons Americans aren’t having fun anymore",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EQlIxY1dxMU9xMFlWZVg4cGlHcy1iM2hJMlUybEZha3A5Zi03MWhIdU40WTlHODlWQUZUR0JJbFhGMEdIM041b2Q0ZTUwTE44TkVxY1hoaWFXT0Q5eXVnSnNRV0xHdVpmMTRQV3pfNXN5OWNIaTR1ZVZzdEJOekk?oc=5",
-   "k": "미국인들이 더 이상 즐거움을 느끼지 못하는 숨겨진 이유"
-  },
-  {
    "s": "BBC",
    "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
    "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
@@ -111,18 +105,6 @@
    "k": "Google AI 해킹: 중국이 최신 코드를 훔쳤는가?"
   },
   {
-   "s": "CNN",
-   "t": "Maybe that AI wedding that scared everyone wasn’t such a bad thing?",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1Eza3o3LXYzTjZ0bUxiVUNBWm1sMDRtSFBZa09kU0JiQlUtWWVSbGFKdEpLX01QdDdQS0Q0YVVOaUZIQWQwcHR5SzZ0VHc1S3B6bGpfOEVZY1dCamRjeHV3ZDVZbmRsWlVWcTdoVFh2dDI2NTNQV3B2bGVKRlVld3JCQnp6UVE?oc=5",
-   "k": "모두를 놀라게 했던 AI 결혼식이 그렇게 나쁜 것만은 아니었을까요?"
-  },
-  {
-   "s": "CNN",
-   "t": "Melting glaciers are revealing long lost secrets, from mysterious bodies to millennia-old spears",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVpoVWdCdlN6bnJXemJ2MDZUNnQzZ3NfamJMSGdTdE5VZ19GNUdJbnAtazlCeFVIbG5Fd1FxY014MnhydU83dHlMckVwT3NlX0QtZ3plLVhwWV81aFVMVE9MSGQzTHk4b0k5M2JaeGpNOF9KRjNuelIta3FUNmRrbktOSF9yOVUwU3ZwTTZUdw?oc=5",
-   "k": "빙하가 녹으면서 신비로운 시신부터 수천 년 된 창에 이르기까지 오랫동안 묻혀 있던 비밀이 드러나고 있습니다."
-  },
-  {
    "s": "BBC",
    "t": "Resident investigated after eight killed in German building collapse",
    "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
@@ -181,6 +163,24 @@
    "t": "Thai stock market Asia’s fourth-best performer in 2026",
    "u": "https://www.bangkokpost.com/business/general/3379979/thai-stock-market-asias-fourthbest-performer-in-2026",
    "k": "2026년 아시아에서 네 번째로 높은 성과를 낼 태국 주식 시장"
+  },
+  {
+   "s": "Euronews",
+   "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
+   "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
+   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 Kering 주가 급락"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Argentina hikes price tag for golden passports to US$500,000",
+   "u": "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
+   "k": "아르헨티나, 골든 패스포트 가격을 50만 달러로 인상"
+  },
+  {
+   "s": "SCMP",
+   "t": "Gold on track for bumpy 2027 after steepest annual decline in 13 years",
+   "u": "https://www.scmp.com/business/commodities/article/3379770/gold-track-bumpy-2027-after-steepest-annual-decline-13-years",
+   "k": "13년 만에 가장 가파른 연간 하락세를 보인 금, 2027년에도 변동성이 클 것으로 예상"
   }
  ]
 }
