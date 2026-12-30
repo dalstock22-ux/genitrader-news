@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:08+09:00",
+ "updated": "2026-12-31T04:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,15 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields inch lower as investors assess Fed minutes",
-   "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "k": "연준 의사록 발표를 앞두고 국채 수익률이 소폭 상승했으며, 투자자들은 1월 금리 인상을 저울질하고 있습니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-   "u": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-   "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
+   "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "u": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "k": "연준 관계자들은 향후 추가적인 금리 인상을 전망하며, 일부는 더 큰 폭의 인상에 대해 열린 태도를 보이고 있다고 의사록이 보여줍니다."
   },
   {
    "s": "Guardian",
@@ -40,8 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
-   "u": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories"
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "k": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -63,15 +58,21 @@
   },
   {
    "s": "CNA",
-   "t": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-   "u": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631",
-   "k": "[단독] 소식통에 따르면, 앤트로픽(Anthropic)은 구글 AI 침해 사건과 비슷한 시기에 실패한 해킹 시도를 경험했다고 합니다."
+   "t": "French PM blames AI for 'wave' of hacks after parliament site hit",
+   "u": "https://www.channelnewsasia.com/world/french-pm-blames-ai-wave-hacks-after-parliament-site-hit-6743641",
+   "k": "프랑스 총리, 의회 사이트 공격 후 발생한 해킹 '물결'에 대해 AI 탓"
   },
   {
    "s": "Straits Times",
    "t": "New Wee Hur group CEO bets on student housing and co-living beyond construction ‘super cycle’",
    "u": "https://www.straitstimes.com/business/companies-markets/new-wee-hur-group-ceo-bets-on-student-housing-and-co-living-beyond-construction-super-cycle",
    "k": "New Wee Hur 그룹의 신임 CEO, 건설 '슈퍼 사이클'을 넘어 학생 기숙사와 코리빙에 투자"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Thai Oil sells stake in Indonesian chemical firm for $900m",
+   "u": "https://www.bangkokpost.com/business/general/3379986/thai-oil-sells-stake-in-indonesian-chemical-firm-for-900m",
+   "k": "태국석유공사, 인도네시아 화학 기업 지분을 9억 달러에 매각"
   },
   {
    "s": "Euronews",
@@ -123,21 +124,27 @@
   },
   {
    "s": "CNBC",
-   "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "k": "스냅, 아동의 소셜 미디어 사용과 관련해 주 법무장관들과의 합의에 따라 최대 5억 달러를 지불하기로 합의"
+   "t": "Treasury yields inch lower as investors assess Fed minutes",
+   "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "k": "연준 의사록 발표를 앞두고 국채 수익률이 소폭 상승했으며, 투자자들은 1월 금리 인상을 저울질하고 있습니다."
+  },
+  {
+   "s": "CNBC",
+   "t": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+   "u": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+   "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
    "s": "Guardian",
-   "t": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-   "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
+   "t": "Forget the corporate ladder: gen Zers are building careers through content creation",
+   "u": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+   "k": "기업 사다리를 잊으세요. Z세대는 콘텐츠 제작을 통해 경력을 쌓고 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "k": "제 동생이 저희 아버지를 모시고 살게 되었는데, 이제 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
+   "t": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "u": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "k": "35세가 이동식 주택을 사야 할까요? 엘리베이터를 수리하지 않은 임대주를 상대로 소송을 제기할 수 있나요? 이 글들은 2026년 가장 많이 읽힌 Dollar Signs 칼럼이었습니다."
   },
   {
    "s": "Moscow Times",
@@ -159,9 +166,9 @@
   },
   {
    "s": "CNA",
-   "t": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-   "u": "https://www.channelnewsasia.com/business/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-6743541",
-   "k": "뉴욕타임스, SpaceX가 몰래 Anthropic AI를 사용하여 Grok를 훈련시켰다고 보도"
+   "t": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "u": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631",
+   "k": "[단독] 소식통에 따르면, 앤트로픽(Anthropic)은 구글 AI 침해 사건과 비슷한 시기에 실패한 해킹 시도를 경험했다고 합니다."
   },
   {
    "s": "Straits Times",
@@ -170,16 +177,10 @@
    "k": "Seatrium, 30억 달러 규모의 LNG 계약 수주로 시가총액이 5억 달러 가까이 급등"
   },
   {
-   "s": "Euronews",
-   "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
-   "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
-   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 Kering 주가 급락"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Argentina hikes price tag for golden passports to US$500,000",
-   "u": "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
-   "k": "아르헨티나, 골든 패스포트 가격을 50만 달러로 인상"
+   "s": "Bangkok Post",
+   "t": "Thai stock market Asia’s fourth-best performer in 2026",
+   "u": "https://www.bangkokpost.com/business/general/3379979/thai-stock-market-asias-fourthbest-performer-in-2026",
+   "k": "2026년 아시아에서 네 번째로 높은 성과를 낼 태국 주식 시장"
   }
  ]
 }
