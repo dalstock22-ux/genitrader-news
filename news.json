@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:58:11+09:00",
+  "updated": "2026-12-30T12:02:07+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "국고채 금리 일제히 하락…3년물 장중 연 3.507%",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230091900008",
+      "published": "2026-12-30T11:44:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "3개월 이상 공실 임대주택 입주에 소득·자산 안 본다",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230074500003",
+      "published": "2026-12-30T11:30:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울 강서·하남교산 등에 청년특화주택 982가구 공급",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230058900003",
+      "published": "2026-12-30T11:30:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[오전시황] 올 마지막장 삼전·닉스 3%대 약세…코스닥은 1%대 상승",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612300688i",
+      "published": "2026-12-30T11:25:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 추가 금리 인상 전망에 '킹달러'…달러 가치 11년 만에 최대폭 상승",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612300571i",
+      "published": "2026-12-30T11:01:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "흔들리는 '엔비디아 천하'…구글, 내년 AI 반도체 생산량 따라잡는다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612300520i",
+      "published": "2026-12-30T10:52:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "코스피, '마지막 거래일' 1%대 하락 출발…코스닥 강세(종합)",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122990251",
       "published": "2026-12-29T17:01:04+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "쿠바 공습에 너도나도 \"국제법 위반\"…美 처벌 가능할까",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612298902i",
-      "published": "2026-12-29T17:01:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'876가구' 미아16구역 공공개발 무산",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122990321",
-      "published": "2026-12-29T17:00:20+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "현금 271억 주고 산 청담동 건물 허물더니…이수만의 승부수 [집코노미-핫!부동산]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612298875H",
-      "published": "2026-12-29T16:24:57+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261229135800002",
-      "published": "2026-12-29T15:53:29+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261229040051008",
-      "published": "2026-12-29T15:52:09+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "2027년 넘기면 양도세 수억원 '껑충'…현직 세무사의 조언",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612086790i",
-      "published": "2026-12-29T15:28:00+09:00"
     }
   ]
 }
