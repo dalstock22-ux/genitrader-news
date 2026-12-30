@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T20:21+09:00",
+ "updated": "2026-12-30T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
-   "k": "메타 AI 책임자, '멍청한' 인간을 묘사하기 위해 비하 표현을 사용한 후 사과"
+   "t": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx?oc=5",
+   "k": "메타 AI 책임자, 인간을 비하하는 표현을 사용한 것에 대해 사과하며 발언이 '맥락에서 벗어났다'고 말함"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "t": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+   "u": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+   "k": "AI 업계 최고 CEO들이 새로운 민주당 주도의 의회와 맞붙게 됩니다. 더 많은 안전 규제가 빅테크에 도움이 될 수 있는 이유."
   },
   {
    "s": "Moscow Times",
@@ -40,9 +40,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia shares Dushanbe's concerns over threats from Afghanistan to CSTO — diplomat",
-   "u": "https://tass.com/politics/2243343",
-   "k": "러시아, 아프가니스탄이 CSTO에 가하는 위협에 대한 두샨베의 우려에 공감 — 외교관"
+   "t": "Europe withdraws nearly 45% of gas injected into storage in summer in two months",
+   "u": "https://tass.com/economy/2243381",
+   "k": "유럽, 여름에 저장된 가스의 약 45%를 두 달 만에 인출"
   },
   {
    "s": "Al Jazeera",
@@ -52,15 +52,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi wholesale and retail revenues surpass $270bn as trade leads growth",
-   "u": "https://www.arabnews.com/business/saudi-wholesale-and-retail-revenues-surpass-270bn-as-trade-leads-growth-3018243",
-   "k": "사우디아라비아의 도소매 매출이 무역 주도 성장으로 2,700억 달러를 넘어섰습니다."
+   "t": "US, Iran trade accusations over Thailand tourists",
+   "u": "https://www.arabnews.com/world/us-iran-trade-accusations-over-thailand-tourists-3018267",
+   "k": "태국 관광객 사건을 두고 미국과 이란이 서로 비난"
   },
   {
    "s": "CNA",
-   "t": "Analysis:Investors eye space as extension of AI infrastructure bets​",
-   "u": "https://www.channelnewsasia.com/business/analysisinvestors-eye-space-extension-ai-infrastructure-bets-6743106",
-   "k": "분석: 투자자들이 우주를 AI 인프라 투자 확대의 대상으로 주목​"
+   "t": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
+   "u": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
+   "k": "규제 당국에 따르면, 메타가 이탈리아 선거 데이터 수집에 대한 2,500만 유로의 과징금에 대한 이의 제기를 철회했다고 합니다."
   },
   {
    "s": "Straits Times",
@@ -76,9 +76,9 @@
   },
   {
    "s": "Euronews",
-   "t": "EasyJet Portugal cabin crew strike until 3 January with 280 flights already cancelled",
-   "u": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-with-280-flights-already-cancelled",
-   "k": "이지젯 포르투갈 객실 승무원, 1월 3일까지 파업 예정으로 이미 280편의 항공편이 취소됨"
+   "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
+   "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
+   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 Kering 주가 급락"
   },
   {
    "s": "MercoPress",
@@ -106,9 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump’s shifting rhetoric on Taiwan rattles Taipei",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHNxUUlNRXZOYUdtakJpak5MR0dYYWxObnBMYnB6NE1iRU5IODEtVzF5SkxFNjdzZEZieFFRN1B4NmpJaGZZMkpUM3MtSy14M1FiWE56ZnppTk5UMlY1ZXR1UFRSeG0tRTJnVVo2X1RuT0R4bk5VRFduQ1E4ZDhfSjlOVWtURmJoY21wVW50YTZjZEZGUWVEdQ?oc=5",
-   "k": "트럼프의 대만 관련 발언 변화에 타이베이 동요"
+   "t": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
+   "k": "메타 AI 책임자, '멍청한' 인간을 묘사하기 위해 비하 표현을 사용한 후 사과"
   },
   {
    "s": "BBC",
@@ -136,15 +136,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-   "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
+   "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "TASS",
-   "t": "Europe raises military spending to over 1 trillion euros — Russian Foreign Ministry",
-   "u": "https://tass.com/economy/2243329",
-   "k": "유럽, 군사 지출을 1조 유로 이상으로 증액 — 러시아 외무부"
+   "t": "Russia shares Dushanbe's concerns over threats from Afghanistan to CSTO — diplomat",
+   "u": "https://tass.com/politics/2243343",
+   "k": "러시아, 아프가니스탄이 CSTO에 가하는 위협에 대한 두샨베의 우려에 공감 — 외교관"
   },
   {
    "s": "Al Jazeera",
@@ -154,15 +154,15 @@
   },
   {
    "s": "Arab News",
-   "t": "Turkiye eases investment fund limits, tightens share ownership disclosure rules",
-   "u": "https://www.arabnews.com/business/turkiye-eases-investment-fund-limits-tightens-share-ownership-disclosure-rules-3018262",
-   "k": "튀르키예, 투자 펀드 한도 완화 및 주식 소유 공개 규정 강화"
+   "t": "AI-supported film production spotlighted in Saudi Arabia’s Tabuk",
+   "u": "https://www.arabnews.com/lifestyle/ai-supported-film-production-spotlighted-in-saudi-arabias-tabuk-3018253",
+   "k": "사우디아라비아 타부크에서 AI 지원 영화 제작에 주목"
   },
   {
    "s": "CNA",
-   "t": "Some Endowus customers wary of scams, rethink investments after data breach",
-   "u": "https://www.channelnewsasia.com/singapore/endowus-data-breach-customers-third-party-vendors-6742566",
-   "k": "일부 Endowus 고객, 사기 우려로 데이터 유출 후 투자 재고"
+   "t": "Analysis:Investors eye space as extension of AI infrastructure bets​",
+   "u": "https://www.channelnewsasia.com/business/analysisinvestors-eye-space-extension-ai-infrastructure-bets-6743106",
+   "k": "분석: 투자자들이 우주를 AI 인프라 투자 확대의 대상으로 주목​"
   },
   {
    "s": "Straits Times",
@@ -178,9 +178,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Google says hacker stole code behind two of its Gemini AI models",
-   "u": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
-   "k": "Google, 해커가 자사 Gemini AI 모델 2개의 코드를 도용했다고 밝혀"
+   "t": "EasyJet Portugal cabin crew strike until 3 January with 280 flights already cancelled",
+   "u": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-with-280-flights-already-cancelled",
+   "k": "이지젯 포르투갈 객실 승무원, 1월 3일까지 파업 예정으로 이미 280편의 항공편이 취소됨"
   }
  ]
 }
