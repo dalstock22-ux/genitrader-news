@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:40+09:00",
+ "updated": "2026-12-30T14:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,21 +9,21 @@
   },
   {
    "s": "CNN",
-   "t": "Cuban government orders US diplomats to leave embassy in Havana",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5",
-   "k": "쿠바 정부, 미국 외교관들에게 아바나 대사관을 떠나라고 명령"
+   "t": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
+   "k": "'이익을 위한 전쟁': 쿠바 공격과 주식 시장에 대한 트럼프의 발언을 비난하는 민주당 의원"
   },
   {
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
   },
   {
    "s": "CNBC",
-   "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "k": "아시아 은행 사이버 공격으로 인해 2천만 달러의 무단 이체가 발생했습니다. 2027년에 달라질 수 있는 점"
+   "t": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "u": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "k": "중국 증시가 2022년 이후 최악의 한 해를 맞이할 것으로 전망됩니다. 2027년에 예상되는 사항은 다음과 같습니다."
   },
   {
    "s": "CNBC",
@@ -32,16 +32,10 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
-   "s": "Guardian",
-   "t": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
-   "u": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-   "k": "내년에 영국에서 65세 이상 인구가 처음으로 아동 인구를 초과할 것으로 예상됩니다."
-  },
-  {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
@@ -65,25 +59,25 @@
    "s": "Arab News",
    "t": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
    "u": "https://www.arabnews.com/world/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul-3018239",
-   "k": "북한, 2026년 역대 최대 규모인 70억 달러 상당의 가상화폐를 도난당함: 서울"
+   "k": "북한, 2026년 사상 최대 규모인 70억 달러 상당의 가상화폐를 탈취: 서울"
   },
   {
    "s": "CNA",
-   "t": "Higher electricity and gas tariffs from January to March",
-   "u": "https://www.channelnewsasia.com/singapore/electricity-gas-tariff-q1-2027-jan-march-6742426",
-   "k": "1월부터 3월까지 전기 및 가스 요금 인상"
+   "t": "More than 1 million HDB households to receive double U-Save, S&CC rebates in January",
+   "u": "https://www.channelnewsasia.com/singapore/hdb-utilities-u-save-electricity-gas-rebates-january-6742441",
+   "k": "100만 가구 이상의 HDB 가구가 1월에 U-Save, S&CC 환급액 2배 수령 예정"
   },
   {
    "s": "Straits Times",
-   "t": "DBS, OCBC see surge in child savings accounts ahead of SG Child Support Package payouts",
-   "u": "https://www.straitstimes.com/business/dbs-ocbc-see-surge-in-child-savings-accounts-ahead-of-sg-child-support-package-payouts",
-   "k": "DBS, OCBC, 싱가포르 아동 지원 패키지 지급에 앞서 아동 저축 계좌 급증 확인"
+   "t": "askST: How to prepare for your child’s $2,000 annual payouts from April 2027",
+   "u": "https://www.straitstimes.com/business/askst-how-to-prepare-for-your-childs-2000-annual-payouts-from-april-2027",
+   "k": "askST: 2027년 4월부터 자녀에게 연간 2,000달러의 지급금을 받기 위해 준비하는 방법"
   },
   {
    "s": "Bangkok Post",
    "t": "Finnomena flags a trio of investment themes for 2027",
    "u": "https://www.bangkokpost.com/business/investment/3379858/finnomena-flags-a-trio-of-investment-themes-for-2027",
-   "k": "Finnomena, 2027년 투자 테마 3가지 제시"
+   "k": "Finnomena, 2027년 투자 테마 3가지를 제시하다"
   },
   {
    "s": "Euronews",
@@ -95,7 +89,7 @@
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -113,19 +107,13 @@
    "s": "Economic Times",
    "t": "₹1.54L/ night in Kashi? NYE hotel rates beat Thailand",
    "u": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/rs-1-54-lakh-for-one-night-in-kashi-new-year-hotel-rates-beat-prices-in-thailand-and-singapore/articleshow/137157838.cms",
-   "k": "카시에서 1박에 ₹154,000? 새해 전야 호텔 요금이 태국보다 저렴합니다"
+   "k": "카시에서 1박에 ₹154,000? 새해 전야 호텔 요금이 태국보다 비쌉니다"
   },
   {
    "s": "CNN",
-   "t": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5",
-   "k": "검찰, 엘리자베스 홈즈의 새로운 법정 싸움은 '재포장된' 실패한 논리에 기반하고 있다고 주장"
-  },
-  {
-   "s": "CNN",
-   "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 다른 선택지가 없다고 말합니다."
+   "t": "Cuban government orders US diplomats to leave embassy in Havana",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5",
+   "k": "쿠바 정부, 미국 외교관들에게 아바나 대사관을 떠나라고 명령"
   },
   {
    "s": "BBC",
@@ -135,9 +123,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "k": "Claude Desktop의 개인정보 보호에 대한 반발이 Anthropic의 안전성 주장을 시험하다"
+   "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "k": "아시아 은행 사이버 공격으로 인해 2천만 달러의 무단 이체가 발생했습니다. 2027년에 달라질 수 있는 점"
   },
   {
    "s": "CNBC",
@@ -146,22 +134,16 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-   "u": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-   "k": "머스크, 저커버그, 알트만, 아모데이, 미국 의회 AI 청문회에 출석 예정"
-  },
-  {
    "s": "MarketWatch",
    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "k": "다우지수와 S&P 500지수, 2025년 4월 이후 첫 '데드크로스' 기록"
+   "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "TASS",
@@ -173,13 +155,31 @@
    "s": "Al Jazeera",
    "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
    "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-   "k": "미국, 베네수엘라의 니콜라스 마두로와 연관된 것으로 의심되는 사업가 체포"
+   "k": "미국, 베네수엘라의 니콜라스 마두로 대통령과 연관이 있는 것으로 의심되는 사업가 체포"
   },
   {
    "s": "Arab News",
    "t": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
    "u": "https://www.arabnews.com/world/musk-altman-among-ai-bosses-to-face-us-congress-as-democrats-seek-regulation-3018236",
    "k": "민주당이 규제를 추진함에 따라 머스크, 알트만 등 AI 업계 거물들이 미국 의회에 출석할 예정"
+  },
+  {
+   "s": "CNA",
+   "t": "Higher electricity and gas tariffs from January to March",
+   "u": "https://www.channelnewsasia.com/singapore/electricity-gas-tariff-q1-2027-jan-march-6742426",
+   "k": "1월부터 3월까지 전기 및 가스 요금 인상"
+  },
+  {
+   "s": "Straits Times",
+   "t": "DBS, OCBC see surge in child savings accounts ahead of SG Child Support Package payouts",
+   "u": "https://www.straitstimes.com/business/dbs-ocbc-see-surge-in-child-savings-accounts-ahead-of-sg-child-support-package-payouts",
+   "k": "DBS, OCBC, 싱가포르 아동 지원 패키지 지급에 앞서 아동 저축 계좌 급증"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Investment spending target raised to 21%",
+   "u": "https://www.bangkokpost.com/business/investment/3379849/investment-spending-target-raised-to-21",
+   "k": "투자 지출 목표 21%로 상향 조정"
   }
  ]
 }
