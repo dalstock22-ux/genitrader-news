@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:38+09:00",
+ "updated": "2026-12-31T03:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "The hidden reasons Americans aren’t having fun anymore",
    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EQlIxY1dxMU9xMFlWZVg4cGlHcy1iM2hJMlUybEZha3A5Zi03MWhIdU40WTlHODlWQUZUR0JJbFhGMEdIM041b2Q0ZTUwTE44TkVxY1hoaWFXT0Q5eXVnSnNRV0xHdVpmMTRQV3pfNXN5OWNIaTR1ZVZzdEJOekk?oc=5",
    "k": "미국인들이 더 이상 즐거움을 느끼지 못하는 숨겨진 이유"
-  },
-  {
-   "s": "CNN",
-   "t": "A smoke grenade in peanut butter. 5 relic cannonballs. Freddy Krueger-like claws. Here are TSA’s top finds in 2026",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qS1FnQkJObHpoSWQ2VDgzeUdfTjJMaklrZTE3ZHc5Mmd4OVo3THdXR0lLVDBiYzRZTm1WUzhNeXF3Zl9rc0VMaWU3VExUSG9TaUl5UFlhelIwWWZfSGVsdlRXVUZXMGM?oc=5",
-   "k": "땅콩버터에 담긴 연막탄. 유물 대포알 5개. 프레디 크루거 같은 손톱. 다음은 2026년 TSA의 주요 적발 사례입니다."
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Google says the Gemini hack was material. It hasn’t said why",
-   "u": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-   "k": "Google은 Gemini 해킹이 중대한 사안이었다고 밝혔습니다. 그 이유는 밝히지 않았습니다."
+   "t": "Restaurant bankruptcies hit record high in 2026",
+   "u": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "k": "2026년 레스토랑 파산이 사상 최고치를 기록했습니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-   "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
+   "t": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
   },
   {
    "s": "MarketWatch",
@@ -67,12 +61,6 @@
    "t": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
    "u": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
    "k": "유럽의 비판이 거세지는 가운데 스위스가 미국-쿠바 위기 협상을 제안하다"
-  },
-  {
-   "s": "Arab News",
-   "t": "How regional conflict is reshaping spending and business opportunities in Saudi Arabia",
-   "u": "https://www.arabnews.com/business/how-regional-conflict-is-reshaping-spending-and-business-opportunities-in-saudi-arabia-3018155",
-   "k": "지역 분쟁이 사우디아라비아의 지출 및 비즈니스 기회를 어떻게 변화시키고 있는지"
   },
   {
    "s": "CNA",
@@ -129,6 +117,12 @@
    "k": "모두를 놀라게 했던 AI 결혼식이 그렇게 나쁜 것만은 아니었을까요?"
   },
   {
+   "s": "CNN",
+   "t": "Melting glaciers are revealing long lost secrets, from mysterious bodies to millennia-old spears",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVpoVWdCdlN6bnJXemJ2MDZUNnQzZ3NfamJMSGdTdE5VZ19GNUdJbnAtazlCeFVIbG5Fd1FxY014MnhydU83dHlMckVwT3NlX0QtZ3plLVhwWV81aFVMVE9MSGQzTHk4b0k5M2JaeGpNOF9KRjNuelIta3FUNmRrbktOSF9yOVUwU3ZwTTZUdw?oc=5",
+   "k": "빙하가 녹으면서 신비로운 시신부터 수천 년 된 창에 이르기까지 오랫동안 묻혀 있던 비밀이 드러나고 있습니다."
+  },
+  {
    "s": "BBC",
    "t": "Resident investigated after eight killed in German building collapse",
    "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
@@ -136,15 +130,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
-   "u": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
-   "k": "팔로알토, 사상 최고치를 기록하며 신용등급 하향 조정에 개의치 않음 — GE 버노바의 대승도 함께"
+   "t": "Google says the Gemini hack was material. It hasn’t said why",
+   "u": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "k": "Google은 Gemini 해킹이 중대한 사안이었다고 밝혔습니다. 그 이유는 밝히지 않았습니다."
   },
   {
    "s": "Guardian",
-   "t": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
+   "t": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -181,6 +175,12 @@
    "t": "Seatrium’s market value soars nearly $500m on $3b LNG contract win",
    "u": "https://www.straitstimes.com/business/companies-markets/seatriums-market-value-soars-nearly-500m-on-3b-lng-contract-win",
    "k": "Seatrium, 30억 달러 규모의 LNG 계약 수주로 시가총액이 5억 달러 가까이 급등"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Thai stock market Asia’s fourth-best performer in 2026",
+   "u": "https://www.bangkokpost.com/business/general/3379979/thai-stock-market-asias-fourthbest-performer-in-2026",
+   "k": "2026년 아시아에서 네 번째로 높은 성과를 낼 태국 주식 시장"
   }
  ]
 }
