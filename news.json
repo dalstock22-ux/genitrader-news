@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:08:06+09:00",
+  "updated": "2026-12-30T09:58:11+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,41 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "코스피, '마지막 거래일' 1%대 하락 출발…코스닥 강세(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230035751008",
+      "published": "2026-12-30T09:28:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"내년 반도체 한파 예고?\"…마이크론 7일째 추락 삼전닉스 '휘청'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123001006",
+      "published": "2026-12-30T09:18:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "광주에 첫 '래미안' 들어선다…4718가구에 공사비 2조원",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123099196",
+      "published": "2026-12-30T08:43:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "美 반도체 수출규제에도…中, 하룻밤 새 미국산 대두 70만t 쓸어담았다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612309878i",
+      "published": "2026-12-30T08:17:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[밤 사이 해외뉴스 영상] 알리바바·텐센트 40% 폭락…中 증시, 코로나 이후 최악의 한 해",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612309817i",
+      "published": "2026-12-30T08:05:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
@@ -286,45 +321,10 @@
     },
     {
       "category": "부동산",
-      "title": "장특공제 축소에 종부세 강화…2027년 말 주택 매도 분수령",
+      "title": "2027년 넘기면 양도세 수억원 '껑충'…현직 세무사의 조언",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612086790i",
-      "published": "2026-12-29T15:28:44+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "퇴직 후 10년, 새 출발보다 경력 살리는 '옆 칸'에 답 있다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612298117i",
-      "published": "2026-12-29T15:27:47+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'K반도체'에 밀린 일본의 반격…대학에 '승부수' 띄웠다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612298663i",
-      "published": "2026-12-29T15:21:26+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"인생샷 건지러 가자\"…DL그룹, 연말 핫플레이스 조성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122978926",
-      "published": "2026-12-29T15:02:28+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"月 기름값 1만원 들었는데\"…'오토바이 천국'의 놀라운 변신",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612297967i",
-      "published": "2026-12-29T14:46:33+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'김포에 2호선, 남양주에 6호선'…230조 규모 철도망 대개편",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612298324i",
-      "published": "2026-12-29T13:43:00+09:00"
+      "published": "2026-12-29T15:28:00+09:00"
     }
   ]
 }
