@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:38+09:00",
+ "updated": "2026-12-30T22:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -18,7 +18,7 @@
    "s": "CNBC",
    "t": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
    "u": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "k": "오라클, 보도에 따르면 OpenAI 칩을 위해 Broadcom으로부터 최대 157억 달러를 조달할 예정이라고 합니다."
+   "k": "오라클, 보도에 따르면 브로드컴으로부터 OpenAI 칩에 대해 최대 157억 달러를 조달할 예정"
   },
   {
    "s": "CNBC",
@@ -42,7 +42,7 @@
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
@@ -60,13 +60,13 @@
    "s": "Arab News",
    "t": "Israel to advance settlement expansion plans in the occupied West Bank",
    "u": "https://www.arabnews.com/middle-east/israel-to-advance-settlement-expansion-plans-in-the-occupied-west-bank-3018277",
-   "k": "이스라엘, 점령 중인 요르단강 서안 지구 내 정착촌 확장 계획 추진"
+   "k": "이스라엘, 점령 중인 서안지구 정착촌 확장 계획 추진"
   },
   {
    "s": "CNA",
    "t": "'Timely' for Jeffrey Siow to helm Budget 2027: PM Wong",
    "u": "https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-lawrence-wong-6743116",
-   "k": "웡 총리, \"제프리 시오우 장관이 2027년 예산안을 이끌기에 '적기'\""
+   "k": "웡 총리, 제프리 시오우 장관의 2027년 예산안 책임 맡기에 '적기'라고 평가"
   },
   {
    "s": "Straits Times",
@@ -84,13 +84,13 @@
    "s": "Euronews",
    "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
    "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
-   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 Kering 주가 급락"
+   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 케링 주가 급락"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -102,13 +102,13 @@
    "s": "SCMP",
    "t": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
    "u": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적"
+   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적임"
   },
   {
    "s": "Economic Times",
-   "t": "Will govt increase small savings scheme rates?",
-   "u": "https://economictimes.indiatimes.com/wealth/save/small-savings-scheme-interest-rates-2027-will-government-increase-ppf-interest-rate-from-7-1-in-its-quarterly-review-g-sec-yield-inflation-fd-rates-rise/articleshow/137170952.cms",
-   "k": "정부가 소액 저축 제도 금리를 인상할까요?"
+   "t": "Missed SpaceX shares? Your child can still qualify",
+   "u": "https://economictimes.indiatimes.com/world/money/missed-the-first-round-of-free-spacex-shares-for-your-child-you-havent-lost-out-yet-heres-the-real-deadline-to-claim-the-gift/articleshow/137169149.cms",
+   "k": "SpaceX 주식을 놓치셨나요? 자녀는 여전히 자격을 갖출 수 있습니다."
   },
   {
    "s": "CNN",
@@ -126,13 +126,13 @@
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
   },
   {
    "s": "BBC",
    "t": "Resident investigated after eight killed in German building collapse",
    "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-   "k": "독일 건물 붕괴로 8명 사망, 거주자 조사"
+   "k": "독일 건물 붕괴로 8명 사망, 거주자 수사 중"
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
-   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
+   "t": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+   "u": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+   "k": "영국 영화가 박스오피스에서 10억 파운드를 돌파할 것으로 예상되지만, 정말로 회복된 것일까요?"
   },
   {
    "s": "MarketWatch",
@@ -168,19 +168,19 @@
    "s": "Al Jazeera",
    "t": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
    "u": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-   "k": "UN, 가자지구 위기 악화 경고... 이틀째 천막 침수"
+   "k": "UN, 이틀째 계속되는 폭우로 텐트가 침수되는 등 가자지구 위기가 악화되고 있다고 경고"
   },
   {
    "s": "Arab News",
    "t": "Saudi banks’ liquidity improves as foreign funding reliance grows",
    "u": "https://www.arabnews.com/business/saudi-banks-liquidity-improves-as-foreign-funding-reliance-grows-3018265",
-   "k": "외국 자금 의존도가 높아지면서 사우디아라비아 은행들의 유동성이 개선되고 있음"
+   "k": "외국 자금 의존도가 높아지면서 사우디아라비아 은행들의 유동성이 개선되고 있다"
   },
   {
    "s": "CNA",
    "t": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
    "u": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
-   "k": "규제 당국에 따르면, 메타가 이탈리아 선거 데이터 수집에 대한 2,500만 유로의 과징금에 대한 이의 제기를 철회했다고 합니다."
+   "k": "규제 당국, 이탈리아 선거 데이터 수집에 대한 2,500만 유로의 과징금 부과에 대한 메타의 항소를 기각했다고 밝힘"
   }
  ]
 }
