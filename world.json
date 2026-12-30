@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-30T17:40+09:00",
+ "updated": "2026-12-30T18:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmFxUTZ3bVQ3Rzdsa1l3LU1uZDdjanJQZGx2a0Z2MGh3TXNaTW1OZHVXeEltX0VaYTR0MXlXMVJ2TXhIZGJ3WmotZHotRUZualVOQzJSbDZJaTB3NmtsSGZGTnM3NV84WUNVcXRQdVd4RDdvc1JUbXhacnBhc09oZlF5Wm1lTVdGNEdnZmNDbw?oc=5",
-   "k": "미국에서 태어난 11세 소년이 몽골의 새로운 영적 지도자로 즉위하다"
-  },
-  {
-   "s": "CNN",
-   "t": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
-   "k": "'이익을 위한 전쟁': 쿠바 공격과 주식 시장에 대한 트럼프의 발언을 비난하는 민주당 의원"
+   "t": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
+   "k": "메타 AI 책임자, '멍청한' 인간을 묘사하기 위해 비하 표현을 사용한 후 사과"
   },
   {
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
   },
   {
    "s": "BBC",
@@ -39,22 +33,16 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
-   "s": "Guardian",
-   "t": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-   "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
-  },
-  {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
-   "t": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
-   "u": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627",
-   "k": "슬로바키아의 피코 총리와 푸틴 대통령, 모스크바에서 우크라이나 및 에너지 공급 문제 논의"
+   "t": "Russia Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
+   "u": "https://www.themoscowtimes.com/2026/12/30/russia-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
@@ -64,21 +52,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Israel considers 427 new settlement homes in occupied West Bank",
-   "u": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-   "k": "이스라엘, 점령 중인 서안지구에 427채의 새로운 정착촌 주택 건설 검토"
+   "t": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+   "u": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+   "k": "사진: 폭우와 하수로 인해 가자지구 이재민 수용소 위기 악화"
   },
   {
    "s": "Arab News",
-   "t": "Oil falls more than 1% as US stockpiles rise",
-   "u": "https://www.arabnews.com/business/oil-falls-more-than-1-as-us-stockpiles-rise-3018245",
-   "k": "미국 원유 재고 증가로 유가 1% 이상 하락"
+   "t": "Saudi services exports reach $15.7bn in Q3 as travel drives growth",
+   "u": "https://www.arabnews.com/business/saudi-services-exports-reach-157bn-in-q3-as-travel-drives-growth-3018250",
+   "k": "여행 수요 증가에 힘입어 3분기 사우디아라비아 서비스 수출액 157억 달러 기록"
   },
   {
    "s": "CNA",
-   "t": "From personal assistants to bag-minding: How BTS concerts are spawning new businesses in Indonesia",
-   "u": "https://www.channelnewsasia.com/asia/indonesia-bts-concert-economy-side-hustles-entrepreneurs-6742691",
-   "k": "개인 비서부터 가방 보관 서비스까지: BTS 콘서트가 인도네시아에 새로운 비즈니스를 창출하는 방식"
+   "t": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+   "u": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+   "k": "소식통에 따르면, 중국 은행들이 AI 기반 사이버 공격 이후 결제 통제를 강화하고 있다고 합니다."
   },
   {
    "s": "Straits Times",
@@ -90,19 +78,19 @@
    "s": "Bangkok Post",
    "t": "Finnomena flags a trio of investment themes for 2027",
    "u": "https://www.bangkokpost.com/business/investment/3379858/finnomena-flags-a-trio-of-investment-themes-for-2027",
-   "k": "Finnomena, 2027년 투자 테마 3가지 제시"
+   "k": "Finnomena, 2027년 투자 테마 3가지를 제시하다"
   },
   {
    "s": "Euronews",
    "t": "EasyJet Portugal cabin crew strike until 3 January after 280 flights cancelled",
    "u": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-after-280-flights-cancelled",
-   "k": "이지젯 포르투갈 객실 승무원, 280편의 항공편이 취소된 후 1월 3일까지 파업"
+   "k": "이지젯 포르투갈 객실 승무원, 280편의 항공편 취소 후 1월 3일까지 파업"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -112,26 +100,27 @@
   },
   {
    "s": "SCMP",
-   "t": "Gold on track for bumpy 2027 after steepest annual decline in 13 years",
-   "u": "https://www.scmp.com/business/commodities/article/3379770/gold-track-bumpy-2027-after-steepest-annual-decline-13-years",
-   "k": "13년 만에 가장 가파른 연간 하락세를 보인 금 가격, 2027년에도 변동성이 클 것으로 예상"
+   "t": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+   "u": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적"
   },
   {
    "s": "Economic Times",
    "t": "Bank holidays in January 2027: Check full list",
    "u": "https://economictimes.indiatimes.com/wealth/save/bank-holidays-in-january-2027-check-full-list-of-dates-and-states-where-banks-will-remain-closed/articleshow/137163357.cms",
-   "k": "2027년 1월 은행 휴무일: 전체 목록 확인하기"
+   "k": "2027년 1월 은행 휴무일: 전체 목록 확인"
   },
   {
    "s": "CNN",
-   "t": "- CNN",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
+   "t": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmFxUTZ3bVQ3Rzdsa1l3LU1uZDdjanJQZGx2a0Z2MGh3TXNaTW1OZHVXeEltX0VaYTR0MXlXMVJ2TXhIZGJ3WmotZHotRUZualVOQzJSbDZJaTB3NmtsSGZGTnM3NV84WUNVcXRQdVd4RDdvc1JUbXhacnBhc09oZlF5Wm1lTVdGNEdnZmNDbw?oc=5",
+   "k": "미국에서 태어난 11세 소년이 몽골의 새로운 영적 지도자로 즉위하다"
   },
   {
    "s": "CNN",
-   "t": "Cuban government orders US diplomats to leave embassy in Havana",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5",
-   "k": "쿠바 정부, 미국 외교관들에게 아바나 대사관을 떠나라고 명령"
+   "t": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
+   "k": "'이익을 위한 전쟁': 쿠바 공격과 주식 시장에 대한 트럼프의 발언을 비난하는 민주당 의원"
   },
   {
    "s": "BBC",
@@ -152,22 +141,16 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-   "k": "2026년이 위험하게 살아가는 해였다면, 2027년은 호황과 불황 사이에서 명확한 선택을 해야 하는 해처럼 보입니다 | 래리 엘리엇"
-  },
-  {
    "s": "MarketWatch",
    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "k": "다우지수와 S&P 500지수, 2025년 4월 이후 첫 '데드크로스' 기록"
+   "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
   },
   {
    "s": "Moscow Times",
-   "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
-   "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "t": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
+   "u": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627",
+   "k": "슬로바키아의 피코 총리와 푸틴 대통령, 모스크바에서 우크라이나 및 에너지 공급 문제 논의"
   },
   {
    "s": "TASS",
@@ -177,9 +160,27 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "As a crypto millionaire eyes its coast, Nevis debates its future",
-   "u": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
-   "k": "크립토 백만장자가 네비스를 눈독들이는 가운데, 네비스는 미래에 대해 논의하고 있습니다."
+   "t": "Israel considers 427 new settlement homes in occupied West Bank",
+   "u": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+   "k": "이스라엘, 점령 중인 서안지구에 427채의 새로운 정착촌 주택 건설 검토"
+  },
+  {
+   "s": "Arab News",
+   "t": "Oil falls more than 1% as US stockpiles rise",
+   "u": "https://www.arabnews.com/business/oil-falls-more-than-1-as-us-stockpiles-rise-3018245",
+   "k": "미국 재고 증가로 유가 1% 이상 하락"
+  },
+  {
+   "s": "CNA",
+   "t": "From personal assistants to bag-minding: How BTS concerts are spawning new businesses in Indonesia",
+   "u": "https://www.channelnewsasia.com/asia/indonesia-bts-concert-economy-side-hustles-entrepreneurs-6742691",
+   "k": "개인 비서부터 가방 보관 서비스까지: BTS 콘서트가 인도네시아에 새로운 비즈니스를 창출하는 방식"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Singapore banks to compensate customers for losses from cyberattacks: ABS",
+   "u": "https://www.straitstimes.com/business/singapore-banks-to-compensate-customers-for-losses-arising-from-cyber-security-breaches-abs",
+   "k": "싱가포르 은행, 사이버 보안 침해로 인한 고객 손실 보상 예정: ABS"
   }
  ]
 }
