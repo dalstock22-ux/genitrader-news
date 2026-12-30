@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:08:05+09:00",
+  "updated": "2026-12-31T05:38:03+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,13 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "노인만 3억2000만명인데…하루 5곳씩 문 닫는 中 요양원 [차이나 워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301540i",
+      "published": "2026-12-31T05:08:01+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
@@ -173,6 +180,27 @@
       "published": "2026-12-30T20:00:04+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301074g",
+      "published": "2026-12-30T20:00:04+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 러, 김정은 '우크라전 군사지원' 약속에 \"北과 관계 발전 매우 중시\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123021367",
+      "published": "2026-12-30T19:54:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"돈 대신 포켓몬 카드 주세요\"…어느 치과의사의 파격 제안",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123021277",
+      "published": "2026-12-30T19:53:48+09:00"
+    },
+    {
       "category": "부동산",
       "title": "서초 반포현대 재건축 부담금 175억 확정",
       "source": "한국경제",
@@ -257,6 +285,20 @@
       "published": "2026-12-30T17:15:34+09:00"
     },
     {
+      "category": "부동산",
+      "title": "수도권서 '양육특화주택' 1577가구 공급",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123017521",
+      "published": "2026-12-30T17:14:45+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "동부건설, SK 용인 반도체 단지서 3213억 수주",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123017551",
+      "published": "2026-12-30T17:14:34+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "트럼프는 '3차전쟁' 두려워하는데.. 미국산 대두 산 中, 노림수는 [워싱턴나우+]",
       "source": "한국경제",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261230111600051",
       "published": "2026-12-30T16:00:02+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "두산건설 '위브' 25주년…입주 후에도 단지 찾아 불편 듣는다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301276i",
-      "published": "2026-12-30T14:58:34+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "한 달에 13번 정전…참다못해 지붕에서 전기 캐는 나라들",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301222i",
-      "published": "2026-12-30T14:47:29+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "AI 인프라 호황의 역설…美 코젠트, 1년 새 주가 87% 폭락",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612300758i",
-      "published": "2026-12-30T14:33:45+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "태릉CC 6800가구 유산평가 문턱 넘었다…공원녹지 40%이상 확보",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301116i",
-      "published": "2026-12-30T14:14:27+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "국고채 금리 일제히 하락…3년물 장중 연 3.507%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230091900008",
-      "published": "2026-12-30T11:44:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "3개월 이상 공실 임대주택 입주에 소득·자산 안 본다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230074500003",
-      "published": "2026-12-30T11:30:00+09:00"
     }
   ]
 }
