@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:08+09:00",
+ "updated": "2026-12-30T13:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -21,9 +21,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
-   "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "k": "트럼프 대통령, 유엔이 미국 공습을 비난하는 가운데 '쿠바 독재 정권에 대한 인내심은 무한하지 않다'고 발언"
+   "t": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "k": "Claude Desktop의 개인정보 보호에 대한 반발이 Anthropic의 안전성 주장을 시험에 들게 하다"
   },
   {
    "s": "CNBC",
@@ -123,9 +123,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "k": "Claude Desktop의 개인정보 보호에 대한 반발이 Anthropic의 안전성 주장을 시험에 들게 하다"
+   "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "k": "트럼프 대통령, 유엔이 미국 공습을 비난하는 가운데 '쿠바 독재 정권에 대한 인내심은 무한하지 않다'고 발언"
   },
   {
    "s": "CNBC",
