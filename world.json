@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:08+09:00",
+ "updated": "2026-12-30T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -21,10 +21,16 @@
    "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
   },
   {
+   "s": "BBC",
+   "t": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+   "u": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+   "k": "수상 경력에 빛나는 호주 작가에 대한 AI 의혹으로 인해 잡지가 해당 작가의 글을 삭제함"
+  },
+  {
    "s": "CNBC",
-   "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "k": "트럼프 대통령, 유엔이 미국 공습을 비난하는 가운데 '쿠바 독재 정권에 대한 인내심은 무한하지 않다'고 발언"
+   "t": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+   "u": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "k": "2026년 비트코인에 대한 가장 대담한 예측이 나왔습니다. $25,000에서 $150,000까지 다양합니다."
   },
   {
    "s": "CNBC",
@@ -52,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
-   "u": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
-   "k": "앤서니 데이비스, 대형 트레이드로 워리어스로 이적 – 보도"
+   "t": "Google says hackers stole code from Gemini AI models",
+   "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+   "k": "Google, 해커가 Gemini AI 모델에서 코드를 도난했다고 밝혀"
   },
   {
    "s": "Arab News",
@@ -64,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "More than 1 million HDB households to receive double U-Save, S&CC rebates in January",
-   "u": "https://www.channelnewsasia.com/singapore/hdb-utilities-u-save-electricity-gas-rebates-january-6742441",
-   "k": "100만 가구 이상의 HDB 가구가 1월에 U-Save, S&CC 환급액 2배 수령 예정"
+   "t": "China blames Taiwan for betraying its own interests over US chip bill",
+   "u": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
+   "k": "중국, 미국 반도체 법안과 관련해 대만이 자국 이익을 배신했다고 비난"
   },
   {
    "s": "Straits Times",
-   "t": "South Korea blocks Naver’s US$11 billion takeover of crypto exchange operator",
-   "u": "https://www.straitstimes.com/business/south-korea-blocks-navers-us11-billion-takeover-of-crypto-exchange-operator",
-   "k": "한국, 네이버의 암호화폐 거래소 운영사 110억 달러 인수 차단"
+   "t": "Japan’s Nikkei set for more than 20% annual gain as yen, JGBs tumble",
+   "u": "https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble",
+   "k": "엔화, 일본 국채(JGB) 가치 하락으로 일본 닛케이 지수 연간 상승률 20% 이상 기록 전망"
   },
   {
    "s": "Bangkok Post",
@@ -106,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "₹1.54L/ night in Kashi? NYE hotel rates beat Thailand",
-   "u": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/rs-1-54-lakh-for-one-night-in-kashi-new-year-hotel-rates-beat-prices-in-thailand-and-singapore/articleshow/137157838.cms",
-   "k": "카시에서 1박에 ₹154,000? 새해 전야 호텔 요금이 태국보다 비쌉니다"
+   "t": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-30-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137159510.cms",
+   "k": "오늘의 금 시세: 24K, 22K, 20K, 18K 가격 비교"
   },
   {
    "s": "CNN",
@@ -129,9 +135,9 @@
   },
   {
    "s": "CNBC",
-   "t": "The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000",
-   "u": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "k": "2026년 비트코인에 대한 가장 대담한 예측이 나왔습니다. $25,000에서 $150,000까지 다양합니다."
+   "t": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "u": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "k": "오라클, 보도에 따르면 OpenAI 칩을 위해 Broadcom으로부터 최대 157억 달러를 조달할 예정이라고 합니다."
   },
   {
    "s": "CNBC",
@@ -159,9 +165,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-   "u": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-   "k": "서울 정보기관, 북한이 2026년 사상 최대 규모인 70억 달러 상당의 암호화폐를 도난했다고 밝혀"
+   "t": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+   "u": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
+   "k": "앤서니 데이비스, 대형 트레이드로 워리어스로 이적 – 보도"
   },
   {
    "s": "Arab News",
@@ -171,15 +177,9 @@
   },
   {
    "s": "CNA",
-   "t": "Higher electricity and gas tariffs from January to March",
-   "u": "https://www.channelnewsasia.com/singapore/electricity-gas-tariff-q1-2027-jan-march-6742426",
-   "k": "1월부터 3월까지 전기 및 가스 요금 인상"
-  },
-  {
-   "s": "Straits Times",
-   "t": "askST: How to prepare for your child’s $2,000 annual payouts from April 2027",
-   "u": "https://www.straitstimes.com/business/askst-how-to-prepare-for-your-childs-2000-annual-payouts-from-april-2027",
-   "k": "askST: 2027년 4월부터 자녀에게 연간 2,000달러의 지급금을 받기 위해 준비하는 방법"
+   "t": "More than 1 million HDB households to receive double U-Save, S&CC rebates in January",
+   "u": "https://www.channelnewsasia.com/singapore/hdb-utilities-u-save-electricity-gas-rebates-january-6742441",
+   "k": "100만 가구 이상의 HDB 가구가 1월에 U-Save, S&CC 환급액 2배 수령 예정"
   }
  ]
 }
