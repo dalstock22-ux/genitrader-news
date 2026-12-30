@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:08+09:00",
+ "updated": "2026-12-31T08:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,15 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "k": "스냅, 아동의 소셜 미디어 사용과 관련해 주 법무장관들과의 합의에 따라 최대 5억 달러를 지불하기로 합의"
-  },
-  {
-   "s": "CNBC",
-   "t": "Prediction market traders are split on rate outlook for 2027",
-   "u": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "k": "예측 시장 트레이더들은 2027년 금리 전망에 대해 의견이 분분합니다."
+   "t": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "u": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "k": "이 작은 아시아 국가가 관광객을 태운 에어택시를 최초로 운항할 예정입니다."
   },
   {
    "s": "Guardian",
@@ -70,9 +64,9 @@
   },
   {
    "s": "CNA",
-   "t": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-   "u": "https://www.channelnewsasia.com/business/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-6743811",
-   "k": "몇 주간의 추측 끝에 NSA가 취약한 암호화 알고리즘을 식별하다"
+   "t": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
+   "u": "https://www.channelnewsasia.com/business/south-korea-inflation-quickens-27-in-2026-keeps-policy-tightening-bias-alive-6743911",
+   "k": "한국의 인플레이션, 2026년 2.7%로 가속화되며 통화 긴축 기조 유지"
   },
   {
    "s": "Straits Times",
@@ -82,9 +76,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Thai Oil sells stake in Indonesian chemical firm for $900m",
-   "u": "https://www.bangkokpost.com/business/general/3379986/thai-oil-sells-stake-in-indonesian-chemical-firm-for-900m",
-   "k": "태국석유공사, 인도네시아 화학 기업 지분을 9억 달러에 매각"
+   "t": "Subdued tourism spending",
+   "u": "https://www.bangkokpost.com/business/general/3380104/subdued-tourism-spending",
+   "k": "관광 지출 감소"
   },
   {
    "s": "Euronews",
@@ -136,15 +130,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "k": "연준 의사록 발표를 앞두고 국채 수익률이 소폭 상승했으며, 투자자들은 1월 금리 인상을 저울질하고 있습니다."
+   "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "k": "스냅, 아동의 소셜 미디어 사용과 관련해 주 법무장관들과의 합의에 따라 최대 5억 달러를 지불하기로 합의"
   },
   {
    "s": "CNBC",
-   "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "u": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "k": "연준 관계자들은 향후 추가적인 금리 인상을 전망하며, 일부는 더 큰 폭의 인상에 대해 열린 태도를 보이고 있다고 의사록이 보여줍니다."
+   "t": "Prediction market traders are split on rate outlook for 2027",
+   "u": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "k": "예측 시장 트레이더들은 2027년 금리 전망에 대해 의견이 분분합니다."
   },
   {
    "s": "Guardian",
@@ -178,9 +172,15 @@
   },
   {
    "s": "CNA",
-   "t": "'Stay another day': Meet the volunteers manning suicide crisis hotlines this year-end season",
-   "u": "https://www.channelnewsasia.com/singapore/sos-crisis-hotline-suicide-prevention-volunteers-6735976",
-   "k": "'하루만 더 버텨보세요': 연말연시 자살 위기 핫라인을 운영하는 자원봉사자들을 만나보세요"
+   "t": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
+   "u": "https://www.channelnewsasia.com/business/australias-woolworths-says-recent-cyberattacks-hit-sales-647-million-6743896",
+   "k": "호주의 울워스, 최근 사이버 공격으로 매출 6억 4,700만 달러 감소했다고 밝혀"
+  },
+  {
+   "s": "Straits Times",
+   "t": "US stocks drop as AI uncertainty mounts",
+   "u": "https://www.straitstimes.com/business/companies-markets/stocks-drop-as-ai-uncertainty-mounts",
+   "k": "AI 불확실성이 커지면서 미국 주식 하락"
   }
  ]
 }
