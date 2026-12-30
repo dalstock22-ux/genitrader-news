@@ -1,24 +1,23 @@
 {
- "updated": "2026-12-30T11:40+09:00",
+ "updated": "2026-12-30T12:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5",
-   "k": "검찰, 엘리자베스 홈즈의 새로운 법정 싸움은 '재포장된' 실패한 논리에 기반하고 있다고 주장"
+   "t": "- CNN",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
   },
   {
    "s": "CNN",
    "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 다른 선택지가 없다고 말합니다."
+   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
   },
   {
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -33,16 +32,10 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
-   "s": "Guardian",
-   "t": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
-   "u": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-   "k": "내년에 영국에서 65세 이상 인구가 처음으로 아동 인구를 초과할 것으로 예상됩니다."
-  },
-  {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
@@ -58,33 +51,33 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-   "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-   "k": "미국, 베네수엘라의 니콜라스 마두로와 연관된 것으로 의심되는 사업가 체포"
+   "t": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "k": "예멘 후티 반군, 사우디아라비아 에너지 시설 공격 주장 및 홍해 항구에 대한 경고"
   },
   {
    "s": "Arab News",
    "t": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
    "u": "https://www.arabnews.com/world/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul-3018239",
-   "k": "북한, 2026년 역대 최대 규모인 70억 달러 상당의 가상화폐를 도난당함: 서울"
+   "k": "북한, 2026년 사상 최대 규모인 70억 달러 상당의 가상화폐를 탈취: 서울"
   },
   {
    "s": "CNA",
-   "t": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
-   "u": "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276",
-   "k": "중국 칩 설계업체 CVA 이노베이션, XTX 테크놀로지 홍콩 상장 첫날 주가 급등"
+   "t": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+   "u": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+   "k": "Oracle이 OpenAI의 할라페뇨 칩을 구매하기 위해 최대 160억 달러를 차입했다고 The Information이 보도했습니다."
   },
   {
    "s": "Straits Times",
    "t": "5.3 million cyberthreats targeting Singapore’s financial sector blocked in 30 days: Fortinet",
    "u": "https://www.straitstimes.com/business/5-3-million-cyberthreats-targeting-singapores-financial-sector-blocked-in-30-days-fortinet",
-   "k": "싱가포르 금융 부문을 겨냥한 사이버 위협 530만 건이 30일 만에 차단됨: 포티넷(Fortinet)"
+   "k": "싱가포르 금융 부문을 겨냥한 사이버 위협 530만 건이 30일 만에 차단됨: 포티넷"
   },
   {
    "s": "Bangkok Post",
-   "t": "Investment spending target raised to 21%",
-   "u": "https://www.bangkokpost.com/business/investment/3379849/investment-spending-target-raised-to-21",
-   "k": "투자 지출 목표 21%로 상향 조정"
+   "t": "Finnomena flags a trio of investment themes for 2027",
+   "u": "https://www.bangkokpost.com/business/investment/3379858/finnomena-flags-a-trio-of-investment-themes-for-2027",
+   "k": "Finnomena, 2027년 투자 테마 3가지를 제시하다"
   },
   {
    "s": "Euronews",
@@ -96,7 +89,7 @@
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -106,9 +99,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar",
-   "u": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
-   "k": "홍콩 IPO 일정이 마무리되는 가운데 중국 본토 반도체 기업 CVA와 XTX의 주가가 상장과 동시에 급등했습니다."
+   "t": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
+   "u": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+   "k": "중국, 침체된 자동차 시장 활성화를 위해 전기차 신규 구매자에게 12% 보조금 제공"
   },
   {
    "s": "Economic Times",
@@ -118,9 +111,9 @@
   },
   {
    "s": "CNN",
-   "t": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDFRRDh3bl9CM3FSTGFvY0ktTFE2eXJvSkQtamJvRTFibDdaWFZRX0Z5dG1kZkNRbnZVZHNlS21JZlU0b0dFTXFDTVJmczdpdFRqbzcyQzcwazl6QUs4ekcwT2NLbHdmNmU5Qi1JMnZzMDNPd01rTE5fSkd2dmtSSUVlb0lpc1VJU1E?oc=5",
-   "k": "판사가 트럼프 미디어의 대통령 게시물 조기 접근 계획 10만 달러가 위헌일 가능성이 높다고 판결"
+   "t": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5",
+   "k": "검찰, 엘리자베스 홈즈의 새로운 법정 싸움은 '재포장된' 실패한 논리에 기반하고 있다고 주장"
   },
   {
    "s": "CNN",
@@ -147,22 +140,16 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-   "u": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-   "k": "머스크, 저커버그, 알트만, 아모데이, 미국 의회 AI 청문회에 출석 예정"
-  },
-  {
    "s": "MarketWatch",
    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "k": "다우지수와 S&P 500지수, 2025년 4월 이후 첫 '데드크로스' 기록"
+   "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "TASS",
@@ -172,15 +159,27 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-   "u": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-   "k": "아르헨티나, 투자자에게 시민권을 부여하는 '골든 패스포트' 가격 인상"
+   "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "k": "미국, 베네수엘라의 니콜라스 마두로 대통령과 연관이 있는 것으로 의심되는 사업가 체포"
   },
   {
    "s": "Arab News",
    "t": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
    "u": "https://www.arabnews.com/world/musk-altman-among-ai-bosses-to-face-us-congress-as-democrats-seek-regulation-3018236",
    "k": "민주당이 규제를 추진함에 따라 머스크, 알트만 등 AI 업계 거물들이 미국 의회에 출석할 예정"
+  },
+  {
+   "s": "CNA",
+   "t": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
+   "u": "https://www.channelnewsasia.com/east-asia/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul-6740896",
+   "k": "북한, 2026년 역대 최대 규모인 70억 달러 상당의 가상화폐를 도난 - 서울"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Hyundai, Kia reach US$80 million multi-state settlement in US over engine fires",
+   "u": "https://www.straitstimes.com/business/hyundai-kia-reach-us80-million-multistate-settlement-over-engine-fires",
+   "k": "현대차·기아, 미국에서 엔진 화재 관련 다주 합의금 미화 8천만 달러에 합의"
   }
  ]
 }
