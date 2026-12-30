@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:38:11+09:00",
+  "updated": "2026-12-31T02:38:08+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612312332i",
+      "published": "2026-12-31T00:37:19+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612302321i",
+      "published": "2026-12-31T00:02:12+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "佛 마약 거물, 사법부 실수로 풀려났다가 '잠적'…전자발찌도 먹통",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123023077",
+      "published": "2026-12-30T23:30:43+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"영국 내년 65세 이상이 미성년 웃돌 수도…인구 증가 21세기 최소\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123022647",
+      "published": "2026-12-30T22:37:07+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
@@ -118,10 +146,24 @@
     },
     {
       "category": "부동산",
+      "title": "LH, 민간 매각 대신 '직접시행'으로 성과냈다…올해 목표치 134% 달성",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301198i",
+      "published": "2026-12-30T17:32:02+09:00"
+    },
+    {
+      "category": "부동산",
       "title": "전세난 숨통 트일까…'든든전세주택' 900가구 오늘부터 모집",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612309963i",
       "published": "2026-12-30T17:30:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "국내 첫 영구임대 하계5단지...49층 1336가구로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301224i",
+      "published": "2026-12-30T17:25:06+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612309588i",
       "published": "2026-12-30T00:42:22+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "월가 강세론자의 경고…산타랠리 또다른 복병은? [박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612309578i",
-      "published": "2026-12-30T00:20:05+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "사슴 개체수 증가에 日 골머리…구급차 충돌 이송 지연 되기도",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122995597",
-      "published": "2026-12-29T23:29:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "중국인은 싸게 먹는다는데…한국서 가격 뛴 '과일' 정체 [프라이스&]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612299542i",
-      "published": "2026-12-29T23:01:19+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "최고성능 AI에 천문학적 투자했는데…기업들 '가성비AI' 찾는다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612299531i",
-      "published": "2026-12-29T22:56:48+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "“내년엔 AI로 돈 버는 기업 사라”…월가가 꼽은 유망주 10곳[월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612299526i",
-      "published": "2026-12-29T22:29:58+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "주가는 떨어졌지만 주주 몫은 커진다…SK스퀘어의 '반전 카드' [분석+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122994897",
-      "published": "2026-12-29T21:13:01+09:00"
     }
   ]
 }
