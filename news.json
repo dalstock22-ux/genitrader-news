@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T04:38:07+09:00",
+  "updated": "2026-12-31T05:08:05+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -96,6 +96,13 @@
       "published": "2026-12-30T22:26:21+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123015636",
+      "published": "2026-12-30T22:00:01+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
       "source": "한국경제",
@@ -138,11 +145,32 @@
       "published": "2026-12-30T20:21:56+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "교황, 미국·쿠바 대화 촉구…\"쿠바 국민 안녕이 최우선\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123021297",
+      "published": "2026-12-30T20:18:15+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261230175600530",
       "published": "2026-12-30T20:14:02+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "미국서 태어난 11세 쌍둥이…티베트 서열 3위로 즉위",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123021027",
+      "published": "2026-12-30T20:02:03+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612299525i",
+      "published": "2026-12-30T20:00:04+09:00"
     },
     {
       "category": "부동산",
@@ -215,6 +243,20 @@
       "published": "2026-12-30T17:17:00+09:00"
     },
     {
+      "category": "부동산",
+      "title": "첫 영구임대 하계5, 49층 1336가구로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123017511",
+      "published": "2026-12-30T17:16:05+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "나이·소득 안 본다…든든전세주택 900가구 모집",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123017541",
+      "published": "2026-12-30T17:15:34+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "트럼프는 '3차전쟁' 두려워하는데.. 미국산 대두 산 中, 노림수는 [워싱턴나우+]",
       "source": "한국경제",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261230074500003",
       "published": "2026-12-30T11:30:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 강서·하남교산 등에 청년특화주택 982가구 공급",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230058900003",
-      "published": "2026-12-30T11:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[오전시황] 올 마지막장 삼전·닉스 3%대 약세…코스닥은 1%대 상승",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612300688i",
-      "published": "2026-12-30T11:25:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 추가 금리 인상 전망에 '킹달러'…달러 가치 11년 만에 최대폭 상승",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612300571i",
-      "published": "2026-12-30T11:01:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "흔들리는 '엔비디아 천하'…구글, 내년 AI 반도체 생산량 따라잡는다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612300520i",
-      "published": "2026-12-30T10:52:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "코스피, '마지막 거래일' 1%대 하락 출발…코스닥 강세(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230035751008",
-      "published": "2026-12-30T09:28:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "\"내년 반도체 한파 예고?\"…마이크론 7일째 추락 삼전닉스 '휘청'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123001006",
-      "published": "2026-12-30T09:18:00+09:00"
     }
   ]
 }
