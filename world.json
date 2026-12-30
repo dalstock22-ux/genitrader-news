@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:08+09:00",
+ "updated": "2026-12-31T02:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "The hidden reasons Americans aren’t having fun anymore",
    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EQlIxY1dxMU9xMFlWZVg4cGlHcy1iM2hJMlUybEZha3A5Zi03MWhIdU40WTlHODlWQUZUR0JJbFhGMEdIM041b2Q0ZTUwTE44TkVxY1hoaWFXT0Q5eXVnSnNRV0xHdVpmMTRQV3pfNXN5OWNIaTR1ZVZzdEJOekk?oc=5",
    "k": "미국인들이 더 이상 즐거움을 느끼지 못하는 숨겨진 이유"
+  },
+  {
+   "s": "CNN",
+   "t": "A smoke grenade in peanut butter. 5 relic cannonballs. Freddy Krueger-like claws. Here are TSA’s top finds in 2026",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qS1FnQkJObHpoSWQ2VDgzeUdfTjJMaklrZTE3ZHc5Mmd4OVo3THdXR0lLVDBiYzRZTm1WUzhNeXF3Zl9rc0VMaWU3VExUSG9TaUl5UFlhelIwWWZfSGVsdlRXVUZXMGM?oc=5",
+   "k": "땅콩버터에 담긴 연막탄. 유물 대포알 5개. 프레디 크루거 같은 손톱. 다음은 2026년 TSA의 주요 적발 사례입니다."
   },
   {
    "s": "BBC",
@@ -22,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "k": "트럼프 대통령, 유엔이 미국 공습을 비난하는 가운데 '쿠바 독재 정권에 대한 인내심은 무한하지 않다'고 발언"
+   "t": "Google says the Gemini hack was material. It hasn’t said why",
+   "u": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "k": "Google은 Gemini 해킹이 중대한 사안이었다고 밝혔습니다. 그 이유는 밝히지 않았습니다."
   },
   {
    "s": "CNBC",
@@ -34,15 +40,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
+   "t": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
    "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
    "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
-   "t": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-   "u": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-   "k": "올해도 '산타 랠리'가 없다면 어떻게 될까요? 투자자들이 2027년을 두고 당황할 필요가 없는 이유."
+   "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
@@ -52,15 +58,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock indices show mixed dynamics as trading in 2026 ends",
-   "u": "https://tass.com/economy/2243681",
-   "k": "2026년 거래가 종료되면서 러시아 주가 지수가 혼조세를 보이고 있습니다."
+   "t": "IAEA reports 30th loss of external power supply at ZNPP since 2022",
+   "u": "https://tass.com/world/2243689",
+   "k": "IAEA, 2022년 이후 30번째로 자포리자 원자력 발전소 외부 전력 공급 중단 보고"
   },
   {
    "s": "Al Jazeera",
-   "t": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-   "u": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-   "k": "한국 금융감독원이 네이버의 110억 달러 규모 암호화폐 거래소 인수 건을 차단했습니다."
+   "t": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+   "u": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+   "k": "유럽의 비판이 거세지는 가운데 스위스가 미국-쿠바 위기 협상을 제안하다"
   },
   {
    "s": "Arab News",
@@ -112,21 +118,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Axis Bank told to unlock ₹12 lakh frozen over ₹1",
-   "u": "https://economictimes.indiatimes.com/news/india/gujarat-high-court-orders-axis-bank-to-unfreeze-12-lakh-account-frozen-over-suspicious-1-transaction/articleshow/137175732.cms",
-   "k": "Axis Bank, 1루피 때문에 동결된 120만 루피 해제하라는 명령 받아"
+   "t": "Google AI hack: Did China steal its latest code?",
+   "u": "https://economictimes.indiatimes.com/world/us/google-gemini-ai-hack-could-china-or-russia-get-googles-latest-ai-technology-were-gemini-4-models-and-users-personal-data-compromised/articleshow/137176174.cms",
+   "k": "Google AI 해킹: 중국이 최신 코드를 훔쳤는가?"
   },
   {
    "s": "CNN",
    "t": "Maybe that AI wedding that scared everyone wasn’t such a bad thing?",
    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1Eza3o3LXYzTjZ0bUxiVUNBWm1sMDRtSFBZa09kU0JiQlUtWWVSbGFKdEpLX01QdDdQS0Q0YVVOaUZIQWQwcHR5SzZ0VHc1S3B6bGpfOEVZY1dCamRjeHV3ZDVZbmRsWlVWcTdoVFh2dDI2NTNQV3B2bGVKRlVld3JCQnp6UVE?oc=5",
    "k": "모두를 놀라게 했던 AI 결혼식이 그렇게 나쁜 것만은 아니었을까요?"
-  },
-  {
-   "s": "CNN",
-   "t": "Melting glaciers are revealing long lost secrets, from mysterious bodies to millennia-old spears",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVpoVWdCdlN6bnJXemJ2MDZUNnQzZ3NfamJMSGdTdE5VZ19GNUdJbnAtazlCeFVIbG5Fd1FxY014MnhydU83dHlMckVwT3NlX0QtZ3plLVhwWV81aFVMVE9MSGQzTHk4b0k5M2JaeGpNOF9KRjNuelIta3FUNmRrbktOSF9yOVUwU3ZwTTZUdw?oc=5",
-   "k": "빙하가 녹으면서 신비로운 시신부터 수천 년 된 창에 이르기까지 오랫동안 묻혀 있던 비밀이 드러나고 있습니다."
   },
   {
    "s": "BBC",
@@ -136,15 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "k": "스냅, 아동의 소셜 미디어 사용과 관련해 주 법무장관들과의 합의에 따라 최대 5억 달러를 지불하기로 합의"
-  },
-  {
-   "s": "CNBC",
-   "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-   "u": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
+   "t": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+   "u": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+   "k": "팔로알토, 사상 최고치를 기록하며 신용등급 하향 조정에 개의치 않음 — GE 버노바의 대승도 함께"
   },
   {
    "s": "Guardian",
@@ -154,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-   "u": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "k": "연준은 인플레이션을 억제하기 위해 어느 정도까지 나아갈 의향이 있을까요? 회의록은 12월 투표와 다음 투표에 대한 더 많은 단서를 제공할 수 있습니다."
+   "t": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+   "u": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "k": "올해도 '산타 랠리'가 없다면 어떻게 될까요? 투자자들이 2027년을 두고 당황할 필요가 없는 이유."
   },
   {
    "s": "Moscow Times",
@@ -166,21 +160,27 @@
   },
   {
    "s": "TASS",
-   "t": "Russia’s GDP for Q3 2026 totals $732.7 billion — statistics service",
-   "u": "https://tass.com/economy/2243675",
-   "k": "러시아의 2026년 3분기 GDP는 총 7,327억 달러 — 통계청"
+   "t": "ZNPP experiences brief loss of external power supply overnight — plant",
+   "u": "https://tass.com/economy/2243687",
+   "k": "자포리자 원자력 발전소, 야간에 외부 전력 공급이 잠시 중단되는 사태 발생 — 발전소 측"
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-   "u": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-   "k": "트럼프의 관세 정책은 어떤 목표 달성에도 '완전히 실패'했다는 전문가들"
+   "t": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+   "u": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+   "k": "한국 금융감독원이 네이버의 110억 달러 규모 암호화폐 거래소 인수 건을 차단했습니다."
   },
   {
    "s": "CNA",
    "t": "Italy reports surge in cyberattacks on banks, energy and IT firms",
    "u": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481",
    "k": "이탈리아, 은행, 에너지 및 IT 기업을 대상으로 한 사이버 공격 급증 보고"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Seatrium’s market value soars nearly $500m on $3b LNG contract win",
+   "u": "https://www.straitstimes.com/business/companies-markets/seatriums-market-value-soars-nearly-500m-on-3b-lng-contract-win",
+   "k": "Seatrium, 30억 달러 규모의 LNG 계약 수주로 시가총액이 5억 달러 가까이 급등"
   }
  ]
 }
