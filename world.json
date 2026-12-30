@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:08+09:00",
+ "updated": "2026-12-30T14:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -45,15 +45,15 @@
   },
   {
    "s": "TASS",
-   "t": "Brent oil price drops below $87 per barrel on London’s ICE first since December 17",
-   "u": "https://tass.com/economy/2243155",
-   "k": "브렌트유 가격, 12월 17일 이후 처음으로 런던 ICE에서 배럴당 87달러 아래로 하락"
+   "t": "Russian forces strike defense industry, power facilities in, outside Kiev, Lvov Region",
+   "u": "https://tass.com/politics/2243171",
+   "k": "러시아군, 키예프 및 리비우주 내외의 방위 산업 및 전력 시설 공격"
   },
   {
    "s": "Al Jazeera",
-   "t": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-   "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-   "k": "예멘 후티 반군, 사우디아라비아 에너지 시설 공격 주장 및 홍해 항구에 대한 경고"
+   "t": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+   "u": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+   "k": "서울 정보기관, 북한이 2026년 사상 최대 규모인 70억 달러 상당의 암호화폐를 도난했다고 밝혀"
   },
   {
    "s": "Arab News",
@@ -147,15 +147,15 @@
   },
   {
    "s": "TASS",
-   "t": "Ukraine to allocate 1 billion euros from EU loan to weapons production — PM",
-   "u": "https://tass.com/world/2243139",
-   "k": "우크라이나, EU 차관 중 10억 유로를 무기 생산에 할당할 예정 — 총리"
+   "t": "Brent oil price drops below $87 per barrel on London’s ICE first since December 17",
+   "u": "https://tass.com/economy/2243155",
+   "k": "브렌트유 가격, 12월 17일 이후 처음으로 런던 ICE에서 배럴당 87달러 아래로 하락"
   },
   {
    "s": "Al Jazeera",
-   "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-   "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-   "k": "미국, 베네수엘라의 니콜라스 마두로 대통령과 연관이 있는 것으로 의심되는 사업가 체포"
+   "t": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "k": "예멘 후티 반군, 사우디아라비아 에너지 시설 공격 주장 및 홍해 항구에 대한 경고"
   },
   {
    "s": "Arab News",
