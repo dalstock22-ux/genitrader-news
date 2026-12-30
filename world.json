@@ -1,17 +1,12 @@
 {
- "updated": "2026-12-30T17:08+09:00",
+ "updated": "2026-12-30T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "- CNN",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
-  },
-  {
-   "s": "CNN",
-   "t": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
-   "k": "'이익을 위한 전쟁': 쿠바 공격과 주식 시장에 대한 트럼프의 발언을 비난하는 민주당 의원"
+   "t": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmFxUTZ3bVQ3Rzdsa1l3LU1uZDdjanJQZGx2a0Z2MGh3TXNaTW1OZHVXeEltX0VaYTR0MXlXMVJ2TXhIZGJ3WmotZHotRUZualVOQzJSbDZJaTB3NmtsSGZGTnM3NV84WUNVcXRQdVd4RDdvc1JUbXhacnBhc09oZlF5Wm1lTVdGNEdnZmNDbw?oc=5",
+   "k": "미국에서 태어난 11세 소년이 몽골의 새로운 영적 지도자로 즉위하다"
   },
   {
    "s": "BBC",
@@ -38,6 +33,12 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
+   "s": "Guardian",
+   "t": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
+  },
+  {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
@@ -51,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Russia targets military-industrial, energy sites in Ukrainian regions in overnight strike",
-   "u": "https://tass.com/politics/2243215",
-   "k": "러시아, 야간 공습으로 우크라이나 지역의 군수 산업 및 에너지 시설을 목표로 삼다"
+   "t": "Bitcoin suffers worst performance since 2022 amid wallet hacking fears — FT",
+   "u": "https://tass.com/economy/2243233",
+   "k": "지갑 해킹 우려로 인해 비트코인이 2022년 이후 최악의 성과를 보이고 있습니다 — FT"
   },
   {
    "s": "Al Jazeera",
-   "t": "As a crypto millionaire eyes its coast, Nevis debates its future",
-   "u": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
-   "k": "크립토 백만장자가 네비스를 눈독들이는 가운데, 네비스는 미래에 대해 논의하고 있습니다."
+   "t": "Israel considers 427 new settlement homes in occupied West Bank",
+   "u": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+   "k": "이스라엘, 점령 중인 서안지구에 427채의 새로운 정착촌 주택 건설 검토"
   },
   {
    "s": "Arab News",
@@ -69,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Meta AI chief apologises for using dehumanising slur in ‘humans are so stupid’ rant",
-   "u": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726",
-   "k": "메타 AI 책임자, '인간은 너무 멍청하다'는 비인간적인 비방 발언에 대해 사과"
+   "t": "From personal assistants to bag-minding: How BTS concerts are spawning new businesses in Indonesia",
+   "u": "https://www.channelnewsasia.com/asia/indonesia-bts-concert-economy-side-hustles-entrepreneurs-6742691",
+   "k": "개인 비서부터 가방 보관 서비스까지: BTS 콘서트가 인도네시아에 새로운 비즈니스를 창출하는 방식"
   },
   {
    "s": "Straits Times",
@@ -87,9 +88,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Google says hacker stole code behind two of its Gemini AI models",
-   "u": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
-   "k": "Google, 해커가 자사 Gemini AI 모델 2개의 코드를 도용했다고 밝혀"
+   "t": "EasyJet Portugal cabin crew strike until 3 January after 280 flights cancelled",
+   "u": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-after-280-flights-cancelled",
+   "k": "이지젯 포르투갈 객실 승무원, 280편의 항공편 취소 후 1월 3일까지 파업"
   },
   {
    "s": "MercoPress",
@@ -111,15 +112,20 @@
   },
   {
    "s": "Economic Times",
-   "t": "Govt details bank customer rights after cyberattack",
-   "u": "https://economictimes.indiatimes.com/wealth/save/has-your-bank-faced-a-cyberattack-government-reveals-rbi-rules-on-customer-protection-rights/articleshow/137162536.cms",
-   "k": "정부, 사이버 공격 후 은행 고객 권리 상세히 설명"
+   "t": "Bank holidays in January 2027: Check full list",
+   "u": "https://economictimes.indiatimes.com/wealth/save/bank-holidays-in-january-2027-check-full-list-of-dates-and-states-where-banks-will-remain-closed/articleshow/137163357.cms",
+   "k": "2027년 1월 은행 휴무일: 전체 목록 확인"
   },
   {
    "s": "CNN",
-   "t": "Cuban government orders US diplomats to leave embassy in Havana",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5",
-   "k": "쿠바 정부, 미국 외교관들에게 아바나 대사관을 떠나라고 명령"
+   "t": "- CNN",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0kyXzFoNWtSWjhCeEtiVUhvUjlaejgwUEdOUUt2WWhROVRmUk0xTlAyUFppUnFQcDlVb2VrQjRNdFJWcnRNNUlpVFN3WEpRemc1Zy1NSndDMWY1b04wanozREIyaHVRSlZXT2xVMFUxV2tZYVhqdGlvRy1XaEVfMmxNZl9UZ1E?oc=5"
+  },
+  {
+   "s": "CNN",
+   "t": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
+   "k": "'이익을 위한 전쟁': 쿠바 공격과 주식 시장에 대한 트럼프의 발언을 비난하는 민주당 의원"
   },
   {
    "s": "BBC",
@@ -140,6 +146,12 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
+   "s": "Guardian",
+   "t": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+   "k": "2026년이 위험하게 살아가는 해였다면, 2027년은 호황과 불황 사이에서 명확한 선택을 해야 하는 해처럼 보입니다 | 래리 엘리엇"
+  },
+  {
    "s": "MarketWatch",
    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
@@ -153,33 +165,21 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock market declines in early trading",
-   "u": "https://tass.com/economy/2243209",
-   "k": "러시아 증시, 장 초반 하락세"
+   "t": "North Korean leader says world faces its largest crisis since WWII — KCNA",
+   "u": "https://tass.com/world/2243231",
+   "k": "북한 지도자, 세계가 제2차 세계대전 이후 최대 위기에 직면했다고 밝혀 — 조선중앙통신"
   },
   {
    "s": "Al Jazeera",
-   "t": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
-   "u": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
-   "k": "브라이슨 디섐보, 어려움을 겪고 있는 LIV 골프에 대한 파산 청구 포기"
+   "t": "As a crypto millionaire eyes its coast, Nevis debates its future",
+   "u": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
+   "k": "크립토 백만장자가 네비스를 눈독들이는 가운데, 네비스는 미래에 대해 논의하고 있습니다."
   },
   {
    "s": "Arab News",
    "t": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
    "u": "https://www.arabnews.com/world/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul-3018239",
    "k": "북한, 2026년 사상 최대 규모인 70억 달러 상당의 가상화폐를 탈취: 서울"
-  },
-  {
-   "s": "CNA",
-   "t": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
-   "u": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
-   "k": "사이버 위협 증가에 따라 싱가포르 은행들이 거래 한도를 낮추고 일부 온라인 서비스를 중단할 수 있음: ABS"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Singapore banks to compensate customers for losses from cyberattacks: ABS",
-   "u": "https://www.straitstimes.com/business/singapore-banks-to-compensate-customers-for-losses-arising-from-cyber-security-breaches-abs",
-   "k": "싱가포르 은행, 사이버 보안 침해로 인한 고객 손실 보상 예정: ABS"
   }
  ]
 }
