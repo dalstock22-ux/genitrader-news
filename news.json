@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:02:07+09:00",
+  "updated": "2026-12-30T16:08:02+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "썸에이지 \"종속회사 챔피언스튜디오 주식 35억원에 추가취득\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230138900008",
+      "published": "2026-12-30T16:00:33+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "서해 섬 오가는 9개 공영항로, 해양교통안전공단 위탁 운영",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230111600051",
+      "published": "2026-12-30T16:00:02+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "두산건설 '위브' 25주년…입주 후에도 단지 찾아 불편 듣는다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301276i",
+      "published": "2026-12-30T14:58:34+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "한 달에 13번 정전…참다못해 지붕에서 전기 캐는 나라들",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301222i",
+      "published": "2026-12-30T14:47:29+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "AI 인프라 호황의 역설…美 코젠트, 1년 새 주가 87% 폭락",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612300758i",
+      "published": "2026-12-30T14:33:45+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "태릉CC 6800가구 유산평가 문턱 넘었다…공원녹지 40%이상 확보",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301116i",
+      "published": "2026-12-30T14:14:27+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "국고채 금리 일제히 하락…3년물 장중 연 3.507%",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122991751",
       "published": "2026-12-29T17:38:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "정몽규 HDC 회장, 연말 부산·경남 현장경영…\"AX·스마트 기술로 경쟁력 강화\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612298888i",
-      "published": "2026-12-29T17:20:44+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"5년 전엔 배추밭이었는데\"…30조 몰린 시골마을의 '반전'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122990281",
-      "published": "2026-12-29T17:04:12+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 원룸 전·월세 6개월 만에 동반 상승",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122990241",
-      "published": "2026-12-29T17:02:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"韓도 정주여건 만들고 집적효과 높여야\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122990271",
-      "published": "2026-12-29T17:01:54+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "선넘은 조합…총회 없이 미술품 계약, 300억 빌리고 신고 안해",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122990261",
-      "published": "2026-12-29T17:01:45+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "아파트와 빌라 장점 모은 '도심블록형 기본주택' 나온다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122990251",
-      "published": "2026-12-29T17:01:04+09:00"
     }
   ]
 }
