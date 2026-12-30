@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-31T05:08+09:00",
+ "updated": "2026-12-31T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "12 architecture projects set to shape the world in 2027",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iU2RXRkRPaVJVc2dadUo1Z0RxUWJXaWRjcUxXOEVTUXk0Yzc2OEVXYUdJS0pJYlZQMndkOWZ1M0lVSmwxNWRZa1lMWVVKcFlCbkxsOGxCMGlSUHVmZW5lSFJzSlZtdS0yOFF4bVV6dFZaX1JhYkZj?oc=5",
+   "k": "2027년 세계를 변화시킬 12개의 건축 프로젝트"
+  },
   {
    "s": "CNN",
    "t": "The hidden reasons Americans aren’t having fun anymore",
@@ -22,6 +28,12 @@
   },
   {
    "s": "CNBC",
+   "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "k": "스냅, 아동의 소셜 미디어 사용과 관련해 주 법무장관들과의 합의에 따라 최대 5억 달러를 지불하기로 합의"
+  },
+  {
+   "s": "CNBC",
    "t": "Prediction market traders are split on rate outlook for 2027",
    "u": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
    "k": "예측 시장 트레이더들은 2027년 금리 전망에 대해 의견이 분분합니다."
@@ -34,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "k": "'저는 풀타임으로 일합니다': 저는 월 소득이 $4,000이고 $146,000의 빚이 있습니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
+   "t": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "u": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "k": "2026년에는 주가가 하락하지 않고도 저렴해졌습니다. 하지만 아직 너무 들뜨지는 마세요."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +64,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-   "u": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-   "k": "유럽의 비판이 거세지는 가운데 스위스가 미국-쿠바 위기 협상을 제안하다"
+   "t": "In Lebanon’s capital, one crisis bleeds into the next",
+   "u": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+   "k": "레바논의 수도에서 한 위기가 다른 위기로 이어집니다."
   },
   {
    "s": "CNA",
@@ -106,21 +118,21 @@
   },
   {
    "s": "CNN",
-   "t": "Maybe that AI wedding that scared everyone wasn’t such a bad thing?",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1Eza3o3LXYzTjZ0bUxiVUNBWm1sMDRtSFBZa09kU0JiQlUtWWVSbGFKdEpLX01QdDdQS0Q0YVVOaUZIQWQwcHR5SzZ0VHc1S3B6bGpfOEVZY1dCamRjeHV3ZDVZbmRsWlVWcTdoVFh2dDI2NTNQV3B2bGVKRlVld3JCQnp6UVE?oc=5",
-   "k": "모두를 놀라게 했던 AI 결혼식이 그렇게 나쁜 것만은 아니었을까요?"
-  },
-  {
-   "s": "CNN",
-   "t": "Melting glaciers are revealing long lost secrets, from mysterious bodies to millennia-old spears",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZzZuVFNNU1JrNmpxMGNiUXRucFhsRy0wODd2LXhkZmZhRkhMNXFtbWpnMUd0b2JvMDN5UHlIVGVRc29WcEpNcHVTeS1WYzkzU3gxcTg2b3U2b29HU19zbXVFM1Y0NXhWcXNwcy1NRHdsem1ZbWprQmVLWXdSMzV5REdXTWhDMVoyOVFYc1I3bU5DMjJa?oc=5",
-   "k": "빙하가 녹으면서 신비한 시신부터 수천 년 된 창까지 오랫동안 묻혀 있던 비밀이 드러나고 있습니다."
+   "t": "Cubans react to ongoing tension between US and Cuba",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDYyZE5UWEdrWll2TnJqZS1UQ0Rfd3QtS3ZpZnRiNlBXMlY0VHptb3JtSHFnVFRxOWdZNG1jVFItSElEVjRwd1BLNVFkRVhobHM5UVdsaWJHSHhfbjJqVW1faXVhOTFobWY2Um5QQ2FxOURSc1hvNWo1NHEwZFVFZnNlV0Y?oc=5",
+   "k": "미국과 쿠바 간 지속되는 긴장에 대한 쿠바인들의 반응"
   },
   {
    "s": "BBC",
    "t": "Resident investigated after eight killed in German building collapse",
    "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
    "k": "독일 건물 붕괴로 8명 사망, 거주자 조사"
+  },
+  {
+   "s": "CNBC",
+   "t": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "k": "연준 의사록 발표를 앞두고 국채 수익률이 소폭 상승했으며, 투자자들은 1월 금리 인상을 저울질하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -136,9 +148,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-   "u": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "k": "연준은 인플레이션을 억제하기 위해 어느 정도까지 나아갈 의향이 있을까요? 회의록은 12월 투표와 다음 투표에 대한 더 많은 단서를 제공할 수 있습니다."
+   "t": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "u": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+   "k": "애널리스트에 따르면, 팔란티어는 미국 국방부와의 관계를 더욱 강화하고 있으며, 2027년에는 미 국방부 AI 부문 매출이 두 배로 증가할 것으로 예상됩니다."
   },
   {
    "s": "Moscow Times",
@@ -154,9 +166,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-   "u": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-   "k": "한국 금융감독원이 네이버의 110억 달러 규모 암호화폐 거래소 인수 건을 차단했습니다."
+   "t": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+   "u": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+   "k": "유럽의 비판이 거세지는 가운데 스위스가 미국-쿠바 위기 협상을 제안하다"
   },
   {
    "s": "CNA",
@@ -169,18 +181,6 @@
    "t": "Seatrium’s market value soars nearly $500m on $3b LNG contract win",
    "u": "https://www.straitstimes.com/business/companies-markets/seatriums-market-value-soars-nearly-500m-on-3b-lng-contract-win",
    "k": "Seatrium, 30억 달러 규모의 LNG 계약 수주로 시가총액이 5억 달러 가까이 급등"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Thai stock market Asia’s fourth-best performer in 2026",
-   "u": "https://www.bangkokpost.com/business/general/3379979/thai-stock-market-asias-fourthbest-performer-in-2026",
-   "k": "2026년 아시아에서 네 번째로 높은 성과를 낼 태국 주식 시장"
-  },
-  {
-   "s": "Euronews",
-   "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
-   "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
-   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 Kering 주가 급락"
   }
  ]
 }
