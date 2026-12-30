@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:08:02+09:00",
+  "updated": "2026-12-30T18:11:27+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,48 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123018631",
+      "published": "2026-12-30T17:39:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "삼성·SK 中공장 장비 반입 허가 해 넘길 듯",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123018601",
+      "published": "2026-12-30T17:39:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "전세난 숨통 트일까…'든든전세주택' 900가구 오늘부터 모집",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612309963i",
+      "published": "2026-12-30T17:30:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "송파 1위→23위, 성북 19위→1위…1년 만에 뒤집힌 서울 집값 순위",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123017501",
+      "published": "2026-12-30T17:17:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프는 '3차전쟁' 두려워하는데.. 미국산 대두 산 中, 노림수는 [워싱턴나우+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301574i",
+      "published": "2026-12-30T17:05:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "AI 회의론에 공급 과잉 우려까지…알루미늄값 18개월 만에 최저",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301385i",
+      "published": "2026-12-30T16:20:00+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "썸에이지 \"종속회사 챔피언스튜디오 주식 35억원에 추가취득\"",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122992691",
       "published": "2026-12-29T18:22:17+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 동맹국도 \"국제법 위반\"…유엔 안보리 긴급 소집",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122992701",
-      "published": "2026-12-29T18:20:36+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프 명령 32분만에 폭격…쿠바, F-35A 4대에 당했다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122992721",
-      "published": "2026-12-29T18:20:10+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "공습 직전 폴리마켓서 '수상한 베팅'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122992751",
-      "published": "2026-12-29T18:19:27+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "연봉 5000만원 직장인 소득세 年 20만원 덜 낸다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122992351",
-      "published": "2026-12-29T17:53:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"서소문고가 참사, 철거방식 변경이 원인\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122992601",
-      "published": "2026-12-29T17:43:58+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "삼성전기 'AI서버 호황'…영업익 2조 시대 열었다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122991751",
-      "published": "2026-12-29T17:38:00+09:00"
     }
   ]
 }
