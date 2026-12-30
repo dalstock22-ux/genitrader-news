@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:46+09:00",
+ "updated": "2026-12-30T13:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,9 +9,9 @@
   },
   {
    "s": "CNN",
-   "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
+   "t": "Cuban government orders US diplomats to leave embassy in Havana",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5",
+   "k": "쿠바 정부, 미국 외교관들에게 아바나 대사관을 떠나라고 명령"
   },
   {
    "s": "BBC",
@@ -21,8 +21,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+   "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "k": "트럼프 대통령, 유엔이 미국 공습을 비난하는 가운데 '쿠바 독재 정권에 대한 인내심은 무한하지 않다'고 발언"
   },
   {
    "s": "CNBC",
@@ -63,13 +64,14 @@
   {
    "s": "CNA",
    "t": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-   "u": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+   "u": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371",
+   "k": "한국, 네이버의 암호화폐 거래소 운영사 110억 달러 인수 차단"
   },
   {
    "s": "Straits Times",
-   "t": "5.3 million threats targeting S’pore’s financial sector blocked in 30 days: Cybersecurity firm",
-   "u": "https://www.straitstimes.com/business/5-3-million-cyberthreats-targeting-singapores-financial-sector-blocked-in-30-days-fortinet",
-   "k": "싱가포르 금융 부문을 겨냥한 사이버 위협 530만 건이 30일 만에 차단됨: 포티넷"
+   "t": "DBS, OCBC see surge in child savings accounts ahead of SG Child Support Package payouts",
+   "u": "https://www.straitstimes.com/business/dbs-ocbc-see-surge-in-child-savings-accounts-ahead-of-sg-child-support-package-payouts",
+   "k": "DBS, OCBC, 싱가포르 아동 지원 패키지 지급에 앞서 아동 저축 계좌 급증"
   },
   {
    "s": "Bangkok Post",
@@ -102,12 +104,6 @@
    "k": "중국, 침체된 자동차 시장 활성화를 위해 전기차 신규 구매자에게 12% 보조금 제공"
   },
   {
-   "s": "Economic Times",
-   "t": "A trade-up for India’s exporters, but there’s a catch",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms",
-   "k": "인도 수출업체에 유리한 조건이지만, 한 가지 문제가 있습니다."
-  },
-  {
    "s": "CNN",
    "t": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5",
@@ -115,9 +111,9 @@
   },
   {
    "s": "CNN",
-   "t": "The future of data centers is tiny",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0VU14WkJTNFgwZGRiWUJNT3ZrczFsRTB1b0JkSXVmRlg5REoyYXgyZGhGU2UydkdONnprNzZoTUlWQUhXaUpEbG93eDYyeklaZEdJRmF4MzdFejdFYnFvLTMwejlWb2MyVFU2d0Y3NHAzVFVq?oc=5",
-   "k": "데이터 센터의 미래는 작습니다."
+   "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
+   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
   },
   {
    "s": "BBC",
@@ -127,8 +123,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
-   "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+   "t": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "k": "Claude Desktop의 개인정보 보호에 대한 반발이 Anthropic의 안전성 주장을 시험에 들게 하다"
   },
   {
    "s": "CNBC",
@@ -168,15 +165,21 @@
   },
   {
    "s": "CNA",
-   "t": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+   "t": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
    "u": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
    "k": "Oracle이 OpenAI의 할라페뇨 칩을 구매하기 위해 최대 160억 달러를 차입했다고 The Information이 보도했습니다."
   },
   {
    "s": "Straits Times",
-   "t": "Hyundai, Kia reach US$80 million multi-state settlement in US over engine fires",
-   "u": "https://www.straitstimes.com/business/hyundai-kia-reach-us80-million-multistate-settlement-over-engine-fires",
-   "k": "현대차·기아, 미국에서 엔진 화재 관련 다주 합의금 미화 8천만 달러에 합의"
+   "t": "askST: How to prepare for your child’s $2,000 annual payouts from April 2027",
+   "u": "https://www.straitstimes.com/business/askst-how-to-prepare-for-your-childs-2000-annual-payouts-from-april-2027",
+   "k": "askST: 2027년 4월부터 자녀에게 연간 2,000달러의 지급금을 받기 위해 준비하는 방법"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Investment spending target raised to 21%",
+   "u": "https://www.bangkokpost.com/business/investment/3379849/investment-spending-target-raised-to-21",
+   "k": "투자 지출 목표 21%로 상향 조정"
   }
  ]
 }
