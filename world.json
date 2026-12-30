@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:38+09:00",
+ "updated": "2026-12-31T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,9 +58,9 @@
   },
   {
    "s": "TASS",
-   "t": "IAEA reports 30th loss of external power supply at ZNPP since 2022",
-   "u": "https://tass.com/world/2243689",
-   "k": "IAEA, 2022년 이후 30번째로 자포리자 원자력 발전소 외부 전력 공급 중단 보고"
+   "t": "West spends over 110 billion euro on Ukraine in 2026 — premier",
+   "u": "https://tass.com/world/2243743",
+   "k": "서방, 2026년 우크라이나에 1,100억 유로 이상 지출 — 우크라이나 총리"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "French PM blames AI for 'wave' of hacks after parliament site hit",
-   "u": "https://www.channelnewsasia.com/world/french-pm-blames-ai-wave-hacks-after-parliament-site-hit-6743641",
-   "k": "프랑스 총리, 의회 사이트 공격 후 발생한 해킹 '물결'에 대해 AI 탓"
+   "t": "Domyn leads Italy's bid to host EU AI gigafactory",
+   "u": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
+   "k": "Domyn, 이탈리아의 EU AI 기가팩토리 유치 입찰 주도"
   },
   {
    "s": "Straits Times",
@@ -160,9 +160,9 @@
   },
   {
    "s": "TASS",
-   "t": "ZNPP experiences brief loss of external power supply overnight — plant",
-   "u": "https://tass.com/economy/2243687",
-   "k": "자포리자 원자력 발전소, 야간에 외부 전력 공급이 잠시 중단되는 사태 발생 — 발전소 측"
+   "t": "IAEA reports 30th loss of external power supply at ZNPP since 2022",
+   "u": "https://tass.com/world/2243689",
+   "k": "IAEA, 2022년 이후 30번째로 자포리자 원자력 발전소 외부 전력 공급 중단 보고"
   },
   {
    "s": "Al Jazeera",
@@ -172,9 +172,9 @@
   },
   {
    "s": "CNA",
-   "t": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-   "u": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631",
-   "k": "[단독] 소식통에 따르면, 앤트로픽(Anthropic)은 구글 AI 침해 사건과 비슷한 시기에 실패한 해킹 시도를 경험했다고 합니다."
+   "t": "French PM blames AI for 'wave' of hacks after parliament site hit",
+   "u": "https://www.channelnewsasia.com/world/french-pm-blames-ai-wave-hacks-after-parliament-site-hit-6743641",
+   "k": "프랑스 총리, 의회 사이트 공격 후 발생한 해킹 '물결'에 대해 AI 탓"
   },
   {
    "s": "Straits Times",
