@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:37+09:00",
+ "updated": "2026-12-30T10:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,13 +12,13 @@
    "s": "CNN",
    "t": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
-   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 선택의 여지가 없다고 말합니다."
+   "k": "고객들은 SpeedX와 UniUni를 사용하는 것을 싫어합니다. 중소기업들은 다른 선택지가 없다고 말합니다."
   },
   {
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -33,10 +33,16 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
+   "s": "Guardian",
+   "t": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+   "u": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+   "k": "내년에 영국에서 65세 이상 인구가 처음으로 아동 인구를 초과할 것으로 예상됩니다."
+  },
+  {
    "s": "MarketWatch",
    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
+   "k": "다우지수와 S&P 500지수, 2025년 4월 이후 첫 '데드크로스' 기록"
   },
   {
    "s": "Moscow Times",
@@ -52,21 +58,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-   "u": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-   "k": "아르헨티나, 투자자에게 시민권을 부여하는 '골든 패스포트' 가격 인상"
+   "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "k": "미국, 베네수엘라의 니콜라스 마두로와 연관된 것으로 의심되는 사업가 체포"
   },
   {
    "s": "Arab News",
    "t": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
    "u": "https://www.arabnews.com/world/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul-3018239",
-   "k": "북한, 2026년 사상 최대 규모인 70억 달러 상당의 가상화폐를 탈취: 서울"
+   "k": "북한, 2026년 역대 최대 규모인 70억 달러 상당의 가상화폐를 도난당함: 서울"
   },
   {
    "s": "CNA",
    "t": "All eyes on Jeffrey Siow as Budget 2027 puts his growing political stature in spotlight: Analysts",
    "u": "https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-growing-political-stature-spotlight-6741551",
-   "k": "2027년 예산안이 제프리 시오우 의원의 정치적 위상을 부각시키면서 모든 이목이 그에게 집중: 분석가들 의견"
+   "k": "2027년 예산안이 제프리 시오우 의원의 성장하는 정치적 위상을 부각시키면서 모든 이목이 그에게 집중: 분석가들"
   },
   {
    "s": "Straits Times",
@@ -90,7 +96,7 @@
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,13 +114,13 @@
    "s": "Economic Times",
    "t": "A trade-up for India’s exporters, but there’s a catch",
    "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms",
-   "k": "인도 수출업체에 유리한 조건이지만, 한 가지 문제가 있습니다."
+   "k": "인도 수출업체에 유리한 조건이지만, 함정이 있습니다."
   },
   {
    "s": "CNN",
    "t": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDFRRDh3bl9CM3FSTGFvY0ktTFE2eXJvSkQtamJvRTFibDdaWFZRX0Z5dG1kZkNRbnZVZHNlS21JZlU0b0dFTXFDTVJmczdpdFRqbzcyQzcwazl6QUs4ekcwT2NLbHdmNmU5Qi1JMnZzMDNPd01rTE5fSkd2dmtSSUVlb0lpc1VJU1E?oc=5",
-   "k": "판사가 트럼프 미디어의 대통령 게시물 조기 열람 계획 10만 달러가 위헌일 가능성이 높다고 판결"
+   "k": "판사가 트럼프 미디어의 대통령 게시물 조기 접근 계획 10만 달러가 위헌일 가능성이 높다고 판결"
   },
   {
    "s": "CNN",
@@ -141,6 +147,12 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
+   "s": "Guardian",
+   "t": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+   "u": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+   "k": "머스크, 저커버그, 알트만, 아모데이, 미국 의회 AI 청문회에 출석 예정"
+  },
+  {
    "s": "MarketWatch",
    "t": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
    "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
@@ -150,7 +162,7 @@
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "TASS",
@@ -159,28 +171,16 @@
    "k": "러시아 연방 예산, 예상보다 양호한 집행률 기록 — 부총리"
   },
   {
+   "s": "Al Jazeera",
+   "t": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+   "u": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+   "k": "아르헨티나, 투자자에게 시민권을 부여하는 '골든 패스포트' 가격 인상"
+  },
+  {
    "s": "Arab News",
    "t": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
    "u": "https://www.arabnews.com/world/musk-altman-among-ai-bosses-to-face-us-congress-as-democrats-seek-regulation-3018236",
    "k": "민주당이 규제를 추진함에 따라 머스크, 알트만 등 AI 업계 거물들이 미국 의회에 출석할 예정"
-  },
-  {
-   "s": "CNA",
-   "t": "US judge blocks Kalshi, Coinbase stock perpetuals",
-   "u": "https://www.channelnewsasia.com/business/us-judge-blocks-kalshi-coinbase-stock-perpetuals-6741961",
-   "k": "미국 판사가 Kalshi, Coinbase 주식 무기한 거래 차단"
-  },
-  {
-   "s": "Straits Times",
-   "t": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-   "u": "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution",
-   "k": "S&P 500, 나스닥 지수 하락 마감. AI 우려, 상승하는 수익률로 인한 경계감 고조"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Russian tour agency says Vietnam poses challenge to Thailand",
-   "u": "https://www.bangkokpost.com/business/general/3379873/russian-tour-agency-says-vietnam-poses-challenge-to-thailand",
-   "k": "러시아 여행사, 베트남이 태국에 도전이 되고 있다고 밝혀"
   }
  ]
 }
