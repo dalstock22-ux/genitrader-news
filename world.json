@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:40+09:00",
+ "updated": "2026-12-30T21:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,13 +12,19 @@
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
+  },
+  {
+   "s": "BBC",
+   "t": "Resident investigated after eight killed in German building collapse",
+   "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+   "k": "독일 건물 붕괴로 8명 사망, 거주자 조사"
   },
   {
    "s": "CNBC",
-   "t": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "k": "Claude Desktop의 개인정보 보호에 대한 반발이 Anthropic의 안전성 주장을 시험하다"
+   "t": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "u": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "k": "트럼프의 쿠바 관련 조치, 2028년 루비오의 입지를 더욱 강화"
   },
   {
    "s": "CNBC",
@@ -27,46 +33,40 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
-   "s": "Guardian",
-   "t": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-   "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
-  },
-  {
    "s": "MarketWatch",
-   "t": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-   "u": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-   "k": "AI 업계 최고 CEO들이 새로운 민주당 주도의 의회와 맞붙게 됩니다. 더 많은 안전 규제가 빅테크에 도움이 될 수 있는 이유."
+   "t": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+   "u": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+   "k": "월스트리트, 두 개의 '데드 크로스'에 직면하다. 산타클로스가 여전히 랠리를 선사할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
-   "t": "Europe withdraws nearly 45% of gas injected into storage in summer in two months",
-   "u": "https://tass.com/economy/2243381",
-   "k": "유럽, 여름에 비축한 가스의 약 45%를 두 달 만에 인출"
+   "t": "Bitcoin price falls by 44.3% in 2026",
+   "u": "https://tass.com/economy/2243395",
+   "k": "2026년 비트코인 가격 44.3% 하락"
   },
   {
    "s": "Al Jazeera",
    "t": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
    "u": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-   "k": "UN, 이틀째 계속되는 폭우로 텐트가 침수되는 등 가자지구 위기가 악화되고 있다고 경고"
+   "k": "UN, 가자지구 위기 악화 경고... 이틀째 천막 침수"
   },
   {
    "s": "Arab News",
-   "t": "US, Iran trade accusations over Thailand tourists",
-   "u": "https://www.arabnews.com/world/us-iran-trade-accusations-over-thailand-tourists-3018267",
-   "k": "태국 관광객 문제로 서로 비난하는 미국과 이란"
+   "t": "Saudi banks’ liquidity improves as foreign funding reliance grows",
+   "u": "https://www.arabnews.com/business/saudi-banks-liquidity-improves-as-foreign-funding-reliance-grows-3018265",
+   "k": "외국 자금 의존도가 높아지면서 사우디아라비아 은행들의 유동성이 개선되고 있음"
   },
   {
    "s": "CNA",
-   "t": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
-   "u": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
-   "k": "규제 당국, 이탈리아 선거 데이터 수집에 대한 2,500만 유로의 과징금 부과에 대한 메타의 항소를 기각했다고 밝힘"
+   "t": "'Timely' for Jeffrey Siow to helm Budget 2027: PM Wong",
+   "u": "https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-lawrence-wong-6743116",
+   "k": "웡 총리, \"제프리 시오우 장관이 2027년 예산안을 이끌기에 '적기'\""
   },
   {
    "s": "Straits Times",
@@ -84,13 +84,13 @@
    "s": "Euronews",
    "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
    "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
-   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 케링 주가 급락"
+   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 Kering 주가 급락"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -102,19 +102,19 @@
    "s": "SCMP",
    "t": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
    "u": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적임"
+   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적"
   },
   {
    "s": "Economic Times",
    "t": "LPG price hike: Govt clarifies, calls it misleading",
    "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-cylinder-price-hike-govt-clarifies-calls-reports-misleading/articleshow/137165300.cms",
-   "k": "LPG 가격 인상: 정부가 해명하며 오해라고 밝힘"
+   "k": "LPG 가격 인상: 정부가 이를 오해의 소지가 있다고 해명"
   },
   {
    "s": "CNN",
    "t": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
-   "k": "메타 AI 책임자, '멍청한' 인간을 묘사하기 위해 비방 용어를 사용한 후 사과"
+   "k": "메타 AI 책임자, '멍청한' 인간을 묘사하기 위해 비하 표현을 사용한 후 사과"
   },
   {
    "s": "BBC",
@@ -123,16 +123,10 @@
    "k": "2026년 공개된 인도 최대의 기업 간 분쟁"
   },
   {
-   "s": "BBC",
-   "t": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-   "u": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
-   "k": "수상 경력에 빛나는 호주 작가에 대한 AI 의혹으로 인해 잡지가 해당 작가의 글을 삭제함"
-  },
-  {
    "s": "CNBC",
-   "t": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "k": "연준 의사록 발표를 앞두고 국채 수익률이 소폭 상승했으며, 투자자들은 1월 금리 인상을 저울질하고 있습니다."
+   "t": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "k": "Claude Desktop의 개인정보 보호에 대한 반발이 Anthropic의 안전성 주장을 시험에 들게 하다"
   },
   {
    "s": "CNBC",
@@ -141,22 +135,16 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "Forget the corporate ladder: gen Zers are building careers through content creation",
-   "u": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
-   "k": "기업 사다리를 잊으세요. Z세대는 콘텐츠 제작을 통해 경력을 쌓고 있습니다."
-  },
-  {
    "s": "MarketWatch",
-   "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "t": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+   "u": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+   "k": "SpaceX의 '안전망'이 사라졌습니다. 이제 테슬라는 과장된 기대를 현실로 만들어야 합니다."
   },
   {
    "s": "TASS",
-   "t": "Russia shares Dushanbe's concerns over threats from Afghanistan to CSTO — diplomat",
-   "u": "https://tass.com/politics/2243343",
-   "k": "러시아, 아프가니스탄이 CSTO에 가하는 위협에 대한 두샨베의 우려에 공감 — 외교관"
+   "t": "Project to develop iron ore deposit in Khabarovsk Region granted business resident status",
+   "u": "https://tass.com/economy/2243385",
+   "k": "하바롭스크주 철광석 매장지 개발 프로젝트에 비즈니스 레지던트 지위 부여"
   },
   {
    "s": "Al Jazeera",
@@ -166,21 +154,33 @@
   },
   {
    "s": "Arab News",
-   "t": "AI-supported film production spotlighted in Saudi Arabia’s Tabuk",
-   "u": "https://www.arabnews.com/lifestyle/ai-supported-film-production-spotlighted-in-saudi-arabias-tabuk-3018253",
-   "k": "사우디아라비아 타부크에서 AI 지원 영화 제작에 이목 집중"
+   "t": "US, Iran trade accusations over Thailand tourists",
+   "u": "https://www.arabnews.com/middle-east/us-iran-trade-accusations-over-thailand-tourists-3018267",
+   "k": "태국 관광객 사건을 두고 미국과 이란이 서로 비난"
   },
   {
    "s": "CNA",
-   "t": "Analysis:Investors eye space as extension of AI infrastructure bets​",
-   "u": "https://www.channelnewsasia.com/business/analysisinvestors-eye-space-extension-ai-infrastructure-bets-6743106",
-   "k": "분석: 투자자들이 우주를 AI 인프라 투자 확대의 영역으로 주목​"
+   "t": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
+   "u": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
+   "k": "규제 당국에 따르면, 메타가 이탈리아 선거 데이터 수집에 대한 2,500만 유로의 과징금에 대한 이의 제기를 철회했다고 합니다."
   },
   {
    "s": "Straits Times",
    "t": "Seatrium’s market value soars nearly $500m on $3b LNG contract win",
    "u": "https://www.straitstimes.com/business/companies-markets/seatriums-market-value-soars-nearly-500m-on-3b-lng-contract-win",
    "k": "Seatrium, 30억 달러 규모의 LNG 계약 수주로 시가총액이 5억 달러 가까이 급등"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Chinese fugitive held after 3-year visa overstay",
+   "u": "https://www.bangkokpost.com/business/investment/3379975/chinese-fugitive-held-after-3year-visa-overstay",
+   "k": "중국인 도피자, 비자 초과 체류 3년 만에 체포"
+  },
+  {
+   "s": "Euronews",
+   "t": "EasyJet Portugal cabin crew strike until 3 January with 280 flights already cancelled",
+   "u": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-with-280-flights-already-cancelled",
+   "k": "이지젯 포르투갈 객실 승무원, 1월 3일까지 파업 예정으로 이미 280편의 항공편이 취소됨"
   }
  ]
 }
