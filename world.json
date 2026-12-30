@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:37+09:00",
+ "updated": "2026-12-31T07:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -70,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "Domyn leads Italy's bid to host EU AI gigafactory",
-   "u": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
-   "k": "Domyn, 이탈리아의 EU AI 기가팩토리 유치 입찰 주도"
+   "t": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+   "u": "https://www.channelnewsasia.com/business/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-6743811",
+   "k": "몇 주간의 추측 끝에 NSA가 취약한 암호화 알고리즘을 식별하다"
   },
   {
    "s": "Straits Times",
-   "t": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
-   "u": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
-   "k": "미국 연방준비제도 의사록, 추가 금리 인상에 대한 강력한 성향과 인플레이션 우려 고조를 보여줘"
+   "t": "US stocks drop as AI uncertainty mounts",
+   "u": "https://www.straitstimes.com/business/companies-markets/stocks-drop-as-ai-uncertainty-mounts",
+   "k": "AI 불확실성이 커지면서 미국 주식 하락"
   },
   {
    "s": "Bangkok Post",
@@ -172,15 +172,15 @@
   },
   {
    "s": "CNA",
-   "t": "French PM blames AI for 'wave' of hacks after parliament site hit",
-   "u": "https://www.channelnewsasia.com/world/french-pm-blames-ai-wave-hacks-after-parliament-site-hit-6743641",
-   "k": "프랑스 총리, 의회 사이트 공격 후 발생한 해킹 '물결'에 대해 AI 탓"
+   "t": "'Stay another day': Meet the volunteers manning suicide crisis hotlines this year-end season",
+   "u": "https://www.channelnewsasia.com/singapore/sos-crisis-hotline-suicide-prevention-volunteers-6735976",
+   "k": "'하루만 더 버텨보세요': 연말연시 자살 위기 핫라인을 운영하는 자원봉사자들을 만나보세요"
   },
   {
    "s": "Straits Times",
-   "t": "New Wee Hur group CEO bets on student housing and co-living beyond construction ‘super cycle’",
-   "u": "https://www.straitstimes.com/business/companies-markets/new-wee-hur-group-ceo-bets-on-student-housing-and-co-living-beyond-construction-super-cycle",
-   "k": "New Wee Hur 그룹의 신임 CEO, 건설 '슈퍼 사이클'을 넘어 학생 기숙사와 코리빙에 투자"
+   "t": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
+   "u": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
+   "k": "미국 연방준비제도 의사록, 추가 금리 인상에 대한 강력한 성향과 인플레이션 우려 고조를 보여줘"
   }
  ]
 }
