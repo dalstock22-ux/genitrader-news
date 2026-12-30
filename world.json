@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T21:08+09:00",
+ "updated": "2026-12-30T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx?oc=5",
-   "k": "메타 AI 책임자, 인간을 비하하는 표현을 사용한 것에 대해 사과하며 발언이 '맥락에서 벗어났다'고 말함"
+   "t": "The hidden reasons Americans aren’t having fun anymore",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EQlIxY1dxMU9xMFlWZVg4cGlHcy1iM2hJMlUybEZha3A5Zi03MWhIdU40WTlHODlWQUZUR0JJbFhGMEdIM041b2Q0ZTUwTE44TkVxY1hoaWFXT0Q5eXVnSnNRV0xHdVpmMTRQV3pfNXN5OWNIaTR1ZVZzdEJOekk?oc=5",
+   "k": "미국인들이 더 이상 즐거움을 느끼지 못하는 숨겨진 이유"
   },
   {
    "s": "BBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
-   "u": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
-   "k": "월스트리트, 두 개의 '데드 크로스'에 직면하다. 산타클로스가 여전히 랠리를 선사할 수 있을까요?"
+   "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "u": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "k": "세금 손실을 위한 매도로 인해 하락하여 매력적으로 보이는 6가지 주식"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Bitcoin price falls by 44.3% in 2026",
-   "u": "https://tass.com/economy/2243395",
-   "k": "2026년 비트코인 가격 44.3% 하락"
+   "t": "One million Cubans rally after US attack, 250,000 in Havana",
+   "u": "https://tass.com/society/2243407",
+   "k": "미국의 공격 후 100만 명의 쿠바인들이 집회를 열고, 그중 25만 명이 아바나에 모임"
   },
   {
    "s": "Al Jazeera",
@@ -106,15 +106,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "LPG price hike: Govt clarifies, calls it misleading",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-cylinder-price-hike-govt-clarifies-calls-reports-misleading/articleshow/137165300.cms",
-   "k": "LPG 가격 인상: 정부가 이를 오해의 소지가 있다고 해명"
+   "t": "Got Rs 75L for disputed land, pays no tax, win case",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/man-agrees-to-take-rs-75-lakh-as-final-settlement-for-his-disputed-land-he-pays-no-income-tax-gets-tax-notice-wins-case-in-itat-mumbai-for-this-reason/articleshow/137167682.cms",
+   "k": "분쟁 중인 토지에 대해 7,500만 루피를 받았지만 세금을 내지 않고 소송에서 승소했습니다."
   },
   {
    "s": "CNN",
-   "t": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
-   "k": "메타 AI 책임자, '멍청한' 인간을 묘사하기 위해 비하 표현을 사용한 후 사과"
+   "t": "Maybe that AI wedding that scared everyone wasn’t such a bad thing?",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1Eza3o3LXYzTjZ0bUxiVUNBWm1sMDRtSFBZa09kU0JiQlUtWWVSbGFKdEpLX01QdDdQS0Q0YVVOaUZIQWQwcHR5SzZ0VHc1S3B6bGpfOEVZY1dCamRjeHV3ZDVZbmRsWlVWcTdoVFh2dDI2NTNQV3B2bGVKRlVld3JCQnp6UVE?oc=5",
+   "k": "모두를 놀라게 했던 AI 결혼식이 그렇게 나쁜 것만은 아니었을까요?"
   },
   {
    "s": "BBC",
@@ -124,9 +124,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "k": "Claude Desktop의 개인정보 보호에 대한 반발이 Anthropic의 안전성 주장을 시험에 들게 하다"
+   "t": "After years of waiting, some rare disease patients got first treatments this year",
+   "u": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+   "k": "수년간의 기다림 끝에, 일부 희귀질환 환자들은 올해 첫 치료를 받았습니다."
   },
   {
    "s": "CNBC",
@@ -136,15 +136,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
-   "u": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
-   "k": "SpaceX의 '안전망'이 사라졌습니다. 이제 테슬라는 과장된 기대를 현실로 만들어야 합니다."
+   "t": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+   "u": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+   "k": "월스트리트, 두 개의 '데드 크로스'에 직면하다. 산타클로스가 여전히 랠리를 선사할 수 있을까요?"
   },
   {
    "s": "TASS",
-   "t": "Project to develop iron ore deposit in Khabarovsk Region granted business resident status",
-   "u": "https://tass.com/economy/2243385",
-   "k": "하바롭스크주 철광석 매장지 개발 프로젝트에 비즈니스 레지던트 지위 부여"
+   "t": "Bitcoin price falls by 44.3% in 2026",
+   "u": "https://tass.com/economy/2243395",
+   "k": "2026년 비트코인 가격 44.3% 하락"
   },
   {
    "s": "Al Jazeera",
