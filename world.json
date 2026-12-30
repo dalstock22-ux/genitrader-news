@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30T18:40+09:00",
+ "updated": "2026-12-30T19:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
-   "k": "메타 AI 책임자, '멍청한' 인간을 묘사하기 위해 비방 용어를 사용한 후 사과"
+   "k": "메타 AI 책임자, '멍청한' 인간을 묘사하기 위해 비하 표현을 사용한 후 사과"
   },
   {
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
   },
   {
    "s": "BBC",
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "k": "아시아 은행 사이버 공격으로 인해 2천만 달러의 무단 이체가 발생했습니다. 2027년에 달라질 수 있는 점"
+   "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "k": "트럼프 대통령, 유엔이 미국 공습을 비난하는 가운데 '쿠바 독재 정권에 대한 인내심은 무한하지 않다'고 발언"
   },
   {
    "s": "CNBC",
@@ -33,34 +33,27 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
-   "s": "Guardian",
-   "t": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-   "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
-  },
-  {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russia Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russia-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
-   "t": "UKMTO reports attack on tanker near oil terminal in Saudi Arabia",
-   "u": "https://tass.com/world/2243263",
-   "k": "영국해사무역기구(UKMTO), 사우디아라비아 유류 터미널 인근에서 유조선 공격 사건 보고"
+   "t": "Third round of EAEU-India free trade talks to take place in January — Russian ambassador",
+   "u": "https://tass.com/politics/2243319"
   },
   {
    "s": "Al Jazeera",
    "t": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
    "u": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-   "k": "UN, 이틀째 계속되는 폭우로 텐트가 침수되는 등 가자지구 위기가 악화되고 있다고 경고"
+   "k": "UN, 가자지구 위기 악화 경고... 이틀째 천막 침수"
   },
   {
    "s": "Arab News",
@@ -70,9 +63,8 @@
   },
   {
    "s": "CNA",
-   "t": "Belgian and Dutch banks continue to limit services due to cyber threats",
-   "u": "https://www.channelnewsasia.com/business/belgian-and-dutch-banks-continue-limit-services-due-cyber-threats-6742936",
-   "k": "벨기에 및 네덜란드 은행, 사이버 위협으로 인해 서비스 제한 지속"
+   "t": "Indonesia says it does not re-export Nvidia chips",
+   "u": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836"
   },
   {
    "s": "Straits Times",
@@ -82,21 +74,19 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Phuket sees more arrivals from China and India, fewer from elsewhere",
-   "u": "https://www.bangkokpost.com/business/general/3379970/phuket-sees-more-arrivals-from-china-and-india-fewer-from-elsewhere",
-   "k": "푸껫, 중국과 인도에서 더 많은 관광객 유입, 다른 지역에서는 더 적은 관광객 유입"
+   "t": "Chinese fugitive held after 3-year visa overstay",
+   "u": "https://www.bangkokpost.com/business/investment/3379975/chinese-fugitive-held-after-3year-visa-overstay"
   },
   {
    "s": "Euronews",
-   "t": "EasyJet Portugal cabin crew strike to 3 January; 280 flights cancelled",
-   "u": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-to-3-january-280-flights-cancelled",
-   "k": "이지젯 포르투갈 객실 승무원, 1월 3일까지 파업; 280편의 항공편이 취소됨"
+   "t": "EasyJet Portugal cabin crew strike until 3 January with 280 flights already cancelled",
+   "u": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-with-280-flights-already-cancelled"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,13 +98,13 @@
    "s": "SCMP",
    "t": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
    "u": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적임"
+   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적"
   },
   {
    "s": "Economic Times",
    "t": "Meta AI chief Wang apologises over ableist slur",
    "u": "https://economictimes.indiatimes.com/news/international/world-news/humans-are-so-stupid-meta-ai-chief-alexandr-wang-apologises-over-ableist-slur-provocative-remarks-about-ai-replacing-people/articleshow/137164379.cms",
-   "k": "메타 AI 책임자 왕, 장애인 비하 발언에 사과"
+   "k": "메타 AI 책임자 왕, 장애인 비하 발언에 대해 사과"
   },
   {
    "s": "CNN",
@@ -130,9 +120,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "k": "연준 의사록 발표를 앞두고 국채 수익률이 소폭 상승했으며, 투자자들은 1월 금리 인상을 저울질하고 있습니다."
+   "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "k": "아시아 은행 사이버 공격으로 인해 2천만 달러의 무단 이체가 발생했습니다. 2027년에 달라질 수 있는 점"
   },
   {
    "s": "CNBC",
@@ -141,16 +131,10 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
-   "u": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
-   "k": "이란 전쟁으로 차입 비용이 상승하면서 2026년 영국 주택 가격 상승률이 정체되었습니다."
-  },
-  {
    "s": "MarketWatch",
    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "k": "다우지수와 S&P 500지수, 2025년 4월 이후 첫 '데드크로스' 기록"
+   "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -160,9 +144,8 @@
   },
   {
    "s": "TASS",
-   "t": "Bitcoin suffers worst performance since 2022 amid wallet hacking fears — FT",
-   "u": "https://tass.com/economy/2243233",
-   "k": "지갑 해킹 우려로 인해 비트코인이 2022년 이후 최악의 성과를 보이고 있습니다 — FT"
+   "t": "Press review: EU avoids condemning US strikes as Hormuz closure affects the global economy",
+   "u": "https://tass.com/pressreview/2243211"
   },
   {
    "s": "Al Jazeera",
@@ -174,13 +157,24 @@
    "s": "Arab News",
    "t": "Oil falls more than 1% as US stockpiles rise",
    "u": "https://www.arabnews.com/business/oil-falls-more-than-1-as-us-stockpiles-rise-3018245",
-   "k": "미국 원유 재고 증가로 유가 1% 이상 하락"
+   "k": "미국 재고 증가로 유가 1% 이상 하락"
   },
   {
    "s": "CNA",
-   "t": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
-   "u": "https://www.channelnewsasia.com/business/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-cyber-risks-6742941",
-   "k": "파키스탄 중앙은행, 사이버 위험으로 인해 금융사들이 온라인 서비스를 중단할 수 있다고 밝혀"
+   "t": "Belgian and Dutch banks continue to limit services due to cyber threats",
+   "u": "https://www.channelnewsasia.com/business/belgian-dutch-banks-limit-services-cyber-threats-6742936"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Asian shares rise, US dollar steady ahead of Fed minutes",
+   "u": "https://www.straitstimes.com/business/asian-shares-rise-us-dollar-steady-ahead-of-fed-minutes",
+   "k": "연준 의사록 공개를 앞두고 아시아 증시 상승, 미국 달러화는 안정세"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Phuket sees more arrivals from China and India, fewer from elsewhere",
+   "u": "https://www.bangkokpost.com/business/general/3379970/phuket-sees-more-arrivals-from-china-and-india-fewer-from-elsewhere",
+   "k": "푸껫, 중국과 인도에서 더 많은 관광객 유입, 다른 지역에서는 더 적은 관광객 유입"
   }
  ]
 }
