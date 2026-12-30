@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:08+09:00",
+ "updated": "2026-12-30T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,21 +10,15 @@
   },
   {
    "s": "BBC",
-   "t": "Google says cutting-edge AI code stolen in Christmas hack",
-   "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
-  },
-  {
-   "s": "BBC",
-   "t": "Resident investigated after eight killed in German building collapse",
-   "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-   "k": "독일 건물 붕괴로 8명 사망, 거주자 조사"
+   "t": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+   "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+   "k": "구찌 소유주 주가, CEO의 '큰손 고객을 소처럼 착취' 발언 후 하락"
   },
   {
    "s": "CNBC",
-   "t": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "u": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-   "k": "트럼프의 쿠바 관련 조치, 2028년 루비오의 입지를 더욱 강화"
+   "t": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "u": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "k": "오라클, 보도에 따르면 OpenAI 칩을 위해 Broadcom으로부터 최대 157억 달러를 조달할 예정이라고 합니다."
   },
   {
    "s": "CNBC",
@@ -33,10 +27,16 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
+   "s": "Guardian",
+   "t": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
+  },
+  {
    "s": "MarketWatch",
-   "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "u": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-   "k": "세금 손실을 위한 매도로 인해 하락하여 매력적으로 보이는 6가지 주식"
+   "t": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+   "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "k": "제 동생이 저희 아버지를 모시고 살게 되었는데, 이제 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
   },
   {
    "s": "Moscow Times",
@@ -46,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Some key rate discussion participants proposed 15-16% hike in December — Bank of Russia",
-   "u": "https://tass.com/economy/2243445",
-   "k": "일부 주요 금리 논의 참가자들이 12월 15~16% 인상을 제안 — 러시아 중앙은행"
+   "t": "Russian investigators uncover details about drones used in Ukrainian attack on Starobelsk",
+   "u": "https://tass.com/society/2243471",
+   "k": "러시아 수사관들이 스타로벨스크에 대한 우크라이나의 공격에 사용된 드론에 대한 세부 정보를 밝혀내다"
   },
   {
    "s": "Al Jazeera",
@@ -117,16 +117,28 @@
    "k": "모두를 놀라게 했던 AI 결혼식이 그렇게 나쁜 것만은 아니었을까요?"
   },
   {
+   "s": "CNN",
+   "t": "Melting glaciers are revealing long lost secrets, from mysterious bodies to millennia-old spears",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVpoVWdCdlN6bnJXemJ2MDZUNnQzZ3NfamJMSGdTdE5VZ19GNUdJbnAtazlCeFVIbG5Fd1FxY014MnhydU83dHlMckVwT3NlX0QtZ3plLVhwWV81aFVMVE9MSGQzTHk4b0k5M2JaeGpNOF9KRjNuelIta3FUNmRrbktOSF9yOVUwU3ZwTTZUdw?oc=5",
+   "k": "빙하가 녹으면서 신비로운 시신부터 수천 년 된 창에 이르기까지 오랫동안 묻혀 있던 비밀이 드러나고 있습니다."
+  },
+  {
    "s": "BBC",
-   "t": "India's biggest corporate feuds that went public in 2026",
-   "u": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
-   "k": "2026년 공개된 인도 최대의 기업 간 분쟁"
+   "t": "Google says cutting-edge AI code stolen in Christmas hack",
+   "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
+  },
+  {
+   "s": "BBC",
+   "t": "Resident investigated after eight killed in German building collapse",
+   "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+   "k": "독일 건물 붕괴로 8명 사망, 거주자 조사"
   },
   {
    "s": "CNBC",
-   "t": "After years of waiting, some rare disease patients got first treatments this year",
-   "u": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
-   "k": "수년간의 기다림 끝에, 일부 희귀질환 환자들은 올해 첫 치료를 받았습니다."
+   "t": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "u": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+   "k": "폭발적인 법원 판결로 암호화폐 분야에서 가장 인기 있는 거래 중 하나가 사라집니다."
   },
   {
    "s": "CNBC",
@@ -135,16 +147,22 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
+   "s": "Guardian",
+   "t": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
+   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
+  },
+  {
    "s": "MarketWatch",
-   "t": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
-   "u": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
-   "k": "월스트리트, 두 개의 '데드 크로스'에 직면하다. 산타클로스가 여전히 랠리를 선사할 수 있을까요?"
+   "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "u": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "k": "세금 손실을 위한 매도로 인해 하락하여 매력적으로 보이는 6가지 주식"
   },
   {
    "s": "TASS",
-   "t": "Bank of Russia to consider key rate hike at upcoming meetings based on inflation trends",
-   "u": "https://tass.com/economy/2243435",
-   "k": "러시아 중앙은행, 인플레이션 동향에 따라 향후 회의에서 기준금리 인상 검토 예정"
+   "t": "Some key rate discussion participants proposed 15-16% hike in December — Bank of Russia",
+   "u": "https://tass.com/economy/2243445",
+   "k": "일부 주요 금리 논의 참가자들이 12월 15~16% 인상을 제안 — 러시아 중앙은행"
   },
   {
    "s": "Al Jazeera",
@@ -163,24 +181,6 @@
    "t": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
    "u": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
    "k": "규제 당국에 따르면, 메타가 이탈리아 선거 데이터 수집에 대한 2,500만 유로의 과징금에 대한 이의 제기를 철회했다고 합니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "Seatrium’s market value soars nearly $500m on $3b LNG contract win",
-   "u": "https://www.straitstimes.com/business/companies-markets/seatriums-market-value-soars-nearly-500m-on-3b-lng-contract-win",
-   "k": "Seatrium, 30억 달러 규모의 LNG 계약 수주로 시가총액이 5억 달러 가까이 급등"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Chinese fugitive held after 3-year visa overstay",
-   "u": "https://www.bangkokpost.com/business/investment/3379975/chinese-fugitive-held-after-3year-visa-overstay",
-   "k": "중국인 도피자, 비자 초과 체류 3년 만에 체포"
-  },
-  {
-   "s": "Euronews",
-   "t": "EasyJet Portugal cabin crew strike until 3 January cancels 280 flights",
-   "u": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-cancels-280-flights",
-   "k": "이지젯 포르투갈 객실 승무원 파업이 1월 3일까지 이어지면서 280편의 항공편이 취소되었습니다."
   }
  ]
 }
