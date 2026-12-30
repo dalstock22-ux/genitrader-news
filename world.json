@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:40+09:00",
+ "updated": "2026-12-31T00:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,15 @@
   },
   {
    "s": "BBC",
-   "t": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+   "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
    "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
    "k": "구찌 소유주 주가, CEO의 '큰손 고객을 소처럼 착취' 발언 후 하락"
+  },
+  {
+   "s": "BBC",
+   "t": "Resident investigated after eight killed in German building collapse",
+   "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+   "k": "독일 건물 붕괴로 8명 사망, 거주자 조사"
   },
   {
    "s": "CNBC",
@@ -28,7 +34,7 @@
   },
   {
    "s": "Guardian",
-   "t": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+   "t": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
    "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
    "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
   },
@@ -36,7 +42,7 @@
    "s": "MarketWatch",
    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
   },
   {
    "s": "Moscow Times",
@@ -52,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-   "u": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-   "k": "2027년이 영국인들의 일자리가 줄어드는 '기계의 해'가 될 것이라는 보고서"
+   "t": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+   "u": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+   "k": "트럼프의 관세 정책은 어떤 목표 달성에도 '완전히 실패'했다는 전문가들"
   },
   {
    "s": "Arab News",
@@ -64,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement",
-   "u": "https://www.channelnewsasia.com/business/snap-pay-up-500-million-overhaul-platform-in-us-teen-safety-harm-settlement-6743306",
-   "k": "Snap, 미국 청소년 안전 피해 합의에 따라 최대 5억 달러를 지불하고 플랫폼을 전면 개편"
+   "t": "Explainer-What we know about the hack that hit Google's AI models",
+   "u": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401",
+   "k": "설명 - Google의 AI 모델을 공격한 해킹에 대해 우리가 알고 있는 것"
   },
   {
    "s": "Straits Times",
@@ -78,19 +84,19 @@
    "s": "Bangkok Post",
    "t": "Thai Oil sells stake in Indonesian chemical firm for $900m",
    "u": "https://www.bangkokpost.com/business/general/3379986/thai-oil-sells-stake-in-indonesian-chemical-firm-for-900m",
-   "k": "태국석유공사, 인도네시아 화학 기업 지분 9억 달러에 매각"
+   "k": "태국석유공사, 인도네시아 화학 기업 지분을 9억 달러에 매각"
   },
   {
    "s": "Euronews",
    "t": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
    "u": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
-   "k": "스텔란티스, 전기차 전략 재검토에 따라 미국 배터리 지분을 삼성에 7억 6천만 유로에 매각"
+   "k": "스텔란티스, 전기차 전략 재검토에 따라 미국 배터리 지분을 삼성에 7억 6,000만 유로에 매각"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -102,13 +108,13 @@
    "s": "SCMP",
    "t": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
    "u": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적임"
+   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적"
   },
   {
    "s": "Economic Times",
    "t": "Missed SpaceX shares? Your child can still qualify",
    "u": "https://economictimes.indiatimes.com/world/money/missed-the-first-round-of-free-spacex-shares-for-your-child-you-havent-lost-out-yet-heres-the-real-deadline-to-claim-the-gift/articleshow/137169149.cms",
-   "k": "SpaceX 주식을 놓치셨나요? 자녀는 여전히 자격을 갖출 수 있습니다."
+   "k": "SpaceX 주식을 놓치셨나요? 자녀는 여전히 자격이 될 수 있습니다."
   },
   {
    "s": "CNN",
@@ -126,19 +132,13 @@
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
-  },
-  {
-   "s": "BBC",
-   "t": "Resident investigated after eight killed in German building collapse",
-   "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-   "k": "독일 건물 붕괴로 8명 사망, 거주자 수사 중"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
   },
   {
    "s": "CNBC",
    "t": "After years of waiting, some rare disease patients got first treatments this year",
    "u": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
-   "k": "수년간의 기다림 끝에, 일부 희귀질환 환자들이 올해 첫 치료를 받았습니다."
+   "k": "수년간의 기다림 끝에, 일부 희귀질환 환자들은 올해 첫 치료를 받았습니다."
   },
   {
    "s": "CNBC",
@@ -148,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
-   "u": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
-   "k": "영국 영화가 박스오피스에서 10억 파운드를 돌파할 것으로 예상되지만, 정말로 회복된 것일까요?"
+   "t": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
+   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
   },
   {
    "s": "MarketWatch",
@@ -162,7 +162,7 @@
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
@@ -172,15 +172,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-   "u": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-   "k": "UN, 이틀째 계속되는 폭우로 텐트가 침수되는 등 가자지구 위기가 악화되고 있다고 경고"
+   "t": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+   "u": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
+   "k": "2027년이 영국인들의 일자리가 줄어드는 '기계의 해'가 될 것이라는 보고서"
   },
   {
-   "s": "Arab News",
-   "t": "Israel to advance settlement expansion plans in the occupied West Bank",
-   "u": "https://www.arabnews.com/middle-east/israel-to-advance-settlement-expansion-plans-in-the-occupied-west-bank-3018277",
-   "k": "이스라엘, 점령 중인 서안지구 정착촌 확장 계획 추진"
+   "s": "CNA",
+   "t": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement",
+   "u": "https://www.channelnewsasia.com/business/snap-pay-up-500-million-overhaul-platform-in-us-teen-safety-harm-settlement-6743306",
+   "k": "Snap, 미국 청소년 안전 피해 합의에 따라 최대 5억 달러를 지불하고 플랫폼을 전면 개편"
   }
  ]
 }
