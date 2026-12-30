@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:38+09:00",
+ "updated": "2026-12-30T17:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,10 +9,16 @@
    "k": "미국에서 태어난 11세 소년이 몽골의 새로운 영적 지도자로 즉위하다"
   },
   {
+   "s": "CNN",
+   "t": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
+   "k": "'이익을 위한 전쟁': 쿠바 공격과 주식 시장에 대한 트럼프의 발언을 비난하는 민주당 의원"
+  },
+  {
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -42,7 +48,7 @@
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
@@ -66,7 +72,7 @@
    "s": "Arab News",
    "t": "Oil falls more than 1% as US stockpiles rise",
    "u": "https://www.arabnews.com/business/oil-falls-more-than-1-as-us-stockpiles-rise-3018245",
-   "k": "미국 재고 증가로 유가 1% 이상 하락"
+   "k": "미국 원유 재고 증가로 유가 1% 이상 하락"
   },
   {
    "s": "CNA",
@@ -84,19 +90,19 @@
    "s": "Bangkok Post",
    "t": "Finnomena flags a trio of investment themes for 2027",
    "u": "https://www.bangkokpost.com/business/investment/3379858/finnomena-flags-a-trio-of-investment-themes-for-2027",
-   "k": "Finnomena, 2027년 투자 테마 3가지를 제시하다"
+   "k": "Finnomena, 2027년 투자 테마 3가지 제시"
   },
   {
    "s": "Euronews",
    "t": "EasyJet Portugal cabin crew strike until 3 January after 280 flights cancelled",
    "u": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-after-280-flights-cancelled",
-   "k": "이지젯 포르투갈 객실 승무원, 280편의 항공편 취소 후 1월 3일까지 파업"
+   "k": "이지젯 포르투갈 객실 승무원, 280편의 항공편이 취소된 후 1월 3일까지 파업"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,13 +114,13 @@
    "s": "SCMP",
    "t": "Gold on track for bumpy 2027 after steepest annual decline in 13 years",
    "u": "https://www.scmp.com/business/commodities/article/3379770/gold-track-bumpy-2027-after-steepest-annual-decline-13-years",
-   "k": "13년 만에 가장 가파른 연간 하락세를 보인 금, 2027년에도 변동성이 클 것으로 예상"
+   "k": "13년 만에 가장 가파른 연간 하락세를 보인 금 가격, 2027년에도 변동성이 클 것으로 예상"
   },
   {
    "s": "Economic Times",
    "t": "Bank holidays in January 2027: Check full list",
    "u": "https://economictimes.indiatimes.com/wealth/save/bank-holidays-in-january-2027-check-full-list-of-dates-and-states-where-banks-will-remain-closed/articleshow/137163357.cms",
-   "k": "2027년 1월 은행 휴무일: 전체 목록 확인"
+   "k": "2027년 1월 은행 휴무일: 전체 목록 확인하기"
   },
   {
    "s": "CNN",
@@ -123,9 +129,9 @@
   },
   {
    "s": "CNN",
-   "t": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
-   "k": "'이익을 위한 전쟁': 쿠바 공격과 주식 시장에 대한 트럼프의 발언을 비난하는 민주당 의원"
+   "t": "Cuban government orders US diplomats to leave embassy in Havana",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5",
+   "k": "쿠바 정부, 미국 외교관들에게 아바나 대사관을 떠나라고 명령"
   },
   {
    "s": "BBC",
@@ -155,13 +161,13 @@
    "s": "MarketWatch",
    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
+   "k": "다우지수와 S&P 500지수, 2025년 4월 이후 첫 '데드크로스' 기록"
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
   },
   {
    "s": "TASS",
@@ -174,12 +180,6 @@
    "t": "As a crypto millionaire eyes its coast, Nevis debates its future",
    "u": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
    "k": "크립토 백만장자가 네비스를 눈독들이는 가운데, 네비스는 미래에 대해 논의하고 있습니다."
-  },
-  {
-   "s": "Arab News",
-   "t": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
-   "u": "https://www.arabnews.com/world/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul-3018239",
-   "k": "북한, 2026년 사상 최대 규모인 70억 달러 상당의 가상화폐를 탈취: 서울"
   }
  ]
 }
