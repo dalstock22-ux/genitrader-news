@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:40+09:00",
+ "updated": "2026-12-30T17:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -17,7 +17,7 @@
    "s": "BBC",
    "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 도난당했다고 밝혀"
+   "k": "구글, 크리스마스 해킹으로 최첨단 AI 코드 유출됐다고 밝혀"
   },
   {
    "s": "BBC",
@@ -27,9 +27,9 @@
   },
   {
    "s": "CNBC",
-   "t": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-   "u": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "k": "2027년 비트코인에 대한 가장 대담한 예측이 나왔습니다. $25,000에서 $150,000까지 다양합니다."
+   "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "k": "아시아 은행 사이버 공격으로 인해 2천만 달러의 무단 이체가 발생했습니다. 2027년에 달라질 수 있는 점"
   },
   {
    "s": "CNBC",
@@ -38,16 +38,10 @@
    "k": "2026년은 예측 시장에 있어 중대한 한 해였습니다. 2027년에 어떤 일이 기다리고 있을까요?"
   },
   {
-   "s": "Guardian",
-   "t": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-   "k": "이란 전쟁으로 인한 인플레이션 상승으로 2026년 영국 주택 가격 상승세가 멈췄습니다 – 비즈니스 라이브"
-  },
-  {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
@@ -57,27 +51,27 @@
   },
   {
    "s": "TASS",
-   "t": "Russian stock market declines in early trading",
-   "u": "https://tass.com/economy/2243209",
-   "k": "러시아 주식 시장, 장 초반 하락세"
+   "t": "Russia targets military-industrial, energy sites in Ukrainian regions in overnight strike",
+   "u": "https://tass.com/politics/2243215",
+   "k": "러시아, 야간 공습으로 우크라이나 지역의 군수 산업 및 에너지 시설을 목표로 삼다"
   },
   {
    "s": "Al Jazeera",
-   "t": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
-   "u": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
-   "k": "브라이슨 디섐보, 어려움을 겪고 있는 LIV 골프에 대한 파산 청구 포기"
+   "t": "As a crypto millionaire eyes its coast, Nevis debates its future",
+   "u": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
+   "k": "크립토 백만장자가 네비스를 눈독들이는 가운데, 네비스는 미래에 대해 논의하고 있습니다."
   },
   {
    "s": "Arab News",
    "t": "Oil falls more than 1% as US stockpiles rise",
    "u": "https://www.arabnews.com/business/oil-falls-more-than-1-as-us-stockpiles-rise-3018245",
-   "k": "미국 원유 재고 증가로 유가 1% 이상 하락"
+   "k": "미국 재고 증가로 유가 1% 이상 하락"
   },
   {
    "s": "CNA",
-   "t": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
-   "u": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
-   "k": "사이버 위협 증가에 따라 싱가포르 은행들이 거래 한도를 낮추고 일부 온라인 서비스를 중단할 수 있음: ABS"
+   "t": "Meta AI chief apologises for using dehumanising slur in ‘humans are so stupid’ rant",
+   "u": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726",
+   "k": "메타 AI 책임자, '인간은 너무 멍청하다'는 비인간적인 비방 발언에 대해 사과"
   },
   {
    "s": "Straits Times",
@@ -89,19 +83,19 @@
    "s": "Bangkok Post",
    "t": "Finnomena flags a trio of investment themes for 2027",
    "u": "https://www.bangkokpost.com/business/investment/3379858/finnomena-flags-a-trio-of-investment-themes-for-2027",
-   "k": "Finnomena, 2027년 투자 테마 3가지 제시"
+   "k": "Finnomena, 2027년 투자 테마 3가지를 제시하다"
   },
   {
    "s": "Euronews",
    "t": "Google says hacker stole code behind two of its Gemini AI models",
    "u": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
-   "k": "Google, 해커가 자사 Gemini AI 모델 2개의 코드 도용했다고 밝혀"
+   "k": "Google, 해커가 자사 Gemini AI 모델 2개의 코드를 도용했다고 밝혀"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -111,15 +105,15 @@
   },
   {
    "s": "SCMP",
-   "t": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
-   "k": "‘AI 대 AI’: 금융 보안 위협이 증가함에 따라 홍콩이 사이버 방어 시험을 계획하다"
+   "t": "Gold on track for bumpy 2027 after steepest annual decline in 13 years",
+   "u": "https://www.scmp.com/business/commodities/article/3379770/gold-track-bumpy-2027-after-steepest-annual-decline-13-years",
+   "k": "13년 만에 가장 가파른 연간 하락세를 보인 금, 2027년에도 변동성이 클 것으로 예상"
   },
   {
    "s": "Economic Times",
-   "t": "Will FD rates rise above 9% in 2027 as CD ratio rises",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/will-fd-interest-rates-rise-above-9-in-2027-as-banks-struggle-to-get-enough-deposits-to-meet-rising-credit-demand/articleshow/137161000.cms",
-   "k": "CD 비율이 상승함에 따라 2027년 FD 금리가 9%를 초과할 것인가?"
+   "t": "Govt details bank customer rights after cyberattack",
+   "u": "https://economictimes.indiatimes.com/wealth/save/has-your-bank-faced-a-cyberattack-government-reveals-rbi-rules-on-customer-protection-rights/articleshow/137162536.cms",
+   "k": "정부, 사이버 공격 후 은행 고객 권리 상세히 설명"
   },
   {
    "s": "CNN",
@@ -135,9 +129,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "k": "아시아 은행 사이버 공격으로 인해 2천만 달러의 무단 이체가 발생했습니다. 2027년에 달라질 수 있는 점"
+   "t": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "k": "연준 의사록 발표를 앞두고 국채 수익률이 소폭 상승했으며, 투자자들은 1월 금리 인상을 저울질하고 있습니다."
   },
   {
    "s": "CNBC",
@@ -146,40 +140,46 @@
    "k": "AI 베팅부터 석유 충격까지: 6개의 차트로 보는 격동의 2026년"
   },
   {
-   "s": "Guardian",
-   "t": "Landline users to be moved on to emergency backups as BT switches off copper network",
-   "u": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
-   "k": "BT가 구리 네트워크를 중단함에 따라 유선 전화 사용자들은 비상 백업 시스템으로 전환될 예정입니다."
-  },
-  {
    "s": "MarketWatch",
    "t": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "u": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "k": "다우지수와 S&P 500지수, 2025년 4월 이후 첫 '데드크로스' 기록"
+   "k": "다우지수와 S&P 500지수는 2025년 4월 이후 첫 '데드크로스'를 향해 나아가고 있습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
    "u": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장' 탓으로 돌려"
+   "k": "푸틴 대통령, 핀란드 대통령과의 통화에서 미사일이 핀란드 영공에 진입한 것에 대해 '기술적 고장'을 원인으로 지목"
   },
   {
    "s": "TASS",
-   "t": "Russian forces strike defense industry, power facilities in, outside Kiev, Lvov Region",
-   "u": "https://tass.com/politics/2243171",
-   "k": "러시아군, 키예프 및 리비우주 내외 방위 산업 및 전력 시설 공격"
+   "t": "Russian stock market declines in early trading",
+   "u": "https://tass.com/economy/2243209",
+   "k": "러시아 증시, 장 초반 하락세"
   },
   {
    "s": "Al Jazeera",
-   "t": "Google says hackers stole code from Gemini AI models",
-   "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-   "k": "Google, 해커가 Gemini AI 모델에서 코드를 도난했다고 밝혀"
+   "t": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+   "u": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+   "k": "브라이슨 디섐보, 어려움을 겪고 있는 LIV 골프에 대한 파산 청구 포기"
   },
   {
    "s": "Arab News",
    "t": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
    "u": "https://www.arabnews.com/world/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul-3018239",
-   "k": "북한, 2026년 역대 최대 규모인 70억 달러 상당의 가상화폐를 도난당함: 서울"
+   "k": "북한, 2026년 사상 최대 규모인 70억 달러 상당의 가상화폐를 탈취: 서울"
+  },
+  {
+   "s": "CNA",
+   "t": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
+   "u": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
+   "k": "사이버 위협 증가에 따라 싱가포르 은행들이 거래 한도를 낮추고 일부 온라인 서비스를 중단할 수 있음: ABS"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Singapore banks to compensate customers for losses from cyberattacks: ABS",
+   "u": "https://www.straitstimes.com/business/singapore-banks-to-compensate-customers-for-losses-arising-from-cyber-security-breaches-abs",
+   "k": "싱가포르 은행, 사이버 보안 침해로 인한 고객 손실 보상 예정: ABS"
   }
  ]
 }
