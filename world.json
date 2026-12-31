@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:08+09:00",
+ "updated": "2027-01-01T07:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,8 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-   "u": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html"
+   "t": "Trump hikes Canada auto tariffs to 35%",
+   "u": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "k": "트럼프 대통령, 캐나다 자동차 관세를 35%로 인상"
   },
   {
    "s": "CNBC",
@@ -58,7 +59,8 @@
   {
    "s": "TASS",
    "t": "Europe bans Russian liquefied natural gas imports starting January 1",
-   "u": "https://tass.com/economy/2243501"
+   "u": "https://tass.com/economy/2243501",
+   "k": "유럽, 1월 1일부터 러시아산 액화천연가스 수입 금지"
   },
   {
    "s": "Al Jazeera",
@@ -68,15 +70,21 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi businesses face new questions over AI data ownership",
-   "u": "https://www.arabnews.com/business/saudi-businesses-face-new-questions-over-ai-data-ownership-3017952",
-   "k": "사우디아라비아 기업, AI 데이터 소유권과 관련한 새로운 문제에 직면"
+   "t": "2026 Year in Review: How the global AI race transformed economies — and raised questions about humanity’s future",
+   "u": "https://www.arabnews.com/middle-east/2026-year-in-review-how-the-global-ai-race-transformed-economies-and-raised-questions-about-humanitys-future-3017516",
+   "k": "2026년 결산: 글로벌 AI 경쟁이 경제를 변화시키고 인류의 미래에 대한 의문을 제기한 방식"
   },
   {
    "s": "CNA",
    "t": "US stocks stumble to end 2026, down for fourth straight day",
    "u": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-down-fourth-straight-day-6745316",
    "k": "미국 주식, 2026년 말까지 하락세, 4일 연속 하락"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Oil surges on Iran worries, stocks struggle at year-end",
+   "u": "https://www.bangkokpost.com/business/general/3380211/oil-surges-on-iran-worries-stocks-struggle-at-yearend",
+   "k": "이란 사태 우려로 유가 급등, 연말 주식 시장은 부진"
   },
   {
    "s": "Euronews",
@@ -105,7 +113,8 @@
   {
    "s": "CNN",
    "t": "Exclusive interview with K-Pop band Treasure",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeER6LUxhUWd5RTdoR1FtdEpQRUJRWlU0MDJaV3BIeFRneF8zQXlRV3Z2c1hvUmtHSHZScG01YWFqMzV4cWtQWGE1OGp2ZXNvQ3VTTmluT0ZxUERTamtoLXdLTHRDWmg5b2twX2M0dUFYSEpzS09IU3ZHVnYxYmFkTF9YRzVjT1hrMEhYYXV0c1FFVDBVTUdodEtObjhGYktWaHMtQ2JBQk4?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeER6LUxhUWd5RTdoR1FtdEpQRUJRWlU0MDJaV3BIeFRneF8zQXlRV3Z2c1hvUmtHSHZScG01YWFqMzV4cWtQWGE1OGp2ZXNvQ3VTTmluT0ZxUERTamtoLXdLTHRDWmg5b2twX2M0dUFYSEpzS09IU3ZHVnYxYmFkTF9YRzVjT1hrMEhYYXV0c1FFVDBVTUdodEtObjhGYktWaHMtQ2JBQk4?oc=5",
+   "k": "K-Pop 그룹 트레저와의 특별 인터뷰"
   },
   {
    "s": "BBC",
@@ -162,22 +171,16 @@
    "k": "2027년 세계 경제의 향후 전망은?"
   },
   {
+   "s": "Arab News",
+   "t": "Saudi businesses face new questions over AI data ownership",
+   "u": "https://www.arabnews.com/business/saudi-businesses-face-new-questions-over-ai-data-ownership-3017952",
+   "k": "사우디아라비아 기업, AI 데이터 소유권과 관련한 새로운 문제에 직면"
+  },
+  {
    "s": "CNA",
    "t": "India delays UPI market-share cap, easing path for PhonePe, Google Pay",
    "u": "https://www.channelnewsasia.com/business/india-delays-upi-market-share-cap-easing-path-phonepe-google-pay-6745141",
    "k": "인도, UPI 시장 점유율 상한선 적용 연기... PhonePe, Google Pay에 유리한 환경 조성"
-  },
-  {
-   "s": "Straits Times",
-   "t": "AI instils the fear of becoming obsolete among the young",
-   "u": "https://www.straitstimes.com/business/invest/ai-instils-feel-the-fear-of-becoming-obsolete-among-the-young",
-   "k": "AI는 젊은이들에게 시대에 뒤처질 것이라는 두려움을 심어줍니다."
-  },
-  {
-   "s": "Euronews",
-   "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
-   "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
   }
  ]
 }
