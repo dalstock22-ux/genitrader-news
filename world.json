@@ -1,18 +1,12 @@
 {
- "updated": "2027-01-01T07:38+09:00",
+ "updated": "2027-01-01T08:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "New Year’s celebrations around the world, in pictures",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4WG9GeHp6d215dUFuRmN6T1N3czJoZVhZc252ZEE3NURuS3pQclZYaXoxOVZSVmVYUGhaQndPMjkzM3ZrMmZ5RVNLTHpCMzMtYzlraWJzZzhsMVdtdDZjX0YxbFRDTUlMMVZEdlhZN3VBVV96N08wZ3VhTQ?oc=5",
-   "k": "전 세계 새해 맞이 축제 사진"
-  },
-  {
-   "s": "CNN",
-   "t": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw?oc=5",
-   "k": "치명적인 공격, 교착 상태에 빠진 협상, 도발적인 정권: 트럼프 대통령이 이란에 대한 새로운 공격을 고려하는 이유"
+   "t": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
+   "k": "트럼프, 캐나다에 35% 자동차 관세 부과. 미국인들이 그 대가를 치르게 될 전망"
   },
   {
    "s": "BBC",
@@ -77,7 +71,7 @@
   {
    "s": "CNA",
    "t": "US stocks stumble to end 2026, down for fourth straight day",
-   "u": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-down-fourth-straight-day-6745316",
+   "u": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-ai-6745316",
    "k": "미국 주식, 2026년 말까지 하락세, 4일 연속 하락"
   },
   {
@@ -100,9 +94,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
-   "u": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
-   "k": "중국 본토, 홍콩 주식 시장, 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은?"
+   "t": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
+   "u": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
+   "k": "일본 엔화는 2027년에 마침내 반등할 수 있지만, 미 달러화로 인해 그 과정이 순탄치 않을 수 있습니다."
   },
   {
    "s": "Economic Times",
@@ -112,9 +106,15 @@
   },
   {
    "s": "CNN",
-   "t": "Exclusive interview with K-Pop band Treasure",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeER6LUxhUWd5RTdoR1FtdEpQRUJRWlU0MDJaV3BIeFRneF8zQXlRV3Z2c1hvUmtHSHZScG01YWFqMzV4cWtQWGE1OGp2ZXNvQ3VTTmluT0ZxUERTamtoLXdLTHRDWmg5b2twX2M0dUFYSEpzS09IU3ZHVnYxYmFkTF9YRzVjT1hrMEhYYXV0c1FFVDBVTUdodEtObjhGYktWaHMtQ2JBQk4?oc=5",
-   "k": "K-Pop 그룹 트레저와의 특별 인터뷰"
+   "t": "Nancy Mace overcharged Congress for housing costs, ethics panel finds",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwbmhsSEwzY2IzNV96S2hGZHJvVHJRX0ZxQnMwZy1OTFJ3aGRsT0dXaXFiWXF5RWhOLU90OTZRSGJFZTVKLUdJV2x5eThpNWxBSW5Ec3d6Z2FmWDVPN25vOFdUa25uRG85b2NsNVgybzFWekhvZFRaUks3QV81QQ?oc=5",
+   "k": "윤리 위원회, 낸시 메이스 의원이 의회에 주거 비용을 과다 청구했다고 판단"
+  },
+  {
+   "s": "CNN",
+   "t": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw?oc=5",
+   "k": "치명적인 공격, 교착 상태에 빠진 협상, 도발적인 정권: 트럼프 대통령이 이란에 대한 새로운 공격을 고려하는 이유"
   },
   {
    "s": "BBC",
