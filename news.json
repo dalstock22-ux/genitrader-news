@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:37:27+09:00",
+  "updated": "2026-12-31T12:02:56+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,10 +48,31 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123125276",
+      "published": "2026-12-31T11:21:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "올해 11월까지 국세 453.9조원 걷혀…작년보다 100조원 늘어",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231040900002",
+      "published": "2026-12-31T11:00:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "새해 은행 대출 문턱 낮아진다…KB·하나 대출 제한 완화(종합)",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261231050051002",
       "published": "2026-12-31T10:27:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "AI가 위협하자 AI 보안업체로 돈 몰려…루브릭·센티넬원 급등",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612312953i",
+      "published": "2026-12-31T10:21:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -59,6 +80,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261231017353002",
       "published": "2026-12-31T10:03:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'30억 시세차익' 반포 디에이치 124 , 내달 5일 1순위 청약",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123129076",
+      "published": "2026-12-31T09:55:00+09:00"
     },
     {
       "category": "해외시장",
@@ -96,11 +124,18 @@
       "published": "2026-12-31T08:53:41+09:00"
     },
     {
+      "category": "부동산",
+      "title": "'비싼 집은 못 사요'…서울서 나홀로 거래 늘어난 아파트",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123126466",
+      "published": "2026-12-31T08:40:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "'빚내도 봐줄 테니 주식 사라'…중국이 꺼낸 회심의 카드 [차이나 워치]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612301567i",
-      "published": "2026-12-31T08:16:01+09:00"
+      "published": "2026-12-31T08:16:00+09:00"
     },
     {
       "category": "해외시장",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123018601",
       "published": "2026-12-30T17:39:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "LH, 민간 매각 대신 '직접시행'으로 성과냈다…올해 목표치 134% 달성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301198i",
-      "published": "2026-12-30T17:32:02+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "전세난 숨통 트일까…'든든전세주택' 900가구 오늘부터 모집",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612309963i",
-      "published": "2026-12-30T17:30:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "국내 첫 영구임대 하계5단지...49층 1336가구로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301224i",
-      "published": "2026-12-30T17:25:06+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'세계유산 문턱' 넘은 태릉CC, 2029년 첫 삽",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123017471",
-      "published": "2026-12-30T17:18:33+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "호남에 첫 래미안…삼성물산, 30년 만에 광주 입성",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123017531",
-      "published": "2026-12-30T17:17:03+09:00"
     }
   ]
 }
