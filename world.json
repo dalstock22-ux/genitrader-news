@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:40+09:00",
+ "updated": "2026-12-31T15:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-   "u": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-   "k": "2026년 암호화폐 해킹 피해가 3배 이상 증가하여 사상 최고치를 기록했으며, 전체 도난액은 100억 달러에 달했습니다."
+   "t": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "u": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+   "k": "호황을 누리는 제약주, 저렴한 GLP-1, 암 임상시험, 특허 만료로 인해 시험대에 오르는 한 해를 맞이하다"
   },
   {
    "s": "CNBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-   "u": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-   "k": "금요일부터 수백만 명의 근로자가 부당 해고에 대해 더 강력한 권리를 얻게 됩니다."
+   "t": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "k": "연준 관계자들, 미국 인플레이션 우려 속 추가 금리 인상 전망 - 의사록 공개"
   },
   {
    "s": "MarketWatch",
@@ -46,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Trump signed law banning Chinese car imports until 2042",
-   "u": "https://tass.com/economy/2243809",
-   "k": "트럼프 대통령, 2042년까지 중국산 자동차 수입 금지 법안에 서명"
+   "t": "Russia contributed to easing energy crisis consequences — Foreign Ministry",
+   "u": "https://tass.com/economy/2243811",
+   "k": "러시아, 에너지 위기 여파 완화에 기여 — 외교부"
   },
   {
    "s": "Arab News",
@@ -58,15 +58,15 @@
   },
   {
    "s": "CNA",
-   "t": "Macquarie's Korea fund commits $599 million to Seoul sports complex",
-   "u": "https://www.channelnewsasia.com/business/macquaries-korea-fund-commits-599-million-seoul-sports-complex-6744246",
-   "k": "맥쿼리 코리아 펀드, 서울 스포츠 컴플렉스에 5억 9,900만 달러 투자"
+   "t": "Japanese restaurants in the US face soaring salmon roe prices as catches plunge",
+   "u": "https://www.channelnewsasia.com/world/japanese-restaurants-us-soaring-salmon-roe-prices-6744326",
+   "k": "미국의 일본 음식점, 어획량 급감으로 연어알 가격 급등에 직면"
   },
   {
    "s": "Straits Times",
    "t": "Shareholders gain more clout in a year of sweeping changes to Singapore’s stock market",
    "u": "https://www.straitstimes.com/business/companies-markets/shareholders-gain-more-clout-in-a-year-of-sweeping-changes-to-singapores-stock-market",
-   "k": "싱가포르 주식 시장에 대대적인 변화가 있었던 한 해를 맞아 주주들의 영향력이 더욱 커졌습니다."
+   "k": "싱가포르 증시의 대대적인 변화가 있었던 한 해, 주주들의 영향력이 더욱 커졌습니다."
   },
   {
    "s": "Bangkok Post",
@@ -76,15 +76,15 @@
   },
   {
    "s": "Euronews",
-   "t": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
-   "u": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
-   "k": "스텔란티스, 전기차 전략 재검토에 따라 미국 배터리 지분을 삼성에 7억 6천만 유로에 매각"
+   "t": "Five trade battles that will define EU-US relations in 2027",
+   "u": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027",
+   "k": "2027년 EU-미국 관계를 결정지을 5가지 무역 분쟁"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -96,13 +96,13 @@
    "s": "SCMP",
    "t": "Cash is king again? AI cyberattacks give physical money a new lease of life",
    "u": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
-   "k": "현금이 다시 왕이 되었나요? AI 사이버 공격으로 실물 화폐가 다시 주목받고 있습니다."
+   "k": "현금이 다시 왕이 되었나요? AI 사이버 공격으로 실물 화폐가 다시 주목받다"
   },
   {
    "s": "Economic Times",
-   "t": "Delhi woman quits EY job to starts achaar business",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/delhi-woman-quits-ey-job-to-starts-a-gajar-mooli-achaar-business-from-her-small-savings-tells-how-corporate-employees-can-also-build-their-business/articleshow/137186915.cms",
-   "k": "어니스트영(EY) 사직하고 아차르(인도식 절임) 사업 시작한 델리 여성"
+   "t": "Akhilesh flags AI-generated papers in UP exam row",
+   "u": "https://economictimes.indiatimes.com/news/politics-and-nation/akhilesh-yadav-questions-up-exam-panel-over-alleged-ai-generated-tgt-pgt-and-assistant-professor-papers/articleshow/137188033.cms",
+   "k": "아키레시, 우타르프라데시주 시험 논란에서 AI가 생성한 논문 지적"
   },
   {
    "s": "CNN",
@@ -120,13 +120,13 @@
    "s": "BBC",
    "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "k": "메타 AI 책임자, 유출된 오디오에서 모욕적인 표현을 사용하고 인간을 '멍청하다'고 부른 것에 대해 사과"
+   "k": "메타 AI 책임자, 유출된 오디오에서 비방하고 인간을 '멍청하다'고 부른 것에 대해 사과"
   },
   {
    "s": "CNBC",
-   "t": "China's factory activity contracts for a third straight month",
-   "u": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "k": "중국 제조업 활동, 3개월 연속 위축"
+   "t": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "u": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "k": "미 국방부, 중국이 대만 분쟁에서 미군 개입을 막는 훈련을 했다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -136,27 +136,33 @@
   },
   {
    "s": "Guardian",
-   "t": "NHS using private ambulance firms to respond to millions of 999 calls",
-   "u": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
-   "k": "NHS, 수백만 건의 999 긴급 구조 요청에 대응하기 위해 민간 구급차 업체 이용"
+   "t": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
-   "t": "Russia strengthens position in global AI cooperation — MFA",
-   "u": "https://tass.com/politics/2243797",
-   "k": "러시아, 글로벌 AI 협력에서 입지 강화 — 외교부"
+   "t": "Trump signed law banning Chinese car imports until 2042",
+   "u": "https://tass.com/economy/2243809",
+   "k": "트럼프 대통령, 2042년까지 중국산 자동차 수입을 금지하는 법안에 서명"
+  },
+  {
+   "s": "CNA",
+   "t": "Macquarie's Korea fund commits $599 million to Seoul sports complex",
+   "u": "https://www.channelnewsasia.com/business/macquaries-korea-fund-commits-599-million-seoul-sports-complex-6744246",
+   "k": "맥쿼리 코리아 펀드, 서울 스포츠 컴플렉스에 5억 9,900만 달러 투자"
   },
   {
    "s": "Straits Times",
@@ -172,15 +178,9 @@
   },
   {
    "s": "Euronews",
-   "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
-   "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
-   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 케링 주가 급락"
-  },
-  {
-   "s": "Buenos Aires Times",
-   "t": "Argentina hikes price tag for golden passports to US$500,000",
-   "u": "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
-   "k": "아르헨티나, 골든 패스포트 가격을 50만 달러로 인상"
+   "t": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
+   "u": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
+   "k": "스텔란티스, 전기차 전략 재검토에 따라 미국 배터리 지분을 삼성에 7억 6,000만 유로에 매각"
   }
  ]
 }
