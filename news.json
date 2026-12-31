@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:38:01+09:00",
+  "updated": "2027-01-01T05:07:57+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -68,11 +68,32 @@
       "published": "2027-01-01T00:01:50+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231082300030",
+      "published": "2027-01-01T00:00:12+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231108500530",
+      "published": "2027-01-01T00:00:10+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "홍콩 지하철역 3시간 폐쇄한 이유…'폭발물 의심' 日 유학생 체포",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123143307",
       "published": "2026-12-31T22:06:52+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"올해는 나쁜 해였어요\"…새해 소망 물었더니 '깜짝'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123143507",
+      "published": "2026-12-31T21:46:50+09:00"
     },
     {
       "category": "경제·증시",
@@ -101,6 +122,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123142747",
       "published": "2026-12-31T20:50:58+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 시진핑 \"中경제, 압박속에서도 성장…강한 활력·회복력 보여\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123143077",
+      "published": "2026-12-31T20:24:10+09:00"
     },
     {
       "category": "경제·증시",
@@ -160,10 +188,24 @@
     },
     {
       "category": "부동산",
+      "title": "용산역 옆에 1400가구 짓는다더니…'4년이나 더?' 한숨",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123138541",
+      "published": "2026-12-31T16:16:01+09:00"
+    },
+    {
+      "category": "부동산",
       "title": "지방 미분양 5.2만가구…1년8개월來 최대",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123138551",
       "published": "2026-12-31T16:16:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "분양가 25%만 내고 입주…고양창릉 지분형 284가구",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123138561",
+      "published": "2026-12-31T16:15:30+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261230137600530",
       "published": "2026-12-31T09:00:05+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'소맥자격증' 받은 카디비, 소주병 돌리더니…해외서 난리",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612312649H",
-      "published": "2026-12-31T08:53:41+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'비싼 집은 못 사요'…서울서 나홀로 거래 늘어난 아파트",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123126466",
-      "published": "2026-12-31T08:40:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'빚내도 봐줄 테니 주식 사라'…중국이 꺼낸 회심의 카드 [차이나 워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301567i",
-      "published": "2026-12-31T08:16:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "[밤 사이 해외뉴스] 美 빅테크 5곳, 내년 1조2000억달러 투자…S&P500 나머지 기업 합쳐도 못 미쳐",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612312525i",
-      "published": "2026-12-31T07:57:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "노인만 3억2000만명인데…하루 5곳씩 문 닫는 中 요양원 [차이나 워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301540i",
-      "published": "2026-12-31T05:08:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612312332i",
-      "published": "2026-12-31T00:37:19+09:00"
     }
   ]
 }
