@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:38+09:00",
+ "updated": "2027-01-01T07:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "k": "트럼프 대통령이 이란에 대한 대규모 신규 공격을 검토 중이라는 보도에 유가 급등, 5년 만에 최대 연간 상승률 기록 전망"
+   "t": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+   "u": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html"
   },
   {
    "s": "CNBC",
@@ -58,9 +57,8 @@
   },
   {
    "s": "TASS",
-   "t": "Putin allows sending Central Bank envoys to diplomatic, trade missions abroad",
-   "u": "https://tass.com/economy/2243963",
-   "k": "푸틴 대통령, 중앙은행 특사들의 해외 외교·무역 대표부 파견 허용"
+   "t": "Europe bans Russian liquefied natural gas imports starting January 1",
+   "u": "https://tass.com/economy/2243501"
   },
   {
    "s": "Al Jazeera",
@@ -79,18 +77,6 @@
    "t": "US stocks stumble to end 2026, down for fourth straight day",
    "u": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-down-fourth-straight-day-6745316",
    "k": "미국 주식, 2026년 말까지 하락세, 4일 연속 하락"
-  },
-  {
-   "s": "Straits Times",
-   "t": "AI instils the fear of becoming obsolete among the young",
-   "u": "https://www.straitstimes.com/business/invest/ai-instils-feel-the-fear-of-becoming-obsolete-among-the-young",
-   "k": "AI는 젊은이들에게 시대에 뒤처질 것이라는 두려움을 심어줍니다."
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Oil surges on Iran worries, stocks struggle at year-end",
-   "u": "https://www.bangkokpost.com/business/general/3380211/oil-surges-on-iran-worries-stocks-struggle-at-yearend",
-   "k": "이란 사태 우려로 유가 급등, 연말 주식 시장은 부진"
   },
   {
    "s": "Euronews",
@@ -118,9 +104,8 @@
   },
   {
    "s": "CNN",
-   "t": "Trump signs law banning Chinese cars from US for 15 years",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5",
-   "k": "트럼프, 중국산 자동차 미국 수입 15년간 금지하는 법안에 서명"
+   "t": "Exclusive interview with K-Pop band Treasure",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeER6LUxhUWd5RTdoR1FtdEpQRUJRWlU0MDJaV3BIeFRneF8zQXlRV3Z2c1hvUmtHSHZScG01YWFqMzV4cWtQWGE1OGp2ZXNvQ3VTTmluT0ZxUERTamtoLXdLTHRDWmg5b2twX2M0dUFYSEpzS09IU3ZHVnYxYmFkTF9YRzVjT1hrMEhYYXV0c1FFVDBVTUdodEtObjhGYktWaHMtQ2JBQk4?oc=5"
   },
   {
    "s": "BBC",
@@ -136,9 +121,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-   "u": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-   "k": "올해 상위 3개 및 하위 3개 주식 — 그리고 부진한 주식이 다시 상승세를 타기 위해 필요한 것"
+   "t": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "k": "트럼프 대통령이 이란에 대한 대규모 신규 공격을 검토 중이라는 보도에 유가 급등, 5년 만에 최대 연간 상승률 기록 전망"
   },
   {
    "s": "CNBC",
@@ -166,9 +151,9 @@
   },
   {
    "s": "TASS",
-   "t": "Gold prices see sharp drop by end of 2026 — Bloomberg",
-   "u": "https://tass.com/economy/2243957",
-   "k": "2026년 말 금 가격 급락 전망 — 블룸버그"
+   "t": "Putin allows sending Central Bank envoys to diplomatic, trade missions abroad",
+   "u": "https://tass.com/economy/2243963",
+   "k": "푸틴 대통령, 중앙은행 특사들의 해외 외교·무역 대표부 파견 허용"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +166,18 @@
    "t": "India delays UPI market-share cap, easing path for PhonePe, Google Pay",
    "u": "https://www.channelnewsasia.com/business/india-delays-upi-market-share-cap-easing-path-phonepe-google-pay-6745141",
    "k": "인도, UPI 시장 점유율 상한선 적용 연기... PhonePe, Google Pay에 유리한 환경 조성"
+  },
+  {
+   "s": "Straits Times",
+   "t": "AI instils the fear of becoming obsolete among the young",
+   "u": "https://www.straitstimes.com/business/invest/ai-instils-feel-the-fear-of-becoming-obsolete-among-the-young",
+   "k": "AI는 젊은이들에게 시대에 뒤처질 것이라는 두려움을 심어줍니다."
+  },
+  {
+   "s": "Euronews",
+   "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
+   "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
+   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
   }
  ]
 }
