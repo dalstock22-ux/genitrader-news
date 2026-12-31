@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T08:07+09:00",
+ "updated": "2027-01-01T08:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
-   "k": "트럼프, 캐나다에 35% 자동차 관세 부과. 미국인들이 그 대가를 치르게 될 전망"
+   "t": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5",
+   "k": "월스트리트는 방금 2022년 이후 최악의 한 해를 보냈습니다. 하지만 2026년에는 시장에서 승리한 기업이 많았습니다."
   },
   {
    "s": "BBC",
@@ -16,9 +16,9 @@
   },
   {
    "s": "BBC",
-   "t": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
-   "k": "영국 여성, 에프스타인 목장으로 인신매매된 것으로 뉴멕시코주 수사에서 밝혀져"
+   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+   "k": "트럼프 대통령, 무역 전쟁 격화 속 캐나다산 자동차에 대한 미국 관세 인상"
   },
   {
    "s": "CNBC",
@@ -40,9 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-   "u": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-   "k": "Nvidia의 주가는 2022년 이후 최악의 한 해를 보내고 있습니다. 애널리스트들이 2027년 대대적인 반등을 예상하는 이유는 무엇일까요?"
+   "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
   },
   {
    "s": "Moscow Times",
@@ -106,15 +106,9 @@
   },
   {
    "s": "CNN",
-   "t": "Nancy Mace overcharged Congress for housing costs, ethics panel finds",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwbmhsSEwzY2IzNV96S2hGZHJvVHJRX0ZxQnMwZy1OTFJ3aGRsT0dXaXFiWXF5RWhOLU90OTZRSGJFZTVKLUdJV2x5eThpNWxBSW5Ec3d6Z2FmWDVPN25vOFdUa25uRG85b2NsNVgybzFWekhvZFRaUks3QV81QQ?oc=5",
-   "k": "윤리 위원회, 낸시 메이스 의원이 의회에 주거 비용을 과다 청구했다고 판단"
-  },
-  {
-   "s": "CNN",
-   "t": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw?oc=5",
-   "k": "치명적인 공격, 교착 상태에 빠진 협상, 도발적인 정권: 트럼프 대통령이 이란에 대한 새로운 공격을 고려하는 이유"
+   "t": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
+   "k": "트럼프, 캐나다에 35% 자동차 관세 부과. 미국인들이 그 대가를 치르게 될 전망"
   },
   {
    "s": "BBC",
@@ -124,9 +118,9 @@
   },
   {
    "s": "BBC",
-   "t": "Trump signs legislation to ban Chinese cars from US market",
-   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-   "k": "트럼프 대통령, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
+   "t": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+   "k": "영국 여성, 에프스타인 목장으로 인신매매된 것으로 뉴멕시코주 수사에서 밝혀져"
   },
   {
    "s": "CNBC",
@@ -148,9 +142,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-   "u": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-   "k": "주택담보대출 금리가 7% 상한선을 넘어서면서 주택 구매자들에게 힘든 한 해가 되었습니다. 2027년도 크게 나아지지 않을 수 있습니다."
+   "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "u": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "k": "동료들과 비교했을 때 재정적으로 어느 정도의 수준에 있나요? 저희가 가장 많이 읽힌 돈 관련 기사들이 그 질문과 2027년에 던져볼 만한 9가지 질문에 답해드립니다."
   },
   {
    "s": "Moscow Times",
@@ -181,6 +175,12 @@
    "t": "India delays UPI market-share cap, easing path for PhonePe, Google Pay",
    "u": "https://www.channelnewsasia.com/business/india-delays-upi-market-share-cap-easing-path-phonepe-google-pay-6745141",
    "k": "인도, UPI 시장 점유율 상한선 적용 연기... PhonePe, Google Pay에 유리한 환경 조성"
+  },
+  {
+   "s": "Straits Times",
+   "t": "AI instils the fear of becoming obsolete among the young",
+   "u": "https://www.straitstimes.com/business/invest/ai-instils-feel-the-fear-of-becoming-obsolete-among-the-young",
+   "k": "AI는 젊은이들에게 시대에 뒤처질 것이라는 두려움을 심어줍니다."
   }
  ]
 }
