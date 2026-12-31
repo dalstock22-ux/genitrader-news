@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:07:57+09:00",
+  "updated": "2027-01-01T05:38:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -82,6 +82,20 @@
       "published": "2027-01-01T00:00:10+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "붉은 양의 해…반도체 기세 살려 한국 경제 더 높이 뛴다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123127681",
+      "published": "2027-01-01T00:00:05+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "중국서 밀린 테슬라, 한·일서 날았다…3년 만에 180만대 회복 전망",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612314393i",
+      "published": "2026-12-31T22:59:36+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "홍콩 지하철역 3시간 폐쇄한 이유…'폭발물 의심' 日 유학생 체포",
       "source": "한국경제",
@@ -129,6 +143,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123143077",
       "published": "2026-12-31T20:24:10+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 시진핑 \"더 많은 대만 동포, 조국 통일 동참하길\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123143007",
+      "published": "2026-12-31T20:17:30+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'고작 740만원 벌었다'…제미나이도 제친 AI의 반전",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123142737",
+      "published": "2026-12-31T20:02:09+09:00"
     },
     {
       "category": "경제·증시",
@@ -257,6 +285,20 @@
       "published": "2026-12-31T15:15:35+09:00"
     },
     {
+      "category": "부동산",
+      "title": "SB건설 'SBarch 공법', 34번째 한강교량 '팔당~창우대교' 적용…특정공법 심의 첫 사례",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612313674i",
+      "published": "2026-12-31T15:00:44+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "대출 규제에 '6억 이하' 아파트로 몰린다더니…'놀라운 결과'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612313617i",
+      "published": "2026-12-31T14:31:51+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+]",
       "source": "한국경제",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612312953i",
       "published": "2026-12-31T10:21:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "올해 물가 2.7%↑ 3년 만에 최고…석유최고가격제 없었다면 3.2%(종합2보)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231017353002",
-      "published": "2026-12-31T10:03:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'30억 시세차익' 반포 디에이치 124 , 내달 5일 1순위 청약",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123129076",
-      "published": "2026-12-31T09:55:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "쿠바 공습에도…美 원유 재고 급증에 국제유가 3% 하락",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612312619i",
-      "published": "2026-12-31T09:48:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "아파트 다 짓고도 '텅텅'…'악성 미분양' 2300가구 쌓인 곳",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612312765i",
-      "published": "2026-12-31T09:13:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "내년 산재보험료율 동결, 4년째 1.47%…경제 여건 등 고려",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230130900530",
-      "published": "2026-12-31T09:00:06+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "AI가 진로·예상 준비 기간 설계…고용24 '잡케어+' 시범 개시",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230137600530",
-      "published": "2026-12-31T09:00:05+09:00"
     }
   ]
 }
