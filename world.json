@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-31T22:40+09:00",
+ "updated": "2026-12-31T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITmNZUE9ueFMtMGpncjNJXzN1SWNZM3NpOEo5V3lPQmFYdVl1LVFQVldCenVDNEZpTDJDeGRoVF9QQmRDdGk2TllaZHk0aV8yN2ZSTEFtNHZUN2lxX2Iwa3lOYm9KWWd6MUVWNjE5SUNxUQ?oc=5",
-   "k": "유가를 배럴당 100달러 미만으로 유지하는 '위태로운 젠가 타워'"
+   "t": "Trump signs law banning Chinese cars from US for 15 years",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5"
   },
   {
    "s": "BBC",
@@ -34,15 +33,14 @@
   },
   {
    "s": "Guardian",
-   "t": "Reform UK challenged over BBC paywall plans",
-   "u": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
-   "k": "리폼 UK, BBC의 유료화 계획에 이의 제기"
+   "t": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "u": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "k": "그녀는 30년 동안 파타고니아의 자연을 회복하는 데 힘썼습니다. 크리스 톰킨스는 빅테크의 침입으로부터 자신의 유산을 지켜낼 수 있을까요?"
   },
   {
    "s": "MarketWatch",
-   "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "u": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -54,31 +52,29 @@
    "s": "TASS",
    "t": "Western countries to account for 25% of Rosatom’s foreign revenue in 2026",
    "u": "https://tass.com/economy/2243901",
-   "k": "2026년 로사톰 해외 매출의 25%를 차지할 서방 국가들"
+   "k": "2026년 로사톰의 해외 매출 중 25%가 서방 국가에서 발생할 전망"
   },
   {
    "s": "Al Jazeera",
-   "t": "What’s next for the global economy in 2027?",
-   "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-   "k": "2027년 세계 경제의 향후 전망은?"
+   "t": "Protests rock Indian city over ‘AI-generated exam paper’",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+   "k": "'AI가 생성한 시험지'로 인해 인도 도시에서 시위가 격화됨"
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia to turn investment into economic returns in 2027, experts say",
-   "u": "https://www.arabnews.com/business/saudi-arabia-to-turn-investment-into-economic-returns-in-2027-experts-say-3018414",
-   "k": "전문가들은 사우디아라비아가 2027년에 투자를 경제적 수익으로 전환할 것이라고 말합니다."
+   "t": "Taking Saudi business stories to the world’s classrooms",
+   "u": "https://www.arabnews.com/opinion/taking-saudi-business-stories-to-the-worlds-classrooms-3018298"
   },
   {
    "s": "CNA",
    "t": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
-   "u": "https://www.channelnewsasia.com/asia/xi-says-china-attains-major-economic-goals-6744661",
-   "k": "시 주석, 중국이 올해 주요 경제 목표를 달성했으며 약 4.6%의 성장을 기대한다고 밝혀"
+   "u": "https://www.channelnewsasia.com/east-asia/xi-says-china-attains-major-economic-goals-6744661"
   },
   {
    "s": "Straits Times",
    "t": "Oil prices up 6% after report that US is weighing new Iran strikes",
    "u": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
-   "k": "미국이 이란에 대한 새로운 공격을 검토 중이라는 보도 후 유가 6% 상승"
+   "k": "미국이 이란에 대한 새로운 공격을 검토하고 있다는 보도 후 유가 6% 상승"
   },
   {
    "s": "Bangkok Post",
@@ -90,13 +86,13 @@
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
+   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,25 +104,23 @@
    "s": "SCMP",
    "t": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
    "u": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
-   "k": "중국 본토, 홍콩 증시가 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은 어떨까요?"
+   "k": "중국 본토, 홍콩 주식 시장, 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은?"
   },
   {
    "s": "Economic Times",
-   "t": "Are banks open on New Year’s Eve 2026?",
-   "u": "https://economictimes.indiatimes.com/world/business/are-banks-open-on-new-years-eve-2026-chase-bank-of-america-wells-fargo-and-citibank-hours-before-the-holiday-weekend/articleshow/137198579.cms",
-   "k": "2026년 전야에 은행이 영업하나요?"
+   "t": "DA in Jan may rise to 68% after latest inflation data",
+   "u": "https://economictimes.indiatimes.com/wealth/save/da-may-rise-to-68-from-january-2027-for-central-government-employees-what-latest-labour-bureau-inflation-numbers-mean-for-salaries-pensions/articleshow/137199639.cms"
   },
   {
    "s": "CNN",
-   "t": "Cuban president says US attack left ‘psychological scars’ on citizens",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2U3MlV2d1ZVWjlKUmcwZm9Kb2ZkYmYzTkZha2E1bWpCVEZHR1R2TWVhSzctRjJqQUVpUi02VjgzT3kyeWhnNHNaNVRmSUNMaEZmUG1CalFnSngzWGRiNEJNN0F4N3l1MU0xNEVQcFM4SFBTSE5ESGN6ZEUyWElsS0R1VDl0dHBwamJ5aGpxWlI?oc=5",
-   "k": "쿠바 대통령, 미국 공격이 국민들에게 '심리적 상처'를 남겼다고 말해"
+   "t": "Inside college football’s out-of-control buyout culture and how it could come back to earth",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BZlVpbWtneEVaRnIxMlFGQm1tRnF3cmRtZVRxN185VWgtTEZQN1JyYmtiSnJEYzhsUWYtWi1BdVk4cUh6SnhkcFM2RjJzV2JELWEwcm5JTzJxQWVyRmhXZGJRS0ZCejQ2dmRmMmoxLVpiYkU1UUhVQlhWZjlzdw?oc=5"
   },
   {
    "s": "BBC",
    "t": "Household energy bills forecast to fall in spring - but by just 1%",
    "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락폭은 단 1%에 그칠 전망"
+   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락 폭은 단 1%에 그칠 전망"
   },
   {
    "s": "BBC",
@@ -148,21 +142,21 @@
   },
   {
    "s": "Guardian",
-   "t": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-   "k": "트럼프가 구리 관세를 발표함에 따라 FTSE 100 지수가 2026년 10% 상승할 것으로 전망 – 비즈니스 라이브"
+   "t": "US housing market is in a slump – and next year might not be much better",
+   "u": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+   "k": "미국 주택 시장이 침체기에 접어들었으며, 내년에도 상황이 크게 나아지지 않을 수 있습니다."
   },
   {
    "s": "MarketWatch",
-   "t": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
-   "u": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "k": "저의 재무 설계사는 제가 60대가 되었을 때 12%의 수익률을 목표로 하고 있습니다. 이것이 현실적인가요?"
+   "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
@@ -172,15 +166,15 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Oil prices spike after reports Trump considering new strikes on Iran",
-   "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-   "k": "트럼프 대통령이 이란에 대한 추가 공격을 고려하고 있다는 보도 후 유가 급등"
+   "t": "What’s next for the global economy in 2027?",
+   "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+   "k": "2027년 세계 경제의 향후 전망은?"
   },
   {
    "s": "Arab News",
-   "t": "Qatar GDP up 7.2% in Q3 driven by energy output",
-   "u": "https://www.arabnews.com/business/qatar-gdp-up-72-in-q3-driven-by-energy-output-3018405",
-   "k": "카타르, 에너지 생산량 증가로 3분기 GDP 7.2% 상승"
+   "t": "Saudi Arabia to turn investment into economic returns in 2027, experts say",
+   "u": "https://www.arabnews.com/business/saudi-arabia-to-turn-investment-into-economic-returns-in-2027-experts-say-3018414",
+   "k": "전문가들은 사우디아라비아가 2027년에 투자를 경제적 수익으로 전환할 것이라고 말합니다."
   }
  ]
 }
