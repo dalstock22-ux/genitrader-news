@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:38+09:00",
+ "updated": "2027-01-01T00:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-   "u": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-   "k": "그녀는 30년 동안 파타고니아의 자연을 회복하는 데 힘썼습니다. 크리스 톰킨스는 빅테크의 침입으로부터 자신의 유산을 지켜낼 수 있을까요?"
+   "t": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+   "k": "트럼프가 구리 관세를 발표함에 따라 FTSE 100 지수가 2026년 10% 상승할 것으로 전망 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
-   "t": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-   "u": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-   "k": "'미친' 소비자들에 대한 케링 CEO의 발언은 명품 산업이 방향을 잃고 있음을 보여줍니다."
+   "t": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
+   "u": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+   "k": "2026년 미국의 정리해고는 한 지표에 따르면 57년 만에 최저 수준으로 하락했습니다. 좋은 소식도 있고 나쁜 소식도 있습니다."
   },
   {
    "s": "Moscow Times",
@@ -60,7 +60,7 @@
    "s": "Al Jazeera",
    "t": "Protests rock Indian city over ‘AI-generated exam paper’",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-   "k": "'AI가 생성한 시험지'로 인해 인도 도시에서 시위가 격화됨"
+   "k": "'AI가 생성한 시험지'로 인해 인도 도시에서 시위가 벌어짐"
   },
   {
    "s": "Arab News",
@@ -72,13 +72,13 @@
    "s": "CNA",
    "t": "Analysis:Dollar may wrong-foot bears again in 2027, investors say",
    "u": "https://www.channelnewsasia.com/business/analysisdollar-may-wrong-foot-bears-again-in-2027-investors-say-6745001",
-   "k": "분석: 투자자들은 2027년에 달러가 다시 매도 세력의 예상을 빗나가게 할 수 있다고 말합니다."
+   "k": "분석: 투자자들은 2027년에도 달러가 다시 매도 세력의 예상을 빗나가게 할 것이라고 말합니다."
   },
   {
    "s": "Straits Times",
    "t": "Oil prices up 6% after report that US is weighing new Iran strikes",
    "u": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
-   "k": "미국이 이란에 대한 새로운 공격을 검토하고 있다는 보도 후 유가 6% 상승"
+   "k": "미국이 이란에 대한 새로운 공격을 검토 중이라는 보도 후 유가 6% 상승"
   },
   {
    "s": "Bangkok Post",
@@ -90,13 +90,13 @@
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
+   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,7 +108,7 @@
    "s": "SCMP",
    "t": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
    "u": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
-   "k": "중국 본토, 홍콩 주식 시장, 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은?"
+   "k": "중국 본토, 홍콩 증시가 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은 어떨까요?"
   },
   {
    "s": "Economic Times",
@@ -120,7 +120,7 @@
    "s": "CNN",
    "t": "Inside college football’s out-of-control buyout culture and how it could come back to earth",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BZlVpbWtneEVaRnIxMlFGQm1tRnF3cmRtZVRxN185VWgtTEZQN1JyYmtiSnJEYzhsUWYtWi1BdVk4cUh6SnhkcFM2RjJzV2JELWEwcm5JTzJxQWVyRmhXZGJRS0ZCejQ2dmRmMmoxLVpiYkU1UUhVQlhWZjlzdw?oc=5",
-   "k": "통제 불능 상태에 빠진 대학 미식축구의 바이아웃 문화와 이를 정상화할 수 있는 방법"
+   "k": "통제 불능 상태에 놓인 대학 미식축구의 바이아웃 문화와 이를 정상화할 수 있는 방법"
   },
   {
    "s": "BBC",
@@ -148,27 +148,27 @@
   },
   {
    "s": "Guardian",
-   "t": "US housing market is in a slump – and next year might not be much better",
-   "u": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
-   "k": "미국 주택 시장이 침체기에 접어들었으며, 내년에도 상황이 크게 나아지지 않을 수 있습니다."
+   "t": "Millions of UK households face ‘intolerable’ rise in energy bills",
+   "u": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+   "k": "수백만 가구의 영국 가정이 '감당할 수 없는' 에너지 요금 인상에 직면"
   },
   {
    "s": "MarketWatch",
-   "t": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-   "u": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-   "k": "35세가 이동식 주택을 사야 할까요? 엘리베이터를 수리하지 않은 임대주를 상대로 소송을 제기할 수 있나요? 이 글들은 2026년 가장 많이 읽힌 Dollar Signs 칼럼이었습니다."
+   "t": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+   "u": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+   "k": "'미친' 소비자들에 대한 케링 CEO의 발언은 명품 산업이 방향을 잃고 있음을 보여줍니다."
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
    "t": "Western countries to account for 25% of Rosatom’s foreign revenue in 2026",
    "u": "https://tass.com/economy/2243901",
-   "k": "2026년 로사톰의 해외 매출 중 25%가 서방 국가에서 발생할 전망"
+   "k": "2026년 로사톰 해외 매출의 25%를 차지할 서방 국가들"
   },
   {
    "s": "Al Jazeera",
@@ -180,7 +180,7 @@
    "s": "Arab News",
    "t": "Taking Saudi business stories to the world’s classrooms",
    "u": "https://www.arabnews.com/opinion/taking-saudi-business-stories-to-the-worlds-classrooms-3018298",
-   "k": "사우디아라비아의 비즈니스 스토리를 전 세계 교실로 전파하기"
+   "k": "사우디아라비아의 비즈니스 스토리를 전 세계 교실로"
   }
  ]
 }
