@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:40+09:00",
+ "updated": "2026-12-31T18:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,10 +9,16 @@
    "k": "쿠바 공격 직후, 트럼프 대통령은 새로운 이란 공격을 심각하게 고려하며 내각 관계자들을 소집했습니다."
   },
   {
+   "s": "CNN",
+   "t": "AI advances could weaken internet encryption, US agencies warn",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5",
+   "k": "미국 정부 기관, AI 발전이 인터넷 암호화를 약화시킬 수 있다고 경고"
+  },
+  {
    "s": "BBC",
    "t": "Household energy bills forecast to fall in spring - but by just 1%",
    "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락폭은 단 1%에 그칠 전망"
+   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락 폭은 단 1%에 그칠 전망"
   },
   {
    "s": "BBC",
@@ -22,9 +28,8 @@
   },
   {
    "s": "CNBC",
-   "t": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "u": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-   "k": "호황을 누리는 제약주, 저렴한 GLP-1, 암 임상시험, 특허 만료로 인해 시험대에 오르는 한 해를 맞이하다"
+   "t": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
   },
   {
    "s": "CNBC",
@@ -34,9 +39,9 @@
   },
   {
    "s": "Guardian",
-   "t": "FTSE 100 heads for 10% gain in 2026, as Trump announces copper tariff – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-   "k": "트럼프가 구리 관세를 발표함에 따라 FTSE 100 지수가 2026년 10% 상승할 것으로 전망 – 비즈니스 라이브"
+   "t": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "k": "연준 관계자들, 미국 인플레이션 우려 속 추가 금리 인상 전망 - 의사록 공개"
   },
   {
    "s": "MarketWatch",
@@ -58,9 +63,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-   "u": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-   "k": "AI가 생성한 작품을 추적하는 온라인 탐정들로 인해 문학계에 격변이 일다"
+   "t": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
   },
   {
    "s": "Arab News",
@@ -90,13 +94,13 @@
    "s": "Euronews",
    "t": "Five trade battles that will define EU-US relations in 2027",
    "u": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027",
-   "k": "2027년 EU-미국 관계를 결정지을 5대 무역 분쟁"
+   "k": "2027년 EU-미국 관계를 결정지을 5가지 무역 분쟁"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -106,39 +110,36 @@
   },
   {
    "s": "SCMP",
-   "t": "‘A new set of eyes’: crypto-asset reporting rules to take effect in Hong Kong",
-   "u": "https://www.scmp.com/business/cryptocurrency/article/3379878/new-set-eyes-crypto-asset-reporting-rules-take-effect-hong-kong",
-   "k": "‘새로운 시각’: 홍콩에서 시행될 암호화폐 자산 신고 규칙"
+   "t": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
+   "u": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next"
   },
   {
    "s": "Economic Times",
-   "t": "Banker quits ICICI, earns ₹14 lakh from Goa cafe",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/delhi-icici-bank-employee-leaves-job-to-open-a-cafe-in-goa-with-15-lakh-savings-now-the-business-generates-over-14-lakh-monthly-revenue-in-just-5-years/articleshow/137192143.cms",
-   "k": "ICICI를 퇴사한 은행원이 고아 카페에서 140만 루피를 벌다"
+   "t": "Bank charged 17.55% not 10%: Delhi man wins relief",
+   "u": "https://economictimes.indiatimes.com/wealth/legal/will/man-found-bank-was-charging-17-55-instead-of-10-on-rs-20-lakh-loan-ends-up-paying-rs-22-lakh-more-83-extra-emis-he-fought-back-and-won-relief-in-consumer-commission/articleshow/137192485.cms"
   },
   {
    "s": "CNN",
-   "t": "AI advances could weaken internet encryption, US agencies warn",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5",
-   "k": "미국 정부 기관, AI 발전이 인터넷 암호화를 약화시킬 수 있다고 경고"
+   "t": "American couple stranded in Cuba details experience there since U.S. strikes",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTdhZ3ZmVXZRc1NqZy1fd3JNcjI4ZU0yX1htUm5xLThsVFFFNFhDenNhVE8xR01BQzJDQmxhSWZnXzhMM2lHdGUzVDRQNjhzU3ZWOTNxWlgtY3o5M2F2emhHZUk1OU1sTC1SbGdPLVFkWlBZVGhCeHdWcEtVOEJMcVljZTJudGlJTVpmS3V3OE5qQzdhbEhsdw?oc=5",
+   "k": "미국인 부부가 쿠바에 발이 묶인 후 미국이 쿠바를 공격한 이후의 경험을 상세히 설명합니다."
   },
   {
    "s": "BBC",
    "t": "Bet365 boss gets £276m payout but profits fall",
    "u": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
-   "k": "Bet365 사장, 2억 7,600만 파운드 보수 수령했지만 수익은 감소"
+   "k": "Bet365 사장, 2억 7,600만 파운드의 보수를 받았지만 수익은 감소"
   },
   {
    "s": "BBC",
    "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "k": "메타 AI 책임자, 유출된 오디오에서 모욕적인 표현을 사용하고 인간을 '멍청하다'고 부른 것에 대해 사과"
+   "k": "메타 AI 책임자, 유출된 오디오에서 비방하고 인간을 '멍청하다'고 부른 것에 대해 사과"
   },
   {
    "s": "CNBC",
-   "t": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "u": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "k": "미 국방부, 중국이 대만 분쟁에서 미군 개입을 막기 위한 훈련을 했다고 밝혀"
+   "t": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
   },
   {
    "s": "CNBC",
@@ -148,21 +149,21 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-   "u": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
-   "k": "복제약 제조업체, '특허를 악용한 꼼수'로 인해 저렴한 의약품 출시가 지연되어 영국 국립보건서비스(NHS)에 수백만 파운드의 비용이 발생했다고 주장"
+   "t": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
@@ -172,15 +173,8 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "AI in 2027: What experts and investment banks predict",
-   "u": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-   "k": "2027년의 AI: 전문가와 투자 은행의 예측"
-  },
-  {
-   "s": "Arab News",
-   "t": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
-   "u": "https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372",
-   "k": "미국이 이란에 대한 새로운 공격을 검토 중이라는 보도에 따라 유가가 4% 가까이 상승"
+   "t": "Hezbollah protesters block roads near Lebanon’s central bank",
+   "u": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
   }
  ]
 }
