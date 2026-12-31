@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:08+09:00",
+ "updated": "2026-12-31T09:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,6 +28,12 @@
   },
   {
    "s": "CNBC",
+   "t": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+   "u": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+   "k": "인사이드 인디아 뉴스레터: 2013년 이후 최악의 금값 하락으로 인도의 호황을 누리는 대출 산업이 위험에 처함"
+  },
+  {
+   "s": "CNBC",
    "t": "This tiny Asian country is set to be the first to fly tourists in air taxis",
    "u": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
    "k": "이 작은 아시아 국가가 관광객을 태운 에어택시를 최초로 운항할 예정입니다."
@@ -40,9 +46,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-   "k": "최근 AI 관련 침해 사건이 ‘빙산의 일각’일 수 있기 때문에 사이버 보안 관련 주식이 2027년에 다시 급등할 것으로 보입니다."
+   "t": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+   "u": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+   "k": "'미친' 소비자들에 대한 케링 CEO의 발언은 명품 산업이 방향을 잃고 있음을 보여줍니다."
   },
   {
    "s": "Moscow Times",
@@ -70,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
-   "u": "https://www.channelnewsasia.com/business/south-korea-inflation-quickens-27-in-2026-keeps-policy-tightening-bias-alive-6743911",
-   "k": "한국의 인플레이션, 2026년 2.7%로 가속화되며 통화 긴축 기조 유지"
+   "t": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
+   "u": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
+   "k": "인플레이션과 금리 인상으로 인해 호주 주식, 2014년 이후 가장 낮은 연간 상승률 기록 전망"
   },
   {
    "s": "Straits Times",
@@ -136,12 +142,6 @@
   },
   {
    "s": "CNBC",
-   "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "k": "스냅, 아동의 소셜 미디어 사용과 관련해 주 법무장관들과의 합의에 따라 최대 5억 달러를 지불하기로 합의"
-  },
-  {
-   "s": "CNBC",
    "t": "Prediction market traders are split on rate outlook for 2027",
    "u": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
    "k": "예측 시장 트레이더들은 2027년 금리 전망에 대해 의견이 분분합니다."
@@ -154,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-   "u": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
-   "k": "2026년에는 주가가 하락하지 않고도 저렴해졌습니다. 하지만 아직 너무 들뜨지는 마세요."
+   "t": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+   "u": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+   "k": "최근 AI 관련 침해 사건이 ‘빙산의 일각’일 수 있기 때문에 사이버 보안 관련 주식이 2027년에 다시 급등할 것으로 보입니다."
   },
   {
    "s": "Moscow Times",
@@ -172,9 +172,9 @@
   },
   {
    "s": "CNA",
-   "t": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
-   "u": "https://www.channelnewsasia.com/business/australias-woolworths-says-recent-cyberattacks-hit-sales-647-million-6743896",
-   "k": "호주의 울워스, 최근 사이버 공격으로 매출 6억 4,700만 달러 감소했다고 밝혀"
+   "t": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
+   "u": "https://www.channelnewsasia.com/business/south-korea-inflation-quickens-27-in-2026-keeps-policy-tightening-bias-alive-6743911",
+   "k": "한국의 인플레이션, 2026년 2.7%로 가속화되며 통화 긴축 기조 유지"
   },
   {
    "s": "Straits Times",
