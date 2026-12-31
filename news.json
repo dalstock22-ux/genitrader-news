@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:08:07+09:00",
+  "updated": "2027-01-01T01:38:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "김명식 임피리얼대 교수, 英훈장 수훈",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123143411",
+      "published": "2027-01-01T00:49:22+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701014475i",
+      "published": "2027-01-01T00:36:22+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701014463i",
+      "published": "2027-01-01T00:01:50+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "홍콩 지하철역 3시간 폐쇄한 이유…'폭발물 의심' 日 유학생 체포",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123143307",
+      "published": "2026-12-31T22:06:52+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
@@ -115,6 +143,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123138601",
       "published": "2026-12-31T16:17:43+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "대장홍대선 계양역 연장…입주민 불편은 불가피",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123138571",
+      "published": "2026-12-31T16:17:08+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울 집값 5주째↓…전세가 상승 멈춰",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123138501",
+      "published": "2026-12-31T16:16:54+09:00"
     },
     {
       "category": "부동산",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612312332i",
       "published": "2026-12-31T00:37:19+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612302321i",
-      "published": "2026-12-31T00:02:12+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612302293i",
-      "published": "2026-12-30T23:52:07+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "佛 마약 거물, 사법부 실수로 풀려났다가 '잠적'…전자발찌도 먹통",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123023077",
-      "published": "2026-12-30T23:30:43+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"영국 내년 65세 이상이 미성년 웃돌 수도…인구 증가 21세기 최소\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123022647",
-      "published": "2026-12-30T22:37:07+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612302195i",
-      "published": "2026-12-30T22:30:10+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230180200008",
-      "published": "2026-12-30T22:26:21+09:00"
     }
   ]
 }
