@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:38:00+09:00",
+  "updated": "2026-12-31T18:11:47+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -47,6 +47,41 @@
   },
   "items": [
     {
+      "category": "경제·증시",
+      "title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231135400003",
+      "published": "2026-12-31T18:00:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "작년 물가 2.7%↑…3년래 최고",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123140781",
+      "published": "2026-12-31T17:28:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "새해 15%, 내후년엔 30%…트럼프 기습 관세에 시장 '발칵'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123140751",
+      "published": "2026-12-31T17:11:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "매파 색 더 드러낸 Fed 의사록…장기채 10거래일째 상승",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123140151",
+      "published": "2026-12-31T16:50:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "지방 미분양 5.2만가구…1년8개월來 최대",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123138551",
+      "published": "2026-12-31T16:16:00+09:00"
+    },
+    {
       "category": "해외시장",
       "title": "AI 투자에 美 , 2%대 성장 유지",
       "source": "한국경제",
@@ -80,6 +115,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261231112800002",
       "published": "2026-12-31T15:20:08+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "서울 아파트값 5주째 하락…전세도 98주 만에 상승 멈춰",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612313504i",
+      "published": "2026-12-31T15:18:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123021227",
       "published": "2026-12-30T20:35:33+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612302147i",
-      "published": "2026-12-30T20:21:56+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "교황, 미국·쿠바 대화 촉구…\"쿠바 국민 안녕이 최우선\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123021297",
-      "published": "2026-12-30T20:18:15+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230175600530",
-      "published": "2026-12-30T20:14:02+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "미국서 태어난 11세 쌍둥이…티베트 서열 3위로 즉위",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123021027",
-      "published": "2026-12-30T20:02:03+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612299525i",
-      "published": "2026-12-30T20:00:04+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301074g",
-      "published": "2026-12-30T20:00:04+09:00"
     }
   ]
 }
