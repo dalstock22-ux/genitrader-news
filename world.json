@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-31T23:08+09:00",
+ "updated": "2026-12-31T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Trump signs law banning Chinese cars from US for 15 years",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5",
+   "k": "트럼프, 중국산 자동차 미국 수입 15년간 금지하는 법안에 서명"
   },
   {
    "s": "BBC",
@@ -21,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Nike: Just buy it — for less, says Mike Khouw",
-   "u": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-   "k": "나이키: 마이크 카우(Mike Khouw)가 말하는 '그냥 사세요 — 더 저렴하게'"
+   "t": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "u": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "k": "미 국방부, 중국이 대만 분쟁에서 미군 개입을 막는 훈련을 했다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -39,8 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "u": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
+   "t": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+   "u": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+   "k": "섣달그믐과 새해 첫날에 주식시장이 열리나요?"
   },
   {
    "s": "Moscow Times",
@@ -63,12 +65,14 @@
   {
    "s": "Arab News",
    "t": "Taking Saudi business stories to the world’s classrooms",
-   "u": "https://www.arabnews.com/opinion/taking-saudi-business-stories-to-the-worlds-classrooms-3018298"
+   "u": "https://www.arabnews.com/opinion/taking-saudi-business-stories-to-the-worlds-classrooms-3018298",
+   "k": "사우디아라비아의 비즈니스 스토리를 전 세계 교실로 전파하기"
   },
   {
    "s": "CNA",
    "t": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
-   "u": "https://www.channelnewsasia.com/east-asia/xi-says-china-attains-major-economic-goals-6744661"
+   "u": "https://www.channelnewsasia.com/east-asia/xi-says-china-attains-major-economic-goals-6744661",
+   "k": "시 주석, 중국이 올해 주요 경제 목표를 달성했으며 약 4.6%의 성장을 기대한다고 밝힘"
   },
   {
    "s": "Straits Times",
@@ -78,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Trump extends US ban on Chinese cars through 2042",
-   "u": "https://www.bangkokpost.com/business/general/3380162/trump-extends-us-ban-on-chinese-cars-through-2042",
-   "k": "트럼프, 중국산 자동차에 대한 미국 수입 금지 조치를 2042년까지 연장"
+   "t": "Oil surges on Iran worries, stocks struggle at year-end",
+   "u": "https://www.bangkokpost.com/business/general/3380211/oil-surges-on-iran-worries-stocks-struggle-at-yearend",
+   "k": "이란 사태 우려로 유가 급등, 연말 주식 시장은 부진"
   },
   {
    "s": "Euronews",
@@ -109,12 +113,14 @@
   {
    "s": "Economic Times",
    "t": "DA in Jan may rise to 68% after latest inflation data",
-   "u": "https://economictimes.indiatimes.com/wealth/save/da-may-rise-to-68-from-january-2027-for-central-government-employees-what-latest-labour-bureau-inflation-numbers-mean-for-salaries-pensions/articleshow/137199639.cms"
+   "u": "https://economictimes.indiatimes.com/wealth/save/da-may-rise-to-68-from-january-2027-for-central-government-employees-what-latest-labour-bureau-inflation-numbers-mean-for-salaries-pensions/articleshow/137199639.cms",
+   "k": "최근 물가 상승률 데이터를 고려할 때 1월 DA가 68%까지 상승할 수 있음"
   },
   {
    "s": "CNN",
    "t": "Inside college football’s out-of-control buyout culture and how it could come back to earth",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BZlVpbWtneEVaRnIxMlFGQm1tRnF3cmRtZVRxN185VWgtTEZQN1JyYmtiSnJEYzhsUWYtWi1BdVk4cUh6SnhkcFM2RjJzV2JELWEwcm5JTzJxQWVyRmhXZGJRS0ZCejQ2dmRmMmoxLVpiYkU1UUhVQlhWZjlzdw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BZlVpbWtneEVaRnIxMlFGQm1tRnF3cmRtZVRxN185VWgtTEZQN1JyYmtiSnJEYzhsUWYtWi1BdVk4cUh6SnhkcFM2RjJzV2JELWEwcm5JTzJxQWVyRmhXZGJRS0ZCejQ2dmRmMmoxLVpiYkU1UUhVQlhWZjlzdw?oc=5",
+   "k": "통제 불능 상태에 빠진 대학 미식축구의 바이아웃 문화와 이를 정상화할 수 있는 방법"
   },
   {
    "s": "BBC",
@@ -130,9 +136,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "u": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "k": "트럼프 대통령이 정제 제품에 15% 관세를 부과하면서 구리 가격 급등"
+   "t": "Nike: Just buy it — for less, says Mike Khouw",
+   "u": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+   "k": "나이키: 마이크 카우(Mike Khouw)가 말하는 '그냥 사세요 — 더 저렴하게'"
   },
   {
    "s": "CNBC",
@@ -148,9 +154,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
+   "t": "Learn how to moneymaxx in the new year",
+   "u": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+   "k": "새해를 맞아 돈을 최대한 아끼는 방법"
   },
   {
    "s": "Moscow Times",
