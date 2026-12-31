@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:07+09:00",
+ "updated": "2026-12-31T17:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13RGpuX21xcEpobDk0VlZwUU9DRUpDWklJakZmWnlfcFEzMVFpNVdtUlc2NTkxQ3E0d19hODE2MnRlX2NtUncxUXpCaXhaMU9KQ3VCQTBTZXJRUHVJWnhFeld4M1I2STNFZS1lRUhNX1FTOWlB?oc=5",
    "k": "쿠바 공격 직후, 트럼프 대통령은 새로운 이란 공격을 심각하게 고려하며 내각 관계자들을 소집했습니다."
+  },
+  {
+   "s": "BBC",
+   "t": "Household energy bills forecast to fall in spring - but by just 1%",
+   "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락 폭은 단 1%에 그칠 전망"
   },
   {
    "s": "BBC",
@@ -46,15 +52,15 @@
   },
   {
    "s": "TASS",
-   "t": "Europe’s gas injection to storage facilities record high in December",
-   "u": "https://tass.com/economy/2243839",
-   "k": "유럽의 가스 저장 시설 주입량, 12월 사상 최고치 기록"
+   "t": "Rostec reversed trend on global arms market — CEO",
+   "u": "https://tass.com/economy/2243851",
+   "k": "로스텍, 글로벌 무기 시장의 추세 반전 — CEO"
   },
   {
    "s": "Al Jazeera",
-   "t": "AI in 2027: What experts and investment banks predict",
-   "u": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-   "k": "2027년의 AI: 전문가와 투자 은행의 예측"
+   "t": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+   "u": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+   "k": "AI가 생성한 작품을 추적하는 온라인 탐정들로 인해 문학계에 격변이 일다"
   },
   {
    "s": "Arab News",
@@ -64,15 +70,15 @@
   },
   {
    "s": "CNA",
-   "t": "Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?",
-   "u": "https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286",
-   "k": "논란의 중심에 있는 29세의 알렉산더 왕은 누구이며, 메타의 AI 야망을 이끄는 인물은 누구인가요?"
+   "t": "Italian banking IT provider CSE to suspend online services",
+   "u": "https://www.channelnewsasia.com/business/italian-banking-it-provider-cse-suspend-online-services-6744536",
+   "k": "이탈리아 은행 IT 제공업체 CSE, 온라인 서비스 중단 예정"
   },
   {
    "s": "Straits Times",
-   "t": "Shareholders gain more clout in a year of sweeping changes to Singapore’s stock market",
-   "u": "https://www.straitstimes.com/business/companies-markets/shareholders-gain-more-clout-in-a-year-of-sweeping-changes-to-singapores-stock-market",
-   "k": "싱가포르 증시의 대대적인 변화가 있었던 한 해, 주주들의 영향력이 더욱 커졌습니다."
+   "t": "YTL PowerSeraya’s new CEO eyes electricity imports, biomethane opportunities",
+   "u": "https://www.straitstimes.com/business/companies-markets/ytl-powerserayas-new-ceo-eyes-electricity-imports-biomethane-opportunities",
+   "k": "YTL 파워세라야의 신임 CEO, 전력 수입 및 바이오메탄 사업 기회 모색"
   },
   {
    "s": "Bangkok Post",
@@ -106,9 +112,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold rate today: Check 24k vs 22k vs 20k prices",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-31-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137189821.cms",
-   "k": "오늘의 금 시세: 24K, 22K, 20K 가격 비교"
+   "t": "Banker quits ICICI, earns ₹14 lakh from Goa cafe",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/delhi-icici-bank-employee-leaves-job-to-open-a-cafe-in-goa-with-15-lakh-savings-now-the-business-generates-over-14-lakh-monthly-revenue-in-just-5-years/articleshow/137192143.cms",
+   "k": "ICICI를 퇴사한 은행원이 고아의 카페에서 140만 루피를 벌다"
   },
   {
    "s": "CNN",
@@ -118,9 +124,9 @@
   },
   {
    "s": "BBC",
-   "t": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-   "k": "호주의 대형 슈퍼마켓 체인인 울워스, 사이버 공격으로 6억 4,700만 달러의 손실을 입었다고 밝혀"
+   "t": "Bet365 boss gets £276m payout but profits fall",
+   "u": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
+   "k": "Bet365 사장, 2억 7,600만 파운드의 보수를 받았지만 수익은 감소"
   },
   {
    "s": "BBC",
@@ -160,27 +166,21 @@
   },
   {
    "s": "TASS",
-   "t": "Russia contributed to easing energy crisis consequences — Foreign Ministry",
-   "u": "https://tass.com/economy/2243811",
-   "k": "러시아, 에너지 위기 여파 완화에 기여 — 외교부"
+   "t": "Europe’s gas injection to storage facilities record high in December",
+   "u": "https://tass.com/economy/2243839",
+   "k": "유럽의 가스 저장 시설 주입량, 12월 사상 최고치 기록"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "AI in 2027: What experts and investment banks predict",
+   "u": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+   "k": "2027년의 AI: 전문가와 투자 은행의 예측"
   },
   {
    "s": "Arab News",
    "t": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
    "u": "https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372",
    "k": "미국이 이란에 대한 새로운 공격을 검토하고 있다는 보도에 따라 유가가 4% 가까이 상승"
-  },
-  {
-   "s": "CNA",
-   "t": "Cambodia detains North Korean on US$1.2 billion cryptocurrency fraud charges",
-   "u": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
-   "k": "캄보디아, 12억 달러 규모의 가상화폐 사기 혐의로 북한인 구금"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Singapore stocks face choppy start to 2027 after roller-coaster ride in 2026",
-   "u": "https://www.straitstimes.com/business/singapore-stocks-face-choppy-start-to-2027-after-roller-coaster-ride-in-2026",
-   "k": "2026년 급등락을 거친 싱가포르 주식, 2027년 초 변동성 높은 출발 예상"
   }
  ]
 }
