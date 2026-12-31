@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:37+09:00",
+ "updated": "2026-12-31T20:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "BBC",
    "t": "Household energy bills forecast to fall in spring - but by just 1%",
    "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락 폭은 단 1%에 그칠 전망"
+   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락폭은 단 1%에 그칠 전망"
   },
   {
    "s": "BBC",
@@ -24,7 +24,7 @@
    "s": "CNBC",
    "t": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "k": "트럼프 대통령이 이란에 대한 대규모 신규 공격을 검토 중이라는 보도에 유가 급등, 5년 만에 최대 연간 상승률 기록 전망"
+   "k": "트럼프 대통령이 이란에 대한 대규모 신규 공습을 검토하고 있다는 보도에 유가 급등, 5년 만에 최대 연간 상승률 기록 전망"
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-   "k": "연준 관계자들, 미국 인플레이션 우려 속 추가 금리 인상 전망 - 의사록 공개"
+   "t": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+   "k": "트럼프가 구리 관세를 발표함에 따라 FTSE 100 지수가 2026년 10% 상승할 것으로 전망 – 비즈니스 라이브"
   },
   {
    "s": "MarketWatch",
@@ -66,7 +66,7 @@
    "s": "Arab News",
    "t": "Qatar GDP up 7.2% in Q3 driven by energy output",
    "u": "https://www.arabnews.com/business/qatar-gdp-up-72-in-q3-driven-by-energy-output-3018405",
-   "k": "카타르 GDP, 에너지 생산량 증가에 힘입어 3분기에 7.2% 상승"
+   "k": "카타르, 에너지 생산량 증가로 3분기 GDP 7.2% 상승"
   },
   {
    "s": "CNA",
@@ -90,13 +90,13 @@
    "s": "Euronews",
    "t": "Five trade battles that will define EU-US relations in 2027",
    "u": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027",
-   "k": "2027년 EU-미국 관계를 결정지을 5가지 무역 분쟁"
+   "k": "2027년 EU-미국 관계를 결정지을 5대 무역 분쟁"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,7 +108,7 @@
    "s": "SCMP",
    "t": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
    "u": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
-   "k": "중국 본토, 홍콩 주식 시장, 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은?"
+   "k": "중국 본토, 홍콩 증시가 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은 어떨까요?"
   },
   {
    "s": "Economic Times",
@@ -123,16 +123,10 @@
    "k": "쿠바 공격 직후, 트럼프 대통령은 새로운 이란 공격을 심각하게 고려하며 내각 관계자들을 소집했습니다."
   },
   {
-   "s": "CNN",
-   "t": "Analysis: Is 2027 the year that Russia’s war in Ukraine finally ends?",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXJsRkN2QXZvYi05UTZvRUNWN19XUHB3Nk9kUUFBRkJiX2RIZ3hoYzA2VjFFQjhxMlF5UXZhNGcydFByM2I5bHRzaDFoNTJ1NzNPUnN3OXh3anVLUXV1WmRYdFVmd2dYM1RTVWptclp6MUpCZnJOME1BejVzTnVvX0NrQ3pNR3pQMkE?oc=5",
-   "k": "분석: 2027년은 러시아의 우크라이나 전쟁이 마침내 끝나는 해일까요?"
-  },
-  {
    "s": "BBC",
    "t": "Bet365 boss gets £276m payout but profits fall",
    "u": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
-   "k": "Bet365 사장, 2억 7,600만 파운드의 보수를 받았지만 수익은 감소"
+   "k": "Bet365 사장, 2억 7,600만 파운드 보수 수령했지만 수익은 감소"
   },
   {
    "s": "BBC",
@@ -154,9 +148,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
+   "t": "Trump signs bill banning Chinese car sales in US until at least 2042",
+   "u": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+   "k": "트럼프, 적어도 2042년까지 미국 내 중국산 자동차 판매를 금지하는 법안에 서명"
   },
   {
    "s": "MarketWatch",
@@ -168,7 +162,7 @@
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
@@ -181,6 +175,12 @@
    "t": "Oil prices spike after reports Trump considering new strikes on Iran",
    "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
    "k": "트럼프 대통령이 이란에 대한 추가 공격을 고려하고 있다는 보도 후 유가 급등"
+  },
+  {
+   "s": "Arab News",
+   "t": "Turkiye wants US to end sanctions ‘as soon as possible’",
+   "u": "https://www.arabnews.com/middle-east/turkiye-wants-us-to-end-sanctions-as-soon-as-possible-3018406",
+   "k": "튀르키예, 미국에 '최대한 빠른 시일 내' 제재 해제 촉구"
   }
  ]
 }
