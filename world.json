@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:07+09:00",
+ "updated": "2027-01-01T05:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "New Year’s celebrations around the world, in pictures",
    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4WG9GeHp6d215dUFuRmN6T1N3czJoZVhZc252ZEE3NURuS3pQclZYaXoxOVZSVmVYUGhaQndPMjkzM3ZrMmZ5RVNLTHpCMzMtYzlraWJzZzhsMVdtdDZjX0YxbFRDTUlMMVZEdlhZN3VBVV96N08wZ3VhTQ?oc=5",
    "k": "전 세계 새해 맞이 축제 사진"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump signs law banning Chinese cars from US for 15 years",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5",
+   "k": "트럼프, 중국산 자동차 미국 수입 15년간 금지하는 법안에 서명"
   },
   {
    "s": "BBC",
@@ -93,12 +99,6 @@
    "k": "휠라를 글로벌 브랜드로 만든 기업가 윤윤수, 서울에서 별세"
   },
   {
-   "s": "MercoPress",
-   "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
-   "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
-  },
-  {
    "s": "Buenos Aires Times",
    "t": "Milei administration raises Argentina investment threshold for citizenship to US$500,000",
    "u": "https://www.batimes.com.ar/news/economy/milei-administration-raises-argentina-investment-threshold-for-citizenship-to-us500000.phtml",
@@ -118,9 +118,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump signs law banning Chinese cars from US for 15 years",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5",
-   "k": "트럼프, 중국산 자동차 미국 수입 15년간 금지하는 법안에 서명"
+   "t": "Inside college football’s out-of-control buyout culture and how it could come back to earth",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BZlVpbWtneEVaRnIxMlFGQm1tRnF3cmRtZVRxN185VWgtTEZQN1JyYmtiSnJEYzhsUWYtWi1BdVk4cUh6SnhkcFM2RjJzV2JELWEwcm5JTzJxQWVyRmhXZGJRS0ZCejQ2dmRmMmoxLVpiYkU1UUhVQlhWZjlzdw?oc=5",
+   "k": "통제 불능 상태에 빠진 대학 미식축구의 바이아웃 문화와 이를 정상화할 수 있는 방법"
   },
   {
    "s": "BBC",
