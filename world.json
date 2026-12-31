@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:08+09:00",
+ "updated": "2026-12-31T14:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -13,12 +13,6 @@
    "t": "Trump signs legislation to ban Chinese cars from US market",
    "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
    "k": "트럼프 대통령, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
-  },
-  {
-   "s": "BBC",
-   "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "k": "메타 AI 책임자, 유출된 오디오에서 비방하고 인간을 '멍청하다'고 부른 것에 대해 사과"
   },
   {
    "s": "CNBC",
@@ -52,9 +46,8 @@
   },
   {
    "s": "TASS",
-   "t": "Russia strengthens position in global AI cooperation — MFA",
-   "u": "https://tass.com/politics/2243797",
-   "k": "러시아, 글로벌 AI 협력에서 입지 강화 — 외교부"
+   "t": "Trump signed law banning Chinese car imports until 2042",
+   "u": "https://tass.com/economy/2243809"
   },
   {
    "s": "Arab News",
@@ -106,9 +99,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Delhi woman quits EY job to starts achaar business",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/delhi-woman-quits-ey-job-to-starts-a-gajar-mooli-achaar-business-from-her-small-savings-tells-how-corporate-employees-can-also-build-their-business/articleshow/137186915.cms",
-   "k": "EY를 퇴사하고 아차르(인도식 절임) 사업을 시작한 델리 여성"
+   "t": "Akhilesh flags AI-generated papers in UP exam row",
+   "u": "https://economictimes.indiatimes.com/news/politics-and-nation/akhilesh-yadav-questions-up-exam-panel-over-alleged-ai-generated-tgt-pgt-and-assistant-professor-papers/articleshow/137188033.cms"
   },
   {
    "s": "CNN",
@@ -124,9 +116,9 @@
   },
   {
    "s": "BBC",
-   "t": "Resident investigated after eight killed in German building collapse",
-   "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-   "k": "독일 건물 붕괴로 8명 사망, 거주자 조사"
+   "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+   "k": "메타 AI 책임자, 유출된 오디오에서 비방하고 인간을 '멍청하다'고 부른 것에 대해 사과"
   },
   {
    "s": "CNBC",
@@ -160,9 +152,9 @@
   },
   {
    "s": "TASS",
-   "t": "West spends over 110 billion euro on Ukraine in 2026 — premier",
-   "u": "https://tass.com/world/2243743",
-   "k": "서방, 2026년 우크라이나에 1,100억 유로 이상 지출 — 우크라이나 총리"
+   "t": "Russia strengthens position in global AI cooperation — MFA",
+   "u": "https://tass.com/politics/2243797",
+   "k": "러시아, 글로벌 AI 협력에서 입지 강화 — 외교부"
   },
   {
    "s": "Straits Times",
@@ -181,6 +173,12 @@
    "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
    "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
    "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 Kering 주가 급락"
+  },
+  {
+   "s": "Buenos Aires Times",
+   "t": "Argentina hikes price tag for golden passports to US$500,000",
+   "u": "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
+   "k": "아르헨티나, 골든 패스포트 가격을 50만 달러로 인상"
   }
  ]
 }
