@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:08+09:00",
+ "updated": "2026-12-31T21:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,8 @@
   },
   {
    "s": "BBC",
-   "t": "Household energy bills forecast to fall in spring - but by just 1%",
-   "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락 폭은 단 1%에 그칠 전망"
+   "t": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "u": "https://www.bbc.co.uk/news/articles/cvj66889373do"
   },
   {
    "s": "BBC",
@@ -22,9 +21,9 @@
   },
   {
    "s": "CNBC",
-   "t": "You may qualify for more student loan assistance at work in 2027. Here's how",
-   "u": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-   "k": "2027년에는 직장에서 더 많은 학자금 대출 지원을 받을 수 있을지도 모릅니다. 그 방법을 알아보세요."
+   "t": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "u": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+   "k": "폭발적인 법원 판결로 암호화폐 분야에서 가장 인기 있는 거래 중 하나가 사라집니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +39,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-   "u": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-   "k": "일론 머스크가 2027년 SpaceX의 매출 목표로 삼은 1조 달러가 들리는 것만큼 '괴상한' 목표가 아닌 이유"
+   "t": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
+   "u": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -76,15 +74,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
-   "u": "https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment",
-   "k": "중국, 2027년 위안화 바스켓 조정에서 유로화 비중을 미 달러화보다 높일 예정"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Trump extends US ban on Chinese cars through 2042",
-   "u": "https://www.bangkokpost.com/business/general/3380162/trump-extends-us-ban-on-chinese-cars-through-2042",
-   "k": "트럼프, 중국산 자동차에 대한 미국 수입 금지 조치를 2042년까지 연장"
+   "t": "Singapore banking body’s pledge to cover cyberattack losses welcome, but execution is key",
+   "u": "https://www.straitstimes.com/business/singapore-banking-bodys-pledge-to-cover-cyberattack-losses-welcome-but-execution-is-key"
   },
   {
    "s": "Euronews",
@@ -118,7 +109,7 @@
   },
   {
    "s": "CNN",
-   "t": "Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes",
+   "t": "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13RGpuX21xcEpobDk0VlZwUU9DRUpDWklJakZmWnlfcFEzMVFpNVdtUlc2NTkxQ3E0d19hODE2MnRlX2NtUncxUXpCaXhaMU9KQ3VCQTBTZXJRUHVJWnhFeld4M1I2STNFZS1lRUhNX1FTOWlB?oc=5",
    "k": "쿠바 공격 직후, 트럼프 대통령은 새로운 이란 공격을 심각하게 고려하며 내각 관계자들을 소집했습니다."
   },
@@ -130,9 +121,9 @@
   },
   {
    "s": "BBC",
-   "t": "Bet365 boss gets £276m payout but profits fall",
-   "u": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
-   "k": "Bet365 사장, 2억 7,600만 파운드의 보수를 받았지만 수익은 감소"
+   "t": "Household energy bills forecast to fall in spring - but by just 1%",
+   "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락 폭은 단 1%에 그칠 전망"
   },
   {
    "s": "BBC",
@@ -142,9 +133,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "k": "트럼프 대통령이 이란에 대한 대규모 신규 공격을 검토 중이라는 보도에 유가 급등, 5년 만에 최대 연간 상승률 기록 전망"
+   "t": "You may qualify for more student loan assistance at work in 2027. Here's how",
+   "u": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+   "k": "2027년에는 직장에서 더 많은 학자금 대출 지원을 받을 수 있을지도 모릅니다. 그 방법을 알아보세요."
   },
   {
    "s": "CNBC",
@@ -160,9 +151,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-   "u": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-   "k": "'미친' 소비자들에 대한 케링 CEO의 발언은 명품 산업이 방향을 잃고 있음을 보여줍니다."
+   "t": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
+   "u": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories"
   },
   {
    "s": "Moscow Times",
@@ -181,6 +171,12 @@
    "t": "Oil prices spike after reports Trump considering new strikes on Iran",
    "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
    "k": "트럼프 대통령이 이란에 대한 추가 공격을 고려하고 있다는 보도 후 유가 급등"
+  },
+  {
+   "s": "Arab News",
+   "t": "Turkiye wants US to end sanctions ‘as soon as possible’",
+   "u": "https://www.arabnews.com/middle-east/turkiye-wants-us-to-end-sanctions-as-soon-as-possible-3018406",
+   "k": "튀르키예, 미국에 '최대한 빠른 시일 내' 제재 해제 요구"
   }
  ]
 }
