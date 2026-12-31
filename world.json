@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:08+09:00",
+ "updated": "2026-12-31T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "AI advances could weaken internet encryption, US agencies warn",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5",
-   "k": "미국 정부 기관, AI 발전이 인터넷 암호화를 약화시킬 수 있다고 경고"
+   "t": "Analysis: Is 2027 the year that Russia’s war in Ukraine finally ends?",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXJsRkN2QXZvYi05UTZvRUNWN19XUHB3Nk9kUUFBRkJiX2RIZ3hoYzA2VjFFQjhxMlF5UXZhNGcydFByM2I5bHRzaDFoNTJ1NzNPUnN3OXh3anVLUXV1WmRYdFVmd2dYM1RTVWptclp6MUpCZnJOME1BejVzTnVvX0NrQ3pNR3pQMkE?oc=5",
+   "k": "분석: 2027년은 러시아의 우크라이나 전쟁이 마침내 끝나는 해일까요?"
   },
   {
    "s": "BBC",
@@ -29,7 +29,8 @@
   {
    "s": "CNBC",
    "t": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+   "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "k": "이란 관련 보도로 유가가 상승하면서 10년 만기 국채 수익률이 5.1%를 상회함"
   },
   {
    "s": "CNBC",
@@ -64,13 +65,14 @@
   {
    "s": "Al Jazeera",
    "t": "Oil prices spike after reports Trump considering new strikes on Iran",
-   "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+   "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "k": "트럼프 대통령이 이란에 대한 추가 공격을 고려하고 있다는 보도 후 유가 급등"
   },
   {
    "s": "Arab News",
-   "t": "Gulf countries, Pakistan eye new phase of economic partnership",
-   "u": "https://www.arabnews.com/business/gulf-countries-pakistan-eye-new-phase-of-economic-partnership-3018383",
-   "k": "걸프 국가와 파키스탄, 경제 협력의 새로운 국면 모색"
+   "t": "Dubai economy grows 0.5% in Q3",
+   "u": "https://www.arabnews.com/business/dubai-economy-grows-05-in-q3-3018385",
+   "k": "두바이 경제, 3분기에 0.5% 성장"
   },
   {
    "s": "CNA",
@@ -111,18 +113,20 @@
   {
    "s": "SCMP",
    "t": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
-   "u": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next"
+   "u": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
+   "k": "중국 본토, 홍콩 주식 시장, 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은?"
   },
   {
    "s": "Economic Times",
    "t": "Bank charged 17.55% not 10%: Delhi man wins relief",
-   "u": "https://economictimes.indiatimes.com/wealth/legal/will/man-found-bank-was-charging-17-55-instead-of-10-on-rs-20-lakh-loan-ends-up-paying-rs-22-lakh-more-83-extra-emis-he-fought-back-and-won-relief-in-consumer-commission/articleshow/137192485.cms"
+   "u": "https://economictimes.indiatimes.com/wealth/legal/will/man-found-bank-was-charging-17-55-instead-of-10-on-rs-20-lakh-loan-ends-up-paying-rs-22-lakh-more-83-extra-emis-he-fought-back-and-won-relief-in-consumer-commission/articleshow/137192485.cms",
+   "k": "은행이 10%가 아닌 17.55%의 수수료를 부과함: 델리의 한 남성이 구제받음"
   },
   {
    "s": "CNN",
-   "t": "American couple stranded in Cuba details experience there since U.S. strikes",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTdhZ3ZmVXZRc1NqZy1fd3JNcjI4ZU0yX1htUm5xLThsVFFFNFhDenNhVE8xR01BQzJDQmxhSWZnXzhMM2lHdGUzVDRQNjhzU3ZWOTNxWlgtY3o5M2F2emhHZUk1OU1sTC1SbGdPLVFkWlBZVGhCeHdWcEtVOEJMcVljZTJudGlJTVpmS3V3OE5qQzdhbEhsdw?oc=5",
-   "k": "미국인 부부가 쿠바에 발이 묶인 후 미국이 쿠바를 공격한 이후의 경험을 상세히 설명합니다."
+   "t": "AI advances could weaken internet encryption, US agencies warn",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5",
+   "k": "미국 정부 기관, AI 발전이 인터넷 암호화를 약화시킬 수 있다고 경고"
   },
   {
    "s": "BBC",
@@ -139,7 +143,8 @@
   {
    "s": "CNBC",
    "t": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+   "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "k": "트럼프 대통령이 이란에 대한 대규모 신규 공격을 검토 중이라는 보도에 유가 급등, 5년 만에 최대 연간 상승률 기록 전망"
   },
   {
    "s": "CNBC",
@@ -174,7 +179,8 @@
   {
    "s": "Al Jazeera",
    "t": "Hezbollah protesters block roads near Lebanon’s central bank",
-   "u": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "k": "헤즈볼라 시위대가 레바논 중앙은행 인근 도로를 봉쇄했습니다."
   }
  ]
 }
