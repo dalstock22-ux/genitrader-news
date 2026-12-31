@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:38+09:00",
+ "updated": "2026-12-31T10:39+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,13 +12,13 @@
    "s": "BBC",
    "t": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
    "u": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
-   "k": "비용 상승과 정전 사태에 대한 우려: 영국 전력 공급 유지를 위한 노력의 이면"
+   "k": "비용 상승과 정전 사태에 대한 우려: 영국 전력 공급 유지 노력의 이면"
   },
   {
    "s": "BBC",
    "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "k": "메타 AI 책임자, 유출된 오디오에서 비방하고 인간을 '멍청하다'고 부른 것에 대해 사과"
+   "k": "메타 AI 책임자, 유출된 오디오에서 모욕적인 표현을 사용하고 인간을 '멍청하다'고 부른 것에 대해 사과"
   },
   {
    "s": "CNBC",
@@ -34,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-   "k": "연준 관계자들, 미국 인플레이션 우려 속 추가 금리 인상 전망 - 의사록 공개"
+   "t": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+   "u": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+   "k": "금요일부터 수백만 명의 근로자가 부당 해고에 대해 더 강력한 권리를 얻게 됩니다."
   },
   {
    "s": "MarketWatch",
@@ -72,13 +72,13 @@
    "s": "CNA",
    "t": "Chinese optical equipment maker Laser X seeks $307 million in Shanghai IPO",
    "u": "https://www.channelnewsasia.com/business/chinese-optical-equipment-maker-laser-x-seeks-307-million-in-shanghai-ipo-6743961",
-   "k": "중국 광학 장비 제조업체 Laser X, 상하이 IPO로 3억 7천만 달러 조달 목표"
+   "k": "중국 광학 장비 제조업체 Laser X, 상하이 IPO에서 3억 700만 달러 조달 목표"
   },
   {
    "s": "Straits Times",
    "t": "MAS fines CIMB, CGSI, Raffles Family Office for regulatory breaches; penalties total $5.5 million",
    "u": "https://www.straitstimes.com/business/mas-fines-cimb-cgsi-raffles-family-office-for-regulatory-breaches-penalties-total-5-5-million",
-   "k": "MAS, 규제 위반으로 CIMB, CGSI, Raffles Family Office에 벌금 부과. 총 벌금액 $550만"
+   "k": "MAS, 규제 위반으로 CIMB, CGSI, Raffles Family Office에 벌금 부과. 총 벌금액 550만 달러"
   },
   {
    "s": "Bangkok Post",
@@ -90,13 +90,13 @@
    "s": "Euronews",
    "t": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
    "u": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
-   "k": "스텔란티스, 전기차 전략 재검토에 따라 미국 배터리 지분을 삼성에 7억 6,000만 유로에 매각"
+   "k": "스텔란티스, 전기차 전략 재검토에 따라 미국 배터리 지분을 삼성에 7억 6천만 유로에 매각"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -108,19 +108,19 @@
    "s": "SCMP",
    "t": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
    "u": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적"
+   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적임"
   },
   {
    "s": "Economic Times",
-   "t": "Google AI hack: Did China steal its latest code?",
-   "u": "https://economictimes.indiatimes.com/world/us/google-gemini-ai-hack-could-china-or-russia-get-googles-latest-ai-technology-were-gemini-4-models-and-users-personal-data-compromised/articleshow/137176174.cms",
-   "k": "Google AI 해킹: 중국이 최신 코드를 훔쳤는가?"
+   "t": "Fed isn't done yet: Minutes flag more rate hikes",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/articleshow/137185329.cms",
+   "k": "연준의 금리 인상은 아직 끝나지 않았다: 의사록에서 추가 금리 인상 가능성 시사"
   },
   {
    "s": "CNN",
    "t": "American couple stranded in Cuba details experience there since U.S. strikes",
    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTdhZ3ZmVXZRc1NqZy1fd3JNcjI4ZU0yX1htUm5xLThsVFFFNFhDenNhVE8xR01BQzJDQmxhSWZnXzhMM2lHdGUzVDRQNjhzU3ZWOTNxWlgtY3o5M2F2emhHZUk1OU1sTC1SbGdPLVFkWlBZVGhCeHdWcEtVOEJMcVljZTJudGlJTVpmS3V3OE5qQzdhbEhsdw?oc=5",
-   "k": "미국인 부부가 쿠바에 발이 묶인 후 미국이 쿠바를 공격한 이후의 경험을 상세히 설명합니다."
+   "k": "미국인 부부가 쿠바에서 겪은 고립 생활에 대해 상세히 설명하다"
   },
   {
    "s": "BBC",
@@ -132,7 +132,7 @@
    "s": "BBC",
    "t": "Resident investigated after eight killed in German building collapse",
    "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-   "k": "독일 건물 붕괴로 8명 사망, 거주자 조사"
+   "k": "독일 건물 붕괴로 8명 사망, 거주자 수사 중"
   },
   {
    "s": "CNBC",
@@ -142,27 +142,27 @@
   },
   {
    "s": "Guardian",
-   "t": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
+   "t": "NHS using private ambulance firms to respond to millions of 999 calls",
+   "u": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+   "k": "NHS, 수백만 건의 999 긴급 구조 요청에 대응하기 위해 민간 구급차 업체 이용"
   },
   {
    "s": "MarketWatch",
    "t": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
    "u": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-   "k": "최근 AI 관련 침해 사건이 ‘빙산의 일각’일 수 있기 때문에 사이버 보안 관련 주식이 2027년에 다시 급등할 것으로 보입니다."
+   "k": "최근의 AI 관련 침해 사건이 ‘빙산의 일각’일 수 있기 때문에 사이버 보안 주가는 2027년에 다시 급등할 것으로 보입니다."
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
   },
   {
    "s": "CNA",
    "t": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
    "u": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
-   "k": "인플레이션과 금리 인상으로 인해 호주 주식, 2014년 이후 가장 낮은 연간 상승률 기록 전망"
+   "k": "인플레이션과 금리 인상으로 인해 호주 주식이 2014년 이후 가장 낮은 연간 상승률을 기록할 전망입니다."
   },
   {
    "s": "Straits Times",
@@ -180,7 +180,7 @@
    "s": "Euronews",
    "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
    "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
-   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 Kering 주가 급락"
+   "k": "구찌 모기업 CEO가 고객을 '젖소'에 비유하자 케링 주가 급락"
   }
  ]
 }
