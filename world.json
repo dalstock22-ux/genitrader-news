@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:37+09:00",
+ "updated": "2026-12-31T09:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -63,6 +63,12 @@
    "k": "레바논의 수도에서 한 위기가 다른 위기로 이어집니다."
   },
   {
+   "s": "Arab News",
+   "t": "World bids farewell to year of war, AI fears and climate devastation",
+   "u": "https://www.arabnews.com/world/world-bids-farewell-to-year-of-war-ai-fears-and-climate-devastation-3018357",
+   "k": "전쟁, AI에 대한 우려, 기후 파괴의 해를 보내는 세계"
+  },
+  {
    "s": "CNA",
    "t": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
    "u": "https://www.channelnewsasia.com/business/south-korea-inflation-quickens-27-in-2026-keeps-policy-tightening-bias-alive-6743911",
@@ -76,9 +82,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Subdued tourism spending",
-   "u": "https://www.bangkokpost.com/business/general/3380104/subdued-tourism-spending",
-   "k": "관광 지출 감소"
+   "t": "From AI trial to AI operation",
+   "u": "https://www.bangkokpost.com/business/general/3380101/from-ai-trial-to-ai-operation",
+   "k": "AI 시범 운영에서 AI 운영까지"
   },
   {
    "s": "Euronews",
@@ -157,12 +163,6 @@
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
    "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
-  },
-  {
-   "s": "TASS",
-   "t": "IAEA reports 30th loss of external power supply at ZNPP since 2022",
-   "u": "https://tass.com/world/2243689",
-   "k": "IAEA, 2022년 이후 30번째로 자포리자 원자력 발전소 외부 전력 공급 중단 보고"
   },
   {
    "s": "Al Jazeera",
