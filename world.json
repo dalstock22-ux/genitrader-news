@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:08+09:00",
+ "updated": "2026-12-31T15:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -51,6 +51,12 @@
    "k": "러시아, 에너지 위기 여파 완화에 기여 — 외교부"
   },
   {
+   "s": "Al Jazeera",
+   "t": "AI in 2027: What experts and investment banks predict",
+   "u": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+   "k": "2027년의 AI: 전문가와 투자 은행의 예측"
+  },
+  {
    "s": "Arab News",
    "t": "World bids farewell to year of war, AI fears and climate devastation",
    "u": "https://www.arabnews.com/world/world-bids-farewell-to-year-of-war-ai-fears-and-climate-devastation-3018357",
@@ -100,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Akhilesh flags AI-generated papers in UP exam row",
-   "u": "https://economictimes.indiatimes.com/news/politics-and-nation/akhilesh-yadav-questions-up-exam-panel-over-alleged-ai-generated-tgt-pgt-and-assistant-professor-papers/articleshow/137188033.cms",
-   "k": "아키레시, 우타르프라데시주 시험 논란에서 AI가 생성한 논문 지적"
+   "t": "Gold rate today: Check 24k vs 22k vs 20k prices",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-31-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137189821.cms",
+   "k": "오늘의 금 시세: 24K, 22K, 20K 가격 비교"
   },
   {
    "s": "CNN",
@@ -175,12 +181,6 @@
    "t": "From AI trial to AI operation",
    "u": "https://www.bangkokpost.com/business/general/3380101/from-ai-trial-to-ai-operation",
    "k": "AI 시범 운영에서 AI 운영까지"
-  },
-  {
-   "s": "Euronews",
-   "t": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
-   "u": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
-   "k": "스텔란티스, 전기차 전략 재검토에 따라 미국 배터리 지분을 삼성에 7억 6,000만 유로에 매각"
   }
  ]
 }
