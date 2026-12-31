@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:38:03+09:00",
+  "updated": "2026-12-31T09:08:01+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "내년 산재보험료율 동결, 4년째 1.47%…경제 여건 등 고려",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230130900530",
+      "published": "2026-12-31T09:00:06+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "AI가 진로·예상 준비 기간 설계…고용24 '잡케어+' 시범 개시",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230137600530",
+      "published": "2026-12-31T09:00:05+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'소맥자격증' 받은 카디비, 소주병 돌리더니…해외서 난리",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612312649H",
+      "published": "2026-12-31T08:53:41+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'빚내도 봐줄 테니 주식 사라'…중국이 꺼낸 회심의 카드 [차이나 워치]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612301567i",
+      "published": "2026-12-31T08:16:01+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "노인만 3억2000만명인데…하루 5곳씩 문 닫는 中 요양원 [차이나 워치]",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123017551",
       "published": "2026-12-30T17:14:34+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프는 '3차전쟁' 두려워하는데.. 미국산 대두 산 中, 노림수는 [워싱턴나우+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301574i",
-      "published": "2026-12-30T17:05:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "AI 회의론에 공급 과잉 우려까지…알루미늄값 18개월 만에 최저",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612301385i",
-      "published": "2026-12-30T16:20:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "썸에이지 \"종속회사 챔피언스튜디오 주식 35억원에 추가취득\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230138900008",
-      "published": "2026-12-30T16:00:33+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "서해 섬 오가는 9개 공영항로, 해양교통안전공단 위탁 운영",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230111600051",
-      "published": "2026-12-30T16:00:02+09:00"
     }
   ]
 }
