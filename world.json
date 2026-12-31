@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:07+09:00",
+ "updated": "2026-12-31T13:37+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,16 +9,10 @@
    "k": "쿠바 공격 직후, 트럼프 대통령은 새로운 이란 공격을 심각하게 고려하며 내각 관계자들을 소집했습니다."
   },
   {
-   "s": "CNN",
-   "t": "AI advances could weaken internet encryption, US agencies warn",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5",
-   "k": "미국 정부 기관, AI 발전이 인터넷 암호화를 약화시킬 수 있다고 경고"
-  },
-  {
    "s": "BBC",
-   "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-   "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-   "k": "호주의 대형 슈퍼마켓 체인인 울워스, 사이버 공격으로 6억 4,700만 달러의 손실을 입었다고 밝혀"
+   "t": "Trump signs legislation to ban Chinese cars from US market",
+   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+   "k": "트럼프 대통령, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
   },
   {
    "s": "BBC",
@@ -124,15 +118,15 @@
   },
   {
    "s": "CNN",
-   "t": "American couple stranded in Cuba details experience there since U.S. strikes",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTdhZ3ZmVXZRc1NqZy1fd3JNcjI4ZU0yX1htUm5xLThsVFFFNFhDenNhVE8xR01BQzJDQmxhSWZnXzhMM2lHdGUzVDRQNjhzU3ZWOTNxWlgtY3o5M2F2emhHZUk1OU1sTC1SbGdPLVFkWlBZVGhCeHdWcEtVOEJMcVljZTJudGlJTVpmS3V3OE5qQzdhbEhsdw?oc=5",
-   "k": "미국인 부부가 쿠바에 발이 묶인 후 미국이 쿠바를 공격한 이후의 경험을 상세히 설명합니다."
+   "t": "AI advances could weaken internet encryption, US agencies warn",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5",
+   "k": "미국 정부 기관, AI 발전이 인터넷 암호화를 약화시킬 수 있다고 경고"
   },
   {
    "s": "BBC",
-   "t": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "u": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
-   "k": "비용 상승과 정전 사태에 대한 우려: 영국 전력 공급 유지를 위한 노력의 이면"
+   "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+   "k": "호주의 대형 슈퍼마켓 체인인 울워스, 사이버 공격으로 6억 4,700만 달러의 손실을 입었다고 밝혀"
   },
   {
    "s": "BBC",
@@ -181,6 +175,12 @@
    "t": "US stocks drop as AI uncertainty mounts",
    "u": "https://www.straitstimes.com/business/companies-markets/stocks-drop-as-ai-uncertainty-mounts",
    "k": "AI 불확실성이 커지면서 미국 주식 하락"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Uncertain trade",
+   "u": "https://www.bangkokpost.com/business/general/3380107/uncertain-trade",
+   "k": "불확실한 거래"
   }
  ]
 }
