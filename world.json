@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:40+09:00",
+ "updated": "2026-12-31T17:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-   "u": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
-   "k": "복제약 제조업체, '특허를 악용한 꼼수'로 인해 저렴한 의약품 출시가 지연되어 영국 국립보건서비스(NHS)에 수백만 파운드의 비용이 발생했다고 주장"
+   "t": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "k": "연준 관계자들, 미국 인플레이션 우려 속 추가 금리 인상 전망 - 의사록 공개"
   },
   {
    "s": "MarketWatch",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
-   "u": "https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372",
-   "k": "미국이 이란에 대한 새로운 공격을 검토 중이라는 보도에 따라 유가가 4% 가까이 상승"
+   "t": "Gulf countries, Pakistan eye new phase of economic partnership",
+   "u": "https://www.arabnews.com/business/gulf-countries-pakistan-eye-new-phase-of-economic-partnership-3018383",
+   "k": "걸프 국가와 파키스탄, 경제 협력의 새로운 국면 모색"
   },
   {
    "s": "CNA",
@@ -72,7 +72,7 @@
    "s": "Straits Times",
    "t": "Shareholders gain more clout in a year of sweeping changes to Singapore’s stock market",
    "u": "https://www.straitstimes.com/business/companies-markets/shareholders-gain-more-clout-in-a-year-of-sweeping-changes-to-singapores-stock-market",
-   "k": "싱가포르 주식 시장에 대대적인 변화가 있었던 한 해를 맞아 주주들의 영향력이 더욱 커졌습니다."
+   "k": "싱가포르 증시의 대대적인 변화가 있었던 한 해, 주주들의 영향력이 더욱 커졌습니다."
   },
   {
    "s": "Bangkok Post",
@@ -84,13 +84,13 @@
    "s": "Euronews",
    "t": "Five trade battles that will define EU-US relations in 2027",
    "u": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027",
-   "k": "2027년 EU-미국 관계를 결정지을 5대 무역 분쟁"
+   "k": "2027년 EU-미국 관계를 결정지을 5가지 무역 분쟁"
   },
   {
    "s": "MercoPress",
    "t": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
    "u": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유의 주요 연도 및 수치"
+   "k": "2028년 첫 석유 생산을 앞둔 시라이온(Sea Lion) 프로젝트를 통해 본 포클랜드 석유 관련 주요 날짜 및 수치"
   },
   {
    "s": "Buenos Aires Times",
@@ -102,7 +102,7 @@
    "s": "SCMP",
    "t": "‘A new set of eyes’: crypto-asset reporting rules to take effect in Hong Kong",
    "u": "https://www.scmp.com/business/cryptocurrency/article/3379878/new-set-eyes-crypto-asset-reporting-rules-take-effect-hong-kong",
-   "k": "‘새로운 시각’: 홍콩에서 시행될 암호화폐 자산 신고 규칙"
+   "k": "‘새로운 시각’: 홍콩에서 시행될 암호화폐 자산 신고 규정"
   },
   {
    "s": "Economic Times",
@@ -126,13 +126,13 @@
    "s": "BBC",
    "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "k": "메타 AI 책임자, 유출된 오디오에서 모욕적인 표현을 사용하고 인간을 '멍청하다'고 부른 것에 대해 사과"
+   "k": "메타 AI 책임자, 유출된 오디오에서 비방하고 인간을 '멍청하다'고 부른 것에 대해 사과"
   },
   {
    "s": "CNBC",
    "t": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
    "u": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "k": "미 국방부, 중국이 대만 분쟁에서 미군 개입을 막기 위한 훈련을 했다고 밝혀"
+   "k": "미 국방부, 중국이 대만 분쟁에서 미군 개입을 막는 훈련을 했다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -142,21 +142,21 @@
   },
   {
    "s": "Guardian",
-   "t": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-   "u": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
-   "k": "저는 AI가 두렵지 않습니다. 왜냐고요? 인간은 언제나 더 많은 것을 원하기 때문입니다 | 나오미 올더먼"
+   "t": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+   "u": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "k": "구찌 소유주 사장이 유출된 동영상에서 '최고 고객들을 젖소처럼 착취한다'고 말했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "제 형은 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
+   "k": "제 형제는 유산의 70%를 자선단체에 남겼습니다. 이러한 수혜자 지정을 이의 제기할 수 있나요?"
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
@@ -166,9 +166,9 @@
   },
   {
    "s": "Arab News",
-   "t": "World bids farewell to year of war, AI fears and climate devastation",
-   "u": "https://www.arabnews.com/world/world-bids-farewell-to-year-of-war-ai-fears-and-climate-devastation-3018357",
-   "k": "전쟁, AI에 대한 우려, 기후 파괴의 해를 보내는 세계"
+   "t": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+   "u": "https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372",
+   "k": "미국이 이란에 대한 새로운 공격을 검토하고 있다는 보도에 따라 유가가 4% 가까이 상승"
   },
   {
    "s": "CNA",
