@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:38:06+09:00",
+  "updated": "2027-01-01T06:07:59+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[5대 금융회장 전망] ⑥ \"올해도 순익 성장…배당·자사주 소각 확대\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231164400002",
+      "published": "2027-01-01T06:01:07+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[5대 금융회장 전망] ⑤ 생산적 금융 90조 공급…증안펀드 확대엔 신중",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231151800002",
+      "published": "2027-01-01T06:01:05+09:00"
+    },
     {
       "category": "해외시장",
       "title": "김명식 임피리얼대 교수, 英훈장 수훈",
@@ -157,6 +171,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123142737",
       "published": "2026-12-31T20:02:09+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "우버 탔다가 3300만원 결제…90세 여성 노린 운전기사 수법",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123142707",
+      "published": "2026-12-31T19:55:23+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"중국인과 연애하지마\"…美 외교관 여자친구 정체에 발칵",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123139457",
+      "published": "2026-12-31T18:04:13+09:00"
     },
     {
       "category": "경제·증시",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612313617i",
       "published": "2026-12-31T14:31:51+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123125276",
-      "published": "2026-12-31T11:21:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "올해 11월까지 국세 453.9조원 걷혀…작년보다 100조원 늘어",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231040900002",
-      "published": "2026-12-31T11:00:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "새해 은행 대출 문턱 낮아진다…KB·하나 대출 제한 완화(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231050051002",
-      "published": "2026-12-31T10:27:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "AI가 위협하자 AI 보안업체로 돈 몰려…루브릭·센티넬원 급등",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612312953i",
-      "published": "2026-12-31T10:21:00+09:00"
     }
   ]
 }
