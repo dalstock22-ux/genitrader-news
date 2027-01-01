@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:08+09:00",
+ "updated": "2027-01-01T13:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
    "k": "트럼프 대통령, 군사 행동 재개 검토하며 이란의 '잘못된 행동'에 대해 경고"
-  },
-  {
-   "s": "CNN",
-   "t": "California Supreme Court rejects Governor Newsom’s request to commute all death penalty sentences in state",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uS1czcnM3S3BMVjFXbEw4dnBDdGxQajdycFZld1Z2VVFISEp1aWZ5R21zQVBRb2c4QlJUdGxNcXR0Ym95OXp3YXhzbktXLVA3VFlyZXpjUUItVDRZTDhBZ1hPY0x2czNTRTlwY1pkNUlzdw?oc=5",
-   "k": "캘리포니아 대법원, 뉴섬 주지사의 주 내 모든 사형 선고 감형 요청 기각"
   },
   {
    "s": "BBC",
@@ -181,6 +175,12 @@
    "t": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
    "u": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
    "k": "M1-StarHub 합병은 케펠에게 '좋은 거래', 비현금 손실은 수익률 하락을 의미하지 않음: CEO"
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "New wealth",
+   "u": "https://www.bangkokpost.com/business/general/3380330/new-wealth",
+   "k": "신흥 부유층"
   }
  ]
 }
