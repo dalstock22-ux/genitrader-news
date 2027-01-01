@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:08+09:00",
+ "updated": "2027-01-01T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-   "k": "AI 관련 일자리 감소에 대한 우려가 커지는 가운데 테슬라가 휴머노이드를 선보이다"
+   "t": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+   "u": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+   "k": "도난당한 차량, 잃어버린 생계 수단: 전쟁으로 인한 손실을 회복하겠다는 수단인들의 다짐"
   },
   {
    "s": "Arab News",
@@ -70,9 +70,9 @@
   },
   {
    "s": "CNA",
-   "t": "BYD sells 4.6 million vehicles in 2026 as growth stays flat",
-   "u": "https://www.channelnewsasia.com/business/byd-sells-46-million-vehicles-in-2026-growth-stays-flat-6745746",
-   "k": "BYD, 2026년 차량 460만 대 판매... 성장세는 정체"
+   "t": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "u": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791",
+   "k": "뉴욕의 AI 안전법이 시행되면서 개발자는 72시간 이내에 중대한 사고를 신고해야 합니다."
   },
   {
    "s": "Straits Times",
@@ -101,7 +101,8 @@
   {
    "s": "Economic Times",
    "t": "Bank of Maharashtra fraud: Cops find China link",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-fraud-woman-allegedly-shared-account-details-with-chinese-contacts-for-crypto/articleshow/137221622.cms"
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-fraud-woman-allegedly-shared-account-details-with-chinese-contacts-for-crypto/articleshow/137221622.cms",
+   "k": "마하라슈트라 은행 사기 사건: 경찰, 중국과의 연관성 발견"
   },
   {
    "s": "CNN",
@@ -111,7 +112,7 @@
   },
   {
    "s": "CNN",
-   "t": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action",
+   "t": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
    "k": "트럼프 대통령, 군사 행동 재개 검토하며 이란의 '잘못된 행동'에 대해 경고"
   },
@@ -152,10 +153,16 @@
    "k": "유럽, 1월 1일부터 러시아산 액화천연가스 수입 금지"
   },
   {
+   "s": "Al Jazeera",
+   "t": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+   "k": "AI 관련 일자리 감소에 대한 우려가 커지는 가운데 테슬라가 휴머노이드를 선보이다"
+  },
+  {
    "s": "CNA",
-   "t": "AI note-taking firm Plaud hit by cybersecurity incident; user data including recordings and transcripts accessed",
-   "u": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676",
-   "k": "AI 메모 작성 회사 Plaud, 사이버 보안 사고로 피해 입음. 녹음 및 녹취록을 포함한 고객 데이터에 대한 접근 발생"
+   "t": "BYD sells 4.6 million vehicles in 2026 as growth stays flat",
+   "u": "https://www.channelnewsasia.com/business/byd-sells-46-million-vehicles-in-2026-growth-stays-flat-6745746",
+   "k": "BYD, 2026년 차량 460만 대 판매... 성장세는 정체"
   },
   {
    "s": "Straits Times",
@@ -174,12 +181,6 @@
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
    "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
-  },
-  {
-   "s": "SCMP",
-   "t": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
-   "u": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
-   "k": "홍콩, 2027년 금리 인상 전망, 자금 조달 비용 상승 예상: 애널리스트"
   }
  ]
 }
