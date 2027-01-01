@@ -1,18 +1,12 @@
 {
- "updated": "2027-01-02T05:38+09:00",
+ "updated": "2027-01-02T06:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
-   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Potential 2028 Democratic contenders sharply divided over Trump scholarship program",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmlqbDB1UVhfUlA5OG9vZHFkdjUyUTBReW02TC1Va3VpcmxrSjVqcmE4anZVRkdYNk9iSzhtS3dkZ3ZtWkFpZndUVmdqU083anlEZXFrLWZERjR0YzNYemhabUN4eUVNX1BsMVptMVowMUJvT0RoU0NLRE1UM1BVcmJxcFBlbzRwejhleQ?oc=5",
-   "k": "2028년 민주당 잠재적 대선 후보들, 트럼프 장학금 프로그램에 대해 극명한 입장 차이 보여"
+   "t": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
+   "k": "최전선 공격에도 불구하고 이틀간의 러시아-우크라이나 휴전이 대부분 유지됨"
   },
   {
    "s": "BBC",
@@ -28,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕의 RAISE 법에 따라 규제를 받게 됩니다."
+   "t": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "u": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "k": "트럼프 대통령이 대규모 군사 공격을 검토하는 가운데 영국, 이란 주재 대사관 직원 철수"
   },
   {
    "s": "CNBC",
@@ -52,9 +46,9 @@
   },
   {
    "s": "TASS",
-   "t": "Finland suffers major economic losses from severing ties with Russia — embassy",
-   "u": "https://tass.com/politics/2244099",
-   "k": "핀란드, 러시아와의 관계 단절로 인한 막대한 경제적 손실을 겪고 있음 — 대사관"
+   "t": "Hackers used AI to gain access to Lithuania’s e-government services, banks",
+   "u": "https://tass.com/world/2244137",
+   "k": "해커들이 AI를 사용하여 리투아니아의 전자정부 서비스와 은행에 접근"
   },
   {
    "s": "Al Jazeera",
@@ -106,15 +100,15 @@
   },
   {
    "s": "CNN",
-   "t": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmRCei12dm9DdElNZ3ZtWlJxTmk3cmVhT2tuaWg5dElDTGFHZV9acXllNThfcTdlUzhBYnRlVk51X1ZjeGllVTNkaE9saFpRNGQ3Y2N1bHRaQVhoa3lnbGZrdXQtX3hZYk5Jc1JrbnItQUFfelUwcW5VWE1MRVV1ellDUlNBTmxzLXlzd1d3VQ?oc=5",
-   "k": "2026년 최종 스코어: 피클 주스 1, 앤더슨 쿠퍼 0"
+   "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
+   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다."
   },
   {
    "s": "CNN",
-   "t": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSTJpMzVHQno5TU9NRnVsYWlBSjVKTEN0Y0syZ3BmX3c0RWtoa3JOTkU5U3BCQ2VJaWljVVpGVkx2Mmk1SEdBM0ZMbFVwVTFSMWdRaExCX3p6enBJV20zbVh4a1NWNk9kSXd4Sjl0YnBRZXdQYW5zQQ?oc=5",
-   "k": "보건 당국에 따르면, 이스라엘의 공습으로 가자지구에서 최소 20명이 사망했으며, 이는 아이젠코트가 취임한 이래 하루 사망자 수가 가장 많은 수치라고 합니다."
+   "t": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRsSUxoTkd6X2dtOHhOYndMM21lTEZnYUJBd2tNaDdCUEFmLV8tNENOYUNfNlFCUkM2ZUxoSDJ0NGJFNncycXMzaVFTMUVoU0l4YzdwNnNJZ0daMk9UMWhlcXRzV1MxN1ZVNFlVSFE5RmJtaHo1eS1OX183MDZ2cWkwcTZLWGg1RmY4TGI1LTkzYlRwalZPUjFibFBQOUdPakFuelNR?oc=5",
+   "k": "'메이킹 어 머더러'의 주인공, 위스콘신 주지사의 임기 말 결정으로 종신형이 감형되었습니다."
   },
   {
    "s": "BBC",
@@ -124,9 +118,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "u": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "k": "이란 전쟁은 2027년에 끝날까요? 전문가들이 장기적인 대치 국면을 전망하는 이유"
+   "t": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕의 RAISE 법에 따라 규제를 받게 됩니다."
   },
   {
    "s": "Guardian",
@@ -142,9 +136,9 @@
   },
   {
    "s": "TASS",
-   "t": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
-   "u": "https://tass.com/economy/2244091",
-   "k": "러시아, 2026년에도 터크스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
+   "t": "Finland suffers major economic losses from severing ties with Russia — embassy",
+   "u": "https://tass.com/politics/2244099",
+   "k": "핀란드, 러시아와의 관계 단절로 인한 막대한 경제적 손실을 겪고 있음 — 대사관"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +175,12 @@
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
    "k": "누가 쿠바 경제를 장악하고 있습니까? 미국 제재 대상인 군사 운영 비즈니스 제국의 내부"
+  },
+  {
+   "s": "SCMP",
+   "t": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
+   "u": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+   "k": "홍콩, 2027년 금리 추가 인상 예상, 자금 조달 비용 상승 전망: 애널리스트"
   }
  ]
 }
