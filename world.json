@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:07+09:00",
+ "updated": "2027-01-01T10:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -52,9 +52,9 @@
   },
   {
    "s": "TASS",
-   "t": "Europe bans Russian liquefied natural gas imports starting January 1",
-   "u": "https://tass.com/economy/2243501",
-   "k": "유럽, 1월 1일부터 러시아산 액화천연가스 수입 금지"
+   "t": "Kyrgyzstan assumes presidency in Eurasian Economic Union",
+   "u": "https://tass.com/economy/2243515",
+   "k": "키르기스스탄, 유라시아경제연합(EAEU) 의장국 수임"
   },
   {
    "s": "Al Jazeera",
@@ -87,12 +87,6 @@
    "k": "휠라를 글로벌 브랜드로 만든 기업가 윤윤수, 서울에서 별세"
   },
   {
-   "s": "Buenos Aires Times",
-   "t": "Milei administration raises Argentina investment threshold for citizenship to US$500,000",
-   "u": "https://www.batimes.com.ar/news/economy/milei-administration-raises-argentina-investment-threshold-for-citizenship-to-us500000.phtml",
-   "k": "밀레이 행정부, 아르헨티나 시민권 취득을 위한 투자 기준액을 50만 달러로 상향 조정"
-  },
-  {
    "s": "SCMP",
    "t": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
    "u": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
@@ -100,9 +94,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Musk gives 9.2 million children $300 in SpaceX shares",
-   "u": "https://economictimes.indiatimes.com/world/money/elon-musk-gives-9-2-million-children-300-in-spacex-shares-these-other-companies-are-also-joining-the-potential-20-billion-trump-accounts-giveaway/articleshow/137202679.cms",
-   "k": "머스크, 920만 명의 어린이에게 스페이스X 주식 300달러 상당을 기부"
+   "t": "Bollywood banks on south directors for a comeback",
+   "u": "https://economictimes.indiatimes.com/industry/media/entertainment/veteran-bollywood-stars-now-bank-on-south-directors-for-a-comeback-salman-khan-maatrubhumi-aamir-khan-ghajini-ranbir-kapoor-shahid-kapoor-tamil-cinema/articleshow/137213341.cms",
+   "k": "발리우드, 복귀를 위해 남부 감독들에게 의존"
   },
   {
    "s": "CNN",
@@ -154,9 +148,9 @@
   },
   {
    "s": "TASS",
-   "t": "Putin allows sending Central Bank envoys to diplomatic, trade missions abroad",
-   "u": "https://tass.com/economy/2243963",
-   "k": "푸틴 대통령, 중앙은행 특사들의 해외 외교·무역 대표부 파견 허용"
+   "t": "Europe bans Russian liquefied natural gas imports starting January 1",
+   "u": "https://tass.com/economy/2243501",
+   "k": "유럽, 1월 1일부터 러시아산 액화천연가스 수입 금지"
   },
   {
    "s": "Al Jazeera",
@@ -181,6 +175,12 @@
    "t": "AI instils the fear of becoming obsolete among the young",
    "u": "https://www.straitstimes.com/business/invest/ai-instils-feel-the-fear-of-becoming-obsolete-among-the-young",
    "k": "AI는 젊은이들에게 시대에 뒤처질 것이라는 두려움을 심어줍니다."
+  },
+  {
+   "s": "Bangkok Post",
+   "t": "Climate shock and El Niño",
+   "u": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
+   "k": "기후 충격과 엘니뇨"
   }
  ]
 }
