@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:08:20+09:00",
+  "updated": "2027-01-01T18:11:40+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,10 +48,45 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "트럼프 \"미국 내 공장 더 지으면 車 수입관세 10%로 낮춰주겠다\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152321",
+      "published": "2027-01-01T17:44:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "작년 1조1931억달러…'수출 4강' 확실시",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152641",
+      "published": "2027-01-01T17:42:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "전문가 95% \"서울 집값 오른다\"더니…1년 만에 뒤집힌 전망",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152161",
+      "published": "2027-01-01T17:38:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "서학개미 4조원 담은 마이크론, 9거래일 새 21% 급락…월가선 \"두 배 뛴다\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701015109i",
+      "published": "2027-01-01T15:57:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20270101046000011",
       "published": "2027-01-01T15:00:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프의 중국차 판매 금지법 서명에…中 \"매우 악질적\" 보복 예고",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010150267",
+      "published": "2027-01-01T14:15:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123140781",
       "published": "2026-12-31T17:28:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "AI 거품·국가부채·패권 전쟁…세계경제 흔들 '회색 코뿔소' 온다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123139871",
-      "published": "2026-12-31T17:14:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "새해 15%, 내후년엔 30%…트럼프 기습 관세에 시장 '발칵'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123140751",
-      "published": "2026-12-31T17:11:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "매파 색 더 드러낸 Fed 의사록…장기채 10거래일째 상승",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123140151",
-      "published": "2026-12-31T16:50:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "1년 새 900억 넘게 뛰었다…전국서 가장 비싼 오피스텔은",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123139821",
-      "published": "2026-12-31T16:46:54+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "1200원 안착 vs 1500원 돌파…원·달러 환율 '엇갈린 전망'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123139701",
-      "published": "2026-12-31T16:42:00+09:00"
     }
   ]
 }
