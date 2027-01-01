@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:40+09:00",
+ "updated": "2027-01-01T12:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,7 +12,7 @@
    "s": "CNN",
    "t": "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZldCQjBMQmg1UmIzQjh1eF9MMGk3dVVkQmZvNkNTZFpGY2cwYWg4UmRscnVod1ppeXNkVmFJZlZoRWlFLTlYMnF3c2w4T1B6U016Zm1tUHVidFBzQ04xbm5nZEZGNUpPS256UzVzdzgwcUdtd2NzVTJUTEpuaVRHejFSYXlmWmhiUVE?oc=5",
-   "k": "새해 전야, 존 로버츠 대법원장이 침묵을 지킨 대통령을 칭찬하다"
+   "k": "새해 전야에 존 로버츠 대법원장이 침묵을 지킨 대통령을 칭찬했습니다."
   },
   {
    "s": "BBC",
@@ -40,15 +40,15 @@
   },
   {
    "s": "Guardian",
-   "t": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-   "u": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-   "k": "공중전화의 종말? BT, 영국 내 공중전화 1만 대 모두 요금 폐지 예정"
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프, 캐나다산 자동차 및 자동차 부품 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
   },
   {
    "s": "Moscow Times",
@@ -66,7 +66,7 @@
    "s": "Al Jazeera",
    "t": "Trump announces 15 percent tariff on copper imports to US",
    "u": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-   "k": "트럼프 대통령, 미국으로 수입되는 구리에 15% 관세 부과 발표"
+   "k": "트럼프 대통령, 미국으로의 구리 수입에 15% 관세 부과 발표"
   },
   {
    "s": "Arab News",
@@ -82,9 +82,9 @@
   },
   {
    "s": "Straits Times",
-   "t": "Sovereign funds cut US investments as Asia and AI attract more capital",
-   "u": "https://www.straitstimes.com/business/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital",
-   "k": "아시아와 AI가 더 많은 자금을 유치하면서 미국 투자를 줄이는 국부펀드"
+   "t": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
+   "u": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
+   "k": "M1-StarHub 합병은 케펠에게 '좋은 거래', 비현금 손실은 수익률 하락을 의미하지 않음: CEO"
   },
   {
    "s": "Bangkok Post",
@@ -106,9 +106,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Bollywood banks on south directors for a comeback",
-   "u": "https://economictimes.indiatimes.com/industry/media/entertainment/veteran-bollywood-stars-now-bank-on-south-directors-for-a-comeback-salman-khan-maatrubhumi-aamir-khan-ghajini-ranbir-kapoor-shahid-kapoor-tamil-cinema/articleshow/137213341.cms",
-   "k": "발리우드, 복귀를 위해 남인도 감독에 의존"
+   "t": "New process for NRIs claiming DTAA tax benefits",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/non-resident-indians-investing-in-india-needs-to-file-amended-form-41-with-trc-in-order-to-claim-beneficial-dtaa-benefits-know-what-changed/articleshow/137172609.cms",
+   "k": "DTAA 세금 혜택을 청구하는 NRI를 위한 새로운 절차"
   },
   {
    "s": "CNN",
@@ -132,7 +132,7 @@
    "s": "CNBC",
    "t": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
    "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "k": "트럼프 대통령이 이란에 대한 대규모 신규 공습을 검토하고 있다는 보도에 유가 급등, 5년 만에 최대 연간 상승률 기록 전망"
+   "k": "트럼프 대통령이 이란에 대한 대규모 신규 공격을 검토 중이라는 보도에 유가 급등, 5년 만에 최대 연간 상승률 기록 전망"
   },
   {
    "s": "CNBC",
@@ -142,21 +142,21 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
-   "u": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
-   "k": "트럼프 대통령, 2025년 워싱턴 D.C.에서 발생한 치명적인 공중 충돌 사고를 계기로 항공 안전 관련 법안에 서명"
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가 급등"
   },
   {
    "s": "MarketWatch",
    "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
    "u": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "k": "동료들과 비교했을 때 재정적으로 어떤가요? 저희가 가장 많이 읽힌 돈 관련 기사에서 이 질문과 2027년에 던져볼 만한 9가지 질문에 대한 답을 확인해 보세요."
+   "k": "동료들과 비교했을 때 재정적으로 어느 정도의 수준에 있나요? 저희가 가장 많이 읽힌 돈 관련 기사들이 그 질문과 2027년에 던져볼 만한 9가지 질문에 답해드립니다."
   },
   {
    "s": "Moscow Times",
    "t": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
    "u": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639",
-   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권 발행하지 않겠다고 경고"
+   "k": "러시아 정부, 차입 비용이 하락할 때까지 고정금리 채권을 발행하지 않겠다고 경고"
   },
   {
    "s": "TASS",
@@ -174,7 +174,7 @@
    "s": "Arab News",
    "t": "Saudi businesses face new questions over AI data ownership",
    "u": "https://www.arabnews.com/business/saudi-businesses-face-new-questions-over-ai-data-ownership-3017952",
-   "k": "사우디아라비아 기업들이 AI 데이터 소유권과 관련한 새로운 문제에 직면하고 있습니다."
+   "k": "사우디아라비아 기업, AI 데이터 소유권과 관련한 새로운 문제에 직면"
   },
   {
    "s": "CNA",
