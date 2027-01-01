@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:38+09:00",
+ "updated": "2027-01-02T05:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
    "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다."
-  },
-  {
-   "s": "CNN",
-   "t": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSTJpMzVHQno5TU9NRnVsYWlBSjVKTEN0Y0syZ3BmX3c0RWtoa3JOTkU5U3BCQ2VJaWljVVpGVkx2Mmk1SEdBM0ZMbFVwVTFSMWdRaExCX3p6enBJV20zbVh4a1NWNk9kSXd4Sjl0YnBRZXdQYW5zQQ?oc=5",
-   "k": "보건 당국에 따르면, 이스라엘의 공습으로 가자지구에서 최소 20명이 사망했으며, 이는 아이젠코트가 취임한 이래 하루 사망자 수가 가장 많은 수치라고 합니다."
   },
   {
    "s": "BBC",
@@ -111,6 +105,12 @@
    "k": "2026년 최종 스코어: 피클 주스 1, 앤더슨 쿠퍼 0"
   },
   {
+   "s": "CNN",
+   "t": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
+   "k": "트럼프 대통령, 이란 공격 계획은 '임박하지 않았다'고 말하면서도 이란 정권이 '잘못된 행동'을 하고 있다고 경고"
+  },
+  {
    "s": "BBC",
    "t": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
    "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
@@ -121,12 +121,6 @@
    "t": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
    "u": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
    "k": "이란 전쟁은 2027년에 끝날까요? 전문가들이 장기적인 대치 국면을 전망하는 이유"
-  },
-  {
-   "s": "CNBC",
-   "t": "Prediction market traders are split on rate outlook for 2027",
-   "u": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "k": "예측 시장 트레이더들은 2027년 금리 전망에 대해 의견이 분분합니다."
   },
   {
    "s": "Guardian",
@@ -181,6 +175,12 @@
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
    "k": "누가 쿠바 경제를 장악하고 있습니까? 미국 제재 대상인 군사 운영 비즈니스 제국의 내부"
+  },
+  {
+   "s": "SCMP",
+   "t": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
+   "u": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+   "k": "홍콩, 2027년 금리 추가 인상 예상, 자금 조달 비용 상승 전망: 애널리스트"
   }
  ]
 }
