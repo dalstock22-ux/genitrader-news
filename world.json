@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T23:08+09:00",
+ "updated": "2027-01-01T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
-   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다"
+   "t": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmRCei12dm9DdElNZ3ZtWlJxTmk3cmVhT2tuaWg5dElDTGFHZV9acXllNThfcTdlUzhBYnRlVk51X1ZjeGllVTNkaE9saFpRNGQ3Y2N1bHRaQVhoa3lnbGZrdXQtX3hZYk5Jc1JrbnItQUFfelUwcW5VWE1MRVV1ellDUlNBTmxzLXlzd1d3VQ?oc=5",
+   "k": "2026년 최종 스코어: 피클 주스 1, 앤더슨 쿠퍼 0"
   },
   {
    "s": "CNN",
@@ -58,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "The new year brings new wages, healthcare cuts and tariffs to the US",
-   "u": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-   "k": "새해를 맞아 미국에 새로운 임금, 의료 서비스 삭감, 관세가 도입됩니다."
+   "t": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+   "u": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+   "k": "트럼프, 캐나다 자동차 관세 인상: 무역 전쟁이 크게 격화되는 이유"
   },
   {
    "s": "Arab News",
@@ -100,15 +100,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "RBI backs banks' resilience amid rising cyber threats",
-   "u": "https://economictimes.indiatimes.com/news/india/rbi-governor-sanjay-malhotra-says-cyber-safeguards-in-place-as-bank-outages-raise-concerns/articleshow/137224264.cms",
-   "k": "RBI, 사이버 위협 증가 속 은행의 회복탄력성 지지"
+   "t": "India's tech ambitions get a 2027 double boost",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-tech-ambitions-get-a-2027-boost-homegrown-phone-brand-tatas-mega-chip-plant-on-the-horizon/articleshow/137226107.cms",
+   "k": "인도의 기술 부문 야망, 2027년 두 배로 가속화"
   },
   {
    "s": "CNN",
-   "t": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmRCei12dm9DdElNZ3ZtWlJxTmk3cmVhT2tuaWg5dElDTGFHZV9acXllNThfcTdlUzhBYnRlVk51X1ZjeGllVTNkaE9saFpRNGQ3Y2N1bHRaQVhoa3lnbGZrdXQtX3hZYk5Jc1JrbnItQUFfelUwcW5VWE1MRVV1ellDUlNBTmxzLXlzd1d3VQ?oc=5",
-   "k": "2026년 최종 스코어: 피클 주스 1, 앤더슨 쿠퍼 0"
+   "t": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
+   "k": "트럼프 대통령, 군사 행동 재개 검토하며 이란의 '잘못된 행동'에 대해 경고"
+  },
+  {
+   "s": "CNN",
+   "t": "California Supreme Court rejects Gov. Newsom’s request to commute hundreds of death sentences",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uS1czcnM3S3BMVjFXbEw4dnBDdGxQajdycFZld1Z2VVFISEp1aWZ5R21zQVBRb2c4QlJUdGxNcXR0Ym95OXp3YXhzbktXLVA3VFlyZXpjUUItVDRZTDhBZ1hPY0x2czNTRTlwY1pkNUlzdw?oc=5",
+   "k": "캘리포니아 대법원, 뉴섬 주지사의 주 내 모든 사형 선고 감형 요청 기각"
   },
   {
    "s": "BBC",
@@ -148,9 +154,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-   "u": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-   "k": "도난당한 차량, 잃어버린 생계 수단: 전쟁으로 인한 손실을 회복하겠다는 수단인들의 다짐"
+   "t": "The new year brings new wages, healthcare cuts and tariffs to the US",
+   "u": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+   "k": "새해를 맞아 미국에 새로운 임금, 의료 서비스 삭감, 관세가 도입됩니다."
   },
   {
    "s": "Arab News",
@@ -175,12 +181,6 @@
    "t": "New wealth",
    "u": "https://www.bangkokpost.com/business/general/3380330/new-wealth",
    "k": "신흥 부유층"
-  },
-  {
-   "s": "Euronews",
-   "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
-   "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
   }
  ]
 }
