@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:08:40+09:00",
+  "updated": "2027-01-02T03:38:36+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -124,6 +124,20 @@
       "published": "2027-01-01T19:19:22+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "쿠바와 '국제법'이라는 환상(Cuba and the 'International Law' Fantasy) [이번주 WSJ]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701015348i",
+      "published": "2027-01-01T19:18:51+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "인구 이동이 바꾸는 미국의 선거 지형(U.S. Migration and Its Electoral Consequences) [이번주 WSJ]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701015349i",
+      "published": "2027-01-01T19:18:29+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
       "source": "한국경제",
@@ -171,6 +185,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010152371",
       "published": "2027-01-01T18:00:50+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152761",
+      "published": "2027-01-01T17:59:56+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "드리블에 몸싸움까지…테슬라, 3세대 옵티머스 공개",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152771",
+      "published": "2027-01-01T17:58:15+09:00"
     },
     {
       "category": "경제·증시",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20270101034200002",
       "published": "2027-01-01T10:51:39+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "홍지선 장관 \"공공기관 2차 이전·주택 공급 속도전…민간 공급도 촉진\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701014858i",
-      "published": "2027-01-01T10:46:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"누구는 10억 벌었다는데\"…벼락거지 된 집주인 '눈물' [아파트 계급사회 上]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122861356",
-      "published": "2027-01-01T10:00:01+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101026600030",
-      "published": "2027-01-01T09:56:51+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101028100009",
-      "published": "2027-01-01T09:48:07+09:00"
     }
   ]
 }
