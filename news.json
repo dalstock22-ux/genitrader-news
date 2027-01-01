@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:08:23+09:00",
+  "updated": "2027-01-02T02:38:15+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -61,6 +61,20 @@
       "published": "2027-01-01T21:28:37+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "트럼프, 민주당 의회 출범 직전 '워싱턴 골프장 개조' 승인",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010154217",
+      "published": "2027-01-01T21:22:33+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "새해 첫날부터 호르무즈서 유조선 피격…인근 선박에 주의보",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010154107",
+      "published": "2027-01-01T21:12:24+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "\"등골이 서늘할 지경\"…돈 잘 벌던 강남 병원마저 '줄폐업' [이슈+]",
       "source": "한국경제",
@@ -101,6 +115,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202701015332i",
       "published": "2027-01-01T19:12:05+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010153167",
+      "published": "2027-01-01T18:26:39+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "경제 공부도 습관처럼…새해 '더 루틴'이 찾아옵니다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612314130i",
+      "published": "2027-01-01T18:12:09+09:00"
     },
     {
       "category": "부동산",
@@ -150,6 +178,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010151701",
       "published": "2027-01-01T17:11:20+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "전농8구역, 18년 만에 시행인가…최고 35층 1728가구로 탈바꿈",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010151711",
+      "published": "2027-01-01T17:10:49+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "건설사 로비에 웬 자작나무?…KCC건설의 색다른 실험",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010151731",
+      "published": "2027-01-01T17:10:29+09:00"
     },
     {
       "category": "해외시장",
@@ -283,48 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202701014475i",
       "published": "2027-01-01T00:36:22+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701014463i",
-      "published": "2027-01-01T00:01:50+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231082300030",
-      "published": "2027-01-01T00:00:12+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231108500530",
-      "published": "2027-01-01T00:00:10+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "붉은 양의 해…반도체 기세 살려 한국 경제 더 높이 뛴다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123127681",
-      "published": "2027-01-01T00:00:05+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "중국서 밀린 테슬라, 한·일서 날았다…3년 만에 180만대 회복 전망",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612314393i",
-      "published": "2026-12-31T22:59:36+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "홍콩 지하철역 3시간 폐쇄한 이유…'폭발물 의심' 日 유학생 체포",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123143307",
-      "published": "2026-12-31T22:06:52+09:00"
     }
   ]
 }
