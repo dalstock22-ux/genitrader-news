@@ -1,13 +1,7 @@
 {
- "updated": "2027-01-01T23:38+09:00",
+ "updated": "2027-01-01T23:40+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmRCei12dm9DdElNZ3ZtWlJxTmk3cmVhT2tuaWg5dElDTGFHZV9acXllNThfcTdlUzhBYnRlVk51X1ZjeGllVTNkaE9saFpRNGQ3Y2N1bHRaQVhoa3lnbGZrdXQtX3hZYk5Jc1JrbnItQUFfelUwcW5VWE1MRVV1ellDUlNBTmxzLXlzd1d3VQ?oc=5",
-   "k": "2026년 최종 스코어: 피클 주스 1, 앤더슨 쿠퍼 0"
-  },
   {
    "s": "CNN",
    "t": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
@@ -18,7 +12,7 @@
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "새로운 가격 상한제가 시행되면서 수백만 명의 에너지 요금이 인상됩니다."
+   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
   },
   {
    "s": "BBC",
@@ -30,7 +24,7 @@
    "s": "CNBC",
    "t": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕의 RAISE 법에 따라 규제를 받게 됩니다."
+   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕주 RAISE 법에 따라 규제를 받게 됩니다."
   },
   {
    "s": "CNBC",
@@ -40,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "k": "트럼프, 캐나다산 자동차 및 자동차 부품 관세를 35%로 인상하며 무역 전쟁 재점화"
+   "t": "Pimlico Plumbers used workaround to avoid classing engineers as workers, tribunal finds",
+   "u": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+   "k": "대법원 판결에 따르면, 핌리코 플럼버스는 기술자를 근로자로 분류하지 않기 위해 편법을 사용했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
+   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
   },
   {
    "s": "TASS",
@@ -72,19 +66,19 @@
    "s": "CNA",
    "t": "Binance Wallet suspends crypto relay services after security incident",
    "u": "https://www.channelnewsasia.com/business/binance-wallet-suspends-crypto-relay-services-after-security-incident-6745831",
-   "k": "바이낸스 월렛, 보안 사고 이후 암호화폐 릴레이 서비스 중단"
+   "k": "바이낸스 월렛, 보안 사고 발생 후 암호화폐 릴레이 서비스 중단"
   },
   {
    "s": "Straits Times",
-   "t": "CDL launches luxury apartments in Shanghai’s Xintiandi at average $4,076 psf",
-   "u": "https://www.straitstimes.com/business/cdl-launches-luxury-apartments-in-shanghais-xintiandi-at-average-4076-psf",
-   "k": "CDL, 상하이 신톈디에 평균 평방피트당 4,076달러의 고급 아파트 분양 시작"
+   "t": "Retail investors pour $7.7b into Singapore stocks in 2026",
+   "u": "https://www.straitstimes.com/business/companies-markets/retail-investors-pour-7-7b-into-singapore-stocks-in-2026",
+   "k": "2026년 소매 투자자, 싱가포르 주식에 77억 달러 투자"
   },
   {
    "s": "Bangkok Post",
    "t": "Climate shock and El Niño",
    "u": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
-   "k": "기후 충격과 엘니뇨"
+   "k": "기후 충격과 엘니뇨 현상"
   },
   {
    "s": "Euronews",
@@ -96,7 +90,7 @@
    "s": "SCMP",
    "t": "Police place BYD Electronic executive in custody; firm says not related to business",
    "u": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
-   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 사업과 무관하다고 밝혀"
+   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 \"사업과 무관\""
   },
   {
    "s": "Economic Times",
@@ -106,15 +100,9 @@
   },
   {
    "s": "CNN",
-   "t": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
-   "k": "트럼프 대통령, 군사 행동 재개 검토하며 이란의 '잘못된 행동'에 대해 경고"
-  },
-  {
-   "s": "CNN",
    "t": "California Supreme Court rejects Gov. Newsom’s request to commute hundreds of death sentences",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uS1czcnM3S3BMVjFXbEw4dnBDdGxQajdycFZld1Z2VVFISEp1aWZ5R21zQVBRb2c4QlJUdGxNcXR0Ym95OXp3YXhzbktXLVA3VFlyZXpjUUItVDRZTDhBZ1hPY0x2czNTRTlwY1pkNUlzdw?oc=5",
-   "k": "캘리포니아 대법원, 뉴섬 주지사의 주 내 모든 사형 선고 감형 요청 기각"
+   "k": "캘리포니아 대법원, 뉴섬 주지사의 사형 선고 수백 건 감형 요청 기각"
   },
   {
    "s": "BBC",
@@ -136,27 +124,27 @@
   },
   {
    "s": "Guardian",
-   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가 급등"
+   "t": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
+   "u": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
+   "k": "에너지 요금 폭등 및 저축세 변경: 2027년 초 영국 가구를 위한 주요 날짜"
   },
   {
    "s": "MarketWatch",
    "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
    "u": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "k": "동료들과 비교했을 때 재정적으로 어느 정도의 수준에 있나요? 저희가 가장 많이 읽힌 돈 관련 기사들이 그 질문과 2027년에 던져볼 만한 9가지 질문에 답해드립니다."
+   "k": "동료들과 비교했을 때 재정적으로 어떤가요? 저희가 가장 많이 읽힌 돈 관련 기사에서 이 질문과 2027년에 던져볼 만한 9가지 질문에 대한 답을 확인해 보세요."
   },
   {
    "s": "TASS",
    "t": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
    "u": "https://tass.com/economy/2244091",
-   "k": "러시아, 2026년에도 터키스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
+   "k": "러시아, 2026년에도 터크스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
   },
   {
    "s": "Al Jazeera",
    "t": "The new year brings new wages, healthcare cuts and tariffs to the US",
    "u": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-   "k": "새해를 맞아 미국에 새로운 임금, 의료 서비스 삭감, 관세가 도입됩니다."
+   "k": "새해를 맞아 미국에 적용되는 새로운 임금, 의료 서비스 삭감 및 관세"
   },
   {
    "s": "Arab News",
@@ -172,15 +160,27 @@
   },
   {
    "s": "Straits Times",
-   "t": "China court declares Evergrande’s main property unit bankrupt",
-   "u": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-   "k": "중국 법원, 에버그란데의 주요 부동산 부문 파산 선고"
+   "t": "CDL launches luxury apartments in Shanghai’s Xintiandi at average $4,076 psf",
+   "u": "https://www.straitstimes.com/business/cdl-launches-luxury-apartments-in-shanghais-xintiandi-at-average-4076-psf",
+   "k": "CDL, 상하이 신톈디에 평균 평방피트당 4,076달러의 고급 아파트 분양 시작"
   },
   {
    "s": "Bangkok Post",
    "t": "New wealth",
    "u": "https://www.bangkokpost.com/business/general/3380330/new-wealth",
    "k": "신흥 부유층"
+  },
+  {
+   "s": "Euronews",
+   "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
+   "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
+   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
+  },
+  {
+   "s": "SCMP",
+   "t": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
+   "u": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+   "k": "홍콩, 2027년 금리 인상 추가 전망, 자금 조달 비용 상승 예상: 애널리스트"
   }
  ]
 }
