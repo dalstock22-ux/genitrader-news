@@ -1,18 +1,24 @@
 {
- "updated": "2027-01-02T03:08+09:00",
+ "updated": "2027-01-02T03:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
-   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다"
+   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다."
+  },
+  {
+   "s": "CNN",
+   "t": "US intelligence letter stops short of calling Cuba’s drone program a direct threat to the homeland",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHgxamhvVThfLTdoSmNQMWFfU2J4UlRFT0Y5YWc5Y1ZvNkJ2LWJuaXMtUmk0R0FDRV96NDNPMEpWd09UdFNBbWdaYkluZnA4U08weDJjcHpROTVLZkZsYkhnVFdNM2RId29MLUs1WnB3QVVMeHFKZ3VOcXowWHNSWkZHak52TEVkTld5MWs5OEtCSE1vWkhBelFR?oc=5",
+   "k": "미국 정보기관의 서한은 쿠바의 드론 프로그램을 미국 본토에 대한 직접적인 위협이라고 명시하지는 않음"
   },
   {
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "새로운 가격 상한제가 시행되면서 수백만 명의 에너지 요금이 인상됩니다."
+   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "BBC",
@@ -36,7 +42,7 @@
    "s": "Guardian",
    "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
    "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "k": "트럼프, 캐나다산 자동차 및 자동차 부품 관세를 35%로 인상하며 무역 전쟁 재점화"
+   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
@@ -60,7 +66,7 @@
    "s": "Arab News",
    "t": "Will R4+E4 become an important player on the global stage?",
    "u": "https://www.arabnews.com/opinion/will-r4e4-become-an-important-player-on-the-global-stage-3018368",
-   "k": "R4+E4가 세계 무대에서 중요한 역할을 하게 될까요?"
+   "k": "R4+E4가 글로벌 무대에서 중요한 역할을 하게 될까요?"
   },
   {
    "s": "CNA",
@@ -72,7 +78,7 @@
    "s": "Straits Times",
    "t": "Retail investors pour $7.7b into Singapore stocks in 2026",
    "u": "https://www.straitstimes.com/business/companies-markets/retail-investors-pour-7-7b-into-singapore-stocks-in-2026",
-   "k": "2026년 개인 투자자들이 싱가포르 주식에 77억 달러를 투자할 전망"
+   "k": "2026년 소매 투자자, 싱가포르 주식에 77억 달러 투자"
   },
   {
    "s": "Bangkok Post",
@@ -90,25 +96,19 @@
    "s": "SCMP",
    "t": "Police place BYD Electronic executive in custody; firm says not related to business",
    "u": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
-   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 사업과 무관하다고 밝혀"
+   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 \"사업과 무관\""
   },
   {
    "s": "Economic Times",
-   "t": "Tata Steel flags iron ore supply challenge after 2030",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms",
-   "k": "타타 스틸, 2030년 이후 철광석 공급 문제 제기"
+   "t": "India eyes $60 billion textile exports by FY28",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-eyes-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters/articleshow/137231810.cms",
+   "k": "인도, 2028 회계연도까지 600억 달러 규모의 섬유 수출 목표"
   },
   {
    "s": "CNN",
    "t": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmRCei12dm9DdElNZ3ZtWlJxTmk3cmVhT2tuaWg5dElDTGFHZV9acXllNThfcTdlUzhBYnRlVk51X1ZjeGllVTNkaE9saFpRNGQ3Y2N1bHRaQVhoa3lnbGZrdXQtX3hZYk5Jc1JrbnItQUFfelUwcW5VWE1MRVV1ellDUlNBTmxzLXlzd1d3VQ?oc=5",
    "k": "2026년 최종 스코어: 피클 주스 1, 앤더슨 쿠퍼 0"
-  },
-  {
-   "s": "CNN",
-   "t": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
-   "k": "트럼프 대통령, 군사 행동 재개 검토하며 이란의 '잘못된 행동'에 대해 경고"
   },
   {
    "s": "BBC",
@@ -120,7 +120,7 @@
    "s": "CNBC",
    "t": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
    "u": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "k": "이란 전쟁은 2027년에 끝날까요? 전문가들이 장기적인 대치를 전망하는 이유"
+   "k": "이란 전쟁은 2027년에 끝날까요? 전문가들이 장기적인 대치 국면을 전망하는 이유"
   },
   {
    "s": "CNBC",
@@ -132,7 +132,7 @@
    "s": "Guardian",
    "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
    "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가 급등"
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
   },
   {
    "s": "MarketWatch",
@@ -144,7 +144,7 @@
    "s": "TASS",
    "t": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
    "u": "https://tass.com/economy/2244091",
-   "k": "러시아, 2026년에도 터키스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
+   "k": "러시아, 2026년에도 터크스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
   },
   {
    "s": "Al Jazeera",
@@ -180,7 +180,7 @@
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
+   "k": "누가 쿠바 경제를 장악하고 있습니까? 미국 제재 대상인 군사 운영 비즈니스 제국의 내부"
   }
  ]
 }
