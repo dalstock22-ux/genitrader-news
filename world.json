@@ -1,24 +1,18 @@
 {
- "updated": "2027-01-02T01:40+09:00",
+ "updated": "2027-01-02T02:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYW5Kb3FtTFVEM3Q2MkRSazZZWVA5TU52N0NHdUhkOV9sTnctYlZSaWM1SGQwY3JpUXIwWHRhdEpvb2NWa1l2VXFocDZUSDhhVkxobHp0a1lYUkhOUjlSenpHdmswOXNqNjBZV1pqLVp5SE9mU2dsVFlTb0RscU44LWhvZ1Y1RlNkSVVaa19Jd3Uyak9UeG5Fb2NoZ0Eyd0w5dXZWMGdTeFpnZw?oc=5",
-   "k": "앤디 코헨과 앤더슨 쿠퍼와 함께 새해 맞이하기"
-  },
-  {
-   "s": "CNN",
-   "t": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXo4Rm4tSnNmYlBDRWFJeDhYTS1TdWI2ZXNHZllqaE03VEttQkpJZ0NIUFR5SWxpV2NraE9TUmdYcXA1b1RZQUczZGRyWUM5dDRFalJSZW1yVHp2UnMzZHpHSGRWUHRRVVBPX0pMdk44QVoxdXVMbEd5dG1SMzAtWA?oc=5",
-   "k": "구조대원들이 카슈미르 마을을 덮친 눈사태로 인한 사망자 65명 이상 발생 후 생존자 수색 중"
+   "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
+   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다"
   },
   {
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
+   "k": "새로운 가격 상한제가 시행되면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "BBC",
@@ -30,7 +24,7 @@
    "s": "CNBC",
    "t": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕주 RAISE 법에 따라 규제를 받게 됩니다."
+   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕의 RAISE 법에 따라 규제를 받게 됩니다."
   },
   {
    "s": "CNBC",
@@ -40,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-   "u": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-   "k": "AI 용어 사용법: ‘육체적 대리인’, ‘주체적’ 및 새로운 현실에서 살아남기 위한 38가지 용어"
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프, 캐나다산 자동차 및 자동차 부품 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
-   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
+   "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
   },
   {
    "s": "TASS",
@@ -64,27 +58,19 @@
   },
   {
    "s": "Arab News",
-   "t": "Israeli oil firm in joint Falklands drilling project accused of financing West Bank settlements",
-   "u": "https://www.arabnews.com/world/israeli-oil-firm-in-joint-falklands-drilling-project-accused-of-financing-west-bank-settlements-3018506",
-   "k": "팔레스타인 서안지구 정착촌 건설 자금 지원 혐의를 받는 이스라엘 석유 기업, 포클랜드 공동 시추 프로젝트 참여"
+   "t": "Will R4+E4 become an important player on the global stage?",
+   "u": "https://www.arabnews.com/opinion/will-r4e4-become-an-important-player-on-the-global-stage-3018368"
   },
   {
    "s": "CNA",
-   "t": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-   "u": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
-   "k": "이탈리아 공공 서비스 기업 A2A, AI 지원 사이버 공격으로 고객 데이터 유출됐다고 밝혀"
+   "t": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+   "u": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021"
   },
   {
    "s": "Straits Times",
    "t": "Retail investors pour $7.7b into Singapore stocks in 2026",
    "u": "https://www.straitstimes.com/business/companies-markets/retail-investors-pour-7-7b-into-singapore-stocks-in-2026",
-   "k": "2026년 소매 투자자, 싱가포르 주식에 77억 달러 투자"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Climate shock and El Niño",
-   "u": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
-   "k": "기후 충격과 엘니뇨 현상"
+   "k": "2026년 개인 투자자들이 싱가포르 주식에 77억 달러를 투자할 전망"
   },
   {
    "s": "Euronews",
@@ -96,19 +82,24 @@
    "s": "SCMP",
    "t": "Police place BYD Electronic executive in custody; firm says not related to business",
    "u": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
-   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 \"사업과 무관\""
+   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 사업과 무관하다고 밝혀"
   },
   {
    "s": "Economic Times",
    "t": "Tata Steel flags iron ore supply challenge after 2030",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms",
-   "k": "타타 스틸, 2030년 이후 철광석 공급 문제 제기"
+   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms"
   },
   {
    "s": "CNN",
-   "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
-   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다."
+   "t": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmRCei12dm9DdElNZ3ZtWlJxTmk3cmVhT2tuaWg5dElDTGFHZV9acXllNThfcTdlUzhBYnRlVk51X1ZjeGllVTNkaE9saFpRNGQ3Y2N1bHRaQVhoa3lnbGZrdXQtX3hZYk5Jc1JrbnItQUFfelUwcW5VWE1MRVV1ellDUlNBTmxzLXlzd1d3VQ?oc=5",
+   "k": "2026년 최종 스코어: 피클 주스 1, 앤더슨 쿠퍼 0"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
+   "k": "트럼프 대통령, 군사 행동 재개 검토하며 이란의 '잘못된 행동'에 대해 경고"
   },
   {
    "s": "BBC",
@@ -130,39 +121,38 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-   "u": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-   "k": "‘햇살 가득한 토요일’: 이란 전쟁, AI 및 기후 위기로 인해 흐려진 영국인들의 휴가 계획"
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가 급등"
   },
   {
    "s": "MarketWatch",
-   "t": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
-   "u": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "k": "제 동생이 저희 아버지를 모시고 살게 되었는데, 이제 제 자매들을 저희 가족 집에서 내쫓고 있습니다. 제가 어떻게 할 수 있을까요?"
+   "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "u": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "k": "‘저는 워런 버핏이 아닙니다’: 저는 방금 부동산을 250만 달러에 매각했습니다. 연간 15만 달러의 임대 소득을 어떻게 대체할 수 있을까요?"
   },
   {
    "s": "TASS",
    "t": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
    "u": "https://tass.com/economy/2244091",
-   "k": "러시아, 2026년에도 터크스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
+   "k": "러시아, 2026년에도 터키스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
   },
   {
    "s": "Al Jazeera",
    "t": "The new year brings new wages, healthcare cuts and tariffs to the US",
    "u": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-   "k": "새해를 맞아 미국에 적용되는 새로운 임금, 의료 서비스 삭감 및 관세"
+   "k": "새해를 맞아 미국에 새로운 임금, 의료 서비스 삭감, 관세가 도입됩니다."
   },
   {
    "s": "Arab News",
-   "t": "Riyadh makes technical accreditation mandatory for infrastructure projects",
-   "u": "https://www.arabnews.com/saudi-arabia/riyadh-makes-technical-accreditation-mandatory-for-infrastructure-projects-3018412",
-   "k": "리야드, 인프라 프로젝트에 기술 인증 의무화"
+   "t": "Iranian media airs AI-generated video depicting assassination of Donald Trump",
+   "u": "https://www.arabnews.com/media/iranian-media-airs-ai-generated-video-depicting-assassination-of-donald-trump-3018510"
   },
   {
    "s": "CNA",
-   "t": "Binance Wallet suspends crypto relay services after security incident",
-   "u": "https://www.channelnewsasia.com/business/binance-wallet-suspends-crypto-relay-services-after-security-incident-6745831",
-   "k": "바이낸스 월렛, 보안 사고 발생 후 암호화폐 릴레이 서비스 중단"
+   "t": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "u": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
+   "k": "이탈리아 공공 서비스 기업 A2A, AI 지원 사이버 공격으로 고객 데이터 유출됐다고 밝혀"
   },
   {
    "s": "Straits Times",
@@ -171,16 +161,22 @@
    "k": "CDL, 상하이 신톈디에 평균 평방피트당 4,076달러의 고급 아파트 분양 시작"
   },
   {
-   "s": "Bangkok Post",
-   "t": "New wealth",
-   "u": "https://www.bangkokpost.com/business/general/3380330/new-wealth",
-   "k": "신흥 부유층"
-  },
-  {
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
+   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
+  },
+  {
+   "s": "SCMP",
+   "t": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
+   "u": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+   "k": "홍콩, 2027년 금리 인상 전망, 자금 조달 비용 상승 예상: 애널리스트"
+  },
+  {
+   "s": "Economic Times",
+   "t": "RBI backs banks' resilience amid rising cyber threats",
+   "u": "https://economictimes.indiatimes.com/news/india/rbi-governor-sanjay-malhotra-says-cyber-safeguards-in-place-as-bank-outages-raise-concerns/articleshow/137224264.cms",
+   "k": "RBI, 사이버 위협 증가 속 은행의 회복탄력성 지지"
   }
  ]
 }
