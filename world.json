@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:08+09:00",
+ "updated": "2027-01-01T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,6 +7,12 @@
    "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
    "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다"
+  },
+  {
+   "s": "BBC",
+   "t": "Energy bills rise for millions as higher prices kick in",
+   "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "k": "새로운 가격 상한제가 시행되면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "BBC",
@@ -109,12 +115,6 @@
    "t": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
    "k": "트럼프 대통령, 군사 행동 재개 검토하며 이란의 '잘못된 행동'에 대해 경고"
-  },
-  {
-   "s": "BBC",
-   "t": "Energy bills rise for millions as new price cap kicks in",
-   "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "새로운 가격 상한제가 시행되면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "BBC",
