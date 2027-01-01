@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:40+09:00",
+ "updated": "2027-01-02T04:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,16 +9,10 @@
    "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다."
   },
   {
-   "s": "CNN",
-   "t": "US intelligence letter stops short of calling Cuba’s drone program a direct threat to the homeland",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHgxamhvVThfLTdoSmNQMWFfU2J4UlRFT0Y5YWc5Y1ZvNkJ2LWJuaXMtUmk0R0FDRV96NDNPMEpWd09UdFNBbWdaYkluZnA4U08weDJjcHpROTVLZkZsYkhnVFdNM2RId29MLUs1WnB3QVVMeHFKZ3VOcXowWHNSWkZHak52TEVkTld5MWs5OEtCSE1vWkhBelFR?oc=5",
-   "k": "미국 정보기관의 서한은 쿠바의 드론 프로그램을 미국 본토에 대한 직접적인 위협이라고 명시하지는 않음"
-  },
-  {
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
+   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "BBC",
@@ -30,7 +24,7 @@
    "s": "CNBC",
    "t": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕주 RAISE 법에 따라 규제를 받게 됩니다."
+   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕의 RAISE 법에 따라 규제를 받게 됩니다."
   },
   {
    "s": "CNBC",
@@ -40,9 +34,9 @@
   },
   {
    "s": "Guardian",
-   "t": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-   "u": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-   "k": "AI 용어 사용법: ‘육체적 대리인’, ‘주체적’ 및 새로운 현실에서 살아남기 위한 38가지 용어"
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
@@ -58,21 +52,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Two Palestinian children injured during Israeli settler attack in West Bank",
-   "u": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-   "k": "요르단강 서안에서 이스라엘 정착민의 공격으로 팔레스타인 어린이 2명 부상"
+   "t": "What might happen if the global cost of living crisis continues?",
+   "u": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+   "k": "글로벌 생활비 위기가 지속된다면 어떤 일이 일어날 수 있을까요?"
   },
   {
    "s": "Arab News",
    "t": "Will R4+E4 become an important player on the global stage?",
    "u": "https://www.arabnews.com/opinion/will-r4e4-become-an-important-player-on-the-global-stage-3018368",
-   "k": "R4+E4가 세계 무대에서 중요한 역할을 하게 될까요?"
+   "k": "R4+E4가 글로벌 무대에서 중요한 역할을 하게 될까요?"
   },
   {
    "s": "CNA",
-   "t": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
-   "u": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021",
-   "k": "BYD, 2026년 브라질 4위 자동차 제조업체로 마감, 시장 점유율 거의 2배 증가"
+   "t": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+   "u": "https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061",
+   "k": "파이낸셜타임스, 제프리스 차기 미 하원의장 \"AI 개발 일시 중단 촉구\" 보도"
   },
   {
    "s": "Straits Times",
@@ -84,7 +78,7 @@
    "s": "Bangkok Post",
    "t": "Climate shock and El Niño",
    "u": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
-   "k": "기후 충격과 엘니뇨 현상"
+   "k": "기후 충격과 엘니뇨"
   },
   {
    "s": "Euronews",
@@ -100,15 +94,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "India eyes $60 billion textile exports by FY28",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-eyes-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters/articleshow/137231810.cms",
-   "k": "인도, 2028 회계연도까지 섬유 수출액 600억 달러 목표"
+   "t": "BYD's global sales growth hits six-year low",
+   "u": "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms",
+   "k": "BYD의 글로벌 판매 증가율, 6년 만에 최저치 기록"
   },
   {
    "s": "CNN",
    "t": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmRCei12dm9DdElNZ3ZtWlJxTmk3cmVhT2tuaWg5dElDTGFHZV9acXllNThfcTdlUzhBYnRlVk51X1ZjeGllVTNkaE9saFpRNGQ3Y2N1bHRaQVhoa3lnbGZrdXQtX3hZYk5Jc1JrbnItQUFfelUwcW5VWE1MRVV1ellDUlNBTmxzLXlzd1d3VQ?oc=5",
    "k": "2026년 최종 스코어: 피클 주스 1, 앤더슨 쿠퍼 0"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
+   "k": "트럼프 대통령, 이란 공격 계획은 '임박하지 않았다'고 말하면서도 이란 정권이 '잘못된 행동'을 하고 있다고 경고"
   },
   {
    "s": "BBC",
@@ -120,7 +120,7 @@
    "s": "CNBC",
    "t": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
    "u": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "k": "이란 전쟁은 2027년에 끝날까요? 전문가들이 장기적인 대치를 전망하는 이유"
+   "k": "이란 전쟁은 2027년에 끝날까요? 전문가들이 장기적인 대치 국면을 전망하는 이유"
   },
   {
    "s": "CNBC",
@@ -130,15 +130,15 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-   "u": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-   "k": "‘햇살 가득한 토요일’: 이란 전쟁, AI 및 기후 위기로 인해 흐려진 영국인들의 휴가 계획"
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
    "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "k": "'8년 동안의 고통이었습니다.' 제 여동생이 부모님의 180만 달러 상당의 재산을 탕진했습니다. 그녀는 너무나 쉽게 그렇게 했습니다."
+   "k": "'8년 동안의 고통이었습니다.' 제 여동생이 부모님의 180만 달러 상당의 유산을 탕진했습니다. 그녀는 너무나 쉽게 그렇게 했습니다."
   },
   {
    "s": "TASS",
@@ -148,21 +148,21 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-   "u": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-   "k": "트럼프, 캐나다 자동차 관세 인상: 무역 전쟁이 크게 격화되는 이유"
+   "t": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "u": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+   "k": "요르단강 서안지구에서 이스라엘 정착민의 공격으로 팔레스타인 어린이 2명 부상"
   },
   {
    "s": "Arab News",
    "t": "Iranian media airs AI-generated video depicting assassination of Donald Trump",
    "u": "https://www.arabnews.com/media/iranian-media-airs-ai-generated-video-depicting-assassination-of-donald-trump-3018510",
-   "k": "이란 언론, AI가 생성한 도널드 트럼프 암살 장면 영상 방송"
+   "k": "이란 언론, AI가 생성한 도널드 트럼프 암살 장면 영상 방영"
   },
   {
    "s": "CNA",
-   "t": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-   "u": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
-   "k": "이탈리아 공공 서비스 기업 A2A, AI 지원 사이버 공격으로 고객 데이터 유출됐다고 밝혀"
+   "t": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+   "u": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021",
+   "k": "BYD, 2026년 브라질 4위 자동차 제조업체로 마무리, 시장 점유율 거의 2배 증가"
   },
   {
    "s": "Straits Times",
@@ -180,7 +180,7 @@
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
+   "k": "누가 쿠바 경제를 장악하고 있습니까? 미국 제재 대상인 군사 운영 비즈니스 제국의 내부"
   }
  ]
 }
