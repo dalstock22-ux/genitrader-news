@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:08:08+09:00",
+  "updated": "2027-01-02T03:08:40+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -103,11 +103,25 @@
       "published": "2027-01-01T19:48:43+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "이란, 사우디 등 5개국 외무장관 초청…내주 테헤란 회의 추진",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010153667",
+      "published": "2027-01-01T19:42:34+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010153657",
       "published": "2027-01-01T19:42:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "뉴스로 본 것보다 나았던 2026년(2026 Was Better Than It Sounded) [이번주 WSJ]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701015347i",
+      "published": "2027-01-01T19:19:22+09:00"
     },
     {
       "category": "경제·증시",
@@ -143,6 +157,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010152181",
       "published": "2027-01-01T18:08:04+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152391",
+      "published": "2027-01-01T18:02:16+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152371",
+      "published": "2027-01-01T18:00:50+09:00"
     },
     {
       "category": "경제·증시",
@@ -192,6 +220,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010151731",
       "published": "2027-01-01T17:10:29+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "'북서울 하늘채 시그니프' 1242가구",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010151721",
+      "published": "2027-01-01T17:09:41+09:00"
     },
     {
       "category": "해외시장",
@@ -271,6 +306,13 @@
       "published": "2027-01-01T10:46:00+09:00"
     },
     {
+      "category": "부동산",
+      "title": "\"누구는 10억 벌었다는데\"…벼락거지 된 집주인 '눈물' [아파트 계급사회 上]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122861356",
+      "published": "2027-01-01T10:00:01+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"",
       "source": "연합뉴스",
@@ -283,48 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20270101028100009",
       "published": "2027-01-01T09:48:07+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "\"320㎞ 비행\" vs \"100㎞가 한계\"…'쿠바 드론' 갑론을박",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701014699i",
-      "published": "2027-01-01T09:09:58+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "'해리 포터' 틀었다가 살해 협박까지…美 술집에서 무슨 일이",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010146987",
-      "published": "2027-01-01T08:59:24+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "美 구리 제련소 단 두 곳뿐…트럼프 관세에 12% 급등",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701014655i",
-      "published": "2027-01-01T08:08:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "다카이치 \"적극재정 원년…고물가 대응·경제성장 총력\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701014521i",
-      "published": "2027-01-01T07:37:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[5대 금융회장 전망] ⑥ \"올해도 순익 성장…배당·자사주 소각 확대\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231164400002",
-      "published": "2027-01-01T06:01:07+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[5대 금융회장 전망] ⑤ 생산적 금융 90조 공급…증안펀드 확대엔 신중",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231151800002",
-      "published": "2027-01-01T06:01:05+09:00"
     }
   ]
 }
