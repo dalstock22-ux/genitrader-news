@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:38:36+09:00",
+  "updated": "2027-01-02T04:08:11+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -138,6 +138,20 @@
       "published": "2027-01-01T19:18:29+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "미국 안보를 위협하는 직무유기(A Dangerous Dereliction on U.S. Defenses) [이번주 WSJ]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701015351i",
+      "published": "2027-01-01T19:18:01+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "미국 자본주의의 조용한 호황(America's Quiet Capitalist Boom) [이번주 WSJ]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701015352i",
+      "published": "2027-01-01T19:17:34+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
       "source": "한국경제",
@@ -199,6 +213,20 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010152771",
       "published": "2027-01-01T17:58:15+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152791",
+      "published": "2027-01-01T17:57:57+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "해외건설 수주 5년 만에 최저",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152781",
+      "published": "2027-01-01T17:57:43+09:00"
     },
     {
       "category": "경제·증시",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20270101023953003",
       "published": "2027-01-01T11:54:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101038200073",
-      "published": "2027-01-01T11:50:13+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프, 한국 콕 집어 언급 \"관세를 무기로 막대한 흑자\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010148487",
-      "published": "2027-01-01T11:30:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101032500003",
-      "published": "2027-01-01T11:14:45+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "박홍근 \"다투는 사이 민생 뒷전 안 돼…양극화 완화 집중\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101034200002",
-      "published": "2027-01-01T10:51:39+09:00"
     }
   ]
 }
