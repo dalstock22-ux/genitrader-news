@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:08+09:00",
+ "updated": "2027-01-01T12:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -13,12 +13,6 @@
    "t": "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZldCQjBMQmg1UmIzQjh1eF9MMGk3dVVkQmZvNkNTZFpGY2cwYWg4UmRscnVod1ppeXNkVmFJZlZoRWlFLTlYMnF3c2w4T1B6U016Zm1tUHVidFBzQ04xbm5nZEZGNUpPS256UzVzdzgwcUdtd2NzVTJUTEpuaVRHejFSYXlmWmhiUVE?oc=5",
    "k": "새해 전야에 존 로버츠 대법원장이 침묵을 지킨 대통령을 칭찬했습니다."
-  },
-  {
-   "s": "BBC",
-   "t": "Why has the US banned Chinese cars?",
-   "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-   "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
   },
   {
    "s": "BBC",
@@ -82,15 +76,8 @@
   },
   {
    "s": "Straits Times",
-   "t": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
-   "u": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
-   "k": "M1-StarHub 합병은 케펠에게 '좋은 거래', 비현금 손실은 수익률 하락을 의미하지 않음: CEO"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "New wealth",
-   "u": "https://www.bangkokpost.com/business/general/3380330/new-wealth",
-   "k": "신흥 부유층"
+   "t": "China court declares Evergrande's main property unit bankrupt",
+   "u": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt"
   },
   {
    "s": "Euronews",
@@ -106,9 +93,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "New process for NRIs claiming DTAA tax benefits",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/non-resident-indians-investing-in-india-needs-to-file-amended-form-41-with-trc-in-order-to-claim-beneficial-dtaa-benefits-know-what-changed/articleshow/137172609.cms",
-   "k": "DTAA 세금 혜택을 청구하는 NRI를 위한 새로운 절차"
+   "t": "India stops export of a critical mineral amid crunch",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-stops-export-of-top-grade-baryte-as-reserves-deplete/articleshow/137214300.cms"
   },
   {
    "s": "CNN",
@@ -118,9 +104,9 @@
   },
   {
    "s": "BBC",
-   "t": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "u": "https://www.bbc.co.uk/news/articles/cvj66889373do",
-   "k": "구찌부터 룰루레몬까지: 경영진의 실수로 인해 비즈니스가 타격을 입는 경우"
+   "t": "Why has the US banned Chinese cars?",
+   "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+   "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
   },
   {
    "s": "BBC",
@@ -181,6 +167,18 @@
    "t": "India delays UPI market-share cap, easing path for PhonePe, Google Pay",
    "u": "https://www.channelnewsasia.com/business/india-delays-upi-market-share-cap-easing-path-phonepe-google-pay-6745141",
    "k": "인도, UPI 시장 점유율 상한선 적용 연기... PhonePe, Google Pay에 유리한 환경 조성"
+  },
+  {
+   "s": "Straits Times",
+   "t": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
+   "u": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
+   "k": "M1-StarHub 합병은 케펠에게 '좋은 거래', 비현금 손실은 수익률 하락을 의미하지 않음: CEO"
+  },
+  {
+   "s": "Euronews",
+   "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
+   "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
+   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
   }
  ]
 }
