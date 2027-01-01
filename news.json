@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:02:36+09:00",
+  "updated": "2027-01-01T16:08:20+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,20 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101046000011",
+      "published": "2027-01-01T15:00:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[시간들] '붉은 양'의 해 밝았다…어게인 1967년!",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101045100546",
+      "published": "2027-01-01T14:04:31+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
@@ -311,20 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123139701",
       "published": "2026-12-31T16:42:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "3기 신도시 계양서 첫 입주…교육·교통 인프라는 미비",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123138601",
-      "published": "2026-12-31T16:17:43+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "대장홍대선 계양역 연장…입주민 불편은 불가피",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123138571",
-      "published": "2026-12-31T16:17:08+09:00"
     }
   ]
 }
