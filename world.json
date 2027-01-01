@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:37+09:00",
+ "updated": "2027-01-01T10:07+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5",
    "k": "월스트리트는 방금 2022년 이후 최악의 한 해를 보냈습니다. 하지만 2026년에는 시장에서 승리한 기업이 많았습니다."
-  },
-  {
-   "s": "CNN",
-   "t": "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZldCQjBMQmg1UmIzQjh1eF9MMGk3dVVkQmZvNkNTZFpGY2cwYWg4UmRscnVod1ppeXNkVmFJZlZoRWlFLTlYMnF3c2w4T1B6U016Zm1tUHVidFBzQ04xbm5nZEZGNUpPS256UzVzdzgwcUdtd2NzVTJUTEpuaVRHejFSYXlmWmhiUVE?oc=5",
-   "k": "새해 전야에 존 로버츠 대법원장이 침묵을 지킨 대통령을 칭찬했습니다."
   },
   {
    "s": "BBC",
@@ -64,9 +58,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "Trump signs law targeting Chinese vehicle technology over US security fears",
-   "u": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-   "k": "트럼프 대통령, 미국 안보 우려로 중국 자동차 기술을 겨냥한 법안에 서명"
+   "t": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "u": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "k": "미국, 캐나다산 자동차 관세율 25%에서 35%로 인상"
   },
   {
    "s": "Arab News",
@@ -166,9 +160,9 @@
   },
   {
    "s": "Al Jazeera",
-   "t": "What’s next for the global economy in 2027?",
-   "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-   "k": "2027년 세계 경제의 향후 전망은?"
+   "t": "Trump signs law targeting Chinese vehicle technology over US security fears",
+   "u": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+   "k": "트럼프 대통령, 미국 안보 우려로 중국 자동차 기술을 겨냥한 법안에 서명"
   },
   {
    "s": "Arab News",
@@ -181,6 +175,12 @@
    "t": "India delays UPI market-share cap, easing path for PhonePe, Google Pay",
    "u": "https://www.channelnewsasia.com/business/india-delays-upi-market-share-cap-easing-path-phonepe-google-pay-6745141",
    "k": "인도, UPI 시장 점유율 상한선 적용 연기... PhonePe, Google Pay에 유리한 환경 조성"
+  },
+  {
+   "s": "Straits Times",
+   "t": "AI instils the fear of becoming obsolete among the young",
+   "u": "https://www.straitstimes.com/business/invest/ai-instils-feel-the-fear-of-becoming-obsolete-among-the-young",
+   "k": "AI는 젊은이들에게 시대에 뒤처질 것이라는 두려움을 심어줍니다."
   }
  ]
 }
