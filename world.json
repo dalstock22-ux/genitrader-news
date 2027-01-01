@@ -1,12 +1,7 @@
 {
- "updated": "2027-01-01T16:08+09:00",
+ "updated": "2027-01-01T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
-  {
-   "s": "CNN",
-   "t": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmRCei12dm9DdElNZ3ZtWlJxTmk3cmVhT2tuaWg5dElDTGFHZV9acXllNThfcTdlUzhBYnRlVk51X1ZjeGllVTNkaE9saFpRNGQ3Y2N1bHRaQVhoa3lnbGZrdXQtX3hZYk5Jc1JrbnItQUFfelUwcW5VWE1MRVV1ellDUlNBTmxzLXlzd1d3VQ?oc=5"
-  },
   {
    "s": "CNN",
    "t": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action",
@@ -69,15 +64,15 @@
   },
   {
    "s": "CNA",
-   "t": "'I had to overcome my instincts as a mother': Inside a police crisis negotiator's two-decade journey",
-   "u": "https://www.channelnewsasia.com/singapore/police-crisis-negotiation-unit-training-6741766",
-   "k": "'어머니로서의 본능을 극복해야 했습니다': 경찰 위기 협상가의 20년 여정 속으로"
+   "t": "AI note-taking firm Plaud hit by cybersecurity incident; customer data including recordings and transcripts accessed",
+   "u": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676",
+   "k": "AI 메모 작성 회사 Plaud, 사이버 보안 사고로 피해 입음. 녹음 및 녹취록을 포함한 고객 데이터에 대한 접근 발생"
   },
   {
    "s": "Straits Times",
-   "t": "China court declares Evergrande’s main property unit bankrupt",
-   "u": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-   "k": "중국 법원, 에버그란데의 주요 부동산 부문 파산 선고"
+   "t": "CDL launches luxury apartments in Shanghai’s Xintiandi at average $4,076 psf",
+   "u": "https://www.straitstimes.com/business/cdl-launches-luxury-apartments-in-shanghais-xintiandi-at-average-4076-psf",
+   "k": "CDL, 상하이 신톈디에 평균 평방피트당 4,076달러의 고급 아파트 분양 시작"
   },
   {
    "s": "Bangkok Post",
@@ -94,13 +89,20 @@
   {
    "s": "SCMP",
    "t": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
-   "u": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts"
+   "u": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+   "k": "홍콩, 2027년 금리 인상 전망, 자금 조달 비용 상승 예상: 애널리스트"
   },
   {
    "s": "Economic Times",
    "t": "ICICI Bank restores digital banking services",
    "u": "https://economictimes.indiatimes.com/industry/banking/finance/icici-bank-restores-digital-banking-services-after-technical-glitch-disrupts-access-on-new-years-eve/articleshow/137216579.cms",
    "k": "ICICI 은행, 디지털 뱅킹 서비스 복구"
+  },
+  {
+   "s": "CNN",
+   "t": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd1oyUGd5OE04aFROcmVDTHgwRUF3QWFORGVaY1NBOFVRaHNqYmREZm52TzBzWmh1OFE4WTUzYUJ4MHh6TW45OGVIZDdqdkc5ckRWcF9ZbXZfZXdHZlVYQ2dIUkxlMzlmRi1wcFFLS2RUeHFVWlY5SERfUGc4N2didjF3?oc=5",
+   "k": "노퍽 서던, 2023년 이스트 팔레스타인 열차 탈선 사고와 관련해 오하이오주 및 펜실베이니아주와 합의"
   },
   {
    "s": "CNN",
@@ -164,15 +166,15 @@
   },
   {
    "s": "CNA",
-   "t": "US stocks stumble to end 2026, down for fourth straight day",
-   "u": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-ai-6745316",
-   "k": "미국 주식, 2026년 말까지 하락세, 4일 연속 하락"
+   "t": "'I had to overcome my instincts as a mother': Inside a police crisis negotiator's two-decade journey",
+   "u": "https://www.channelnewsasia.com/singapore/police-crisis-negotiation-unit-training-6741766",
+   "k": "'어머니로서의 본능을 극복해야 했습니다': 경찰 위기 협상가의 20년 여정 속으로"
   },
   {
    "s": "Straits Times",
-   "t": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
-   "u": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
-   "k": "M1-StarHub 합병은 케펠에게 '좋은 거래', 비현금 손실은 수익률 하락을 의미하지 않음: CEO"
+   "t": "China court declares Evergrande’s main property unit bankrupt",
+   "u": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
+   "k": "중국 법원, 에버그란데의 주요 부동산 부문 파산 선고"
   },
   {
    "s": "Bangkok Post",
