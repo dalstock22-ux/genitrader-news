@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-02T02:40+09:00",
+ "updated": "2027-01-02T03:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
-   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다."
+   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다"
   },
   {
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
+   "k": "새로운 가격 상한제가 시행되면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "BBC",
@@ -24,7 +24,7 @@
    "s": "CNBC",
    "t": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕주 RAISE 법에 따라 규제를 받게 됩니다."
+   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕의 RAISE 법에 따라 규제를 받게 됩니다."
   },
   {
    "s": "CNBC",
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-   "u": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-   "k": "AI 용어 사용법: ‘육체적 대리인’, ‘주체적’ 및 새로운 현실에서 살아남기 위한 38가지 용어"
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프, 캐나다산 자동차 및 자동차 부품 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
-   "t": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-   "u": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "k": "'이 기회를 놓치고 싶지 않아요': 저는 85만 달러의 IRA를 상속받았습니다. 저는 5% 금리로 30만 달러의 주택담보대출을 보유하고 있습니다. 이를 상환해야 할까요?"
+   "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "u": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "k": "세금 손실을 위한 매도로 인해 하락하여 매력적으로 보이는 6가지 주식"
   },
   {
    "s": "TASS",
@@ -54,7 +54,7 @@
    "s": "Al Jazeera",
    "t": "Two Palestinian children injured during Israeli settler attack in West Bank",
    "u": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-   "k": "요르단강 서안에서 이스라엘 정착민의 공격으로 팔레스타인 어린이 2명 부상"
+   "k": "요르단강 서안지구에서 이스라엘 정착민의 공격으로 팔레스타인 어린이 2명 부상"
   },
   {
    "s": "Arab News",
@@ -66,19 +66,19 @@
    "s": "CNA",
    "t": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
    "u": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021",
-   "k": "BYD, 2026년 브라질 4위 자동차 제조업체로 마감, 시장 점유율 거의 2배 증가"
+   "k": "BYD, 2026년 브라질 4위 자동차 제조업체로 마무리, 시장 점유율 거의 2배 증가"
   },
   {
    "s": "Straits Times",
    "t": "Retail investors pour $7.7b into Singapore stocks in 2026",
    "u": "https://www.straitstimes.com/business/companies-markets/retail-investors-pour-7-7b-into-singapore-stocks-in-2026",
-   "k": "2026년 소매 투자자, 싱가포르 주식에 77억 달러 투자"
+   "k": "2026년 개인 투자자들이 싱가포르 주식에 77억 달러를 투자할 전망"
   },
   {
    "s": "Bangkok Post",
    "t": "Climate shock and El Niño",
    "u": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
-   "k": "기후 충격과 엘니뇨 현상"
+   "k": "기후 충격과 엘니뇨"
   },
   {
    "s": "Euronews",
@@ -90,7 +90,7 @@
    "s": "SCMP",
    "t": "Police place BYD Electronic executive in custody; firm says not related to business",
    "u": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
-   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 \"사업과 무관\""
+   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 사업과 무관하다고 밝혀"
   },
   {
    "s": "Economic Times",
@@ -130,21 +130,20 @@
   },
   {
    "s": "Guardian",
-   "t": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-   "u": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-   "k": "‘햇살 가득한 토요일’: 이란 전쟁, AI 및 기후 위기로 인해 흐려진 영국인들의 휴가 계획"
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가 급등"
   },
   {
    "s": "MarketWatch",
-   "t": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "u": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "k": "워런 버핏은 부를 키우는 3가지 '마법의 콩'을 발견했습니다. 저는 이 세 가지가 매우 가치 있다고 생각합니다."
+   "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
   },
   {
    "s": "TASS",
    "t": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
    "u": "https://tass.com/economy/2244091",
-   "k": "러시아, 2026년에도 터크스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
+   "k": "러시아, 2026년에도 터키스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
   },
   {
    "s": "Al Jazeera",
@@ -156,7 +155,7 @@
    "s": "Arab News",
    "t": "Iranian media airs AI-generated video depicting assassination of Donald Trump",
    "u": "https://www.arabnews.com/media/iranian-media-airs-ai-generated-video-depicting-assassination-of-donald-trump-3018510",
-   "k": "이란 언론, AI가 생성한 도널드 트럼프 암살 장면 영상 방송"
+   "k": "이란 언론, AI가 생성한 도널드 트럼프 암살 장면 영상 방영"
   },
   {
    "s": "CNA",
@@ -180,7 +179,7 @@
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
+   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
   }
  ]
 }
