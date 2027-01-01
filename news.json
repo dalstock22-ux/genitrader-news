@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:38:06+09:00",
+  "updated": "2027-01-02T06:08:11+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,13 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "주유소 휘발윳값 33주째 하락…경유 10개월만에 1천800원 밑돌아",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101064700003",
+      "published": "2027-01-02T06:00:01+09:00"
+    },
     {
       "category": "해외시장",
       "title": "이스라엘에 美 급유기 도착…이란 공습 임박했나",
@@ -313,18 +320,11 @@
       "published": "2027-01-01T17:44:00+09:00"
     },
     {
-      "category": "경제·증시",
-      "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞",
+      "category": "해외시장",
+      "title": "관세·전쟁으로 시작한 트럼프",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010152331",
-      "published": "2027-01-01T17:43:19+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "작년 1조1931억달러…'수출 4강' 확실시",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010152641",
-      "published": "2027-01-01T17:42:00+09:00"
+      "url": "https://www.hankyung.com/article/2027010152631",
+      "published": "2027-01-01T17:43:35+09:00"
     }
   ]
 }
