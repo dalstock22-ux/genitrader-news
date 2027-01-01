@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:08:11+09:00",
+  "updated": "2027-01-02T04:38:07+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -152,11 +152,25 @@
       "published": "2027-01-01T19:17:34+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "서민을 위한 중앙은행(A Federal Reserve for Main Street) [이번주 WSJ]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701015353i",
+      "published": "2027-01-01T19:17:09+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202701015332i",
       "published": "2027-01-01T19:12:05+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "유럽 새해맞이 폭죽 사고 잇따라…최소 4명 사망",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010153467",
+      "published": "2027-01-01T18:58:12+09:00"
     },
     {
       "category": "경제·증시",
@@ -230,6 +244,20 @@
     },
     {
       "category": "경제·증시",
+      "title": "최태원 \"상득익창의 지혜로 AI 플라이휠 성장 이어가자\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152801",
+      "published": "2027-01-01T17:57:26+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "박정원 \"AI 주도권 확보 위한 투자 지속\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152811",
+      "published": "2027-01-01T17:56:59+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "트럼프 \"미국 내 공장 더 지으면 車 수입관세 10%로 낮춰주겠다\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010152321",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20270101046000011",
       "published": "2027-01-01T15:00:00+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "트럼프의 중국차 판매 금지법 서명에…中 \"매우 악질적\" 보복 예고",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010150267",
-      "published": "2027-01-01T14:15:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[시간들] '붉은 양'의 해 밝았다…어게인 1967년!",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101045100546",
-      "published": "2027-01-01T14:04:31+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "정용진 회장, 트럼프 신년행사 참석…머스크·루비오 등 교류",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101040400030",
-      "published": "2027-01-01T12:59:42+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101023953003",
-      "published": "2027-01-01T11:54:00+09:00"
     }
   ]
 }
