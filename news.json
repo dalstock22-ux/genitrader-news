@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:07:59+09:00",
+  "updated": "2027-01-01T10:07:58+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,34 @@
     ]
   },
   "items": [
+    {
+      "category": "경제·증시",
+      "title": "[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101026600030",
+      "published": "2027-01-01T09:56:51+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101028100009",
+      "published": "2027-01-01T09:48:07+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "\"320㎞ 비행\" vs \"100㎞가 한계\"…'쿠바 드론' 갑론을박",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701014699i",
+      "published": "2027-01-01T09:09:58+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "'해리 포터' 틀었다가 살해 협박까지…美 술집에서 무슨 일이",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010146987",
+      "published": "2027-01-01T08:59:24+09:00"
+    },
     {
       "category": "경제·증시",
       "title": "[5대 금융회장 전망] ⑥ \"올해도 순익 성장…배당·자사주 소각 확대\"",
@@ -297,34 +325,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261231112800002",
       "published": "2026-12-31T15:20:08+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 아파트값 5주째 하락…전세도 98주 만에 상승 멈춰",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612313504i",
-      "published": "2026-12-31T15:18:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "새해 은행 대출 문턱 낮아진다…신한·우리·하나 신용대출 확대(종합2보)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231050052002",
-      "published": "2026-12-31T15:15:35+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "SB건설 'SBarch 공법', 34번째 한강교량 '팔당~창우대교' 적용…특정공법 심의 첫 사례",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612313674i",
-      "published": "2026-12-31T15:00:44+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "대출 규제에 '6억 이하' 아파트로 몰린다더니…'놀라운 결과'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612313617i",
-      "published": "2026-12-31T14:31:51+09:00"
     }
   ]
 }
