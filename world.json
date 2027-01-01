@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:38+09:00",
+ "updated": "2027-01-02T08:57+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -10,9 +10,9 @@
   },
   {
    "s": "CNN",
-   "t": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeENMdlZJT3ZwTWVSM2Uzd2E3LXFxYmxWajJPQURodGREYkF4OFpqWjZKSzVrcWlHUEhnSGd3MVY2OFNwVmlxb241c1lvbk5tMzJhbkZ4NHdaY0hoMHhGaXpBS1kwTU5RVkNlTUtjUlJZTjV4YmFnLVhOUkdSX29FMVJzRXU?oc=5",
-   "k": "콜롬비아 대통령, '마약 테러리스트' 표적 공격으로 29명 사망 또는 부상했다고 밝혀"
+   "t": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taTFxcmRDNEpwdXU4N3h0alhieHlMWHNfQkNOZTR3MXdZdjd4UlYxVnUwT0Z1bllaSXk3NnV3S3VxeXQzaDBLakV0SUtQWWJIem1CNnBVZkVSTlRUS2J3SS0xXzAzcEU1M3c?oc=5",
+   "k": "젯블루 항공기, 포트로더데일 공항에 전방 랜딩 기어 올린 채 착륙"
   },
   {
    "s": "BBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-   "u": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-   "k": "트럼프 대통령이 대규모 군사 공격을 검토하는 가운데 영국, 이란 주재 대사관 직원 철수"
+   "t": "Trump says the U.S. has launched airstrikes against Iran",
+   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
   },
   {
    "s": "Guardian",
@@ -53,7 +53,8 @@
   {
    "s": "Al Jazeera",
    "t": "Did Iran supply Cuba with drones? What we know about US claims",
-   "u": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
+   "u": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "k": "이란이 쿠바에 드론을 공급했는가? 미국의 주장에 대해 우리가 알고 있는 것"
   },
   {
    "s": "Arab News",
@@ -76,7 +77,8 @@
   {
    "s": "Bangkok Post",
    "t": "The rise of the machines in 2027",
-   "u": "https://www.bangkokpost.com/business/general/3380579/the-rise-of-the-machines-in-2027"
+   "u": "https://www.bangkokpost.com/business/general/3380579/the-rise-of-the-machines-in-2027",
+   "k": "2027년 기계의 부상"
   },
   {
    "s": "Euronews",
@@ -99,7 +101,8 @@
   {
    "s": "CNN",
    "t": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYW5Kb3FtTFVEM3Q2MkRSazZZWVA5TU52N0NHdUhkOV9sTnctYlZSaWM1SGQwY3JpUXIwWHRhdEpvb2NWa1l2VXFocDZUSDhhVkxobHp0a1lYUkhOUjlSenpHdmswOXNqNjBZV1pqLVp5SE9mU2dsVFlTb0RscU44LWhvZ1Y1RlNkSVVaa19Jd3Uyak9UeG5Fb2NoZ0Eyd0w5dXZWMGdTeFpnZw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYW5Kb3FtTFVEM3Q2MkRSazZZWVA5TU52N0NHdUhkOV9sTnctYlZSaWM1SGQwY3JpUXIwWHRhdEpvb2NWa1l2VXFocDZUSDhhVkxobHp0a1lYUkhOUjlSenpHdmswOXNqNjBZV1pqLVp5SE9mU2dsVFlTb0RscU44LWhvZ1Y1RlNkSVVaa19Jd3Uyak9UeG5Fb2NoZ0Eyd0w5dXZWMGdTeFpnZw?oc=5",
+   "k": "앤디 코헨과 앤더슨 쿠퍼와 함께 새해 맞이하기"
   },
   {
    "s": "BBC",
