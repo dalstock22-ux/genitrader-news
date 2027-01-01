@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-01T18:38+09:00",
+ "updated": "2027-01-01T18:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
-   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다"
+   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다."
   },
   {
    "s": "BBC",
    "t": "Energy bills rise for millions as higher prices kick in",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "새로운 가격 상한제가 시행되면서 수백만 명의 에너지 요금이 인상됩니다."
+   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
   },
   {
    "s": "BBC",
@@ -34,15 +34,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "k": "트럼프, 캐나다산 자동차 및 자동차 부품 관세를 35%로 인상하며 무역 전쟁 재점화"
+   "t": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+   "u": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+   "k": "공중전화의 종말? BT, 영국 내 공중전화 1만 대 모두 요금 폐지 예정"
   },
   {
    "s": "MarketWatch",
    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
+   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
   },
   {
    "s": "Moscow Times",
@@ -72,7 +72,7 @@
    "s": "CNA",
    "t": "AI note-taking firm Plaud hit by cybersecurity incident; user data including recordings and transcripts accessed",
    "u": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676",
-   "k": "AI 메모 작성 회사 Plaud, 사이버 보안 사고로 피해 입음. 녹음 및 녹취록을 포함한 고객 데이터에 대한 접근 발생"
+   "k": "AI 메모 작성 회사 Plaud, 사이버 보안 사고로 피해 입음. 녹음 및 녹취록을 포함한 사용자 데이터에 대한 접근 발생"
   },
   {
    "s": "Straits Times",
@@ -84,7 +84,7 @@
    "s": "Bangkok Post",
    "t": "Climate shock and El Niño",
    "u": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
-   "k": "기후 충격과 엘니뇨"
+   "k": "기후 충격과 엘니뇨 현상"
   },
   {
    "s": "Euronews",
@@ -96,7 +96,7 @@
    "s": "SCMP",
    "t": "Police place BYD Electronic executive in custody; firm says not related to business",
    "u": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
-   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 사업과 무관하다고 밝혀"
+   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 \"사업과 무관\""
   },
   {
    "s": "Economic Times",
@@ -136,15 +136,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가 급등"
+   "t": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+   "u": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
+   "k": "트럼프 대통령, 2025년 워싱턴 D.C.에서 발생한 치명적인 공중 충돌 사고를 계기로 항공 안전 관련 법안에 서명"
   },
   {
    "s": "MarketWatch",
    "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
    "u": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "k": "동료들과 비교했을 때 재정적으로 어느 정도의 수준에 있나요? 저희가 가장 많이 읽힌 돈 관련 기사들이 그 질문과 2027년에 던져볼 만한 9가지 질문에 답해드립니다."
+   "k": "동료들과 비교했을 때 재정적으로 어떤가요? 저희가 가장 많이 읽힌 돈 관련 기사에서 이 질문과 2027년에 던져볼 만한 9가지 질문에 대한 답을 확인해 보세요."
   },
   {
    "s": "TASS",
@@ -156,7 +156,7 @@
    "s": "Al Jazeera",
    "t": "Trump announces 15 percent tariff on copper imports to US",
    "u": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-   "k": "트럼프 대통령, 미국으로의 구리 수입에 15% 관세 부과 발표"
+   "k": "트럼프 대통령, 미국으로 수입되는 구리에 15% 관세 부과 발표"
   },
   {
    "s": "CNA",
@@ -180,7 +180,7 @@
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
+   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
   }
  ]
 }
