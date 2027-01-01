@@ -1,18 +1,24 @@
 {
- "updated": "2027-01-01T20:40+09:00",
+ "updated": "2027-01-01T21:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
-   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다."
+   "t": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYW5Kb3FtTFVEM3Q2MkRSazZZWVA5TU52N0NHdUhkOV9sTnctYlZSaWM1SGQwY3JpUXIwWHRhdEpvb2NWa1l2VXFocDZUSDhhVkxobHp0a1lYUkhOUjlSenpHdmswOXNqNjBZV1pqLVp5SE9mU2dsVFlTb0RscU44LWhvZ1Y1RlNkSVVaa19Jd3Uyak9UeG5Fb2NoZ0Eyd0w5dXZWMGdTeFpnZw?oc=5",
+   "k": "앤디 코헨과 앤더슨 쿠퍼와 함께 새해 맞이하기"
+  },
+  {
+   "s": "CNN",
+   "t": "Fake shopping sites may curb impulse buying. Would they work for you?",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VR3BqaDdFX1JONU5KXzFEbzlIWFBhSkZpTXNuQ1JpSzN1SDA0RVVGNElIZ3p6cFVqempPSkoxN0szQVRWQ0ZLdUVJUUtsUzBNeERkUVhCbXpMZzczWnRYVEltdVFLS01LRmMyZkFVd29ZbWRMdVdzOTJqSHdwQQ?oc=5",
+   "k": "가짜 쇼핑 사이트는 충동 구매를 억제할 수 있습니다. 이런 사이트가 여러분에게 효과가 있을까요?"
   },
   {
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
+   "k": "새로운 가격 상한제가 시행되면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "BBC",
@@ -34,15 +40,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-   "u": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
-   "k": "대법원 판결에 따르면, 핌리코 플럼버스는 기술자를 근로자로 분류하지 않기 위해 편법을 사용했습니다."
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프, 캐나다산 자동차 및 자동차 부품 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
    "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "k": "2026년 가장 인기 있는 Moneyist 칼럼은 월마트에서 일하는 70대 남성의 이야기였습니다."
+   "k": "올해 가장 인기 있는 Moneyist 편지는 70대 월마트 직원이 보낸 것이었습니다."
   },
   {
    "s": "Moscow Times",
@@ -54,7 +60,7 @@
    "s": "TASS",
    "t": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
    "u": "https://tass.com/economy/2244091",
-   "k": "러시아, 2026년에도 터크스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
+   "k": "러시아, 2026년에도 터키스트림을 통한 유럽 가스 수출량 사상 최고치 유지"
   },
   {
    "s": "Al Jazeera",
@@ -70,9 +76,9 @@
   },
   {
    "s": "CNA",
-   "t": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-   "u": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791",
-   "k": "뉴욕의 AI 안전법이 시행되면서 개발자는 72시간 이내에 중대한 사고를 신고해야 합니다."
+   "t": "Binance Wallet suspends crypto relay services after security incident",
+   "u": "https://www.channelnewsasia.com/business/binance-wallet-suspends-crypto-relay-services-after-security-incident-6745831",
+   "k": "바이낸스 월렛, 보안 사고 이후 암호화폐 릴레이 서비스 중단"
   },
   {
    "s": "Straits Times",
@@ -84,7 +90,7 @@
    "s": "Bangkok Post",
    "t": "Climate shock and El Niño",
    "u": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
-   "k": "기후 충격과 엘니뇨 현상"
+   "k": "기후 충격과 엘니뇨"
   },
   {
    "s": "Euronews",
@@ -96,19 +102,25 @@
    "s": "SCMP",
    "t": "Police place BYD Electronic executive in custody; firm says not related to business",
    "u": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
-   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 \"사업과 무관\""
+   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 사업과 무관하다고 밝혀"
   },
   {
    "s": "Economic Times",
    "t": "Bank of Maharashtra fraud: Cops find China link",
    "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-fraud-woman-allegedly-shared-account-details-with-chinese-contacts-for-crypto/articleshow/137221622.cms",
-   "k": "마하라슈트라 은행 사기 사건: 경찰이 중국과의 연관성 발견"
+   "k": "마하라슈트라 은행 사기 사건: 경찰, 중국과의 연관성 발견"
   },
   {
    "s": "CNN",
-   "t": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
-   "k": "트럼프 대통령, 군사 행동 재개 검토하며 이란의 '잘못된 행동'에 대해 경고"
+   "t": "Anderson and Andy talk with singer-songwriter Benson Boone",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFMyUU5QWnZ2US1kYkNUWjg5Zm1mYmZFZWlXN0ZFaTdpcmkxMUtsTVZwNkpCOHRfZTJtbFlZODk1U2NpOUo3Z2VqU3l6aG5sNHFXNmVRbEtTZGVtYWhCb1E3bHBXOWl2cjhfZVhENDlCV2NMSW1INXY5WGJBTUZuejBiT0U?oc=5",
+   "k": "앤더슨과 앤디가 싱어송라이터 벤슨 분(Benson Boone)과 대화합니다"
+  },
+  {
+   "s": "CNN",
+   "t": "Trump declines to rule out sending troops into Cuba",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ULXJhemc4S2lZenpFRjBNaG84eVF1UTY5LW5DeC05Uld3QzZlLWJvSy0yMzZ4UkIwbTRSdFctaWRhRkJDdTN1SGkyMm9iRnI2Y1owVWhsaTNrbDlwcUZadGNvaUp3TkZwN2FxWFdfSFFiUQ?oc=5",
+   "k": "트럼프 대통령, 쿠바에 미군 파병 가능성 배제하지 않아"
   },
   {
    "s": "BBC",
@@ -130,15 +142,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
-   "u": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
-   "k": "에너지 요금 폭등 및 저축세 변경: 2027년 초 영국 가구를 위한 주요 날짜"
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가 급등"
   },
   {
    "s": "MarketWatch",
    "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
    "u": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "k": "동료들과 비교했을 때 재정적으로 어떤가요? 저희가 가장 많이 읽힌 돈 관련 기사에서 이 질문과 2027년에 던져볼 만한 9가지 질문에 대한 답을 확인해 보세요."
+   "k": "동료들과 비교했을 때 재정적으로 어느 정도의 수준에 있나요? 저희가 가장 많이 읽힌 돈 관련 기사들이 그 질문과 2027년에 던져볼 만한 9가지 질문에 답해드립니다."
   },
   {
    "s": "TASS",
@@ -147,16 +159,10 @@
    "k": "키르기스스탄, 유라시아경제연합(EAEU) 의장국 수임"
   },
   {
-   "s": "Al Jazeera",
-   "t": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-   "k": "AI 관련 일자리 감소에 대한 우려가 커지는 가운데 테슬라가 휴머노이드를 선보이다"
-  },
-  {
    "s": "CNA",
-   "t": "BYD sells 4.6 million vehicles in 2026 as growth stays flat",
-   "u": "https://www.channelnewsasia.com/business/byd-sells-46-million-vehicles-in-2026-growth-stays-flat-6745746",
-   "k": "BYD, 2026년 차량 460만 대 판매... 성장률은 정체"
+   "t": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "u": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791",
+   "k": "뉴욕의 AI 안전법이 시행되면서 개발자는 72시간 이내에 중대한 사고를 신고해야 합니다."
   },
   {
    "s": "Straits Times",
@@ -174,13 +180,7 @@
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
-  },
-  {
-   "s": "SCMP",
-   "t": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
-   "u": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
-   "k": "홍콩, 2027년 금리 인상 추가 전망, 자금 조달 비용 상승 예상: 애널리스트"
+   "k": "누가 쿠바 경제를 통제하고 있나요? 미국 제재를 받는 군부 운영 비즈니스 제국의 내부"
   }
  ]
 }
