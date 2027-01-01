@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:40:37+09:00",
+  "updated": "2027-01-01T12:02:36+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "경제·증시",
+      "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101023953003",
+      "published": "2027-01-01T11:54:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "트럼프, 한국 콕 집어 언급 \"관세를 무기로 막대한 흑자\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010148487",
+      "published": "2027-01-01T11:30:00+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "홍지선 장관 \"공공기관 2차 이전·주택 공급 속도전…민간 공급도 촉진\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701014858i",
+      "published": "2027-01-01T10:46:00+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20270101026600030",
@@ -80,6 +101,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202701014655i",
       "published": "2027-01-01T08:08:00+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "다카이치 \"적극재정 원년…고물가 대응·경제성장 총력\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701014521i",
+      "published": "2027-01-01T07:37:00+09:00"
     },
     {
       "category": "경제·증시",
@@ -278,6 +306,13 @@
       "published": "2026-12-31T16:46:54+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "1200원 안착 vs 1500원 돌파…원·달러 환율 '엇갈린 전망'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026123139701",
+      "published": "2026-12-31T16:42:00+09:00"
+    },
+    {
       "category": "부동산",
       "title": "3기 신도시 계양서 첫 입주…교육·교통 인프라는 미비",
       "source": "한국경제",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026123138571",
       "published": "2026-12-31T16:17:08+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "용산역 옆에 1400가구 짓는다더니…'4년이나 더?' 한숨",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123138541",
-      "published": "2026-12-31T16:16:01+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "서울 집값 5주째↓…전세가 상승 멈춰",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123138501",
-      "published": "2026-12-31T16:16:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "지방 미분양 5.2만가구…1년8개월來 최대",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123138551",
-      "published": "2026-12-31T16:16:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "분양가 25%만 내고 입주…고양창릉 지분형 284가구",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123138561",
-      "published": "2026-12-31T16:15:30+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "AI 투자에 美 , 2%대 성장 유지",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026123127861",
-      "published": "2026-12-31T15:25:15+09:00"
     }
   ]
 }
