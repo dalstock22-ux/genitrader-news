@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:38:07+09:00",
+  "updated": "2027-01-02T05:08:09+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -208,11 +208,25 @@
       "published": "2027-01-01T18:02:16+09:00"
     },
     {
+      "category": "해외시장",
+      "title": "눈 하나로 먹고살던 마을인데 '초비상'…일본에 닥친 위기",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152381",
+      "published": "2027-01-01T18:00:58+09:00"
+    },
+    {
       "category": "경제·증시",
       "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010152371",
       "published": "2027-01-01T18:00:50+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "글로벌 국부펀드, 中 투자 4배 늘렸다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152361",
+      "published": "2027-01-01T18:00:27+09:00"
     },
     {
       "category": "경제·증시",
@@ -258,6 +272,20 @@
     },
     {
       "category": "경제·증시",
+      "title": "올해 전기차 사면 최대 193만원 더내야",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152821",
+      "published": "2027-01-01T17:56:37+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "행동주의 펀드 주총 반대율, 국민연금보다 낮았다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152221",
+      "published": "2027-01-01T17:56:03+09:00"
+    },
+    {
+      "category": "경제·증시",
       "title": "트럼프 \"미국 내 공장 더 지으면 車 수입관세 10%로 낮춰주겠다\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010152321",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010151711",
       "published": "2027-01-01T17:10:49+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "건설사 로비에 웬 자작나무?…KCC건설의 색다른 실험",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010151731",
-      "published": "2027-01-01T17:10:29+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "'북서울 하늘채 시그니프' 1242가구",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010151721",
-      "published": "2027-01-01T17:09:41+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "서학개미 4조원 담은 마이크론, 9거래일 새 21% 급락…월가선 \"두 배 뛴다\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701015109i",
-      "published": "2027-01-01T15:57:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101046000011",
-      "published": "2027-01-01T15:00:00+09:00"
     }
   ]
 }
