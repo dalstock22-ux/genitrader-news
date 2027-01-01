@@ -1,7 +1,12 @@
 {
- "updated": "2027-01-01T15:08+09:00",
+ "updated": "2027-01-01T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
+  {
+   "s": "CNN",
+   "t": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmRCei12dm9DdElNZ3ZtWlJxTmk3cmVhT2tuaWg5dElDTGFHZV9acXllNThfcTdlUzhBYnRlVk51X1ZjeGllVTNkaE9saFpRNGQ3Y2N1bHRaQVhoa3lnbGZrdXQtX3hZYk5Jc1JrbnItQUFfelUwcW5VWE1MRVV1ellDUlNBTmxzLXlzd1d3VQ?oc=5"
+  },
   {
    "s": "CNN",
    "t": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action",
@@ -88,21 +93,14 @@
   },
   {
    "s": "SCMP",
-   "t": "What’s the next step for Hong Kong as it grows into an offshore yuan hub?",
-   "u": "https://www.scmp.com/business/banking-finance/article/3380020/whats-next-step-hong-kong-it-grows-offshore-yuan-hub",
-   "k": "홍콩이 역외 위안화 허브로 성장함에 따라 다음 단계는 무엇인가요?"
+   "t": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
+   "u": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts"
   },
   {
    "s": "Economic Times",
    "t": "ICICI Bank restores digital banking services",
    "u": "https://economictimes.indiatimes.com/industry/banking/finance/icici-bank-restores-digital-banking-services-after-technical-glitch-disrupts-access-on-new-years-eve/articleshow/137216579.cms",
    "k": "ICICI 은행, 디지털 뱅킹 서비스 복구"
-  },
-  {
-   "s": "CNN",
-   "t": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd1oyUGd5OE04aFROcmVDTHgwRUF3QWFORGVaY1NBOFVRaHNqYmREZm52TzBzWmh1OFE4WTUzYUJ4MHh6TW45OGVIZDdqdkc5ckRWcF9ZbXZfZXdHZlVYQ2dIUkxlMzlmRi1wcFFLS2RUeHFVWlY5SERfUGc4N2didjF3?oc=5",
-   "k": "노퍽 서던, 2023년 이스트 팔레스타인 열차 탈선 사고와 관련해 오하이오주 및 펜실베이니아주와 합의"
   },
   {
    "s": "CNN",
