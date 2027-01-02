@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:08+09:00",
+ "updated": "2027-01-02T14:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -7,12 +7,6 @@
    "t": "Sirens heard in Tel Aviv after wave of Iran explosions",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWhfdjVYd0E3YTJQRGJPUjVwbmhBbDE4SEZySU42Wk1DcklfMUZHYUhwZUNwUkZwNUdZYmszWDJsSERRY3VReE9IMWlvN2g2MkFGcWtneTdoY1hTclFFdldBM3E4TkxEa2xweFlpWEQ3b295b2UxbW9GNDFIeE02MExHM0hFaWk2?oc=5",
    "k": "이란에서 폭발이 잇따른 후 텔아비브에서 사이렌 소리 들려"
-  },
-  {
-   "s": "CNN",
-   "t": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
-   "k": "정보 소식통에 따르면, 이란이 화학무기를 개발하고 있으며 이를 미국 내 목표물에 사용하고자 하지만, 정보에 따르면 임박한 위협은 없는 것으로 나타났습니다."
   },
   {
    "s": "BBC",
@@ -88,15 +82,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "PNB, Bank of India increase lending rates from Jan 1",
-   "u": "https://economictimes.indiatimes.com/wealth/borrow/pnb-bank-of-india-increase-lending-rates-from-january-1-2027-check-latest-loan-rates-from-new-year/articleshow/137226721.cms",
-   "k": "PNB, 인도은행, 1월 1일부터 대출 금리 인상"
+   "t": "Gold rates today: Check prices across brands",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-january-2-2027-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137226698.cms",
+   "k": "오늘의 금 시세: 브랜드별 가격 확인"
   },
   {
    "s": "CNN",
    "t": "Source: US and Israel launch major strikes against Iran",
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUQ5RGNDNDN3aHAyS01VZC1hM3RvRTV4M2YxSkxqTmU5cU5sOUxBcV9iY2ZmX1VNVkdQcnhlMUF3M0hxOEFTcWpVSV9NRHY2a3p1VGNtLUF6N1pEd0s2NUkyZUZMcHFGUDdEUUpXVDdLTW5ZeE41clA3dUdmd0wwTElJOA?oc=5",
    "k": "출처: 미국과 이스라엘, 이란에 대한 대규모 공습 개시"
+  },
+  {
+   "s": "CNN",
+   "t": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jck1kVk5tREF0eF9Fa1FYcXVoWWVsa0VWNDRpWUVzakJIM0trb3JoQmVHcTlUWEF1dl9DMlJHUTdRMkpRRWlscXYwaHpRMHlobXlKSEI1NUhFTTFkVGhKY3F3eHF4aWhyVVhaMGJZWQ?oc=5",
+   "k": "젯블루 항공편이 포트로더데일 공항에 전방 랜딩 기어 없이 착륙한 후 승객 여러 명이 부상을 입었습니다."
   },
   {
    "s": "BBC",
@@ -160,27 +160,27 @@
   },
   {
    "s": "Economic Times",
-   "t": "Are banks open or closed today, January 2, 2027?",
-   "u": "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-are-banks-open-or-closed-today-january-2-2027/articleshow/137226360.cms",
-   "k": "오늘(2027년 1월 2일) 은행은 영업을 하나요, 아니면 휴무인가요?"
+   "t": "PNB, Bank of India increase lending rates from Jan 1",
+   "u": "https://economictimes.indiatimes.com/wealth/borrow/pnb-bank-of-india-increase-lending-rates-from-january-1-2027-check-latest-loan-rates-from-new-year/articleshow/137226721.cms",
+   "k": "PNB, 인도은행, 1월 1일부터 대출 금리 인상"
   },
   {
    "s": "CNN",
-   "t": "Los Angeles braces for more extreme weather",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONXg4am1BZnpxdzFOelJwc2tDbFpTcy0tZ3czeXF4Y3FCS2I4dXdkZVBiQnlzYXVrS3lSMWY5UjJ6cUdUVDA3Umd3UXRaV1U0TXlkODZOYnZza3pTQzRNQi1rdXNLOXA2LXUtZXVSQkoyZkhoZTkzYUFSbGVHUzhpTzR5N3RaQU1YUlROUlBnZ3FIb1kweVB1MWsxaw?oc=5",
-   "k": "더욱 극심한 기상 이변에 대비하는 로스앤젤레스"
+   "t": "Cuban officials display damaged military facility after US strikes",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kRHFsT3huNHROQUZkOVZuZ0VGZUZkTnRKbEhCd25EdC02RTlQYVJZVWRlY3J5SC1WSHRCZ1VfVWNIZ2k5dDVGTno5aDlaWHRvN0ZQbXpzZlBDZGdka0hRbWg4MmlzU1cweTJzR1h3?oc=5",
+   "k": "미국 공습 후 피해를 입은 군사 시설을 공개하는 쿠바 당국자들"
+  },
+  {
+   "s": "CNN",
+   "t": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
+   "k": "최전선 공격에도 불구하고 이틀간의 러시아-우크라이나 휴전이 대부분 유지됨"
   },
   {
    "s": "BBC",
    "t": "Why has the US banned Chinese cars?",
    "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
    "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
-  },
-  {
-   "s": "BBC",
-   "t": "Trump signs legislation to ban Chinese cars from US market",
-   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-   "k": "트럼프, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
   }
  ]
 }
