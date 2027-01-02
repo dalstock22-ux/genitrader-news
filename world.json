@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:08+09:00",
+ "updated": "2027-01-02T18:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
+   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
   },
   {
    "s": "Guardian",
@@ -100,9 +100,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
+   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
   },
   {
    "s": "Guardian",
