@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T18:11:23+09:00",
+  "updated": "2027-01-02T21:08:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -46,6 +46,41 @@
     ]
   },
   "items": [
+    {
+      "category": "해외시장",
+      "title": "[속보] \"이란서 최소 60명 사망\"…美 공습에 인명피해 속출",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010261317",
+      "published": "2027-01-02T20:46:04+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "[속보] 이란 \"전 핵협상 대표 사망\"…고위급 2명 숨졌다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010261307",
+      "published": "2027-01-02T20:33:43+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "\"설탕 빼고 단백질 넣고\"…사탕·젤리가 달라졌다 [류은혁의 유통기한]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701014840i",
+      "published": "2027-01-02T20:00:02+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270102067100002",
+      "published": "2027-01-02T19:03:22+09:00"
+    },
+    {
+      "category": "부동산",
+      "title": "\"2년 전엔 이사 꿈꿨는데\"…갈아타기 사다리 끊긴 수도권 [아파트 계급사회 下]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122994376",
+      "published": "2027-01-02T18:30:03+09:00"
+    },
     {
       "category": "해외시장",
       "title": "'쿠바 공습' 이후 이란 재폭격…트럼프, 10일 전부터 계획했다",
@@ -290,41 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010153467",
       "published": "2027-01-01T18:58:12+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010153167",
-      "published": "2027-01-01T18:26:39+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "경제 공부도 습관처럼…새해 '더 루틴'이 찾아옵니다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612314130i",
-      "published": "2027-01-01T18:12:09+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "내 집 마련 적기…\"빠를수록 좋다\" \"하반기\" 팽팽",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010152181",
-      "published": "2027-01-01T18:08:00+09:00"
-    },
-    {
-      "category": "부동산",
-      "title": "\"이재명 정부 부동산 정책 100점 만점에 41점\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010152171",
-      "published": "2027-01-01T18:08:00+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010152391",
-      "published": "2027-01-01T18:02:16+09:00"
     }
   ]
 }
