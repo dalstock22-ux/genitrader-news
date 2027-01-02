@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-02T21:38+09:00",
+ "updated": "2027-01-02T21:40+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "The blue tsunami is arriving in DC. America’s affordability problems won’t break easily",
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLcnRaSHllaTktVzgzY2pJYVRYUks1ZWNSVG8xV3hLVW9sWTcxc1pMNzZFd3ZfVHR0UVdGZ0VLUlhMSm1yNWtzcHFIYlRLN01pVHF5endPNldMSVhPbV9ZYzBnQWFXRFI5c1l4b0dhdw?oc=5",
-   "k": "'블루 쓰나미'가 워싱턴 D.C.에 상륙하고 있습니다. 미국의 경제적 부담 문제, 쉽게 해결되지 않을 것"
+   "k": "'푸른 쓰나미'가 워싱턴 D.C.에 상륙하고 있습니다. 미국의 경제적 부담 문제, 쉽게 해결되지 않을 것"
   },
   {
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
+   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
   },
   {
    "s": "CNBC",
@@ -22,15 +22,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
+   "t": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+   "u": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+   "k": "이런 경제 상황에서 커피숍을 연다고요? 일부 미국 소상공인들은 '상황이 전혀 나쁘지 않다'고 말합니다."
   },
   {
    "s": "MarketWatch",
    "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
    "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
+   "k": "미국과 이스라엘이 이란에 대한 새로운 공격을 개시하면서 해상 거래에서 유가가 급등하고 비트코인은 하락했습니다."
   },
   {
    "s": "TASS",
@@ -60,7 +60,7 @@
    "s": "Bangkok Post",
    "t": "Oil price spike feared as US-Iran conflict resumes",
    "u": "https://www.bangkokpost.com/business/general/3380639/oil-price-spike-feared-as-usiran-conflict-resumes",
-   "k": "미국-이란 갈등 재개로 유가 급등 우려"
+   "k": "미국과 이란의 갈등이 재개되면서 유가 급등 우려"
   },
   {
    "s": "Euronews",
@@ -106,9 +106,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
+   "t": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+   "u": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+   "k": "'일생일대의 기회': 영국의 비행 택시 선구자는 과대 광고에 부응할 수 있을까요?"
   },
   {
    "s": "MarketWatch",
@@ -150,25 +150,25 @@
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 장악하고 있습니까? 미국 제재 대상인 군사 운영 비즈니스 제국의 내부"
+   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
   },
   {
    "s": "SCMP",
    "t": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
    "u": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
-   "k": "긴장 고조로 '전망 뒤집힘': 이란에 대한 미국의 새로운 공격 이후 유가는 급등하고 비트코인은 급락"
+   "k": "긴장 고조로 '전망 뒤집힘': 이란에 대한 미국의 새로운 공습 이후 유가는 급등하고 비트코인은 급락"
   },
   {
    "s": "Economic Times",
-   "t": "Mumbai couple leave Canada jobs for Himachal life",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/mumbai-couple-quit-six-figure-jobs-in-canada-and-move-to-himachal-village-spend-rs-10-lakh-on-homestay-bring-monthly-expenses-down-from-rs-4-lakh-to-rs-40000/articleshow/137239581.cms",
-   "k": "뭄바이 출신 부부가 캐나다 직장을 그만두고 히마찰 프라데시에서 생활하기로 결정"
+   "t": "Iran to shut oil tap in the Gulf after US strikes",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/iran-bans-oil-tankers-from-docking-at-gulf-and-sea-of-oman-terminals-crude-price-today-trump-attacks-tehran/articleshow/137240242.cms",
+   "k": "이란, 미국 공습 후 걸프 지역 석유 공급 중단"
   },
   {
    "s": "CNN",
    "t": "Sirens heard in Tel Aviv after wave of Iran explosions",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWhfdjVYd0E3YTJQRGJPUjVwbmhBbDE4SEZySU42Wk1DcklfMUZHYUhwZUNwUkZwNUdZYmszWDJsSERRY3VReE9IMWlvN2g2MkFGcWtneTdoY1hTclFFdldBM3E4TkxEa2xweFlpWEQ3b295b2UxbW9GNDFIeE02MExHM0hFaWk2?oc=5",
-   "k": "이란에서 폭발이 잇따른 후 텔아비브에서 사이렌 소리 들려"
+   "k": "이란에서 폭발이 잇따른 후 텔아비브에서 사이렌 소리가 들림"
   },
   {
    "s": "BBC",
@@ -180,7 +180,7 @@
    "s": "CNBC",
    "t": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
    "u": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
-   "k": "분석가들은 이란에 대한 미국의 새로운 공습 속에서 유가가 다시 100달러를 돌파할 수 있다고 말합니다."
+   "k": "분석가들은 이란에 대한 미국의 새로운 공격으로 인해 유가가 다시 100달러를 돌파할 수 있다고 말합니다."
   }
  ]
 }
