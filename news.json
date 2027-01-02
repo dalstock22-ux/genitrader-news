@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T21:08:06+09:00",
+  "updated": "2027-01-03T01:08:13+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,27 @@
   "items": [
     {
       "category": "해외시장",
+      "title": "다카이치, 美 이란 재공격에 “미국도 국제법 존중해야”",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701026165i",
+      "published": "2027-01-02T22:47:26+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "최고지도자 사망해도 문제없다?…이란이 숨긴 '플랜B' 정체",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701026157i",
+      "published": "2027-01-02T22:42:38+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "VIP 레스토랑 향한 이재용 회장…새해 첫 주말 일정은?",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010261547",
+      "published": "2027-01-02T22:03:51+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "[속보] \"이란서 최소 60명 사망\"…美 공습에 인명피해 속출",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010261317",
@@ -73,6 +94,13 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20270102067100002",
       "published": "2027-01-02T19:03:22+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "중소기업중앙회장 선거 후보자 6명 등록...선거전 본격화",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701026068i",
+      "published": "2027-01-02T18:37:22+09:00"
     },
     {
       "category": "부동산",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202701015351i",
       "published": "2027-01-01T19:18:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "미국 자본주의의 조용한 호황(America's Quiet Capitalist Boom) [이번주 WSJ]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701015352i",
-      "published": "2027-01-01T19:17:34+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "서민을 위한 중앙은행(A Federal Reserve for Main Street) [이번주 WSJ]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701015353i",
-      "published": "2027-01-01T19:17:09+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701015332i",
-      "published": "2027-01-01T19:12:05+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "유럽 새해맞이 폭죽 사고 잇따라…최소 4명 사망",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010153467",
-      "published": "2027-01-01T18:58:12+09:00"
     }
   ]
 }
