@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T20:08+09:00",
+ "updated": "2027-01-02T20:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
+   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
   },
   {
    "s": "Guardian",
@@ -33,6 +33,11 @@
    "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
   },
   {
+   "s": "TASS",
+   "t": "Dana Gas suspends gas production in Iraq",
+   "u": "https://tass.com/economy/2244363"
+  },
+  {
    "s": "Arab News",
    "t": "PIF investments set to play growing role in Saudi Arabia’s non-oil economy in 2027",
    "u": "https://www.arabnews.com/business/pif-investments-set-to-play-growing-role-in-saudi-arabias-non-oil-economy-in-2027-3018138",
@@ -40,9 +45,8 @@
   },
   {
    "s": "CNA",
-   "t": "South Korea expects limited immediate energy supply impact from Iran war",
-   "u": "https://www.channelnewsasia.com/business/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-6746611",
-   "k": "한국, 이란 전쟁으로 인한 즉각적인 에너지 공급 영향은 제한적일 것으로 예상"
+   "t": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "u": "https://www.channelnewsasia.com/world/us-attacks-iran-oil-prices-pressure-6746456"
   },
   {
    "s": "Straits Times",
@@ -94,9 +98,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
+   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
   },
   {
    "s": "Guardian",
@@ -112,9 +116,9 @@
   },
   {
    "s": "CNA",
-   "t": "'We are victims': Vendors at iconic Kuala Lumpur market rue slow business amid redevelopment woes",
-   "u": "https://www.channelnewsasia.com/asia/malaysia-kl-chow-kit-market-raja-bot-redevelopment-6741211",
-   "k": "'우리는 피해자입니다': 재개발 문제로 인해 사업이 부진한 가운데 쿠알라룸푸르의 상징적인 시장의 상인들이 한탄하고 있습니다."
+   "t": "South Korea expects limited immediate energy supply impact from Iran war",
+   "u": "https://www.channelnewsasia.com/business/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-6746611",
+   "k": "한국, 이란 전쟁으로 인한 즉각적인 에너지 공급 영향은 제한적일 것으로 예상"
   },
   {
    "s": "Straits Times",
@@ -175,12 +179,6 @@
    "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
    "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
    "k": "'8년 동안의 고통이었습니다.' 제 여동생이 부모님의 180만 달러 상당의 유산을 탕진했습니다. 그녀는 너무나 쉽게 그렇게 했습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "China court declares Evergrande’s main property unit bankrupt",
-   "u": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-   "k": "중국 법원, 에버그란데의 주요 부동산 사업부 파산 선고"
   }
  ]
 }
