@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:08+09:00",
+ "updated": "2027-01-02T13:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -82,21 +82,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "Are banks open or closed today, January 2, 2027?",
-   "u": "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-are-banks-open-or-closed-today-january-2-2027/articleshow/137226360.cms",
-   "k": "오늘(2027년 1월 2일) 은행은 영업을 하나요, 아니면 휴무인가요?"
+   "t": "PNB, Bank of India increase lending rates from Jan 1",
+   "u": "https://economictimes.indiatimes.com/wealth/borrow/pnb-bank-of-india-increase-lending-rates-from-january-1-2027-check-latest-loan-rates-from-new-year/articleshow/137226721.cms",
+   "k": "PNB, 인도은행, 1월 1일부터 대출 금리 인상"
   },
   {
    "s": "CNN",
    "t": "Source: US and Israel launch major strikes against Iran",
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUQ5RGNDNDN3aHAyS01VZC1hM3RvRTV4M2YxSkxqTmU5cU5sOUxBcV9iY2ZmX1VNVkdQcnhlMUF3M0hxOEFTcWpVSV9NRHY2a3p1VGNtLUF6N1pEd0s2NUkyZUZMcHFGUDdEUUpXVDdLTW5ZeE41clA3dUdmd0wwTElJOA?oc=5",
    "k": "출처: 미국과 이스라엘, 이란에 대한 대규모 공습 개시"
-  },
-  {
-   "s": "CNN",
-   "t": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
-   "k": "최전선 공격에도 불구하고 이틀간의 러시아-우크라이나 휴전이 대부분 유지됨"
   },
   {
    "s": "BBC",
@@ -160,15 +154,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "BYD's global sales growth hits six-year low",
-   "u": "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms",
-   "k": "BYD의 글로벌 판매 증가율, 6년 만에 최저치 기록"
+   "t": "Are banks open or closed today, January 2, 2027?",
+   "u": "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-are-banks-open-or-closed-today-january-2-2027/articleshow/137226360.cms",
+   "k": "오늘(2027년 1월 2일) 은행은 영업을 하나요, 아니면 휴무인가요?"
   },
   {
    "s": "CNN",
-   "t": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRsSUxoTkd6X2dtOHhOYndMM21lTEZnYUJBd2tNaDdCUEFmLV8tNENOYUNfNlFCUkM2ZUxoSDJ0NGJFNncycXMzaVFTMUVoU0l4YzdwNnNJZ0daMk9UMWhlcXRzV1MxN1ZVNFlVSFE5RmJtaHo1eS1OX183MDZ2cWkwcTZLWGg1RmY4TGI1LTkzYlRwalZPUjFibFBQOUdPakFuelNR?oc=5",
-   "k": "'메이킹 어 머더러'의 주인공, 위스콘신 주지사의 임기 말 결정으로 종신형이 감형되었습니다."
+   "t": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
+   "k": "최전선 공격에도 불구하고 이틀간의 러시아-우크라이나 휴전이 대부분 유지됨"
   },
   {
    "s": "BBC",
@@ -181,6 +175,12 @@
    "t": "Trump signs legislation to ban Chinese cars from US market",
    "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
    "k": "트럼프, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
+  },
+  {
+   "s": "CNBC",
+   "t": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "u": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "k": "수십 년 만에 가장 강력한 엘니뇨 현상이 2027년 운송 및 식량 가격을 상승시킬 것으로 예상됩니다."
   }
  ]
 }
