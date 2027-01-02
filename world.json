@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T22:30+09:00",
+ "updated": "2027-01-02T22:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -43,6 +43,12 @@
    "t": "Bitcoin lost more than 6% amid strikes on Iran",
    "u": "https://tass.com/economy/2244401",
    "k": "이란에 대한 공격으로 비트코인 가격이 6% 이상 하락했습니다."
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+   "k": "이란이 미국-이스라엘의 공격에 보복하면서 점령된 요르단강 서안지구 상공에 미사일 발사"
   },
   {
    "s": "Arab News",
@@ -175,12 +181,6 @@
    "t": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
    "u": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
    "k": "분석가들은 이란에 대한 미국의 새로운 공습 속에서 유가가 다시 100달러를 돌파할 수 있다고 말합니다."
-  },
-  {
-   "s": "MarketWatch",
-   "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "u": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-   "k": "세금 손실을 위한 매도로 인해 하락하여 매력적으로 보이는 6가지 주식"
   }
  ]
 }
