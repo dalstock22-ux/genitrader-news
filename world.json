@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:08+09:00",
+ "updated": "2027-01-02T16:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says the U.S. has launched airstrikes against Iran",
+   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
   },
@@ -58,9 +58,9 @@
   },
   {
    "s": "CNA",
-   "t": "'We are victims': Vendors at iconic Kuala Lumpur market rue slow business amid redevelopment woes",
-   "u": "https://www.channelnewsasia.com/asia/malaysia-kl-chow-kit-market-raja-bot-redevelopment-6741211",
-   "k": "'우리는 피해자입니다': 재개발 문제로 인해 사업이 부진한 가운데 쿠알라룸푸르의 상징적인 시장의 상인들이 한탄하고 있습니다."
+   "t": "South Korea expects limited immediate energy supply impact from Iran war",
+   "u": "https://www.channelnewsasia.com/business/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-6746611",
+   "k": "한국, 이란 전쟁으로 인한 즉각적인 에너지 공급 영향은 제한적일 것으로 예상"
   },
   {
    "s": "Straits Times",
@@ -105,12 +105,6 @@
    "k": "트럼프 대통령, 무역 전쟁 격화 속 캐나다산 자동차에 대한 미국 관세 인상"
   },
   {
-   "s": "BBC",
-   "t": "Trump signs legislation to ban Chinese cars from US market",
-   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-   "k": "트럼프, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
-  },
-  {
    "s": "CNBC",
    "t": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
@@ -129,16 +123,10 @@
    "k": "세금 손실을 위한 매도로 인해 하락하여 매력적으로 보이는 6가지 주식"
   },
   {
-   "s": "Al Jazeera",
-   "t": "French police investigate new year explosion that injured dozens",
-   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-   "k": "프랑스 경찰, 수십 명이 부상당한 새해 폭발 사건 조사"
-  },
-  {
    "s": "CNA",
-   "t": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "u": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901",
-   "k": "미국의 중국 반도체 규제가 법제화될 예정이어서 무역 긴장이 다시 고조될 위험이 있습니다."
+   "t": "'We are victims': Vendors at iconic Kuala Lumpur market rue slow business amid redevelopment woes",
+   "u": "https://www.channelnewsasia.com/asia/malaysia-kl-chow-kit-market-raja-bot-redevelopment-6741211",
+   "k": "'우리는 피해자입니다': 재개발 문제로 인해 사업이 부진한 가운데 쿠알라룸푸르의 상징적인 시장의 상인들이 한탄하고 있습니다."
   },
   {
    "s": "Straits Times",
@@ -181,6 +169,18 @@
    "t": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
    "k": "최전선 공격에도 불구하고 이틀간의 러시아-우크라이나 휴전이 대부분 유지됨"
+  },
+  {
+   "s": "BBC",
+   "t": "Why has the US banned Chinese cars?",
+   "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+   "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
+  },
+  {
+   "s": "CNBC",
+   "t": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "u": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "k": "수십 년 만에 가장 강력한 엘니뇨 현상이 2027년 운송 및 식량 가격을 상승시킬 것으로 예상됩니다."
   }
  ]
 }
