@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-03T00:38+09:00",
+ "updated": "2027-01-03T01:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "s": "TASS",
-   "t": "IRGC chief vows tough response to US-Israeli strikes on Iranian oil facilities",
-   "u": "https://tass.com/world/2244435",
-   "k": "이란혁명수비대(IRGC) 사령관, 이란 석유 시설에 대한 미-이스라엘의 공격에 강력히 대응하겠다고 선언"
+   "t": "US could destroy Iran’s energy sector — Pentagon chief",
+   "u": "https://tass.com/world/2244501",
+   "k": "미국, 이란의 에너지 부문을 파괴할 수 있다 — 미 국방부 장관"
   },
   {
    "s": "Al Jazeera",
@@ -52,9 +52,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Saudi Arabia’s Year of AI: What changed in 2026?",
-   "u": "https://www.arabnews.com/business/saudi-arabias-year-of-ai-what-changed-in-2026-3017626",
-   "k": "사우디아라비아의 AI의 해: 2026년에 무엇이 달라졌나요?"
+   "t": "Swiss airspace restrictions end after weather-related technical glitch resolved",
+   "u": "https://www.arabnews.com/world/swiss-airspace-restrictions-end-after-weather-related-technical-glitch-resolved-3018589",
+   "k": "기상 관련 기술적 결함이 해결됨에 따라 스위스 영공 제한이 해제되었습니다."
   },
   {
    "s": "CNA",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "How Iran tensions could raise your monthly gas bill",
-   "u": "https://economictimes.indiatimes.com/world/business/gas-is-3-33-a-gallon-right-now-a-simple-way-to-estimate-what-an-iran-driven-price-rise-could-add-to-your-monthly-driving-budget/articleshow/137248707.cms",
-   "k": "이란과의 긴장이 가스 요금을 인상시킬 수 있는 방법"
+   "t": "Mortgage rates above 5%? Know these two options",
+   "u": "https://economictimes.indiatimes.com/world/business/applying-for-a-mortgage-this-month-with-the-iran-conflict-and-yields-above-5-ask-your-lender-about-these-two-rate-options-before-signing/articleshow/137249138.cms",
+   "k": "주택담보대출 금리가 5%를 초과하나요? 이 두 가지 옵션을 알아보세요."
   },
   {
    "s": "CNN",
@@ -130,9 +130,15 @@
   },
   {
    "s": "TASS",
-   "t": "Bitcoin lost more than 6% amid strikes on Iran",
-   "u": "https://tass.com/economy/2244401",
-   "k": "이란에 대한 공격으로 비트코인 가격이 6% 이상 하락했습니다."
+   "t": "IRGC chief vows tough response to US-Israeli strikes on Iranian oil facilities",
+   "u": "https://tass.com/world/2244435",
+   "k": "이란혁명수비대(IRGC) 사령관, 이란 석유 시설에 대한 미-이스라엘의 공격에 강력히 대응하겠다고 선언"
+  },
+  {
+   "s": "Arab News",
+   "t": "Bangladesh sends first-ever business mission to Oman to explore new economic opportunities",
+   "u": "https://www.arabnews.com/world/bangladesh-sends-first-ever-business-mission-to-oman-to-explore-new-economic-opportunities-3018567",
+   "k": "방글라데시, 새로운 경제적 기회를 모색하기 위해 사상 최초로 오만으로 비즈니스 사절단 파견"
   },
   {
    "s": "Straits Times",
@@ -160,27 +166,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Kerala man quits ₹60 LPA job for coconut oil biz",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/kerala-man-leaves-rs-60-lpa-kuwait-job-to-extract-virgin-coconut-oil-from-copra-with-wife-calicut-couple-gets-indian-patent-for-their-cold-pressing-method/articleshow/137248297.cms",
-   "k": "코코넛 오일 사업을 위해 연봉 600만 루피의 쿠웨이트 직장을 그만둔 케랄라 남성"
+   "t": "How Iran tensions could raise your monthly gas bill",
+   "u": "https://economictimes.indiatimes.com/world/business/gas-is-3-33-a-gallon-right-now-a-simple-way-to-estimate-what-an-iran-driven-price-rise-could-add-to-your-monthly-driving-budget/articleshow/137248707.cms",
+   "k": "이란과의 긴장이 가스 요금을 인상시킬 수 있는 방법"
+  },
+  {
+   "s": "CNN",
+   "t": "He lost his home in the deadly 2025 Eaton fire. On New Year’s Eve, he survived a tornado that destroyed the RV he lived in",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XVVpYQWI4RkFySDRmRTFqdkdrN0hQMEhSaVpLWGtxbWQ4SEFXTmdyLVQ2NTQwRlBrU251VWhXbktJRmpBVzVVM3ZvS1NpeVM0QUVFcktISE1TaTdHZG9kRkJzOA?oc=5",
+   "k": "그는 2025년 이튼 화재로 집을 잃었습니다. 그는 새해 전야에 자신이 살던 캠핑카를 파괴한 토네이도에서 살아남았습니다."
   },
   {
    "s": "CNN",
    "t": "Source: Iran’s Supreme Leader among targets of Israeli strikes",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnBUS2JBZGMzRUZXR2RjUXlpTElvTXc4ZDl5cmE2bEU4VjUtVGUtcVdGTEVBNGI4MEZsVlA2QnhSVEtRM0Q3NHpld2p6YVhqV2I2U05uNzZYVzRzNktnMWVtQjVtUUlVT1ZEOWwtWWV5R2xYX09UZHlDSWwyNDRlYkdZYndWdF9lR1lJ?oc=5",
    "k": "출처: 이스라엘의 공격 대상 중 이란 최고지도자 포함"
-  },
-  {
-   "s": "BBC",
-   "t": "Energy bills rise for millions as price cap jumps by 26%",
-   "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
-   "u": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
-   "k": "테슬라, 4분기 차량 인도 대수 51만 1,000대, 2023년 연간 인도 대수 184만 대 기록"
   }
  ]
 }
