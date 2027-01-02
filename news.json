@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T15:38:10+09:00",
+  "updated": "2027-01-02T18:11:23+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,20 @@
   "items": [
     {
       "category": "해외시장",
+      "title": "'쿠바 공습' 이후 이란 재폭격…트럼프, 10일 전부터 계획했다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701025606i",
+      "published": "2027-01-02T16:40:00+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010260127",
+      "published": "2027-01-02T16:20:00+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "이란 혁명수비대 \"페르시아만·오만해 유조선 접안 전면 금지\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010259507",
@@ -83,6 +97,13 @@
     },
     {
       "category": "해외시장",
+      "title": "물건 팔아 돈 벌던 일본이 달라졌다…310조 흑자 전망 나온 이유",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010257937",
+      "published": "2027-01-02T12:59:00+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "공격설에만 7% 뛰었는데 실제 이란 공습까지…국제유가 '비상'",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010258417",
@@ -114,7 +135,7 @@
       "title": "\"다시 긴장의 끈 조일 때\"…SK하이닉스 곽노정의 새해 주문",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010256967",
-      "published": "2027-01-02T09:33:41+09:00"
+      "published": "2027-01-02T09:33:00+09:00"
     },
     {
       "category": "해외시장",
@@ -289,7 +310,7 @@
       "title": "내 집 마련 적기…\"빠를수록 좋다\" \"하반기\" 팽팽",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010152181",
-      "published": "2027-01-01T18:08:04+09:00"
+      "published": "2027-01-01T18:08:00+09:00"
     },
     {
       "category": "부동산",
@@ -304,27 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010152391",
       "published": "2027-01-01T18:02:16+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "눈 하나로 먹고살던 마을인데 '초비상'…일본에 닥친 위기",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010152381",
-      "published": "2027-01-01T18:00:58+09:00"
-    },
-    {
-      "category": "경제·증시",
-      "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010152371",
-      "published": "2027-01-01T18:00:50+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "글로벌 국부펀드, 中 투자 4배 늘렸다",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2027010152361",
-      "published": "2027-01-01T18:00:27+09:00"
     }
   ]
 }
