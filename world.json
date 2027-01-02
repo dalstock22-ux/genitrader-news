@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:08+09:00",
+ "updated": "2027-01-02T11:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -40,15 +40,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
    "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
    "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
-  },
-  {
-   "s": "TASS",
-   "t": "Europe imports record high amount of LNG in December",
-   "u": "https://tass.com/economy/2244147",
-   "k": "유럽, 12월 LNG 수입량 사상 최고치 기록"
   },
   {
    "s": "Al Jazeera",
@@ -173,13 +167,20 @@
   {
    "s": "CNN",
    "t": "Trump says Iran is \"misbehaving\" as he weighs new strikes",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSTFkV0U3Z28xSFpPN1dhQ3lYNUhkSV9kaUFaVXktdk5nclozenRnTU05c05WeDdxRURxRExoT1pTTzJWU0plWVNtYzNZT3VEc09YbGt2Z0htTnJnVUtic2RWRU01WngtemM3VXdwLUh2SWhhN3k2YXRiUVJlaDhLV1R6dVZTSTZQS0JGMFlR?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSTFkV0U3Z28xSFpPN1dhQ3lYNUhkSV9kaUFaVXktdk5nclozenRnTU05c05WeDdxRURxRExoT1pTTzJWU0plWVNtYzNZT3VEc09YbGt2Z0htTnJnVUtic2RWRU01WngtemM3VXdwLUh2SWhhN3k2YXRiUVJlaDhLV1R6dVZTSTZQS0JGMFlR?oc=5",
+   "k": "트럼프 대통령, 추가 공습을 검토하며 이란을 \"행동이 불량하다\"고 비난"
   },
   {
    "s": "CNN",
    "t": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRsSUxoTkd6X2dtOHhOYndMM21lTEZnYUJBd2tNaDdCUEFmLV8tNENOYUNfNlFCUkM2ZUxoSDJ0NGJFNncycXMzaVFTMUVoU0l4YzdwNnNJZ0daMk9UMWhlcXRzV1MxN1ZVNFlVSFE5RmJtaHo1eS1OX183MDZ2cWkwcTZLWGg1RmY4TGI1LTkzYlRwalZPUjFibFBQOUdPakFuelNR?oc=5",
    "k": "'메이킹 어 머더러'의 주인공, 위스콘신 주지사의 임기 말 결정으로 종신형이 감형되었습니다."
+  },
+  {
+   "s": "BBC",
+   "t": "Why has the US banned Chinese cars?",
+   "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+   "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
   }
  ]
 }
