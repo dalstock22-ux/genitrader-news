@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-03T00:08+09:00",
+ "updated": "2027-01-03T00:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
-   "u": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
-   "k": "테슬라, 4분기 차량 인도 대수 51만 1,000대, 2023년 연간 인도 대수 184만 대 기록"
+   "t": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+   "u": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+   "k": "트럼프 대통령, \"미국이 '완전한 승리'를 거둘 때까지 이란과의 전쟁은 계속될 것\"이라고 밝혀"
   },
   {
    "s": "Guardian",
@@ -34,9 +34,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "k": "고인이 된 제 형제는 자신의 유산 중 70%를 자신이 후원하던 자선단체에 남겼습니다. 이것을 어떻게 취소할 수 있나요?"
+   "t": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+   "u": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+   "k": "인터넷 접속은 '삶에 필수적인 도구'이지만, 비용 때문에 고령층은 인터넷을 이용하지 못하고 위험에 처해 있습니다."
   },
   {
    "s": "TASS",
@@ -94,9 +94,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Kerala man quits ₹60 LPA job for coconut oil biz",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/kerala-man-leaves-rs-60-lpa-kuwait-job-to-extract-virgin-coconut-oil-from-copra-with-wife-calicut-couple-gets-indian-patent-for-their-cold-pressing-method/articleshow/137248297.cms",
-   "k": "코코넛 오일 사업을 위해 연봉 600만 루피의 쿠웨이트 직장을 그만둔 케랄라 남성"
+   "t": "How Iran tensions could raise your monthly gas bill",
+   "u": "https://economictimes.indiatimes.com/world/business/gas-is-3-33-a-gallon-right-now-a-simple-way-to-estimate-what-an-iran-driven-price-rise-could-add-to-your-monthly-driving-budget/articleshow/137248707.cms",
+   "k": "이란과의 긴장이 가스 요금을 인상시킬 수 있는 방법"
   },
   {
    "s": "CNN",
@@ -112,9 +112,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
+   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
   },
   {
    "s": "Guardian",
@@ -124,27 +124,15 @@
   },
   {
    "s": "MarketWatch",
-   "t": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
-   "u": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
-   "k": "2026년 AI로 인한 감원이 160% 급증했지만, 2027년 구직자들에게는 더 큰 우려가 있습니다."
+   "t": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "u": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "k": "2026년에는 주가가 하락하지 않고도 저렴해졌습니다. 하지만 아직 너무 들뜨지는 마세요."
   },
   {
    "s": "TASS",
    "t": "Bitcoin lost more than 6% amid strikes on Iran",
    "u": "https://tass.com/economy/2244401",
    "k": "이란에 대한 공격으로 비트코인 가격이 6% 이상 하락했습니다."
-  },
-  {
-   "s": "Arab News",
-   "t": "PIF investments set to play growing role in Saudi Arabia’s non-oil economy in 2027",
-   "u": "https://www.arabnews.com/business/pif-investments-set-to-play-growing-role-in-saudi-arabias-non-oil-economy-in-2027-3018138",
-   "k": "2027년 사우디아라비아의 비석유 경제에서 PIF 투자의 역할이 더욱 커질 전망"
-  },
-  {
-   "s": "CNA",
-   "t": "South Korea expects limited immediate energy supply impact from Iran war",
-   "u": "https://www.channelnewsasia.com/business/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-6746611",
-   "k": "한국, 이란 전쟁으로 인한 즉각적인 에너지 공급 영향은 제한적일 것으로 예상"
   },
   {
    "s": "Straits Times",
@@ -172,15 +160,27 @@
   },
   {
    "s": "Economic Times",
-   "t": "India better stocked for fresh Gulf crisis",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-better-prepared-for-fresh-gulf-crisis-with-oil-lpg-stocks/articleshow/137248202.cms",
-   "k": "인도, 새로운 걸프 위기에 대비한 준비 태세 완비"
+   "t": "Kerala man quits ₹60 LPA job for coconut oil biz",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/kerala-man-leaves-rs-60-lpa-kuwait-job-to-extract-virgin-coconut-oil-from-copra-with-wife-calicut-couple-gets-indian-patent-for-their-cold-pressing-method/articleshow/137248297.cms",
+   "k": "코코넛 오일 사업을 위해 연봉 600만 루피의 쿠웨이트 직장을 그만둔 케랄라 남성"
   },
   {
    "s": "CNN",
-   "t": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
-   "k": "정보 소식통에 따르면, 이란이 화학무기를 개발하고 있으며 이를 미국 내 목표물에 사용하고자 하지만, 정보에 따르면 임박한 위협은 없는 것으로 나타났습니다."
+   "t": "Source: Iran’s Supreme Leader among targets of Israeli strikes",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnBUS2JBZGMzRUZXR2RjUXlpTElvTXc4ZDl5cmE2bEU4VjUtVGUtcVdGTEVBNGI4MEZsVlA2QnhSVEtRM0Q3NHpld2p6YVhqV2I2U05uNzZYVzRzNktnMWVtQjVtUUlVT1ZEOWwtWWV5R2xYX09UZHlDSWwyNDRlYkdZYndWdF9lR1lJ?oc=5",
+   "k": "출처: 이스라엘의 공격 대상 중 이란 최고지도자 포함"
+  },
+  {
+   "s": "BBC",
+   "t": "Energy bills rise for millions as price cap jumps by 26%",
+   "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
+  },
+  {
+   "s": "CNBC",
+   "t": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+   "u": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+   "k": "테슬라, 4분기 차량 인도 대수 51만 1,000대, 2023년 연간 인도 대수 184만 대 기록"
   }
  ]
 }
