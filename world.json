@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T23:08+09:00",
+ "updated": "2027-01-02T23:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -28,15 +28,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
+   "t": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+   "u": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+   "k": "이런 경제 상황에서 커피숍을 연다고요? 일부 미국 소상공인들은 '전혀 나쁜 상황이 아니다'라고 말합니다."
   },
   {
    "s": "MarketWatch",
-   "t": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
-   "u": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
-   "k": "2026년 AI로 인한 감원이 160% 급증했지만, 2027년 구직자들에게는 더 큰 우려가 있습니다."
+   "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "k": "고인이 된 제 형제는 자신의 유산 중 70%를 자신이 후원하던 자선단체에 남겼습니다. 이것을 어떻게 취소할 수 있나요?"
   },
   {
    "s": "TASS",
@@ -81,6 +81,12 @@
    "k": "휠라를 글로벌 브랜드로 만든 기업가 윤윤수, 서울에서 별세"
   },
   {
+   "s": "MercoPress",
+   "t": "Oil could return to US$100 after new strikes on Iran, analysts warn",
+   "u": "https://en.mercopress.com/2027/01/02/oil-could-return-to-us-100-after-new-strikes-on-iran-analysts-warn?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "분석가들은 이란에 대한 새로운 공격이 있을 경우 유가가 100달러로 다시 오를 수 있다고 경고합니다."
+  },
+  {
    "s": "SCMP",
    "t": "China’s car industry braces for perilous 2027 with no demand spark in sight",
    "u": "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
@@ -112,15 +118,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
+   "t": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+   "u": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "k": "안정적인 성장일까, 아니면 경착륙일까? 런던 금융가 및 월스트리트 애널리스트들이 2027년에 대해 예측하는 내용"
   },
   {
    "s": "MarketWatch",
-   "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
+   "t": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+   "u": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+   "k": "2026년 AI로 인한 감원이 160% 급증했지만, 2027년 구직자들에게는 더 큰 우려가 있습니다."
   },
   {
    "s": "TASS",
@@ -153,6 +159,12 @@
    "k": "2027년 기계의 부상"
   },
   {
+   "s": "MercoPress",
+   "t": "Brazil's exports to Argentina slump: cars down 31.6%, footwear 50.5% in 2026",
+   "u": "https://en.mercopress.com/2027/01/02/brazil-s-exports-to-argentina-slump-cars-down-31.6-footwear-50.5-in-2026?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "k": "브라질의 아르헨티나 수출 급감: 2026년 자동차 31.6%, 신발 50.5% 감소"
+  },
+  {
    "s": "SCMP",
    "t": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
    "u": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
@@ -169,18 +181,6 @@
    "t": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
    "k": "정보 소식통에 따르면, 이란이 화학무기를 개발하고 있으며 이를 미국 내 목표물에 사용하고자 하지만, 정보에 따르면 임박한 위협은 없는 것으로 나타났습니다."
-  },
-  {
-   "s": "BBC",
-   "t": "Energy bills rise for millions as price cap jumps by 26%",
-   "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
   }
  ]
 }
