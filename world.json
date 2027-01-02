@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T22:40+09:00",
+ "updated": "2027-01-02T23:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -12,13 +12,13 @@
    "s": "CNN",
    "t": "The blue tsunami is arriving in DC. America’s affordability problems won’t break easily",
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLcnRaSHllaTktVzgzY2pJYVRYUks1ZWNSVG8xV3hLVW9sWTcxc1pMNzZFd3ZfVHR0UVdGZ0VLUlhMSm1yNWtzcHFIYlRLN01pVHF5endPNldMSVhPbV9ZYzBnQWFXRFI5c1l4b0dhdw?oc=5",
-   "k": "'푸른 쓰나미'가 워싱턴 D.C.에 상륙하고 있습니다. 미국의 경제적 부담 문제, 쉽게 해결되지 않을 것"
+   "k": "'블루 쓰나미'가 워싱턴 D.C.에 상륙하고 있습니다. 미국의 경제적 부담 문제, 쉽게 해결되지 않을 것"
   },
   {
    "s": "BBC",
    "t": "Middle East conflict could tip world closer to recession, economist warns",
    "u": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
-   "k": "경제학자, 중동 분쟁이 세계를 경기 침체에 더 가깝게 할 수 있다고 경고"
+   "k": "경제학자, 중동 분쟁이 세계를 경기 침체에 더 가깝게 만들 수 있다고 경고"
   },
   {
    "s": "CNBC",
@@ -28,9 +28,9 @@
   },
   {
    "s": "Guardian",
-   "t": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
-   "u": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
-   "k": "인간적인 감성: AI에 대한 반발이 수작업으로 만든 '사랑이 깃든' 룩에 대한 트렌드를 부추깁니다"
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
@@ -43,6 +43,12 @@
    "t": "IRGC chief vows tough response to US-Israeli strikes on Iranian oil facilities",
    "u": "https://tass.com/world/2244435",
    "k": "이란혁명수비대(IRGC) 사령관, 이란 석유 시설에 대한 미-이스라엘의 공격에 강력히 대응하겠다고 선언"
+  },
+  {
+   "s": "Al Jazeera",
+   "t": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+   "k": "이란이 미국-이스라엘의 공격에 보복하면서 점령된 요르단강 서안지구 상공에 미사일 발사"
   },
   {
    "s": "Arab News",
@@ -66,7 +72,7 @@
    "s": "Bangkok Post",
    "t": "Oil price spike feared as US-Iran conflict resumes",
    "u": "https://www.bangkokpost.com/business/general/3380639/oil-price-spike-feared-as-usiran-conflict-resumes",
-   "k": "미국과 이란의 갈등이 재개되면서 유가 급등 우려"
+   "k": "미국-이란 갈등 재개로 유가 급등 우려"
   },
   {
    "s": "Euronews",
@@ -82,7 +88,7 @@
   },
   {
    "s": "Economic Times",
-   "t": "Kerala man quits ₹60 LPA Kuwait job for coconut oil biz",
+   "t": "Kerala man quits ₹60 LPA job for coconut oil biz",
    "u": "https://economictimes.indiatimes.com/news/new-updates/kerala-man-leaves-rs-60-lpa-kuwait-job-to-extract-virgin-coconut-oil-from-copra-with-wife-calicut-couple-gets-indian-patent-for-their-cold-pressing-method/articleshow/137248297.cms",
    "k": "코코넛 오일 사업을 위해 연봉 600만 루피의 쿠웨이트 직장을 그만둔 케랄라 남성"
   },
@@ -90,7 +96,7 @@
    "s": "CNN",
    "t": "Trump believes Iran attack is ‘his closing act’ of the war analyst says",
    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5",
-   "k": "트럼프 대통령, 이란 공격이 '자신의 마지막 행위'라고 믿는다고 전쟁 분석가가 말합니다."
+   "k": "트럼프 대통령, 이란 공격이 '자신의 마지막 행위'라고 믿는다고 전쟁 분석가가 말함"
   },
   {
    "s": "BBC",
@@ -100,21 +106,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
+   "t": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "u": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+   "k": "버크셔 해서웨이, 2026년 S&P 500을 4년 만에 가장 큰 차이로 제치다"
   },
   {
    "s": "Guardian",
-   "t": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
-   "u": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
-   "k": "전직 관계자들, \"영국은행이 G7 중앙은행 중 가장 큰 신뢰도 시험에 직면\" 경고"
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
   },
   {
    "s": "MarketWatch",
    "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
    "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "k": "미국과 이스라엘이 이란에 대한 새로운 공격을 개시하면서 해상 거래에서 유가가 급등하고 비트코인은 하락했습니다."
+   "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
   },
   {
    "s": "TASS",
@@ -150,7 +156,7 @@
    "s": "SCMP",
    "t": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
    "u": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
-   "k": "긴장 고조로 '전망 뒤집힘': 이란에 대한 미국의 새로운 공습 이후 유가는 급등하고 비트코인은 급락"
+   "k": "긴장 고조로 '전망 뒤집힘': 이란에 대한 미국의 새로운 공격 이후 유가는 급등하고 비트코인은 급락"
   },
   {
    "s": "Economic Times",
@@ -168,19 +174,13 @@
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
+   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "CNBC",
-   "t": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
-   "u": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
-   "k": "분석가들은 이란에 대한 미국의 새로운 공격으로 인해 유가가 다시 100달러를 돌파할 수 있다고 말합니다."
-  },
-  {
-   "s": "Guardian",
-   "t": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
-   "u": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
-   "k": "이런 경제 상황에서 커피숍을 연다고요? 일부 미국 소상공인들은 '상황이 전혀 나쁘지 않다'고 말합니다."
+   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
   }
  ]
 }
