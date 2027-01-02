@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:40+09:00",
+ "updated": "2027-01-02T18:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -18,7 +18,7 @@
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
+   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "BBC",
@@ -28,21 +28,21 @@
   },
   {
    "s": "CNBC",
-   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
+   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
   },
   {
    "s": "Guardian",
-   "t": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-   "u": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-   "k": "AI 용어 사용법: ‘육체적 대리인’, ‘주체적’ 및 새로운 현실에서 살아남기 위한 38가지 용어"
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
    "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
    "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "k": "미국과 이스라엘이 이란에 대한 새로운 공격을 개시하면서 해상 거래에서 유가가 급등하고 비트코인은 하락했습니다."
+   "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
   },
   {
    "s": "Arab News",
@@ -100,15 +100,15 @@
   },
   {
    "s": "CNBC",
-   "t": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕주 RAISE 법에 따라 규제를 받게 됩니다."
+   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
   },
   {
    "s": "Guardian",
-   "t": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-   "u": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-   "k": "‘햇살 가득한 토요일’: 이란 전쟁, AI 및 기후 위기로 인해 흐려진 영국인들의 휴가 계획"
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
   },
   {
    "s": "MarketWatch",
@@ -120,7 +120,7 @@
    "s": "CNA",
    "t": "'We are victims': Vendors at iconic Kuala Lumpur market rue slow business amid redevelopment woes",
    "u": "https://www.channelnewsasia.com/asia/malaysia-kl-chow-kit-market-raja-bot-redevelopment-6741211",
-   "k": "'우리는 피해자입니다': 재개발 문제로 인해 사업이 부진한 가운데 쿠알라룸푸르의 상징적인 시장의 상인들이 한탄하다"
+   "k": "'우리는 피해자입니다': 재개발 문제로 인해 사업이 부진한 가운데 쿠알라룸푸르의 상징적인 시장의 상인들이 한탄하고 있습니다."
   },
   {
    "s": "Straits Times",
@@ -132,19 +132,19 @@
    "s": "Bangkok Post",
    "t": "Climate shock and El Niño",
    "u": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
-   "k": "기후 충격과 엘니뇨 현상"
+   "k": "기후 충격과 엘니뇨"
   },
   {
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
+   "k": "누가 쿠바 경제를 장악하고 있습니까? 미국 제재 대상인 군사 운영 비즈니스 제국의 내부"
   },
   {
    "s": "SCMP",
    "t": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
    "u": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
-   "k": "긴장 고조로 '전망 뒤집힘': 이란에 대한 미국의 새로운 공습 이후 유가는 급등하고 비트코인은 급락"
+   "k": "긴장 고조로 '전망 뒤집힘': 이란에 대한 미국의 새로운 공격 이후 유가는 급등하고 비트코인은 급락"
   },
   {
    "s": "Economic Times",
@@ -154,9 +154,9 @@
   },
   {
    "s": "CNN",
-   "t": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
-   "k": "전선 공격에도 불구하고 이틀간의 러시아-우크라이나 휴전이 대부분 유지됨"
+   "t": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeENMdlZJT3ZwTWVSM2Uzd2E3LXFxYmxWajJPQURodGREYkF4OFpqWjZKSzVrcWlHUEhnSGd3MVY2OFNwVmlxb241c1lvbk5tMzJhbkZ4NHdaY0hoMHhGaXpBS1kwTU5RVkNlTUtjUlJZTjV4YmFnLVhOUkdSX29FMVJzRXU?oc=5",
+   "k": "콜롬비아 대통령, '마약 테러리스트' 표적 공격으로 29명 사망 또는 부상했다고 밝혀"
   },
   {
    "s": "BBC",
@@ -166,21 +166,21 @@
   },
   {
    "s": "CNBC",
-   "t": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-   "u": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-   "k": "수십 년 만에 가장 강력한 엘니뇨 현상이 2027년 운송비와 식료품 가격을 상승시킬 것으로 예상됩니다."
+   "t": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "k": "OpenAI, Anthropic, Google, Meta 및 기타 AI 기업은 1월 1일부터 시행되는 뉴욕의 RAISE 법에 따라 규제를 받게 됩니다."
   },
   {
    "s": "Guardian",
-   "t": "Nuclear plant could be built in south Wales without UK government signoff",
-   "u": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-   "k": "영국 정부의 승인 없이 웨일스 남부에 원자력 발전소 건설 가능"
+   "t": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "u": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "k": "그녀는 30년 동안 파타고니아의 자연을 회복시키는 데 힘썼습니다. 크리스 톰킨스는 빅테크의 침입으로부터 자신의 유산을 지킬 수 있을까요?"
   },
   {
    "s": "MarketWatch",
    "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
    "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "k": "'8년 동안의 고통이었습니다.' 제 여동생이 부모님의 180만 달러 상당의 재산을 탕진했습니다. 그녀는 너무나 쉽게 그렇게 했습니다."
+   "k": "'8년 동안의 고통이었습니다.' 제 여동생이 부모님의 180만 달러 상당의 유산을 탕진했습니다. 그녀는 너무나 쉽게 그렇게 했습니다."
   }
  ]
 }
