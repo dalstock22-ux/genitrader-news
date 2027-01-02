@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:08+09:00",
+ "updated": "2027-01-02T15:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
@@ -9,6 +9,12 @@
    "k": "출처: 미국과 이스라엘, 이란에 대한 대규모 공습 개시"
   },
   {
+   "s": "CNN",
+   "t": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
+   "k": "정보 소식통에 따르면, 이란이 화학무기를 개발하고 있으며 이를 미국 내 목표물에 사용하고자 하지만, 정보에 따르면 임박한 위협은 없는 것으로 나타났습니다."
+  },
+  {
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
@@ -16,9 +22,9 @@
   },
   {
    "s": "BBC",
-   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-   "k": "트럼프 대통령, 무역 전쟁 격화 속 캐나다산 자동차에 대한 미국 관세 인상"
+   "t": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+   "k": "영국 여성, 에프스타인 목장으로 인신매매된 것으로 뉴멕시코주 수사에서 밝혀져"
   },
   {
    "s": "CNBC",
@@ -46,9 +52,9 @@
   },
   {
    "s": "Arab News",
-   "t": "Libya earns over $33 billion from oil sales, royalties and taxes in 2026",
-   "u": "https://www.arabnews.com/middle-east/libya-earns-over-33-billion-from-oil-sales-royalties-and-taxes-in-2026-3018523",
-   "k": "리비아는 2026년에 석유 판매, 로열티 및 세금으로 330억 달러 이상을 벌어들일 것으로 예상됩니다."
+   "t": "PIF investments set to play growing role in Saudi Arabia’s non-oil economy in 2027",
+   "u": "https://www.arabnews.com/business/pif-investments-set-to-play-growing-role-in-saudi-arabias-non-oil-economy-in-2027-3018138",
+   "k": "2027년 사우디아라비아의 비석유 경제에서 PIF 투자의 역할이 더욱 커질 전망"
   },
   {
    "s": "CNA",
@@ -76,15 +82,15 @@
   },
   {
    "s": "SCMP",
-   "t": "Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem",
-   "u": "https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem",
-   "k": "상하이와 홍콩, 국경 간 금 거래 생태계 구축을 위한 노력 확대"
+   "t": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+   "u": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
+   "k": "긴장 고조로 '전망 뒤집힘': 이란에 대한 미국의 새로운 공격 이후 유가는 급등하고 비트코인은 급락"
   },
   {
    "s": "Economic Times",
-   "t": "Gold rates today: Check prices across brands",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-january-2-2027-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137226698.cms",
-   "k": "오늘의 금 시세: 브랜드별 가격 확인"
+   "t": "Mumbai couple leave Canada jobs for Himachal life",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/mumbai-couple-quit-six-figure-jobs-in-canada-and-move-to-himachal-village-spend-rs-10-lakh-on-homestay-bring-monthly-expenses-down-from-rs-4-lakh-to-rs-40000/articleshow/137239581.cms",
+   "k": "뭄바이 출신 부부가 캐나다 직장을 그만두고 히마찰 프라데시에서 생활하기로 결정"
   },
   {
    "s": "CNN",
@@ -94,9 +100,15 @@
   },
   {
    "s": "BBC",
-   "t": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
-   "k": "영국 여성, 에프스타인 목장으로 인신매매된 것으로 뉴멕시코주 수사에서 밝혀져"
+   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+   "k": "트럼프 대통령, 무역 전쟁 격화 속 캐나다산 자동차에 대한 미국 관세 인상"
+  },
+  {
+   "s": "BBC",
+   "t": "Trump signs legislation to ban Chinese cars from US market",
+   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+   "k": "트럼프, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
   },
   {
    "s": "CNBC",
@@ -148,15 +160,15 @@
   },
   {
    "s": "SCMP",
-   "t": "Police place BYD Electronic executive in custody; firm says not related to business",
-   "u": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
-   "k": "경찰, BYD 일렉트로닉스 임원 구금... 회사 측은 \"사업과 무관\""
+   "t": "Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem",
+   "u": "https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem",
+   "k": "상하이와 홍콩, 국경 간 금 거래 생태계 구축을 위한 노력 확대"
   },
   {
    "s": "Economic Times",
-   "t": "PNB, Bank of India increase lending rates from Jan 1",
-   "u": "https://economictimes.indiatimes.com/wealth/borrow/pnb-bank-of-india-increase-lending-rates-from-january-1-2027-check-latest-loan-rates-from-new-year/articleshow/137226721.cms",
-   "k": "PNB, 인도은행, 1월 1일부터 대출 금리 인상"
+   "t": "Gold rates today: Check prices across brands",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-january-2-2027-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137226698.cms",
+   "k": "오늘의 금 시세: 브랜드별 가격 확인"
   },
   {
    "s": "CNN",
@@ -169,18 +181,6 @@
    "t": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
    "k": "최전선 공격에도 불구하고 이틀간의 러시아-우크라이나 휴전이 대부분 유지됨"
-  },
-  {
-   "s": "BBC",
-   "t": "Why has the US banned Chinese cars?",
-   "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-   "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
-  },
-  {
-   "s": "BBC",
-   "t": "Trump signs legislation to ban Chinese cars from US market",
-   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-   "k": "트럼프, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
   }
  ]
 }
