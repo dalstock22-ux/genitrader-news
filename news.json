@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-03T01:08:13+09:00",
+  "updated": "2027-01-03T03:08:06+09:00",
   "market": [
     {
       "name": "S&P 500",
@@ -48,6 +48,13 @@
   "items": [
     {
       "category": "해외시장",
+      "title": "이란 최고지도자, 죽었나 살았나…\"건물 완파, 생존 어려웠을 것\" [이상은의 워싱턴나우]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701036181i",
+      "published": "2027-01-03T00:21:38+09:00"
+    },
+    {
+      "category": "해외시장",
       "title": "다카이치, 美 이란 재공격에 “미국도 국제법 존중해야”",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202701026165i",
@@ -66,6 +73,13 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010261547",
       "published": "2027-01-02T22:03:51+09:00"
+    },
+    {
+      "category": "해외시장",
+      "title": "생후 18개월 영아도 숨졌다…이란 \"최소 97명 사망\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010261447",
+      "published": "2027-01-02T21:05:30+09:00"
     },
     {
       "category": "해외시장",
@@ -103,11 +117,25 @@
       "published": "2027-01-02T18:37:22+09:00"
     },
     {
+      "category": "경제·증시",
+      "title": "제28대 중기중앙회장 선거에 6명 후보 등록…내일부터 선거운동",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270102066000030",
+      "published": "2027-01-02T18:32:45+09:00"
+    },
+    {
       "category": "부동산",
       "title": "\"2년 전엔 이사 꿈꿨는데\"…갈아타기 사다리 끊긴 수도권 [아파트 계급사회 下]",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122994376",
       "published": "2027-01-02T18:30:03+09:00"
+    },
+    {
+      "category": "경제·증시",
+      "title": "'이럴 거면 고기만 먹지'…삼겹살보다 비싸진 '이 채소' [프라이스&]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202701026021i",
+      "published": "2027-01-02T17:00:02+09:00"
     },
     {
       "category": "해외시장",
@@ -297,34 +325,6 @@
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2027010153657",
       "published": "2027-01-01T19:42:01+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "뉴스로 본 것보다 나았던 2026년(2026 Was Better Than It Sounded) [이번주 WSJ]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701015347i",
-      "published": "2027-01-01T19:19:22+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "쿠바와 '국제법'이라는 환상(Cuba and the 'International Law' Fantasy) [이번주 WSJ]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701015348i",
-      "published": "2027-01-01T19:18:51+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "인구 이동이 바꾸는 미국의 선거 지형(U.S. Migration and Its Electoral Consequences) [이번주 WSJ]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701015349i",
-      "published": "2027-01-01T19:18:29+09:00"
-    },
-    {
-      "category": "해외시장",
-      "title": "미국 안보를 위협하는 직무유기(A Dangerous Dereliction on U.S. Defenses) [이번주 WSJ]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202701015351i",
-      "published": "2027-01-01T19:18:01+09:00"
     }
   ]
 }
