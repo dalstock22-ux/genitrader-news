@@ -1,18 +1,11 @@
 {
- "updated": "2027-01-03T01:08+09:00",
+ "updated": "2027-01-03T01:38+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Fitness trackers substitute scores for health goals, stressing users and undermining their judgment",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PMEp4bmdyNWJ5Uk1HSi12aE12eWVyLVFZQzFQc3hWel9qWXRNSUFaX1prd181cVVjR1JveUlrdl9ROUlYVmpaSGZSU1BfOVJkalhuenQxMjh5Y1VoZFNMVlBhTXJiRGc5T1MwNW0zSGxVcnVBcXVybFh3?oc=5",
-   "k": "피트니스 트래커는 건강 목표를 점수로 대체하여 사용자를 스트레스받게 하고 판단력을 저해합니다."
-  },
-  {
-   "s": "CNN",
-   "t": "The blue tsunami is arriving in DC. America’s affordability problems won’t break easily",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLcnRaSHllaTktVzgzY2pJYVRYUks1ZWNSVG8xV3hLVW9sWTcxc1pMNzZFd3ZfVHR0UVdGZ0VLUlhMSm1yNWtzcHFIYlRLN01pVHF5endPNldMSVhPbV9ZYzBnQWFXRFI5c1l4b0dhdw?oc=5",
-   "k": "'블루 쓰나미'가 워싱턴 D.C.에 상륙하고 있습니다. 미국의 경제적 부담 문제, 쉽게 해결되지 않을 것"
+   "t": "Trump says Iran tried to kill him at summits as he lays out assassination threats",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmlIY1lVcXRYaDR1M3ExQzk5bUdWaGZPa2prU2lVemRyeml3OU1Pck43S25jMnZESm9mMU9jUlNKc21sMTY0N0s5WUtiLTVfX2FsMkRVSm16Ti03ZHRIQ2VPenJwcGtWRXB4azB0MVJIX184TzFlYTAxWEVheVp0cER1aVhJMmdvWDhGWUZkLVJBMlRQXy02SEt3RjVjdThuOVR0MlgzNDIzQ2U4TUZ4RQ?oc=5"
   },
   {
    "s": "BBC",
@@ -22,9 +15,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
-   "u": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
-   "k": "트럼프 대통령, \"미국이 '완전한 승리'를 거둘 때까지 이란과의 전쟁은 계속될 것\"이라고 밝혀"
+   "t": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "u": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+   "k": "버크셔 해서웨이, 2026년 S&P 500을 4년 만에 가장 큰 차이로 제치다"
   },
   {
    "s": "Guardian",
@@ -34,9 +27,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-   "u": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-   "k": "인터넷 접속은 '삶에 필수적인 도구'이지만, 비용 때문에 고령층은 인터넷을 이용하지 못하고 위험에 처해 있습니다."
+   "t": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+   "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
   },
   {
    "s": "TASS",
@@ -94,15 +87,20 @@
   },
   {
    "s": "Economic Times",
-   "t": "Mortgage rates above 5%? Know these two options",
-   "u": "https://economictimes.indiatimes.com/world/business/applying-for-a-mortgage-this-month-with-the-iran-conflict-and-yields-above-5-ask-your-lender-about-these-two-rate-options-before-signing/articleshow/137249138.cms",
-   "k": "주택담보대출 금리가 5%를 초과하나요? 이 두 가지 옵션을 알아보세요."
+   "t": "India begins 2027 without 2 key export tax schemes",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-begins-2027-without-2-key-export-tax-schemes-gtri-says-indian-goods-could-become-costlier-overseas-as-exporters-lose-tax-refunds/articleshow/137253006.cms"
   },
   {
    "s": "CNN",
-   "t": "Trump believes Iran attack is ‘his closing act’ of the war analyst says",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5",
-   "k": "트럼프 대통령, 이란 공격이 '자신의 마지막 행위'라고 믿는다고 전쟁 분석가가 말함"
+   "t": "Fitness trackers substitute scores for health goals, stressing users and undermining their judgment",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PMEp4bmdyNWJ5Uk1HSi12aE12eWVyLVFZQzFQc3hWel9qWXRNSUFaX1prd181cVVjR1JveUlrdl9ROUlYVmpaSGZSU1BfOVJkalhuenQxMjh5Y1VoZFNMVlBhTXJiRGc5T1MwNW0zSGxVcnVBcXVybFh3?oc=5",
+   "k": "피트니스 트래커는 건강 목표를 점수로 대체하여 사용자를 스트레스받게 하고 판단력을 저해합니다."
+  },
+  {
+   "s": "CNN",
+   "t": "The blue tsunami is arriving in DC. America’s affordability problems won’t break easily",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLcnRaSHllaTktVzgzY2pJYVRYUks1ZWNSVG8xV3hLVW9sWTcxc1pMNzZFd3ZfVHR0UVdGZ0VLUlhMSm1yNWtzcHFIYlRLN01pVHF5endPNldMSVhPbV9ZYzBnQWFXRFI5c1l4b0dhdw?oc=5",
+   "k": "'블루 쓰나미'가 워싱턴 D.C.에 상륙하고 있습니다. 미국의 경제적 부담 문제, 쉽게 해결되지 않을 것"
   },
   {
    "s": "BBC",
@@ -112,9 +110,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
+   "t": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+   "u": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+   "k": "트럼프 대통령, \"미국이 '완전한 승리'를 거둘 때까지 이란과의 전쟁은 계속될 것\"이라고 밝혀"
   },
   {
    "s": "Guardian",
@@ -124,9 +122,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-   "u": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
-   "k": "2026년에는 주가가 하락하지 않고도 저렴해졌습니다. 하지만 아직 너무 들뜨지는 마세요."
+   "t": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+   "u": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+   "k": "인터넷 접속은 '삶에 필수적인 도구'이지만, 비용 때문에 고령층은 인터넷을 이용하지 못하고 위험에 처해 있습니다."
   },
   {
    "s": "TASS",
@@ -166,21 +164,20 @@
   },
   {
    "s": "Economic Times",
-   "t": "How Iran tensions could raise your monthly gas bill",
-   "u": "https://economictimes.indiatimes.com/world/business/gas-is-3-33-a-gallon-right-now-a-simple-way-to-estimate-what-an-iran-driven-price-rise-could-add-to-your-monthly-driving-budget/articleshow/137248707.cms",
-   "k": "이란과의 긴장이 가스 요금을 인상시킬 수 있는 방법"
+   "t": "Mortgage rates above 5%? Know these two options",
+   "u": "https://economictimes.indiatimes.com/world/business/applying-for-a-mortgage-this-month-with-the-iran-conflict-and-yields-above-5-ask-your-lender-about-these-two-rate-options-before-signing/articleshow/137249138.cms",
+   "k": "주택담보대출 금리가 5%를 초과하나요? 이 두 가지 옵션을 알아보세요."
   },
   {
    "s": "CNN",
-   "t": "He lost his home in the deadly 2025 Eaton fire. On New Year’s Eve, he survived a tornado that destroyed the RV he lived in",
-   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XVVpYQWI4RkFySDRmRTFqdkdrN0hQMEhSaVpLWGtxbWQ4SEFXTmdyLVQ2NTQwRlBrU251VWhXbktJRmpBVzVVM3ZvS1NpeVM0QUVFcktISE1TaTdHZG9kRkJzOA?oc=5",
-   "k": "그는 2025년 이튼 화재로 집을 잃었습니다. 그는 새해 전야에 자신이 살던 캠핑카를 파괴한 토네이도에서 살아남았습니다."
+   "t": "Damage seen across Iran after renewed US-Israeli strikes",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlhzY0E2MHhSbWM5dnN0ZlJxLU53T2xSWHBtclhmckxENDJ4bUFvUm9QZlZTcmR2TWI4eVZOWDlQbkg0YnI5VFQyN25NUEdpUG5XWkxTaE5oaUpza0VVRzRZNktOc2RiUUhaMzVDMWFrcXZZWFJqQUZjcWY4RDc5bm5OdVYtdDl3c01NNzREanNRd0lEZGx2dnBfY2lVd1RhZkloTERSMFM1ZkYtbWRz?oc=5"
   },
   {
-   "s": "CNN",
-   "t": "Source: Iran’s Supreme Leader among targets of Israeli strikes",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnBUS2JBZGMzRUZXR2RjUXlpTElvTXc4ZDl5cmE2bEU4VjUtVGUtcVdGTEVBNGI4MEZsVlA2QnhSVEtRM0Q3NHpld2p6YVhqV2I2U05uNzZYVzRzNktnMWVtQjVtUUlVT1ZEOWwtWWV5R2xYX09UZHlDSWwyNDRlYkdZYndWdF9lR1lJ?oc=5",
-   "k": "출처: 이스라엘의 공격 대상 중 이란 최고지도자 포함"
+   "s": "BBC",
+   "t": "Energy bills rise for millions as price cap jumps by 26%",
+   "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
   }
  ]
 }
