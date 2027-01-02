@@ -1,42 +1,36 @@
 {
- "updated": "2027-01-02T19:40+09:00",
+ "updated": "2027-01-02T20:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
-   "t": "Source: Iran’s Supreme Leader among targets of Israeli strikes",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnBUS2JBZGMzRUZXR2RjUXlpTElvTXc4ZDl5cmE2bEU4VjUtVGUtcVdGTEVBNGI4MEZsVlA2QnhSVEtRM0Q3NHpld2p6YVhqV2I2U05uNzZYVzRzNktnMWVtQjVtUUlVT1ZEOWwtWWV5R2xYX09UZHlDSWwyNDRlYkdZYndWdF9lR1lJ?oc=5",
-   "k": "출처: 이스라엘의 공격 대상 중 이란 최고지도자 포함"
-  },
-  {
-   "s": "CNN",
-   "t": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
-   "k": "정보 소식통에 따르면, 이란이 화학무기를 개발하고 있으며 이를 미국 내 목표물에 사용하고자 하지만, 정보에 따르면 임박한 위협은 없는 것으로 나타났습니다."
+   "t": "The blue tsunami is arriving in DC. America’s affordability problems won’t break easily",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLcnRaSHllaTktVzgzY2pJYVRYUks1ZWNSVG8xV3hLVW9sWTcxc1pMNzZFd3ZfVHR0UVdGZ0VLUlhMSm1yNWtzcHFIYlRLN01pVHF5endPNldMSVhPbV9ZYzBnQWFXRFI5c1l4b0dhdw?oc=5",
+   "k": "'블루 쓰나미'가 워싱턴 D.C.에 상륙하고 있습니다. 미국의 경제적 부담 문제, 쉽게 해결되지 않을 것"
   },
   {
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 인상으로 수백만 명의 에너지 요금 상승"
+   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "CNBC",
-   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
+   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
   },
   {
    "s": "Guardian",
-   "t": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
-   "u": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
-   "k": "위험한 공작: 귀족 출신 운전자가 영국에서 벌점을 받을 가능성이 더 높음"
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
    "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
    "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "k": "미국과 이스라엘이 이란에 대한 새로운 공격을 개시하면서 해상 거래에서 유가가 급등하고 비트코인은 하락했습니다."
+   "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
   },
   {
    "s": "Arab News",
@@ -58,9 +52,9 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "The rise of the machines in 2027",
-   "u": "https://www.bangkokpost.com/business/general/3380579/the-rise-of-the-machines-in-2027",
-   "k": "2027년 기계의 부상"
+   "t": "Oil price spike feared as US-Iran conflict resumes",
+   "u": "https://www.bangkokpost.com/business/general/3380639/oil-price-spike-feared-as-usiran-conflict-resumes",
+   "k": "미국-이란 갈등 재개로 유가 급등 우려"
   },
   {
    "s": "Euronews",
@@ -82,9 +76,15 @@
   },
   {
    "s": "CNN",
-   "t": "Sirens heard in Tel Aviv after wave of Iran explosions",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWhfdjVYd0E3YTJQRGJPUjVwbmhBbDE4SEZySU42Wk1DcklfMUZHYUhwZUNwUkZwNUdZYmszWDJsSERRY3VReE9IMWlvN2g2MkFGcWtneTdoY1hTclFFdldBM3E4TkxEa2xweFlpWEQ3b295b2UxbW9GNDFIeE02MExHM0hFaWk2?oc=5",
-   "k": "이란에서 폭발이 잇따른 후 텔아비브에서 사이렌 소리가 들림"
+   "t": "Source: Iran’s Supreme Leader among targets of Israeli strikes",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnBUS2JBZGMzRUZXR2RjUXlpTElvTXc4ZDl5cmE2bEU4VjUtVGUtcVdGTEVBNGI4MEZsVlA2QnhSVEtRM0Q3NHpld2p6YVhqV2I2U05uNzZYVzRzNktnMWVtQjVtUUlVT1ZEOWwtWWV5R2xYX09UZHlDSWwyNDRlYkdZYndWdF9lR1lJ?oc=5",
+   "k": "출처: 이스라엘의 공격 대상 중 이란 최고지도자 포함"
+  },
+  {
+   "s": "CNN",
+   "t": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
+   "k": "정보 소식통에 따르면, 이란이 화학무기를 개발하고 있으며 이를 미국 내 목표물에 사용하고자 하지만, 정보에 따르면 임박한 위협은 없는 것으로 나타났습니다."
   },
   {
    "s": "BBC",
@@ -94,15 +94,15 @@
   },
   {
    "s": "CNBC",
-   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
+   "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "k": "트럼프 대통령, 미국이 이란에 대한 공습을 개시했다고 밝혀"
   },
   {
    "s": "Guardian",
-   "t": "Pay-as-you-go solar soars across sub-Saharan Africa in ‘tipping point’ for energy access",
-   "u": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
-   "k": "에너지 접근성의 '전환점'을 맞아 사하라 이남 아프리카 전역에서 후불제 태양광 발전이 급증하고 있습니다."
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
   },
   {
    "s": "MarketWatch",
@@ -114,7 +114,7 @@
    "s": "CNA",
    "t": "'We are victims': Vendors at iconic Kuala Lumpur market rue slow business amid redevelopment woes",
    "u": "https://www.channelnewsasia.com/asia/malaysia-kl-chow-kit-market-raja-bot-redevelopment-6741211",
-   "k": "'우리는 피해자입니다': 재개발 문제로 인해 사업이 부진한 가운데 쿠알라룸푸르의 상징적인 시장의 상인들이 한탄하다"
+   "k": "'우리는 피해자입니다': 재개발 문제로 인해 사업이 부진한 가운데 쿠알라룸푸르의 상징적인 시장의 상인들이 한탄하고 있습니다."
   },
   {
    "s": "Straits Times",
@@ -124,21 +124,21 @@
   },
   {
    "s": "Bangkok Post",
-   "t": "Climate shock and El Niño",
-   "u": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
-   "k": "기후 충격과 엘니뇨 현상"
+   "t": "The rise of the machines in 2027",
+   "u": "https://www.bangkokpost.com/business/general/3380579/the-rise-of-the-machines-in-2027",
+   "k": "2027년 기계의 부상"
   },
   {
    "s": "Euronews",
    "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
    "u": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-   "k": "누가 쿠바 경제를 장악하고 있나요? 미국 제재 대상인 군사 운영 기업 제국의 내부"
+   "k": "누가 쿠바 경제를 장악하고 있습니까? 미국 제재 대상인 군사 운영 비즈니스 제국의 내부"
   },
   {
    "s": "SCMP",
    "t": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
    "u": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
-   "k": "긴장 고조로 '전망 뒤집힘': 이란에 대한 미국의 새로운 공습 이후 유가는 급등하고 비트코인은 급락"
+   "k": "긴장 고조로 '전망 뒤집힘': 이란에 대한 미국의 새로운 공격 이후 유가는 급등하고 비트코인은 급락"
   },
   {
    "s": "Economic Times",
@@ -148,9 +148,9 @@
   },
   {
    "s": "CNN",
-   "t": "Source: US and Israel launch major strikes against Iran",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUQ5RGNDNDN3aHAyS01VZC1hM3RvRTV4M2YxSkxqTmU5cU5sOUxBcV9iY2ZmX1VNVkdQcnhlMUF3M0hxOEFTcWpVSV9NRHY2a3p1VGNtLUF6N1pEd0s2NUkyZUZMcHFGUDdEUUpXVDdLTW5ZeE41clA3dUdmd0wwTElJOA?oc=5",
-   "k": "출처: 미국과 이스라엘, 이란에 대한 대규모 공습 개시"
+   "t": "Sirens heard in Tel Aviv after wave of Iran explosions",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWhfdjVYd0E3YTJQRGJPUjVwbmhBbDE4SEZySU42Wk1DcklfMUZHYUhwZUNwUkZwNUdZYmszWDJsSERRY3VReE9IMWlvN2g2MkFGcWtneTdoY1hTclFFdldBM3E4TkxEa2xweFlpWEQ3b295b2UxbW9GNDFIeE02MExHM0hFaWk2?oc=5",
+   "k": "이란에서 폭발이 잇따른 후 텔아비브에서 사이렌 소리 들려"
   },
   {
    "s": "BBC",
@@ -162,25 +162,25 @@
    "s": "CNBC",
    "t": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
    "u": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
-   "k": "분석가들은 이란에 대한 미국의 새로운 공격으로 인해 유가가 다시 100달러를 돌파할 수 있다고 말합니다."
+   "k": "분석가들은 이란에 대한 미국의 새로운 공습 속에서 유가가 다시 100달러를 돌파할 수 있다고 말합니다."
   },
   {
    "s": "Guardian",
-   "t": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
-   "u": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
-   "k": "네이션와이드, 영국 정부에 주택조합이 기업에 잠재적으로 위험한 상품을 판매할 수 있도록 허용해 달라고 로비"
+   "t": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "u": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "k": "그녀는 30년 동안 파타고니아의 자연을 회복시키는 데 힘썼습니다. 크리스 톰킨스는 빅테크의 침입으로부터 자신의 유산을 지킬 수 있을까요?"
   },
   {
    "s": "MarketWatch",
    "t": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
    "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "k": "'8년 동안의 고통이었습니다.' 제 여동생이 부모님의 180만 달러 상당의 재산을 탕진했습니다. 그녀는 너무나 쉽게 그렇게 했습니다."
+   "k": "'8년 동안의 고통이었습니다.' 제 여동생이 부모님의 180만 달러 상당의 유산을 탕진했습니다. 그녀는 너무나 쉽게 그렇게 했습니다."
   },
   {
    "s": "Straits Times",
    "t": "China court declares Evergrande’s main property unit bankrupt",
    "u": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-   "k": "중국 법원, 에버그란데의 주요 부동산 부문 파산 선고"
+   "k": "중국 법원, 에버그란데의 주요 부동산 사업부 파산 선고"
   }
  ]
 }
