@@ -1,11 +1,12 @@
 {
- "updated": "2027-01-03T01:38+09:00",
+ "updated": "2027-01-03T02:08+09:00",
  "label": "WORLD NEWS",
  "items": [
   {
    "s": "CNN",
    "t": "Trump says Iran tried to kill him at summits as he lays out assassination threats",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmlIY1lVcXRYaDR1M3ExQzk5bUdWaGZPa2prU2lVemRyeml3OU1Pck43S25jMnZESm9mMU9jUlNKc21sMTY0N0s5WUtiLTVfX2FsMkRVSm16Ti03ZHRIQ2VPenJwcGtWRXB4azB0MVJIX184TzFlYTAxWEVheVp0cER1aVhJMmdvWDhGWUZkLVJBMlRQXy02SEt3RjVjdThuOVR0MlgzNDIzQ2U4TUZ4RQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmlIY1lVcXRYaDR1M3ExQzk5bUdWaGZPa2prU2lVemRyeml3OU1Pck43S25jMnZESm9mMU9jUlNKc21sMTY0N0s5WUtiLTVfX2FsMkRVSm16Ti03ZHRIQ2VPenJwcGtWRXB4azB0MVJIX184TzFlYTAxWEVheVp0cER1aVhJMmdvWDhGWUZkLVJBMlRQXy02SEt3RjVjdThuOVR0MlgzNDIzQ2U4TUZ4RQ?oc=5",
+   "k": "트럼프, 암살 위협을 밝히며 이란이 정상회담에서 자신을 암살하려 했다고 주장"
   },
   {
    "s": "BBC",
@@ -15,9 +16,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
-   "u": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
-   "k": "버크셔 해서웨이, 2026년 S&P 500을 4년 만에 가장 큰 차이로 제치다"
+   "t": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+   "u": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+   "k": "트럼프 대통령, \"미국이 '완전한 승리'를 거둘 때까지 이란과의 전쟁은 계속될 것\"이라고 밝혀"
   },
   {
    "s": "Guardian",
@@ -27,9 +28,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
-   "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
+   "t": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "k": "‘저는 풀타임으로 일합니다’: 제 월수입은 4,000달러이고 부채는 146,000달러입니다. 69세에 이 빚더미에서 어떻게 벗어날 수 있을까요?"
   },
   {
    "s": "TASS",
@@ -68,12 +69,6 @@
    "k": "미국-이란 갈등 재개로 유가 급등 우려"
   },
   {
-   "s": "Euronews",
-   "t": "Fila entrepreneur Gene Yoon, who made the brand global, dies in Seoul",
-   "u": "https://www.euronews.com/2026/12/31/fila-entrepreneur-gene-yoon-who-made-the-brand-global-dies-in-seoul",
-   "k": "휠라를 글로벌 브랜드로 만든 기업가 윤윤수, 서울에서 별세"
-  },
-  {
    "s": "MercoPress",
    "t": "Oil could return to US$100 after new strikes on Iran, analysts warn",
    "u": "https://en.mercopress.com/2027/01/02/oil-could-return-to-us-100-after-new-strikes-on-iran-analysts-warn?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
@@ -88,7 +83,8 @@
   {
    "s": "Economic Times",
    "t": "India begins 2027 without 2 key export tax schemes",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-begins-2027-without-2-key-export-tax-schemes-gtri-says-indian-goods-could-become-costlier-overseas-as-exporters-lose-tax-refunds/articleshow/137253006.cms"
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-begins-2027-without-2-key-export-tax-schemes-gtri-says-indian-goods-could-become-costlier-overseas-as-exporters-lose-tax-refunds/articleshow/137253006.cms",
+   "k": "인도, 2027년에는 2가지 주요 수출세 제도를 폐지하고 시작"
   },
   {
    "s": "CNN",
@@ -110,9 +106,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
-   "u": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
-   "k": "트럼프 대통령, \"미국이 '완전한 승리'를 거둘 때까지 이란과의 전쟁은 계속될 것\"이라고 밝혀"
+   "t": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "u": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+   "k": "버크셔 해서웨이, 2026년 S&P 500을 4년 만에 가장 큰 차이로 제치다"
   },
   {
    "s": "Guardian",
@@ -122,9 +118,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-   "u": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-   "k": "인터넷 접속은 '삶에 필수적인 도구'이지만, 비용 때문에 고령층은 인터넷을 이용하지 못하고 위험에 처해 있습니다."
+   "t": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+   "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "k": "미국과 이스라엘이 이란에 대한 새로운 공습을 개시하면서 유가는 상승하고 비트코인은 하락했습니다."
   },
   {
    "s": "TASS",
@@ -171,13 +167,20 @@
   {
    "s": "CNN",
    "t": "Damage seen across Iran after renewed US-Israeli strikes",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlhzY0E2MHhSbWM5dnN0ZlJxLU53T2xSWHBtclhmckxENDJ4bUFvUm9QZlZTcmR2TWI4eVZOWDlQbkg0YnI5VFQyN25NUEdpUG5XWkxTaE5oaUpza0VVRzRZNktOc2RiUUhaMzVDMWFrcXZZWFJqQUZjcWY4RDc5bm5OdVYtdDl3c01NNzREanNRd0lEZGx2dnBfY2lVd1RhZkloTERSMFM1ZkYtbWRz?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlhzY0E2MHhSbWM5dnN0ZlJxLU53T2xSWHBtclhmckxENDJ4bUFvUm9QZlZTcmR2TWI4eVZOWDlQbkg0YnI5VFQyN25NUEdpUG5XWkxTaE5oaUpza0VVRzRZNktOc2RiUUhaMzVDMWFrcXZZWFJqQUZjcWY4RDc5bm5OdVYtdDl3c01NNzREanNRd0lEZGx2dnBfY2lVd1RhZkloTERSMFM1ZkYtbWRz?oc=5",
+   "k": "미-이스라엘의 재공격 후 이란 전역에서 피해 발생"
   },
   {
    "s": "BBC",
    "t": "Energy bills rise for millions as price cap jumps by 26%",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
    "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
+  },
+  {
+   "s": "CNBC",
+   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "k": "미국과 이스라엘이 이란에 대한 공격을 재개한 후 중동 전역의 항공편 운항이 중단되었습니다."
   }
  ]
 }
